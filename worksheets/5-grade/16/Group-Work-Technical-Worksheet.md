@@ -97,6 +97,8 @@ _________________________________________
 
 ## Part 5 – Work map (about 5 minutes)
 
+A **work map** shows the steps of a group project from start to finish so nobody skips an important step.
+
 **Do this:** Draw a map of your group steps from start to finish.
 
 ```

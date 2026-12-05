@@ -25,16 +25,14 @@
 
 ### Hoja técnica
 
-- Las **funciones** principales.
-- Entiendo la **sincronización**.
-- Qué son los **permisos**.
-- Aplico el **mínimo privilegio**.
-- Hacer un diagrama.
+- Elegir el **canal** correcto (chat, documento, tablero).
+- Entender **roles** (editor, revisor, dueño).
+- Dejar un **registro** claro de avances y decisiones.
+- Diseñar un **mapa de canales** para un proyecto.
 
 ### Hoja social
 
-- Veo **beneficios y riesgos**.
-- Cuido el **acceso justo**.
-- Respeto la **privacidad**.
-- Controlo las **notificaciones**.
-- Mapear impactos.
+- Cuidar la **confianza** y la transparencia.
+- Promover la **inclusión** y el acceso.
+- Acordar un **ritmo** humano de respuesta.
+- Redactar un **acuerdo** del equipo.

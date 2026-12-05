@@ -21,90 +21,92 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** La productividad también es **personal y social**: el bienestar, el equilibrio y el respeto al tiempo ajeno importan tanto como la velocidad.
+**Qué aprenderás:** Las herramientas de productividad influyen en hábitos, presión social y privacidad. Aprenderás a usarlas con **enfoque**, sin comparar de forma dañina y cuidando tus **datos**.
 
 **Haz esto:**
 
-1. **Escribe** una señal de que necesitas un descanso.
+1. **Escribe** una distracción común cuando usas apps de estudio.
 
    _________________________
 
-2. **Encierra** trabajo saludable: Pausas y equilibrio · Nunca descansar
+2. **Encierra** una meta saludable: Enfocarse · Revisar redes cada minuto
 
 ---
 
-## Parte 2 – Bienestar (unos 5 minutos)
+## Parte 2 – Enfoque y distracciones (unos 5 minutos)
 
-Las notificaciones constantes y la multitarea reducen la concentración y aumentan el estrés. Los buenos hábitos incluyen pausas.
+Las notificaciones y muchas pestañas reducen el **enfoque**. Un bloque de tiempo sin alertas suele producir más que horas fragmentadas.
 
-**Escenario de la vida real:** Una alumna trabaja hasta medianoche con las notificaciones activas.
+**Escenario de la vida real:** Una alumna abre la lista de tareas, pero también el chat y el video, y no avanza.
 
-**Comenta con un compañero o reflexiona por escrito:** ¿Qué hábitos mejorarían esto?
+**Comenta con un compañero o reflexiona por escrito:** ¿Qué cambio simple ayudaría?
 
 _________________________________________
 
-**Haz esto:** Encierra **Saludable** o **No saludable**.
+**Haz esto:** Marca Sí o No.
 
-| Hábito | Tipo |
+| Hábito | ¿Ayuda al enfoque? |
 |---|---|
-| Pausas programadas | Saludable · No saludable |
-| Revisar mensajes siempre | Saludable · No saludable |
-| Dormir lo suficiente | Saludable · No saludable |
-| Trabajar toda la noche | Saludable · No saludable |
+| Silenciar notificaciones 25 minutos | Sí · No |
+| Abrir cinco apps a la vez “por si acaso” | Sí · No |
+| Definir una sola tarea del bloque | Sí · No |
+| Revisar el teléfono tras cada línea | Sí · No |
 
 ---
 
-## Parte 3 – Respeto al tiempo (unos 5 minutos)
+## Parte 3 – Compararse sin dañarse (unos 5 minutos)
 
-Reuniones y mensajes usan el tiempo de otros. Envía agendas claras y evita interrupciones innecesarias.
+Ver el progreso de otros puede motivar o generar **presión**. Compara métodos, no tu valor personal. Pide ayuda en lugar de fingir.
 
-**Escenario de la vida real:** Un compañero convoca reuniones sin agenda.
+**Escenario de la vida real:** Un tablero público muestra que un compañero terminó todo y otro se siente “menos capaz”.
 
-**Pensamiento crítico:** ¿Cómo mejorar?
+**Pensamiento crítico:** ¿Cómo usarías el tablero para apoyar, no para juzgar?
 
 _________________________________________
 
-**Banco de palabras:** *agenda* · *respeto* · *tiempo*
+**Banco de palabras:** *método* · *presión* · *apoyo*
 
-**Haz esto:** Completa con la mejor palabra.
+**Haz esto:** Completa con la palabra correcta.
 
 | Oración | Palabra |
 |---|---|
-| Envío una ... antes | _____ |
-| Muestro ... por los demás | _____ |
-| No desperdicio el ... | _____ |
+| Comparar resultados puede crear ... | _____ |
+| Es mejor compartir un ... de estudio | _____ |
+| Ofrecer ayuda es una forma de ... | _____ |
 
 ---
 
-## Parte 4 – Carga justa (unos 5 minutos)
+## Parte 4 – Privacidad de tus datos (unos 5 minutos)
 
-Una herramienta puede mostrar quién tiene demasiadas tareas. Se reparte la carga de forma justa.
+Muchas apps guardan **datos personales** (correo, ubicación, contactos). Revisa permisos y evita subir información sensible sin necesidad.
 
-**Escenario de la vida real:** Una persona tiene diez tareas y otra dos.
+**Escenario de la vida real:** Una app de “productividad” pide acceso a fotos y contactos para “mejorar recordatorios”.
 
-**Comenta con un compañero o reflexiona por escrito:** ¿Qué debe hacer el equipo?
+**Comenta con un compañero o reflexiona por escrito:** ¿Qué permiso negarías primero?
 
 _________________________________________
 
 **Haz esto:**
 
-1. **Escribe** una solución justa.
+1. **Escribe** un dato que no debes subir a una app escolar innecesaria.
 
    _________________________
 
-2. **Encierra** la opción justa: Reequilibrar tareas · Ignorarlo
+2. **Encierra** la opción más segura: Revisar permisos · Aceptar todo sin leer
 
 ---
 
-## Parte 5 – Plan de equilibrio (unos 5 minutos)
+## Parte 5 – Compromiso de hábitos (unos 5 minutos)
 
-**Haz esto:** Dibuja un horario equilibrado.
+Un **compromiso de hábitos** une enfoque, apoyo entre pares y cuidado de la privacidad.
+
+**Haz esto:** Dibuja tres hábitos saludables al usar herramientas de productividad.
 
 ```
 (Dibuja aquí)
 ```
 
-Escribe una regla para descansar.
+Escribe tu compromiso principal.
 
 _________________________
 
@@ -114,14 +116,14 @@ _________________________
 
 **Lista de verificación.** Marca con ✓ cuando sea cierto para ti.
 
-- [ ] Protejo mi **concentración**.
-- [ ] Hago **pausas**.
-- [ ] Respeto el **tiempo** de otros.
-- [ ] Reparto la **carga** con justicia.
-- [ ] Puedo planear un día equilibrado.
+- [ ] Protejo mi **enfoque** frente a distracciones.
+- [ ] Evito la **presión** dañina al comparar.
+- [ ] Cuido la **privacidad** de mis datos.
+- [ ] Puedo escribir un **compromiso** de hábitos.
+- [ ] Sé apoyar a otros con el mismo sistema.
 
 Cuando todas las casillas estén marcadas, habrás repasado las ideas principales de esta hoja.
 
 ---
 
-*Hoja sobre Herramientas de Productividad (Social). Tema central: Herramientas para organizar el trabajo y el tiempo. Área tecnológica principal: Software de productividad y organización digital.*
+*Hoja sobre Herramientas de Productividad (Social). Tema central: Enfoque, comparación sana y privacidad. Área tecnológica principal: Software de productividad.*

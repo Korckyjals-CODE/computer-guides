@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Flow diagram (about 5 minutes)
 
+A **flow diagram** uses boxes and arrows to show each step in a workflow and where work can get stuck.
+
 **Do this:** Draw a workflow with boxes and arrows for making a report.
 
 ```

@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Stakeholder map (about 5 minutes)
 
+A **stakeholder map** shows who is affected by a system and balances benefits with risks for each group.
+
 **Do this:** Draw stakeholders affected by one system.
 
 ```

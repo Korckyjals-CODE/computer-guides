@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Impact map (about 5 minutes)
 
+An **impact map** lists benefits and risks of a collaboration system so the team can choose safer habits.
+
 **Do this:** Draw benefits and risks of a collaboration system.
 
 ```

@@ -97,6 +97,8 @@ _________________________________________
 
 ## Part 5 – Share plan (about 5 minutes)
 
+A **share plan** says the file name, who can edit, and how the group will save the work.
+
 **Do this:** Plan how your group will share a poster file.
 
 ```

@@ -97,6 +97,8 @@ _________________________________________
 
 ## Part 5 – Rules poster (about 5 minutes)
 
+A **rules poster** makes collaboration rules easy to see: how to edit, comment, and keep files safe.
+
 **Do this:** Design a poster of four collaboration rules.
 
 ```

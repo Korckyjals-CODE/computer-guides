@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Team promise (about 5 minutes)
 
+A **team promise** is a short agreement about listening, sharing work, and being kind during conflict.
+
 **Do this:** Draw a team promise poster.
 
 ```

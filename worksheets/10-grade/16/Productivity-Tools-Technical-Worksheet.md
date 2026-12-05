@@ -97,6 +97,8 @@ _________________________________________
 
 ## Part 5 – Setup plan (about 5 minutes)
 
+A **setup plan** chooses a few tools, defines how you will use them each week, and how you will measure results.
+
 **Do this:** Sketch a weekly setup using two tools.
 
 ```

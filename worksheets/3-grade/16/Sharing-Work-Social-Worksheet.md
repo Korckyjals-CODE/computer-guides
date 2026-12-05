@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Credit card (about 5 minutes)
 
+A **credit card** (a small name card) lists everyone who helped. Credit shows respect for each person’s work.
+
 **Do this:** Design a credit card with names of a team.
 
 ```

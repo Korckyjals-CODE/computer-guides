@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Group values (about 5 minutes)
 
+**Group values** are ideas the team agrees to follow, such as fairness, honesty, and support.
+
 **Do this:** Draw a poster with 3 values of your group.
 
 ```

@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Friends sharing (about 5 minutes)
 
+Friends share toys, crayons, and ideas. Sharing helps everyone feel happy and included.
+
 **Do this:** Draw two friends sharing something.
 
 ```

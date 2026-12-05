@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Balance plan (about 5 minutes)
 
+A **balance plan** protects focus and rest so productivity tools help people instead of exhausting them.
+
 **Do this:** Draw a balanced weekday schedule.
 
 ```

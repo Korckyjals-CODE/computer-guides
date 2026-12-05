@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – User profiles (about 5 minutes)
 
+**User profiles** describe different people and needs. The best tool depends on who will use it.
+
 **Do this:** Draw three users with different needs.
 
 ```

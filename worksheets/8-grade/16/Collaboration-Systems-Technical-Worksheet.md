@@ -97,6 +97,8 @@ _________________________________________
 
 ## Part 5 – System diagram (about 5 minutes)
 
+A **system diagram** shows users, devices, servers, and how data moves in a collaboration system.
+
 **Do this:** Draw users, devices, server, and data flow in a collaboration system.
 
 ```

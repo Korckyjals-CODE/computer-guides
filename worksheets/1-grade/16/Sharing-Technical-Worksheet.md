@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Share a picture (about 5 minutes)
 
+A picture can be shared on a screen. First you **draw** or make it. Then you **show** it to a friend.
+
 **Do this:** Draw something to share with a friend. Draw your friend too.
 
 ```

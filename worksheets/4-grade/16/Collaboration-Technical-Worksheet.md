@@ -97,6 +97,8 @@ _________________________________________
 
 ## Part 5 – Team plan (about 5 minutes)
 
+A **team plan** lists the goal, the tools, and each person’s role so the group does not get confused.
+
 **Do this:** Sketch a team plan for a poster.
 
 ```

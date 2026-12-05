@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – People map (about 5 minutes)
 
+A **people map** shows who owns each step and who to ask when someone is blocked.
+
 **Do this:** Draw who does each step in a workflow.
 
 ```

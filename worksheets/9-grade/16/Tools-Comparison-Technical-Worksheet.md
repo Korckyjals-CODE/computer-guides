@@ -97,6 +97,8 @@ _________________________________________
 
 ## Part 5 – Table design (about 5 minutes)
 
+A clear **comparison table** uses the same criteria for each tool so a choice is fair and easy to explain.
+
 **Do this:** Draw a table comparing two tools with four criteria.
 
 ```

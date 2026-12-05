@@ -97,6 +97,8 @@ _________________________________________
 
 ## Part 5 – Architecture (about 5 minutes)
 
+An **architecture sketch** shows how organizational systems connect and where data or responsibility can break.
+
 **Do this:** Draw an organization with three systems and their data flows.
 
 ```

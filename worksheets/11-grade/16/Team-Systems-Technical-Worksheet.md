@@ -97,6 +97,8 @@ _________________________________________
 
 ## Part 5 – System design (about 5 minutes)
 
+A **system design** connects a task board, a file repository, and a chat channel so information stays findable.
+
 **Do this:** Draw a team system with a board, a repository, and a chat channel.
 
 ```

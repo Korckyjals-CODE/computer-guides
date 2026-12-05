@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Team charter (about 5 minutes)
 
+A **team charter** states shared values, roles, and how the team will handle mistakes and feedback.
+
 **Do this:** Draw a team charter with values and roles.
 
 ```

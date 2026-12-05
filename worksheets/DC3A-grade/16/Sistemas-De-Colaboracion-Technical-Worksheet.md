@@ -21,89 +21,91 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Un **sistema de colaboración** es una plataforma donde varias personas comparten documentos, mensajes y tareas en un **lugar central**, con control de **cambios** y **permisos**.
+**Qué aprenderás:** Un **sistema de colaboración** organiza el trabajo en **canales** (chat, documentos, tableros de tareas). Aprenderás a elegir el canal correcto, asignar **roles** y dejar un **registro** claro.
 
 **Haz esto:**
 
-1. **Nombra** un sistema de colaboración que hayas usado.
+1. **Nombra** un proyecto en el que varias personas deban coordinarse.
 
    _________________________
 
-2. **Encierra** qué es un sistema de colaboración: Plataforma para trabajar juntos · Un virus
+2. **Encierra** qué suele fallar sin un sistema: Mensajes perdidos · Más claridad
 
 ---
 
-## Parte 2 – Funciones principales (unos 5 minutos)
+## Parte 2 – Canales de trabajo (unos 5 minutos)
 
-Funciones comunes: **almacenamiento compartido**, **edición simultánea**, **historial de versiones**, **comentarios** y **permisos**.
+Cada canal tiene un propósito: el **chat** para dudas rápidas, el **documento** para el contenido oficial y el **tablero** para el estado de las tareas.
 
-**Escenario de la vida real:** Dos personas editan el mismo documento y una borra un párrafo por error.
+**Escenario de la vida real:** Un equipo decide fechas solo por chat y luego nadie recuerda el acuerdo.
 
-**Comenta con un compañero o reflexiona por escrito:** ¿Qué función permite recuperar el texto?
+**Comenta con un compañero o reflexiona por escrito:** ¿Dónde deberían quedar las fechas definitivas?
 
 _________________________________________
 
-**Haz esto:** Une cada necesidad con la función.
+**Haz esto:** Une cada necesidad con el canal más adecuado.
 
-| Necesidad | Función |
+| Necesidad | Canal |
 |---|---|
-| Recuperar texto anterior | Historial de versiones · Permisos · Comentarios |
-| Controlar quién edita | Historial de versiones · Permisos · Comentarios |
-| Discutir una frase | Historial de versiones · Permisos · Comentarios |
+| Pregunta rápida de 1 minuto | Chat · Documento · Tablero |
+| Versión final del informe | Chat · Documento · Tablero |
+| Ver quién terminó su parte | Chat · Documento · Tablero |
 
 ---
 
-## Parte 3 – Nube y sincronización (unos 5 minutos)
+## Parte 3 – Roles y responsables (unos 5 minutos)
 
-Los sistemas en la nube guardan datos en **servidores** y **sincronizan** los dispositivos. Sin internet, los cambios se sincronizan después.
+Los roles evitan el caos: **editor**, **revisor**, **facilitador** y **dueño de la tarea**. Cada rol tiene permisos y deberes distintos.
 
-**Escenario de la vida real:** Una alumna edita sin internet y luego hay dos versiones distintas.
+**Escenario de la vida real:** Tres personas editan el mismo párrafo a la vez y nadie revisa la versión final.
 
-**Pensamiento crítico:** ¿Por qué hay un conflicto?
+**Pensamiento crítico:** ¿Qué rol faltó en ese equipo?
 
 _________________________________________
 
-**Banco de palabras:** *servidor* · *sincronizar* · *conflicto*
+**Banco de palabras:** *editor* · *revisor* · *dueño*
 
 **Haz esto:** Completa con la palabra correcta.
 
 | Oración | Palabra |
 |---|---|
-| Los archivos se guardan en un ... | _____ |
-| Los dispositivos ... los cambios | _____ |
-| Dos ediciones distintas causan un ... | _____ |
+| Quien escribe el contenido es el ... | _____ |
+| Quien revisa calidad antes de entregar es el ... | _____ |
+| Quien responde por terminar la tarea es el ... | _____ |
 
 ---
 
-## Parte 4 – Seguridad y permisos (unos 5 minutos)
+## Parte 4 – Registro y seguimiento (unos 5 minutos)
 
-Se protege la información con **cuentas**, **contraseñas** y **permisos**. El **mínimo privilegio** da solo el acceso necesario.
+Un buen sistema deja **rastro**: comentarios fechados, checklist de avance y un lugar para decisiones. Así el equipo no depende de la memoria.
 
-**Escenario de la vida real:** Todos los alumnos reciben permisos de administrador.
+**Escenario de la vida real:** Un integrante se enferma y el resto no sabe qué archivos o pasos faltan.
 
-**Comenta con un compañero o reflexiona por escrito:** ¿Qué riesgo existe?
+**Comenta con un compañero o reflexiona por escrito:** ¿Qué registro habría ayudado?
 
 _________________________________________
 
 **Haz esto:**
 
-1. **Escribe** la configuración más segura.
+1. **Escribe** dos datos que debe mostrar un tablero de tareas.
 
    _________________________
 
-2. **Encierra** la opción más segura: Mínimo privilegio · Administrador para todos
+2. **Encierra** la mejor práctica: Guardar decisiones en el documento · Confiar solo en el chat
 
 ---
 
-## Parte 5 – Diagrama del sistema (unos 5 minutos)
+## Parte 5 – Mapa de canales (unos 5 minutos)
 
-**Haz esto:** Dibuja usuarios, dispositivos, servidor y flujo de datos.
+Un **mapa de canales** muestra qué herramienta usa el equipo para hablar, escribir y seguir tareas.
+
+**Haz esto:** Dibuja chat, documento y tablero conectados a un proyecto escolar.
 
 ```
 (Dibuja aquí)
 ```
 
-Rotula un control de seguridad.
+Rotula quién es dueño de una tarea.
 
 _________________________
 
@@ -113,14 +115,14 @@ _________________________
 
 **Lista de verificación.** Marca con ✓ cuando sea cierto para ti.
 
-- [ ] Conozco las **funciones** principales.
-- [ ] Entiendo la **sincronización**.
-- [ ] Sé qué son los **permisos**.
-- [ ] Aplico el **mínimo privilegio**.
-- [ ] Puedo hacer un diagrama.
+- [ ] Sé elegir el **canal** correcto.
+- [ ] Entiendo los **roles** en un sistema.
+- [ ] Sé por qué importa el **registro**.
+- [ ] Puedo proponer un **tablero** útil.
+- [ ] Puedo dibujar un mapa de canales.
 
 Cuando todas las casillas estén marcadas, habrás repasado las ideas principales de esta hoja.
 
 ---
 
-*Hoja sobre Sistemas de Colaboración (Técnica). Tema central: Sistemas que apoyan el trabajo en equipo. Área tecnológica principal: Software colaborativo y sistemas de información.*
+*Hoja sobre Sistemas de Colaboración (Técnica). Tema central: Canales, roles y registro en sistemas colaborativos. Área tecnológica principal: Software colaborativo.*

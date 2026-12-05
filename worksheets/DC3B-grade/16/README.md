@@ -25,16 +25,14 @@
 
 ### Hoja técnica
 
-- Clasificar **herramientas**.
-- Uso la **automatización**.
-- Mido **resultados**.
-- Evito la **sobrecarga** de apps.
-- Planear un uso.
+- Elegir la herramienta según la **tarea**.
+- Usar **plantillas** y atajos con sentido.
+- Aplicar reglas de **nombres** y carpetas.
+- Diseñar un **kit** personal de productividad.
 
 ### Hoja social
 
-- Protejo mi **concentración**.
-- Hago **pausas**.
-- Respeto el **tiempo** de otros.
-- Reparto la **carga** con justicia.
-- Planear un día equilibrado.
+- Proteger el **enfoque** frente a distracciones.
+- Evitar la **presión** dañina al comparar.
+- Cuidar la **privacidad** de los datos.
+- Escribir un **compromiso** de hábitos.

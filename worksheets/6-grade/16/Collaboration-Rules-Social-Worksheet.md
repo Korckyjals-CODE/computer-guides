@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Team agreement (about 5 minutes)
 
+A **team agreement** writes down respectful online habits and what happens if a rule is broken.
+
 **Do this:** Write a team agreement with three rules.
 
 ```

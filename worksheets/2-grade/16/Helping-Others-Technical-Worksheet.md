@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Helping hands (about 5 minutes)
 
+You can help at a computer by **showing steps** with your hands and kind words. Helpers wait and explain slowly.
+
 **Do this:** Draw yourself helping a friend at a computer.
 
 ```

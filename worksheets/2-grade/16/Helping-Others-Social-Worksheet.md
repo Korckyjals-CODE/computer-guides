@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Helper badge (about 5 minutes)
 
+A helper badge reminds us to be patient and kind. Good helpers make others feel safe to ask.
+
 **Do this:** Draw a badge for a good helper.
 
 ```

@@ -21,90 +21,92 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Los sistemas de colaboración cambian **cómo trabajamos**: más rapidez, pero también riesgos como sobrecarga de mensajes, privacidad y acceso desigual.
+**Qué aprenderás:** Los sistemas de colaboración también afectan a las **personas**: la confianza, la inclusión y el ritmo del equipo. Aprenderás hábitos justos para usarlos juntos.
 
 **Haz esto:**
 
-1. **Escribe** un beneficio de trabajar en equipo en línea.
+1. **Escribe** un sentimiento que aparece cuando el trabajo en grupo es confuso.
 
    _________________________
 
-2. **Encierra** un beneficio: Trabajo desde cualquier lugar · Siempre más lento
+2. **Encierra** una meta social del sistema: Incluir a todos · Ignorar dudas
 
 ---
 
-## Parte 2 – Beneficios y riesgos (unos 5 minutos)
+## Parte 2 – Confianza y transparencia (unos 5 minutos)
 
-Permiten trabajar a distancia y recibir comentarios rápido, pero pueden saturar con **notificaciones** y mezclar trabajo y descanso.
+La **transparencia** (ver avances y comentarios) genera confianza. Ocultar cambios o criticar en privado daña al equipo.
 
-**Escenario de la vida real:** Una alumna recibe 80 mensajes al día y pierde el importante.
+**Escenario de la vida real:** Un integrante cambia el tema del proyecto sin avisar en el canal compartido.
 
-**Comenta con un compañero o reflexiona por escrito:** ¿Cómo se pueden controlar las notificaciones?
+**Comenta con un compañero o reflexiona por escrito:** ¿Cómo se siente el resto del grupo?
 
 _________________________________________
 
-**Haz esto:** Encierra **Beneficio** o **Riesgo**.
+**Haz esto:** Marca Sí o No.
 
-| Efecto | Tipo |
+| Acción | ¿Genera confianza? |
 |---|---|
-| Trabajo desde casa | Beneficio · Riesgo |
-| Demasiadas alertas | Beneficio · Riesgo |
-| Comentarios rápidos | Beneficio · Riesgo |
-| Datos públicos por accidente | Beneficio · Riesgo |
+| Anotar decisiones en el documento | Sí · No |
+| Borrar el trabajo de otro sin explicar | Sí · No |
+| Avisar un retraso en el tablero | Sí · No |
+| Criticar a alguien solo en un chat privado | Sí · No |
 
 ---
 
-## Parte 3 – Brecha digital (unos 5 minutos)
+## Parte 3 – Inclusión y acceso (unos 5 minutos)
 
-No todos tienen internet o dispositivos. Los equipos deben ofrecer **acceso justo**.
+Un sistema inclusivo considera **idioma**, **horario** y **acceso a internet**. Si solo se usa un canal difícil, algunas voces quedan fuera.
 
-**Escenario de la vida real:** Un grupo se reúne solo en línea y un integrante no tiene internet.
+**Escenario de la vida real:** Las reuniones son solo en videollamada a las 8 p. m. y dos estudiantes no tienen datos.
 
-**Pensamiento crítico:** ¿Qué pueden hacer?
+**Pensamiento crítico:** ¿Qué alternativa justa propondrías?
 
 _________________________________________
 
-**Banco de palabras:** *acceso* · *justo* · *sin conexión*
+**Banco de palabras:** *acceso* · *alternativa* · *inclusión*
 
-**Haz esto:** Completa con la mejor palabra.
+**Haz esto:** Completa con la palabra correcta.
 
 | Oración | Palabra |
 |---|---|
-| Todos necesitan ... a las herramientas | _____ |
-| El plan debe ser ... | _____ |
-| Ofrecer una opción ... | _____ |
+| Garantizar que todos puedan participar es ... | _____ |
+| Sin internet estable falta ... | _____ |
+| Un plan B escrito es una ... | _____ |
 
 ---
 
-## Parte 4 – Etiqueta digital (unos 5 minutos)
+## Parte 4 – Ritmo humano del equipo (unos 5 minutos)
 
-Respeta el tiempo y la privacidad de otros: asunto claro, mensajes cortos y sin datos privados.
+Los sistemas pueden crear **urgencia falsa**. Acuerdos claros sobre tiempos de respuesta y tono respetuoso protegen el bienestar.
 
-**Escenario de la vida real:** Un alumno publica la foto de un compañero sin permiso.
+**Escenario de la vida real:** El chat del grupo exige respuestas “ya” a cualquier hora, incluso de madrugada.
 
-**Comenta con un compañero o reflexiona por escrito:** ¿Qué debió hacer?
+**Comenta con un compañero o reflexiona por escrito:** ¿Qué regla de tiempo propondrías?
 
 _________________________________________
 
 **Haz esto:**
 
-1. **Escribe** una mejor acción.
+1. **Escribe** un horario razonable para responder mensajes del proyecto.
 
    _________________________
 
-2. **Encierra** la mejor acción: Pedir permiso · Publicar igual
+2. **Encierra** la mejor norma: Responder en horario acordado · Exigir respuesta a medianoche
 
 ---
 
-## Parte 5 – Mapa de impacto (unos 5 minutos)
+## Parte 5 – Acuerdo del equipo (unos 5 minutos)
 
-**Haz esto:** Dibuja beneficios y riesgos de un sistema de colaboración.
+Un **acuerdo del equipo** resume confianza, inclusión y tiempos de respuesta para usar el sistema sin daño.
+
+**Haz esto:** Dibuja un cartel con tres reglas humanas para el sistema.
 
 ```
 (Dibuja aquí)
 ```
 
-Escribe una regla para reducir un riesgo.
+Escribe la regla más importante.
 
 _________________________
 
@@ -114,14 +116,14 @@ _________________________
 
 **Lista de verificación.** Marca con ✓ cuando sea cierto para ti.
 
-- [ ] Veo **beneficios y riesgos**.
-- [ ] Cuido el **acceso justo**.
-- [ ] Respeto la **privacidad**.
-- [ ] Controlo las **notificaciones**.
-- [ ] Puedo mapear impactos.
+- [ ] Cuido la **confianza** y la transparencia.
+- [ ] Pienso en la **inclusión** y el acceso.
+- [ ] Propongo un **ritmo** humano.
+- [ ] Sé redactar un **acuerdo** del equipo.
+- [ ] Puedo dibujar reglas claras.
 
 Cuando todas las casillas estén marcadas, habrás repasado las ideas principales de esta hoja.
 
 ---
 
-*Hoja sobre Sistemas de Colaboración (Social). Tema central: Sistemas que apoyan el trabajo en equipo. Área tecnológica principal: Software colaborativo y sistemas de información.*
+*Hoja sobre Sistemas de Colaboración (Social). Tema central: Confianza, inclusión y ritmo humano. Área tecnológica principal: Software colaborativo.*
