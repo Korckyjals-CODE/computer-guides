@@ -38,3 +38,15 @@
 - **share** work with kind people.
 - Say something **kind** about work.
 - Say one rule for sharing files.
+
+## Adapted Spanish siblings
+
+For Spanish-speaking early readers (same week topic, simpler language, more circling/drawing, inline SVG pictograms), see:
+
+**`adapted/spanish/`**
+
+- `Archivos-Tecnica-Worksheet.html` (+ `.pdf`) — technical, adapted
+- `Archivos-Social-Worksheet.html` (+ `.pdf`) — social, adapted
+- `README.md` — teacher notes (who it is for and how it differs from the English standard)
+
+These do **not** replace the English worksheets above; they are a clear sibling set for print use with early Spanish readers.

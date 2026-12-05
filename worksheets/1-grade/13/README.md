@@ -38,3 +38,15 @@
 - **help** a friend kindly.
 - Being fair makes everyone happy.
 - Say one rule for sharing a computer.
+
+## Adapted Spanish siblings
+
+For Spanish-speaking early readers (same week topic, simpler language, more circling/drawing, inline SVG pictograms), see:
+
+**`adapted/spanish/`**
+
+- `Uso-Del-Raton-Tecnica-Worksheet.html` (+ `.pdf`) — technical, adapted
+- `Uso-Del-Raton-Social-Worksheet.html` (+ `.pdf`) — social, adapted
+- `README.md` — teacher notes (who it is for and how it differs from the English standard)
+
+These do **not** replace the English worksheets above; they are a clear sibling set for print use with early Spanish readers.

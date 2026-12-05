@@ -91,6 +91,24 @@
     .item-links a:hover {
       background: #34495e;
     }
+    .item-links a.adapted {
+      background: #1a5276;
+    }
+    .item-links a.adapted:hover {
+      background: #154360;
+    }
+    .item-links .adapted-badge {
+      display: inline-block;
+      margin-left: 0.25rem;
+      padding: 0.1rem 0.35rem;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      color: #1a5276;
+      background: #e8f1f8;
+      border-radius: 3px;
+      vertical-align: middle;
+    }
     .empty-state, .error-state, .loading-state {
       padding: 2rem;
       text-align: center;
@@ -228,9 +246,17 @@
         contentEl.innerHTML = filtered.map(function (item) {
           const path = 'worksheets/' + String(item.grade) + '-grade/' + item.week + '/';
           const links = item.worksheets.map(function (w) {
-            const href = path + encodeURIComponent(w.file);
-            const label = w.type === 'technical' ? 'Technical' : w.type === 'social' ? 'Social' : 'Worksheet';
-            return '<a href="' + href + '" target="_blank" rel="noopener">' + label + '</a>';
+            const href = path + String(w.file).split('/').map(encodeURIComponent).join('/');
+            const isAdapted = w.locale === 'es-adapted';
+            let label;
+            if (isAdapted) {
+              label = (w.type === 'technical' ? 'Técnica' : w.type === 'social' ? 'Social' : 'Hoja') +
+                ' <span class="adapted-badge">Versión adaptada (español)</span>';
+            } else {
+              label = w.type === 'technical' ? 'Technical' : w.type === 'social' ? 'Social' : 'Worksheet';
+            }
+            const cls = isAdapted ? ' class="adapted"' : '';
+            return '<a href="' + href + '" target="_blank" rel="noopener"' + cls + '>' + label + '</a>';
           }).join('');
           return (
             '<div class="item">' +

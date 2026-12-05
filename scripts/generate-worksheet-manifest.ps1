@@ -70,10 +70,10 @@ for ($r = 0; $r -lt $slugOrder.Count; $r++) {
     $slugRank[$slugOrder[$r]] = $r
 }
 
-# Infer worksheet type from filename
+# Infer worksheet type from filename (English Technical or Spanish Tecnica)
 function Get-WorksheetType {
     param([string]$filename)
-    if ($filename -match "-Technical-") { return "technical" }
+    if ($filename -match "-Technical-|-Tecnica-") { return "technical" }
     if ($filename -match "-Social-") { return "social" }
     return "worksheet"
 }
@@ -94,14 +94,28 @@ foreach ($gradeDir in $gradeDirs) {
         foreach ($weekDir in $weekDirs) {
             $week = 0
             if ([int]::TryParse($weekDir.Name, [ref]$week) -and $week -ge 1 -and $week -le 40) {
-                $htmlFiles = Get-ChildItem -Path $weekDir.FullName -Filter "*-Worksheet.html" -File -ErrorAction SilentlyContinue
+                $htmlFiles = @(Get-ChildItem -Path $weekDir.FullName -Filter "*-Worksheet.html" -File -ErrorAction SilentlyContinue)
 
-                if ($htmlFiles.Count -gt 0) {
+                # Grade-1 style adapted Spanish siblings under adapted/spanish/
+                $adaptedDir = Join-Path $weekDir.FullName "adapted/spanish"
+                $adaptedFiles = @()
+                if (Test-Path -LiteralPath $adaptedDir) {
+                    $adaptedFiles = @(Get-ChildItem -Path $adaptedDir -Filter "*-Worksheet.html" -File -ErrorAction SilentlyContinue)
+                }
+
+                if ($htmlFiles.Count -gt 0 -or $adaptedFiles.Count -gt 0) {
                     $worksheets = @()
                     foreach ($f in $htmlFiles) {
                         $worksheets += @{
                             file = $f.Name
                             type = (Get-WorksheetType $f.Name)
+                        }
+                    }
+                    foreach ($f in $adaptedFiles) {
+                        $worksheets += @{
+                            file   = "adapted/spanish/$($f.Name)"
+                            type   = (Get-WorksheetType $f.Name)
+                            locale = "es-adapted"
                         }
                     }
 

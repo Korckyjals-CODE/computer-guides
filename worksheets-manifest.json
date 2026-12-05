@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T00:07:14Z",
+  "lastUpdated": "2026-12-05T05:57:51Z",
   "items": [
     {
       "grade": "1",
@@ -78,6 +78,16 @@
         {
           "file": "Mouse-Use-Technical-Worksheet.html",
           "type": "technical"
+        },
+        {
+          "file": "adapted/spanish/Uso-Del-Raton-Social-Worksheet.html",
+          "type": "social",
+          "locale": "es-adapted"
+        },
+        {
+          "file": "adapted/spanish/Uso-Del-Raton-Tecnica-Worksheet.html",
+          "type": "technical",
+          "locale": "es-adapted"
         }
       ]
     },
@@ -93,6 +103,16 @@
         {
           "file": "Files-Technical-Worksheet.html",
           "type": "technical"
+        },
+        {
+          "file": "adapted/spanish/Archivos-Social-Worksheet.html",
+          "type": "social",
+          "locale": "es-adapted"
+        },
+        {
+          "file": "adapted/spanish/Archivos-Tecnica-Worksheet.html",
+          "type": "technical",
+          "locale": "es-adapted"
         }
       ]
     },
@@ -108,6 +128,16 @@
         {
           "file": "Names-Technical-Worksheet.html",
           "type": "technical"
+        },
+        {
+          "file": "adapted/spanish/Nombres-Social-Worksheet.html",
+          "type": "social",
+          "locale": "es-adapted"
+        },
+        {
+          "file": "adapted/spanish/Nombres-Tecnica-Worksheet.html",
+          "type": "technical",
+          "locale": "es-adapted"
         }
       ]
     },
@@ -123,6 +153,16 @@
         {
           "file": "Sharing-Technical-Worksheet.html",
           "type": "technical"
+        },
+        {
+          "file": "adapted/spanish/Compartir-Social-Worksheet.html",
+          "type": "social",
+          "locale": "es-adapted"
+        },
+        {
+          "file": "adapted/spanish/Compartir-Tecnica-Worksheet.html",
+          "type": "technical",
+          "locale": "es-adapted"
         }
       ]
     },
