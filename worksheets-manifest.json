@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T00:07:55Z",
+  "lastUpdated": "2026-12-05T00:07:14Z",
   "items": [
     {
       "grade": "1",
@@ -113,6 +113,21 @@
     },
     {
       "grade": "1",
+      "week": 16,
+      "topic": "Sharing",
+      "worksheets": [
+        {
+          "file": "Sharing-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Sharing-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "1",
       "week": 34,
       "topic": "School tech",
       "worksheets": [
@@ -197,6 +212,21 @@
         },
         {
           "file": "Naming-Files-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "2",
+      "week": 16,
+      "topic": "Helping others",
+      "worksheets": [
+        {
+          "file": "Helping-Others-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Helping-Others-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -338,6 +368,21 @@
     },
     {
       "grade": "3",
+      "week": 16,
+      "topic": "Sharing work",
+      "worksheets": [
+        {
+          "file": "Sharing-Work-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Sharing-Work-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "3",
       "week": 31,
       "topic": "Design ideas",
       "worksheets": [
@@ -452,6 +497,21 @@
         },
         {
           "file": "Naming-Rules-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "4",
+      "week": 16,
+      "topic": "Collaboration",
+      "worksheets": [
+        {
+          "file": "Collaboration-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Collaboration-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -593,6 +653,21 @@
     },
     {
       "grade": "5",
+      "week": 16,
+      "topic": "Group work",
+      "worksheets": [
+        {
+          "file": "Group-Work-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Group-Work-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "5",
       "week": 34,
       "topic": "LMS idea",
       "worksheets": [
@@ -692,6 +767,21 @@
         },
         {
           "file": "Conventions-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "6",
+      "week": 16,
+      "topic": "Collaboration rules",
+      "worksheets": [
+        {
+          "file": "Collaboration-Rules-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Collaboration-Rules-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -833,6 +923,21 @@
     },
     {
       "grade": "7",
+      "week": 16,
+      "topic": "Workflow",
+      "worksheets": [
+        {
+          "file": "Workflow-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Workflow-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "7",
       "week": 29,
       "topic": "Cyber basics",
       "worksheets": [
@@ -932,6 +1037,21 @@
         },
         {
           "file": "Metadata-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "8",
+      "week": 16,
+      "topic": "Collaboration systems",
+      "worksheets": [
+        {
+          "file": "Collaboration-Systems-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Collaboration-Systems-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -1043,6 +1163,21 @@
     },
     {
       "grade": "9",
+      "week": 16,
+      "topic": "Tools comparison",
+      "worksheets": [
+        {
+          "file": "Tools-Comparison-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Tools-Comparison-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "9",
       "week": 34,
       "topic": "Education tech",
       "worksheets": [
@@ -1148,6 +1283,21 @@
     },
     {
       "grade": "10",
+      "week": 16,
+      "topic": "Productivity tools",
+      "worksheets": [
+        {
+          "file": "Productivity-Tools-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Productivity-Tools-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "10",
       "week": 34,
       "topic": "Product design",
       "worksheets": [
@@ -1232,6 +1382,21 @@
         },
         {
           "file": "Governance-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "11",
+      "week": 16,
+      "topic": "Team systems",
+      "worksheets": [
+        {
+          "file": "Team-Systems-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Team-Systems-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -1328,6 +1493,21 @@
     },
     {
       "grade": "12",
+      "week": 16,
+      "topic": "Organizational systems",
+      "worksheets": [
+        {
+          "file": "Organizational-Systems-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Organizational-Systems-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "12",
       "week": 29,
       "topic": "Cyber strategy",
       "worksheets": [
@@ -1412,6 +1592,21 @@
         },
         {
           "file": "Metadatos-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3A",
+      "week": 16,
+      "topic": "Sistemas de colaboración",
+      "worksheets": [
+        {
+          "file": "Sistemas-De-Colaboracion-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Sistemas-De-Colaboracion-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -1517,6 +1712,21 @@
         },
         {
           "file": "Calidad-De-Los-Datos-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3B",
+      "week": 16,
+      "topic": "Herramientas de productividad",
+      "worksheets": [
+        {
+          "file": "Herramientas-De-Productividad-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Herramientas-De-Productividad-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
