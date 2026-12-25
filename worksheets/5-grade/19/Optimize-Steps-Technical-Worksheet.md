@@ -35,7 +35,7 @@
 
 ## Part 2 – Count useful steps (about 5 minutes)
 
-Two plans can reach the same result. Count actions to compare work; include steps needed to verify the result.
+Two plans can reach the same result: open a file and check its name. Count actions to compare work; include steps needed to verify the result.
 
 **Do this:**
 
@@ -84,7 +84,7 @@ Removing a step may cause errors. If a file must be saved and checked, saving al
 
 ## Part 5 – Design a shorter procedure (about 5 minutes)
 
-Imagine five drawings that must go into one named folder. Use a repeated action to organize them without changing their names.
+Imagine five drawings that must go into one named folder. Use a repeated action to organize them without changing their names. A flowchart shows actions in boxes connected by arrows.
 
 **Do this:**
 

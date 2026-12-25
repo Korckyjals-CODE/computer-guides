@@ -51,7 +51,7 @@ Suppose a school tests an online instruction method using only students with fas
 
 ## Part 3 – Compare results (about 5 minutes)
 
-A trial of printed instructions has 15 of 20 students complete a task; online instructions have 18 of 20. The groups may have different access needs, so the numbers do not establish a cause.
+A trial of printed instructions has 15 of 20 students complete a task; online instructions have 18 of 20. Completion percentage = completed ÷ total × 100. The groups may have different access needs, so the numbers do not establish a cause.
 
 **Do this:**
 

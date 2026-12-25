@@ -65,7 +65,7 @@ Rules must cover the items we want to sort. For a small collection of picture an
 
 ## Part 4 – Test your rules (about 5 minutes)
 
-A **test** is an example you use to see whether a rule works. A clear rule leads to the same answer each time.
+A **test** is an example you use to see whether a rule works. Even numbers can be split into two equal groups of whole items; 0 is even. A clear rule leads to the same answer each time.
 
 **Do this:**
 

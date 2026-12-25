@@ -35,7 +35,7 @@
 
 ## Part 2 – Find a missing case (about 5 minutes)
 
-A rule for a quiz says “If score is above 5, show Pass.” The expected rule is Pass for scores of 5 or more. A value exactly at a limit is an **edge case**.
+A rule for a quiz says “If score is above 5, show Pass; otherwise show Try again.” The expected rule is Pass for scores of 5 or more, and Try again for lower scores. A value exactly at a limit is an **edge case**.
 
 **Do this:**
 

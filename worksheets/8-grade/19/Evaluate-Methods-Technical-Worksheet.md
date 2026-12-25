@@ -35,7 +35,7 @@
 
 ## Part 2 – Set up a fair test (about 5 minutes)
 
-Compare two search methods using the same ordered list and target names. Record time and correctness. Keep the test conditions identical where possible.
+Compare two search methods on the same ordered list. Each should return the position of the first matching name, or “Not found” if the name is absent. Record time and correctness. Keep test conditions identical where possible.
 
 **Do this:**
 
