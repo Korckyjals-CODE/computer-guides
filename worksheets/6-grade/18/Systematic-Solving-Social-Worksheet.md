@@ -45,8 +45,8 @@ Ask what users expected, what happened and whether the problem repeats. Do not c
    | Issue | Evidence |
    | --- | --- |
    | File cannot open | Error message · User's password |
-   | Printer gives blank pages | Print settings · Private chats |
-   | Shared app is slow | Time to load · User's home address |
+   | Printer gives blank pages | Private chats · Print settings |
+   | Shared app is slow | User's home address · Time to load |
 
 ---
 

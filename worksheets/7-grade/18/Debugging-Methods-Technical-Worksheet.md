@@ -30,7 +30,7 @@
    _________________________\
    _________________________
 
-2. Circle a useful practice: Save a test case · Change code randomly.
+2. Circle a useful practice: Change code randomly · Save a test case.
 
 ---
 

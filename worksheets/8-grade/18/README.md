@@ -14,9 +14,9 @@
 
 ## Files
 
-- `Root-Cause-Technical-Worksheet.html` and `.md`: print-ready HTML and editable source text; letter-size PDF also provided.
+- `Root-Cause-Technical-Worksheet.html` and `Root-Cause-Technical-Worksheet.md`: print-ready HTML and editable source text; `Root-Cause-Technical-Worksheet.pdf`: letter-size PDF.
 
-- `Root-Cause-Social-Worksheet.html` and `.md`: print-ready HTML and editable source text.
+- `Root-Cause-Social-Worksheet.html` and `Root-Cause-Social-Worksheet.md`: print-ready HTML and editable source text.
 
 ## Learning objectives
 

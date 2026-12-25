@@ -30,7 +30,7 @@
    _________________________\
    _________________________
 
-2. Circle a responsible response: Check the evidence · Share immediately.
+2. Circle a responsible response: Share immediately · Check the evidence.
 
 ---
 

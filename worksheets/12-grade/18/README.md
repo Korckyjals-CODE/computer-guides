@@ -14,9 +14,9 @@
 
 ## Files
 
-- `Strategic-Thinking-Technical-Worksheet.html` and `.md`: print-ready HTML and editable source text; letter-size PDF also provided.
+- `Strategic-Thinking-Technical-Worksheet.html` and `Strategic-Thinking-Technical-Worksheet.md`: print-ready HTML and editable source text; `Strategic-Thinking-Technical-Worksheet.pdf`: letter-size PDF.
 
-- `Strategic-Thinking-Social-Worksheet.html` and `.md`: print-ready HTML and editable source text.
+- `Strategic-Thinking-Social-Worksheet.html` and `Strategic-Thinking-Social-Worksheet.md`: print-ready HTML and editable source text.
 
 ## Learning objectives
 

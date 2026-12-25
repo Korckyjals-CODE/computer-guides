@@ -30,7 +30,7 @@
    _________________________\
    _________________________
 
-2. Circle the stronger goal: Better learning for all · Buy the newest device.
+2. Circle the stronger goal: Buy the newest device · Better learning for all.
 
 ---
 

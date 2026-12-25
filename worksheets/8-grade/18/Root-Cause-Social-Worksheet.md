@@ -30,7 +30,7 @@
    _________________________\
    _________________________
 
-2. Circle the fair approach: Investigate conditions · Blame one person immediately.
+2. Circle the fair approach: Blame one person immediately · Investigate conditions.
 
 ---
 

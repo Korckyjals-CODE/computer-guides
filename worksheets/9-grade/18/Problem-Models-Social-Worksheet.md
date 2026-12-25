@@ -30,7 +30,7 @@
    _________________________\
    _________________________
 
-2. Circle the better goal: Fair access · Fast results at any cost.
+2. Circle the better goal: Fast results at any cost · Fair access.
 
 ---
 

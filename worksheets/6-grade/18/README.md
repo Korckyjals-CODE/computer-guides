@@ -14,9 +14,9 @@
 
 ## Files
 
-- `Systematic-Solving-Technical-Worksheet.html` and `.md`: print-ready HTML and editable source text; letter-size PDF also provided.
+- `Systematic-Solving-Technical-Worksheet.html` and `Systematic-Solving-Technical-Worksheet.md`: print-ready HTML and editable source text; `Systematic-Solving-Technical-Worksheet.pdf`: letter-size PDF.
 
-- `Systematic-Solving-Social-Worksheet.html` and `.md`: print-ready HTML and editable source text.
+- `Systematic-Solving-Social-Worksheet.html` and `Systematic-Solving-Social-Worksheet.md`: print-ready HTML and editable source text.
 
 ## Learning objectives
 

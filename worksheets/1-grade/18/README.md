@@ -14,9 +14,9 @@
 
 ## Files
 
-- `Problem-Solving-Technical-Worksheet.html` and `.md`: print-ready HTML and editable source text; letter-size PDF also provided.
+- `Problem-Solving-Technical-Worksheet.html` and `Problem-Solving-Technical-Worksheet.md`: print-ready HTML and editable source text; `Problem-Solving-Technical-Worksheet.pdf`: letter-size PDF.
 
-- `Problem-Solving-Social-Worksheet.html` and `.md`: print-ready HTML and editable source text.
+- `Problem-Solving-Social-Worksheet.html` and `Problem-Solving-Social-Worksheet.md`: print-ready HTML and editable source text.
 
 ## Learning objectives
 
@@ -46,4 +46,4 @@
 
 ## Adapted Spanish siblings
 
-See `adapted/spanish/` for simplified Spanish reading, large inline pictograms and drawing/circling tasks. Both technical and social HTML/PDF files are provided; they complement, not replace, the English sheets.
+See `adapted/spanish/` for simplified Spanish reading, large inline pictograms and drawing/circling tasks. The files are `adapted/spanish/Solucion-De-Problemas-Tecnica-Worksheet.html`, `adapted/spanish/Solucion-De-Problemas-Tecnica-Worksheet.pdf`, `adapted/spanish/Solucion-De-Problemas-Social-Worksheet.html`, `adapted/spanish/Solucion-De-Problemas-Social-Worksheet.pdf` and `adapted/spanish/README.md`. They complement, not replace, the English sheets.

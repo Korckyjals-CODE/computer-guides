@@ -30,7 +30,7 @@
    _________________________\
    _________________________
 
-2. Circle the better method: Check evidence · Assume the first guess is true.
+2. Circle the better method: Assume the first guess is true · Check evidence.
 
 ---
 

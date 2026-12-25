@@ -14,9 +14,9 @@
 
 ## Files
 
-- `Trial-And-Error-Technical-Worksheet.html` and `.md`: print-ready HTML and editable source text; letter-size PDF also provided.
+- `Trial-And-Error-Technical-Worksheet.html` and `Trial-And-Error-Technical-Worksheet.md`: print-ready HTML and editable source text; `Trial-And-Error-Technical-Worksheet.pdf`: letter-size PDF.
 
-- `Trial-And-Error-Social-Worksheet.html` and `.md`: print-ready HTML and editable source text.
+- `Trial-And-Error-Social-Worksheet.html` and `Trial-And-Error-Social-Worksheet.md`: print-ready HTML and editable source text.
 
 ## Learning objectives
 

@@ -14,9 +14,9 @@
 
 ## Files
 
-- `Decision-Making-Technical-Worksheet.html` and `.md`: print-ready HTML and editable source text; letter-size PDF also provided.
+- `Decision-Making-Technical-Worksheet.html` and `Decision-Making-Technical-Worksheet.md`: print-ready HTML and editable source text; `Decision-Making-Technical-Worksheet.pdf`: letter-size PDF.
 
-- `Decision-Making-Social-Worksheet.html` and `.md`: print-ready HTML and editable source text.
+- `Decision-Making-Social-Worksheet.html` and `Decision-Making-Social-Worksheet.md`: print-ready HTML and editable source text.
 
 ## Learning objectives
 

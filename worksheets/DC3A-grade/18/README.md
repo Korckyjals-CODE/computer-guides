@@ -1,4 +1,4 @@
-# Causa Raíz – Hojas de trabajo (DC3A, semana 18)
+# Causa raíz – Hojas de trabajo (DC3A, semana 18)
 
 ## Para el docente
 
@@ -14,9 +14,9 @@
 
 ## Archivos
 
-- `Causa-Raiz-Technical-Worksheet.html` y `.md`: versión imprimible y texto fuente de la hoja técnica. PDF carta disponible.
+- `Causa-Raiz-Technical-Worksheet.html` y `Causa-Raiz-Technical-Worksheet.md`: versión imprimible y texto fuente de la hoja técnica. `Causa-Raiz-Technical-Worksheet.pdf`: PDF carta.
 
-- `Causa-Raiz-Social-Worksheet.html` y `.md`: versión imprimible y texto fuente de la hoja social.
+- `Causa-Raiz-Social-Worksheet.html` y `Causa-Raiz-Social-Worksheet.md`: versión imprimible y texto fuente de la hoja social.
 
 ## Objetivos
 

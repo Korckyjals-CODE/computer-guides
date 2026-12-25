@@ -29,7 +29,13 @@
 
 2. Escribe o dibuja con quién compartes herramientas.
 
-   _________________________
+   ```
+   +-------------------------------------------+
+   |                                           |
+   |                                           |
+   |                                           |
+   +-------------------------------------------+
+   ```
 
 ---
 
@@ -43,8 +49,8 @@ Cuando dos personas quieren usar la misma tableta, hay opciones. Elegir por turn
 
    | Situación | Elección |
    | --- | --- |
-   | Dos quieren jugar | Hacer turnos · Arrebatar |
-   | Una persona necesita ayuda | Ofrecer apoyo · Ignorar |
+   | Dos quieren jugar | Arrebatar · Hacer turnos |
+   | Una persona necesita ayuda | Ignorar · Ofrecer apoyo |
    | No es mi archivo | Pedir permiso · Borrarlo |
 
 ---
@@ -59,7 +65,13 @@ Algunos datos son privados, como las contraseñas. Si alguien pide un dato priva
 
 2. Comenta con un compañero o reflexiona por tu cuenta: Dibuja o escribe a quién pedirías ayuda.
 
-   _________________________
+   ```
+   +-------------------------------------------+
+   |                                           |
+   |                                           |
+   |                                           |
+   +-------------------------------------------+
+   ```
 
 ---
 
@@ -73,9 +85,9 @@ Una buena elección considera cómo se siente la otra persona. Si alguien no com
 
    | Situación | Respuesta |
    | --- | --- |
-   | Un amigo tiene una duda | Escuchar · Burlarse |
+   | Un amigo tiene una duda | Burlarse · Escuchar |
    | Termina mi turno | Dejar que pase otro · Esconder la tableta |
-   | Algo se rompe | Avisar · Ocultarlo |
+   | Algo se rompe | Ocultarlo · Avisar |
 
 ---
 

@@ -30,7 +30,7 @@
    _________________________\
    _________________________
 
-2. Circle a strategy: Break into parts · Guess without checking.
+2. Circle a strategy: Guess without checking · Break into parts.
 
 ---
 

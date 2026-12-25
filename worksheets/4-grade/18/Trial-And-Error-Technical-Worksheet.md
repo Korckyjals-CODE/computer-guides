@@ -45,7 +45,7 @@ A trial is one attempt. Choose a goal and change one thing at a time. Example: a
    | Trial | Variable |
    | --- | --- |
    | Flat vs folded paper, same coins | Fold · Coin count |
-   | Same paper, two lengths | Length · Color |
+   | Same paper, two lengths | Color · Length |
    | Same path, two commands | Command · Robot name |
 
 ---
@@ -77,7 +77,7 @@ If you change everything at once, you cannot tell which change helped. Keep the 
 
 **Do this:**
 
-1. A robot turns too soon. Choose: Change one turn command · Change all commands and the map.
+1. A robot turns too soon. Choose: Change all commands and the map · Change one turn command.
 
 2. Why is changing one command easier to test?
 

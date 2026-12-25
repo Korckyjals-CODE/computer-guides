@@ -45,7 +45,7 @@ A **clue** tells us what might be wrong. If a sound is missing and the speaker i
    | --- | --- |
    | Cannot hear a video | Muted speaker icon · Wallpaper |
    | Cannot type a letter | Keyboard not connected · Chair color |
-   | Cannot find a drawing | File name · Time of lunch |
+   | Cannot find a drawing | Time of lunch · File name |
 
 ---
 
@@ -55,7 +55,7 @@ A safe step does not risk deleting work or changing settings you do not understa
 
 **Do this:**
 
-1. Choose a safe first step: Look for the right file name · Delete all files.
+1. Choose a safe first step: Delete all files · Look for the right file name.
 
 2. Why is deleting everything a bad idea?
 

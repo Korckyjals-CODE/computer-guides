@@ -30,7 +30,7 @@
    _________________________\
    _________________________
 
-2. Circle the responsible action: Explain the reason · Hide how it was decided.
+2. Circle the responsible action: Hide how it was decided · Explain the reason.
 
 ---
 

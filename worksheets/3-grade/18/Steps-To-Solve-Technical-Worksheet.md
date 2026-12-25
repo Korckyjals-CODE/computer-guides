@@ -45,8 +45,8 @@ A goal tells us what a solution must do. “Find the picture of a tree” is bet
    | Situation | Goal |
    | --- | --- |
    | Find yesterday's drawing | Open that drawing · Open any file |
-   | Count books | Find the number · Draw a shelf |
-   | Pack a pencil case | Put pencils inside · Open every bag |
+   | Count books | Draw a shelf · Find the number |
+   | Pack a pencil case | Open every bag · Put pencils inside |
 
 ---
 

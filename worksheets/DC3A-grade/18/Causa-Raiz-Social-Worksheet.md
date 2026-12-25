@@ -25,11 +25,17 @@
 
 **Haz esto:**
 
-1. Encierra una frase amable: ¿Qué pasó? · ¡Todo es tu culpa!
+1. Encierra una frase amable: ¡Todo es tu culpa! · ¿Qué pasó?
 
 2. Dibuja o escribe quién podría ayudar.
 
-   _________________________
+   ```
+   +-------------------------------------------+
+   |                                           |
+   |                                           |
+   |                                           |
+   +-------------------------------------------+
+   ```
 
 ---
 
@@ -57,9 +63,9 @@ Cada persona puede necesitar ayuda diferente. Escuchar permite saber qué hace d
 
    | Necesidad | Ayuda |
    | --- | --- |
-   | No leo el texto pequeño | Letra grande · Texto más pequeño |
+   | No leo el texto pequeño | Texto más pequeño · Letra grande |
    | No sé qué botón usar | Mostrar con calma · Gritar |
-   | No tengo turno | Acordar turnos · Quitar el equipo |
+   | No tengo turno | Quitar el equipo · Acordar turnos |
 
 ---
 
@@ -75,7 +81,7 @@ Un acuerdo puede resolver la causa. Si dos compañeros quieren lo mismo, anotan 
    | --- | --- |
    | No hay turnos | Hacer una lista · Arrebatar |
    | Algo no se entiende | Preguntar · Burlarse |
-   | Aparece un mensaje extraño | Avisar a un adulto · Pulsar todo |
+   | Aparece un mensaje extraño | Pulsar todo · Avisar a un adulto |
 
 ---
 

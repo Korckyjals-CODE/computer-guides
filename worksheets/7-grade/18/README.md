@@ -14,9 +14,9 @@
 
 ## Files
 
-- `Debugging-Methods-Technical-Worksheet.html` and `.md`: print-ready HTML and editable source text; letter-size PDF also provided.
+- `Debugging-Methods-Technical-Worksheet.html` and `Debugging-Methods-Technical-Worksheet.md`: print-ready HTML and editable source text; `Debugging-Methods-Technical-Worksheet.pdf`: letter-size PDF.
 
-- `Debugging-Methods-Social-Worksheet.html` and `.md`: print-ready HTML and editable source text.
+- `Debugging-Methods-Social-Worksheet.html` and `Debugging-Methods-Social-Worksheet.md`: print-ready HTML and editable source text.
 
 ## Learning objectives
 

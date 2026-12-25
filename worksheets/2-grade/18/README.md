@@ -14,9 +14,9 @@
 
 ## Files
 
-- `Simple-Problems-Technical-Worksheet.html` and `.md`: print-ready HTML and editable source text; letter-size PDF also provided.
+- `Simple-Problems-Technical-Worksheet.html` and `Simple-Problems-Technical-Worksheet.md`: print-ready HTML and editable source text; `Simple-Problems-Technical-Worksheet.pdf`: letter-size PDF.
 
-- `Simple-Problems-Social-Worksheet.html` and `.md`: print-ready HTML and editable source text.
+- `Simple-Problems-Social-Worksheet.html` and `Simple-Problems-Social-Worksheet.md`: print-ready HTML and editable source text.
 
 ## Learning objectives
 

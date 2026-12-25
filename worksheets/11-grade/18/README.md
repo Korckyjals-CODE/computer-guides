@@ -14,9 +14,9 @@
 
 ## Files
 
-- `Analytical-Thinking-Technical-Worksheet.html` and `.md`: print-ready HTML and editable source text; letter-size PDF also provided.
+- `Analytical-Thinking-Technical-Worksheet.html` and `Analytical-Thinking-Technical-Worksheet.md`: print-ready HTML and editable source text; `Analytical-Thinking-Technical-Worksheet.pdf`: letter-size PDF.
 
-- `Analytical-Thinking-Social-Worksheet.html` and `.md`: print-ready HTML and editable source text.
+- `Analytical-Thinking-Social-Worksheet.html` and `Analytical-Thinking-Social-Worksheet.md`: print-ready HTML and editable source text.
 
 ## Learning objectives
 

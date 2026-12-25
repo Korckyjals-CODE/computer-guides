@@ -1,4 +1,4 @@
-# Toma De Decisiones – Hojas de trabajo (DC3B, semana 18)
+# Toma de decisiones – Hojas de trabajo (DC3B, semana 18)
 
 ## Para el docente
 
@@ -14,9 +14,9 @@
 
 ## Archivos
 
-- `Toma-De-Decisiones-Technical-Worksheet.html` y `.md`: versión imprimible y texto fuente de la hoja técnica. PDF carta disponible.
+- `Toma-De-Decisiones-Technical-Worksheet.html` y `Toma-De-Decisiones-Technical-Worksheet.md`: versión imprimible y texto fuente de la hoja técnica. `Toma-De-Decisiones-Technical-Worksheet.pdf`: PDF carta.
 
-- `Toma-De-Decisiones-Social-Worksheet.html` y `.md`: versión imprimible y texto fuente de la hoja social.
+- `Toma-De-Decisiones-Social-Worksheet.html` y `Toma-De-Decisiones-Social-Worksheet.md`: versión imprimible y texto fuente de la hoja social.
 
 ## Objetivos
 

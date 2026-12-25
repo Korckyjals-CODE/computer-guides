@@ -14,9 +14,9 @@
 
 ## Files
 
-- `Strategies-Technical-Worksheet.html` and `.md`: print-ready HTML and editable source text; letter-size PDF also provided.
+- `Strategies-Technical-Worksheet.html` and `Strategies-Technical-Worksheet.md`: print-ready HTML and editable source text; `Strategies-Technical-Worksheet.pdf`: letter-size PDF.
 
-- `Strategies-Social-Worksheet.html` and `.md`: print-ready HTML and editable source text.
+- `Strategies-Social-Worksheet.html` and `Strategies-Social-Worksheet.md`: print-ready HTML and editable source text.
 
 ## Learning objectives
 

@@ -75,9 +75,9 @@ Teams review proposed fixes and test each other's ideas. A review should discuss
 
    | Situation | Response |
    | --- | --- |
-   | A test fails | Which input failed? · You can't code |
+   | A test fails | You can't code · Which input failed? |
    | A teammate suggests a fix | Let's test it · Ignore them |
-   | A fix changes other behavior | Report it · Hide it |
+   | A fix changes other behavior | Hide it · Report it |
 
 ---
 

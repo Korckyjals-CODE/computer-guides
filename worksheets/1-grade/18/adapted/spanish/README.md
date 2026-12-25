@@ -5,6 +5,6 @@
 - **Tiempo:** Aproximadamente 25 minutos por hoja. Si es necesario, un adulto puede facilitar el acceso a la consigna sin indicar la respuesta.
 - **Técnica:** Reconocer el problema, mirar una pista, ordenar pasos, probar, comprobar y representar una solución.
 - **Social:** Mantener la calma, escuchar, compartir turnos, pedir ayuda a un adulto de confianza y buscar una solución justa.
-- **Archivos:** `Solucion-De-Problemas-Tecnica-Worksheet.html` y su PDF carta; `Solucion-De-Problemas-Social-Worksheet.html` y su PDF carta.
+- **Archivos:** `Solucion-De-Problemas-Tecnica-Worksheet.html` y `Solucion-De-Problemas-Tecnica-Worksheet.pdf` (Carta); `Solucion-De-Problemas-Social-Worksheet.html` y `Solucion-De-Problemas-Social-Worksheet.pdf` (Carta).
 
 Complementan las dos hojas estándar en inglés sobre Problem solving. No las reemplazan ni requieren un proyecto posterior.

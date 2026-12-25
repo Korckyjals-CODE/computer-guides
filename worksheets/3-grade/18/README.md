@@ -14,9 +14,9 @@
 
 ## Files
 
-- `Steps-To-Solve-Technical-Worksheet.html` and `.md`: print-ready HTML and editable source text; letter-size PDF also provided.
+- `Steps-To-Solve-Technical-Worksheet.html` and `Steps-To-Solve-Technical-Worksheet.md`: print-ready HTML and editable source text; `Steps-To-Solve-Technical-Worksheet.pdf`: letter-size PDF.
 
-- `Steps-To-Solve-Social-Worksheet.html` and `.md`: print-ready HTML and editable source text.
+- `Steps-To-Solve-Social-Worksheet.html` and `Steps-To-Solve-Social-Worksheet.md`: print-ready HTML and editable source text.
 
 ## Learning objectives
 

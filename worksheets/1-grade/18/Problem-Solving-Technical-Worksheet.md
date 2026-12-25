@@ -39,7 +39,7 @@ Look at what is wrong before you try to fix it. A computer picture may not open 
 
 **Do this:**
 
-1. Ana wants to open her drawing. She sees two pictures: a cat and a sun. She wants the sun. Circle: Click the sun · Click anywhere.
+1. Ana wants to open her drawing. She sees two pictures: a cat and a sun. She wants the sun. Circle: Click anywhere · Click the sun.
 
 2. What could Ana look for before clicking?
 
@@ -93,7 +93,7 @@ A plan can be a drawing. Imagine a toy car that cannot reach its box because a b
    +-------------------------------------------+
    ```
 
-2. Circle how you would check: See if the car reaches the box · Stop without looking.
+2. Circle how you would check: Stop without looking · See if the car reaches the box.
 
 ---
 

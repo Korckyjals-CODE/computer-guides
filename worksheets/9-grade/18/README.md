@@ -14,9 +14,9 @@
 
 ## Files
 
-- `Problem-Models-Technical-Worksheet.html` and `.md`: print-ready HTML and editable source text; letter-size PDF also provided.
+- `Problem-Models-Technical-Worksheet.html` and `Problem-Models-Technical-Worksheet.md`: print-ready HTML and editable source text; `Problem-Models-Technical-Worksheet.pdf`: letter-size PDF.
 
-- `Problem-Models-Social-Worksheet.html` and `.md`: print-ready HTML and editable source text.
+- `Problem-Models-Social-Worksheet.html` and `Problem-Models-Social-Worksheet.md`: print-ready HTML and editable source text.
 
 ## Learning objectives
 

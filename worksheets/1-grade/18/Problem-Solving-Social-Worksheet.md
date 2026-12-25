@@ -57,8 +57,8 @@ Two friends may want the same tablet. Listening means letting the other person t
 
    | Problem | Choice |
    | --- | --- |
-   | Two friends want one tablet | Take turns · Grab it |
-   | A friend has an idea | Listen · Shout |
+   | Two friends want one tablet | Grab it · Take turns |
+   | A friend has an idea | Shout · Listen |
    | Your turn ends | Pass it · Hide it |
 
 ---
@@ -69,7 +69,7 @@ Some problems need an adult. If a device is broken or a scary message appears, s
 
 **Do this:**
 
-1. Mia sees a strange message. Circle: Tell an adult · Tap every button.
+1. Mia sees a strange message. Circle: Tap every button · Tell an adult.
 
 2. Discuss with a partner or reflect on your own: What could Mia say to ask for help?
 

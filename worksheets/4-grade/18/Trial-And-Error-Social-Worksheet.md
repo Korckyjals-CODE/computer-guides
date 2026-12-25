@@ -45,7 +45,7 @@ Before changing a shared document or device, ask permission and use a copy. A te
    | Trial | Safer method |
    | --- | --- |
    | Try a new document layout | Use a copy · Overwrite everyone's file |
-   | Check a setting | Ask first · Change it secretly |
+   | Check a setting | Change it secretly · Ask first |
    | Test a message | Use pretend details · Share private information |
 
 ---
@@ -78,8 +78,8 @@ When a group tries a solution, record what worked and what did not. Give every m
 
    | Result | Response |
    | --- | --- |
-   | A button is confusing | Improve its label · Blame the user |
-   | A teammate finds an error | Thank them · Hide it |
+   | A button is confusing | Blame the user · Improve its label |
+   | A teammate finds an error | Hide it · Thank them |
    | A design fails a test | Record it · Pretend it passed |
 
 ---

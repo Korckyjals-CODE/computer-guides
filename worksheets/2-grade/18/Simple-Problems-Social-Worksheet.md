@@ -43,9 +43,9 @@ Tell what happened without blaming someone. “The tablet is not showing my pict
 
    | Situation | Message |
    | --- | --- |
-   | A file will not open | It won't open · You ruined it |
+   | A file will not open | You ruined it · It won't open |
    | A turn is over | May I have a turn? · Move! |
-   | A friend is confused | Let's look together · You're bad |
+   | A friend is confused | You're bad · Let's look together |
 
 ---
 

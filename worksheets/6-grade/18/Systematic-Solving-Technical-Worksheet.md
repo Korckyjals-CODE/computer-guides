@@ -30,7 +30,7 @@
    _________________________\
    _________________________
 
-2. Circle useful evidence: An error message · A guess about the user.
+2. Circle useful evidence: A guess about the user · An error message.
 
 ---
 

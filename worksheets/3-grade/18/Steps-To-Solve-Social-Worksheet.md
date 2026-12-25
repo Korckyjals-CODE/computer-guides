@@ -30,7 +30,7 @@
    _________________________\
    _________________________
 
-2. Circle the useful first step: Hear everyone · Choose before listening.
+2. Circle the useful first step: Choose before listening · Hear everyone.
 
 ---
 
@@ -45,7 +45,7 @@ Different people may see different parts of a problem. Ask what happened and wha
    | Situation | Question |
    | --- | --- |
    | Two students want to type | Who needs a turn? · Who is bad? |
-   | A shared file is missing | Where did we save it? · Who should we shout at? |
+   | A shared file is missing | Who should we shout at? · Where did we save it? |
    | Someone is left out | What role could they have? · Can we ignore them? |
 
 ---
@@ -79,7 +79,7 @@ A fair plan has a clear rule and gives each person a way to join. When some peop
    | Need | Action |
    | --- | --- |
    | Everyone should contribute | Assign roles · Let one do all |
-   | A student needs more time | Plan support · Laugh |
+   | A student needs more time | Laugh · Plan support |
    | A file belongs to the group | Agree before editing · Delete it |
 
 ---

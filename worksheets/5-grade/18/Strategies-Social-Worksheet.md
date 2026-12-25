@@ -30,7 +30,7 @@
    _________________________\
    _________________________
 
-2. Circle a responsible goal: Everyone can participate · One person decides everything.
+2. Circle a responsible goal: One person decides everything · Everyone can participate.
 
 ---
 
@@ -45,7 +45,7 @@ Before deciding, ask what each person needs. A group making a poster might need 
    | Need | Strategy |
    | --- | --- |
    | A teammate cannot read tiny text | Use large text · Ignore them |
-   | Only one device is available | Plan turns · Grab it |
+   | Only one device is available | Grab it · Plan turns |
    | A teammate is unsure | Explain the goal · Rush them |
 
 ---

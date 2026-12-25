@@ -25,11 +25,17 @@
 
 **Haz esto:**
 
-1. Encierra una decisión: Elegir el archivo correcto · Pulsar al azar.
+1. Encierra una decisión: Pulsar al azar · Elegir el archivo correcto.
 
 2. Escribe o dibuja una elección que haces en clase.
 
-   _________________________
+   ```
+   +-------------------------------------------+
+   |                                           |
+   |                                           |
+   |                                           |
+   +-------------------------------------------+
+   ```
 
 ---
 
@@ -43,8 +49,8 @@ Una meta dice qué queremos lograr. Si quieres ver tu dibujo, necesitas abrir el
 
    | Meta | Opciones |
    | --- | --- |
-   | Ver dibujo del sol | Archivo Sol · Archivo Luna |
-   | Escribir una palabra | Teclado · Parlante |
+   | Ver dibujo del sol | Archivo Luna · Archivo Sol |
+   | Escribir una palabra | Parlante · Teclado |
    | Escuchar un cuento | Parlante · Ratón |
 
 ---
