@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T23:33:45Z",
+  "lastUpdated": "2026-12-25T23:47:36Z",
   "items": [
     {
       "grade": "1",
@@ -528,6 +528,31 @@
     },
     {
       "grade": "1",
+      "week": 22,
+      "topic": "Messages",
+      "worksheets": [
+        {
+          "file": "Messages-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Messages-Technical-Worksheet.html",
+          "type": "technical"
+        },
+        {
+          "file": "adapted/spanish/Mensajes-Social-Worksheet.html",
+          "type": "social",
+          "locale": "es-adapted"
+        },
+        {
+          "file": "adapted/spanish/Mensajes-Tecnica-Worksheet.html",
+          "type": "technical",
+          "locale": "es-adapted"
+        }
+      ]
+    },
+    {
+      "grade": "1",
       "week": 34,
       "topic": "School tech",
       "worksheets": [
@@ -852,6 +877,21 @@
         },
         {
           "file": "What-Is-Internet-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "2",
+      "week": 22,
+      "topic": "Digital messages",
+      "worksheets": [
+        {
+          "file": "Digital-Messages-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Digital-Messages-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -1218,6 +1258,21 @@
     },
     {
       "grade": "3",
+      "week": 22,
+      "topic": "Email idea",
+      "worksheets": [
+        {
+          "file": "Email-Idea-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Email-Idea-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "3",
       "week": 31,
       "topic": "Design ideas",
       "worksheets": [
@@ -1572,6 +1627,21 @@
         },
         {
           "file": "Services-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "4",
+      "week": 22,
+      "topic": "Communication",
+      "worksheets": [
+        {
+          "file": "Communication-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Communication-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -1938,6 +2008,21 @@
     },
     {
       "grade": "5",
+      "week": 22,
+      "topic": "Messaging systems",
+      "worksheets": [
+        {
+          "file": "Messaging-Systems-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Messaging-Systems-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "5",
       "week": 34,
       "topic": "LMS idea",
       "worksheets": [
@@ -2262,6 +2347,21 @@
         },
         {
           "file": "Networks-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "6",
+      "week": 22,
+      "topic": "Protocol idea",
+      "worksheets": [
+        {
+          "file": "Protocol-Idea-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Protocol-Idea-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -2628,6 +2728,21 @@
     },
     {
       "grade": "7",
+      "week": 22,
+      "topic": "Communication models",
+      "worksheets": [
+        {
+          "file": "Communication-Models-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Communication-Models-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "7",
       "week": 29,
       "topic": "Cyber basics",
       "worksheets": [
@@ -2952,6 +3067,21 @@
         },
         {
           "file": "Internet-Structure-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "8",
+      "week": 22,
+      "topic": "Data transfer",
+      "worksheets": [
+        {
+          "file": "Data-Transfer-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Data-Transfer-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -3288,6 +3418,21 @@
     },
     {
       "grade": "9",
+      "week": 22,
+      "topic": "Packet idea",
+      "worksheets": [
+        {
+          "file": "Packet-Idea-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Packet-Idea-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "9",
       "week": 34,
       "topic": "Education tech",
       "worksheets": [
@@ -3612,6 +3757,21 @@
         },
         {
           "file": "Network-Models-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "10",
+      "week": 22,
+      "topic": "Network reliability",
+      "worksheets": [
+        {
+          "file": "Network-Reliability-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Network-Reliability-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -3948,6 +4108,21 @@
     },
     {
       "grade": "11",
+      "week": 22,
+      "topic": "Scaling networks",
+      "worksheets": [
+        {
+          "file": "Scaling-Networks-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Scaling-Networks-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "11",
       "week": 34,
       "topic": "EdTech business",
       "worksheets": [
@@ -4272,6 +4447,21 @@
         },
         {
           "file": "Internet-Architecture-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "12",
+      "week": 22,
+      "topic": "Global systems",
+      "worksheets": [
+        {
+          "file": "Global-Systems-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Global-Systems-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -4608,6 +4798,21 @@
     },
     {
       "grade": "DC3A",
+      "week": 22,
+      "topic": "Transferencia de datos",
+      "worksheets": [
+        {
+          "file": "Transferencia-De-Datos-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Transferencia-De-Datos-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3A",
       "week": 34,
       "topic": "Plataformas",
       "worksheets": [
@@ -4932,6 +5137,21 @@
         },
         {
           "file": "Modelos-De-Red-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3B",
+      "week": 22,
+      "topic": "Confiabilidad de redes",
+      "worksheets": [
+        {
+          "file": "Confiabilidad-De-Redes-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Confiabilidad-De-Redes-Technical-Worksheet.html",
           "type": "technical"
         }
       ]

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Packet Idea: Technical Worksheet – 9</title><style>:root{--theme:#2d7a4a;--tint:#e3ede7}
+* {box-sizing:border-box}
+body {font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;max-width:700px;margin:0 auto;padding:1rem 1.5rem;color:#1a1a1a;line-height:1.5;background:#fff}
+h1 {font-size:1.5rem;color:var(--theme);border-bottom:3px solid var(--theme);padding-bottom:.25rem;margin:0 0 .4rem}
+.subtitle {font-size:.9rem;color:#555;margin:0 0 .75rem}
+h2 {font-size:1.1rem;color:var(--theme);margin:1rem 0 .45rem}
+.time {font-size:.85rem;font-weight:normal;color:#666}
+.intro-box {background:var(--tint);border-left:4px solid var(--theme);padding:.55rem .85rem;margin:.7rem 0}
+.intro-box ul {margin:.25rem 0 0 1.1rem;padding:0}
+.part {page-break-inside:avoid;break-inside:avoid}
+p {margin:.35rem 0 .6rem}
+ol {margin:.3rem 0 .6rem;padding-left:1.5rem}
+ol li {margin:.35rem 0 .55rem}
+table {width:100%;border-collapse:collapse;margin:.55rem 0;font-size:.95rem;page-break-inside:avoid;break-inside:avoid}
+th,td {border:1px solid #bbb;padding:.4rem .55rem;text-align:left;vertical-align:top}
+th {background:var(--tint)}
+td:has(.fill-line) {min-width:6rem}
+.fill-line {display:block;border-bottom:1px solid #999;min-height:1.65em;margin:.25rem 0}
+.sketch-box {border:2px solid #999;min-height:225px;margin:.5rem 0;background:#fafafa}
+.mini-sketch {min-height:78px;}
+.scenario-box {border-left:3px solid var(--theme);background:#f5f5f5;padding:.45rem .8rem;margin:.55rem 0}
+.student-info {display:grid;grid-template-columns:auto 1fr;gap:.15rem 1rem;align-items:baseline;margin:.65rem 0;padding:.5rem .8rem;background:#f5f5f5;border-radius:4px;font-size:.95rem}
+.student-info .fill-line {margin:0;min-height:1.3em}
+.checklist {list-style:none;padding-left:0;margin:.35rem 0}
+.checklist li {margin:.35rem 0}
+.footer {margin-top:.9rem;font-size:.8rem;color:#666;page-break-before:avoid;break-before:avoid}
+.sheet {margin:0 auto}
+.picto-row {display:flex;gap:.6rem;margin:.5rem 0;align-items:stretch;break-inside:avoid}
+.choice {flex:1;min-width:0;border:2px solid #aaa;border-radius:6px;text-align:center;padding:.4rem .25rem;background:white}
+.choice svg {width:72px;height:72px;stroke:var(--theme);fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.choice .label {display:block;font-weight:600;font-size:1rem}
+.big-circle {display:inline-block;width:1.2em;height:1.2em;border:2px solid var(--theme);border-radius:50%;vertical-align:middle}
+.adapted .sketch-box {min-height:230px}
+.adapted h2 {margin:.7rem 0 .4rem}
+@page {size:letter;margin:.5in}
+@media print {body{padding:.5rem} .sheet:first-child{line-height:1.38} .sheet:first-child h2{margin:.65rem 0 .35rem} .sheet:first-child .subtitle{margin-bottom:.4rem} .sheet:first-child .student-info{padding:.35rem .6rem;margin:.4rem 0} .sheet:first-child .intro-box{padding:.4rem .65rem;margin:.45rem 0} .sheet:first-child p{margin:.25rem 0 .45rem} .sheet:first-child ol{margin:.2rem 0 .35rem} .sheet:first-child ol li{margin:.2rem 0 .35rem} .sheet:first-child .fill-line{min-height:1.35em;margin:.12rem 0} .sheet:first-child th,.sheet:first-child td{padding:.28rem .45rem} .sheet:first-child table{margin:.35rem 0} .sheet:not(:last-child){break-after:page;page-break-after:always} h2{break-after:avoid;page-break-after:avoid} .intro-box,table,.part,.scenario-box,.sketch-box,.checklist-wrapper,.picto-row{break-inside:avoid;page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style></head><body>
+<div class="sheet"><h1>Packet Idea: Technical Worksheet</h1><p class="subtitle"><strong>Grade 9 · Worksheet · About 25 minutes</strong><br>Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.</p><div class="student-info"><strong>Name:</strong><span class="fill-line"></span><strong>Grade/Section:</strong><span class="fill-line"></span><strong>Date:</strong><span class="fill-line"></span></div><div class="intro-box"><strong>How to use this worksheet</strong><ul><li>Do the parts <strong>in order</strong> from top to bottom.</li><li>Each part has a <strong>time</strong> so you know how long to spend.</li><li>Read every instruction before you write. You can do this on your own.</li></ul></div><section class="part"><h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2><p><strong>What you will learn:</strong> A <strong>packet</strong> is a small unit of data sent through a network. A packet usually contains data and control information. Dividing a message into units allows transfer over network links; receivers or higher-level protocols may reconstruct the message.</p><p><strong>Do this:</strong></p><ol><li>Circle the packet idea: Divide a large message into smaller units · Send only a file name with no data.</li><li>Name one kind of data transferred through a network.<span class="fill-line"></span></li></ol></section>
+<section class="part"><h2>Part 2 – Identify packet fields <span class="time">(about 5 minutes)</span></h2><p>A fictional packet header holds destination, sequence number and length. The payload holds the message data. Real header fields depend on the protocol.</p><p><strong>Do this:</strong></p><ol><li>Classify each field as header or payload.<table><thead><tr><th scope="col">Field</th><th scope="col">Part</th></tr></thead><tbody><tr><td>Destination address</td><td><span class="fill-line"></span></td></tr><tr><td>Piece of an image</td><td><span class="fill-line"></span></td></tr><tr><td>Sequence number</td><td><span class="fill-line"></span></td></tr><tr><td>Length of data</td><td><span class="fill-line"></span></td></tr></tbody></table></li></ol></section>
+</div>
+<div class="sheet"><section class="part"><h2>Part 3 – Reassemble a message <span class="time">(about 5 minutes)</span></h2><p>An illustrative message has three packets. Each has a sequence number and a piece of text. The receiver puts them in order to rebuild the message. A missing piece must be handled by the protocol or application.</p><p><strong>Do this:</strong></p><ol><li>Read the received pieces.<table><thead><tr><th scope="col">Row</th><th scope="col">Sequence</th><th scope="col">Payload</th></tr></thead><tbody><tr><td>A</td><td>3</td><td>DAY</td></tr><tr><td>B</td><td>1</td><td>SUN</td></tr><tr><td>C</td><td>2</td><td>NY</td></tr></tbody></table></li><li>Write the row letters in sequence order.<span class="fill-line"></span></li><li>Write the reconstructed word by joining the payloads without spaces.<span class="fill-line"></span></li></ol></section>
+<section class="part"><h2>Part 4 – Calculate overhead <span class="time">(about 5 minutes)</span></h2><p>In a simplified design, one packet carries a 100-byte payload and a 20-byte header. Total size equals payload plus header. More packets can add more repeated headers.</p><p><strong>Do this:</strong></p><ol><li>Calculate total transmitted bytes.<table><thead><tr><th scope="col">Packets</th><th scope="col">Total payload (bytes)</th><th scope="col">Total header (bytes)</th><th scope="col">Total (bytes)</th></tr></thead><tbody><tr><td>1</td><td>100</td><td>20</td><td><span class="fill-line"></span></td></tr><tr><td>2</td><td>200</td><td>40</td><td><span class="fill-line"></span></td></tr><tr><td>5</td><td>500</td><td>100</td><td><span class="fill-line"></span></td></tr></tbody></table></li><li>Discuss or reflect: why is header information necessary even though it adds bytes?<span class="fill-line"></span></li></ol></section>
+</div>
+<div class="sheet"><section class="part"><h2>Part 5 – Model packet delivery <span class="time">(about 5 minutes)</span></h2><p>A network diagram can show packets taking different paths and arriving in an unexpected order. Sequence information helps a receiver reassemble them. Not every packet protocol guarantees recovery from loss.</p><p><strong>Do this:</strong></p><ol><li>Draw a sender dividing a message into three numbered packets, two possible paths, and a receiver reassembling them. Mark one missing packet and describe what a reliable system might request.<div class="sketch-box"></div></li><li>Write one test of successful reassembly.<span class="fill-line"></span></li></ol></section>
+<section class="part checklist-wrapper"><h2>Part 6 – Check what you learned <span class="time">(about 2 minutes)</span></h2><p>Put a ✓ in the box when the statement is true for you.</p><ul class="checklist"><li>□ I can explain packetization.</li><li>□ I can distinguish header and payload.</li><li>□ I can reorder packets.</li><li>□ I can calculate simplified overhead.</li><li>□ I can model loss and reassembly.</li></ul><p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p><p class="footer">Worksheet on Packet Idea (Technical). Central topic: Packet Idea. Main technology area: Packets and message reassembly.</p></section></div>
+</body></html>
