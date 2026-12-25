@@ -78,7 +78,7 @@ A shortcut that ignores unclear input may be quick but wrong. Test a normal case
 
 **Do this:**
 
-1. For a sorted set of IDs 1–8, propose three fictional test inputs and expected results.
+1. For a sorted set of IDs 1–8, the method accepts integer IDs and reports not found when absent; other input is invalid. Propose normal, boundary and invalid test inputs with expected results.
 
    _________________________
 

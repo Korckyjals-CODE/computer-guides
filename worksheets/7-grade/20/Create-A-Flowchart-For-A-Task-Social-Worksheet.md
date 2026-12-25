@@ -69,11 +69,11 @@ A help path lets users ask questions. A public flowchart should not contain real
 
 ## Part 4 – Test impact (about 5 minutes)
 
-Run fictional examples through the rule. Similar cases should receive the same treatment unless a relevant adjustment is needed.
+Run fictional examples through this rule: if the request is valid and the tool is available, approve; if unavailable, wait; if unclear, review. Similar cases should receive the same treatment unless an adjustment is needed.
 
 **Do this:**
 
-1. Trace two users with the same valid request; write the result both should get.
+1. On separate days two users each request an available tool with a valid request. Trace both results.
 
    _________________________
 

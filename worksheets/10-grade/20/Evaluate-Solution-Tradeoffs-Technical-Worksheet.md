@@ -73,7 +73,7 @@ A **weighted score** multiplies each rating by its weight, then adds the product
    | B | _____ |
    | C | _____ |
 
-2. Identify the highest score.
+2. Identify the highest score and whether any options tie.
 
    _________________________
 

@@ -63,7 +63,7 @@ A **part** helps a machine do its job. Wheels help it roll; a handle helps us ho
 
 1. Circle the part that helps it roll: handle · wheel.
 
-2. Draw two wheels on a box-shaped machine.
+2. Draw a box-shaped machine with two wheels.
 
    ```
    +-------------------------------------------+

@@ -55,7 +55,7 @@
 
 ## Part 3 – Use a decision (about 5 minutes)
 
-A decision answers a question and chooses the next step. If the label is missing, set the book aside for help.
+A decision answers a question and chooses the next step. If the label is missing, set the book aside in the review tray for help. Otherwise use the A or B shelf matching the label.
 
 **Do this:**
 
@@ -66,8 +66,6 @@ A decision answers a question and chooses the next step. If the label is missing
    | Label has A | _____ |
    | Label is missing | _____ |
    | Label has B | _____ |
-
-2. Use the A shelf, B shelf and review tray as the possible actions.
 
 ---
 

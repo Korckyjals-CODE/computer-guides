@@ -59,7 +59,7 @@ Assume independent stations work simultaneously on successive items, with ample 
 
 ## Part 3 – Compare changes (about 5 minutes)
 
-An improved label design reduces check time from 4 to 2.5 minutes; receive and store remain 2 and 3.
+An improved label design reduces check time from 4 to 2.5 minutes; receive and store remain 2 and 3. Utilization = actual throughput ÷ station capacity × 100.
 
 **Do this:**
 
@@ -69,7 +69,9 @@ An improved label design reduces check time from 4 to 2.5 minutes; receive and s
 
    _________________________
 
-2. Explain why the bottleneck moves.
+2. At actual throughput 12 items/hour, find receiving utilization. Explain why the bottleneck moves.
+
+   _________________________
 
    _________________________
 

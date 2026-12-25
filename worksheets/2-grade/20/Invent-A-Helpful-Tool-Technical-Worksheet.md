@@ -71,7 +71,7 @@ A **feature** is a part or quality that helps. A wide scoop holds more; a handle
 
 ## Part 4 – Plan a test (about 5 minutes)
 
-A model is a drawing or example of a tool. A test checks whether it does its job.
+A model is a drawing or example of a tool. A test checks whether it does its job. An input is what goes into a tool; a result is what comes out.
 
 **Do this:**
 
@@ -89,7 +89,7 @@ A labeled drawing explains your idea without building it. Show how the tool work
 
 **Do this:**
 
-1. Draw a tool for picking up classroom paper scraps. Label two useful parts and show where the scraps go.
+1. Draw a tool for picking up classroom paper scraps. Label two useful parts, the input (loose scraps), and the result.
 
    ```
    +-------------------------------------------+
