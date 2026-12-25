@@ -28,3 +28,5 @@
 - Recognize unequal impact of outages and suggest fair responses.
 - Practice calm, honest status communication.
 - Outline community habits that support dependable systems.
+
+- **Reliability-Technical-Worksheet.pdf** — Printable PDF.

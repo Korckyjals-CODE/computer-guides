@@ -100,6 +100,8 @@ A system is not only machines. A **person** can be the part that decides, carrie
 
 ## Part 5 – Draw a system you know (about 5 minutes)
 
+Arrows show how parts of a system work together. An input goes in, a process changes it, and an output comes out.
+
 **Do this:**
 
 1. **Draw a system** with at least three parts. Use arrows to show the order. Label the **input** and the **output**.

@@ -95,6 +95,8 @@ _________________________________________
 
 ## Part 5 – A care poster (about 5 minutes)
 
+A poster can remind everyone to keep a shared computer clean and safe.
+
 **Do this:**
 
 1. **Draw a class poster** about computer care. Write one short rule on it.

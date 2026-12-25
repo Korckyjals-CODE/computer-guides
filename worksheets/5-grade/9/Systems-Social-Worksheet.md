@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Change one system (about 5 minutes)
 
+Changing a system can remove a barrier without changing who uses it. The same tool may need more than one fair way to work.
+
 **Do this:**
 
 1. **Sketch** either the morning door system or the class printer system. Mark two changes that make it fairer. Label who each change helps.

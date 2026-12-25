@@ -53,9 +53,9 @@ _________________________________________
 
 ---
 
-## Parte 3 – Retroalimentación y affordances (unos 5 minutos)
+## Parte 3 – Retroalimentación y señales de uso (unos 5 minutos)
 
-Una **affordance** sugiere cómo usar un control (un botón parece pulsable). La **retroalimentación** confirma qué pasó (carga, éxito, error). Sin ambas, la gente duda o repite acciones.
+Una **señal de uso** sugiere cómo usar un control (un botón parece pulsable). La **retroalimentación** confirma qué pasó (carga, éxito, error). Sin ambas, la gente duda o repite acciones.
 
 **Escenario de la vida real:** Sofía toca “Guardar” y la pantalla no cambia. Piensa que falló, pulsa otra vez y crea dos copias del archivo.
 
@@ -95,6 +95,8 @@ _________________________________________
 
 ## Parte 5 – Auditoría rápida y rediseño (unos 5 minutos)
 
+Una interfaz se mejora al quitar pasos innecesarios sin esconder las instrucciones importantes.
+
 **Haz esto:** Elige una pantalla real (app, sitio o kiosco). Dibuja un rediseño que mejore jerarquía, feedback o fricción. Etiqueta 2 cambios.
 
 ```
@@ -113,7 +115,7 @@ _________________________
 
 - [ ] Puedo definir **optimización de interfaces**.
 - [ ] Uso **jerarquía visual** para priorizar acciones.
-- [ ] Entiendo **affordances** y **retroalimentación**.
+- [ ] Entiendo **señales de uso** y **retroalimentación**.
 - [ ] Distingo fricción útil de fricción inútil.
 - [ ] Puedo proponer un rediseño concreto.
 

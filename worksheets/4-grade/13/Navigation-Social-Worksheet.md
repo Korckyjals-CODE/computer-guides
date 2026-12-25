@@ -97,6 +97,8 @@ _________________________________________
 
 ## Part 5 – Our class navigation guide (about 5 minutes)
 
+Clear navigation helps people find information independently, even if they are new to a website.
+
 **Do this:** Draw a poster with two tips for safe and respectful navigating.
 
 ```

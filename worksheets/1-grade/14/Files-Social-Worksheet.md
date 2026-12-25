@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Friends and files (about 5 minutes)
 
+Saving your own work and asking before changing another person's file protects everyone's efforts.
+
 **Do this:** Draw two friends looking at a file together.
 
 ```

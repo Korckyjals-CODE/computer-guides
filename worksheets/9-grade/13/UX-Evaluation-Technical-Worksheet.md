@@ -97,6 +97,8 @@ _________________________________________
 
 ## Part 5 – Evaluation sketch (about 5 minutes)
 
+A useful UX evaluation links observed behavior to a testable improvement.
+
 **Do this:** Draw a table with three problems, their severity (high/medium/low), and a fix.
 
 ```

@@ -95,6 +95,8 @@ _________________________________________
 
 ## Part 5 – Culture proposal (about 5 minutes)
 
+A culture proposal turns human-factors insights into supportive team practices rather than blame.
+
 **Do this:** Propose a mini safety-culture plan for a school digital team: reporting, blameless postmortems, UI fix ownership.
 
 ```

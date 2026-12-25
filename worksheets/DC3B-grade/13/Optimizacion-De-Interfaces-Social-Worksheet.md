@@ -49,7 +49,7 @@ _________________________________________
 |---|---|
 | Textos claros y contraste suficiente | Sí · No |
 | Captcha solo visual sin alternativa | Sí · No |
-| Permitir ampliar letra sin romper el layout | Sí · No |
+| Permitir ampliar letra sin romper el distribución de la pantalla | Sí · No |
 
 ---
 
@@ -94,6 +94,8 @@ _________________________________________
 ---
 
 ## Parte 5 – Propuesta justa de mejora (unos 5 minutos)
+
+Una pantalla rápida también debe permitir elegir con calma. Los ajustes deben respetar a quien necesita más tiempo.
 
 **Haz esto:** Elige una interfaz que use tu escuela, barrio o familia. Dibuja o anota una mejora que incluya a más personas o reduzca manipulación. Etiqueta a quién beneficia.
 

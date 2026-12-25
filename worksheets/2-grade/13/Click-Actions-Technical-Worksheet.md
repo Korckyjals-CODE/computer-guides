@@ -97,6 +97,8 @@ _________________________________________
 
 ## Part 5 – My click map (about 5 minutes)
 
+A single click normally selects an item, while a double click can open a desktop file. Different buttons may show different actions.
+
 **Do this:** Draw a mouse. Label the left button, right button, and wheel. Add an arrow showing a drag.
 
 ```

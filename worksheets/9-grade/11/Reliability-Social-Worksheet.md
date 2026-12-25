@@ -92,6 +92,8 @@ Reliability improves when people report problems early, follow care rules (don�
 
 ## Part 5 – Community reliability board (about 5 minutes)
 
+A community board makes dependable service a shared responsibility.
+
 **Do this:**
 
 1. **Sketch a four-box board** for keeping a school service reliable: Care habits · Reporting problems · Fair backup plans · Clear communication.

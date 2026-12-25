@@ -105,6 +105,8 @@ _________________________________________
 
 ## Part 5 – Draw and sort keys (about 5 minutes)
 
+Sorting keys by their jobs makes it easier to find the key you need.
+
 **Do this:**
 
 1. **Draw a simple keyboard** (a few rows of keys is enough). Label at least one **letter key**, one **number key**, and one **special key**.

@@ -64,7 +64,7 @@ _________________________________________
 
 _________________________________________
 
-**Word bank:** *rule* · *range* · *format*
+**Word bank:** Range · Format · Completeness
 
 **Do this:** Match the tool to its use.
 
@@ -78,7 +78,7 @@ _________________________________________
 
 ## Part 4 – Cleaning data (about 5 minutes)
 
-Cleaning includes **removing duplicates**, **fixing formats**, **filling gaps** and **documenting changes**. Keep the original data.
+Cleaning includes **checking duplicates**, **fixing formats**, **flagging missing information** and **documenting changes**. Keep the original data and verify any new values.
 
 **Real-life scenario:** A column has USA, U.S.A. and United States.
 
@@ -97,6 +97,8 @@ _________________________________________
 ---
 
 ## Part 5 – Quality dashboard (about 5 minutes)
+
+Data quality describes whether information is accurate, complete, consistent and useful for its purpose.
 
 **Do this:** Draw a small dashboard with three quality indicators and their percentages.
 

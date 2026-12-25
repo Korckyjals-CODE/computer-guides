@@ -25,16 +25,16 @@
 
 ### Hoja técnica
 
-- Los **metadatos** son datos sobre datos.
-- Nombrar **tres tipos**.
-- Cómo las aplicaciones los **usan**.
-- Abrir **Propiedades**.
-- Agregar metadatos útiles.
+- Sé que los metadatos describen.
+- Reconozco el nombre.
+- Reconozco una fecha.
+- Puedo distinguir tamaño.
+- Puedo buscar por un detalle.
 
 ### Hoja social
 
-- Los metadatos pueden mostrar la **ubicación**.
-- Pido **consentimiento**.
-- Reviso la **configuración**.
-- Doy **crédito** a los autores.
-- Escribir buenos pies de foto.
+- Sé que una foto puede tener detalles.
+- Reviso antes de compartir.
+- Cuido datos privados.
+- Pido ayuda si tengo dudas.
+- Puedo explicar una regla.

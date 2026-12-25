@@ -36,3 +36,5 @@
 - Follow borrow-and-return steps with care.
 - **Tell the truth** when something goes wrong.
 - Create a short sharing-care sign.
+
+- **Taking-Care-Devices-Technical-Worksheet.pdf** — Printable PDF.

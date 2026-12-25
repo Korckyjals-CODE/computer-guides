@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Our shared table (about 5 minutes)
 
+A shared structure should be easy for new team members to understand and use consistently.
+
 **Do this:** Draw a shared table with columns the team agreed on.
 
 ```

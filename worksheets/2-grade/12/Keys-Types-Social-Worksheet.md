@@ -95,6 +95,8 @@ _________________________________________
 
 ## Part 5 – Draw a helper tip (about 5 minutes)
 
+A helper tip reminds us to offer friendly guidance and wait for a classmate.
+
 **Do this:** Draw two children at one keyboard. Show a kind way to help find a key.
 
 ```

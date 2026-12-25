@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Safety poster (about 5 minutes)
 
+Metadata can reveal private information even when the file itself seems harmless. Share only what is needed.
+
 **Do this:** Draw a poster about checking metadata before sharing.
 
 ```

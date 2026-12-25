@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Ethical design poster (about 5 minutes)
 
+An interaction should help users make their own decisions rather than push them into unwanted actions.
+
 **Do this:** Draw a poster with two rules for respectful design.
 
 ```

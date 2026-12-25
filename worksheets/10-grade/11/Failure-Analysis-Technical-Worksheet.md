@@ -96,6 +96,8 @@ _________________________
 
 ## Part 5 – Analysis flow sketch (about 5 minutes)
 
+An analysis flow separates evidence from possible causes so that the next test is justified.
+
 **Do this:**
 
 1. **Draw a flow**: Observe symptom → Gather clues → Form hypothesis → Test/isolate → Fix → Document prevention.

@@ -98,6 +98,8 @@ _________________________
 
 ## Part 5 – Risk register sketch (about 5 minutes)
 
+A risk register links a threat, its likelihood and impact, and the action that reduces it.
+
 **Do this:**
 
 1. **Sketch a mini risk register** with four columns for one school digital service: Risk · Likelihood · Impact · Treatment. Fill at least two rows.

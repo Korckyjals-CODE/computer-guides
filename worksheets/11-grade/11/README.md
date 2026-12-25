@@ -28,3 +28,5 @@
 - Contrast org-centered vs people-centered impact framing.
 - Practice honest risk communication; weigh ethical trade-offs.
 - Outline a stakeholder-aware risk decision board.
+
+- **Risk-Management-Technical-Worksheet.pdf** — Printable PDF.

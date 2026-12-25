@@ -96,6 +96,8 @@ _________________________________________
 
 ## Part 5 – A class safe-use sign (about 5 minutes)
 
+A class sign turns safety ideas into clear actions everyone can follow.
+
 **Do this:**
 
 1. **Draw a class sign** with one short safe-use rule (take turns, be kind, tell an adult).

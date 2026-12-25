@@ -64,7 +64,7 @@ A team can agree on how to name files. This is a **team rule**. Everyone follows
 
 _________________________________________
 
-**Word bank:** *Rule* · *Team* · *Same*
+**Word bank:** Rule · Team · Same
 
 **Do this:** Fill in the best word.
 
@@ -72,7 +72,7 @@ _________________________________________
 |---|---|
 | A team makes a naming ... | _____ |
 | Everyone uses the ... way | _____ |
-| We follow the ... | _____ |
+| We work as a ... | _____ |
 
 ---
 
@@ -97,6 +97,8 @@ _________________________________________
 ---
 
 ## Part 5 – Our naming rule (about 5 minutes)
+
+Clear file names make sharing easier and help team members respect the work of others.
 
 **Do this:** Draw a poster with one naming rule for our class.
 

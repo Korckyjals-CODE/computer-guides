@@ -96,6 +96,8 @@ _________________________________________
 
 ## Part 5 – Draw a care tip (about 5 minutes)
 
+A care picture reminds you how to keep a computer safe. Draw one action that you can really do.
+
 **Do this:**
 
 1. **Draw a computer or tablet** being cared for. Show one care tip (gentle hands, no drinks, or two-hand carry).

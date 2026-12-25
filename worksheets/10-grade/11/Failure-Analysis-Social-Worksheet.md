@@ -61,7 +61,7 @@ Clear status updates reduce rumor. Good messages state **what is down**, **who i
 
 **Real-life scenario:** The grading portal fails before a deadline. Silence for three hours. Students panic-email teachers; rumors say “grades were wiped.” Actually only login is down; data is intact.
 
-**Critical thinking:** Draft a 2–3 sentence status update that is honest without blaming anyone.
+**Do this:** Draft a 2–3 sentence status update that is honest without blaming anyone.
 
 _________________________________________
 
@@ -86,6 +86,8 @@ Failures hit people unevenly: students with less home internet, one shared famil
 ---
 
 ## Part 5 – Team post-failure sketch (about 5 minutes)
+
+A post-failure sketch separates facts, support actions and future prevention rather than assigning blame.
 
 **Do this:**
 

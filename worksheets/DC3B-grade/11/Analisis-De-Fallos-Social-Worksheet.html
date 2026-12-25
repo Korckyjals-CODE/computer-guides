@@ -38,7 +38,8 @@
       .part, .scenario-box, .sketch-box, .checklist-wrapper { page-break-inside: avoid; break-inside: avoid; }
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
-  </style>
+  @page { size: letter; margin: 0.5in; } @media print {body {padding:0;line-height:1.4} h2 {margin-top:.9rem;margin-bottom:.35rem;break-after:avoid} .subtitle{margin-bottom:.65rem}.student-info{margin-bottom:.8rem;padding:.45rem .7rem}.intro-box{margin:.65rem 0;padding:.5rem .7rem} p{margin:.6em 0}.footer{margin-top:.65rem}.part,table,.sketch-box{break-inside:avoid;page-break-inside:avoid;print-color-adjust:exact;-webkit-print-color-adjust:exact}}@media print { .closing-block { break-inside: avoid; page-break-inside: avoid; } }
+</style>
 </head>
 <body>
 
@@ -61,86 +62,11 @@
     </ul>
   </div>
 
-  <div class="part">
-    <h2>Parte 1 – Qué aprenderás <span class="time">(unos 3 minutos)</span></h2>
-    <p><strong>Qué aprenderás:</strong> Un fallo no es solo un asunto técnico: afecta a <strong>usuarios y equipos</strong>, exige <strong>responsabilidad</strong> al reportar y puede dañar la confianza si se oculta. En esta hoja reflexionarás sobre impacto humano, reporte honesto y roles claros cuando algo falla.</p>
-    <p><strong>Haz esto:</strong></p>
-    <ol>
-      <li><strong>Nombra un fallo</strong> que haya afectado a más de una persona en tu escuela, casa o trabajo en equipo.<br><span class="fill-line"></span></li>
-      <li><strong>Escribe quién</strong> tuvo que reaccionar primero (estudiante, docente, soporte, compañero de equipo).<br><span class="fill-line"></span></li>
-    </ol>
-  </div>
-
-  <div class="part">
-    <h2>Parte 2 – Impacto en usuarios y equipos <span class="time">(unos 5 minutos)</span></h2>
-    <p>Un mismo fallo golpea distinto según el rol: quien entrega una tarea, quien enseña, quien mantiene el sistema o quien depende de un solo dispositivo. Ignorar el impacto en las personas convierte el “arreglo técnico” en una solución incompleta.</p>
-    <div class="scenario-box">
-      <strong>Escenario de la vida real:</strong> Cae el sistema de asistencia media hora. Docentes no pueden registrar presencia; estudiantes llegan tarde a la siguiente clase por la fila en la puerta; el personal de soporte recibe mensajes contradictorios por chat.
-    </div>
-    <p><strong>Comenta con un compañero o escribe tu reflexión:</strong> ¿Qué daño social (confianza, tiempo, estrés) aparece aunque el sistema vuelva en quince minutos?</p>
-    <p><span class="fill-line"></span><br><span class="fill-line"></span></p>
-    <p><strong>Haz esto:</strong> Anota dos grupos afectados y un efecto concreto en cada uno.</p>
-    <ol>
-      <li><span class="fill-line"></span></li>
-      <li style="margin-top:0.35rem;"><span class="fill-line"></span></li>
-    </ol>
-  </div>
-
-  <div class="part">
-    <h2>Parte 3 – Responsabilidad y reporte ético <span class="time">(unos 5 minutos)</span></h2>
-    <p>Reportar un fallo con <strong>hechos</strong> (qué, cuándo, a quién afecta) es un acto de responsabilidad. Ocultarlo, exagerarlo o señalar a alguien sin evidencia daña al equipo y retrasa la solución. La responsabilidad compartida pregunta qué proceso falló, no solo “quién fue”.</p>
-    <div class="scenario-box">
-      <strong>Escenario de la vida real:</strong> Un estudiante borra por error un archivo compartido. Tiene miedo de reportarlo. Media hora después, el grupo pierde más trabajo al seguir editando sobre una copia antigua.
-    </div>
-    <p><strong>Pensamiento crítico:</strong> ¿Qué mensaje breve y honesto enviaría al equipo en los primeros cinco minutos?</p>
-    <p><span class="fill-line"></span></p>
-    <p><strong>Haz esto:</strong> Clasifica cada conducta como <strong>Responsable</strong> o <strong>Irresponsable</strong>.</p>
-    <table>
-      <thead><tr><th>Conducta</th><th>Tipo</th></tr></thead>
-      <tbody>
-        <tr><td>Avisar con la hora, el síntoma y a quién afecta</td><td><span class="fill-line"></span></td></tr>
-        <tr><td>Callar el error esperando que “nadie se dé cuenta”</td><td><span class="fill-line"></span></td></tr>
-        <tr><td>Acusar a un compañero sin revisar permisos ni historial</td><td><span class="fill-line"></span></td></tr>
-      </tbody>
-    </table>
-  </div>
-
-  <div class="part">
-    <h2>Parte 4 – Comunicación al reportar <span class="time">(unos 5 minutos)</span></h2>
-    <p>Un buen reporte indica <strong>qué no funciona</strong>, <strong>desde cuándo</strong>, <strong>a quién afecta</strong> y <strong>qué ya se intentó</strong>, sin inventar la causa. El silencio y los rumores aumentan el daño social del fallo.</p>
-    <div class="scenario-box">
-      <strong>Escenario de la vida real:</strong> Falla el portal de calificaciones. Nadie publica un aviso. Circula el rumor de que “se borraron las notas”, aunque solo fallaba el inicio de sesión.
-    </div>
-    <p><strong>Haz esto:</strong> Redacta un reporte breve (2–3 oraciones) útil para usuarios y para quien investiga el fallo.</p>
-    <p><span class="fill-line"></span><br><span class="fill-line"></span><br><span class="fill-line"></span></p>
-  </div>
-
-  <div class="part">
-    <h2>Parte 5 – Tablero de responsabilidad del equipo <span class="time">(unos 5 minutos)</span></h2>
-    <p><strong>Haz esto:</strong></p>
-    <ol>
-      <li><strong>Dibuja un tablero</strong> con cuatro casillas: Hechos del fallo · Impacto en personas · Quién reporta / quién decide · Cómo prevenimos el silencio.</li>
-    </ol>
-    <div class="sketch-box"></div>
-    <ol start="2">
-      <li><strong>Explica</strong> por qué definir “quién reporta” reduce el daño a usuarios y equipos.<br><span class="fill-line"></span><br><span class="fill-line"></span></li>
-    </ol>
-  </div>
-
-  <div class="part checklist-wrapper">
-    <h2>Parte 6 – Comprueba lo aprendido <span class="time">(unos 2 minutos)</span></h2>
-    <p><strong>Lista de comprobación.</strong> Marca con una ✓ cuando la afirmación sea cierta para ti.</p>
-    <ul class="checklist">
-      <li>□ Puedo describir el <strong>impacto</strong> de un fallo en usuarios y equipos.</li>
-      <li>□ Distingo conductas <strong>responsables</strong> de las que ocultan o culpan sin evidencia.</li>
-      <li>□ Puedo redactar un <strong>reporte claro</strong> con hechos útiles.</li>
-      <li>□ Valoro avisar a tiempo aunque me equivoqué yo.</li>
-      <li>□ Puedo proponer un tablero de roles ante un fallo.</li>
-    </ul>
-    <p>Cuando tengas todas las casillas marcadas, has repasado las ideas principales de esta hoja de trabajo.</p>
-  </div>
-
-  <p class="footer">Hoja de trabajo sobre análisis de fallos. Tema central: Responsabilidad, reporte e impacto humano. Área tecnológica principal: Ciudadanía digital / gestión de incidentes.</p>
-
-</body>
-</html>
+<div class="part"><h2>Parte 1 – Qué aprenderás <span class="time">(unos 3 minutos)</span></h2><p>El <strong>análisis de fallos</strong> de un equipo de trabajo busca entender qué ocurrió y mejorar los pasos, no buscar culpables.</p><p><strong>Haz esto:</strong> Escribe una frase sin culpar para explicar que una actividad no se guardó.</p><p><span class="fill-line"></span><br><span class="fill-line"></span></p></div>
+<div class="part"><h2>Parte 2 – Escuchar versiones <span class="time">(unos 5 minutos)</span></h2><p>Cada persona puede haber visto una parte del problema. Conviene escuchar y reunir información.</p><div class="scenario-box"><strong>Escenario de la vida real:</strong> Dos compañeros trabajan en una ficha; luego descubren que falta una parte.</div><p>Piensa: ¿Qué pregunta amable puedes hacer?</p><p><span class="fill-line"></span><br><span class="fill-line"></span></p><p><strong>Haz esto:</strong> Rodea una opción por fila.</p><table><thead><tr><th>Situación</th><th>Marca una opción</th></tr></thead><tbody><tr><td>Preguntar qué ocurrió</td><td>Ayuda / No ayuda</td></tr><tr><td>Acusar sin escuchar</td><td>Ayuda / No ayuda</td></tr><tr><td>Revisar juntos lo que se guardó</td><td>Ayuda / No ayuda</td></tr></tbody></table></div>
+<div class="part"><h2>Parte 3 – Describir acciones <span class="time">(unos 5 minutos)</span></h2><p>Una descripción clara dice qué esperaba el grupo y qué pasó.</p><div class="scenario-box"><strong>Escenario de la vida real:</strong> El grupo esperaba imprimir una tarjeta, pero la impresora muestra un aviso.</div><p>Piensa: ¿Qué información pueden compartir con el docente?</p><p><span class="fill-line"></span><br><span class="fill-line"></span></p><p><strong>Haz esto:</strong> Completa: Esperábamos ___; ocurrió ___.</p><p><span class="fill-line"></span><br><span class="fill-line"></span></p></div>
+<div class="part"><h2>Parte 4 – Mejorar juntos <span class="time">(unos 5 minutos)</span></h2><p>Un pequeño acuerdo evita repetir un problema y mantiene la participación de todos.</p><div class="scenario-box"><strong>Escenario de la vida real:</strong> En un grupo olvidaron confirmar el nombre del archivo antes de cerrar.</div><p><strong>Haz esto:</strong> Propón un acuerdo fácil para revisar y guardar.</p><p><span class="fill-line"></span><br><span class="fill-line"></span></p></div>
+<div class="closing-block">
+<div class="part"><h2>Parte 5 – Acuerdo después del fallo <span class="time">(unos 5 minutos)</span></h2><p>Un recordatorio compartido ayuda al equipo a recordar la nueva acción sin señalar a nadie.</p><p><strong>Haz esto:</strong> Dibuja un recordatorio con dos acciones de cuidado.</p><div class="sketch-box"></div><p>Escribe a quién puede beneficiar el acuerdo.</p><p><span class="fill-line"></span><br><span class="fill-line"></span></p></div>
+<div class="part checklist-wrapper"><h2>Parte 6 – Comprueba lo aprendido <span class="time">(unos 2 minutos)</span></h2><p>Lista de comprobación. Marca las afirmaciones que sean ciertas para ti.</p><ul class="checklist"><li>□ Describo hechos sin culpar.</li><li>□ Escucho a mi equipo.</li><li>□ Explico lo esperado y lo ocurrido.</li><li>□ Propongo una mejora.</li><li>□ Puedo compartir un acuerdo.</li></ul><p>Cuando tengas todas las casillas marcadas, has repasado las ideas principales de esta hoja de trabajo.</p></div><p class="footer">Hoja de trabajo sobre análisis de fallos. Tema central: análisis de fallos. Área tecnológica principal: Sistemas / soporte y confiabilidad.</p></div>
+</body></html>

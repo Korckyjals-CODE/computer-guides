@@ -58,6 +58,18 @@
       }
       .choice { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
+    @media print {
+      body { padding: 0; line-height: 1.4; }
+      .subtitle { margin-bottom: .65rem; }
+      .student-info { margin-bottom: .8rem; padding: .45rem .7rem; }
+      h2 { margin-top: .9rem; margin-bottom: .35rem; break-after: avoid; }
+      p { margin: .6em 0; }
+      .intro-box { margin: .65rem 0; padding: .5rem .7rem; }
+      .part, table, .sketch-box, .checklist-wrapper { break-inside: avoid; page-break-inside: avoid; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      .footer { margin-top: .65rem; break-before: avoid; page-break-before: avoid; }
+    }
+
+  @media print { .closing-block { break-inside: avoid; page-break-inside: avoid; } }
 </style>
 </head>
 <body>
@@ -134,8 +146,10 @@
     <p class="pair"><span class="icon sm"><svg viewBox="0 0 64 64"><path d="M40 16 v20 H18"/><polyline points="26,28 18,36 26,44"/><rect x="42" y="14" width="12" height="12" rx="2"/></svg></span> Encierra: Enter hace una <strong>línea nueva</strong> <span class="big-circle"></span></p>
   </div>
 
-  <div class="part">
+  <div class="closing-block">
+<div class="part">
     <h2>Parte 5 – Dibuja un consejo <span class="time">(unos 5 minutos)</span></h2>
+    <p>Un dibujo ayuda a recordar qué tecla usar y a tocarla suavemente.</p>
     <p><span class="do-this">Haz esto:</span> Dibuja un teclado simple. Marca la barra de espacio o Enter.</p>
     <div class="sketch-box"><span class="sketch-hint">Dibuja aquí</span></div>
     <p>Encierra tu consejo:</p>
@@ -161,5 +175,6 @@
 
   <p class="footer">Hoja de Básicos del teclado (Técnica, adaptada). Tema central: Básicos del teclado. Área: Teclado y entrada.</p>
 
+</div>
 </body>
 </html>

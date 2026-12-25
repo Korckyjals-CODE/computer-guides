@@ -97,6 +97,8 @@ _________________________________________
 
 ## Part 5 – Navigation map (about 5 minutes)
 
+Navigation tools help you move between places and return to where you started.
+
 **Do this:** Draw a simple map of folders: Documents with two subfolders and a file inside.
 
 ```

@@ -38,7 +38,21 @@
       .part, .scenario-box, .sketch-box, .checklist-wrapper { page-break-inside: avoid; break-inside: avoid; }
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
-  </style>
+
+    @page { size: letter; margin: 0.5in; }
+    @media print {
+      body { padding: 0; line-height: 1.4; }
+      .subtitle { margin-bottom: .65rem; }
+      .student-info { margin-bottom: .8rem; padding: .45rem .7rem; }
+      h2 { margin-top: .9rem; margin-bottom: .35rem; break-after: avoid; }
+      p { margin: .6em 0; }
+      .intro-box { margin: .65rem 0; padding: .5rem .7rem; }
+      .part, table, .sketch-box, .checklist-wrapper { break-inside: avoid; page-break-inside: avoid; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      .footer { margin-top: .65rem; break-before: avoid; page-break-before: avoid; }
+    }
+
+  @media print { .closing-block { break-inside: avoid; page-break-inside: avoid; } }
+</style>
 </head>
 <body>
 
@@ -96,7 +110,7 @@
     <div class="scenario-box">
       <strong>Real-life scenario:</strong> The grading portal fails before a deadline. Silence for three hours. Students panic-email teachers; rumors say “grades were wiped.” Actually only login is down; data is intact.
     </div>
-    <p><strong>Critical thinking:</strong> Draft a 2–3 sentence status update that is honest without blaming anyone.</p>
+    <p><strong>Do this:</strong> Draft a 2–3 sentence status update that is honest without blaming anyone.</p>
     <p><span class="fill-line"></span><br><span class="fill-line"></span><br><span class="fill-line"></span></p>
   </div>
 
@@ -118,8 +132,10 @@
     </ol>
   </div>
 
-  <div class="part">
+  <div class="closing-block">
+<div class="part">
     <h2>Part 5 – Team post-failure sketch <span class="time">(about 5 minutes)</span></h2>
+    <p>A post-failure sketch separates facts, support actions and future prevention rather than assigning blame.</p>
     <p><strong>Do this:</strong></p>
     <ol>
       <li><strong>Sketch a simple “after-action” board</strong> with four boxes: Facts · Impact on people · What we change · How we communicate.</li>
@@ -145,5 +161,6 @@
 
   <p class="footer">Worksheet on Failure Analysis (Social). Central topic: Failure analysis. Main technology area: Incident communication and digital citizenship.</p>
 
+</div>
 </body>
 </html>

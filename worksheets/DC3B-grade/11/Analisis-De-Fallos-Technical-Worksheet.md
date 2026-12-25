@@ -1,127 +1,102 @@
 # Análisis de fallos: Hoja de trabajo técnica
 
-**DC3B · Hoja de trabajo · Unos 25 minutos**  
-*Trabaja con bolígrafo y papel. Puedes usar colores si quieres. No necesitas computadora ni internet.*
+**DC3B · Hoja de trabajo · Unos 25 minutos**
 
----
+Trabaja con bolígrafo y papel. Puedes usar colores si quieres. No necesitas computadora ni internet.
 
-**Nombre:** _________________________  
-**Grado o grupo:** _________________________  
-**Fecha:** _________________________
+**Nombre:**
+_________________________
+**Grado o grupo:**
+_________________________
+**Fecha:**
+_________________________
 
----
+**Cómo usar esta hoja de trabajo**
 
-## Cómo usar esta hoja de trabajo
-
-- Haz las partes **en orden**, de arriba abajo.
+- Haz las partes **en orden** , de arriba abajo.
 - Cada parte indica un **tiempo** aproximado para que organices tu ritmo.
 - Lee cada instrucción antes de escribir. Puedes hacer esta actividad por tu cuenta.
 
----
-
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** El **análisis de fallos** investiga por qué un sistema dejó de funcionar como se esperaba. Aprenderás a separar **síntomas** de **causas**, reunir **evidencia**, buscar la **causa raíz** y registrar hallazgos para que el fallo no se repita.
+Un **fallo** ocurre cuando algo deja de cumplir su función. Un **síntoma** es lo que notas; una **causa** es una explicación que se debe comprobar.
 
-**Haz esto:**
-
-1. **Describe un fallo** que hayas visto (app que no abre, impresora muda, Wi-Fi intermitente, etc.).
-
-   _________________________
-
-2. **Escribe el síntoma** que se notó primero (lo que la persona vio o no pudo hacer).
-
-   _________________________
-
----
-
-## Parte 2 – Síntoma frente a causa (unos 5 minutos)
-
-Un **síntoma** es lo que se observa (pantalla negra, mensaje de error, lentitud). Una **causa** es lo que lo provoca (cable suelto, actualización incompleta, disco lleno). Tratar solo el síntoma puede ocultar el problema real.
-
-**Escenario de la vida real:** Varios equipos del laboratorio se reinician solos. Alguien propone “bajar el brillo de la pantalla” porque notó que se calientan. El brillo no explica reinicios en varios equipos a la vez.
-
-**Comenta con un compañero o escribe tu reflexión:** ¿Por qué bajar el brillo ataca un síntoma posible y no una causa raíz compartida?
-
-_________________________________________
-
-**Haz esto:** Clasifica cada afirmación como **Síntoma** o **Causa posible**.
-
-| Afirmación | Tipo |
-|------------|------|
-| Aparece el mensaje “disco casi lleno” | _____ |
-| La carpeta de descargas ocupa casi todo el disco | _____ |
-| La impresora no responde | _____ |
-| El cable USB de la impresora está medio desconectado | _____ |
-
----
-
-## Parte 3 – Evidencia y causa raíz (unos 5 minutos)
-
-La **evidencia** son hechos comprobables: códigos de error, hora del fallo, equipos afectados, cambios recientes, capturas o notas. La **causa raíz** es la condición que, si se corrige, evita que el mismo fallo vuelva. Pregunta “¿por qué?” varias veces, pero solo con datos, no con culpas.
-
-**Escenario de la vida real:** Solo falla el inicio de sesión después de las 8:00. El mensaje dice “servidor no disponible”. Ayer se instaló una actualización en el servidor y no se reinició el servicio de autenticación.
-
-**Pensamiento crítico:** ¿Qué evidencia ya tienes y qué dato pedirías antes de concluir la causa raíz?
-
-_________________________________________
-
-**Haz esto:** Escribe tres piezas de evidencia que reunirías ante el reporte “el sistema va lento”.
-
-1. _________________________
-2. _________________________
-3. _________________________
-
----
-
-## Parte 4 – Métodos: 5 porqués y línea de tiempo (unos 5 minutos)
-
-Dos métodos útiles: los **5 porqués** (encadenar “¿por qué?” hasta una causa accionable) y la **línea de tiempo** (ordenar síntomas, cambios y pruebas). Ambos requieren anotar resultados; sin registro, el análisis se pierde.
-
-**Escenario de la vida real:** Un estudiante responde al primer “¿por qué no imprime?” con “porque la impresora está rota” y deja de investigar. No revisó cola de impresión, cable ni mensaje de error.
-
-**Haz esto:** Marca **Útil para el análisis** o **Débil / incompleto**.
-
-| Acción | Valor |
-|--------|-------|
-| Anotar hora del fallo y mensaje exacto | _____ |
-| Culpar a “la mala suerte” sin más datos | _____ |
-| Ordenar en una línea: cambio → síntoma → prueba | _____ |
-
-**Escribe una cadena corta de 3 “porqués”** para: “la presentación no se abre en el proyector”.
+**Haz esto:** Dibuja o escribe un síntoma de una bocina que no suena.
 
 _________________________
+_________________________
 
----
+## Parte 2 – Hechos y causas (unos 5 minutos)
 
-## Parte 5 – Mapa de análisis de fallos (unos 5 minutos)
+No sabemos la causa solo por observar un síntoma. Conviene registrar evidencia antes de decidir.
 
-**Haz esto:**
+**Escenario de la vida real:** Una aplicación muestra una rueda de espera y no responde al clic.
 
-1. **Dibuja un flujo**: Observar síntoma → Reunir evidencia → Separar síntoma/causa → 5 porqués o línea de tiempo → Causa raíz → Corrección y registro.
+Piensa: ¿Cuál es el hecho que puedes observar?
+
+_________________________
+_________________________
+
+**Haz esto:** Rodea una opción por fila.
+
+| Situación | Marca una opción |
+| --- | --- |
+| La rueda sigue girando | Hecho / Suposición |
+| El equipo está roto para siempre | Hecho / Suposición |
+| La pantalla muestra un aviso | Hecho / Suposición |
+
+## Parte 3 – Una prueba a la vez (unos 5 minutos)
+
+Realiza únicamente pruebas seguras, con ayuda del docente cuando sea necesario.
+
+**Escenario de la vida real:** El teclado escribe letras, pero una actividad no acepta el espacio.
+
+Piensa: ¿Qué información falta para saber la causa?
+
+_________________________
+_________________________
+
+**Haz esto:** Marca: anotar el aviso / desmontar el teclado.
+
+_________________________
+_________________________
+
+## Parte 4 – Aprender del fallo (unos 5 minutos)
+
+Comparar lo esperado con lo que ocurrió ayuda a prevenir otro fallo.
+
+**Escenario de la vida real:** Una actividad debía guardarse, pero al volver no se ve el dibujo.
+
+**Haz esto:** Describe lo esperado, lo observado y el siguiente paso seguro.
+
+_________________________
+_________________________
+
+## Parte 5 – Ficha de evidencias (unos 5 minutos)
+
+Una ficha sencilla separa los hechos de las posibles causas y de la próxima acción.
+
+**Haz esto:** Dibuja tres casillas: hecho, posible causa, próximo paso.
 
 ```
-(Tu esquema)
+(Dibuja aquí)
 ```
 
-2. **Marca el paso** que más se salta en tu entorno y explica por qué importa documentarlo.
+Escribe o dibuja un ejemplo en cada casilla.
 
-   _________________________
-
----
+_________________________
+_________________________
 
 ## Parte 6 – Comprueba lo aprendido (unos 2 minutos)
 
-**Lista de comprobación.** Marca con una ✓ cuando la afirmación sea cierta para ti.
+Lista de comprobación. Marca las afirmaciones que sean ciertas para ti.
 
-- [ ] Puedo explicar qué es el **análisis de fallos** y dar un ejemplo.
-- [ ] Distingo **síntoma** de **causa** con ejemplos claros.
-- [ ] Sé qué **evidencia** reunir antes de afirmar una causa raíz.
-- [ ] Puedo usar **5 porqués** o una **línea de tiempo** de forma básica.
-- [ ] Puedo esbozar un flujo de análisis y registrar hallazgos.
+- □ Identifico un fallo.
+- □ Distingo hecho y suposición.
+- □ Registro evidencia.
+- □ Elijo una prueba segura.
+- □ Puedo explicar mi ficha.
 
 Cuando tengas todas las casillas marcadas, has repasado las ideas principales de esta hoja de trabajo.
 
----
-
-*Hoja de trabajo sobre análisis de fallos. Tema central: Síntomas, evidencia y causa raíz. Área tecnológica principal: Sistemas / confiabilidad y diagnóstico.*
+Hoja de trabajo sobre análisis de fallos. Tema central: análisis de fallos. Área tecnológica principal: Sistemas / soporte y confiabilidad.

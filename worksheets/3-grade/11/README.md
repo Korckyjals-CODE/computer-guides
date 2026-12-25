@@ -30,3 +30,5 @@
 - **Tell a trusted adult** about spills, cracks, or scary messages.
 - Name actions that help or hurt the group.
 - Create a short class safe-use sign.
+
+- **Safe-Use-Technical-Worksheet.pdf** — Printable PDF.

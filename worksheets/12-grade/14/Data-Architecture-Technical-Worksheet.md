@@ -97,6 +97,8 @@ _________________________________________
 
 ## Part 5 – Architecture diagram (about 5 minutes)
 
+Data architecture connects sources, storage, processing and users so information flows reliably.
+
 **Do this:** Draw a diagram with two sources, a pipeline, a warehouse, and a dashboard.
 
 ```

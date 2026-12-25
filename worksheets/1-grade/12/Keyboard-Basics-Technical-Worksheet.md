@@ -94,13 +94,15 @@ _________________________________________
 
 ## Part 5 – Draw a keyboard tip (about 5 minutes)
 
+A keyboard tip helps you remember which key to press and how to press it gently.
+
 **Do this:**
 
 1. **Think of one tip** for using a keyboard (soft press, use space bar, or find Enter).
 
    _________________________
 
-**Do this:** Draw a simple keyboard. Mark the **space bar** or the **Enter** key.
+Draw a simple keyboard. Mark the **space bar** or the **Enter** key.
 
 ```
 (Draw here)

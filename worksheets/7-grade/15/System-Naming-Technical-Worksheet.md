@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Name map (about 5 minutes)
 
+System names distinguish resources such as devices, accounts or services so they can be managed reliably.
+
 **Do this:** Draw a map of one system: drive, folders and a file. Write each name.
 
 ```

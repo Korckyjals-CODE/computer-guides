@@ -95,6 +95,8 @@ _________________________________________
 
 ## Part 5 – Advocacy memo (about 5 minutes)
 
+An advocacy memo explains a barrier and proposes a practical, respectful alternative.
+
 **Do this:** Write a short memo to a teacher/IT team: one human-limit problem in a school system + one respectful fix.
 
 ```

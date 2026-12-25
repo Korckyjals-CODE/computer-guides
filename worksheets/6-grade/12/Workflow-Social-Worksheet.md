@@ -95,6 +95,8 @@ _________________________________________
 
 ## Part 5 – Team workflow map (about 5 minutes)
 
+A team workflow map shows who does what and where information is handed over.
+
 **Do this:** Map a 4-step team workflow with names on each step and one handoff note.
 
 ```

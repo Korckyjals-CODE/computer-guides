@@ -95,6 +95,8 @@ _________________________________________
 
 ## Part 5 – Limit-aware redesign (about 5 minutes)
 
+A limit-aware redesign reduces avoidable input effort and checks whether the change helps.
+
 **Do this:** Pick a painful school login/form. Sketch a redesign that respects one attention limit and one motor limit.
 
 ```

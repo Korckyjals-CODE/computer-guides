@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Community poster (about 5 minutes)
 
+Team conventions reduce misunderstandings when people exchange work and help newcomers find information.
+
 **Do this:** Draw a poster showing a convention your community values.
 
 ```

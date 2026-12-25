@@ -63,7 +63,7 @@ Units grow by about 1000: **KB**, **MB**, **GB**, **TB**. Larger files need more
 
 _________________________________________
 
-**Word bank:** *KB* · *MB* · *GB* · *TB*
+**Word bank:** KB · MB · GB
 
 **Do this:** Order the units from smallest to largest.
 
@@ -77,7 +77,7 @@ _________________________________________
 
 ## Part 4 – Redundancy and backup (about 5 minutes)
 
-**RAID** and **backups** protect against failure. The **3-2-1 rule**: 3 copies, 2 media types, 1 offsite.
+Some **RAID** configurations help a system tolerate drive failures. They do not replace independent **backups**. The **3-2-1 rule**: 3 copies, 2 media types, 1 offsite.
 
 **Real-life scenario:** A school stores all grades on one drive. The drive fails.
 
@@ -96,6 +96,8 @@ _________________________________________
 ---
 
 ## Part 5 – Storage map (about 5 minutes)
+
+Storage systems keep information available through different devices and media. Backups help recover lost files.
 
 **Do this:** Draw a diagram with a computer, an SSD, a USB, and the cloud.
 

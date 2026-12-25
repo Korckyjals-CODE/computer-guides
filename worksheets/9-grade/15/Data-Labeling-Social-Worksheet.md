@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Ethics checklist (about 5 minutes)
 
+Fair labeling requires clear categories and an awareness that weak or biased labels can affect decisions.
+
 **Do this:** Draw a checklist for fair data labeling.
 
 ```

@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Trust poster (about 5 minutes)
 
+Poor data quality can affect real people. Checking and correcting records helps make decisions fairer.
+
 **Do this:** Draw a poster about everyone's role in data quality.
 
 ```

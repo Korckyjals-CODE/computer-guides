@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Workflow sketch (about 5 minutes)
 
+An efficient routine reduces unnecessary steps while keeping the result accurate.
+
 **Do this:** Draw a flow of 4 boxes with arrows for a task you do on a computer.
 
 ```

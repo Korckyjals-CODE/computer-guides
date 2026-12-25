@@ -35,9 +35,9 @@
 
 ## Part 2 – Performance metrics (about 5 minutes)
 
-**Task success rate** = successes ÷ attempts × 100. **Time on task** measures speed. **Error rate** counts mistakes per attempt.
+**Task success rate** = successes ÷ attempts × 100. **Time on task** measures speed. **Error rate** can be expressed as the average number of errors per attempt.
 
-**Real-life scenario:** Of 20 users, 15 finish the task. Success rate = 15 ÷ 20 = 75%.
+**Real-life scenario:** Of 20 users, 15 finish the task. Success rate = (15 ÷ 20) × 100 = 75%.
 
 **Discuss with a partner or reflect in writing:** Is 75% good enough for a checkout page? Why?
 
@@ -56,7 +56,7 @@ _________________________________________
 
 ## Part 3 – Attitude metrics (about 5 minutes)
 
-**SUS** (System Usability Scale) is a 10-question survey scored from 0 to 100. **NPS** asks how likely users are to recommend a product. **CSAT** measures satisfaction.
+**SUS** (System Usability Scale) is a 10-question survey scored from 0 to 100. **NPS** summarizes responses to a question about how likely users are to recommend a product. **CSAT** measures satisfaction.
 
 **Real-life scenario:** A SUS score of 68 is considered about average.
 
@@ -97,6 +97,8 @@ _________________________________________
 ---
 
 ## Part 5 – Metric dashboard (about 5 minutes)
+
+A dashboard combines measurements so one number does not hide the limitations of another.
 
 **Do this:** Draw a simple dashboard with three metrics and their values.
 

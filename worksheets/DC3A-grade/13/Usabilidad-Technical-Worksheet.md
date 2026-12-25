@@ -21,89 +21,91 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** La **usabilidad** mide qué tan fácil, rápido y agradable es usar un producto digital. Sus metas principales son **aprendizaje**, **eficiencia**, **memorabilidad**, **tolerancia a errores** y **satisfacción**.
+**Qué aprenderás:** La **usabilidad** significa que una persona encuentra lo que busca y termina una tarea con poca dificultad.
 
 **Haz esto:**
 
-1. **Nombra** una aplicación o sitio web fácil de usar y otro difícil de usar.
+1. Nombra un **botón** que reconoces al verlo.
 
-   _________________________
+_________________________
 
-2. **Encierra** la meta que significa “fácil de aprender”: Aprendizaje · Color
+2. Encierra la opción que se relaciona con el tema: Guardar · Dibujar un ruido
 
 ---
 
-## Parte 2 – Metas de usabilidad (unos 5 minutos)
+## Parte 2 – Encontrar el botón (unos 5 minutos)
 
-Las cinco metas guían el diseño: **aprendizaje** (fácil de aprender), **eficiencia** (rápido de usar), **memorabilidad** (fácil de recordar), **errores** (pocos y fáciles de corregir) y **satisfacción** (agradable).
+Un botón que tiene un dibujo y un nombre claros resulta más fácil de encontrar.
 
-**Escenario de la vida real:** Kai abre una aplicación nueva y termina la tarea en un minuto sin ayuda.
+**Escenario de la vida real:** En el menú de una biblioteca, Rosa busca el botón para ver los libros. Ve un libro junto a la palabra «Libros».
 
-**Comenta con un compañero o reflexiona por escrito:** ¿Qué metas muestra la experiencia de Kai?
+**Comenta con un compañero o reflexiona por escrito:** ¿Qué señal le ayuda a encontrar el botón?
 
-_________________________________________
+_________________________
 
-**Haz esto:** Une cada situación con una meta. Encierra la mejor.
+**Haz esto:** Encierra Sí si la acción ayuda; No si no ayuda.
 
-| Situación | Meta |
+| Acción | ¿Ayuda? |
 |---|---|
-| Un usuario nuevo termina sin ayuda | Aprendizaje · Eficiencia · Errores |
-| Un usuario frecuente termina en pocos pasos | Aprendizaje · Eficiencia · Errores |
-| Un error se arregla con Deshacer | Aprendizaje · Eficiencia · Errores |
+| Botón con nombre claro | Sí · No |
+| Botón sin nombre | Sí · No |
+| Icono de libro con la palabra Libros | Sí · No |
 
 ---
 
-## Parte 3 – Pruebas de usabilidad (unos 5 minutos)
+## Parte 3 – Probar una pantalla (unos 5 minutos)
 
-Una **prueba de usabilidad** consiste en que una persona intenta tareas mientras un observador anota problemas. Se miden el **tiempo**, el **éxito** y los **errores**.
+Probar una pantalla ayuda a descubrir qué pasos son difíciles. Un **observador** anota lo que ocurre.
 
-**Escenario de la vida real:** Cinco estudiantes prueban el sitio de la escuela. Tres no encuentran el horario.
+**Escenario de la vida real:** Mario quiere imprimir una hoja; encuentra tres botones iguales y pide ayuda.
 
-**Pensamiento crítico:** ¿Qué cambiarías después de ver este resultado?
+**Pensamiento crítico:** ¿Qué puede anotar el observador?
 
-_________________________________________
+_________________________
 
-**Banco de palabras:** *Tarea* · *Observador* · *Tasa de éxito* · *Tiempo*
+**Banco de palabras:** Botón · Prueba · Observador
 
-**Haz esto:** Completa cada descripción.
+**Haz esto:** Completa cada fila con una palabra del banco.
 
-| Descripción | Término |
+| Descripción | Palabra |
 |---|---|
-| Trabajo que recibe quien prueba | _____ |
-| Persona que observa y anota | _____ |
-| Porcentaje que termina la tarea | _____ |
+| Control que se pulsa | ____________ |
+| Intento de usar una pantalla | ____________ |
+| Persona que anota dificultades | ____________ |
 
 ---
 
-## Parte 4 – Mejorar un diseño (unos 5 minutos)
+## Parte 4 – Corregir pasos (unos 5 minutos)
 
-Después de probar, el equipo corrige primero los problemas más graves. Cambios pequeños, como etiquetas más claras, ayudan mucho.
+Una pantalla mejorada permite encontrar la acción correcta y arreglar un error.
 
-**Escenario de la vida real:** El enlace “Recursos” se renombra “Horario de clases” y más estudiantes lo encuentran.
+**Escenario de la vida real:** En una lista de tareas, Elena marca una tarea por error. El botón **Deshacer** permite corregirla.
 
-**Comenta con un compañero o reflexiona por escrito:** ¿Cómo decides qué problema corregir primero?
+**Comenta con un compañero o reflexiona por escrito:** ¿Qué botón ayuda a reparar el error?
 
-_________________________________________
+_________________________
 
 **Haz esto:**
 
-1. **Escribe** un problema de usabilidad que hayas visto y una solución.
+1. Escribe o explica un cambio que facilite usar la lista.
 
-   _________________________
+_________________________
 
-2. **Encierra** la mejor etiqueta: Horario de clases · Recursos y varios
+2. Encierra la opción que mejor ayuda en esta tarea: Deshacer · Borrar todo
 
 ---
 
-## Parte 5 – Boceto de usabilidad (unos 5 minutos)
+## Parte 5 – Dibuja un menú (unos 5 minutos)
 
-**Haz esto:** Dibuja un antes y un después de una pantalla donde mejoraste una etiqueta o un botón.
+Una pantalla fácil de usar muestra botones claros y permite completar una tarea sin adivinar.
+
+**Haz esto:** Dibuja una pantalla con botones para leer y para volver al inicio.
 
 ```
-(Dibuja aquí)
+(Draw here)
 ```
 
-Escribe la meta de usabilidad que apoya tu cambio.
+Señala el botón que debe verse primero.
 
 _________________________
 
@@ -111,13 +113,13 @@ _________________________
 
 ## Parte 6 – Revisa lo que aprendiste (unos 2 minutos)
 
-**Lista de verificación.** Marca con ✓ cuando sea cierto para ti.
+Marca ✓ en cada casilla cuando sea verdad para ti.
 
-- [ ] Conozco las cinco **metas de usabilidad**.
-- [ ] Puedo explicar una **prueba de usabilidad**.
-- [ ] Puedo medir **tiempo** y **éxito**.
-- [ ] Puedo proponer una mejora.
-- [ ] Puedo comparar dos diseños.
+- [ ] Reconozco un botón claro.
+- [ ] Sé qué es una prueba.
+- [ ] Puedo detectar una dificultad.
+- [ ] Sé que Deshacer ayuda.
+- [ ] Puedo sugerir una mejora.
 
 Cuando todas las casillas estén marcadas, habrás repasado las ideas principales de esta hoja.
 

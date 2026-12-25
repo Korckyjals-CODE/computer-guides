@@ -97,6 +97,8 @@ _________________________________________
 
 ## Part 5 – My file types (about 5 minutes)
 
+A file type helps a computer recognize what a file contains and how to open it.
+
 **Do this:** Draw four icons for four file types. Label each with its extension.
 
 ```

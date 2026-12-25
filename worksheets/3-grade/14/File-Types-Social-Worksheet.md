@@ -56,7 +56,7 @@ _________________________________________
 
 ## Part 3 – Safe files (about 5 minutes)
 
-Unknown files can be unsafe. We open only files from people we trust.
+Unknown files can be unsafe, even if they seem to come from a friend. Ask an adult if a file is unexpected.
 
 **Real-life scenario:** A stranger sends a file named Prize.exe.
 
@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Files we share (about 5 minutes)
 
+Choosing a suitable file type makes it easier for other people to open and use shared work.
+
 **Do this:** Draw two friends sharing a picture file and a music file.
 
 ```
@@ -115,7 +117,7 @@ _________________________
 **Checklist.** Put a ✓ in the box when it is true for you.
 
 - [ ] I choose types others can **open**.
-- [ ] I open files only from **trusted** people.
+- [ ] I ask an adult about **unexpected** files.
 - [ ] I **ask** an adult if unsure.
 - [ ] I give **credit**.
 - [ ] I share files kindly.

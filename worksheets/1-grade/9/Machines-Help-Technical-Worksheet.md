@@ -96,6 +96,8 @@ _________________________________________
 
 ## Part 5 – Draw a helper (about 5 minutes)
 
+A machine has a job and parts a person can use. The drawing can show where to start the machine and what it does.
+
 **Do this:**
 
 1. **Draw a machine** that could help in your classroom. Label the **part** you use to start it. Label the **job** it does.

@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Interface for all (about 5 minutes)
 
+Accessible navigation respects different ways people read, see, and move through a digital space.
+
 **Do this:** Draw one change you would make so that everyone can use an app.
 
 ```

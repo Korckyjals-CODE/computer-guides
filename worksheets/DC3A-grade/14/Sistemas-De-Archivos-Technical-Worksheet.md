@@ -21,89 +21,91 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Un **sistema de archivos** es la forma en que el sistema operativo nombra, guarda y encuentra los archivos en una unidad. Ejemplos: **NTFS**, **FAT32**, **exFAT**, **ext4** y **APFS**. Registra **nombres**, **ubicaciones**, **tamaños** y **permisos**.
+**Qué aprenderás:** El **sistema de archivos** ayuda a la computadora a guardar y encontrar archivos en una unidad. Las carpetas les dan un lugar.
 
 **Haz esto:**
 
-1. **Nombra** un sistema operativo que hayas usado y dónde guarda los archivos.
+1. Nombra un **archivo** que podrías guardar en la computadora.
 
-   _________________________
+_________________________
 
-2. **Encierra** la parte que guarda la ubicación de los archivos: Sistema de archivos · Monitor
+2. Encierra la opción que se relaciona con el tema: **Carpeta** · Altavoz
 
 ---
 
-## Parte 2 – Qué hace un sistema de archivos (unos 5 minutos)
+## Parte 2 – Archivos y carpetas (unos 5 minutos)
 
-Divide la unidad en **bloques**, guarda una tabla con la ubicación de cada archivo y anota detalles como tamaño y fecha.
+Un archivo es un trabajo guardado. Una carpeta agrupa archivos relacionados.
 
-**Escenario de la vida real:** Al abrir Informe.docx, el sistema de archivos localiza sus bloques y los entrega.
+**Escenario de la vida real:** La clase guarda tres dibujos en la carpeta Arte. Julia quiere encontrar el dibujo de una casa.
 
-**Comenta con un compañero o reflexiona por escrito:** ¿Por qué es importante la tabla de ubicaciones?
+**Comenta con un compañero o reflexiona por escrito:** ¿En qué carpeta debe buscar?
 
-_________________________________________
+_________________________
 
-**Haz esto:** Une cada tarea con la parte correcta. Encierra una.
+**Haz esto:** Encierra Sí si la acción ayuda; No si no ayuda.
 
-| Tarea | Parte |
+| Acción | ¿Ayuda? |
 |---|---|
-| Encuentra los bloques del archivo | Sistema de archivos · Aplicación · Monitor |
-| Edita el texto | Sistema de archivos · Aplicación · Monitor |
-| Muestra la pantalla | Sistema de archivos · Aplicación · Monitor |
+| Guardar dibujos en Arte | Sí · No |
+| Mezclar dibujos en una carpeta de música | Sí · No |
+| Buscar un dibujo en su carpeta | Sí · No |
 
 ---
 
-## Parte 3 – Sistemas comunes (unos 5 minutos)
+## Parte 3 – Ubicaciones y detalles (unos 5 minutos)
 
-Cada sistema sirve para algo distinto. **FAT32** funciona en muchos equipos pero limita los archivos a 4 GB. **NTFS** añade permisos. **exFAT** sirve para archivos grandes en memorias USB.
+Cada archivo tiene un nombre y una **ubicación**. El sistema registra también detalles como el tamaño.
 
-**Escenario de la vida real:** Un video de 6 GB no se copia a una USB con FAT32.
+**Escenario de la vida real:** En una lista, Foto.png está en Imágenes y Tarea.docx está en Documentos.
 
-**Pensamiento crítico:** ¿Qué sistema de archivos lo resolvería?
+**Pensamiento crítico:** ¿En qué carpeta está Tarea.docx?
 
-_________________________________________
+_________________________
 
-**Banco de palabras:** *FAT32* · *NTFS* · *exFAT*
+**Banco de palabras:** Nombre · Ubicación · Tamaño
 
-**Haz esto:** Escribe el sistema más adecuado.
+**Haz esto:** Completa cada fila con una palabra del banco.
 
-| Necesidad | Sistema |
+| Descripción | Palabra |
 |---|---|
-| Funciona en muchos equipos, con límite de 4 GB | _____ |
-| Windows con permisos | _____ |
-| Archivos grandes en USB | _____ |
+| Foto.png | ____________ |
+| Documentos | ____________ |
+| 2 MB | ____________ |
 
 ---
 
-## Parte 4 – Formato y fragmentación (unos 5 minutos)
+## Parte 4 – Guardar y abrir (unos 5 minutos)
 
-**Formatear** prepara la unidad con un sistema de archivos y borra los datos. La **fragmentación** reparte los pedazos de un archivo y puede ralentizar discos duros antiguos.
+Al guardar, el equipo registra dónde queda el archivo; al abrir, lo busca.
 
-**Escenario de la vida real:** Una estudiante formatea su USB sin copiar antes los archivos.
+**Escenario de la vida real:** Diego guarda una nota en Documentos. Después cierra el programa y vuelve a abrir la nota.
 
-**Comenta con un compañero o reflexiona por escrito:** ¿Qué perdió y por qué?
+**Comenta con un compañero o reflexiona por escrito:** ¿Por qué puede encontrar la nota otra vez?
 
-_________________________________________
+_________________________
 
 **Haz esto:**
 
-1. **Escribe** un paso previo a formatear.
+1. Escribe o indica dónde guardarías una tarea.
 
-   _________________________
+_________________________
 
-2. **Encierra** el hábito más seguro: Hacer copia antes · Formatear de inmediato
+2. Encierra la opción que mejor ayuda en esta tarea: Guardar en carpeta conocida · Guardar sin recordar dónde
 
 ---
 
-## Parte 5 – Esquema del sistema de archivos (unos 5 minutos)
+## Parte 5 – Mi mapa de carpetas (unos 5 minutos)
 
-**Haz esto:** Dibuja una unidad dividida en bloques con una tabla que apunta a un archivo.
+Los archivos guardan información y las carpetas permiten agruparlos. Una estructura clara ayuda a encontrar el trabajo.
+
+**Haz esto:** Dibuja una carpeta Escolar con dos archivos y escribe sus nombres.
 
 ```
-(Dibuja aquí)
+(Draw here)
 ```
 
-Escribe qué guarda la tabla.
+Marca la carpeta donde buscarías los trabajos.
 
 _________________________
 
@@ -111,13 +113,13 @@ _________________________
 
 ## Parte 6 – Revisa lo que aprendiste (unos 2 minutos)
 
-**Lista de verificación.** Marca con ✓ cuando sea cierto para ti.
+Marca ✓ en cada casilla cuando sea verdad para ti.
 
-- [ ] Sé qué es un **sistema de archivos**.
-- [ ] Puedo nombrar **tres** sistemas.
-- [ ] Conozco el límite de **4 GB** de FAT32.
-- [ ] Sé que **formatear** borra datos.
-- [ ] Hago copia antes de formatear.
+- [ ] Distingo archivo de carpeta.
+- [ ] Sé qué hace el sistema de archivos.
+- [ ] Reconozco nombre y ubicación.
+- [ ] Puedo explicar guardar y abrir.
+- [ ] Puedo organizar una carpeta.
 
 Cuando todas las casillas estén marcadas, habrás repasado las ideas principales de esta hoja.
 

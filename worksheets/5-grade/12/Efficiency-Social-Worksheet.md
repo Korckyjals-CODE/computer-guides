@@ -95,6 +95,8 @@ _________________________________________
 
 ## Part 5 – Team efficiency charter (about 5 minutes)
 
+A charter sets shared habits that improve efficiency without sacrificing fairness or quality.
+
 **Do this:** Create a 3-rule charter for efficient, kind group computer work.
 
 ```

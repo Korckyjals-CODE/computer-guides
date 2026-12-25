@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Governance map (about 5 minutes)
 
+Governance defines responsibilities and procedures that help a team keep information reliable and protected.
+
 **Do this:** Draw a diagram with policy, roles, process and controls connected.
 
 ```

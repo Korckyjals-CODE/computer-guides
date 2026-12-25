@@ -121,7 +121,21 @@
       }
       .checklist-wrapper { page-break-inside: avoid; break-inside: avoid; }
     }
-  </style>
+
+    @page { size: letter; margin: 0.5in; }
+    @media print {
+      body { padding: 0; line-height: 1.4; }
+      .subtitle { margin-bottom: .65rem; }
+      .student-info { margin-bottom: .8rem; padding: .45rem .7rem; }
+      h2 { margin-top: .9rem; margin-bottom: .35rem; break-after: avoid; }
+      p { margin: .6em 0; }
+      .intro-box { margin: .65rem 0; padding: .5rem .7rem; }
+      .part, table, .sketch-box, .checklist-wrapper { break-inside: avoid; page-break-inside: avoid; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      .footer { margin-top: .65rem; break-before: avoid; page-break-before: avoid; }
+    }
+
+  @media print { .closing-block { break-inside: avoid; page-break-inside: avoid; } }
+</style>
 </head>
 <body>
 
@@ -240,8 +254,10 @@
         <span class="fill-line"></span></li>
     </ol>
   </div>
-  <div class="part">
+  <div class="closing-block">
+<div class="part">
     <h2>Part 5 – Draw a care tip <span class="time">(about 5 minutes)</span></h2>
+    <p>A care picture reminds you how to keep a computer safe. Draw one action that you can really do.</p>
     <p><strong>Do this:</strong></p>
     <ol>
       <li><strong>Draw a computer or tablet</strong> being cared for. Show one care tip (gentle hands, no drinks, or two-hand carry).</li>
@@ -267,5 +283,6 @@
 
   <p class="footer">Worksheet on Computer Care (Technical). Central topic: Computer care. Main technology area: Computers and device care.</p>
 
+</div>
 </body>
 </html>

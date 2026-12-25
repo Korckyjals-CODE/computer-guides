@@ -1,6 +1,206 @@
 {
-  "lastUpdated": "2026-12-25T22:39:02Z",
+  "lastUpdated": "2026-12-25T23:01:43Z",
   "items": [
+    {
+      "grade": "1",
+      "week": 1,
+      "topic": "What is a computer?",
+      "worksheets": [
+        {
+          "file": "What-Is-A-Computer-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "What-Is-A-Computer-Technical-Worksheet.html",
+          "type": "technical"
+        },
+        {
+          "file": "adapted/spanish/Que-Es-Una-Computadora-Social-Worksheet.html",
+          "type": "social",
+          "locale": "es-adapted"
+        },
+        {
+          "file": "adapted/spanish/Que-Es-Una-Computadora-Tecnica-Worksheet.html",
+          "type": "technical",
+          "locale": "es-adapted"
+        }
+      ]
+    },
+    {
+      "grade": "1",
+      "week": 2,
+      "topic": "Technology around me",
+      "worksheets": [
+        {
+          "file": "Technology-Around-Me-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Technology-Around-Me-Technical-Worksheet.html",
+          "type": "technical"
+        },
+        {
+          "file": "adapted/spanish/Tecnologia-A-Mi-Alrededor-Social-Worksheet.html",
+          "type": "social",
+          "locale": "es-adapted"
+        },
+        {
+          "file": "adapted/spanish/Tecnologia-A-Mi-Alrededor-Tecnica-Worksheet.html",
+          "type": "technical",
+          "locale": "es-adapted"
+        }
+      ]
+    },
+    {
+      "grade": "1",
+      "week": 3,
+      "topic": "Uses of computers",
+      "worksheets": [
+        {
+          "file": "Uses-Of-Computers-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Uses-Of-Computers-Technical-Worksheet.html",
+          "type": "technical"
+        },
+        {
+          "file": "adapted/spanish/Usos-De-Las-Computadoras-Social-Worksheet.html",
+          "type": "social",
+          "locale": "es-adapted"
+        },
+        {
+          "file": "adapted/spanish/Usos-De-Las-Computadoras-Tecnica-Worksheet.html",
+          "type": "technical",
+          "locale": "es-adapted"
+        }
+      ]
+    },
+    {
+      "grade": "1",
+      "week": 4,
+      "topic": "Class rules",
+      "worksheets": [
+        {
+          "file": "Class-Rules-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Class-Rules-Technical-Worksheet.html",
+          "type": "technical"
+        },
+        {
+          "file": "adapted/spanish/Reglas-De-Clase-Social-Worksheet.html",
+          "type": "social",
+          "locale": "es-adapted"
+        },
+        {
+          "file": "adapted/spanish/Reglas-De-Clase-Tecnica-Worksheet.html",
+          "type": "technical",
+          "locale": "es-adapted"
+        }
+      ]
+    },
+    {
+      "grade": "1",
+      "week": 5,
+      "topic": "Patterns",
+      "worksheets": [
+        {
+          "file": "Patterns-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Patterns-Technical-Worksheet.html",
+          "type": "technical"
+        },
+        {
+          "file": "adapted/spanish/Patrones-Social-Worksheet.html",
+          "type": "social",
+          "locale": "es-adapted"
+        },
+        {
+          "file": "adapted/spanish/Patrones-Tecnica-Worksheet.html",
+          "type": "technical",
+          "locale": "es-adapted"
+        }
+      ]
+    },
+    {
+      "grade": "1",
+      "week": 6,
+      "topic": "Instructions",
+      "worksheets": [
+        {
+          "file": "Instructions-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Instructions-Technical-Worksheet.html",
+          "type": "technical"
+        },
+        {
+          "file": "adapted/spanish/Instrucciones-Social-Worksheet.html",
+          "type": "social",
+          "locale": "es-adapted"
+        },
+        {
+          "file": "adapted/spanish/Instrucciones-Tecnica-Worksheet.html",
+          "type": "technical",
+          "locale": "es-adapted"
+        }
+      ]
+    },
+    {
+      "grade": "1",
+      "week": 7,
+      "topic": "Sorting",
+      "worksheets": [
+        {
+          "file": "Sorting-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Sorting-Technical-Worksheet.html",
+          "type": "technical"
+        },
+        {
+          "file": "adapted/spanish/Ordenar-Social-Worksheet.html",
+          "type": "social",
+          "locale": "es-adapted"
+        },
+        {
+          "file": "adapted/spanish/Ordenar-Tecnica-Worksheet.html",
+          "type": "technical",
+          "locale": "es-adapted"
+        }
+      ]
+    },
+    {
+      "grade": "1",
+      "week": 8,
+      "topic": "Drawing",
+      "worksheets": [
+        {
+          "file": "Drawing-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Drawing-Technical-Worksheet.html",
+          "type": "technical"
+        },
+        {
+          "file": "adapted/spanish/Dibujar-Social-Worksheet.html",
+          "type": "social",
+          "locale": "es-adapted"
+        },
+        {
+          "file": "adapted/spanish/Dibujar-Tecnica-Worksheet.html",
+          "type": "technical",
+          "locale": "es-adapted"
+        }
+      ]
+    },
     {
       "grade": "1",
       "week": 9,
@@ -13,6 +213,41 @@
         {
           "file": "Machines-Help-Technical-Worksheet.html",
           "type": "technical"
+        },
+        {
+          "file": "adapted/spanish/Maquinas-Que-Ayudan-Social-Worksheet.html",
+          "type": "social",
+          "locale": "es-adapted"
+        },
+        {
+          "file": "adapted/spanish/Maquinas-Que-Ayudan-Tecnica-Worksheet.html",
+          "type": "technical",
+          "locale": "es-adapted"
+        }
+      ]
+    },
+    {
+      "grade": "1",
+      "week": 10,
+      "topic": "Storytelling",
+      "worksheets": [
+        {
+          "file": "Storytelling-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Storytelling-Technical-Worksheet.html",
+          "type": "technical"
+        },
+        {
+          "file": "adapted/spanish/Contar-Historias-Social-Worksheet.html",
+          "type": "social",
+          "locale": "es-adapted"
+        },
+        {
+          "file": "adapted/spanish/Contar-Historias-Tecnica-Worksheet.html",
+          "type": "technical",
+          "locale": "es-adapted"
         }
       ]
     },
@@ -258,6 +493,156 @@
     },
     {
       "grade": "2",
+      "week": 1,
+      "topic": "Devices at home",
+      "worksheets": [
+        {
+          "file": "Devices-At-Home-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Devices-At-Home-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "2",
+      "week": 2,
+      "topic": "Draw a computer",
+      "worksheets": [
+        {
+          "file": "Draw-A-Computer-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Draw-A-Computer-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "2",
+      "week": 3,
+      "topic": "Tech in school",
+      "worksheets": [
+        {
+          "file": "Tech-In-School-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Tech-In-School-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "2",
+      "week": 4,
+      "topic": "Good vs bad use",
+      "worksheets": [
+        {
+          "file": "Good-Vs-Bad-Use-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Good-Vs-Bad-Use-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "2",
+      "week": 5,
+      "topic": "Sequences",
+      "worksheets": [
+        {
+          "file": "Sequences-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Sequences-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "2",
+      "week": 6,
+      "topic": "Steps",
+      "worksheets": [
+        {
+          "file": "Steps-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Steps-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "2",
+      "week": 7,
+      "topic": "Grouping",
+      "worksheets": [
+        {
+          "file": "Grouping-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Grouping-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "2",
+      "week": 8,
+      "topic": "Interfaces",
+      "worksheets": [
+        {
+          "file": "Interfaces-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Interfaces-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "2",
+      "week": 9,
+      "topic": "Automation",
+      "worksheets": [
+        {
+          "file": "Automation-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Automation-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "2",
+      "week": 10,
+      "topic": "Steps story",
+      "worksheets": [
+        {
+          "file": "Steps-Story-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Steps-Story-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "2",
       "week": 11,
       "topic": "Taking care devices",
       "worksheets": [
@@ -438,6 +823,126 @@
     },
     {
       "grade": "3",
+      "week": 1,
+      "topic": "Input vs output",
+      "worksheets": [
+        {
+          "file": "Input-Vs-Output-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Input-Vs-Output-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "3",
+      "week": 2,
+      "topic": "Input devices",
+      "worksheets": [
+        {
+          "file": "Input-Devices-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Input-Devices-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "3",
+      "week": 3,
+      "topic": "Input uses",
+      "worksheets": [
+        {
+          "file": "Input-Uses-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Input-Uses-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "3",
+      "week": 4,
+      "topic": "Responsible use",
+      "worksheets": [
+        {
+          "file": "Responsible-Use-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Responsible-Use-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "3",
+      "week": 5,
+      "topic": "Patterns",
+      "worksheets": [
+        {
+          "file": "Patterns-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Patterns-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "3",
+      "week": 6,
+      "topic": "Write steps",
+      "worksheets": [
+        {
+          "file": "Write-Steps-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Write-Steps-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "3",
+      "week": 7,
+      "topic": "Categories",
+      "worksheets": [
+        {
+          "file": "Categories-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Categories-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "3",
+      "week": 8,
+      "topic": "Layout",
+      "worksheets": [
+        {
+          "file": "Layout-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Layout-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "3",
       "week": 9,
       "topic": "Everyday automation",
       "worksheets": [
@@ -447,6 +952,21 @@
         },
         {
           "file": "Everyday-Automation-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "3",
+      "week": 10,
+      "topic": "Sequence story",
+      "worksheets": [
+        {
+          "file": "Sequence-Story-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Sequence-Story-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -633,6 +1153,156 @@
     },
     {
       "grade": "4",
+      "week": 1,
+      "topic": "Parts of a computer",
+      "worksheets": [
+        {
+          "file": "Parts-Of-A-Computer-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Parts-Of-A-Computer-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "4",
+      "week": 2,
+      "topic": "Functions of parts",
+      "worksheets": [
+        {
+          "file": "Functions-Of-Parts-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Functions-Of-Parts-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "4",
+      "week": 3,
+      "topic": "Storage",
+      "worksheets": [
+        {
+          "file": "Storage-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Storage-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "4",
+      "week": 4,
+      "topic": "Digital rules",
+      "worksheets": [
+        {
+          "file": "Digital-Rules-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Digital-Rules-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "4",
+      "week": 5,
+      "topic": "Algorithms",
+      "worksheets": [
+        {
+          "file": "Algorithms-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Algorithms-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "4",
+      "week": 6,
+      "topic": "Debugging",
+      "worksheets": [
+        {
+          "file": "Debugging-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Debugging-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "4",
+      "week": 7,
+      "topic": "Classification",
+      "worksheets": [
+        {
+          "file": "Classification-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Classification-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "4",
+      "week": 8,
+      "topic": "UI elements",
+      "worksheets": [
+        {
+          "file": "UI-Elements-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "UI-Elements-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "4",
+      "week": 9,
+      "topic": "What is automation",
+      "worksheets": [
+        {
+          "file": "What-Is-Automation-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "What-Is-Automation-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "4",
+      "week": 10,
+      "topic": "Algorithm story",
+      "worksheets": [
+        {
+          "file": "Algorithm-Story-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Algorithm-Story-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "4",
       "week": 11,
       "topic": "Lab rules",
       "worksheets": [
@@ -813,6 +1483,126 @@
     },
     {
       "grade": "5",
+      "week": 1,
+      "topic": "Hardware vs software",
+      "worksheets": [
+        {
+          "file": "Hardware-Vs-Software-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Hardware-Vs-Software-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "5",
+      "week": 2,
+      "topic": "Software types",
+      "worksheets": [
+        {
+          "file": "Software-Types-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Software-Types-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "5",
+      "week": 3,
+      "topic": "OS concept",
+      "worksheets": [
+        {
+          "file": "OS-Concept-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "OS-Concept-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "5",
+      "week": 4,
+      "topic": "Citizenship",
+      "worksheets": [
+        {
+          "file": "Citizenship-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Citizenship-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "5",
+      "week": 5,
+      "topic": "Instruction flow",
+      "worksheets": [
+        {
+          "file": "Instruction-Flow-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Instruction-Flow-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "5",
+      "week": 6,
+      "topic": "Conditions",
+      "worksheets": [
+        {
+          "file": "Conditions-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Conditions-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "5",
+      "week": 7,
+      "topic": "Tables",
+      "worksheets": [
+        {
+          "file": "Tables-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Tables-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "5",
+      "week": 8,
+      "topic": "Design basics",
+      "worksheets": [
+        {
+          "file": "Design-Basics-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Design-Basics-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "5",
       "week": 9,
       "topic": "Systems",
       "worksheets": [
@@ -822,6 +1612,21 @@
         },
         {
           "file": "Systems-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "5",
+      "week": 10,
+      "topic": "Logic story",
+      "worksheets": [
+        {
+          "file": "Logic-Story-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Logic-Story-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -978,6 +1783,126 @@
     },
     {
       "grade": "6",
+      "week": 1,
+      "topic": "Types of computers",
+      "worksheets": [
+        {
+          "file": "Types-Of-Computers-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Types-Of-Computers-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "6",
+      "week": 2,
+      "topic": "Devices usage",
+      "worksheets": [
+        {
+          "file": "Devices-Usage-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Devices-Usage-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "6",
+      "week": 3,
+      "topic": "File organization",
+      "worksheets": [
+        {
+          "file": "File-Organization-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "File-Organization-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "6",
+      "week": 4,
+      "topic": "Online safety",
+      "worksheets": [
+        {
+          "file": "Online-Safety-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Online-Safety-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "6",
+      "week": 5,
+      "topic": "Pseudocode",
+      "worksheets": [
+        {
+          "file": "Pseudocode-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Pseudocode-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "6",
+      "week": 6,
+      "topic": "If/then",
+      "worksheets": [
+        {
+          "file": "If-Then-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "If-Then-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "6",
+      "week": 7,
+      "topic": "Organizing",
+      "worksheets": [
+        {
+          "file": "Organizing-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Organizing-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "6",
+      "week": 8,
+      "topic": "UX",
+      "worksheets": [
+        {
+          "file": "UX-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "UX-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "6",
       "week": 9,
       "topic": "Sensors",
       "worksheets": [
@@ -987,6 +1912,21 @@
         },
         {
           "file": "Sensors-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "6",
+      "week": 10,
+      "topic": "Branching",
+      "worksheets": [
+        {
+          "file": "Branching-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Branching-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -1173,6 +2113,126 @@
     },
     {
       "grade": "7",
+      "week": 1,
+      "topic": "Computer systems",
+      "worksheets": [
+        {
+          "file": "Computer-Systems-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Computer-Systems-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "7",
+      "week": 2,
+      "topic": "Components interaction",
+      "worksheets": [
+        {
+          "file": "Components-Interaction-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Components-Interaction-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "7",
+      "week": 3,
+      "topic": "Troubleshooting",
+      "worksheets": [
+        {
+          "file": "Troubleshooting-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Troubleshooting-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "7",
+      "week": 4,
+      "topic": "Footprint",
+      "worksheets": [
+        {
+          "file": "Footprint-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Footprint-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "7",
+      "week": 5,
+      "topic": "Flowcharts",
+      "worksheets": [
+        {
+          "file": "Flowcharts-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Flowcharts-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "7",
+      "week": 6,
+      "topic": "Nested logic",
+      "worksheets": [
+        {
+          "file": "Nested-Logic-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Nested-Logic-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "7",
+      "week": 7,
+      "topic": "Data types",
+      "worksheets": [
+        {
+          "file": "Data-Types-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Data-Types-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "7",
+      "week": 8,
+      "topic": "Evaluation",
+      "worksheets": [
+        {
+          "file": "Evaluation-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Evaluation-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "7",
       "week": 9,
       "topic": "Control",
       "worksheets": [
@@ -1182,6 +2242,21 @@
         },
         {
           "file": "Control-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "7",
+      "week": 10,
+      "topic": "Logic storytelling",
+      "worksheets": [
+        {
+          "file": "Logic-Storytelling-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Logic-Storytelling-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -1338,6 +2413,126 @@
     },
     {
       "grade": "8",
+      "week": 1,
+      "topic": "Data vs information",
+      "worksheets": [
+        {
+          "file": "Data-Vs-Information-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Data-Vs-Information-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "8",
+      "week": 2,
+      "topic": "Data representation",
+      "worksheets": [
+        {
+          "file": "Data-Representation-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Data-Representation-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "8",
+      "week": 3,
+      "topic": "Encoding",
+      "worksheets": [
+        {
+          "file": "Encoding-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Encoding-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "8",
+      "week": 4,
+      "topic": "Privacy",
+      "worksheets": [
+        {
+          "file": "Privacy-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Privacy-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "8",
+      "week": 5,
+      "topic": "Decomposition",
+      "worksheets": [
+        {
+          "file": "Decomposition-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Decomposition-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "8",
+      "week": 6,
+      "topic": "Decision trees",
+      "worksheets": [
+        {
+          "file": "Decision-Trees-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Decision-Trees-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "8",
+      "week": 7,
+      "topic": "Structures",
+      "worksheets": [
+        {
+          "file": "Structures-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Structures-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "8",
+      "week": 8,
+      "topic": "User design",
+      "worksheets": [
+        {
+          "file": "User-Design-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "User-Design-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "8",
       "week": 9,
       "topic": "Smart devices",
       "worksheets": [
@@ -1347,6 +2542,21 @@
         },
         {
           "file": "Smart-Devices-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "8",
+      "week": 10,
+      "topic": "Scenario",
+      "worksheets": [
+        {
+          "file": "Scenario-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Scenario-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -1503,6 +2713,126 @@
     },
     {
       "grade": "9",
+      "week": 1,
+      "topic": "Digital systems",
+      "worksheets": [
+        {
+          "file": "Digital-Systems-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Digital-Systems-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "9",
+      "week": 2,
+      "topic": "Binary (conceptual)",
+      "worksheets": [
+        {
+          "file": "Binary-Conceptual-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Binary-Conceptual-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "9",
+      "week": 3,
+      "topic": "Processing info",
+      "worksheets": [
+        {
+          "file": "Processing-Info-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Processing-Info-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "9",
+      "week": 4,
+      "topic": "Security risks",
+      "worksheets": [
+        {
+          "file": "Security-Risks-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Security-Risks-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "9",
+      "week": 5,
+      "topic": "Efficiency",
+      "worksheets": [
+        {
+          "file": "Efficiency-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Efficiency-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "9",
+      "week": 6,
+      "topic": "Logic reasoning",
+      "worksheets": [
+        {
+          "file": "Logic-Reasoning-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Logic-Reasoning-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "9",
+      "week": 7,
+      "topic": "Databases",
+      "worksheets": [
+        {
+          "file": "Databases-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Databases-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "9",
+      "week": 8,
+      "topic": "System design",
+      "worksheets": [
+        {
+          "file": "System-Design-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "System-Design-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "9",
       "week": 9,
       "topic": "IoT",
       "worksheets": [
@@ -1512,6 +2842,21 @@
         },
         {
           "file": "IoT-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "9",
+      "week": 10,
+      "topic": "Systems thinking",
+      "worksheets": [
+        {
+          "file": "Systems-Thinking-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Systems-Thinking-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -1668,6 +3013,126 @@
     },
     {
       "grade": "10",
+      "week": 1,
+      "topic": "Architecture basics",
+      "worksheets": [
+        {
+          "file": "Architecture-Basics-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Architecture-Basics-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "10",
+      "week": 2,
+      "topic": "CPU & memory",
+      "worksheets": [
+        {
+          "file": "CPU-Memory-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "CPU-Memory-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "10",
+      "week": 3,
+      "topic": "OS roles",
+      "worksheets": [
+        {
+          "file": "OS-Roles-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "OS-Roles-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "10",
+      "week": 4,
+      "topic": "Networks",
+      "worksheets": [
+        {
+          "file": "Networks-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Networks-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "10",
+      "week": 5,
+      "topic": "Sorting",
+      "worksheets": [
+        {
+          "file": "Sorting-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Sorting-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "10",
+      "week": 6,
+      "topic": "Boolean",
+      "worksheets": [
+        {
+          "file": "Boolean-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Boolean-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "10",
+      "week": 7,
+      "topic": "Modeling",
+      "worksheets": [
+        {
+          "file": "Modeling-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Modeling-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "10",
+      "week": 8,
+      "topic": "Tradeoffs",
+      "worksheets": [
+        {
+          "file": "Tradeoffs-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Tradeoffs-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "10",
       "week": 9,
       "topic": "Impact",
       "worksheets": [
@@ -1677,6 +3142,21 @@
         },
         {
           "file": "Impact-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "10",
+      "week": 10,
+      "topic": "Complex systems",
+      "worksheets": [
+        {
+          "file": "Complex-Systems-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Complex-Systems-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -1833,6 +3313,156 @@
     },
     {
       "grade": "11",
+      "week": 1,
+      "topic": "Computing in society",
+      "worksheets": [
+        {
+          "file": "Computing-In-Society-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Computing-In-Society-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "11",
+      "week": 2,
+      "topic": "Ethics",
+      "worksheets": [
+        {
+          "file": "Ethics-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Ethics-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "11",
+      "week": 3,
+      "topic": "Privacy",
+      "worksheets": [
+        {
+          "file": "Privacy-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Privacy-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "11",
+      "week": 4,
+      "topic": "Encryption",
+      "worksheets": [
+        {
+          "file": "Encryption-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Encryption-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "11",
+      "week": 5,
+      "topic": "Optimization",
+      "worksheets": [
+        {
+          "file": "Optimization-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Optimization-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "11",
+      "week": 6,
+      "topic": "Logic systems",
+      "worksheets": [
+        {
+          "file": "Logic-Systems-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Logic-Systems-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "11",
+      "week": 7,
+      "topic": "Big data",
+      "worksheets": [
+        {
+          "file": "Big-Data-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Big-Data-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "11",
+      "week": 8,
+      "topic": "Product thinking",
+      "worksheets": [
+        {
+          "file": "Product-Thinking-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Product-Thinking-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "11",
+      "week": 9,
+      "topic": "Industry",
+      "worksheets": [
+        {
+          "file": "Industry-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Industry-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "11",
+      "week": 10,
+      "topic": "Modeling",
+      "worksheets": [
+        {
+          "file": "Modeling-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Modeling-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "11",
       "week": 11,
       "topic": "Risk management",
       "worksheets": [
@@ -1977,6 +3607,156 @@
         },
         {
           "file": "EdTech-Business-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "12",
+      "week": 1,
+      "topic": "Evolution of computing",
+      "worksheets": [
+        {
+          "file": "Evolution-Of-Computing-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Evolution-Of-Computing-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "12",
+      "week": 2,
+      "topic": "AI impact",
+      "worksheets": [
+        {
+          "file": "AI-Impact-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "AI-Impact-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "12",
+      "week": 3,
+      "topic": "Cybersecurity",
+      "worksheets": [
+        {
+          "file": "Cybersecurity-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Cybersecurity-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "12",
+      "week": 4,
+      "topic": "Security tradeoffs",
+      "worksheets": [
+        {
+          "file": "Security-Tradeoffs-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Security-Tradeoffs-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "12",
+      "week": 5,
+      "topic": "Limits",
+      "worksheets": [
+        {
+          "file": "Limits-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Limits-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "12",
+      "week": 6,
+      "topic": "Formal logic",
+      "worksheets": [
+        {
+          "file": "Formal-Logic-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Formal-Logic-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "12",
+      "week": 7,
+      "topic": "Data ethics",
+      "worksheets": [
+        {
+          "file": "Data-Ethics-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Data-Ethics-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "12",
+      "week": 8,
+      "topic": "HCI",
+      "worksheets": [
+        {
+          "file": "HCI-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "HCI-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "12",
+      "week": 9,
+      "topic": "Future",
+      "worksheets": [
+        {
+          "file": "Future-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Future-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "12",
+      "week": 10,
+      "topic": "Analysis",
+      "worksheets": [
+        {
+          "file": "Analysis-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Analysis-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -2133,6 +3913,156 @@
     },
     {
       "grade": "DC3A",
+      "week": 1,
+      "topic": "Datos vs información",
+      "worksheets": [
+        {
+          "file": "Datos-Vs-Informacion-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Datos-Vs-Informacion-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3A",
+      "week": 2,
+      "topic": "Representación de datos",
+      "worksheets": [
+        {
+          "file": "Representacion-De-Datos-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Representacion-De-Datos-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3A",
+      "week": 3,
+      "topic": "Codificación",
+      "worksheets": [
+        {
+          "file": "Codificacion-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Codificacion-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3A",
+      "week": 4,
+      "topic": "Privacidad",
+      "worksheets": [
+        {
+          "file": "Privacidad-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Privacidad-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3A",
+      "week": 5,
+      "topic": "Descomposición",
+      "worksheets": [
+        {
+          "file": "Descomposicion-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Descomposicion-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3A",
+      "week": 6,
+      "topic": "Árboles de decisión",
+      "worksheets": [
+        {
+          "file": "Arboles-De-Decision-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Arboles-De-Decision-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3A",
+      "week": 7,
+      "topic": "Estructuras",
+      "worksheets": [
+        {
+          "file": "Estructuras-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Estructuras-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3A",
+      "week": 8,
+      "topic": "Diseño para el usuario",
+      "worksheets": [
+        {
+          "file": "Diseno-Para-El-Usuario-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Diseno-Para-El-Usuario-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3A",
+      "week": 9,
+      "topic": "Dispositivos inteligentes",
+      "worksheets": [
+        {
+          "file": "Dispositivos-Inteligentes-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Dispositivos-Inteligentes-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3A",
+      "week": 10,
+      "topic": "Escenario",
+      "worksheets": [
+        {
+          "file": "Escenario-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Escenario-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3A",
       "week": 11,
       "topic": "Problemas del sistema",
       "worksheets": [
@@ -2283,15 +4213,150 @@
     },
     {
       "grade": "DC3B",
+      "week": 1,
+      "topic": "Fundamentos de arquitectura",
+      "worksheets": [
+        {
+          "file": "Fundamentos-De-Arquitectura-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Fundamentos-De-Arquitectura-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3B",
+      "week": 2,
+      "topic": "CPU y memoria",
+      "worksheets": [
+        {
+          "file": "CPU-Y-Memoria-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "CPU-Y-Memoria-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3B",
+      "week": 3,
+      "topic": "Funciones del sistema operativo",
+      "worksheets": [
+        {
+          "file": "Funciones-Del-Sistema-Operativo-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Funciones-Del-Sistema-Operativo-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3B",
+      "week": 4,
+      "topic": "Redes",
+      "worksheets": [
+        {
+          "file": "Redes-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Redes-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3B",
+      "week": 5,
+      "topic": "Ordenamiento",
+      "worksheets": [
+        {
+          "file": "Ordenamiento-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Ordenamiento-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3B",
+      "week": 6,
+      "topic": "Lógica booleana",
+      "worksheets": [
+        {
+          "file": "Logica-Booleana-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Logica-Booleana-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3B",
+      "week": 7,
+      "topic": "Modelado",
+      "worksheets": [
+        {
+          "file": "Modelado-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Modelado-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3B",
+      "week": 8,
+      "topic": "Compromisos",
+      "worksheets": [
+        {
+          "file": "Compromisos-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Compromisos-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3B",
       "week": 9,
       "topic": "Impacto",
       "worksheets": [
         {
-          "file": "Technology-Impact-Social-Worksheet.html",
+          "file": "Impacto-Social-Worksheet.html",
           "type": "social"
         },
         {
-          "file": "Technology-Impact-Technical-Worksheet.html",
+          "file": "Impacto-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3B",
+      "week": 10,
+      "topic": "Sistemas complejos",
+      "worksheets": [
+        {
+          "file": "Sistemas-Complejos-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Sistemas-Complejos-Technical-Worksheet.html",
           "type": "technical"
         }
       ]

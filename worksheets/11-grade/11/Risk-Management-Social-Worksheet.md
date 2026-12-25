@@ -61,7 +61,7 @@ Talking about risks can create anxiety—or build trust. Hiding known gaps often
 
 **Real-life scenario:** An audit finds unencrypted student health forms on a shared drive. Leadership waits “until after open house” to avoid bad press. A screenshot leaks on social media with exaggerated claims. Trust collapses faster than a controlled disclosure would have.
 
-**Critical thinking:** Draft 2–3 sentences of an honest, non-panic update to families when a serious data-handling gap is found.
+**Do this:** Draft 2–3 sentences of an honest, non-panic update to families when a serious data-handling gap is found.
 
 _________________________________________
 
@@ -86,6 +86,8 @@ _________________________________________
 ---
 
 ## Part 5 – Stakeholder risk board (about 5 minutes)
+
+A stakeholder board connects risks, affected people, owners and communication actions.
 
 **Do this:**
 

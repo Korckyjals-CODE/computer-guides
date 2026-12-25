@@ -99,6 +99,8 @@ _________________________________________
 
 ## Part 5 – Draw a safe-use checklist (about 5 minutes)
 
+A checklist helps you remember the safe steps before and after using a device.
+
 **Do this:**
 
 1. **Draw yourself** using a device safely. Label three safe steps (sit well, private password, think before click).

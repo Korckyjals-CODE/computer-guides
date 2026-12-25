@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – A tool for everyone (about 5 minutes)
 
+Patient practice and helpful feedback let everyone improve their accuracy at their own pace.
+
 **Do this:** Draw a person using a tool that helps them use the computer.
 
 ```

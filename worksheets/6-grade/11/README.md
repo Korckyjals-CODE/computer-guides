@@ -29,3 +29,5 @@
 - Help peers without taking over the whole fix.
 - Propose fair team habits under time pressure.
 - Design a class helper poster.
+
+- **Troubleshooting-Steps-Technical-Worksheet.pdf** — Printable PDF.

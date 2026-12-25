@@ -95,6 +95,8 @@ _________________________________________
 
 ## Part 5 – Station audit sketch (about 5 minutes)
 
+A station audit sketch shows where posture, reach and breaks can reduce strain.
+
 **Do this:** Sketch your usual station. Mark 3 adjustments (arrows) you can make this week—even low-cost ones.
 
 ```

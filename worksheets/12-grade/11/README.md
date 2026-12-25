@@ -28,3 +28,5 @@
 - Assign outage roles; plan for unequal impact.
 - Argue for drills and transparent communication.
 - Outline a community resilience board.
+
+- **System-Resilience-Technical-Worksheet.pdf** — Printable PDF.

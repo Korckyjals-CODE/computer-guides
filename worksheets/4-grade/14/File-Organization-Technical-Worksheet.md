@@ -97,6 +97,8 @@ _________________________________________
 
 ## Part 5 – My folder tree (about 5 minutes)
 
+Organizing files by purpose makes them easier to find and keeps unrelated work apart.
+
 **Do this:** Draw a folder tree with one main folder and three subfolders.
 
 ```

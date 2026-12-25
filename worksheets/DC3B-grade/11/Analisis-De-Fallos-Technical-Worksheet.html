@@ -38,7 +38,8 @@
       .part, .scenario-box, .sketch-box, .checklist-wrapper { page-break-inside: avoid; break-inside: avoid; }
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
-  </style>
+  @page { size: letter; margin: 0.5in; } @media print {body {padding:0;line-height:1.4} h2 {margin-top:.9rem;margin-bottom:.35rem;break-after:avoid} .subtitle{margin-bottom:.65rem}.student-info{margin-bottom:.8rem;padding:.45rem .7rem}.intro-box{margin:.65rem 0;padding:.5rem .7rem} p{margin:.6em 0}.footer{margin-top:.65rem}.part,table,.sketch-box{break-inside:avoid;page-break-inside:avoid;print-color-adjust:exact;-webkit-print-color-adjust:exact}}@media print { .closing-block { break-inside: avoid; page-break-inside: avoid; } }
+</style>
 </head>
 <body>
 
@@ -61,97 +62,11 @@
     </ul>
   </div>
 
-  <div class="part">
-    <h2>Parte 1 – Qué aprenderás <span class="time">(unos 3 minutos)</span></h2>
-    <p><strong>Qué aprenderás:</strong> El <strong>análisis de fallos</strong> investiga por qué un sistema dejó de funcionar como se esperaba. Aprenderás a separar <strong>síntomas</strong> de <strong>causas</strong>, reunir <strong>evidencia</strong>, buscar la <strong>causa raíz</strong> y registrar hallazgos para que el fallo no se repita.</p>
-    <p><strong>Haz esto:</strong></p>
-    <ol>
-      <li><strong>Describe un fallo</strong> que hayas visto (app que no abre, impresora muda, Wi-Fi intermitente, etc.).<br><span class="fill-line"></span></li>
-      <li><strong>Escribe el síntoma</strong> que se notó primero (lo que la persona vio o no pudo hacer).<br><span class="fill-line"></span></li>
-    </ol>
-  </div>
-
-  <div class="part">
-    <h2>Parte 2 – Síntoma frente a causa <span class="time">(unos 5 minutos)</span></h2>
-    <p>Un <strong>síntoma</strong> es lo que se observa (pantalla negra, mensaje de error, lentitud). Una <strong>causa</strong> es lo que lo provoca (cable suelto, actualización incompleta, disco lleno). Tratar solo el síntoma puede ocultar el problema real.</p>
-    <div class="scenario-box">
-      <strong>Escenario de la vida real:</strong> Varios equipos del laboratorio se reinician solos. Alguien propone “bajar el brillo de la pantalla” porque notó que se calientan. El brillo no explica reinicios en varios equipos a la vez.
-    </div>
-    <p><strong>Comenta con un compañero o escribe tu reflexión:</strong> ¿Por qué bajar el brillo ataca un síntoma posible y no una causa raíz compartida?</p>
-    <p><span class="fill-line"></span><br><span class="fill-line"></span></p>
-    <p><strong>Haz esto:</strong> Clasifica cada afirmación como <strong>Síntoma</strong> o <strong>Causa posible</strong>.</p>
-    <table>
-      <thead><tr><th>Afirmación</th><th>Tipo</th></tr></thead>
-      <tbody>
-        <tr><td>Aparece el mensaje “disco casi lleno”</td><td><span class="fill-line"></span></td></tr>
-        <tr><td>La carpeta de descargas ocupa casi todo el disco</td><td><span class="fill-line"></span></td></tr>
-        <tr><td>La impresora no responde</td><td><span class="fill-line"></span></td></tr>
-        <tr><td>El cable USB de la impresora está medio desconectado</td><td><span class="fill-line"></span></td></tr>
-      </tbody>
-    </table>
-  </div>
-
-  <div class="part">
-    <h2>Parte 3 – Evidencia y causa raíz <span class="time">(unos 5 minutos)</span></h2>
-    <p>La <strong>evidencia</strong> son hechos comprobables: códigos de error, hora del fallo, equipos afectados, cambios recientes, capturas o notas. La <strong>causa raíz</strong> es la condición que, si se corrige, evita que el mismo fallo vuelva. Pregunta “¿por qué?” varias veces, pero solo con datos, no con culpas.</p>
-    <div class="scenario-box">
-      <strong>Escenario de la vida real:</strong> Solo falla el inicio de sesión después de las 8:00. El mensaje dice “servidor no disponible”. Ayer se instaló una actualización en el servidor y no se reinició el servicio de autenticación.
-    </div>
-    <p><strong>Pensamiento crítico:</strong> ¿Qué evidencia ya tienes y qué dato pedirías antes de concluir la causa raíz?</p>
-    <p><span class="fill-line"></span><br><span class="fill-line"></span></p>
-    <p><strong>Haz esto:</strong> Escribe tres piezas de evidencia que reunirías ante el reporte “el sistema va lento”.</p>
-    <ol>
-      <li><span class="fill-line"></span></li>
-      <li style="margin-top:0.35rem;"><span class="fill-line"></span></li>
-      <li style="margin-top:0.35rem;"><span class="fill-line"></span></li>
-    </ol>
-  </div>
-
-  <div class="part">
-    <h2>Parte 4 – Métodos: 5 porqués y línea de tiempo <span class="time">(unos 5 minutos)</span></h2>
-    <p>Dos métodos útiles: los <strong>5 porqués</strong> (encadenar “¿por qué?” hasta una causa accionable) y la <strong>línea de tiempo</strong> (ordenar síntomas, cambios y pruebas). Ambos requieren anotar resultados; sin registro, el análisis se pierde.</p>
-    <div class="scenario-box">
-      <strong>Escenario de la vida real:</strong> Un estudiante responde al primer “¿por qué no imprime?” con “porque la impresora está rota” y deja de investigar. No revisó cola de impresión, cable ni mensaje de error.
-    </div>
-    <p><strong>Haz esto:</strong> Marca <strong>Útil para el análisis</strong> o <strong>Débil / incompleto</strong>.</p>
-    <table>
-      <thead><tr><th>Acción</th><th>Valor</th></tr></thead>
-      <tbody>
-        <tr><td>Anotar hora del fallo y mensaje exacto</td><td><span class="fill-line"></span></td></tr>
-        <tr><td>Culpar a “la mala suerte” sin más datos</td><td><span class="fill-line"></span></td></tr>
-        <tr><td>Ordenar en una línea: cambio → síntoma → prueba</td><td><span class="fill-line"></span></td></tr>
-      </tbody>
-    </table>
-    <p><strong>Escribe una cadena corta de 3 “porqués”</strong> para: “la presentación no se abre en el proyector”.</p>
-    <p><span class="fill-line"></span><br><span class="fill-line"></span><br><span class="fill-line"></span></p>
-  </div>
-
-  <div class="part">
-    <h2>Parte 5 – Mapa de análisis de fallos <span class="time">(unos 5 minutos)</span></h2>
-    <p><strong>Haz esto:</strong></p>
-    <ol>
-      <li><strong>Dibuja un flujo</strong>: Observar síntoma → Reunir evidencia → Separar síntoma/causa → 5 porqués o línea de tiempo → Causa raíz → Corrección y registro.</li>
-    </ol>
-    <div class="sketch-box"></div>
-    <ol start="2">
-      <li><strong>Marca el paso</strong> que más se salta en tu entorno y explica por qué importa documentarlo.<br><span class="fill-line"></span><br><span class="fill-line"></span></li>
-    </ol>
-  </div>
-
-  <div class="part checklist-wrapper">
-    <h2>Parte 6 – Comprueba lo aprendido <span class="time">(unos 2 minutos)</span></h2>
-    <p><strong>Lista de comprobación.</strong> Marca con una ✓ cuando la afirmación sea cierta para ti.</p>
-    <ul class="checklist">
-      <li>□ Puedo explicar qué es el <strong>análisis de fallos</strong> y dar un ejemplo.</li>
-      <li>□ Distingo <strong>síntoma</strong> de <strong>causa</strong> con ejemplos claros.</li>
-      <li>□ Sé qué <strong>evidencia</strong> reunir antes de afirmar una causa raíz.</li>
-      <li>□ Puedo usar <strong>5 porqués</strong> o una <strong>línea de tiempo</strong> de forma básica.</li>
-      <li>□ Puedo esbozar un flujo de análisis y registrar hallazgos.</li>
-    </ul>
-    <p>Cuando tengas todas las casillas marcadas, has repasado las ideas principales de esta hoja de trabajo.</p>
-  </div>
-
-  <p class="footer">Hoja de trabajo sobre análisis de fallos. Tema central: Síntomas, evidencia y causa raíz. Área tecnológica principal: Sistemas / confiabilidad y diagnóstico.</p>
-
-</body>
-</html>
+<div class="part"><h2>Parte 1 – Qué aprenderás <span class="time">(unos 3 minutos)</span></h2><p>Un <strong>fallo</strong> ocurre cuando algo deja de cumplir su función. Un <strong>síntoma</strong> es lo que notas; una <strong>causa</strong> es una explicación que se debe comprobar.</p><p><strong>Haz esto:</strong> Dibuja o escribe un síntoma de una bocina que no suena.</p><p><span class="fill-line"></span><br><span class="fill-line"></span></p></div>
+<div class="part"><h2>Parte 2 – Hechos y causas <span class="time">(unos 5 minutos)</span></h2><p>No sabemos la causa solo por observar un síntoma. Conviene registrar evidencia antes de decidir.</p><div class="scenario-box"><strong>Escenario de la vida real:</strong> Una aplicación muestra una rueda de espera y no responde al clic.</div><p>Piensa: ¿Cuál es el hecho que puedes observar?</p><p><span class="fill-line"></span><br><span class="fill-line"></span></p><p><strong>Haz esto:</strong> Rodea una opción por fila.</p><table><thead><tr><th>Situación</th><th>Marca una opción</th></tr></thead><tbody><tr><td>La rueda sigue girando</td><td>Hecho / Suposición</td></tr><tr><td>El equipo está roto para siempre</td><td>Hecho / Suposición</td></tr><tr><td>La pantalla muestra un aviso</td><td>Hecho / Suposición</td></tr></tbody></table></div>
+<div class="part"><h2>Parte 3 – Una prueba a la vez <span class="time">(unos 5 minutos)</span></h2><p>Realiza únicamente pruebas seguras, con ayuda del docente cuando sea necesario.</p><div class="scenario-box"><strong>Escenario de la vida real:</strong> El teclado escribe letras, pero una actividad no acepta el espacio.</div><p>Piensa: ¿Qué información falta para saber la causa?</p><p><span class="fill-line"></span><br><span class="fill-line"></span></p><p><strong>Haz esto:</strong> Marca: anotar el aviso / desmontar el teclado.</p><p><span class="fill-line"></span><br><span class="fill-line"></span></p></div>
+<div class="part"><h2>Parte 4 – Aprender del fallo <span class="time">(unos 5 minutos)</span></h2><p>Comparar lo esperado con lo que ocurrió ayuda a prevenir otro fallo.</p><div class="scenario-box"><strong>Escenario de la vida real:</strong> Una actividad debía guardarse, pero al volver no se ve el dibujo.</div><p><strong>Haz esto:</strong> Describe lo esperado, lo observado y el siguiente paso seguro.</p><p><span class="fill-line"></span><br><span class="fill-line"></span></p></div>
+<div class="closing-block">
+<div class="part"><h2>Parte 5 – Ficha de evidencias <span class="time">(unos 5 minutos)</span></h2><p>Una ficha sencilla separa los hechos de las posibles causas y de la próxima acción.</p><p><strong>Haz esto:</strong> Dibuja tres casillas: hecho, posible causa, próximo paso.</p><div class="sketch-box"></div><p>Escribe o dibuja un ejemplo en cada casilla.</p><p><span class="fill-line"></span><br><span class="fill-line"></span></p></div>
+<div class="part checklist-wrapper"><h2>Parte 6 – Comprueba lo aprendido <span class="time">(unos 2 minutos)</span></h2><p>Lista de comprobación. Marca las afirmaciones que sean ciertas para ti.</p><ul class="checklist"><li>□ Identifico un fallo.</li><li>□ Distingo hecho y suposición.</li><li>□ Registro evidencia.</li><li>□ Elijo una prueba segura.</li><li>□ Puedo explicar mi ficha.</li></ul><p>Cuando tengas todas las casillas marcadas, has repasado las ideas principales de esta hoja de trabajo.</p></div><p class="footer">Hoja de trabajo sobre análisis de fallos. Tema central: análisis de fallos. Área tecnológica principal: Sistemas / soporte y confiabilidad.</p></div>
+</body></html>

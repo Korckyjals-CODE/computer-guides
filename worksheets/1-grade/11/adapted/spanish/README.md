@@ -52,3 +52,7 @@ Temas: compartir, decir a un adulto, reglas justas, cartel de la clase.
 **Técnica:** cuidar = segura; toque suave; bebidas lejos; dos manos; dibujar o señalar un consejo.
 
 **Social:** de toda la clase; dejar lista; decir a un adulto; regla justa; cartel corto.
+
+- **Cuidado-De-La-Computadora-Social-Worksheet.pdf** — PDF listo para imprimir.
+
+- **Cuidado-De-La-Computadora-Tecnica-Worksheet.pdf** — PDF listo para imprimir.

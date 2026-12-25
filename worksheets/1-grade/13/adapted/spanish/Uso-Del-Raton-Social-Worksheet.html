@@ -20,7 +20,7 @@
     .fill-line { border-bottom: 1px solid #999; min-height: 1.5em; display: block; }
     .scenario-box { background: #f5f5f5; border-left: 3px solid #1a5276; padding: 0.5rem 1rem; margin: 0.75rem 0; font-size: 1rem; }
     .sketch-box { border: 2px solid #999; min-height: 140px; margin: 0.5rem 0; background: #fafafa; position: relative; }
-    .sketch-hint { position: absolute; top: 0.4rem; left: 0.6rem; font-size: 0.8rem; color: #888; }
+    .sketch-hint { display: block; padding: 0.4rem 0.6rem; font-size: 0.8rem; color: #888; }
     .checklist { list-style: none; padding-left: 0; }
     .checklist li { margin: 0.45rem 0; }
     .student-info {
@@ -34,7 +34,7 @@
       flex: 1 1 140px; border: 2px solid #bbb; border-radius: 8px; padding: 0.6rem; text-align: center;
       min-width: 120px; background: #fff;
     }
-    .choice .label { display: block; margin-top: 0.35rem; font-weight: 600; font-size: 0.95rem; }
+    .choice .label { display: block; margin-top: 0.35rem; font-weight: 600; font-size: 1.05rem; }
     .choice .circle-hint { display: block; margin-top: 0.25rem; font-size: 0.8rem; color: #666; }
     .icon { display: inline-block; vertical-align: middle; }
     .icon svg { width: 64px; height: 64px; stroke: #1a5276; fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
@@ -58,7 +58,16 @@
       }
       .choice { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
-</style>
+
+ @media print {
+ body { line-height: 1.33; }
+ h2 { margin-top: 0.7rem; margin-bottom: 0.32rem; }
+ p { margin-top:0.4rem; margin-bottom:0.4rem; }
+ .picto-row, .scenario-box, table.simple { margin-top:0.45rem; margin-bottom:0.45rem; }
+ .choice { padding: 0.38rem; }
+ .footer { margin-top:0.75rem; }
+ }
+ </style>
 </head>
 <body>
 
@@ -82,58 +91,118 @@
   </div>
 
   <div class="part">
-    <h2>Parte 1 – Qué vas a aprender <span class="time">(unos 3 minutos)</span></h2>
+    <h2>Parte 1 – Qué vas a aprender <span class="time">(unos 3 minutos)</span>
+</h2>
     <p><strong>Qué vas a aprender:</strong> Usamos el ratón con amigos. Hacemos <strong>turnos</strong> y lo cuidamos.</p>
-    <p class="pair"><span class="icon "><svg viewBox="0 0 64 64"><circle cx="20" cy="22" r="7"/><path d="M8 50 v-8 a12 10 0 0 1 24 0 v8"/><circle cx="46" cy="22" r="7"/><path d="M34 50 v-8 a12 10 0 0 1 24 0 v8"/></svg></span><span class="icon "><svg viewBox="0 0 64 64"><rect x="20" y="10" width="24" height="44" rx="12"/><line x1="32" y1="10" x2="32" y2="30"/><line x1="20" y1="30" x2="44" y2="30"/><line x1="32" y1="16" x2="32" y2="22"/></svg></span><span>Mira: dos amigos y un ratón.</span></p>
+    <p class="pair"><span class="icon "><svg viewbox="0 0 64 64"><circle cx="20" cy="22" r="7"></circle><path d="M8 50 v-8 a12 10 0 0 1 24 0 v8"></path><circle cx="46" cy="22" r="7"></circle><path d="M34 50 v-8 a12 10 0 0 1 24 0 v8"></path></svg></span><span class="icon "><svg viewbox="0 0 64 64"><rect x="20" y="10" width="24" height="44" rx="12"></rect><line x1="32" y1="10" x2="32" y2="30"></line><line x1="20" y1="30" x2="44" y2="30"></line><line x1="32" y1="16" x2="32" y2="22"></line></svg></span><span>Mira: dos amigos y un ratón.</span></p>
     <p><span class="do-this">Haz esto:</span> ¿Compartes con tus amigos?</p>
-    <div class="picto-row"><div class="choice"><span class="icon "><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="22"/><path d="M20 33 l8 8 16-18"/></svg></span><span class="label">Sí <span class="big-circle"></span></span></div><div class="choice"><span class="icon bad"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="22"/><line x1="22" y1="22" x2="42" y2="42"/><line x1="42" y1="22" x2="22" y2="42"/></svg></span><span class="label">No <span class="big-circle"></span></span></div></div>
+    <div class="picto-row">
+<div class="choice">
+<span class="icon "><svg viewbox="0 0 64 64"><circle cx="32" cy="32" r="22"></circle><path d="M20 33 l8 8 16-18"></path></svg></span><span class="label">Sí <span class="big-circle"></span></span>
+</div>
+<div class="choice">
+<span class="icon"><svg viewbox="0 0 64 64"><circle cx="32" cy="32" r="22"></circle><line x1="22" y1="22" x2="42" y2="42"></line><line x1="42" y1="22" x2="22" y2="42"></line></svg></span><span class="label">No <span class="big-circle"></span></span>
+</div>
+</div>
   </div>
 
   <div class="part">
-    <h2>Parte 2 – Turnos <span class="time">(unos 5 minutos)</span></h2>
+    <h2>Parte 2 – Turnos <span class="time">(unos 5 minutos)</span>
+</h2>
     <p>En la escuela, a veces hay un solo ratón. Los amigos hacen <strong>turnos</strong>. Así todos pueden usarlo.</p>
-    <div class="scenario-box"><strong>Historia:</strong> Ana y Leo quieren el ratón. Primero Ana. Después Leo.</div>
+    <div class="scenario-box">
+<strong>Historia:</strong> Ana y Leo quieren el ratón. Primero Ana. Después Leo.</div>
     <p><span class="do-this">Haz esto:</span> Encierra lo que es <strong>justo</strong>.</p>
-    <div class="picto-row"><div class="choice"><span class="icon "><svg viewBox="0 0 64 64"><circle cx="20" cy="22" r="7"/><path d="M8 50 v-8 a12 10 0 0 1 24 0 v8"/><circle cx="46" cy="22" r="7"/><path d="M34 50 v-8 a12 10 0 0 1 24 0 v8"/></svg></span><span class="label">Hacemos turnos <span class="big-circle"></span></span></div><div class="choice"><span class="icon bad"><svg viewBox="0 0 64 64"><rect x="18" y="26" width="28" height="20" rx="6"/><line x1="12" y1="12" x2="20" y2="20"/><line x1="52" y1="12" x2="44" y2="20"/></svg></span><span class="label">Quitar el ratón — ¡No! <span class="big-circle"></span></span></div></div>
+    <div class="picto-row">
+<div class="choice">
+<span class="icon"><svg viewbox="0 0 64 64"><rect x="8" y="24" width="27" height="25" rx="9"></rect><path d="M22 25v12 M35 29h19 M48 20l9 9-9 9"></path></svg></span><span class="label">Quitar el ratón <span class="big-circle"></span></span>
+</div>
+<div class="choice">
+<span class="icon "><svg viewbox="0 0 64 64"><circle cx="20" cy="22" r="7"></circle><path d="M8 50 v-8 a12 10 0 0 1 24 0 v8"></path><circle cx="46" cy="22" r="7"></circle><path d="M34 50 v-8 a12 10 0 0 1 24 0 v8"></path></svg></span><span class="label">Hacemos turnos <span class="big-circle"></span></span>
+</div>
+</div>
     <p><span class="do-this">Haz esto:</span> Dibuja una carita feliz de un amigo que espera su turno.</p>
     <div class="sketch-box" style="min-height:90px"><span class="sketch-hint">Dibuja aquí</span></div>
   </div>
 
   <div class="part">
-    <h2>Parte 3 – Cuidar el ratón <span class="time">(unos 5 minutos)</span></h2>
+    <h2>Parte 3 – Cuidar el ratón <span class="time">(unos 5 minutos)</span>
+</h2>
     <p>El ratón se puede romper si se cae o si lo golpeamos. Lo cuidamos con manos <strong>limpias</strong> y clics <strong>suaves</strong>.</p>
-    <div class="scenario-box"><strong>Historia:</strong> Sam deja caer el ratón al piso. Ya no funciona.</div>
+    <div class="scenario-box">
+<strong>Historia:</strong> Sam deja caer el ratón al piso. Ya no funciona.</div>
     <p><span class="do-this">Haz esto:</span> Encierra la forma de <strong>cuidar</strong>.</p>
-    <div class="picto-row"><div class="choice"><span class="icon "><svg viewBox="0 0 64 64"><path d="M28 50 V28 c0-6 4-10 8-10 s8 4 8 10 v8"/><path d="M28 36 c-4 0-8 3-8 7 v7 h24 v-4"/></svg></span><span class="label">Mano suave <span class="big-circle"></span></span></div><div class="choice"><span class="icon bad"><svg viewBox="0 0 64 64"><path d="M14 36 h36 v14 H14 Z"/><path d="M32 8 v16 M24 16 l8 10 8 -10"/></svg></span><span class="label">Tirarlo — ¡No! <span class="big-circle"></span></span></div><div class="choice"><span class="icon bad"><svg viewBox="0 0 64 64"><rect x="18" y="26" width="28" height="20" rx="6"/><line x1="12" y1="12" x2="20" y2="20"/><line x1="52" y1="12" x2="44" y2="20"/></svg></span><span class="label">Golpearlo — ¡No! <span class="big-circle"></span></span></div></div>
+    <div class="picto-row">
+<div class="choice">
+<span class="icon "><svg viewbox="0 0 64 64"><path d="M28 50 V28 c0-6 4-10 8-10 s8 4 8 10 v8"></path><path d="M28 36 c-4 0-8 3-8 7 v7 h24 v-4"></path></svg></span><span class="label">Mano suave <span class="big-circle"></span></span>
+</div>
+<div class="choice">
+<span class="icon"><svg viewbox="0 0 64 64"><path d="M14 36 h36 v14 H14 Z"></path><path d="M32 8 v16 M24 16 l8 10 8 -10"></path></svg></span><span class="label">Tirarlo <span class="big-circle"></span></span>
+</div>
+<div class="choice">
+<span class="icon"><svg viewbox="0 0 64 64"><rect x="18" y="26" width="28" height="20" rx="6"></rect><line x1="12" y1="12" x2="20" y2="20"></line><line x1="52" y1="12" x2="44" y2="20"></line></svg></span><span class="label">Golpearlo <span class="big-circle"></span></span>
+</div>
+</div>
     <table class="simple">
-      <thead><tr><th>Dibujo</th><th>¿Cuidar?</th></tr></thead>
+      <thead><tr>
+<th>Dibujo</th>
+<th>¿Cuidar?</th>
+</tr></thead>
       <tbody>
-        <tr><td><span class="icon "><svg viewBox="0 0 64 64"><path d="M28 50 V28 c0-6 4-10 8-10 s8 4 8 10 v8"/><path d="M28 36 c-4 0-8 3-8 7 v7 h24 v-4"/></svg></span></td><td>Sí · No</td></tr>
-        <tr><td><span class="icon bad"><svg viewBox="0 0 64 64"><rect x="18" y="26" width="28" height="20" rx="6"/><line x1="12" y1="12" x2="20" y2="20"/><line x1="52" y1="12" x2="44" y2="20"/></svg></span></td><td>Sí · No</td></tr>
+        <tr>
+<td><span class="icon "><svg viewbox="0 0 64 64"><path d="M28 50 V28 c0-6 4-10 8-10 s8 4 8 10 v8"></path><path d="M28 36 c-4 0-8 3-8 7 v7 h24 v-4"></path></svg></span></td>
+<td>Sí · No</td>
+</tr>
+        <tr>
+<td><span class="icon"><svg viewbox="0 0 64 64"><rect x="18" y="26" width="28" height="20" rx="6"></rect><line x1="12" y1="12" x2="20" y2="20"></line><line x1="52" y1="12" x2="44" y2="20"></line></svg></span></td>
+<td>Sí · No</td>
+</tr>
       </tbody>
     </table>
     <p><span class="do-this">Haz esto:</span> Encierra Sí o No en cada fila.</p>
   </div>
 
   <div class="part">
-    <h2>Parte 4 – Ayudar a un amigo <span class="time">(unos 5 minutos)</span></h2>
+    <h2>Parte 4 – Ayudar a un amigo <span class="time">(unos 5 minutos)</span>
+</h2>
     <p>A veces un amigo no puede encontrar la flechita. Lo ayudamos con palabras <strong>amables</strong> y con <strong>paciencia</strong>.</p>
-    <div class="scenario-box"><strong>Historia:</strong> Zoe no encuentra la flechita. Su amiga le dice: “Mira aquí, yo te enseño”.</div>
+    <div class="scenario-box">
+<strong>Historia:</strong> Zoe no encuentra la flechita. Su amiga le dice: “Mira aquí, yo te enseño”.</div>
     <p><span class="do-this">Haz esto:</span> Encierra la ayuda amable.</p>
-    <div class="picto-row"><div class="choice"><span class="icon "><svg viewBox="0 0 64 64"><path d="M32 52 C8 36 12 14 26 16 C30 17 32 21 32 21 C32 21 34 17 38 16 C52 14 56 36 32 52 Z"/></svg></span><span class="label">Enseñar con paciencia <span class="big-circle"></span></span></div><div class="choice"><span class="icon bad"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="22"/><line x1="22" y1="22" x2="42" y2="42"/><line x1="42" y1="22" x2="22" y2="42"/></svg></span><span class="label">Quitar el ratón <span class="big-circle"></span></span></div></div>
+    <div class="picto-row">
+<div class="choice">
+<span class="icon"><svg viewbox="0 0 64 64"><rect x="8" y="24" width="27" height="25" rx="9"></rect><path d="M22 25v12 M35 29h19 M48 20l9 9-9 9"></path></svg></span><span class="label">Quitar el ratón <span class="big-circle"></span></span>
+</div>
+<div class="choice">
+<span class="icon "><svg viewbox="0 0 64 64"><path d="M32 52 C8 36 12 14 26 16 C30 17 32 21 32 21 C32 21 34 17 38 16 C52 14 56 36 32 52 Z"></path></svg></span><span class="label">Enseñar con paciencia <span class="big-circle"></span></span>
+</div>
+</div>
     <p><span class="do-this">Haz esto:</span> Escribe una palabra amable: <span class="fill-line"></span></p>
   </div>
 
   <div class="part">
-    <h2>Parte 5 – Dibuja a tus amigos <span class="time">(unos 5 minutos)</span></h2>
+    <h2>Parte 5 – Dibuja a tus amigos <span class="time">(unos 5 minutos)</span>
+</h2>
+<p>Compartir el ratón da a cada amigo su turno.</p>
     <p><span class="do-this">Haz esto:</span> Dibuja a dos amigos con un ratón. Que se vean felices.</p>
     <div class="sketch-box"><span class="sketch-hint">Dibuja aquí</span></div>
     <p>Encierra tu regla:</p>
-    <div class="picto-row"><div class="choice"><span class="icon "><svg viewBox="0 0 64 64"><circle cx="20" cy="22" r="7"/><path d="M8 50 v-8 a12 10 0 0 1 24 0 v8"/><circle cx="46" cy="22" r="7"/><path d="M34 50 v-8 a12 10 0 0 1 24 0 v8"/></svg></span><span class="label">Hacer turnos <span class="big-circle"></span></span></div><div class="choice"><span class="icon "><svg viewBox="0 0 64 64"><path d="M32 52 C8 36 12 14 26 16 C30 17 32 21 32 21 C32 21 34 17 38 16 C52 14 56 36 32 52 Z"/></svg></span><span class="label">Ayudar <span class="big-circle"></span></span></div><div class="choice"><span class="icon "><svg viewBox="0 0 64 64"><path d="M28 50 V28 c0-6 4-10 8-10 s8 4 8 10 v8"/><path d="M28 36 c-4 0-8 3-8 7 v7 h24 v-4"/></svg></span><span class="label">Cuidar el ratón <span class="big-circle"></span></span></div></div>
+    <div class="picto-row">
+<div class="choice">
+<span class="icon "><svg viewbox="0 0 64 64"><circle cx="20" cy="22" r="7"></circle><path d="M8 50 v-8 a12 10 0 0 1 24 0 v8"></path><circle cx="46" cy="22" r="7"></circle><path d="M34 50 v-8 a12 10 0 0 1 24 0 v8"></path></svg></span><span class="label">Hacer turnos <span class="big-circle"></span></span>
+</div>
+<div class="choice">
+<span class="icon "><svg viewbox="0 0 64 64"><path d="M32 52 C8 36 12 14 26 16 C30 17 32 21 32 21 C32 21 34 17 38 16 C52 14 56 36 32 52 Z"></path></svg></span><span class="label">Ayudar <span class="big-circle"></span></span>
+</div>
+<div class="choice">
+<span class="icon "><svg viewbox="0 0 64 64"><path d="M28 50 V28 c0-6 4-10 8-10 s8 4 8 10 v8"></path><path d="M28 36 c-4 0-8 3-8 7 v7 h24 v-4"></path></svg></span><span class="label">Cuidar el ratón <span class="big-circle"></span></span>
+</div>
+</div>
   </div>
 
   <div class="part checklist-wrapper">
-    <h2>Parte 6 – Revisa lo que aprendiste <span class="time">(unos 2 minutos)</span></h2>
+    <h2>Parte 6 – Revisa lo que aprendiste <span class="time">(unos 2 minutos)</span>
+</h2>
     <p><strong>Lista.</strong> Marca ✓ si es verdad para ti.</p>
     <ul class="checklist">
       <li>□ Sé que los amigos hacen <strong>turnos</strong>.</li>
@@ -143,9 +212,9 @@
       <li>□ Puedo decir una regla para compartir la computadora.</li>
     </ul>
     <p>Cuando todas las casillas tengan ✓, revisaste las ideas importantes.</p>
-  </div>
-
   <p class="footer">Hoja de Uso del ratón (Social, adaptada). Tema central: Usar el ratón. Área: Computadoras (dispositivos de entrada).</p>
 
-</body>
+</div>
+
+  </body>
 </html>

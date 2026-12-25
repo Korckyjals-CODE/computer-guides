@@ -20,7 +20,7 @@
     .fill-line { border-bottom: 1px solid #999; min-height: 1.5em; display: block; }
     .scenario-box { background: #f5f5f5; border-left: 3px solid #1a5276; padding: 0.5rem 1rem; margin: 0.75rem 0; font-size: 1rem; }
     .sketch-box { border: 2px solid #999; min-height: 140px; margin: 0.5rem 0; background: #fafafa; position: relative; }
-    .sketch-hint { position: absolute; top: 0.4rem; left: 0.6rem; font-size: 0.8rem; color: #888; }
+    .sketch-hint { display: block; padding: 0.4rem 0.6rem; font-size: 0.8rem; color: #888; }
     .checklist { list-style: none; padding-left: 0; }
     .checklist li { margin: 0.45rem 0; }
     .student-info {
@@ -34,7 +34,7 @@
       flex: 1 1 140px; border: 2px solid #bbb; border-radius: 8px; padding: 0.6rem; text-align: center;
       min-width: 120px; background: #fff;
     }
-    .choice .label { display: block; margin-top: 0.35rem; font-weight: 600; font-size: 0.95rem; }
+    .choice .label { display: block; margin-top: 0.35rem; font-weight: 600; font-size: 1.05rem; }
     .choice .circle-hint { display: block; margin-top: 0.25rem; font-size: 0.8rem; color: #666; }
     .icon { display: inline-block; vertical-align: middle; }
     .icon svg { width: 64px; height: 64px; stroke: #1a5276; fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
@@ -58,7 +58,16 @@
       }
       .choice { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
-</style>
+
+ @media print {
+ body { line-height: 1.33; }
+ h2 { margin-top: 0.7rem; margin-bottom: 0.32rem; }
+ p { margin-top:0.4rem; margin-bottom:0.4rem; }
+ .picto-row, .scenario-box, table.simple { margin-top:0.45rem; margin-bottom:0.45rem; }
+ .choice { padding: 0.38rem; }
+ .footer { margin-top:0.75rem; }
+ }
+ </style>
 </head>
 <body>
 
@@ -82,58 +91,115 @@
   </div>
 
   <div class="part">
-    <h2>Parte 1 – Qué vas a aprender <span class="time">(unos 3 minutos)</span></h2>
+    <h2>Parte 1 – Qué vas a aprender <span class="time">(unos 3 minutos)</span>
+</h2>
     <p><strong>Qué vas a aprender:</strong> Las personas tienen <strong>nombre</strong>. Decir el nombre con cariño muestra <strong>respeto</strong>.</p>
-    <p class="pair"><span class="icon "><svg viewBox="0 0 64 64"><circle cx="20" cy="22" r="7"/><path d="M8 50 v-8 a12 10 0 0 1 24 0 v8"/><circle cx="46" cy="22" r="7"/><path d="M34 50 v-8 a12 10 0 0 1 24 0 v8"/></svg></span><span class="icon "><svg viewBox="0 0 64 64"><path d="M32 52 C8 36 12 14 26 16 C30 17 32 21 32 21 C32 21 34 17 38 16 C52 14 56 36 32 52 Z"/></svg></span><span>Mira: dos amigos se llaman por su nombre.</span></p>
+    <p class="pair"><span class="icon "><svg viewbox="0 0 64 64"><circle cx="20" cy="22" r="7"></circle><path d="M8 50 v-8 a12 10 0 0 1 24 0 v8"></path><circle cx="46" cy="22" r="7"></circle><path d="M34 50 v-8 a12 10 0 0 1 24 0 v8"></path></svg></span><span class="icon "><svg viewbox="0 0 64 64"><path d="M32 52 C8 36 12 14 26 16 C30 17 32 21 32 21 C32 21 34 17 38 16 C52 14 56 36 32 52 Z"></path></svg></span><span>Mira: dos amigos se llaman por su nombre.</span></p>
     <p><span class="do-this">Haz esto:</span> ¿Sabes el nombre de tu compañero?</p>
-    <div class="picto-row"><div class="choice"><span class="icon "><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="22"/><path d="M20 33 l8 8 16-18"/></svg></span><span class="label">Sí <span class="big-circle"></span></span></div><div class="choice"><span class="icon bad"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="22"/><line x1="22" y1="22" x2="42" y2="42"/><line x1="42" y1="22" x2="22" y2="42"/></svg></span><span class="label">No <span class="big-circle"></span></span></div></div>
+    <div class="picto-row">
+<div class="choice">
+<span class="icon "><svg viewbox="0 0 64 64"><circle cx="32" cy="32" r="22"></circle><path d="M20 33 l8 8 16-18"></path></svg></span><span class="label">Sí <span class="big-circle"></span></span>
+</div>
+<div class="choice">
+<span class="icon"><svg viewbox="0 0 64 64"><circle cx="32" cy="32" r="22"></circle><line x1="22" y1="22" x2="42" y2="42"></line><line x1="42" y1="22" x2="22" y2="42"></line></svg></span><span class="label">No <span class="big-circle"></span></span>
+</div>
+</div>
   </div>
 
   <div class="part">
-    <h2>Parte 2 – Nombres de personas <span class="time">(unos 5 minutos)</span></h2>
+    <h2>Parte 2 – Nombres de personas <span class="time">(unos 5 minutos)</span>
+</h2>
     <p>Cada persona tiene un nombre. Si lo decimos bien, la persona se siente <strong>bien</strong>.</p>
-    <div class="scenario-box"><strong>Historia:</strong> Llega una niña nueva. Nadie le pregunta su nombre.</div>
+    <div class="scenario-box">
+<strong>Historia:</strong> Llega una niña nueva. Nadie le pregunta su nombre.</div>
     <p><span class="do-this">Haz esto:</span> Encierra lo que es <strong>amable</strong>.</p>
-    <div class="picto-row"><div class="choice"><span class="icon "><svg viewBox="0 0 64 64"><circle cx="20" cy="22" r="7"/><path d="M8 50 v-8 a12 10 0 0 1 24 0 v8"/><circle cx="46" cy="22" r="7"/><path d="M34 50 v-8 a12 10 0 0 1 24 0 v8"/></svg></span><span class="label">Preguntar su nombre <span class="big-circle"></span></span></div><div class="choice"><span class="icon bad"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="22"/><line x1="22" y1="22" x2="42" y2="42"/><line x1="42" y1="22" x2="22" y2="42"/></svg></span><span class="label">Ignorarla — ¡No! <span class="big-circle"></span></span></div></div>
+    <div class="picto-row">
+<div class="choice">
+<span class="icon"><svg viewbox="0 0 64 64"><circle cx="16" cy="20" r="8"></circle><path d="M6 50v-12q10-12 20 0v12 M44 20h12 M48 15l8 5-8 5"></path><circle cx="44" cy="34" r="6"></circle><path d="M36 55v-10q8-10 16 0v10"></path></svg></span><span class="label">Ignorarla <span class="big-circle"></span></span>
+</div>
+<div class="choice">
+<span class="icon "><svg viewbox="0 0 64 64"><circle cx="20" cy="22" r="7"></circle><path d="M8 50 v-8 a12 10 0 0 1 24 0 v8"></path><circle cx="46" cy="22" r="7"></circle><path d="M34 50 v-8 a12 10 0 0 1 24 0 v8"></path></svg></span><span class="label">Preguntar su nombre <span class="big-circle"></span></span>
+</div>
+</div>
     <p><span class="do-this">Haz esto:</span> Dibuja una carita feliz para la niña nueva.</p>
     <div class="sketch-box" style="min-height:90px"><span class="sketch-hint">Dibuja aquí</span></div>
   </div>
 
   <div class="part">
-    <h2>Parte 3 – Mi nombre en mi trabajo <span class="time">(unos 5 minutos)</span></h2>
+    <h2>Parte 3 – Mi nombre en mi trabajo <span class="time">(unos 5 minutos)</span>
+</h2>
     <p>Escribimos nuestro <strong>nombre</strong> en el trabajo. Así todos saben quién lo hizo.</p>
-    <div class="scenario-box"><strong>Historia:</strong> Dos dibujos no tienen nombre. Dos amigos dicen: “Es mío”.</div>
+    <div class="scenario-box">
+<strong>Historia:</strong> Dos dibujos no tienen nombre. Dos amigos dicen: “Es mío”.</div>
     <p><span class="do-this">Haz esto:</span> Encierra lo que ayuda.</p>
-    <div class="picto-row"><div class="choice"><span class="icon "><svg viewBox="0 0 64 64"><rect x="8" y="18" width="48" height="28" rx="6"/><line x1="16" y1="30" x2="40" y2="30"/><line x1="16" y1="38" x2="30" y2="38"/></svg></span><span class="label">Poner mi nombre <span class="big-circle"></span></span></div><div class="choice"><span class="icon bad"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="22"/><line x1="22" y1="22" x2="42" y2="42"/><line x1="42" y1="22" x2="22" y2="42"/></svg></span><span class="label">No poner nombre <span class="big-circle"></span></span></div></div>
+    <div class="picto-row">
+<div class="choice">
+<span class="icon"><svg viewbox="0 0 64 64"><rect x="8" y="18" width="48" height="28" rx="6"></rect></svg></span><span class="label">No poner nombre <span class="big-circle"></span></span>
+</div>
+<div class="choice">
+<span class="icon "><svg viewbox="0 0 64 64"><rect x="8" y="18" width="48" height="28" rx="6"></rect><line x1="16" y1="30" x2="40" y2="30"></line><line x1="16" y1="38" x2="30" y2="38"></line></svg></span><span class="label">Poner mi nombre <span class="big-circle"></span></span>
+</div>
+</div>
     <table class="simple">
-      <thead><tr><th>Dibujo</th><th>¿Amable?</th></tr></thead>
+      <thead><tr>
+<th>Dibujo</th>
+<th>¿Amable?</th>
+</tr></thead>
       <tbody>
-        <tr><td><span class="icon "><svg viewBox="0 0 64 64"><path d="M32 52 C8 36 12 14 26 16 C30 17 32 21 32 21 C32 21 34 17 38 16 C52 14 56 36 32 52 Z"/></svg></span></td><td>Sí · No</td></tr>
-        <tr><td><span class="icon bad"><svg viewBox="0 0 64 64"><rect x="18" y="26" width="28" height="20" rx="6"/><line x1="12" y1="12" x2="20" y2="20"/><line x1="52" y1="12" x2="44" y2="20"/></svg></span></td><td>Sí · No</td></tr>
+        <tr>
+<td><span class="icon "><svg viewbox="0 0 64 64"><path d="M32 52 C8 36 12 14 26 16 C30 17 32 21 32 21 C32 21 34 17 38 16 C52 14 56 36 32 52 Z"></path></svg></span></td>
+<td>Sí · No</td>
+</tr>
+        <tr>
+<td><span class="icon"><svg viewbox="0 0 64 64"><rect x="18" y="26" width="28" height="20" rx="6"></rect><line x1="12" y1="12" x2="20" y2="20"></line><line x1="52" y1="12" x2="44" y2="20"></line></svg></span></td>
+<td>Sí · No</td>
+</tr>
       </tbody>
     </table>
     <p><span class="do-this">Haz esto:</span> Encierra Sí o No en cada fila.</p>
   </div>
 
   <div class="part">
-    <h2>Parte 4 – Nombres amables <span class="time">(unos 5 minutos)</span></h2>
+    <h2>Parte 4 – Nombres amables <span class="time">(unos 5 minutos)</span>
+</h2>
     <p>No usamos nombres feos. Usamos el <strong>nombre de verdad</strong> de cada amigo.</p>
-    <div class="scenario-box"><strong>Historia:</strong> Un niño recibe un apodo que lo pone triste.</div>
+    <div class="scenario-box">
+<strong>Historia:</strong> Un niño recibe un apodo que lo pone triste.</div>
     <p><span class="do-this">Haz esto:</span> Encierra la forma amable.</p>
-    <div class="picto-row"><div class="choice"><span class="icon "><svg viewBox="0 0 64 64"><path d="M32 52 C8 36 12 14 26 16 C30 17 32 21 32 21 C32 21 34 17 38 16 C52 14 56 36 32 52 Z"/></svg></span><span class="label">Su nombre <span class="big-circle"></span></span></div><div class="choice"><span class="icon bad"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="22"/><line x1="22" y1="22" x2="42" y2="42"/><line x1="42" y1="22" x2="22" y2="42"/></svg></span><span class="label">Apodo feo — ¡No! <span class="big-circle"></span></span></div></div>
+    <div class="picto-row">
+<div class="choice">
+<span class="icon "><svg viewbox="0 0 64 64"><path d="M32 52 C8 36 12 14 26 16 C30 17 32 21 32 21 C32 21 34 17 38 16 C52 14 56 36 32 52 Z"></path></svg></span><span class="label">Su nombre <span class="big-circle"></span></span>
+</div>
+<div class="choice">
+<span class="icon"><svg viewbox="0 0 64 64"><path d="M8 12h48v31H28l-12 10V43H8Z M16 24h10 M32 24h16 M18 32h24"></path></svg></span><span class="label">Apodo feo <span class="big-circle"></span></span>
+</div>
+</div>
     <p><span class="do-this">Haz esto:</span> Escribe una palabra amable: <span class="fill-line"></span></p>
   </div>
 
   <div class="part">
-    <h2>Parte 5 – Mi etiqueta de nombre <span class="time">(unos 5 minutos)</span></h2>
+    <h2>Parte 5 – Mi etiqueta de nombre <span class="time">(unos 5 minutos)</span>
+</h2>
+<p>Los nombres claros ayudan a distinguir el trabajo de cada amigo.</p>
     <p><span class="do-this">Haz esto:</span> Dibuja una etiqueta con tu nombre y un dibujito.</p>
     <div class="sketch-box"><span class="sketch-hint">Dibuja aquí</span></div>
     <p>Encierra tu regla:</p>
-    <div class="picto-row"><div class="choice"><span class="icon "><svg viewBox="0 0 64 64"><circle cx="20" cy="22" r="7"/><path d="M8 50 v-8 a12 10 0 0 1 24 0 v8"/><circle cx="46" cy="22" r="7"/><path d="M34 50 v-8 a12 10 0 0 1 24 0 v8"/></svg></span><span class="label">Decir su nombre <span class="big-circle"></span></span></div><div class="choice"><span class="icon "><svg viewBox="0 0 64 64"><path d="M32 52 C8 36 12 14 26 16 C30 17 32 21 32 21 C32 21 34 17 38 16 C52 14 56 36 32 52 Z"/></svg></span><span class="label">Ser amable <span class="big-circle"></span></span></div><div class="choice"><span class="icon "><svg viewBox="0 0 64 64"><rect x="8" y="18" width="48" height="28" rx="6"/><line x1="16" y1="30" x2="40" y2="30"/><line x1="16" y1="38" x2="30" y2="38"/></svg></span><span class="label">Poner mi nombre <span class="big-circle"></span></span></div></div>
+    <div class="picto-row">
+<div class="choice">
+<span class="icon "><svg viewbox="0 0 64 64"><circle cx="20" cy="22" r="7"></circle><path d="M8 50 v-8 a12 10 0 0 1 24 0 v8"></path><circle cx="46" cy="22" r="7"></circle><path d="M34 50 v-8 a12 10 0 0 1 24 0 v8"></path></svg></span><span class="label">Decir su nombre <span class="big-circle"></span></span>
+</div>
+<div class="choice">
+<span class="icon "><svg viewbox="0 0 64 64"><path d="M32 52 C8 36 12 14 26 16 C30 17 32 21 32 21 C32 21 34 17 38 16 C52 14 56 36 32 52 Z"></path></svg></span><span class="label">Ser amable <span class="big-circle"></span></span>
+</div>
+<div class="choice">
+<span class="icon "><svg viewbox="0 0 64 64"><rect x="8" y="18" width="48" height="28" rx="6"></rect><line x1="16" y1="30" x2="40" y2="30"></line><line x1="16" y1="38" x2="30" y2="38"></line></svg></span><span class="label">Poner mi nombre <span class="big-circle"></span></span>
+</div>
+</div>
   </div>
 
   <div class="part checklist-wrapper">
-    <h2>Parte 6 – Revisa lo que aprendiste <span class="time">(unos 2 minutos)</span></h2>
+    <h2>Parte 6 – Revisa lo que aprendiste <span class="time">(unos 2 minutos)</span>
+</h2>
     <p><strong>Lista.</strong> Marca ✓ si es verdad para ti.</p>
     <ul class="checklist">
       <li>□ Sé que las personas tienen <strong>nombre</strong>.</li>
@@ -143,9 +209,9 @@
       <li>□ Puedo dar la bienvenida a un amigo nuevo.</li>
     </ul>
     <p>Cuando todas las casillas tengan ✓, revisaste las ideas importantes.</p>
-  </div>
-
   <p class="footer">Hoja de Nombres (Social, adaptada). Tema central: Nombres de personas. Área: Computadoras (archivos y nombres).</p>
 
-</body>
+</div>
+
+  </body>
 </html>

@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Team folders (about 5 minutes)
 
+A shared filing system helps everyone find the materials they need without changing another person's work.
+
 **Do this:** Draw a shared folder for a team of three with each person's file.
 
 ```

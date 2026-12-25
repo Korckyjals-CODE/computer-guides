@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – System diagram (about 5 minutes)
 
+Information systems combine people, processes, data and technology to support tasks and decisions.
+
 **Do this:** Draw a diagram of an information system for a small library with its components.
 
 ```

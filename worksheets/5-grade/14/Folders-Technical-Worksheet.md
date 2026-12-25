@@ -97,6 +97,8 @@ _________________________________________
 
 ## Part 5 – Folder tree (about 5 minutes)
 
+Folders group related files. Subfolders let you divide a large collection into smaller groups.
+
 **Do this:** Draw a folder tree with one root and at least five folders and files.
 
 ```

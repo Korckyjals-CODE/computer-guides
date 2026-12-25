@@ -97,6 +97,8 @@ _________________________________________
 
 ## Part 5 – Our class click rules (about 5 minutes)
 
+A careful click protects your work and other people's work. Pause before clicking anything unfamiliar.
+
 **Do this:** Draw a poster with two click rules for your class.
 
 ```

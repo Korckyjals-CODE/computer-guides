@@ -50,3 +50,5 @@ For Spanish-speaking early readers (same week topic, simpler language, more circ
 - `README.md` — teacher notes (who it is for and how it differs from the English standard)
 
 These do **not** replace the English worksheets above; they are a clear sibling set for print use with early Spanish readers.
+
+- **Computer-Care-Technical-Worksheet.pdf** — Printable PDF.

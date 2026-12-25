@@ -101,6 +101,8 @@ _________________________________________
 
 ## Part 5 – A recommendation with a person in it (about 5 minutes)
 
+A good recommendation explains what the system may do, where it needs a limit, and which people need another way to use it.
+
 **Do this:**
 
 1. **Write a recommendation** to the transit board.

@@ -100,6 +100,8 @@ _________________________________________
 
 ## Part 5 – Map the lab flow (about 5 minutes)
 
+A flow map shows which steps come first and which steps protect equipment.
+
 **Do this:**
 
 1. **Sketch a simple lab** (door, bag zone, seats, teacher desk). Draw arrows for enter and exit flow. Label three rules.

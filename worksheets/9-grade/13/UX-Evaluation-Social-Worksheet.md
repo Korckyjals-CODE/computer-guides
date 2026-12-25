@@ -64,7 +64,7 @@ Testing with a narrow group gives a narrow picture. Include different ages, abil
 
 _________________________________________
 
-**Word bank:** *Older adults* · *People with disabilities* · *New users* · *Different languages*
+**Word bank:** Small text · Unlabeled controls · Unfamiliar words
 
 **Do this:** Match a group with what it can reveal.
 
@@ -97,6 +97,8 @@ _________________________________________
 ---
 
 ## Part 5 – Ethics checklist (about 5 minutes)
+
+Fair evaluation listens to participants, protects their privacy, and reports findings without blame.
 
 **Do this:** Draw a checklist of 4 ethical rules for evaluation.
 

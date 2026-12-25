@@ -21,90 +21,91 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** La **calidad de los datos** indica qué tan bien sirven para su propósito. Sus dimensiones principales son **exactitud**, **completitud**, **consistencia**, **actualidad**, **validez** y **unicidad**. Datos de mala calidad llevan a malas decisiones.
+**Qué aprenderás:** Los **datos de calidad** son **correctos**, **completos** y **coherentes**. Se revisan antes de usarlos para decidir.
 
 **Haz esto:**
 
-1. **Nombra** una decisión que dependa de datos confiables.
+1. Nombra un dato que debe ser correcto en una lista.
 
-   _________________________
+_________________________
 
-2. **Encierra** la dimensión de los valores faltantes: Completitud · Actualidad
+2. Encierra la opción que se relaciona con el tema: Dato correcto · Decoración
 
 ---
 
-## Parte 2 – Dimensiones de la calidad (unos 5 minutos)
+## Parte 2 – Detectar errores (unos 5 minutos)
 
-**Exactitud**: valores correctos. **Completitud**: nada falta. **Consistencia**: mismo formato. **Actualidad**: al día. **Validez**: cumple reglas. **Unicidad**: sin duplicados.
+Un dato incorrecto puede cambiar un resultado. Una lista incompleta puede esconder información importante.
 
-**Escenario de la vida real:** Una tabla muestra edad = -5, un correo vacío y el mismo estudiante dos veces.
+**Escenario de la vida real:** La lista de materiales dice 6 cajas, pero el encargado cuenta 9.
 
-**Comenta con un compañero o reflexiona por escrito:** ¿Qué dimensiones fallan?
+**Comenta con un compañero o reflexiona por escrito:** ¿Qué cantidad conviene comprobar?
 
-_________________________________________
+_________________________
 
-**Haz esto:** Une cada problema con una dimensión.
+**Haz esto:** Encierra Sí si la acción ayuda; No si no ayuda.
 
-| Problema | Dimensión |
+| Acción | ¿Ayuda? |
 |---|---|
-| La edad es -5 | Exactitud · Completitud · Validez · Unicidad |
-| El correo está vacío | Exactitud · Completitud · Validez · Unicidad |
-| El mismo estudiante aparece dos veces | Exactitud · Completitud · Validez · Unicidad |
-| El teléfono tiene letras | Exactitud · Completitud · Validez · Unicidad |
+| Comprobar con el conteo real | Sí · No |
+| Inventar una cantidad | Sí · No |
+| Revisar un espacio vacío | Sí · No |
 
 ---
 
-## Parte 3 – Encontrar errores (unos 5 minutos)
+## Parte 3 – Distintos problemas (unos 5 minutos)
 
-El **perfilado** cuenta vacíos, duplicados y valores raros. Las **reglas de validación**, como “edad entre 3 y 100”, evitan datos incorrectos al ingresar.
+Un dato puede faltar, estar equivocado o aparecer dos veces. Cada problema necesita una revisión.
 
-**Escenario de la vida real:** Un formulario acepta el 31 de febrero.
+**Escenario de la vida real:** La lista del festival tiene un nombre repetido y una casilla vacía.
 
-**Pensamiento crítico:** ¿Qué regla lo evitaría?
+**Pensamiento crítico:** ¿Qué dos problemas observas?
 
-_________________________________________
+_________________________
 
-**Banco de palabras:** *regla* · *rango* · *formato*
+**Banco de palabras:** Falta · Error · **Duplicado**
 
-**Haz esto:** Une la herramienta con su uso.
+**Haz esto:** Completa cada fila con una palabra del banco.
 
-| Herramienta | Uso |
+| Descripción | Palabra |
 |---|---|
-| Revisar edades entre 3 y 100 | _____ |
-| Exigir nombre@dominio | _____ |
-| Contar celdas vacías | _____ |
+| No hay dato en una casilla | ____________ |
+| Cantidad distinta de la comprobada | ____________ |
+| El mismo registro aparece dos veces | ____________ |
 
 ---
 
-## Parte 4 – Limpiar datos (unos 5 minutos)
+## Parte 4 – Corregir con una fuente (unos 5 minutos)
 
-Limpiar incluye **quitar duplicados**, **arreglar formatos**, **completar vacíos** y **documentar cambios**. Conserva siempre los datos originales.
+Conviene comprobar la información con una fuente confiable antes de modificarla.
 
-**Escenario de la vida real:** Una columna tiene El Salvador, SV y Salvador.
+**Escenario de la vida real:** En la lista de equipo hay 4 balones, pero el inventario firmado dice 5.
 
-**Comenta con un compañero o reflexiona por escrito:** ¿Cómo se estandarizaría?
+**Comenta con un compañero o reflexiona por escrito:** ¿Qué registro se debe verificar?
 
-_________________________________________
+_________________________
 
 **Haz esto:**
 
-1. **Escribe** un paso de limpieza y por qué es seguro.
+1. Escribe o di un paso para revisar una lista de materiales.
 
-   _________________________
+_________________________
 
-2. **Encierra** la práctica más segura: Guardar copia de los datos originales · Sobrescribir sin copia
+2. Encierra la opción que mejor ayuda en esta tarea: Comprobar el inventario · Cambiar números al azar
 
 ---
 
-## Parte 5 – Tablero de calidad (unos 5 minutos)
+## Parte 5 – Mi lista revisada (unos 5 minutos)
 
-**Haz esto:** Dibuja un tablero con tres indicadores de calidad y sus porcentajes.
+Los datos útiles son correctos, completos y coherentes. Una revisión permite detectar errores.
+
+**Haz esto:** Dibuja una tabla de tres materiales con sus cantidades.
 
 ```
-(Dibuja aquí)
+(Draw here)
 ```
 
-Explica cuál necesita atención primero.
+Marca el lugar donde comprobarías un dato.
 
 _________________________
 
@@ -112,13 +113,13 @@ _________________________
 
 ## Parte 6 – Revisa lo que aprendiste (unos 2 minutos)
 
-**Lista de verificación.** Marca con ✓ cuando sea cierto para ti.
+Marca ✓ en cada casilla cuando sea verdad para ti.
 
-- [ ] Conozco **seis dimensiones** de calidad.
-- [ ] Puedo detectar **errores**.
-- [ ] Puedo escribir una **regla de validación**.
-- [ ] Sé conservar los **datos originales**.
-- [ ] Puedo planear un paso de limpieza.
+- [ ] Reconozco datos correctos.
+- [ ] Detecto datos faltantes.
+- [ ] Reconozco duplicados.
+- [ ] Sé que hay que comprobar.
+- [ ] Puedo revisar una lista.
 
 Cuando todas las casillas estén marcadas, habrás repasado las ideas principales de esta hoja.
 

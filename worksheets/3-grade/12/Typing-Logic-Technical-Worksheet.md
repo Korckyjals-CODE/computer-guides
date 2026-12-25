@@ -95,6 +95,8 @@ _________________________________________
 
 ## Part 5 – Plan a short sentence (about 5 minutes)
 
+Planning spaces and line breaks makes a short typed sentence easier to read.
+
 **Do this:**
 
 1. **Plan** a short sentence (4–6 words). Write it here first.

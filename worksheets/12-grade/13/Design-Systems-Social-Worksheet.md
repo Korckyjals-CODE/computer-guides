@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Values poster (about 5 minutes)
 
+A shared design system can make inclusive decisions reusable across many products.
+
 **Do this:** Draw a poster of three values your design system will protect.
 
 ```

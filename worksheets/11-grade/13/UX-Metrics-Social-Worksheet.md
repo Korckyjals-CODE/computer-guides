@@ -56,7 +56,7 @@ _________________________________________
 
 ## Part 3 – Goodhart's Law (about 5 minutes)
 
-When a measure becomes a target, it stops being a good measure. Chasing numbers can lead to bad behavior.
+When a measure becomes a target, it can stop being a good measure. Chasing numbers can lead to bad behavior.
 
 **Real-life scenario:** A support team is rewarded for short calls, so agents hang up early.
 
@@ -97,6 +97,8 @@ _________________________________________
 ---
 
 ## Part 5 – Ethical dashboard (about 5 minutes)
+
+An ethical dashboard measures outcomes that matter to people, not simply activity that benefits a company.
 
 **Do this:** Draw a dashboard with one wellbeing metric and one privacy rule.
 

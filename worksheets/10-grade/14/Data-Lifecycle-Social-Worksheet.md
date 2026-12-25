@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Data and people (about 5 minutes)
 
+Responsible data management limits what is collected and retains it only while there is a valid purpose.
+
 **Do this:** Draw a person with a lock and a trash can showing they control their data.
 
 ```

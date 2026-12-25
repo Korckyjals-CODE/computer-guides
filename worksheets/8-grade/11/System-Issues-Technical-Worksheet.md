@@ -96,6 +96,8 @@ _________________________________________
 
 ## Part 5 – Diagnosis map (about 5 minutes)
 
+A diagnosis map connects symptoms, categories and safe tests with the decision to report.
+
 **Do this:**
 
 1. **Draw a flow**: Observe symptom → Classify type → Isolation questions → Safe test → Resolved? → Document or escalate.

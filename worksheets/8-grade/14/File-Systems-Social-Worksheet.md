@@ -35,7 +35,7 @@
 
 ## Part 2 – Permissions and privacy (about 5 minutes)
 
-The file system stores **permissions** so only the right users can read or edit files.
+Many file systems store **permissions** so only authorized users can read or edit files.
 
 **Real-life scenario:** A student can open a folder meant for teachers.
 
@@ -97,6 +97,8 @@ _________________________________________
 ---
 
 ## Part 5 – Drive etiquette poster (about 5 minutes)
+
+A file system can support safe collaboration by separating access to shared and private files.
 
 **Do this:** Draw a poster with three rules for a shared drive.
 

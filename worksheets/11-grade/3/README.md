@@ -1,0 +1,29 @@
+# Privacy – Grade 11, Week 3
+
+**Use:** Whenever the topic is taught, in two independent sessions. **Format:** Offline, pen and paper; about 25 minutes per worksheet. **Guidance:** Self-guided and self-contained, not tied to a computer project. Print on Letter paper without browser headers or footers.
+
+## Learning objectives
+
+### Technical
+- I can explain data minimization.
+- I can distinguish access and retention.
+- I can model a role policy.
+- I can evaluate a simple privacy test.
+- I can map a data lifecycle.
+
+### Social
+- I can explain privacy as appropriate use.
+- I can identify a data purpose.
+- I can consider meaningful consent.
+- I can evaluate trade-offs.
+- I can recommend safeguards and review.
+
+## Files
+
+HTML: browser printing; MD: editable source text; technical PDF: print-ready Letter format.
+
+- `Privacy-Technical-Worksheet.html`
+- `Privacy-Technical-Worksheet.md`
+- `Privacy-Technical-Worksheet.pdf`
+- `Privacy-Social-Worksheet.html`
+- `Privacy-Social-Worksheet.md`

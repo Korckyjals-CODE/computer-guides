@@ -28,7 +28,7 @@
 
 - Definir la **optimización de interfaces**.
 - Aplicar **jerarquía visual** para priorizar acciones.
-- Usar **affordances** y **retroalimentación** claras.
+- Usar **señales de uso** y **retroalimentación** claras.
 - Distinguir fricción útil de fricción inútil.
 - Proponer un rediseño concreto tras una auditoría rápida.
 

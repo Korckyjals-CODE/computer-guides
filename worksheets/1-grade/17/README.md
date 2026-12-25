@@ -45,8 +45,8 @@ For Spanish-speaking early readers (same week topic, simpler language, more circ
 
 **`adapted/spanish/`**
 
-- `Uso-Del-Tiempo-Tecnica-Worksheet.html` (+ `.pdf`) — technical, adapted
-- `Uso-Del-Tiempo-Social-Worksheet.html` (+ `.pdf`) — social, adapted
+- `Uso-Del-Tiempo-Tecnica-Worksheet.html` and `Uso-Del-Tiempo-Tecnica-Worksheet.pdf` — technical, adapted
+- `Uso-Del-Tiempo-Social-Worksheet.html` and `Uso-Del-Tiempo-Social-Worksheet.pdf` — social, adapted
 - `README.md` — teacher notes (who it is for and how it differs from the English standard)
 
 These do **not** replace the English worksheets above; they are a clear sibling set for print use with early Spanish readers.

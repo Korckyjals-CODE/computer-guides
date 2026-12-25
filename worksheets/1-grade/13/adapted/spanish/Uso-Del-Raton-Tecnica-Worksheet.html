@@ -20,7 +20,7 @@
     .fill-line { border-bottom: 1px solid #999; min-height: 1.5em; display: block; }
     .scenario-box { background: #f5f5f5; border-left: 3px solid #1a5276; padding: 0.5rem 1rem; margin: 0.75rem 0; font-size: 1rem; }
     .sketch-box { border: 2px solid #999; min-height: 140px; margin: 0.5rem 0; background: #fafafa; position: relative; }
-    .sketch-hint { position: absolute; top: 0.4rem; left: 0.6rem; font-size: 0.8rem; color: #888; }
+    .sketch-hint { display: block; padding: 0.4rem 0.6rem; font-size: 0.8rem; color: #888; }
     .checklist { list-style: none; padding-left: 0; }
     .checklist li { margin: 0.45rem 0; }
     .student-info {
@@ -34,7 +34,7 @@
       flex: 1 1 140px; border: 2px solid #bbb; border-radius: 8px; padding: 0.6rem; text-align: center;
       min-width: 120px; background: #fff;
     }
-    .choice .label { display: block; margin-top: 0.35rem; font-weight: 600; font-size: 0.95rem; }
+    .choice .label { display: block; margin-top: 0.35rem; font-weight: 600; font-size: 1.05rem; }
     .choice .circle-hint { display: block; margin-top: 0.25rem; font-size: 0.8rem; color: #666; }
     .icon { display: inline-block; vertical-align: middle; }
     .icon svg { width: 64px; height: 64px; stroke: #1a5276; fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
@@ -58,7 +58,16 @@
       }
       .choice { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
-</style>
+
+ @media print {
+ body { line-height: 1.33; }
+ h2 { margin-top: 0.7rem; margin-bottom: 0.32rem; }
+ p { margin-top:0.4rem; margin-bottom:0.4rem; }
+ .picto-row, .scenario-box, table.simple { margin-top:0.45rem; margin-bottom:0.45rem; }
+ .choice { padding: 0.38rem; }
+ .footer { margin-top:0.75rem; }
+ }
+ </style>
 </head>
 <body>
 
@@ -82,59 +91,119 @@
   </div>
 
   <div class="part">
-    <h2>Parte 1 – Qué vas a aprender <span class="time">(unos 3 minutos)</span></h2>
-    <p><strong>Qué vas a aprender:</strong> El <strong>ratón</strong> (o <strong>mouse</strong>) mueve la <strong>flechita</strong> en la pantalla. Tiene <strong>botones</strong>.</p>
-    <p class="pair"><span class="icon "><svg viewBox="0 0 64 64"><rect x="20" y="10" width="24" height="44" rx="12"/><line x1="32" y1="10" x2="32" y2="30"/><line x1="20" y1="30" x2="44" y2="30"/><line x1="32" y1="16" x2="32" y2="22"/></svg></span><span class="icon "><svg viewBox="0 0 64 64"><path d="M10 32 h40"/><polyline points="40,22 50,32 40,42"/></svg></span><span class="icon "><svg viewBox="0 0 64 64"><path d="M18 10 L18 46 L27 38 L33 52 L39 49 L33 36 L45 36 Z"/></svg></span><span>Mira: mueves el ratón y la flechita se mueve.</span></p>
+    <h2>Parte 1 – Qué vas a aprender <span class="time">(unos 3 minutos)</span>
+</h2>
+    <p><strong>Qué vas a aprender:</strong> El <strong>ratón</strong> mueve la <strong>flechita</strong> en la pantalla. Tiene <strong>botones</strong>.</p>
+    <p class="pair"><span class="icon "><svg viewbox="0 0 64 64"><rect x="20" y="10" width="24" height="44" rx="12"></rect><line x1="32" y1="10" x2="32" y2="30"></line><line x1="20" y1="30" x2="44" y2="30"></line><line x1="32" y1="16" x2="32" y2="22"></line></svg></span><span class="icon "><svg viewbox="0 0 64 64"><path d="M10 32 h40"></path><polyline points="40,22 50,32 40,42"></polyline></svg></span><span class="icon "><svg viewbox="0 0 64 64"><path d="M18 10 L18 46 L27 38 L33 52 L39 49 L33 36 L45 36 Z"></path></svg></span><span>Mira: mueves el ratón y la flechita se mueve.</span></p>
     <p><span class="do-this">Haz esto:</span> ¿Usaste un ratón en la escuela?</p>
-    <div class="picto-row"><div class="choice"><span class="icon "><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="22"/><path d="M20 33 l8 8 16-18"/></svg></span><span class="label">Sí <span class="big-circle"></span></span></div><div class="choice"><span class="icon bad"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="22"/><line x1="22" y1="22" x2="42" y2="42"/><line x1="42" y1="22" x2="22" y2="42"/></svg></span><span class="label">No <span class="big-circle"></span></span></div></div>
+    <div class="picto-row">
+<div class="choice">
+<span class="icon "><svg viewbox="0 0 64 64"><circle cx="32" cy="32" r="22"></circle><path d="M20 33 l8 8 16-18"></path></svg></span><span class="label">Sí <span class="big-circle"></span></span>
+</div>
+<div class="choice">
+<span class="icon"><svg viewbox="0 0 64 64"><circle cx="32" cy="32" r="22"></circle><line x1="22" y1="22" x2="42" y2="42"></line><line x1="42" y1="22" x2="22" y2="42"></line></svg></span><span class="label">No <span class="big-circle"></span></span>
+</div>
+</div>
   </div>
 
   <div class="part">
-    <h2>Parte 2 – Las partes del ratón <span class="time">(unos 5 minutos)</span></h2>
+    <h2>Parte 2 – Las partes del ratón <span class="time">(unos 5 minutos)</span>
+</h2>
     <p>El ratón tiene un botón a cada lado. El botón de la <strong>izquierda</strong> es el que más usamos. En medio hay una <strong>rueda</strong>.</p>
-    <div class="scenario-box"><strong>Historia:</strong> Lía mueve el ratón a la derecha. La flechita también va a la derecha.</div>
-    <p><span class="do-this">Haz esto:</span> Encierra lo que <strong>sí</strong> es parte de un ratón.</p>
-    <div class="picto-row"><div class="choice"><span class="icon "><svg viewBox="0 0 64 64"><rect x="14" y="20" width="36" height="24" rx="6"/><line x1="32" y1="20" x2="32" y2="44"/></svg></span><span class="label">Botón <span class="big-circle"></span></span></div><div class="choice"><span class="icon "><svg viewBox="0 0 64 64"><rect x="24" y="12" width="16" height="40" rx="8"/><line x1="32" y1="18" x2="32" y2="28"/><polyline points="27,33 32,38 37,33"/></svg></span><span class="label">Rueda <span class="big-circle"></span></span></div><div class="choice"><span class="icon bad"><svg viewBox="0 0 64 64"><path d="M14 40 C24 54 48 50 54 24 C46 40 28 44 14 40 Z"/></svg></span><span class="label">Banano — ¡No! <span class="big-circle"></span></span></div></div>
+    <div class="scenario-box">
+<strong>Historia:</strong> Lía mueve el ratón a la derecha. La flechita también va a la derecha.</div>
+    <p><span class="do-this">Haz esto:</span> Encierra las dos partes de un ratón.</p>
+    <div class="picto-row">
+<div class="choice">
+<span class="icon "><svg viewbox="0 0 64 64"><rect x="14" y="20" width="36" height="24" rx="6"></rect><line x1="32" y1="20" x2="32" y2="44"></line></svg></span><span class="label">Botón <span class="big-circle"></span></span>
+</div>
+<div class="choice">
+<span class="icon "><svg viewbox="0 0 64 64"><rect x="24" y="12" width="16" height="40" rx="8"></rect><line x1="32" y1="18" x2="32" y2="28"></line><polyline points="27,33 32,38 37,33"></polyline></svg></span><span class="label">Rueda <span class="big-circle"></span></span>
+</div>
+<div class="choice">
+<span class="icon"><svg viewbox="0 0 64 64"><path d="M14 40 C24 54 48 50 54 24 C46 40 28 44 14 40 Z"></path></svg></span><span class="label">Banano <span class="big-circle"></span></span>
+</div>
+</div>
     <p><span class="do-this">Haz esto:</span> Dibuja una flechita en la pantalla.</p>
     <div class="sketch-box" style="min-height:90px"><span class="sketch-hint">Dibuja aquí</span></div>
   </div>
 
   <div class="part">
-    <h2>Parte 3 – La flechita <span class="time">(unos 5 minutos)</span></h2>
+    <h2>Parte 3 – La flechita <span class="time">(unos 5 minutos)</span>
+</h2>
     <p>La flechita se llama <strong>puntero</strong>. Mueve el ratón <strong>despacio</strong> para llevar la flechita.</p>
-    <div class="scenario-box"><strong>Historia:</strong> Tomás mueve el ratón muy rápido. La flechita salta. No la encuentra.</div>
+    <div class="scenario-box">
+<strong>Historia:</strong> Tomás mueve el ratón muy rápido. La flechita salta. No la encuentra.</div>
     <p><span class="do-this">Haz esto:</span> Encierra la forma <strong>despacio</strong>.</p>
-    <div class="picto-row"><div class="choice"><span class="icon "><svg viewBox="0 0 64 64"><path d="M28 50 V28 c0-6 4-10 8-10 s8 4 8 10 v8"/><path d="M28 36 c-4 0-8 3-8 7 v7 h24 v-4"/></svg></span><span class="label">Despacio <span class="big-circle"></span></span></div><div class="choice"><span class="icon bad"><svg viewBox="0 0 64 64"><rect x="18" y="26" width="28" height="20" rx="6"/><line x1="12" y1="12" x2="20" y2="20"/><line x1="52" y1="12" x2="44" y2="20"/></svg></span><span class="label">Muy rápido <span class="big-circle"></span></span></div></div>
+    <div class="picto-row">
+<div class="choice">
+<span class="icon"><svg viewbox="0 0 64 64"><rect x="18" y="26" width="28" height="20" rx="6"></rect><line x1="12" y1="12" x2="20" y2="20"></line><line x1="52" y1="12" x2="44" y2="20"></line></svg></span><span class="label">Muy rápido <span class="big-circle"></span></span>
+</div>
+<div class="choice">
+<span class="icon "><svg viewbox="0 0 64 64"><path d="M28 50 V28 c0-6 4-10 8-10 s8 4 8 10 v8"></path><path d="M28 36 c-4 0-8 3-8 7 v7 h24 v-4"></path></svg></span><span class="label">Despacio <span class="big-circle"></span></span>
+</div>
+</div>
     <table class="simple">
-      <thead><tr><th>Dibujo</th><th>¿Qué es?</th></tr></thead>
+      <thead><tr>
+<th>Dibujo</th>
+<th>¿Qué es?</th>
+</tr></thead>
       <tbody>
-        <tr><td><span class="icon "><svg viewBox="0 0 64 64"><path d="M18 10 L18 46 L27 38 L33 52 L39 49 L33 36 L45 36 Z"/></svg></span></td><td>Puntero · Botón</td></tr>
-        <tr><td><span class="icon "><svg viewBox="0 0 64 64"><rect x="20" y="10" width="24" height="44" rx="12"/><line x1="32" y1="10" x2="32" y2="30"/><line x1="20" y1="30" x2="44" y2="30"/><line x1="32" y1="16" x2="32" y2="22"/></svg></span></td><td>Ratón · Teclado</td></tr>
+        <tr>
+<td><span class="icon "><svg viewbox="0 0 64 64"><path d="M18 10 L18 46 L27 38 L33 52 L39 49 L33 36 L45 36 Z"></path></svg></span></td>
+<td>Puntero · Botón</td>
+</tr>
+        <tr>
+<td><span class="icon "><svg viewbox="0 0 64 64"><rect x="20" y="10" width="24" height="44" rx="12"></rect><line x1="32" y1="10" x2="32" y2="30"></line><line x1="20" y1="30" x2="44" y2="30"></line><line x1="32" y1="16" x2="32" y2="22"></line></svg></span></td>
+<td>Ratón · Teclado</td>
+</tr>
       </tbody>
     </table>
     <p><span class="do-this">Haz esto:</span> Encierra la palabra correcta en cada fila.</p>
   </div>
 
   <div class="part">
-    <h2>Parte 4 – Hacer clic <span class="time">(unos 5 minutos)</span></h2>
-    <p>Hacer <strong>clic</strong> es apretar un botón del ratón. <strong>Un clic</strong> escoge. <strong>Dos clics rápidos</strong> abren.</p>
-    <div class="scenario-box"><strong>Historia:</strong> Mía hace clic en un dibujo. El dibujo se abre.</div>
-    <p class="pair"><span class="icon "><svg viewBox="0 0 64 64"><path d="M20 10 L20 40 L28 33 L34 46 L40 43 L34 31 L45 31 Z"/><path d="M12 14 l-4 -4 M30 6 v-5 M10 28 h-6" stroke-dasharray="2 2"/></svg></span><span>1 clic = escoger</span> <span class="icon "><svg viewBox="0 0 64 64"><path d="M20 10 L20 40 L28 33 L34 46 L40 43 L34 31 L45 31 Z"/><circle cx="48" cy="14" r="5"/><circle cx="48" cy="14" r="9" stroke-dasharray="2 3"/></svg></span><span>2 clics = abrir</span></p>
+    <h2>Parte 4 – Hacer clic <span class="time">(unos 5 minutos)</span>
+</h2>
+    <p>Hacer <strong>clic</strong> es apretar un botón del ratón. En el escritorio, <strong>un clic</strong> elige un archivo. <strong>Dos clics rápidos</strong> suelen abrirlo.</p>
+    <div class="scenario-box">
+<strong>Historia:</strong> Mía hace dos clics rápidos en un archivo de dibujo. El dibujo se abre.</div>
+    <p class="pair"><span class="icon "><svg viewbox="0 0 64 64"><path d="M20 10 L20 40 L28 33 L34 46 L40 43 L34 31 L45 31 Z"></path><path d="M12 14 l-4 -4 M30 6 v-5 M10 28 h-6" stroke-dasharray="2 2"></path></svg></span><span>1 clic = elegir archivo</span> <span class="icon "><svg viewbox="0 0 64 64"><path d="M20 10 L20 40 L28 33 L34 46 L40 43 L34 31 L45 31 Z"></path><circle cx="48" cy="14" r="5"></circle><circle cx="48" cy="14" r="9" stroke-dasharray="2 3"></circle></svg></span><span>2 clics = abrir archivo</span></p>
     <p><span class="do-this">Haz esto:</span> Encierra el dibujo que abre algo.</p>
-    <div class="picto-row"><div class="choice"><span class="icon "><svg viewBox="0 0 64 64"><path d="M20 10 L20 40 L28 33 L34 46 L40 43 L34 31 L45 31 Z"/><path d="M12 14 l-4 -4 M30 6 v-5 M10 28 h-6" stroke-dasharray="2 2"/></svg></span><span class="label">1 clic <span class="big-circle"></span></span></div><div class="choice"><span class="icon "><svg viewBox="0 0 64 64"><path d="M20 10 L20 40 L28 33 L34 46 L40 43 L34 31 L45 31 Z"/><circle cx="48" cy="14" r="5"/><circle cx="48" cy="14" r="9" stroke-dasharray="2 3"/></svg></span><span class="label">2 clics <span class="big-circle"></span></span></div></div>
+    <div class="picto-row">
+<div class="choice">
+<span class="icon "><svg viewbox="0 0 64 64"><path d="M20 10 L20 40 L28 33 L34 46 L40 43 L34 31 L45 31 Z"></path><path d="M12 14 l-4 -4 M30 6 v-5 M10 28 h-6" stroke-dasharray="2 2"></path></svg></span><span class="label">1 clic <span class="big-circle"></span></span>
+</div>
+<div class="choice">
+<span class="icon "><svg viewbox="0 0 64 64"><path d="M20 10 L20 40 L28 33 L34 46 L40 43 L34 31 L45 31 Z"></path><circle cx="48" cy="14" r="5"></circle><circle cx="48" cy="14" r="9" stroke-dasharray="2 3"></circle></svg></span><span class="label">2 clics <span class="big-circle"></span></span>
+</div>
+</div>
     <p><span class="do-this">Haz esto:</span> Escribe el número de clics para abrir: <span class="fill-line"></span></p>
   </div>
 
   <div class="part">
-    <h2>Parte 5 – Dibuja tu ratón <span class="time">(unos 5 minutos)</span></h2>
+    <h2>Parte 5 – Dibuja tu ratón <span class="time">(unos 5 minutos)</span>
+</h2>
+<p>El ratón mueve la flechita. Sus botones ayudan a elegir.</p>
     <p><span class="do-this">Haz esto:</span> Dibuja un ratón con sus dos botones. Dibuja la flechita en la pantalla.</p>
     <div class="sketch-box"><span class="sketch-hint">Dibuja aquí</span></div>
     <p>Encierra tu regla:</p>
-    <div class="picto-row"><div class="choice"><span class="icon "><svg viewBox="0 0 64 64"><path d="M28 50 V28 c0-6 4-10 8-10 s8 4 8 10 v8"/><path d="M28 36 c-4 0-8 3-8 7 v7 h24 v-4"/></svg></span><span class="label">Mano suave <span class="big-circle"></span></span></div><div class="choice"><span class="icon "><svg viewBox="0 0 64 64"><path d="M18 10 L18 46 L27 38 L33 52 L39 49 L33 36 L45 36 Z"/></svg></span><span class="label">Mover despacio <span class="big-circle"></span></span></div><div class="choice"><span class="icon "><svg viewBox="0 0 64 64"><path d="M20 10 L20 40 L28 33 L34 46 L40 43 L34 31 L45 31 Z"/><path d="M12 14 l-4 -4 M30 6 v-5 M10 28 h-6" stroke-dasharray="2 2"/></svg></span><span class="label">Un clic y esperar <span class="big-circle"></span></span></div></div>
+    <div class="picto-row">
+<div class="choice">
+<span class="icon "><svg viewbox="0 0 64 64"><path d="M28 50 V28 c0-6 4-10 8-10 s8 4 8 10 v8"></path><path d="M28 36 c-4 0-8 3-8 7 v7 h24 v-4"></path></svg></span><span class="label">Mano suave <span class="big-circle"></span></span>
+</div>
+<div class="choice">
+<span class="icon "><svg viewbox="0 0 64 64"><path d="M18 10 L18 46 L27 38 L33 52 L39 49 L33 36 L45 36 Z"></path></svg></span><span class="label">Mover despacio <span class="big-circle"></span></span>
+</div>
+<div class="choice">
+<span class="icon "><svg viewbox="0 0 64 64"><path d="M20 10 L20 40 L28 33 L34 46 L40 43 L34 31 L45 31 Z"></path><path d="M12 14 l-4 -4 M30 6 v-5 M10 28 h-6" stroke-dasharray="2 2"></path></svg></span><span class="label">Un clic y esperar <span class="big-circle"></span></span>
+</div>
+</div>
   </div>
 
   <div class="part checklist-wrapper">
-    <h2>Parte 6 – Revisa lo que aprendiste <span class="time">(unos 2 minutos)</span></h2>
+    <h2>Parte 6 – Revisa lo que aprendiste <span class="time">(unos 2 minutos)</span>
+</h2>
     <p><strong>Lista.</strong> Marca ✓ si es verdad para ti.</p>
     <ul class="checklist">
       <li>□ Sé que el <strong>ratón</strong> mueve la flechita.</li>
@@ -144,9 +213,9 @@
       <li>□ Sé usar el ratón con <strong>mano suave</strong>.</li>
     </ul>
     <p>Cuando todas las casillas tengan ✓, revisaste las ideas importantes.</p>
-  </div>
-
   <p class="footer">Hoja de Uso del ratón (Técnica, adaptada). Tema central: Usar el ratón. Área: Computadoras (dispositivos de entrada).</p>
 
-</body>
+</div>
+
+  </body>
 </html>

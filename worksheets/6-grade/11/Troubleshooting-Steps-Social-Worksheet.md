@@ -94,6 +94,8 @@ _________________________________________
 
 ## Part 5 – Helpful helper poster (about 5 minutes)
 
+A helper poster models respectful questions and safe assistance.
+
 **Do this:**
 
 1. **Design a poster** with three social troubleshooting habits (stay calm, report facts, ask before taking over, save work first).

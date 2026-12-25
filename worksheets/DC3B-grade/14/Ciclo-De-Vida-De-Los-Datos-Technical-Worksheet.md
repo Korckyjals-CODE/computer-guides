@@ -21,89 +21,91 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** El **ciclo de vida de los datos** describe las etapas por las que pasan: **crear**, **almacenar**, **usar**, **compartir**, **archivar** y **eliminar**. Gestionar cada etapa mantiene los datos útiles, seguros y legales.
+**Qué aprenderás:** Los **datos** pasan por etapas: **crear**, **guardar**, usar, compartir cuando corresponde y eliminar cuando ya no se necesitan.
 
 **Haz esto:**
 
-1. **Nombra** un dato que hayas creado esta semana.
+1. Nombra un dato que se podría anotar para organizar un juego.
 
-   _________________________
+_________________________
 
-2. **Encierra** la última etapa del ciclo: Eliminar · Crear
+2. Encierra la opción que se relaciona con el tema: Crear · Apagar el monitor
 
 ---
 
-## Parte 2 – Las etapas (unos 5 minutos)
+## Parte 2 – Crear y guardar (unos 5 minutos)
 
-Los datos se **crean**, **almacenan**, **usan**, **comparten**, se **archivan** cuando casi no se usan y al final se **eliminan**.
+Primero registramos un dato. Después lo guardamos en un lugar donde podamos encontrarlo.
 
-**Escenario de la vida real:** Una escuela crea notas, las guarda en una base de datos, comparte informes, archiva años viejos y borra registros tras el plazo legal.
+**Escenario de la vida real:** Un equipo anota en papel los puntos de un juego y guarda la lista en una carpeta.
 
-**Comenta con un compañero o reflexiona por escrito:** ¿Por qué es importante la etapa final?
+**Comenta con un compañero o reflexiona por escrito:** ¿Qué acción ocurre primero?
 
-_________________________________________
+_________________________
 
-**Haz esto:** Une cada acción con su etapa. Encierra una.
+**Haz esto:** Escribe 1, 2 y 3 según el orden en que ocurre cada acción.
 
-| Acción | Etapa |
+| Acción | Orden |
 |---|---|
-| Ingresar un registro nuevo | Crear · Almacenar · Archivar · Eliminar |
-| Guardar en una base de datos | Crear · Almacenar · Archivar · Eliminar |
-| Mover archivos viejos a almacenamiento a largo plazo | Crear · Almacenar · Archivar · Eliminar |
+| Anotar un resultado | ____________ |
+| Guardar la lista | ____________ |
+| Consultar la lista después | ____________ |
 
 ---
 
-## Parte 3 – Calidad y retención (unos 5 minutos)
+## Parte 3 – Usar y compartir (unos 5 minutos)
 
-Los datos deben ser **exactos** y conservarse solo el tiempo necesario. Una **política de retención** fija cuánto.
+Los datos guardados se pueden consultar y, si se permite, compartir.
 
-**Escenario de la vida real:** Una empresa guarda datos de clientes 10 años aunque la política dice 5.
+**Escenario de la vida real:** El club revisa la lista de materiales y entrega al encargado solo los elementos que faltan.
 
-**Pensamiento crítico:** ¿Qué riesgos crea?
+**Pensamiento crítico:** ¿Por qué consultan la lista?
 
-_________________________________________
+_________________________
 
-**Banco de palabras:** *Exactos* · *Retención* · *Archivo*
+**Banco de palabras:** Crear · Guardar · Usar
 
-**Haz esto:** Escribe el término que corresponde.
+**Haz esto:** Completa cada fila con una palabra del banco.
 
-| Descripción | Término |
+| Descripción | Palabra |
 |---|---|
-| Correctos y actualizados | _____ |
-| Regla de cuánto conservar | _____ |
-| Almacenamiento a largo plazo | _____ |
+| Anotar un dato nuevo | ____________ |
+| Conservar la lista | ____________ |
+| Consultar una lista | ____________ |
 
 ---
 
-## Parte 4 – Eliminación segura (unos 5 minutos)
+## Parte 4 – **Archivar** o eliminar (unos 5 minutos)
 
-Borrar un archivo puede no eliminarlo. La **eliminación segura** sobrescribe los datos para que no se recuperen.
+Se puede archivar información útil que ya no se consulta seguido. Se elimina lo que ya no se necesita según las reglas.
 
-**Escenario de la vida real:** Una escuela vende computadoras viejas sin borrarlas bien.
+**Escenario de la vida real:** El club guarda los resultados finales del torneo y elimina una copia que ya no necesita.
 
-**Comenta con un compañero o reflexiona por escrito:** ¿Qué debió hacerse antes?
+**Comenta con un compañero o reflexiona por escrito:** ¿Qué dato conserva?
 
-_________________________________________
+_________________________
 
 **Haz esto:**
 
-1. **Escribe** una razón para eliminar datos de forma segura.
+1. Escribe o di cuándo conviene archivar una lista.
 
-   _________________________
+_________________________
 
-2. **Encierra** el paso más seguro: Borrar la unidad por completo · Solo vaciar la papelera
+2. Encierra la opción que mejor ayuda en esta tarea: Conservar lo necesario · Borrar todo sin revisar
 
 ---
 
-## Parte 5 – Diagrama del ciclo (unos 5 minutos)
+## Parte 5 – Dibuja el recorrido (unos 5 minutos)
 
-**Haz esto:** Dibuja un círculo con las seis etapas y flechas.
+Los datos se crean, se usan, se guardan y a veces se eliminan. Conviene saber qué hacer en cada etapa.
+
+**Haz esto:** Dibuja cuatro cuadros: crear, guardar, usar y decidir qué conservar.
 
 ```
-(Dibuja aquí)
+(Draw here)
 ```
 
-Escribe un riesgo en una etapa.
+Une los cuadros en orden.
 
 _________________________
 
@@ -111,13 +113,13 @@ _________________________
 
 ## Parte 6 – Revisa lo que aprendiste (unos 2 minutos)
 
-**Lista de verificación.** Marca con ✓ cuando sea cierto para ti.
+Marca ✓ en cada casilla cuando sea verdad para ti.
 
-- [ ] Puedo nombrar las **seis etapas**.
-- [ ] Conozco la **retención**.
-- [ ] Conozco la **eliminación segura**.
-- [ ] Puedo unir acciones con etapas.
-- [ ] Planifico los datos de principio a fin.
+- [ ] Reconozco la etapa de creación.
+- [ ] Sé para qué se guardan datos.
+- [ ] Distingo usar y compartir.
+- [ ] Sé que hay que revisar antes de eliminar.
+- [ ] Puedo ordenar etapas.
 
 Cuando todas las casillas estén marcadas, habrás repasado las ideas principales de esta hoja.
 

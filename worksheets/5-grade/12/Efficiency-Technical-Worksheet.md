@@ -97,6 +97,8 @@ _________________________________________
 
 ## Part 5 – Efficiency sketch (about 5 minutes)
 
+An efficiency sketch compares the steps of a task and removes only unnecessary ones.
+
 **Do this:** Draw a before/after: messy desktop vs organized folders + one shortcut you will use.
 
 ```

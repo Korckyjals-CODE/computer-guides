@@ -100,6 +100,8 @@ _________________________________________
 
 ## Part 5 – A short control policy (about 5 minutes)
 
+A control policy sets the goal, explains who may change it, and says when a person may pause the rule safely.
+
 **Do this:**
 
 1. **Write a policy** of three lines for one school control system you choose.

@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Respectful data (about 5 minutes)
 
+Consistent data categories reduce confusion, but they should not erase important differences between people.
+
 **Do this:** Draw a lock and a table to show data kept safe.
 
 ```

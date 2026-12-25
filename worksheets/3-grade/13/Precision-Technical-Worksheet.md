@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Precision sketch (about 5 minutes)
 
+Precision means guiding the pointer to the exact place you intend before you click.
+
 **Do this:** Draw a mouse pointer on a tiny button. Show how zoom makes it larger.
 
 ```

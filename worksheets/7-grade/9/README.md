@@ -14,6 +14,7 @@
 
 - **Control-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
 - **Control-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+- **Control-Technical-Worksheet.pdf** — Print-ready PDF (exported from the HTML).
 
 ### Worksheet 2 – Social
 

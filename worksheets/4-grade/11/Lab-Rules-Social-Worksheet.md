@@ -96,6 +96,8 @@ _________________________________________
 
 ## Part 5 – Lab community poster (about 5 minutes)
 
+A poster lets everyone see and remember the shared lab rules.
+
 **Do this:**
 
 1. **Design a poster** with three community lab habits (fair turns, helpful hints, honest reporting).

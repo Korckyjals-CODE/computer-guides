@@ -97,6 +97,8 @@ _________________________________________
 
 ## Part 5 – Usability sketch (about 5 minutes)
 
+Usability depends on whether real people can complete their tasks effectively and comfortably.
+
 **Do this:** Draw a before/after of a screen where you improved one label or button.
 
 ```

@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Draw the loop (about 5 minutes)
 
+A closed loop uses a new measurement after each action. It checks again to see if the result is closer to the set point.
+
 **Do this:**
 
 1. **Draw a closed loop** for the classroom temperature: measure, compare with the set point, act. Label the set point. Show the path back to measure again.

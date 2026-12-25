@@ -95,6 +95,8 @@ _________________________________________
 
 ## Part 5 – Draw your workflow (about 5 minutes)
 
+A workflow map shows the order of tasks, checkpoints and decisions.
+
 **Do this:** Draw a 5-box workflow for a homework task (arrows between boxes).
 
 ```
