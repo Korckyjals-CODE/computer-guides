@@ -56,19 +56,19 @@ An illustrative message has three packets. Each has a sequence number and a piec
 
 **Do this:**
 
-1. Reorder the pieces in the empty table.
+1. Read the received pieces.
 
-   | Received sequence | Payload |
-   | --- | --- |
-   | 3 | DAY |
-   | 1 | SUN |
-   | 2 | NY |
-   | Fill the payloads in sequence order.^Sequence | Payload |
-   | 1 | _____ |
-   | 2 | _____ |
-   | 3 | _____ |
+   | Row | Sequence | Payload |
+   | --- | --- | --- |
+   | A | 3 | DAY |
+   | B | 1 | SUN |
+   | C | 2 | NY |
 
-2. Write the reconstructed word by joining the payloads without spaces.
+2. Write the row letters in sequence order.
+
+   _________________________
+
+3. Write the reconstructed word by joining the payloads without spaces.
 
    _________________________
 
