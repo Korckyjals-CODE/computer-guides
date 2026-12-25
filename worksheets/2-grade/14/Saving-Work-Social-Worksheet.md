@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Work I am proud of (about 5 minutes)
 
+Careful saving helps a group avoid losing work. Agree on where shared work belongs.
+
 **Do this:** Draw one piece of work you saved and want to show with pride.
 
 ```

@@ -95,6 +95,8 @@ _________________________________________
 
 ## Part 5 – Inclusive optimization brief (about 5 minutes)
 
+An inclusive brief considers who benefits from an input change and who might need alternatives.
+
 **Do this:** Write/draw a one-page brief: optimize a class check-in form for speed AND inclusion (list 3 features).
 
 ```

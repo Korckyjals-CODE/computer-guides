@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Naming guide (about 5 minutes)
 
+Names in a system should be useful without exposing sensitive personal details or excluding users.
+
 **Do this:** Draw a poster with three tips for choosing safe, respectful names.
 
 ```

@@ -20,7 +20,7 @@
     .fill-line { border-bottom: 1px solid #999; min-height: 1.5em; display: block; }
     .scenario-box { background: #f5f5f5; border-left: 3px solid #1a5276; padding: 0.5rem 1rem; margin: 0.75rem 0; font-size: 1rem; }
     .sketch-box { border: 2px solid #999; min-height: 140px; margin: 0.5rem 0; background: #fafafa; position: relative; }
-    .sketch-hint { position: absolute; top: 0.4rem; left: 0.6rem; font-size: 0.8rem; color: #888; }
+    .sketch-hint { display: block; padding: 0.4rem 0.6rem; font-size: 0.8rem; color: #888; }
     .checklist { list-style: none; padding-left: 0; }
     .checklist li { margin: 0.45rem 0; }
     .student-info {
@@ -34,7 +34,7 @@
       flex: 1 1 140px; border: 2px solid #bbb; border-radius: 8px; padding: 0.6rem; text-align: center;
       min-width: 120px; background: #fff;
     }
-    .choice .label { display: block; margin-top: 0.35rem; font-weight: 600; font-size: 0.95rem; }
+    .choice .label { display: block; margin-top: 0.35rem; font-weight: 600; font-size: 1.05rem; }
     .choice .circle-hint { display: block; margin-top: 0.25rem; font-size: 0.8rem; color: #666; }
     .icon { display: inline-block; vertical-align: middle; }
     .icon svg { width: 64px; height: 64px; stroke: #1a5276; fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
@@ -58,7 +58,16 @@
       }
       .choice { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
-</style>
+
+ @media print {
+ body { line-height: 1.33; }
+ h2 { margin-top: 0.7rem; margin-bottom: 0.32rem; }
+ p { margin-top:0.4rem; margin-bottom:0.4rem; }
+ .picto-row, .scenario-box, table.simple { margin-top:0.45rem; margin-bottom:0.45rem; }
+ .choice { padding: 0.38rem; }
+ .footer { margin-top:0.75rem; }
+ }
+ </style>
 </head>
 <body>
 
@@ -82,58 +91,118 @@
   </div>
 
   <div class="part">
-    <h2>Parte 1 – Qué vas a aprender <span class="time">(unos 3 minutos)</span></h2>
+    <h2>Parte 1 – Qué vas a aprender <span class="time">(unos 3 minutos)</span>
+</h2>
     <p><strong>Qué vas a aprender:</strong> Un <strong>archivo</strong> es un trabajo guardado en la computadora. Una <strong>carpeta</strong> guarda muchos archivos.</p>
-    <p class="pair"><span class="icon "><svg viewBox="0 0 64 64"><path d="M16 8 h22 l10 10 v38 H16 Z"/><path d="M38 8 v10 h10"/><line x1="22" y1="30" x2="42" y2="30"/><line x1="22" y1="38" x2="42" y2="38"/></svg></span><span class="icon "><svg viewBox="0 0 64 64"><path d="M10 32 h40"/><polyline points="40,22 50,32 40,42"/></svg></span><span class="icon "><svg viewBox="0 0 64 64"><path d="M8 18 h18 l6 6 h24 v28 H8 Z"/></svg></span><span>Mira: el archivo va dentro de la carpeta.</span></p>
+    <p class="pair"><span class="icon "><svg viewbox="0 0 64 64"><path d="M16 8 h22 l10 10 v38 H16 Z"></path><path d="M38 8 v10 h10"></path><line x1="22" y1="30" x2="42" y2="30"></line><line x1="22" y1="38" x2="42" y2="38"></line></svg></span><span class="icon "><svg viewbox="0 0 64 64"><path d="M10 32 h40"></path><polyline points="40,22 50,32 40,42"></polyline></svg></span><span class="icon "><svg viewbox="0 0 64 64"><path d="M8 18 h18 l6 6 h24 v28 H8 Z"></path></svg></span><span>Mira: el archivo va dentro de la carpeta.</span></p>
     <p><span class="do-this">Haz esto:</span> ¿Has guardado un dibujo en una computadora?</p>
-    <div class="picto-row"><div class="choice"><span class="icon "><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="22"/><path d="M20 33 l8 8 16-18"/></svg></span><span class="label">Sí <span class="big-circle"></span></span></div><div class="choice"><span class="icon bad"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="22"/><line x1="22" y1="22" x2="42" y2="42"/><line x1="42" y1="22" x2="22" y2="42"/></svg></span><span class="label">No <span class="big-circle"></span></span></div></div>
+    <div class="picto-row">
+<div class="choice">
+<span class="icon "><svg viewbox="0 0 64 64"><circle cx="32" cy="32" r="22"></circle><path d="M20 33 l8 8 16-18"></path></svg></span><span class="label">Sí <span class="big-circle"></span></span>
+</div>
+<div class="choice">
+<span class="icon"><svg viewbox="0 0 64 64"><circle cx="32" cy="32" r="22"></circle><line x1="22" y1="22" x2="42" y2="42"></line><line x1="42" y1="22" x2="22" y2="42"></line></svg></span><span class="label">No <span class="big-circle"></span></span>
+</div>
+</div>
   </div>
 
   <div class="part">
-    <h2>Parte 2 – ¿Qué es un archivo? <span class="time">(unos 5 minutos)</span></h2>
+    <h2>Parte 2 – ¿Qué es un archivo? <span class="time">(unos 5 minutos)</span>
+</h2>
     <p>Un archivo puede ser un <strong>dibujo</strong>, un <strong>cuento</strong> o una <strong>canción</strong>. Cada archivo tiene un <strong>nombre</strong> para encontrarlo.</p>
-    <div class="scenario-box"><strong>Historia:</strong> Ana dibuja un gato en la computadora. Lo guarda con el nombre Gato.</div>
-    <p><span class="do-this">Haz esto:</span> Encierra lo que <strong>sí</strong> puede ser un archivo.</p>
-    <div class="picto-row"><div class="choice"><span class="icon "><svg viewBox="0 0 64 64"><path d="M16 8 h22 l10 10 v38 H16 Z"/><path d="M38 8 v10 h10"/><line x1="22" y1="30" x2="42" y2="30"/><line x1="22" y1="38" x2="42" y2="38"/></svg></span><span class="label">Dibujo <span class="big-circle"></span></span></div><div class="choice"><span class="icon "><svg viewBox="0 0 64 64"><path d="M16 8 h22 l10 10 v38 H16 Z"/><path d="M38 8 v10 h10"/><line x1="22" y1="30" x2="42" y2="30"/><line x1="22" y1="38" x2="42" y2="38"/></svg></span><span class="label">Cuento <span class="big-circle"></span></span></div><div class="choice"><span class="icon bad"><svg viewBox="0 0 64 64"><path d="M32 20 C20 10 8 22 14 40 C18 52 26 54 32 50 C38 54 46 52 50 40 C56 22 44 10 32 20 Z"/></svg></span><span class="label">Manzana de verdad — ¡No! <span class="big-circle"></span></span></div></div>
+    <div class="scenario-box">
+<strong>Historia:</strong> Ana dibuja un gato en la computadora. Lo guarda con el nombre Gato.</div>
+    <p><span class="do-this">Haz esto:</span> Encierra los dos dibujos que pueden ser archivos.</p>
+    <div class="picto-row">
+<div class="choice">
+<span class="icon "><svg viewbox="0 0 64 64"><path d="M16 8h22l10 10v38H16Z M38 8v10h10 M21 44l9-10 5 5 7-8"></path><circle cx="25" cy="28" r="3"></circle></svg></span><span class="label">Dibujo <span class="big-circle"></span></span>
+</div>
+<div class="choice">
+<span class="icon "><svg viewbox="0 0 64 64"><path d="M16 8 h22 l10 10 v38 H16 Z"></path><path d="M38 8 v10 h10"></path><line x1="22" y1="30" x2="42" y2="30"></line><line x1="22" y1="38" x2="42" y2="38"></line></svg></span><span class="label">Cuento <span class="big-circle"></span></span>
+</div>
+<div class="choice">
+<span class="icon"><svg viewbox="0 0 64 64"><path d="M32 20 C20 10 8 22 14 40 C18 52 26 54 32 50 C38 54 46 52 50 40 C56 22 44 10 32 20 Z"></path></svg></span><span class="label">Manzana de verdad <span class="big-circle"></span></span>
+</div>
+</div>
     <p><span class="do-this">Haz esto:</span> Dibuja un archivo y escribe su nombre.</p>
     <div class="sketch-box" style="min-height:90px"><span class="sketch-hint">Dibuja aquí</span></div>
   </div>
 
   <div class="part">
-    <h2>Parte 3 – Archivos y carpetas <span class="time">(unos 5 minutos)</span></h2>
+    <h2>Parte 3 – Archivos y carpetas <span class="time">(unos 5 minutos)</span>
+</h2>
     <p>Una <strong>carpeta</strong> es como una caja. Guarda archivos juntos para encontrarlos fácil.</p>
-    <div class="scenario-box"><strong>Historia:</strong> Leo pone todos sus dibujos de animales en la carpeta Animales.</div>
+    <div class="scenario-box">
+<strong>Historia:</strong> Leo pone todos sus dibujos de animales en la carpeta Animales.</div>
     <p><span class="do-this">Haz esto:</span> Encierra lo que guarda muchos archivos.</p>
-    <div class="picto-row"><div class="choice"><span class="icon "><svg viewBox="0 0 64 64"><path d="M8 18 h18 l6 6 h24 v28 H8 Z"/></svg></span><span class="label">Carpeta <span class="big-circle"></span></span></div><div class="choice"><span class="icon "><svg viewBox="0 0 64 64"><path d="M20 10 L20 40 L28 33 L34 46 L40 43 L34 31 L45 31 Z"/><path d="M12 14 l-4 -4 M30 6 v-5 M10 28 h-6" stroke-dasharray="2 2"/></svg></span><span class="label">Flechita <span class="big-circle"></span></span></div></div>
+    <div class="picto-row">
+<div class="choice">
+<span class="icon "><svg viewbox="0 0 64 64"><path d="M20 10 L20 40 L28 33 L34 46 L40 43 L34 31 L45 31 Z"></path><path d="M12 14 l-4 -4 M30 6 v-5 M10 28 h-6" stroke-dasharray="2 2"></path></svg></span><span class="label">Flechita <span class="big-circle"></span></span>
+</div>
+<div class="choice">
+<span class="icon "><svg viewbox="0 0 64 64"><path d="M8 18 h18 l6 6 h24 v28 H8 Z"></path></svg></span><span class="label">Carpeta <span class="big-circle"></span></span>
+</div>
+</div>
     <table class="simple">
-      <thead><tr><th>Dibujo</th><th>¿Qué es?</th></tr></thead>
+      <thead><tr>
+<th>Dibujo</th>
+<th>¿Qué es?</th>
+</tr></thead>
       <tbody>
-        <tr><td><span class="icon "><svg viewBox="0 0 64 64"><path d="M16 8 h22 l10 10 v38 H16 Z"/><path d="M38 8 v10 h10"/><line x1="22" y1="30" x2="42" y2="30"/><line x1="22" y1="38" x2="42" y2="38"/></svg></span></td><td>Archivo · Carpeta</td></tr>
-        <tr><td><span class="icon "><svg viewBox="0 0 64 64"><path d="M8 18 h18 l6 6 h24 v28 H8 Z"/></svg></span></td><td>Archivo · Carpeta</td></tr>
+        <tr>
+<td><span class="icon "><svg viewbox="0 0 64 64"><path d="M16 8 h22 l10 10 v38 H16 Z"></path><path d="M38 8 v10 h10"></path><line x1="22" y1="30" x2="42" y2="30"></line><line x1="22" y1="38" x2="42" y2="38"></line></svg></span></td>
+<td>Archivo · Carpeta</td>
+</tr>
+        <tr>
+<td><span class="icon "><svg viewbox="0 0 64 64"><path d="M8 18 h18 l6 6 h24 v28 H8 Z"></path></svg></span></td>
+<td>Archivo · Carpeta</td>
+</tr>
       </tbody>
     </table>
     <p><span class="do-this">Haz esto:</span> Encierra la palabra correcta en cada fila.</p>
   </div>
 
   <div class="part">
-    <h2>Parte 4 – Guardar <span class="time">(unos 5 minutos)</span></h2>
+    <h2>Parte 4 – Guardar <span class="time">(unos 5 minutos)</span>
+</h2>
     <p><strong>Guardar</strong> es conservar tu trabajo. <strong>Abrir</strong> es verlo otra vez.</p>
-    <div class="scenario-box"><strong>Historia:</strong> Mía termina un dibujo. Hace clic en Guardar antes de apagar la computadora.</div>
+    <div class="scenario-box">
+<strong>Historia:</strong> Mía termina un dibujo. Hace clic en Guardar antes de apagar la computadora.</div>
     <p><span class="do-this">Haz esto:</span> Encierra lo mejor.</p>
-    <div class="picto-row"><div class="choice"><span class="icon "><svg viewBox="0 0 64 64"><rect x="12" y="10" width="40" height="44" rx="4"/><rect x="20" y="10" width="24" height="16"/><rect x="22" y="38" width="20" height="16"/></svg></span><span class="label">Guardar <span class="big-circle"></span></span></div><div class="choice"><span class="icon bad"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="22"/><line x1="22" y1="22" x2="42" y2="42"/><line x1="42" y1="22" x2="22" y2="42"/></svg></span><span class="label">Apagar sin guardar <span class="big-circle"></span></span></div></div>
+    <div class="picto-row">
+<div class="choice">
+<span class="icon "><svg viewbox="0 0 64 64"><rect x="12" y="10" width="40" height="44" rx="4"></rect><rect x="20" y="10" width="24" height="16"></rect><rect x="22" y="38" width="20" height="16"></rect></svg></span><span class="label">Guardar <span class="big-circle"></span></span>
+</div>
+<div class="choice">
+<span class="icon"><svg viewbox="0 0 64 64"><path d="M32 8v22 M22 16a20 20 0 1 0 20 0"></path></svg></span><span class="label">Apagar sin guardar <span class="big-circle"></span></span>
+</div>
+</div>
     <p><span class="do-this">Haz esto:</span> Escribe la palabra para conservar tu trabajo: <span class="fill-line"></span></p>
   </div>
 
   <div class="part">
-    <h2>Parte 5 – Dibuja tu carpeta <span class="time">(unos 5 minutos)</span></h2>
+    <h2>Parte 5 – Dibuja tu carpeta <span class="time">(unos 5 minutos)</span>
+</h2>
+<p>Un archivo guarda tu trabajo. La carpeta te ayuda a encontrarlo.</p>
     <p><span class="do-this">Haz esto:</span> Dibuja una carpeta con dos archivos adentro. Escribe un nombre en cada archivo.</p>
     <div class="sketch-box"><span class="sketch-hint">Dibuja aquí</span></div>
     <p>Encierra lo que haces:</p>
-    <div class="picto-row"><div class="choice"><span class="icon "><svg viewBox="0 0 64 64"><rect x="12" y="10" width="40" height="44" rx="4"/><rect x="20" y="10" width="24" height="16"/><rect x="22" y="38" width="20" height="16"/></svg></span><span class="label">Guardar <span class="big-circle"></span></span></div><div class="choice"><span class="icon "><svg viewBox="0 0 64 64"><path d="M8 18 h18 l6 6 h24 v28 H8 Z"/></svg></span><span class="label">Usar carpetas <span class="big-circle"></span></span></div><div class="choice"><span class="icon "><svg viewBox="0 0 64 64"><path d="M16 8 h22 l10 10 v38 H16 Z"/><path d="M38 8 v10 h10"/><line x1="22" y1="30" x2="42" y2="30"/><line x1="22" y1="38" x2="42" y2="38"/></svg></span><span class="label">Poner nombre <span class="big-circle"></span></span></div></div>
+    <div class="picto-row">
+<div class="choice">
+<span class="icon "><svg viewbox="0 0 64 64"><rect x="12" y="10" width="40" height="44" rx="4"></rect><rect x="20" y="10" width="24" height="16"></rect><rect x="22" y="38" width="20" height="16"></rect></svg></span><span class="label">Guardar <span class="big-circle"></span></span>
+</div>
+<div class="choice">
+<span class="icon "><svg viewbox="0 0 64 64"><path d="M8 18 h18 l6 6 h24 v28 H8 Z"></path></svg></span><span class="label">Usar carpetas <span class="big-circle"></span></span>
+</div>
+<div class="choice">
+<span class="icon "><svg viewbox="0 0 64 64"><path d="M16 8 h22 l10 10 v38 H16 Z"></path><path d="M38 8 v10 h10"></path><line x1="22" y1="30" x2="42" y2="30"></line><line x1="22" y1="38" x2="42" y2="38"></line></svg></span><span class="label">Poner nombre <span class="big-circle"></span></span>
+</div>
+</div>
   </div>
 
   <div class="part checklist-wrapper">
-    <h2>Parte 6 – Revisa lo que aprendiste <span class="time">(unos 2 minutos)</span></h2>
+    <h2>Parte 6 – Revisa lo que aprendiste <span class="time">(unos 2 minutos)</span>
+</h2>
     <p><strong>Lista.</strong> Marca ✓ si es verdad para ti.</p>
     <ul class="checklist">
       <li>□ Sé que un <strong>archivo</strong> es un trabajo guardado.</li>
@@ -143,9 +212,9 @@
       <li>□ Puedo abrir un archivo para verlo otra vez.</li>
     </ul>
     <p>Cuando todas las casillas tengan ✓, revisaste las ideas importantes.</p>
-  </div>
-
   <p class="footer">Hoja de Archivos (Técnica, adaptada). Tema central: Archivos en la computadora. Área: Computadoras (archivos y almacenamiento).</p>
 
-</body>
+</div>
+
+  </body>
 </html>

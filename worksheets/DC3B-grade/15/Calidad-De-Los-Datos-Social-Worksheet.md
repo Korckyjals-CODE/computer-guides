@@ -21,90 +21,91 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** La calidad de los datos también es un tema de **personas**. Errores en los registros pueden negar servicios, dañar la reputación o desperdiciar recursos. Todos los que manejan datos comparten la responsabilidad.
+**Qué aprenderás:** Cuando usamos **datos** de otras personas, una **equivocación** puede afectar su acceso a actividades o servicios.
 
 **Haz esto:**
 
-1. **Nombra** un registro donde un error podría dañar a alguien.
+1. Nombra una lista que deba tener información correcta.
 
-   _________________________
+_________________________
 
-2. **Encierra** quién cuida la calidad: Todas las personas que manejan datos · Solo informática
+2. Encierra la opción que se relaciona con el tema: Revisar · Adivinar
 
 ---
 
-## Parte 2 – Impacto de los errores (unos 5 minutos)
+## Parte 2 – Evitar injusticias (unos 5 minutos)
 
-Una dirección incorrecta puede retrasar un medicamento. Un nombre mal escrito puede bloquear un certificado.
+Una lista incorrecta puede dejar a alguien fuera de una actividad.
 
-**Escenario de la vida real:** La nota de un estudiante se escribe 4,0 en lugar de 40.
+**Escenario de la vida real:** En el club de lectura falta el nombre de una persona inscrita. El encargado verifica la lista original antes de corregir.
 
-**Comenta con un compañero o reflexiona por escrito:** ¿Qué daño puede causar?
+**Comenta con un compañero o reflexiona por escrito:** ¿Por qué conviene comprobarlo?
 
-_________________________________________
+_________________________
 
-**Haz esto:** Encierra **Alto impacto** o **Bajo impacto**.
+**Haz esto:** Encierra Sí si la acción ayuda; No si no ayuda.
 
-| Error | Impacto |
+| Acción | ¿Ayuda? |
 |---|---|
-| Alergia médica equivocada | Alto impacto · Bajo impacto |
-| Un espacio extra en un nombre | Alto impacto · Bajo impacto |
-| Resultado de examen equivocado | Alto impacto · Bajo impacto |
-| Tipo de letra distinto | Alto impacto · Bajo impacto |
+| Revisar la inscripción | Sí · No |
+| Ignorar el aviso | Sí · No |
+| Corregir después de verificar | Sí · No |
 
 ---
 
-## Parte 3 – Responsabilidad compartida (unos 5 minutos)
+## Parte 3 – Informar un error (unos 5 minutos)
 
-Administradores de datos, docentes y estudiantes tienen funciones: ingresar con cuidado, reportar errores y verificar antes de compartir.
+Una persona puede avisar si observa información incorrecta. Se corrige con respeto y sin divulgar datos **privados**.
 
-**Escenario de la vida real:** Una docente nota una nota equivocada pero cree que otra persona la corregirá.
+**Escenario de la vida real:** La lista de préstamos dice que Pablo tiene dos libros, pero entregó uno ayer. Pide revisar el registro.
 
-**Pensamiento crítico:** ¿Qué debe hacer?
+**Pensamiento crítico:** ¿Cómo se puede responder con respeto?
 
-_________________________________________
+_________________________
 
-**Banco de palabras:** *reportar* · *verificar* · *corregir*
+**Banco de palabras:** Avisar · Verificar · Corregir
 
-**Haz esto:** Completa con la mejor palabra.
+**Haz esto:** Completa cada fila con una palabra del banco.
 
-| Oración | Palabra |
+| Descripción | Palabra |
 |---|---|
-| Si veo un error, lo ... | _____ |
-| Antes de compartir, ... | _____ |
-| El dueño debe ... los datos | _____ |
+| Informar de un posible problema | ____________ |
+| Consultar la evidencia | ____________ |
+| Cambiar un dato confirmado como incorrecto | ____________ |
 
 ---
 
-## Parte 4 – Honestidad y corrección (unos 5 minutos)
+## Parte 4 – Responsabilidad compartida (unos 5 minutos)
 
-Admitir un error en los datos genera **confianza**. Ocultarlo puede causar problemas mayores.
+Quienes registran y usan información pueden ayudar a mantener su calidad.
 
-**Escenario de la vida real:** Un estudiante descubre un error en una encuesta que ya publicó.
+**Escenario de la vida real:** Una encargada revisa la lista antes de repartir materiales y un compañero le avisa de un error.
 
-**Comenta con un compañero o reflexiona por escrito:** ¿Cuál es la respuesta ética?
+**Comenta con un compañero o reflexiona por escrito:** ¿Cómo ayudan las dos personas?
 
-_________________________________________
+_________________________
 
 **Haz esto:**
 
-1. **Escribe** cómo anunciarías una corrección.
+1. Escribe o di una regla para usar datos de manera justa.
 
-   _________________________
+_________________________
 
-2. **Encierra** la mejor respuesta: Publicar una corrección clara · Esperar que nadie lo note
+2. Encierra la opción que mejor ayuda en esta tarea: Escuchar avisos · Culpar antes de **comprobar**
 
 ---
 
-## Parte 5 – Cartel de confianza (unos 5 minutos)
+## Parte 5 – Dibuja una revisión justa (unos 5 minutos)
 
-**Haz esto:** Dibuja un cartel sobre el papel de cada persona en la calidad de los datos.
+Los errores en los datos pueden afectar a las personas. Corregirlos con cuidado ayuda a tomar decisiones justas.
+
+**Haz esto:** Dibuja una persona que informa un error y otra que revisa la lista.
 
 ```
-(Dibuja aquí)
+(Draw here)
 ```
 
-Escribe una promesa.
+Marca una acción respetuosa.
 
 _________________________
 
@@ -112,13 +113,13 @@ _________________________
 
 ## Parte 6 – Revisa lo que aprendiste (unos 2 minutos)
 
-**Lista de verificación.** Marca con ✓ cuando sea cierto para ti.
+Marca ✓ en cada casilla cuando sea verdad para ti.
 
-- [ ] Sé que los errores pueden **dañar personas**.
-- [ ] Comparto la **responsabilidad**.
-- [ ] **Reporto** errores.
-- [ ] **Verifico** antes de compartir.
-- [ ] Apoyo la **corrección honesta**.
+- [ ] Sé que los errores pueden afectar.
+- [ ] Puedo avisar sin culpar.
+- [ ] Sé que hay que comprobar.
+- [ ] Cuido información privada.
+- [ ] Puedo explicar una regla justa.
 
 Cuando todas las casillas estén marcadas, habrás repasado las ideas principales de esta hoja.
 

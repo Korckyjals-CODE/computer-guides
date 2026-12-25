@@ -77,7 +77,7 @@ _________________________________________
 
 ## Part 4 – Cleaning data (about 5 minutes)
 
-Remove **duplicates**, fix **errors**, and fill **missing** values before using data.
+Check possible **duplicates**, fix verified **errors**, and flag **missing** values. Fill them only with confirmed information.
 
 **Real-life scenario:** A contact list has two entries for the same person and one with no number.
 
@@ -96,6 +96,8 @@ _________________________________________
 ---
 
 ## Part 5 – Data plan (about 5 minutes)
+
+Organized data uses clear categories and consistent records so information can be found and compared.
 
 **Do this:** Draw a table that organizes ten contacts with four columns.
 

@@ -95,6 +95,8 @@ _________________________________________
 
 ## Part 5 – Ethical redesign pitch (about 5 minutes)
 
+A redesign pitch explains how an input change can respect users’ choices and reduce barriers.
+
 **Do this:** Redesign a pushy permission/signup screen into an ethical version (sketch + 3 bullet principles).
 
 ```

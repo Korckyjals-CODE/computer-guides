@@ -29,3 +29,5 @@
 - Prefer **learning** responses over blame without evidence.
 - Draft clear, honest communication during failures.
 - Design a group response board that includes people.
+
+- **System-Issues-Technical-Worksheet.pdf** — Printable PDF.

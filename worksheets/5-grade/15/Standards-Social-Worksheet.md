@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Poster of standards (about 5 minutes)
 
+A naming standard should balance consistency with clarity and the privacy of the people involved.
+
 **Do this:** Draw three standards you see in daily life.
 
 ```

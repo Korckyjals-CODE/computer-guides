@@ -21,90 +21,91 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Los sistemas de archivos influyen en el acceso, la privacidad y la propiedad. Los permisos deciden quién puede leer o cambiar datos, y las unidades compartidas necesitan buenos modales.
+**Qué aprenderás:** Un **archivo compartido** puede ser usado por varias personas. Los **permisos** indican quién tiene acceso para leer o cambiar.
 
 **Haz esto:**
 
-1. **Nombra** una regla para una unidad compartida.
+1. Nombra un trabajo que podría compartir la clase.
 
-   _________________________
+_________________________
 
-2. **Encierra** la regla respetuosa: Usar los permisos bien · Abrir todas las carpetas
+2. Encierra la opción que se relaciona con el tema: Pedir permiso · Cambiarlo sin avisar
 
 ---
 
-## Parte 2 – Permisos y privacidad (unos 5 minutos)
+## Parte 2 – Cuidar un trabajo ajeno (unos 5 minutos)
 
-El sistema de archivos guarda **permisos** para que solo las personas correctas lean o editen archivos.
+No se debe **editar** o borrar el trabajo de otra persona sin autorización.
 
-**Escenario de la vida real:** Un estudiante puede abrir una carpeta que era solo para docentes.
+**Escenario de la vida real:** En la computadora aparece un dibujo de un compañero. Inés pregunta antes de abrirlo.
 
-**Comenta con un compañero o reflexiona por escrito:** ¿Qué debería hacer?
+**Comenta con un compañero o reflexiona por escrito:** ¿Por qué es respetuoso preguntar?
 
-_________________________________________
+_________________________
 
-**Haz esto:** Encierra **Correcto** o **Incorrecto**.
+**Haz esto:** Encierra Sí si la acción ayuda; No si no ayuda.
 
-| Acción | ¿Correcto? |
+| Acción | ¿Ayuda? |
 |---|---|
-| Cerrarla y avisar | Correcto · Incorrecto |
-| Leer las respuestas | Correcto · Incorrecto |
-| Decir al docente que los permisos están mal | Correcto · Incorrecto |
-| Copiar los archivos | Correcto · Incorrecto |
+| Preguntar antes de editar | Sí · No |
+| Borrar el dibujo ajeno | Sí · No |
+| Cerrar un archivo que no te pertenece | Sí · No |
 
 ---
 
-## Parte 3 – Propiedad (unos 5 minutos)
+## Parte 3 – Permisos claros (unos 5 minutos)
 
-La persona dueña de un archivo decide quién lo usa. Respetar la propiedad crea confianza.
+Un permiso puede permitir leer o editar un archivo. Si no sabemos si tenemos permiso, preguntamos.
 
-**Escenario de la vida real:** Un estudiante renombra un archivo del equipo sin avisar.
+**Escenario de la vida real:** En una carpeta de lectura hay un cuento para toda la clase. El docente explica que solo se puede leer.
 
-**Pensamiento crítico:** ¿Por qué puede causar problemas?
+**Pensamiento crítico:** ¿Se debe cambiar el cuento?
 
-_________________________________________
+_________________________
 
-**Banco de palabras:** *Dueño* · *Permiso* · *Confianza*
+**Banco de palabras:** Leer · Editar · Permiso
 
-**Haz esto:** Escribe la mejor palabra.
+**Haz esto:** Completa cada fila con una palabra del banco.
 
-| Situación | Palabra |
+| Descripción | Palabra |
 |---|---|
-| El ... decide quién edita | _____ |
-| Siempre pido ... | _____ |
-| La honestidad crea ... | _____ |
+| Ver el contenido | ____________ |
+| Cambiar el contenido | ____________ |
+| Autorización para actuar | ____________ |
 
 ---
 
-## Parte 4 – Buenos modales en unidades compartidas (unos 5 minutos)
+## Parte 4 – Cuidar información privada (unos 5 minutos)
 
-Nombra los archivos con claridad, mantén las carpetas ordenadas y no dejes archivos basura.
+Los archivos personales no deben compartirse sin autorización.
 
-**Escenario de la vida real:** Una unidad compartida está llena de archivos llamados “prueba1”, “prueba2”.
+**Escenario de la vida real:** Una compañera recibe por error un documento privado. Lo cierra y avisa al docente.
 
-**Comenta con un compañero o reflexiona por escrito:** ¿Cómo puede el grupo ordenarla?
+**Comenta con un compañero o reflexiona por escrito:** ¿Qué hizo bien?
 
-_________________________________________
+_________________________
 
 **Haz esto:**
 
-1. **Escribe** una regla de buenos modales para unidades compartidas.
+1. Escribe o di una regla de cuidado para una carpeta compartida.
 
-   _________________________
+_________________________
 
-2. **Encierra** el mejor hábito: Borrar mis archivos viejos · Borrar archivos ajenos
+2. Encierra la opción que mejor ayuda en esta tarea: Avisar al docente · Compartir con todos
 
 ---
 
-## Parte 5 – Cartel de buenos modales (unos 5 minutos)
+## Parte 5 – Una carpeta respetuosa (unos 5 minutos)
 
-**Haz esto:** Dibuja un cartel con tres reglas para una unidad compartida.
+Separar los archivos personales de los compartidos ayuda a cuidar el trabajo de otras personas.
+
+**Haz esto:** Dibuja dos carpetas: una compartida y una personal.
 
 ```
-(Dibuja aquí)
+(Draw here)
 ```
 
-Escribe cuál regla es más importante.
+Marca cuál debes abrir solo con permiso.
 
 _________________________
 
@@ -112,13 +113,13 @@ _________________________
 
 ## Parte 6 – Revisa lo que aprendiste (unos 2 minutos)
 
-**Lista de verificación.** Marca con ✓ cuando sea cierto para ti.
+Marca ✓ en cada casilla cuando sea verdad para ti.
 
-- [ ] Respeto los **permisos**.
-- [ ] Respeto la **propiedad**.
-- [ ] Sigo los **buenos modales**.
-- [ ] Mantengo los espacios **ordenados**.
-- [ ] Aviso errores de acceso.
+- [ ] Sé qué es un archivo compartido.
+- [ ] Pregunto antes de editar.
+- [ ] Distingo leer y editar.
+- [ ] Cuido los archivos privados.
+- [ ] Puedo explicar una regla.
 
 Cuando todas las casillas estén marcadas, habrás repasado las ideas principales de esta hoja.
 

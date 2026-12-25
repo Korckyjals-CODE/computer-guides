@@ -15,16 +15,20 @@
 ### Social
 - **Analisis-De-Fallos-Social-Worksheet.html** / **.md**
 
-## Objetivos de aprendizaje / Learning objectives
+## Objetivos de aprendizaje
 
-### Técnica / Technical
-- Separar **síntoma** de **causa** y reunir evidencia.
-- Identificar una **causa raíz** con datos (no con culpas).
-- Aplicar métodos básicos: **5 porqués** y línea de tiempo.
-- Esbozar un flujo de análisis y registrar hallazgos.
+### Técnica
+- Identifico un fallo.
+- Distingo hecho y suposición.
+- Registro evidencia.
+- Elijo una prueba segura.
+- Puedo explicar mi ficha.
 
 ### Social
-- Analizar el **impacto** de un fallo en usuarios y equipos.
-- Practicar **responsabilidad** y reporte ético (hechos, sin ocultar).
-- Redactar un aviso o reporte claro durante la falla.
-- Definir roles de reporte para reducir daño y rumores.
+- Describo hechos sin culpar.
+- Escucho a mi equipo.
+- Explico lo esperado y lo ocurrido.
+- Propongo una mejora.
+- Puedo compartir un acuerdo.
+
+- **Analisis-De-Fallos-Technical-Worksheet.pdf** — PDF listo para imprimir.

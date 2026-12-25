@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Responsible storage (about 5 minutes)
 
+Storage choices affect privacy, cost and access. A team should protect sensitive files as well as keep them available.
+
 **Do this:** Draw a shield on a drive and a recycling symbol.
 
 ```

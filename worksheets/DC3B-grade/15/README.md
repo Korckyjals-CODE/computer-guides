@@ -25,16 +25,16 @@
 
 ### Hoja técnica
 
-- **seis dimensiones** de calidad.
-- Detectar **errores**.
-- Escribir una **regla de validación**.
-- Conservar los **datos originales**.
-- Planear un paso de limpieza.
+- Reconozco datos correctos.
+- Detecto datos faltantes.
+- Reconozco duplicados.
+- Sé que hay que comprobar.
+- Puedo revisar una lista.
 
 ### Hoja social
 
-- Los errores pueden **dañar personas**.
-- Comparto la **responsabilidad**.
-- **Reporto** errores.
-- **Verifico** antes de compartir.
-- Apoyo la **corrección honesta**.
+- Sé que los errores pueden afectar.
+- Puedo avisar sin culpar.
+- Sé que hay que comprobar.
+- Cuido información privada.
+- Puedo explicar una regla justa.

@@ -95,6 +95,8 @@ _________________________________________
 
 ## Part 5 – Team agreement poster (about 5 minutes)
 
+A team agreement shows how shortcuts can help without changing someone else’s work.
+
 **Do this:** Design a mini poster: “Shortcut rules for our shared docs” with two rules.
 
 ```

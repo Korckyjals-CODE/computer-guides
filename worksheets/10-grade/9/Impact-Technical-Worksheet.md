@@ -100,6 +100,8 @@ _________________________________________
 
 ## Part 5 – Draw the dependency (about 5 minutes)
 
+A dependency is a link a system needs in order to work. An alternate local path can keep a basic function running when a shared dependency fails.
+
 **Do this:**
 
 1. **Sketch** the checkout system with at least four labels: scanner or scale, lane, payment network, and dashboard. Circle the link that makes the store fragile if it is the only path.

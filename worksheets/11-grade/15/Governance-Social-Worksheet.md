@@ -64,13 +64,13 @@ _________________________________________
 
 _________________________________________
 
-**Word bank:** *listen* · *represent* · *include*
+**Word bank:** Listen · Represented · Included
 
 **Do this:** Fill in the best word.
 
 | Sentence | Word |
 |---|---|
-| Governance should ... stakeholders | _____ |
+| Governance should ... to stakeholders | _____ |
 | Voices must be ... | _____ |
 | Groups need to be ... | _____ |
 
@@ -97,6 +97,8 @@ _________________________________________
 ---
 
 ## Part 5 – Trust charter (about 5 minutes)
+
+Accountable governance gives people clear ways to report problems and correct mistakes.
 
 **Do this:** Draw a charter with three promises for fair governance.
 

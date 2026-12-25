@@ -28,3 +28,5 @@
 - Practice end-of-use habits and early reporting.
 - Propose fair class care rules.
 - Design a maintenance team poster.
+
+- **Maintenance-Technical-Worksheet.pdf** — Printable PDF.

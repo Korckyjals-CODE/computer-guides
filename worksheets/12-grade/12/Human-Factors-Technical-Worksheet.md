@@ -97,6 +97,8 @@ _________________________________________
 
 ## Part 5 – Human-factors case card (about 5 minutes)
 
+A human-factors case card connects a design choice to user behavior, constraints and error prevention.
+
 **Do this:** Build a case card: Context → Human limit/factor → Failure → Design defense. Use a school or public example.
 
 ```

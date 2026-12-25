@@ -95,6 +95,8 @@ _________________________________________
 
 ## Part 5 – A sharing poster (about 5 minutes)
 
+A sharing poster reminds classmates to take turns and help without grabbing the keyboard.
+
 **Do this:** Draw a class poster about kind keyboard use. Write one short rule on it.
 
 ```

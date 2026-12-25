@@ -30,3 +30,5 @@
 - Help classmates without taking over.
 - Report spills or damage honestly.
 - Design a short lab community poster.
+
+- **Lab-Rules-Technical-Worksheet.pdf** — Printable PDF.

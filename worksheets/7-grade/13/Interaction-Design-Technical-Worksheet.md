@@ -64,7 +64,7 @@ An **affordance** is what an object lets you do. A **signifier** is a clue that 
 
 _________________________________________
 
-**Word bank:** *Button shape* · *Underline* · *Arrow icon* · *Slider*
+**Word bank:** Button shape · Underline · Arrow icon · Slider
 
 **Do this:** Choose the clue that fits.
 
@@ -97,6 +97,8 @@ _________________________________________
 ---
 
 ## Part 5 – Interaction sketch (about 5 minutes)
+
+Interaction design connects a user's action to a visible response so that the next step is clear.
 
 **Do this:** Draw a screen of a simple app with a button and a feedback message after it is pressed.
 

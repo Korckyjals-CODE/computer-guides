@@ -64,15 +64,15 @@ Rules should be **fair**. They should work for everyone, including people who ar
 
 _________________________________________
 
-**Word bank:** *fair* · *clear* · *flexible*
+**Word bank:** Fair · Clear · Flexible
 
 **Do this:** Fill in the best word.
 
 | Sentence | Word |
 |---|---|
 | Rules should be ... | _____ |
-| They should be easy to ... | _____ |
-| We can ... them if they do not work | _____ |
+| They should be ... | _____ |
+| They should be ... when needs change | _____ |
 
 ---
 
@@ -97,6 +97,8 @@ _________________________________________
 ---
 
 ## Part 5 – Team agreement (about 5 minutes)
+
+Shared naming rules help a team coordinate its work, but should be clear to everyone.
 
 **Do this:** Draw a team handshake or poster for naming rules.
 

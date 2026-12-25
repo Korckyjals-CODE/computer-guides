@@ -25,16 +25,16 @@
 
 ### Hoja técnica
 
-- Las cinco **metas de usabilidad**.
-- Explicar una **prueba de usabilidad**.
-- Medir **tiempo** y **éxito**.
-- Proponer una mejora.
-- Comparar dos diseños.
+- Reconozco un botón claro.
+- Sé qué es una prueba.
+- Puedo detectar una dificultad.
+- Sé que Deshacer ayuda.
+- Puedo sugerir una mejora.
 
 ### Hoja social
 
-- La usabilidad afecta a **todas las personas**.
-- Nombrar grupos que suelen quedar fuera.
-- Explicar la prueba con **usuarios variados**.
-- Dar **opiniones amables**.
-- Sugerir un cambio inclusivo.
+- Sé que las personas usan distintas ayudas.
+- Puedo esperar con paciencia.
+- Pregunto antes de ayudar.
+- Escucho las dificultades.
+- Puedo sugerir un cambio inclusivo.

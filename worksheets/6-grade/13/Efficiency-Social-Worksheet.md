@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Team plan (about 5 minutes)
 
+Efficiency should save effort without rushing other people or sacrificing safety.
+
 **Do this:** Draw a team of 3 with different roles at a computer.
 
 ```

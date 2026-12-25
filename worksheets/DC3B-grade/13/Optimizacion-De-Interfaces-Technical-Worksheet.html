@@ -38,7 +38,9 @@
       .part, .scenario-box, .sketch-box, .checklist-wrapper { page-break-inside: avoid; break-inside: avoid; }
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
-  </style>
+      @page { size: letter; margin: 0.5in; }
+  @media print { body { line-height:1.35; } h2 { margin-top:.7rem; margin-bottom:.4rem; } p { margin:.45rem 0; } .scenario-box,table { margin:.5rem 0; } .footer { margin-top:.8rem; } }
+</style>
 </head>
 <body>
 
@@ -87,8 +89,8 @@
 </table>
 </div>
 <div class="part">
-<h2>Parte 3 – Retroalimentación y affordances <span class="time">(unos 5 minutos)</span></h2>
-<p>Una <strong>affordance</strong> sugiere cómo usar un control (un botón parece pulsable). La <strong>retroalimentación</strong> confirma qué pasó (carga, éxito, error). Sin ambas, la gente duda o repite acciones.</p>
+<h2>Parte 3 – Retroalimentación y señales de uso <span class="time">(unos 5 minutos)</span></h2>
+<p>Una <strong>señal de uso</strong> sugiere cómo usar un control (un botón parece pulsable). La <strong>retroalimentación</strong> confirma qué pasó (carga, éxito, error). Sin ambas, la gente duda o repite acciones.</p>
 <div class="scenario-box"><strong>Escenario de la vida real:</strong> Sofía toca “Guardar” y la pantalla no cambia. Piensa que falló, pulsa otra vez y crea dos copias del archivo.</div>
 <p><strong>Pensamiento crítico:</strong> ¿Qué mensaje o indicador evitaría el doble guardado?</p>
 <p><span class="fill-line"></span></p>
@@ -116,6 +118,7 @@
 </div>
 <div class="part">
 <h2>Parte 5 – Auditoría rápida y rediseño <span class="time">(unos 5 minutos)</span></h2>
+<p>Una interfaz se mejora al quitar pasos innecesarios sin esconder las instrucciones importantes.</p>
 <p><strong>Haz esto:</strong> Elige una pantalla real (app, sitio o kiosco). Dibuja un rediseño que mejore jerarquía, feedback o fricción. Etiqueta 2 cambios.</p>
 <div class="sketch-box"></div>
 <p><strong>Nombra el problema principal</strong> que estás corrigiendo.</p>
@@ -127,14 +130,15 @@
 <ul class="checklist">
 <li>□ Puedo definir <strong>optimización de interfaces</strong>.</li>
 <li>□ Uso <strong>jerarquía visual</strong> para priorizar acciones.</li>
-<li>□ Entiendo <strong>affordances</strong> y <strong>retroalimentación</strong>.</li>
+<li>□ Entiendo <strong>señales de uso</strong> y <strong>retroalimentación</strong>.</li>
 <li>□ Distingo fricción útil de fricción inútil.</li>
 <li>□ Puedo proponer un rediseño concreto.</li>
 </ul>
 <p>Cuando todas las casillas estén marcadas, habrás revisado las ideas principales de esta hoja.</p>
-</div>
+
 
   <p class="footer">Hoja sobre Optimización de interfaces (Técnica). Tema central: Optimización de interfaces. Área: Diseño de interacción y usabilidad.</p>
+</div>
 
 </body>
 </html>

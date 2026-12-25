@@ -38,6 +38,7 @@
       .part, .scenario-box, .sketch-box, .checklist-wrapper { page-break-inside: avoid; break-inside: avoid; }
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
+      @page { size: letter; margin: 0.5in; }
   </style>
 </head>
 <body>
@@ -88,7 +89,7 @@
 </div>
 <div class="part">
 <h2>Part 3 – Common file systems <span class="time">(about 5 minutes)</span></h2>
-<p>Different file systems fit different needs. <strong>FAT32</strong> works widely but has a 4 GB file limit. <strong>NTFS</strong> adds permissions. <strong>exFAT</strong> is good for large files on USB drives.</p>
+<p>Different file systems fit different needs. <strong>FAT32</strong> works widely but has a file-size limit of just under 4 GiB (about 4.29 billion bytes). <strong>NTFS</strong> adds permissions. <strong>exFAT</strong> is good for large files on USB drives.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> A 6 GB video will not copy to a FAT32 USB.</div>
 <p><strong>Critical thinking:</strong> Which file system could fix this?</p>
 <p><span class="fill-line"></span></p>
@@ -117,6 +118,7 @@
 </div>
 <div class="part">
 <h2>Part 5 – File system sketch <span class="time">(about 5 minutes)</span></h2>
+<p>A file system organizes files, folders and their locations so a computer can store and retrieve them.</p>
 <p><strong>Do this:</strong> Draw a drive split into blocks with a table pointing to a file.</p>
 <div class="sketch-box"></div>
 <p>Write what the table stores.</p>
@@ -133,9 +135,10 @@
 <li>□ I back up before formatting.</li>
 </ul>
 <p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p>
-</div>
+
 
   <p class="footer">Worksheet on File Systems (Technical). Central topic: How file systems work. Main technology area: Operating systems and storage.</p>
+</div>
 
 </body>
 </html>

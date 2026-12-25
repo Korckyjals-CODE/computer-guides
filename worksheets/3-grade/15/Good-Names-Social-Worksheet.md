@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Class naming tips (about 5 minutes)
 
+Respectful, clear names help other people find work without revealing private information.
+
 **Do this:** Draw a small poster with two tips for good names.
 
 ```

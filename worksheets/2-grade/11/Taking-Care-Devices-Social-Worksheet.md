@@ -95,6 +95,8 @@ _________________________________________
 
 ## Part 5 – A sharing care sign (about 5 minutes)
 
+A clear sign reminds everyone how to share safely.
+
 **Do this:**
 
 1. **Draw a sign** for a shared device area. Write one short rule (ask, wait, return, tell).

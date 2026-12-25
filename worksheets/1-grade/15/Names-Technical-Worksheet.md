@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Name my picture (about 5 minutes)
 
+A name tells us which file or object we want to find. A clear name makes it easier to choose the right one.
+
 **Do this:** Draw a picture of something you like. Give it a name.
 
 ```

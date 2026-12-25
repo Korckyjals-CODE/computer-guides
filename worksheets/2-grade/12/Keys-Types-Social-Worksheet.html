@@ -38,7 +38,21 @@
       .part, .scenario-box, .sketch-box, .checklist-wrapper { page-break-inside: avoid; break-inside: avoid; }
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
-  </style>
+
+    @page { size: letter; margin: 0.5in; }
+    @media print {
+      body { padding: 0; line-height: 1.4; }
+      .subtitle { margin-bottom: .65rem; }
+      .student-info { margin-bottom: .8rem; padding: .45rem .7rem; }
+      h2 { margin-top: .9rem; margin-bottom: .35rem; break-after: avoid; }
+      p { margin: .6em 0; }
+      .intro-box { margin: .65rem 0; padding: .5rem .7rem; }
+      .part, table, .sketch-box, .checklist-wrapper { break-inside: avoid; page-break-inside: avoid; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      .footer { margin-top: .65rem; break-before: avoid; page-break-before: avoid; }
+    }
+
+  @media print { .closing-block { break-inside: avoid; page-break-inside: avoid; } }
+</style>
 </head>
 <body>
 
@@ -114,8 +128,10 @@
 </tbody>
 </table>
 </div>
+<div class="closing-block">
 <div class="part">
 <h2>Part 5 – Draw a helper tip <span class="time">(about 5 minutes)</span></h2>
+    <p>A helper tip reminds us to offer friendly guidance and wait for a classmate.</p>
 <p><strong>Do this:</strong> Draw two children at one keyboard. Show a kind way to help find a key.</p>
 <div class="sketch-box"></div>
 <p><strong>Write one helper tip</strong> under your drawing.</p>
@@ -136,5 +152,6 @@
 
   <p class="footer">Worksheet on Keys Types (Social). Central topic: Keys types. Main technology area: Sharing keyboards and helping others.</p>
 
+</div>
 </body>
 </html>

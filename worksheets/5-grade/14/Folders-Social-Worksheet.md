@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Team folder map (about 5 minutes)
 
+Clear folder organization helps a team share resources while respecting private files.
+
 **Do this:** Draw a shared folder with a place for each team member.
 
 ```

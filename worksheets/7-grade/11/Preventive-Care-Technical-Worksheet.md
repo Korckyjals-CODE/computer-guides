@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Map a preventive plan (about 5 minutes)
 
+A preventive plan shows how regular care can reduce avoidable failures.
+
 **Do this:**
 
 1. **Sketch a simple plan** for one device: label Update, Backup, Clean/Check, and Store/Cable care in boxes or a cycle diagram.

@@ -1,124 +1,102 @@
 # Sistemas de productividad: Hoja de trabajo técnica
 
-**DC3B · Hoja de trabajo · Unos 25 minutos**  
-*Trabaja con bolígrafo y papel. Puedes usar colores si quieres. No necesitas computadora ni internet.*
+**DC3B · Hoja de trabajo · Unos 25 minutos**
 
----
+Trabaja con bolígrafo y papel. Puedes usar colores si quieres. No necesitas computadora ni internet.
 
-**Nombre:** _________________________  
-**Grado o grupo:** _________________________  
-**Fecha:** _________________________
+**Nombre:**
+_________________________
+**Grado o grupo:**
+_________________________
+**Fecha:**
+_________________________
 
----
+**Cómo usar esta hoja de trabajo**
 
-## Cómo usar esta hoja de trabajo
-
-- Haz las partes **en orden**, de arriba abajo.
+- Haz las partes **en orden** , de arriba abajo.
 - Cada parte indica un **tiempo** aproximado para que organices tu ritmo.
 - Lee cada instrucción antes de escribir. Puedes hacer esta actividad por tu cuenta.
 
----
-
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Un **sistema de productividad** es un conjunto repetible de herramientas y reglas para capturar tareas, priorizar, programar y revisar—de modo que el trabajo pase de la mente → lista confiable → hecho.
+Un **sistema de **productividad**** ayuda a recordar tareas, ponerlas en orden y comprobar que están completas. Puede ser una lista sencilla en papel.
 
-**Haz esto:**
-
-1. **Nombra herramientas** que ya usas (calendario, notas, app de tareas, papel…).
-
-   _________________________
-
-2. **Encierra** un rasgo de sistema: Captura + ritmo de revisión · Solo notas sueltas sin revisión
-
----
-
-## Parte 2 – Capturar y aclarar (unos 5 minutos)
-
-**Captura** todo lo accionable en una bandeja. **Aclara** cada ítem: ¿Es accionable? ¿Cuál es el siguiente paso físico? ¿Cómo se ve “terminado”?
-
-**Escenario de la vida real:** Javi reparte tareas entre chat, correo, cabeza y tres apps. Se le escapan plazos porque nada está completo ni revisado.
-
-**Comenta con un compañero o escribe tu reflexión:** ¿Por qué una sola bandeja de captura reduce trabajo perdido?
-
-_________________________________________
-
-**Haz esto:** Convierte ítems vagos en siguientes acciones.
-
-| Ítem | Siguiente acción (escribe una) |
-|---|---|
-| “Proyecto de ciencias” | _____ |
-| “Correo al entrenador” | _____ |
-| “Estudiar” | _____ |
-
----
-
-## Parte 3 – Marcos de priorización (unos 5 minutos)
-
-Sistemas simples: **Debe / Debería / Podría**, orden por fecha, o urgente vs importante. Elige uno y aplícalo con constancia.
-
-**Escenario de la vida real:** Antes de exámenes, Lea responde cada chat al instante (parece urgente) y deja la guía de estudio (importante).
-
-**Pensamiento crítico:** ¿Cómo cambiaría su tarde un filtro urgente/importante?
-
-_________________________________________
-
-**Haz esto:**
-
-1. **Lista 4 tareas reales.** Etiqueta cada una Debe/Debería/Podría.
-
-   _________________________
-
-2. **Encierra** una regla para una semana: Lista matutina de 3 Debe · Sin priorización
-
----
-
-## Parte 4 – Bucles de revisión (unos 5 minutos)
-
-Los sistemas fallan sin **revisión**: mirada diaria a los Debe; limpieza semanal de bandeja y calendario. La herramienta no reemplaza el hábito.
-
-**Escenario de la vida real:** Una app llena se queda con 200 tareas sin marcar. Sin revisión semanal se vuelve culpa, no guía.
-
-**Comenta con un compañero o escribe tu reflexión:** ¿Qué incluiría una revisión semanal de 15 minutos?
-
-_________________________________________
-
-**Haz esto:** Encierra **Sí** o **No**.
-
-| Paso de revisión | ¿Conservar? |
-|---|---|
-| Vaciar bandeja a cero o a listas definidas | Sí · No |
-| Ignorar el calendario y esperar lo mejor | Sí · No |
-| Mover tareas muertas a Algún día o eliminarlas | Sí · No |
-
----
-
-## Parte 5 – Mapa de tu sistema (unos 5 minutos)
-
-**Haz esto:** Diagramad tu sistema: Captura → Listas → Calendario → Revisión. Nombra las herramientas concretas.
-
-```
-(Draw here)
-```
-
-**Identifica un eslabón débil** que arreglarás esta semana.
+**Haz esto:** Escribe o dibuja una tarea que no quieres olvidar.
 
 _________________________
+_________________________
 
----
+## Parte 2 – Recoger tareas (unos 5 minutos)
 
-## Parte 6 – Revisa lo que aprendiste (unos 2 minutos)
+Capturar significa apuntar una tarea cuando aparece. Organizar significa elegir qué va primero.
 
-**Lista de verificación.** Marca ✓ cuando sea verdad para ti.
+**Escenario de la vida real:** Una persona necesita entregar una ficha, guardar un dibujo y recoger materiales.
 
-- [ ] Puedo definir un **sistema de productividad**.
-- [ ] Transformo trabajo vago en **siguientes acciones**.
-- [ ] Puedo priorizar con un marco simple.
-- [ ] Entiendo por qué importan las **revisiones**.
-- [ ] Puedo mapear mi sistema personal.
+Piensa: ¿Qué tarea escribirías en tu lista primero?
 
-Cuando todas las casillas estén marcadas, habrás revisado las ideas principales de esta hoja.
+_________________________
+_________________________
 
----
+**Haz esto:** Rodea una opción por fila.
 
-*Hoja sobre Sistemas de productividad (Técnica). Tema central: Sistemas de productividad. Área: Gestión personal de tareas y conocimiento.*
+| Situación | Marca una opción |
+| --- | --- |
+| Escribir una tarea nueva | Capturar / Revisar |
+| Marcar una tarea terminada | Capturar / Revisar |
+| Decidir qué hacer primero | Ordenar / Borrar |
+
+## Parte 3 – Hacer una lista (unos 5 minutos)
+
+Una lista corta usa palabras claras y casillas para marcar cada paso.
+
+**Escenario de la vida real:** Tienes que preparar un trabajo: abrir la actividad, escribir tu nombre y guardar.
+
+Piensa: ¿Qué paso debe ir antes de guardar?
+
+_________________________
+_________________________
+
+**Haz esto:** Numera abrir, guardar y escribir el nombre en orden.
+
+_________________________
+_________________________
+
+## Parte 4 – Revisar (unos 5 minutos)
+
+Revisar permite comprobar si algo falta y decidir el próximo paso.
+
+**Escenario de la vida real:** Antes de entregar, la lista muestra una tarea sin marcar.
+
+**Haz esto:** Escribe o dibuja qué harías para comprobar que está completa.
+
+_________________________
+_________________________
+
+## Parte 5 – Mi sistema de tareas (unos 5 minutos)
+
+Un esquema con pendiente, en proceso y terminado muestra el estado de una tarea de un vistazo.
+
+**Haz esto:** Dibuja tres columnas y coloca una tarea en cada una.
+
+```
+(Dibuja aquí)
+```
+
+Explica cómo sabrías qué sigue.
+
+_________________________
+_________________________
+
+## Parte 6 – Comprueba lo aprendido (unos 2 minutos)
+
+Lista de comprobación. Marca las afirmaciones que sean ciertas para ti.
+
+- □ Puedo capturar una tarea.
+- □ Puedo ordenar pasos.
+- □ Uso una lista de control.
+- □ Reviso antes de entregar.
+- □ Reconozco qué queda pendiente.
+
+Cuando tengas todas las casillas marcadas, has repasado las ideas principales de esta hoja de trabajo.
+
+Hoja de trabajo sobre sistemas de productividad. Tema central: sistemas de productividad. Área tecnológica principal: Productividad digital.

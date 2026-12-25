@@ -64,14 +64,14 @@ Biased or missing data can lead to unfair decisions.
 
 _________________________________________
 
-**Word bank:** *Bias* · *Fair* · *Inclusive*
+**Word bank:** Bias · Fair · Inclusive
 
 **Do this:** Write the best word.
 
 | Situation | Word |
 |---|---|
 | Missing groups cause ... | _____ |
-| Good data is ... | _____ |
+| Good data practices are ... | _____ |
 | Data should be ... | _____ |
 
 ---
@@ -97,6 +97,8 @@ _________________________________________
 ---
 
 ## Part 5 – Trust poster (about 5 minutes)
+
+Governance balances useful access with privacy, accountability and fair treatment.
 
 **Do this:** Draw a poster with three promises an organization makes about data.
 

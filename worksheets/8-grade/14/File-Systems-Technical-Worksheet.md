@@ -55,7 +55,7 @@ _________________________________________
 
 ## Part 3 – Common file systems (about 5 minutes)
 
-Different file systems fit different needs. **FAT32** works widely but has a 4 GB file limit. **NTFS** adds permissions. **exFAT** is good for large files on USB drives.
+Different file systems fit different needs. **FAT32** works widely but has a file-size limit of just under 4 GiB (about 4.29 billion bytes). **NTFS** adds permissions. **exFAT** is good for large files on USB drives.
 
 **Real-life scenario:** A 6 GB video will not copy to a FAT32 USB.
 
@@ -96,6 +96,8 @@ _________________________________________
 ---
 
 ## Part 5 – File system sketch (about 5 minutes)
+
+A file system organizes files, folders and their locations so a computer can store and retrieve them.
 
 **Do this:** Draw a drive split into blocks with a table pointing to a file.
 

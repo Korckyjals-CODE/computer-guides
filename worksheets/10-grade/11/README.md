@@ -28,3 +28,5 @@
 - Communicate clearly during downtime.
 - Consider unequal impact and ethical reporting.
 - Structure a people-aware after-action review.
+
+- **Failure-Analysis-Technical-Worksheet.pdf** — Printable PDF.

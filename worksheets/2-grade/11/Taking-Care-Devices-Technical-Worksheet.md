@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Draw your care steps (about 5 minutes)
 
+Care steps are easier to remember when you put them in order.
+
 **Do this:**
 
 1. **Draw one device** and label three care steps: charge, clean, store.

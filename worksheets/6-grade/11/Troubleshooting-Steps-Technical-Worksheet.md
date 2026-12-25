@@ -102,6 +102,8 @@ _________________________________________
 
 ## Part 5 – Draw a troubleshooting flow (about 5 minutes)
 
+A troubleshooting flow puts observations and safe tests in order before asking for help.
+
 **Do this:**
 
 1. **Sketch a flow** with boxes: Observe → Describe → Check basics → One change → Test → Fix or Ask for help.

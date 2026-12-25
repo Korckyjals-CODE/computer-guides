@@ -1,0 +1,108 @@
+# Debugging: Social Worksheet
+
+**Grade 4 · Worksheet · About 25 minutes**\
+*Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
+
+---
+
+**Name:** _________________________\
+**Grade/Section:** _________________________\
+**Date:** _________________________
+
+---
+
+## How to use this worksheet
+
+- Do the parts **in order** from top to bottom.
+- Each part has a **time** so you know how long to spend.
+- Read every instruction before you write. You can do this on your own.
+
+---
+
+## Part 1 – What you will learn (about 3 minutes)
+
+**What you will learn:** Debugging can teach a helpful habit: find what went wrong, try a correction and check the result without blaming people.
+
+**Do this:**
+
+1. Describe a classroom mistake that could be corrected with a simple change.
+
+   _________________________
+
+---
+
+## Part 2 – Evidence first (about 5 minutes)
+
+A file is missing. The evidence may be that it was not in the expected folder. We do not yet know who caused the problem.
+
+**Do this:**
+
+1. Write one observation and one possible explanation. Keep them separate.
+
+   _________________________
+
+   _________________________
+
+---
+
+## Part 3 – Specific feedback (about 5 minutes)
+
+“The file name does not match the instructions” is more useful than “You are bad at computers.”
+
+**Do this:**
+
+1. Rewrite “You did it all wrong” as feedback that identifies a missing title and suggests a fix.
+
+   _________________________
+
+   _________________________
+
+---
+
+## Part 4 – Test a change (about 5 minutes)
+
+If a group changes a naming rule, testing with a sample file shows whether the new rule is easier to use.
+
+**Do this:**
+
+1. Propose one sample filename and a check to see if it follows a fictional clear naming rule.
+
+   _________________________
+
+   _________________________
+
+---
+
+## Part 5 – Support a fix (about 5 minutes)
+
+Good troubleshooting with friends includes a clear observation, a respectful suggestion and a final check.
+
+**Do this:**
+
+1. Draw a three-step feedback card: notice, suggest, review. Add one sentence that encourages improvement without blame.
+
+   ```
+   +-------------------------------------------+
+   |                                           |
+   |                                           |
+   |                                           |
+   +-------------------------------------------+
+   ```
+
+---
+
+## Part 6 – Check what you learned (about 2 minutes)
+
+Put a ✓ in the box when the statement is true for you.
+
+- [ ] I can treat mistakes as learning.
+- [ ] I can distinguish evidence and blame.
+- [ ] I can give specific feedback.
+- [ ] I can test a changed process.
+- [ ] I can help someone revise a plan.
+
+When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
+
+*Worksheet on Debugging (Social). Central topic: Debugging. Main technology area: Debugging habits and supportive feedback.*

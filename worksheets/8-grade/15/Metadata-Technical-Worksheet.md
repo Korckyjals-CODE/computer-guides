@@ -64,9 +64,9 @@ Search engines, libraries and music apps use metadata. Without **tags** and titl
 
 _________________________________________
 
-**Word bank:** *sort* · *search* · *filter*
+**Word bank:** Year · File size · Author
 
-**Do this:** Match the action to its metadata.
+**Do this:** Match each action to its metadata field.
 
 | Action | Metadata used |
 |---|---|
@@ -97,6 +97,8 @@ _________________________________________
 ---
 
 ## Part 5 – Metadata card (about 5 minutes)
+
+Metadata describes a file or other data, such as its author, creation date or format. It helps users search and organize.
 
 **Do this:** Draw a file with an information card showing five metadata fields.
 

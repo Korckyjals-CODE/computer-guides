@@ -198,7 +198,21 @@
         print-color-adjust: exact;
       }
     }
-  </style>
+
+    @page { size: letter; margin: 0.5in; }
+    @media print {
+      body { padding: 0; line-height: 1.4; }
+      .subtitle { margin-bottom: .65rem; }
+      .student-info { margin-bottom: .8rem; padding: .45rem .7rem; }
+      h2 { margin-top: .9rem; margin-bottom: .35rem; break-after: avoid; }
+      p { margin: .6em 0; }
+      .intro-box { margin: .65rem 0; padding: .5rem .7rem; }
+      .part, table, .sketch-box, .checklist-wrapper { break-inside: avoid; page-break-inside: avoid; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      .footer { margin-top: .65rem; break-before: avoid; page-break-before: avoid; }
+    }
+
+  @media print { .closing-block { break-inside: avoid; page-break-inside: avoid; } }
+</style>
 </head>
 <body>
 
@@ -451,8 +465,10 @@
     </div>
   </div>
 
-  <div class="part">
+  <div class="closing-block">
+<div class="part">
     <h2>Parte 5 – Un cartel de cuidado <span class="time">(unos 5 minutos)</span></h2>
+    <p>Un cartel recuerda a todos cómo compartir y cuidar la computadora.</p>
     <p><span class="do-this">Haz esto:</span> Dibuja un <strong>cartel</strong> de cuidado para la clase.</p>
     <div class="sketch-box">
       <span class="sketch-hint">Dibuja tu cartel aquí</span>
@@ -489,5 +505,6 @@
 
   <p class="footer">Hoja de Cuidado de la computadora (Social, adaptada). Tema central: Cuidado de la computadora. Área: Computadoras y cómo las compartimos.</p>
 
+</div>
 </body>
 </html>

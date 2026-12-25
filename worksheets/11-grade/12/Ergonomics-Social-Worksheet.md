@@ -95,6 +95,8 @@ _________________________________________
 
 ## Part 5 – Advocacy one-pager (about 5 minutes)
 
+An advocacy page identifies practical ergonomic improvements and how people can request them.
+
 **Do this:** Create a one-pager for student council/IT: 3 ergonomic upgrades for the lab + why (health + learning).
 
 ```

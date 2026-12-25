@@ -29,3 +29,5 @@
 - Practice **early reporting** and resist pressure to skip care steps.
 - Propose fair rules for maintenance downtime.
 - Draft a community care pledge.
+
+- **Preventive-Care-Technical-Worksheet.pdf** — Printable PDF.

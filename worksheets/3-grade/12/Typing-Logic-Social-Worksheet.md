@@ -95,6 +95,8 @@ _________________________________________
 
 ## Part 5 – Class tip card (about 5 minutes)
 
+A class tip card makes helpful typing habits easy to remember.
+
 **Do this:** Draw a tip card for the class about kind typing logic (spaces, Shift, patient partners).
 
 ```

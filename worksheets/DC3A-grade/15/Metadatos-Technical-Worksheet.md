@@ -21,90 +21,91 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Los **metadatos** son datos que describen otros datos. En una fotografía, la imagen es el dato; la **fecha**, el **tamaño**, la **cámara** y la **ubicación** son metadatos. Facilitan buscar, ordenar y administrar archivos.
+**Qué aprenderás:** Los **metadatos** describen otros datos. Un archivo puede tener **nombre**, **fecha**, formato y **tamaño**.
 
 **Haz esto:**
 
-1. **Nombra** un detalle que tu teléfono guarda sobre una foto.
+1. Nombra un detalle que ayude a buscar una foto.
 
-   _________________________
+_________________________
 
-2. **Encierra** lo que son los metadatos: Datos sobre datos · Un tipo de virus
+2. Encierra la opción que se relaciona con el tema: Fecha · Sabor
 
 ---
 
-## Parte 2 – Tipos de metadatos (unos 5 minutos)
+## Parte 2 – Encontrar un archivo (unos 5 minutos)
 
-Hay metadatos **descriptivos** (título, autor), **técnicos** (tamaño, formato) y **administrativos** (fecha, permisos). Algunos se crean solos y otros se agregan a mano.
+Los metadatos ayudan a distinguir archivos que contienen información parecida.
 
-**Escenario de la vida real:** Un archivo muestra 2,4 MB, formato JPG, creado el 12 de noviembre por Ana.
+**Escenario de la vida real:** En una carpeta hay Foto1.jpg del lunes y Foto2.jpg del martes. Eva busca la del martes.
 
-**Comenta con un compañero o reflexiona por escrito:** ¿Cuáles son técnicos y cuáles descriptivos?
+**Comenta con un compañero o reflexiona por escrito:** ¿Qué detalle le ayuda a elegir?
 
-_________________________________________
+_________________________
 
-**Haz esto:** Encierra **Técnico** o **Descriptivo**.
+**Haz esto:** Encierra Sí si la acción ayuda; No si no ayuda.
 
-| Detalle | Tipo |
+| Acción | ¿Ayuda? |
 |---|---|
-| Tamaño del archivo | Técnico · Descriptivo |
-| Título | Técnico · Descriptivo |
-| Formato | Técnico · Descriptivo |
-| Autor | Técnico · Descriptivo |
+| Ordenar por fecha | Sí · No |
+| Adivinar sin mirar | Sí · No |
+| Buscar por nombre | Sí · No |
 
 ---
 
-## Parte 3 – Uso de los metadatos (unos 5 minutos)
+## Parte 3 – Leer los detalles (unos 5 minutos)
 
-Los buscadores, bibliotecas y aplicaciones de música usan metadatos. Sin **etiquetas** y títulos, encontrar una canción entre miles sería lento.
+El contenido es el trabajo; los metadatos describen ese trabajo.
 
-**Escenario de la vida real:** Una aplicación muestra canciones por artista, álbum y año.
+**Escenario de la vida real:** El archivo Cartel.png muestra una imagen, se creó el día 12 y pesa 1 MB.
 
-**Pensamiento crítico:** ¿Qué metadatos usó?
+**Pensamiento crítico:** ¿Cuál dato describe el tamaño?
 
-_________________________________________
+_________________________
 
-**Banco de palabras:** *ordenar* · *buscar* · *filtrar*
+**Banco de palabras:** Nombre · Fecha · Tamaño
 
-**Haz esto:** Une la acción con el metadato.
+**Haz esto:** Completa cada fila con una palabra del banco.
 
-| Acción | Metadato |
+| Descripción | Palabra |
 |---|---|
-| Encontrar canciones de 2020 | _____ |
-| Mostrar primero los archivos más grandes | _____ |
-| Buscar fotos de Ana | _____ |
+| Cartel.png | ____________ |
+| Día 12 | ____________ |
+| 1 MB | ____________ |
 
 ---
 
-## Parte 4 – Ver y editar (unos 5 minutos)
+## Parte 4 – Ordenar mejor (unos 5 minutos)
 
-En la mayoría de sistemas puedes abrir **Propiedades** o **Detalles** para ver metadatos. Puedes editar título y etiquetas, pero no siempre el tamaño.
+Una lista de archivos se puede ordenar con metadatos como nombre o fecha.
 
-**Escenario de la vida real:** Una estudiante quiere agregar la etiqueta “proyecto escolar”.
+**Escenario de la vida real:** Nora busca el dibujo más reciente y ordena los archivos por fecha.
 
-**Comenta con un compañero o reflexiona por escrito:** ¿Dónde buscaría?
+**Comenta con un compañero o reflexiona por escrito:** ¿Qué criterio usa Nora?
 
-_________________________________________
+_________________________
 
 **Haz esto:**
 
-1. **Escribe** dos campos de metadatos que agregarías a un informe.
+1. Escribe o di un detalle que usarías para encontrar tu trabajo.
 
-   _________________________
+_________________________
 
-2. **Encierra** el campo que no puedes cambiar libremente: Tamaño del archivo · Título
+2. Encierra la opción que mejor ayuda en esta tarea: Fecha de creación · Color del mouse
 
 ---
 
-## Parte 5 – Ficha de metadatos (unos 5 minutos)
+## Parte 5 – Ficha de un archivo (unos 5 minutos)
 
-**Haz esto:** Dibuja un archivo con una ficha que muestre cinco campos de metadatos.
+Los metadatos describen un archivo: por ejemplo, su nombre, fecha o formato. Ayudan a buscarlo.
+
+**Haz esto:** Dibuja una ficha de un archivo con nombre, fecha y tipo.
 
 ```
-(Dibuja aquí)
+(Draw here)
 ```
 
-Explica cómo ayuda uno de ellos.
+Señala un metadato de tu dibujo.
 
 _________________________
 
@@ -112,13 +113,13 @@ _________________________
 
 ## Parte 6 – Revisa lo que aprendiste (unos 2 minutos)
 
-**Lista de verificación.** Marca con ✓ cuando sea cierto para ti.
+Marca ✓ en cada casilla cuando sea verdad para ti.
 
-- [ ] Sé que los **metadatos** son datos sobre datos.
-- [ ] Puedo nombrar **tres tipos**.
-- [ ] Sé cómo las aplicaciones los **usan**.
-- [ ] Puedo abrir **Propiedades**.
-- [ ] Puedo agregar metadatos útiles.
+- [ ] Sé que los metadatos describen.
+- [ ] Reconozco el nombre.
+- [ ] Reconozco una fecha.
+- [ ] Puedo distinguir tamaño.
+- [ ] Puedo buscar por un detalle.
 
 Cuando todas las casillas estén marcadas, habrás repasado las ideas principales de esta hoja.
 

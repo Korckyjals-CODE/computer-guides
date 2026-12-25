@@ -97,6 +97,8 @@ _________________________________________
 
 ## Part 5 – Wireframe an input flow (about 5 minutes)
 
+A wireframe shows the sequence of inputs, feedback and recovery from mistakes.
+
 **Do this:** Wireframe a 2-step input flow for event signup (boxes + labels + one feedback message).
 
 ```

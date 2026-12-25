@@ -98,6 +98,8 @@ A **failure mode** is a specific way something can break or stop working: power 
 
 ## Part 5 – Reliability sketch (about 5 minutes)
 
+A reliability sketch shows how checks and backups help keep services dependable.
+
 **Do this:**
 
 1. **Sketch a simple reliable setup** for one school service (Wi-Fi, file storage, or printing). Show the main path and at least one redundant/backup idea. Label a failure mode you are guarding against.

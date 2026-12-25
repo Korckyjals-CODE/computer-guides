@@ -38,7 +38,21 @@
       .part, .scenario-box, .sketch-box, .checklist-wrapper { page-break-inside: avoid; break-inside: avoid; }
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
-  </style>
+
+    @page { size: letter; margin: 0.5in; }
+    @media print {
+      body { padding: 0; line-height: 1.4; }
+      .subtitle { margin-bottom: .65rem; }
+      .student-info { margin-bottom: .8rem; padding: .45rem .7rem; }
+      h2 { margin-top: .9rem; margin-bottom: .35rem; break-after: avoid; }
+      p { margin: .6em 0; }
+      .intro-box { margin: .65rem 0; padding: .5rem .7rem; }
+      .part, table, .sketch-box, .checklist-wrapper { break-inside: avoid; page-break-inside: avoid; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      .footer { margin-top: .65rem; break-before: avoid; page-break-before: avoid; }
+    }
+
+  @media print { .closing-block { break-inside: avoid; page-break-inside: avoid; } }
+</style>
 </head>
 <body>
 
@@ -96,7 +110,7 @@
     <div class="scenario-box">
       <strong>Real-life scenario:</strong> An audit finds unencrypted student health forms on a shared drive. Leadership waits “until after open house” to avoid bad press. A screenshot leaks on social media with exaggerated claims. Trust collapses faster than a controlled disclosure would have.
     </div>
-    <p><strong>Critical thinking:</strong> Draft 2–3 sentences of an honest, non-panic update to families when a serious data-handling gap is found.</p>
+    <p><strong>Do this:</strong> Draft 2–3 sentences of an honest, non-panic update to families when a serious data-handling gap is found.</p>
     <p><span class="fill-line"></span><br><span class="fill-line"></span><br><span class="fill-line"></span></p>
   </div>
 
@@ -113,8 +127,10 @@
     </ol>
   </div>
 
-  <div class="part">
+  <div class="closing-block">
+<div class="part">
     <h2>Part 5 – Stakeholder risk board <span class="time">(about 5 minutes)</span></h2>
+    <p>A stakeholder board connects risks, affected people, owners and communication actions.</p>
     <p><strong>Do this:</strong></p>
     <ol>
       <li><strong>Sketch a four-box board</strong> for a risk decision: Technical facts · Who is affected · Communication plan · Ethical treatment choice (mitigate / avoid / accept).</li>
@@ -140,5 +156,6 @@
 
   <p class="footer">Worksheet on Risk Management (Social). Central topic: Risk management. Main technology area: Ethics, equity, and digital citizenship.</p>
 
+</div>
 </body>
 </html>

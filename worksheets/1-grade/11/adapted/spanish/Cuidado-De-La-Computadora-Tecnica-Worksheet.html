@@ -183,7 +183,21 @@
         print-color-adjust: exact;
       }
     }
-  </style>
+
+    @page { size: letter; margin: 0.5in; }
+    @media print {
+      body { padding: 0; line-height: 1.4; }
+      .subtitle { margin-bottom: .65rem; }
+      .student-info { margin-bottom: .8rem; padding: .45rem .7rem; }
+      h2 { margin-top: .9rem; margin-bottom: .35rem; break-after: avoid; }
+      p { margin: .6em 0; }
+      .intro-box { margin: .65rem 0; padding: .5rem .7rem; }
+      .part, table, .sketch-box, .checklist-wrapper { break-inside: avoid; page-break-inside: avoid; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      .footer { margin-top: .65rem; break-before: avoid; page-break-before: avoid; }
+    }
+
+  @media print { .closing-block { break-inside: avoid; page-break-inside: avoid; } }
+</style>
 </head>
 <body>
 
@@ -324,7 +338,7 @@
   </div>
 
   <div class="part">
-    <h2>Parte 3 – Manténla seca <span class="time">(unos 5 minutos)</span></h2>
+    <h2>Parte 3 – Mantenla seca <span class="time">(unos 5 minutos)</span></h2>
     <p>El agua y el jugo dañan la computadora. Pon la bebida lejos.</p>
     <div class="scenario-box">
       <strong>Historia:</strong> Leo pone el jugo junto al teclado. El jugo se cae.
@@ -425,8 +439,10 @@
     </p>
   </div>
 
-  <div class="part">
+  <div class="closing-block">
+<div class="part">
     <h2>Parte 5 – Dibuja un consejo <span class="time">(unos 5 minutos)</span></h2>
+    <p>Un dibujo nos ayuda a recordar cómo cuidar la computadora.</p>
     <p><span class="do-this">Haz esto:</span> Dibuja una computadora o tableta <strong>bien cuidada</strong>.</p>
     <p>Puedes mostrar: manos suaves, bebida lejos, o dos manos.</p>
     <div class="sketch-box">
@@ -470,5 +486,6 @@
 
   <p class="footer">Hoja de Cuidado de la computadora (Técnica, adaptada). Tema central: Cuidado de la computadora. Área: Computadoras y cuidado del equipo.</p>
 
+</div>
 </body>
 </html>

@@ -97,6 +97,8 @@ _________________________________________
 
 ## Part 5 – System map (about 5 minutes)
 
+Design tokens feed components, which combine into patterns and pages. This makes consistent updates easier.
+
 **Do this:** Draw a diagram with tokens → components → patterns → pages.
 
 ```

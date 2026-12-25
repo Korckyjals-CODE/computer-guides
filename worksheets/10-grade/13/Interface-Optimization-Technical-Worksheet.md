@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Before and after (about 5 minutes)
 
+Interface optimization improves the steps, visibility and response speed of a task. A measurement can show whether a change helps.
+
 **Do this:** Draw a cluttered screen and an optimized version with labels.
 
 ```

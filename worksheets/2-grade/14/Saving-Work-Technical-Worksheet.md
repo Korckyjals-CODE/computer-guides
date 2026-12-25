@@ -97,6 +97,8 @@ _________________________________________
 
 ## Part 5 – My saving plan (about 5 minutes)
 
+Saving keeps a copy of your work that you can open later. Save again after making changes.
+
 **Do this:** Draw a computer, a folder, and an arrow showing where your work goes.
 
 ```

@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Name the pictures (about 5 minutes)
 
+Good names describe what something contains without unnecessary words. Consistent names make searching easier.
+
 **Do this:** Draw three small pictures. Give each a good name.
 
 ```

@@ -97,6 +97,8 @@ _________________________________________
 
 ## Part 5 – Optimization plan (about 5 minutes)
 
+An optimization plan improves an input method by testing a measurable change.
+
 **Do this:** Pick one school form or homework flow. Sketch a “before” (painful) and “after” (optimized) input path.
 
 ```

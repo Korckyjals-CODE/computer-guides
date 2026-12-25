@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – My file drawing (about 5 minutes)
 
+A file stores something you made or collected. A folder keeps related files together so you can find them.
+
 **Do this:** Draw a folder with two files inside. Write a name on each file.
 
 ```

@@ -64,7 +64,7 @@ A mouse can break if it falls or if we hit it. We care for it with clean hands a
 
 _________________________________________
 
-**Word bank:** *Gentle* · *Clean hands* · *Table*
+**Word bank:** Gently · Clean hands · Table
 
 **Do this:** Fill in the best word.
 
@@ -97,6 +97,8 @@ _________________________________________
 ---
 
 ## Part 5 – Friends and the mouse (about 5 minutes)
+
+A shared mouse belongs to everyone in the group. Waiting for a turn gives each friend time to learn.
 
 **Do this:** Draw two friends at one computer sharing a mouse.
 

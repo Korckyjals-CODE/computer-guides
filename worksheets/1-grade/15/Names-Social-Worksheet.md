@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Name tag (about 5 minutes)
 
+Names help friends find their own work and avoid opening or changing someone else's work.
+
 **Do this:** Draw a name tag with your name and a small drawing.
 
 ```

@@ -94,6 +94,8 @@ _________________________________________
 
 ## Part 5 – Community care pledge (about 5 minutes)
 
+A pledge turns shared care into specific responsibilities and habits.
+
 **Do this:**
 
 1. **Design a poster or pledge card** with three group habits for preventive care (report, update, backup, leave tidy).

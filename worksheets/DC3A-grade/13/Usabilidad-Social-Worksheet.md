@@ -21,90 +21,91 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** La usabilidad es sobre personas reales. Un producto difícil de usar puede excluir a niños, adultos mayores, personas con discapacidad o personas que hablan otros idiomas. La **usabilidad inclusiva** da oportunidades más justas.
+**Qué aprenderás:** Las **pantallas claras** pueden ayudar a personas que necesitan más tiempo, texto grande o instrucciones sencillas.
 
 **Haz esto:**
 
-1. **Escribe** una persona que podría tener dificultades con un producto digital.
+1. Nombra una ayuda útil al leer una pantalla.
 
-   _________________________
+_________________________
 
-2. **Encierra** la idea verdadera: Un producto usable incluye a más personas · La usabilidad solo importa a los expertos
+2. Encierra la opción que se relaciona con el tema: Letra grande · Letra invisible
 
 ---
 
-## Parte 2 – ¿Quién queda fuera? (unos 5 minutos)
+## Parte 2 – Distintas formas de usar (unos 5 minutos)
 
-Si el equipo prueba solo con personas parecidas a ellos, puede pasar por alto problemas de otros.
+No todas las personas manejan el ratón o leen del mismo modo.
 
-**Escenario de la vida real:** Una aplicación usa solo íconos rojos y verdes. Una persona daltónica no los distingue.
+**Escenario de la vida real:** En la biblioteca, Sofía usa el **teclado** para pasar de un botón a otro. Su compañero prefiere el ratón.
 
-**Comenta con un compañero o reflexiona por escrito:** ¿Quién más podría quedar excluido por este diseño?
+**Comenta con un compañero o reflexiona por escrito:** ¿Por qué conviene permitir ambas formas?
 
-_________________________________________
+_________________________
 
-**Haz esto:** Encierra **Incluye** o **Excluye**.
+**Haz esto:** Encierra Sí si la acción ayuda; No si no ayuda.
 
-| Diseño | Resultado |
+| Acción | ¿Ayuda? |
 |---|---|
-| Íconos con texto | Incluye · Excluye |
-| Solo color para mostrar errores | Incluye · Excluye |
-| Tamaño de letra ajustable | Incluye · Excluye |
-| Instrucciones solo en audio | Incluye · Excluye |
+| Usar ratón o teclado | Sí · No |
+| Ocultar las instrucciones | Sí · No |
+| Leer texto de tamaño ajustable | Sí · No |
 
 ---
 
-## Parte 3 – Probar con usuarios distintos (unos 5 minutos)
+## Parte 3 – Ayudar sin quitar el turno (unos 5 minutos)
 
-Probar con edades y capacidades variadas encuentra más problemas.
+Preguntar antes de ayudar permite que una persona siga tomando sus propias decisiones.
 
-**Escenario de la vida real:** Una biblioteca prueba su sitio con adolescentes, adultos mayores y una persona ciega.
+**Escenario de la vida real:** Una amiga tarda en elegir una opción. Luis espera y le pregunta si desea ayuda.
 
-**Pensamiento crítico:** ¿Por qué es valiosa la variedad?
+**Pensamiento crítico:** ¿Cómo muestra respeto Luis?
 
-_________________________________________
+_________________________
 
-**Banco de palabras:** *Edades distintas* · *Capacidades* · *Idiomas*
+**Banco de palabras:** **Paciencia** · Ayuda · Elección
 
-**Haz esto:** Escribe un grupo que debe incluirse.
+**Haz esto:** Completa cada fila con una palabra del banco.
 
-| Necesidad | Grupo a incluir |
+| Descripción | Palabra |
 |---|---|
-| Revisar letra grande | _____ |
-| Revisar lector de pantalla | _____ |
-| Revisar lenguaje sencillo | _____ |
+| Esperar sin apurar | ____________ |
+| Mostrar un paso cuando lo piden | ____________ |
+| Permitir que la otra persona decida | ____________ |
 
 ---
 
-## Parte 4 – Comentarios con respeto (unos 5 minutos)
+## Parte 4 – Escuchar para mejorar (unos 5 minutos)
 
-Los usuarios deben sentirse seguros al dar opiniones honestas. El equipo debe escuchar y agradecer.
+Cuando alguien señala una dificultad, escuchar su opinión puede mejorar un servicio.
 
-**Escenario de la vida real:** Una estudiante dice que un formulario es confuso. El maestro lo agradece y lo corrige.
+**Escenario de la vida real:** Una compañera dice que no distingue dos botones parecidos. El grupo añade nombres a ambos.
 
-**Comenta con un compañero o reflexiona por escrito:** ¿Cómo puedes dar una opinión amable?
+**Comenta con un compañero o reflexiona por escrito:** ¿Por qué es útil escucharla?
 
-_________________________________________
+_________________________
 
 **Haz esto:**
 
-1. **Escribe** una frase amable y específica de retroalimentación.
+1. Escribe o di una forma amable de ofrecer ayuda.
 
-   _________________________
+_________________________
 
-2. **Encierra** la respuesta respetuosa: Agradecer y mejorar · Culpar al usuario
+2. Encierra la opción que mejor ayuda en esta tarea: Preguntar si desea ayuda · Hacer todo sin preguntar
 
 ---
 
-## Parte 5 – Diseño para todos (unos 5 minutos)
+## Parte 5 – Dibuja una pantalla amable (unos 5 minutos)
 
-**Haz esto:** Dibuja a una persona usuaria y un cambio de diseño que la ayude.
+Una pantalla debe ser fácil de entender para distintas personas. Escuchar a quien necesita ayuda mejora el diseño.
+
+**Haz esto:** Dibuja un botón con una palabra y un símbolo fáciles de reconocer.
 
 ```
-(Dibuja aquí)
+(Draw here)
 ```
 
-Escribe quién se beneficia con tu cambio.
+Señala una mejora que ayude a otros.
 
 _________________________
 
@@ -112,12 +113,12 @@ _________________________
 
 ## Parte 6 – Revisa lo que aprendiste (unos 2 minutos)
 
-**Lista de verificación.** Marca con ✓ cuando sea cierto para ti.
+Marca ✓ en cada casilla cuando sea verdad para ti.
 
-- [ ] Sé que la usabilidad afecta a **todas las personas**.
-- [ ] Puedo nombrar grupos que suelen quedar fuera.
-- [ ] Puedo explicar la prueba con **usuarios variados**.
-- [ ] Puedo dar **opiniones amables**.
+- [ ] Sé que las personas usan distintas ayudas.
+- [ ] Puedo esperar con paciencia.
+- [ ] Pregunto antes de ayudar.
+- [ ] Escucho las dificultades.
 - [ ] Puedo sugerir un cambio inclusivo.
 
 Cuando todas las casillas estén marcadas, habrás repasado las ideas principales de esta hoja.

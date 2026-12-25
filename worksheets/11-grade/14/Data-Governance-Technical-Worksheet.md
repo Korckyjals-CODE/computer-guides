@@ -97,6 +97,8 @@ _________________________________________
 
 ## Part 5 – Governance map (about 5 minutes)
 
+Data governance establishes who may access, change and protect data and who is responsible for decisions.
+
 **Do this:** Draw a chart linking a policy, three roles, and one standard.
 
 ```

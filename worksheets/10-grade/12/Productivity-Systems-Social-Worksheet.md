@@ -95,6 +95,8 @@ _________________________________________
 
 ## Part 5 – Team operating agreement (about 5 minutes)
 
+A team agreement defines responsibilities, handoffs and notification habits.
+
 **Do this:** Draft a one-page operating agreement: shared tracker, response window, weekly review, overload signal.
 
 ```

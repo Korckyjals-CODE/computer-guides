@@ -25,16 +25,16 @@
 
 ### Hoja técnica
 
-- Qué es un **sistema de archivos**.
-- Nombrar **tres** sistemas.
-- El límite de **4 GB** de FAT32.
-- **formatear** borra datos.
-- Hago copia antes de formatear.
+- Distingo archivo de carpeta.
+- Sé qué hace el sistema de archivos.
+- Reconozco nombre y ubicación.
+- Puedo explicar guardar y abrir.
+- Puedo organizar una carpeta.
 
 ### Hoja social
 
-- Respeto los **permisos**.
-- Respeto la **propiedad**.
-- Sigo los **buenos modales**.
-- Mantengo los espacios **ordenados**.
-- Aviso errores de acceso.
+- Sé qué es un archivo compartido.
+- Pregunto antes de editar.
+- Distingo leer y editar.
+- Cuido los archivos privados.
+- Puedo explicar una regla.

@@ -18,13 +18,17 @@
 ## Objetivos de aprendizaje
 
 ### Técnica
-- Clasificar problemas (hardware, software, red, configuración).
-- Formular preguntas de aislamiento y documentar síntomas.
-- Decidir cuándo reiniciar, documentar o escalar.
-- Esbozar un flujo de diagnóstico.
+- Reconozco un síntoma.
+- Distingo parte física y programa.
+- Puedo anotar un mensaje.
+- Sé cuándo detenerme y avisar.
+- Ordeno tres pasos de diagnóstico.
 
 ### Social
-- Analizar impacto desigual en las personas.
-- Preferir aprendizaje frente a culpa sin evidencia.
-- Comunicar con claridad durante una falla.
-- Diseñar un tablero de respuesta con enfoque humano.
+- Puedo contar un problema sin culpar.
+- Escucho a quien necesita ayuda.
+- Doy información clara.
+- Respeto turnos.
+- Propongo una ayuda amable.
+
+- **Problemas-Del-Sistema-Technical-Worksheet.pdf** — PDF listo para imprimir.

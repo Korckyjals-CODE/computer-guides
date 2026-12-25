@@ -12,13 +12,14 @@
 
 ### Hoja 1 – Enfoque técnico
 
-- **Technology-Impact-Technical-Worksheet.html** — Abre en el navegador e **imprime** (Archivo → Imprimir o Ctrl+P). Entrega una copia impresa por estudiante.
-- **Technology-Impact-Technical-Worksheet.md** — Texto fuente. Puedes pegarlo en Word o Google Docs para ajustar redacción o diseño, y luego imprimir.
+- **Impacto-Technical-Worksheet.html** — Abre en el navegador e **imprime** (Archivo → Imprimir o Ctrl+P). Entrega una copia impresa por estudiante.
+- **Impacto-Technical-Worksheet.md** — Texto fuente. Puedes pegarlo en Word o Google Docs para ajustar redacción o diseño, y luego imprimir.
+- **Impacto-Technical-Worksheet.pdf** — PDF listo para imprimir (exportado del HTML).
 
 ### Hoja 2 – Enfoque social
 
-- **Technology-Impact-Social-Worksheet.html** — Abre en el navegador e **imprime** (Archivo → Imprimir o Ctrl+P). Entrega una copia impresa por estudiante.
-- **Technology-Impact-Social-Worksheet.md** — Texto fuente. Puedes pegarlo en Word o Google Docs para ajustar redacción o diseño, y luego imprimir.
+- **Impacto-Social-Worksheet.html** — Abre en el navegador e **imprime** (Archivo → Imprimir o Ctrl+P). Entrega una copia impresa por estudiante.
+- **Impacto-Social-Worksheet.md** — Texto fuente. Puedes pegarlo en Word o Google Docs para ajustar redacción o diseño, y luego imprimir.
 
 ## Objetivos de aprendizaje
 

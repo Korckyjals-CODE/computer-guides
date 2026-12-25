@@ -38,7 +38,21 @@
       .part, .scenario-box, .sketch-box, .checklist-wrapper { page-break-inside: avoid; break-inside: avoid; }
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
-  </style>
+
+    @page { size: letter; margin: 0.5in; }
+    @media print {
+      body { padding: 0; line-height: 1.4; }
+      .subtitle { margin-bottom: .65rem; }
+      .student-info { margin-bottom: .8rem; padding: .45rem .7rem; }
+      h2 { margin-top: .9rem; margin-bottom: .35rem; break-after: avoid; }
+      p { margin: .6em 0; }
+      .intro-box { margin: .65rem 0; padding: .5rem .7rem; }
+      .part, table, .sketch-box, .checklist-wrapper { break-inside: avoid; page-break-inside: avoid; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      .footer { margin-top: .65rem; break-before: avoid; page-break-before: avoid; }
+    }
+
+  @media print { .closing-block { break-inside: avoid; page-break-inside: avoid; } }
+</style>
 </head>
 <body>
 
@@ -114,8 +128,10 @@
 </tbody>
 </table>
 </div>
+<div class="closing-block">
 <div class="part">
 <h2>Part 5 – Ethical redesign pitch <span class="time">(about 5 minutes)</span></h2>
+    <p>A redesign pitch explains how an input change can respect users’ choices and reduce barriers.</p>
 <p><strong>Do this:</strong> Redesign a pushy permission/signup screen into an ethical version (sketch + 3 bullet principles).</p>
 <div class="sketch-box"></div>
 <p><strong>Name the dark pattern</strong> you removed.</p>
@@ -136,5 +152,6 @@
 
   <p class="footer">Worksheet on UX Input Design (Social). Central topic: UX input design. Main technology area: Ethics, accessibility, and dark patterns.</p>
 
+</div>
 </body>
 </html>

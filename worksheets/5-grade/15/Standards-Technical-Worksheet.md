@@ -99,6 +99,8 @@ _________________________________________
 
 ## Part 5 – My standard (about 5 minutes)
 
+A naming standard sets a common pattern for files so that different people can identify their contents.
+
 **Do this:** Draw a file label with your own standard: Subject – Topic – Date.
 
 ```

@@ -25,16 +25,16 @@
 
 ### Hoja técnica
 
-- Nombrar las **seis etapas**.
-- La **retención**.
-- La **eliminación segura**.
-- Unir acciones con etapas.
-- Planifico los datos de principio a fin.
+- Reconozco la etapa de creación.
+- Sé para qué se guardan datos.
+- Distingo usar y compartir.
+- Sé que hay que revisar antes de eliminar.
+- Puedo ordenar etapas.
 
 ### Hoja social
 
-- El **consentimiento**.
-- El derecho a **eliminar**.
-- Valoro la **transparencia**.
-- Protejo la **privacidad**.
-- Respeto los datos de las personas.
+- Pido solo datos necesarios.
+- Sé que hay datos privados.
+- Comparto con autorización.
+- Reviso antes de eliminar.
+- Puedo explicar cuidados.

@@ -64,9 +64,9 @@ A name can use **letters**, **numbers**, and a dash. Some symbols are not allowe
 
 _________________________________________
 
-**Word bank:** *letters* · *numbers* · *symbols*
+**Word bank:** Yes · No
 
-**Do this:** Fill in what a name can use.
+**Do this:** Write Yes or No for each item in a Windows filename.
 
 | Part | Allowed? |
 |---|---|
@@ -78,7 +78,7 @@ _________________________________________
 
 ## Part 4 – Same name, new name (about 5 minutes)
 
-Two files in one folder cannot have the same name. We add a **number** to tell them apart, like Cat-1 and Cat-2.
+Two files in one folder cannot have exactly the same full filename, including its extension. We add a **number** to tell them apart, like Cat-1 and Cat-2.
 
 **Real-life scenario:** Noah makes two drawings of the sun and wants both called Sun.
 
@@ -97,6 +97,8 @@ _________________________________________
 ---
 
 ## Part 5 – My file names (about 5 minutes)
+
+A meaningful filename describes the work and helps distinguish different files.
 
 **Do this:** Draw two files. Write a good name inside each file.
 

@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Rule poster (about 5 minutes)
 
+Naming rules help a computer and its users identify files consistently. A simple pattern makes a collection easier to sort.
+
 **Do this:** Draw a poster with three naming rules.
 
 ```

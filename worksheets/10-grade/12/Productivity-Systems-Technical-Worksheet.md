@@ -95,6 +95,8 @@ _________________________________________
 
 ## Part 5 – Design your system map (about 5 minutes)
 
+A system map connects capturing tasks, organizing priorities and reviewing progress.
+
 **Do this:** Diagram your productivity system: Capture → Lists → Calendar → Review. Name the concrete tools.
 
 ```

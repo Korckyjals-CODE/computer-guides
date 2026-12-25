@@ -64,7 +64,7 @@ If labels are wrong, the model learns wrong. Clear **instructions**, **examples*
 
 _________________________________________
 
-**Word bank:** *review* · *examples* · *guidelines*
+**Word bank:** Consistent rules · Check agreement · Concrete examples
 
 **Do this:** Match the practice to its benefit.
 
@@ -97,6 +97,8 @@ _________________________________________
 ---
 
 ## Part 5 – Labeling sketch (about 5 minutes)
+
+Data labels describe categories in a consistent way so data can be understood and analyzed.
 
 **Do this:** Draw three objects and label each with a category and a confidence from 0 to 100%.
 

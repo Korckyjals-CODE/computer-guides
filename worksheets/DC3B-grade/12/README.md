@@ -23,18 +23,16 @@
 
 ## Objetivos de aprendizaje
 
-### Hoja técnica
+### Técnica
+- Puedo capturar una tarea.
+- Puedo ordenar pasos.
+- Uso una lista de control.
+- Reviso antes de entregar.
+- Reconozco qué queda pendiente.
 
-- Definir un **sistema de productividad**.
-- Capturar y aclarar en siguientes acciones.
-- Aplicar un marco de priorización.
-- Ejecutar bucles de revisión.
-- Mapear herramientas personales en un sistema.
-
-### Hoja social
-
-- Alinear fuentes compartidas de verdad.
-- Fijar normas humanas de notificación.
-- Reconocer equidad de capacidad.
-- Reflejar herramientas personales en rastreadores compartidos.
-- Redactar un acuerdo operativo de equipo.
+### Social
+- Conozco mi rol.
+- Acuerdo tareas con respeto.
+- Doy avisos claros.
+- Reviso pendientes.
+- Puedo explicar un tablero de equipo.

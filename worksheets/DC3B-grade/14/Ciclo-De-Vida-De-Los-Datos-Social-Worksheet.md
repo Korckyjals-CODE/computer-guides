@@ -21,90 +21,91 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Los datos sobre las personas también tienen un ciclo. Respetar la privacidad, el consentimiento y el derecho a eliminar datos genera confianza entre organizaciones y personas.
+**Qué aprenderás:** Los **datos personales** necesitan cuidado al crearlos, usarlos, guardarlos y eliminarlos.
 
 **Haz esto:**
 
-1. **Nombra** una aplicación que guarde datos sobre ti.
+1. Nombra un dato que no compartirías con desconocidos.
 
-   _________________________
+_________________________
 
-2. **Encierra** la práctica respetuosa: Pedir consentimiento · Recolectar todo
+2. Encierra la opción que se relaciona con el tema: Dirección de casa · Color de una pelota
 
 ---
 
-## Parte 2 – Consentimiento (unos 5 minutos)
+## Parte 2 – Pedir solo lo necesario (unos 5 minutos)
 
-Las personas deben saber qué datos se recolectan y estar de acuerdo.
+Antes de guardar datos de otra persona, debemos explicar para qué sirven y seguir las reglas correspondientes.
 
-**Escenario de la vida real:** Una aplicación recoge la ubicación sin preguntar.
+**Escenario de la vida real:** Para un concurso de dibujos solo se necesita identificar cada dibujo. El encargado no pide dirección personal.
 
-**Comenta con un compañero o reflexiona por escrito:** ¿Por qué es un problema?
+**Comenta con un compañero o reflexiona por escrito:** ¿Por qué no pide ese dato?
 
-_________________________________________
+_________________________
 
-**Haz esto:** Encierra **Respetuoso** o **No respetuoso**.
+**Haz esto:** Encierra Sí si la acción ayuda; No si no ayuda.
 
-| Práctica | ¿Respetuoso? |
+| Acción | ¿Ayuda? |
 |---|---|
-| Preguntar con claridad antes de recolectar | Respetuoso · No respetuoso |
-| Ocultar la recolección | Respetuoso · No respetuoso |
-| Recolectar solo lo necesario | Respetuoso · No respetuoso |
-| Vender datos en secreto | Respetuoso · No respetuoso |
+| Pedir solo lo necesario | Sí · No |
+| Pedir datos sin motivo | Sí · No |
+| Explicar para qué sirve el registro | Sí · No |
 
 ---
 
-## Parte 3 – Derecho a eliminar (unos 5 minutos)
+## Parte 3 – Compartir con cuidado (unos 5 minutos)
 
-Muchas leyes permiten pedir a las empresas que borren tus datos.
+Compartir información debe tener un **propósito** **autorizado**. Los datos privados no se publican por diversión.
 
-**Escenario de la vida real:** Una usuaria pide a una aplicación borrar su cuenta y sus datos.
+**Escenario de la vida real:** El equipo prepara una cartelera con resultados de un juego sin nombres personales.
 
-**Pensamiento crítico:** ¿Cómo debería responder la empresa?
+**Pensamiento crítico:** ¿Qué ventaja tiene usar solo totales?
 
-_________________________________________
+_________________________
 
-**Banco de palabras:** *Consentimiento* · *Eliminar* · *Privacidad*
+**Banco de palabras:** Propósito · Privacidad · Autorización
 
-**Haz esto:** Escribe la mejor palabra.
+**Haz esto:** Completa cada fila con una palabra del banco.
 
-| Situación | Palabra |
+| Descripción | Palabra |
 |---|---|
-| Las personas dan ... | _____ |
-| Las personas pueden pedir ... | _____ |
-| Importa el respeto a la ... | _____ |
+| Para qué se usa un dato | ____________ |
+| Cuidar la información personal | ____________ |
+| Permiso para compartir | ____________ |
 
 ---
 
-## Parte 4 – Confianza y transparencia (unos 5 minutos)
+## Parte 4 – Decidir qué se conserva (unos 5 minutos)
 
-Las organizaciones deben explicar cuánto tiempo guardan los datos y por qué.
+Guardar datos durante demasiado tiempo sin una razón puede crear riesgos.
 
-**Escenario de la vida real:** Una escuela publica un aviso de privacidad claro para las familias.
+**Escenario de la vida real:** El responsable revisa una lista vieja de transporte y pregunta cuáles registros se deben conservar.
 
-**Comenta con un compañero o reflexiona por escrito:** ¿Cómo genera confianza?
+**Comenta con un compañero o reflexiona por escrito:** ¿Por qué revisa antes de borrar?
 
-_________________________________________
+_________________________
 
 **Haz esto:**
 
-1. **Escribe** algo que debe decir un aviso de privacidad.
+1. Escribe o di quién puede aclarar una regla de conservación.
 
-   _________________________
+_________________________
 
-2. **Encierra** la mejor práctica: Aviso claro · Reglas ocultas
+2. Encierra la opción que mejor ayuda en esta tarea: Responsable del archivo · Cualquier desconocido
 
 ---
 
-## Parte 5 – Datos y personas (unos 5 minutos)
+## Parte 5 – Reglas para cada etapa (unos 5 minutos)
 
-**Haz esto:** Dibuja una persona con un candado y un bote de basura que muestre que controla sus datos.
+Los datos personales requieren cuidado durante toda su vida. Se conservan cuando hay una razón y se eliminan de forma segura cuando ya no hacen falta.
+
+**Haz esto:** Dibuja tres símbolos: preguntar, cuidar y revisar.
 
 ```
-(Dibuja aquí)
+(Draw here)
 ```
 
-Escribe un derecho que tienen las personas sobre sus datos.
+Señala una regla para cada símbolo.
 
 _________________________
 
@@ -112,13 +113,13 @@ _________________________
 
 ## Parte 6 – Revisa lo que aprendiste (unos 2 minutos)
 
-**Lista de verificación.** Marca con ✓ cuando sea cierto para ti.
+Marca ✓ en cada casilla cuando sea verdad para ti.
 
-- [ ] Conozco el **consentimiento**.
-- [ ] Conozco el derecho a **eliminar**.
-- [ ] Valoro la **transparencia**.
-- [ ] Protejo la **privacidad**.
-- [ ] Respeto los datos de las personas.
+- [ ] Pido solo datos necesarios.
+- [ ] Sé que hay datos privados.
+- [ ] Comparto con autorización.
+- [ ] Reviso antes de eliminar.
+- [ ] Puedo explicar cuidados.
 
 Cuando todas las casillas estén marcadas, habrás repasado las ideas principales de esta hoja.
 

@@ -14,6 +14,7 @@
 
 - **Machines-Help-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
 - **Machines-Help-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+- **Machines-Help-Technical-Worksheet.pdf** — Print-ready PDF (exported from the HTML).
 
 ### Worksheet 2 – Social
 
@@ -37,3 +38,11 @@
 - Write a **fair rule** for one shared classroom machine.
 - Put turn-taking steps in order.
 - Make a short sign that states the rule.
+
+## Adapted Spanish siblings
+
+See `adapted/spanish/` for early-reader Spanish worksheets, aligned with the same topic.
+
+- `Maquinas-Que-Ayudan-Tecnica-Worksheet.html` and `Maquinas-Que-Ayudan-Tecnica-Worksheet.pdf`
+- `Maquinas-Que-Ayudan-Social-Worksheet.html` and `Maquinas-Que-Ayudan-Social-Worksheet.pdf`
+- `README.md` (adapted folder)

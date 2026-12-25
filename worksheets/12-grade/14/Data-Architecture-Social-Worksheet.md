@@ -64,14 +64,14 @@ Dashboards and tools should be usable by people with different needs and skills.
 
 _________________________________________
 
-**Word bank:** *Accessible* · *Inclusive* · *Equity*
+**Word bank:** Accessible · Inclusive · Equity
 
 **Do this:** Write the best word.
 
 | Situation | Word |
 |---|---|
 | Design for ... use | _____ |
-| Include every ... user | _____ |
+| Include all users with an ... design | _____ |
 | Aim for ... of access | _____ |
 
 ---
@@ -97,6 +97,8 @@ _________________________________________
 ---
 
 ## Part 5 – Ethical architecture (about 5 minutes)
+
+An architecture should support the people who depend on it while avoiding unnecessary exposure of private information.
 
 **Do this:** Draw an architecture with three ethical safeguards.
 

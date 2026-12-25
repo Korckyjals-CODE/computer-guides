@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Design for everyone (about 5 minutes)
 
+Including users with different abilities helps reveal barriers that a designer might overlook.
+
 **Do this:** Draw a user and a design change that helps them.
 
 ```

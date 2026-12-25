@@ -97,6 +97,8 @@ _________________________________________
 
 ## Part 5 – UI sketch (about 5 minutes)
 
+A user interface gives people controls and feedback so they can move through an app without guessing.
+
 **Do this:** Draw a simple app screen with a menu bar, a toolbar, and a button. Label each part.
 
 ```

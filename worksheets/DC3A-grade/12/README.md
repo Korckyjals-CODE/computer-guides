@@ -23,18 +23,16 @@
 
 ## Objetivos de aprendizaje
 
-### Hoja técnica
+### Técnica
+- Reconozco formas de entrada.
+- Identifico una barrera.
+- Propongo una mejora.
+- Compruebo si ayuda.
+- Dibujo una alternativa.
 
-- Identificar **límites de entrada humana** principales.
-- Relacionar memoria de trabajo con diseño de interfaces.
-- Aplicar ideas de tamaño/ubicación de objetivos.
-- Relacionar fatiga con tasa de error.
-- Bocetar un rediseño consciente de límites.
-
-### Hoja social
-
-- Practicar **empatía** ante errores de entrada.
-- Argumentar evaluaciones equitativas más allá de la velocidad.
-- Proponer cultura de pausas y deshacer.
-- Evitar la vergüenza pública por errores.
-- Escribir un memorando de incidencia.
+### Social
+- Reconozco diferentes maneras de participar.
+- Pregunto antes de ayudar.
+- Ofrezco alternativas.
+- Respeto los turnos.
+- Puedo crear una tarjeta de inclusión.

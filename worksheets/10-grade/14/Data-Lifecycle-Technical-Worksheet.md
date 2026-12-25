@@ -77,7 +77,7 @@ _________________________________________
 
 ## Part 4 – Secure deletion (about 5 minutes)
 
-Deleting a file may not erase it. **Secure deletion** overwrites data so it cannot be recovered.
+Deleting a file may leave recoverable data. **Secure deletion** requires a suitable method for the storage device or service, such as a verified sanitization process.
 
 **Real-life scenario:** A school sells old computers without wiping them.
 
@@ -91,11 +91,13 @@ _________________________________________
 
    _________________________
 
-2. **Circle** the safer step: Wipe the drive · Just empty the recycle bin
+2. **Circle** the safer step: Ask the authorized IT team to sanitize the drive · Just empty the recycle bin
 
 ---
 
 ## Part 5 – Lifecycle diagram (about 5 minutes)
+
+Data passes through stages such as collection, use, storage and deletion. Each stage needs clear decisions.
 
 **Do this:** Draw a circle diagram with the six stages and arrows.
 

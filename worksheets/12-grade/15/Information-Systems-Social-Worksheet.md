@@ -70,7 +70,7 @@ _________________________________________
 
 | Sentence | Word |
 |---|---|
-| Collect the least data to ... | _____ |
+| Collect only what is needed to ... data collection | _____ |
 | We must ... the data | _____ |
 | We should ... how data is used | _____ |
 
@@ -97,6 +97,8 @@ _________________________________________
 ---
 
 ## Part 5 – Society map (about 5 minutes)
+
+Information systems should protect personal information and help people make informed decisions.
 
 **Do this:** Draw a map showing how an information system touches users, workers and community.
 

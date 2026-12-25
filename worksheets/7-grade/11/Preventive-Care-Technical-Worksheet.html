@@ -38,7 +38,21 @@
       .part, .scenario-box, .sketch-box, .checklist-wrapper { page-break-inside: avoid; break-inside: avoid; }
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
-  </style>
+
+    @page { size: letter; margin: 0.5in; }
+    @media print {
+      body { padding: 0; line-height: 1.4; }
+      .subtitle { margin-bottom: .65rem; }
+      .student-info { margin-bottom: .8rem; padding: .45rem .7rem; }
+      h2 { margin-top: .9rem; margin-bottom: .35rem; break-after: avoid; }
+      p { margin: .6em 0; }
+      .intro-box { margin: .65rem 0; padding: .5rem .7rem; }
+      .part, table, .sketch-box, .checklist-wrapper { break-inside: avoid; page-break-inside: avoid; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      .footer { margin-top: .65rem; break-before: avoid; page-break-before: avoid; }
+    }
+
+  @media print { .closing-block { break-inside: avoid; page-break-inside: avoid; } }
+</style>
 </head>
 <body>
 
@@ -129,8 +143,10 @@
     </table>
   </div>
 
-  <div class="part">
+  <div class="closing-block">
+<div class="part">
     <h2>Part 5 – Map a preventive plan <span class="time">(about 5 minutes)</span></h2>
+    <p>A preventive plan shows how regular care can reduce avoidable failures.</p>
     <p><strong>Do this:</strong></p>
     <ol>
       <li><strong>Sketch a simple plan</strong> for one device: label Update, Backup, Clean/Check, and Store/Cable care in boxes or a cycle diagram.</li>
@@ -156,5 +172,6 @@
 
   <p class="footer">Worksheet on Preventive Care (Technical). Central topic: Preventive care. Main technology area: System maintenance and reliability.</p>
 
+</div>
 </body>
 </html>

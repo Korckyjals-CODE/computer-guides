@@ -96,6 +96,7 @@
       page-break-before: avoid;
       break-before: avoid;
     }
+    @page { size: letter; margin: 0.5in; }
     @media print {
       body { padding: 0.5rem; }
       h2 { page-break-after: avoid; }
@@ -280,6 +281,7 @@
   </div>
   <div class="part">
     <h2>Part 5 – Draw the dependency <span class="time">(about 5 minutes)</span></h2>
+    <p>A dependency is a link a system needs in order to work. An alternate local path can keep a basic function running when a shared dependency fails.</p>
     <p><strong>Do this:</strong></p>
     <ol>
       <li><strong>Sketch</strong> the checkout system with at least four labels: scanner or scale, lane, payment network, and dashboard. Circle the link that makes the store fragile if it is the only path.</li>

@@ -86,6 +86,8 @@ _________________________________________
 
 ## Part 5 – Group response board (about 5 minutes)
 
+A response board shows how a group can report problems clearly and support affected users.
+
 **Do this:**
 
 1. **Draw a response board** with four boxes: Facts · Impact on people · What we will change · How we communicate.

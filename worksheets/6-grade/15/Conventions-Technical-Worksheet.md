@@ -98,6 +98,8 @@ _________________________________________
 
 ## Part 5 – Convention card (about 5 minutes)
 
+Naming conventions use a repeatable format to make file purpose, version or date easy to recognize.
+
 **Do this:** Draw a small card that shows your convention with an example.
 
 ```

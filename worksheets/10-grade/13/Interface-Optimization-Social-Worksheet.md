@@ -56,7 +56,7 @@ _________________________________________
 
 ## Part 3 – Dark patterns (about 5 minutes)
 
-A **dark pattern** tricks users: a hidden cancel button, a pre-checked box, or fake timers.
+A **dark pattern** tricks users: a hidden cancel button, a pre-checked box, fake timers, or fake scarcity.
 
 **Real-life scenario:** A subscription page shows a huge “Keep” and a tiny gray “Cancel”.
 
@@ -64,7 +64,7 @@ A **dark pattern** tricks users: a hidden cancel button, a pre-checked box, or f
 
 _________________________________________
 
-**Word bank:** *Hidden cancel* · *Fake timer* · *Pre-checked box* · *Clear choice*
+**Word bank:** Hidden cancel · Fake scarcity · Pre-checked box · Clear choice
 
 **Do this:** Identify the dark pattern.
 
@@ -97,6 +97,8 @@ _________________________________________
 ---
 
 ## Part 5 – Responsible design (about 5 minutes)
+
+A responsible interface balances speed with accessibility, wellbeing and informed choices.
 
 **Do this:** Draw a screen that is quick, accessible, and honest.
 

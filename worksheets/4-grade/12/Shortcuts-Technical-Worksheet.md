@@ -97,6 +97,8 @@ _________________________________________
 
 ## Part 5 – Shortcut cheat card (about 5 minutes)
 
+A shortcut card connects a key combination with its action so you can choose safely.
+
 **Do this:** Draw a small cheat card with at least three shortcuts and what they do.
 
 ```

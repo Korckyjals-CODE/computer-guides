@@ -97,6 +97,8 @@ _________________________________________
 
 ## Part 5 – Structure sketch (about 5 minutes)
 
+A folder tree shows the relationship between a main folder and its subfolders.
+
 **Do this:** Draw a table with three columns and four rows, or a folder tree.
 
 ```

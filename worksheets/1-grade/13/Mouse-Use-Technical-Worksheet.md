@@ -80,7 +80,7 @@ _________________________________________
 
 A **click** means pressing a button on the mouse one time. Two quick clicks are a **double click**.
 
-**Real-life scenario:** Mia clicks on a picture. The picture opens.
+**Real-life scenario:** Mia double-clicks a picture file on her desktop. The picture opens.
 
 **Discuss with a partner or reflect in writing:** What do you click when you want to choose something?
 
@@ -97,6 +97,8 @@ _________________________________________
 ---
 
 ## Part 5 – My mouse drawing (about 5 minutes)
+
+The pointer follows the movement of a mouse. Its buttons let you select items on the screen.
 
 **Do this:** Draw a mouse with its two buttons and the pointer on a screen.
 
