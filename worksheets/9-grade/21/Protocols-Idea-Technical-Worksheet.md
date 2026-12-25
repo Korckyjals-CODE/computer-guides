@@ -37,7 +37,7 @@
 
 ## Part 2 – Specify message format (about 5 minutes)
 
-A protocol can define fields such as type, source, destination and message ID. Example: REQ/A/B/01. Slashes separate fields in this paper model.
+A protocol can define fields such as type, source, destination and message ID. Example: REQ/A/B/01. REQ means request; ACK means acknowledgement. Slashes separate fields in this paper model.
 
 | Message | Type | Source | Destination | ID |
 | --- | --- | --- | --- | --- |
