@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T21:35:02Z",
+  "lastUpdated": "2026-12-25T22:39:02Z",
   "items": [
     {
       "grade": "1",
@@ -218,6 +218,31 @@
     },
     {
       "grade": "1",
+      "week": 19,
+      "topic": "Instructions game",
+      "worksheets": [
+        {
+          "file": "Instructions-Game-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Instructions-Game-Technical-Worksheet.html",
+          "type": "technical"
+        },
+        {
+          "file": "adapted/spanish/Juego-De-Instrucciones-Social-Worksheet.html",
+          "type": "social",
+          "locale": "es-adapted"
+        },
+        {
+          "file": "adapted/spanish/Juego-De-Instrucciones-Tecnica-Worksheet.html",
+          "type": "technical",
+          "locale": "es-adapted"
+        }
+      ]
+    },
+    {
+      "grade": "1",
       "week": 34,
       "topic": "School tech",
       "worksheets": [
@@ -347,6 +372,21 @@
         },
         {
           "file": "Simple-Problems-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "2",
+      "week": 19,
+      "topic": "Follow rules",
+      "worksheets": [
+        {
+          "file": "Follow-Rules-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Follow-Rules-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -533,6 +573,21 @@
     },
     {
       "grade": "3",
+      "week": 19,
+      "topic": "Create rules",
+      "worksheets": [
+        {
+          "file": "Create-Rules-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Create-Rules-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "3",
       "week": 31,
       "topic": "Design ideas",
       "worksheets": [
@@ -692,6 +747,21 @@
         },
         {
           "file": "Trial-And-Error-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "4",
+      "week": 19,
+      "topic": "Improve rules",
+      "worksheets": [
+        {
+          "file": "Improve-Rules-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Improve-Rules-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -878,6 +948,21 @@
     },
     {
       "grade": "5",
+      "week": 19,
+      "topic": "Optimize steps",
+      "worksheets": [
+        {
+          "file": "Optimize-Steps-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Optimize-Steps-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "5",
       "week": 34,
       "topic": "LMS idea",
       "worksheets": [
@@ -1022,6 +1107,21 @@
         },
         {
           "file": "Systematic-Solving-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "6",
+      "week": 19,
+      "topic": "Efficiency",
+      "worksheets": [
+        {
+          "file": "Efficiency-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Efficiency-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -1208,6 +1308,21 @@
     },
     {
       "grade": "7",
+      "week": 19,
+      "topic": "Compare solutions",
+      "worksheets": [
+        {
+          "file": "Compare-Solutions-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Compare-Solutions-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "7",
       "week": 29,
       "topic": "Cyber basics",
       "worksheets": [
@@ -1352,6 +1467,21 @@
         },
         {
           "file": "Root-Cause-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "8",
+      "week": 19,
+      "topic": "Evaluate methods",
+      "worksheets": [
+        {
+          "file": "Evaluate-Methods-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Evaluate-Methods-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -1508,6 +1638,21 @@
     },
     {
       "grade": "9",
+      "week": 19,
+      "topic": "Tradeoffs",
+      "worksheets": [
+        {
+          "file": "Tradeoffs-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Tradeoffs-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "9",
       "week": 34,
       "topic": "Education tech",
       "worksheets": [
@@ -1658,6 +1803,21 @@
     },
     {
       "grade": "10",
+      "week": 19,
+      "topic": "Decision models",
+      "worksheets": [
+        {
+          "file": "Decision-Models-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Decision-Models-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "10",
       "week": 34,
       "topic": "Product design",
       "worksheets": [
@@ -1787,6 +1947,21 @@
         },
         {
           "file": "Analytical-Thinking-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "11",
+      "week": 19,
+      "topic": "Cost-benefit",
+      "worksheets": [
+        {
+          "file": "Cost-Benefit-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Cost-Benefit-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -1928,6 +2103,21 @@
     },
     {
       "grade": "12",
+      "week": 19,
+      "topic": "Systems decisions",
+      "worksheets": [
+        {
+          "file": "Systems-Decisions-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Systems-Decisions-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "12",
       "week": 29,
       "topic": "Cyber strategy",
       "worksheets": [
@@ -2057,6 +2247,21 @@
         },
         {
           "file": "Causa-Raiz-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3A",
+      "week": 19,
+      "topic": "Evaluar métodos",
+      "worksheets": [
+        {
+          "file": "Evaluar-Metodos-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Evaluar-Metodos-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -2207,6 +2412,21 @@
         },
         {
           "file": "Toma-De-Decisiones-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3B",
+      "week": 19,
+      "topic": "Modelos de decisión",
+      "worksheets": [
+        {
+          "file": "Modelos-De-Decision-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Modelos-De-Decision-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
