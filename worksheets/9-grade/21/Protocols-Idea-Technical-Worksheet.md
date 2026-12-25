@@ -66,8 +66,6 @@ IP addresses help identify network interfaces and support packet delivery; HTTP 
    | Reliable ordered byte stream | _____ |
    | Datagrams without built-in delivery guarantee | _____ |
 
-2. 
-
 ---
 
 ## Part 4 – Trace retry logic (about 5 minutes)

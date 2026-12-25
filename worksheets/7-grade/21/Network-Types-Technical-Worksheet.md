@@ -33,8 +33,6 @@
    | Computers in one school lab | _____ |
    | Two schools linked across cities | _____ |
 
-2. 
-
 ---
 
 ## Part 2 – Wired and wireless (about 5 minutes)
