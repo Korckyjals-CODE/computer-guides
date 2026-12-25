@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T23:01:43Z",
+  "lastUpdated": "2026-12-25T23:16:34Z",
   "items": [
     {
       "grade": "1",
@@ -478,6 +478,31 @@
     },
     {
       "grade": "1",
+      "week": 20,
+      "topic": "Draw your own machine",
+      "worksheets": [
+        {
+          "file": "Draw-Your-Own-Machine-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Draw-Your-Own-Machine-Technical-Worksheet.html",
+          "type": "technical"
+        },
+        {
+          "file": "adapted/spanish/Dibuja-Tu-Propia-Maquina-Social-Worksheet.html",
+          "type": "social",
+          "locale": "es-adapted"
+        },
+        {
+          "file": "adapted/spanish/Dibuja-Tu-Propia-Maquina-Tecnica-Worksheet.html",
+          "type": "technical",
+          "locale": "es-adapted"
+        }
+      ]
+    },
+    {
+      "grade": "1",
       "week": 34,
       "topic": "School tech",
       "worksheets": [
@@ -772,6 +797,21 @@
         },
         {
           "file": "Follow-Rules-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "2",
+      "week": 20,
+      "topic": "Invent a helpful tool",
+      "worksheets": [
+        {
+          "file": "Invent-A-Helpful-Tool-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Invent-A-Helpful-Tool-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -1108,6 +1148,21 @@
     },
     {
       "grade": "3",
+      "week": 20,
+      "topic": "Design a simple device",
+      "worksheets": [
+        {
+          "file": "Design-A-Simple-Device-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Design-A-Simple-Device-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "3",
       "week": 31,
       "topic": "Design ideas",
       "worksheets": [
@@ -1432,6 +1487,21 @@
         },
         {
           "file": "Improve-Rules-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "4",
+      "week": 20,
+      "topic": "Create a step-by-step solution",
+      "worksheets": [
+        {
+          "file": "Create-A-Step-By-Step-Solution-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Create-A-Step-By-Step-Solution-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -1768,6 +1838,21 @@
     },
     {
       "grade": "5",
+      "week": 20,
+      "topic": "Solve a real-life problem with steps",
+      "worksheets": [
+        {
+          "file": "Solve-A-Real-Life-Problem-With-Steps-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Solve-A-Real-Life-Problem-With-Steps-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "5",
       "week": 34,
       "topic": "LMS idea",
       "worksheets": [
@@ -2062,6 +2147,21 @@
         },
         {
           "file": "Efficiency-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "6",
+      "week": 20,
+      "topic": "Design a simple system",
+      "worksheets": [
+        {
+          "file": "Design-A-Simple-System-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Design-A-Simple-System-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -2398,6 +2498,21 @@
     },
     {
       "grade": "7",
+      "week": 20,
+      "topic": "Create a flowchart for a task",
+      "worksheets": [
+        {
+          "file": "Create-A-Flowchart-For-A-Task-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Create-A-Flowchart-For-A-Task-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "7",
       "week": 29,
       "topic": "Cyber basics",
       "worksheets": [
@@ -2692,6 +2807,21 @@
         },
         {
           "file": "Evaluate-Methods-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "8",
+      "week": 20,
+      "topic": "Analyze a process and improve it",
+      "worksheets": [
+        {
+          "file": "Analyze-A-Process-And-Improve-It-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Analyze-A-Process-And-Improve-It-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -2998,6 +3128,21 @@
     },
     {
       "grade": "9",
+      "week": 20,
+      "topic": "Design an efficient solution",
+      "worksheets": [
+        {
+          "file": "Design-An-Efficient-Solution-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Design-An-Efficient-Solution-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "9",
       "week": 34,
       "topic": "Education tech",
       "worksheets": [
@@ -3292,6 +3437,21 @@
         },
         {
           "file": "Decision-Models-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "10",
+      "week": 20,
+      "topic": "Evaluate solution tradeoffs",
+      "worksheets": [
+        {
+          "file": "Evaluate-Solution-Tradeoffs-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Evaluate-Solution-Tradeoffs-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -3598,6 +3758,21 @@
     },
     {
       "grade": "11",
+      "week": 20,
+      "topic": "Optimize a real-world process",
+      "worksheets": [
+        {
+          "file": "Optimize-A-Real-World-Process-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Optimize-A-Real-World-Process-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "11",
       "week": 34,
       "topic": "EdTech business",
       "worksheets": [
@@ -3892,6 +4067,21 @@
         },
         {
           "file": "Systems-Decisions-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "12",
+      "week": 20,
+      "topic": "Systems improvement proposal",
+      "worksheets": [
+        {
+          "file": "Systems-Improvement-Proposal-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Systems-Improvement-Proposal-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -4198,6 +4388,21 @@
     },
     {
       "grade": "DC3A",
+      "week": 20,
+      "topic": "Analizar un proceso y mejorarlo",
+      "worksheets": [
+        {
+          "file": "Analizar-Un-Proceso-Y-Mejorarlo-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Analizar-Un-Proceso-Y-Mejorarlo-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3A",
       "week": 34,
       "topic": "Plataformas",
       "worksheets": [
@@ -4492,6 +4697,21 @@
         },
         {
           "file": "Modelos-De-Decision-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3B",
+      "week": 20,
+      "topic": "Evaluación de compromisos de soluciones",
+      "worksheets": [
+        {
+          "file": "Evaluacion-De-Compromisos-De-Soluciones-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Evaluacion-De-Compromisos-De-Soluciones-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
