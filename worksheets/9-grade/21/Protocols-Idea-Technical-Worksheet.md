@@ -46,7 +46,7 @@ A protocol can define fields such as type, source, destination and message ID. E
 
 **Do this:**
 
-1. Identify which message acknowledges the request.
+1. Complete the blank fields, then identify which message acknowledges the request.
 
    _________________________
 
@@ -70,7 +70,7 @@ IP addresses help identify network interfaces and support packet delivery; HTTP 
 
 ## Part 4 – Trace retry logic (about 5 minutes)
 
-A toy protocol waits for ACK with the same ID. If none arrives, it checks status and may retry with the same ID. Receiver ignores duplicate IDs already processed.
+A toy protocol waits for ACK with the same ID. If none arrives, it checks status and may retry with the same ID. The receiver does not repeat work for an already processed ID, but sends another ACK.
 
 **Do this:**
 
