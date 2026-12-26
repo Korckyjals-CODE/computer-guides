@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Image Data: Technical Worksheet – 7</title><style>:root{--theme:#98436f;--tint:#f1e6ec}
+* {box-sizing:border-box}
+body {font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;max-width:700px;margin:0 auto;padding:1rem 1.5rem;color:#1a1a1a;line-height:1.5;background:#fff}
+h1 {font-size:1.5rem;color:var(--theme);border-bottom:3px solid var(--theme);padding-bottom:.25rem;margin:0 0 .4rem}
+.subtitle {font-size:.9rem;color:#555;margin:0 0 .75rem}
+h2 {font-size:1.1rem;color:var(--theme);margin:1rem 0 .45rem}
+.time {font-size:.85rem;font-weight:normal;color:#666}
+.intro-box {background:var(--tint);border-left:4px solid var(--theme);padding:.55rem .85rem;margin:.7rem 0}
+.intro-box ul {margin:.25rem 0 0 1.1rem;padding:0}
+.part {page-break-inside:avoid;break-inside:avoid}
+p {margin:.35rem 0 .6rem}
+ol {margin:.3rem 0 .6rem;padding-left:1.5rem}
+ol li {margin:.35rem 0 .55rem}
+table {width:100%;border-collapse:collapse;margin:.55rem 0;font-size:.95rem;page-break-inside:avoid;break-inside:avoid}
+th,td {border:1px solid #bbb;padding:.4rem .55rem;text-align:left;vertical-align:top}
+th {background:var(--tint)}
+td:has(.fill-line) {min-width:6rem}
+.fill-line {display:block;border-bottom:1px solid #999;min-height:1.65em;margin:.25rem 0}
+.sketch-box {border:2px solid #999;min-height:225px;margin:.5rem 0;background:#fafafa}
+.mini-sketch {min-height:78px;}
+.scenario-box {border-left:3px solid var(--theme);background:#f5f5f5;padding:.45rem .8rem;margin:.55rem 0}
+.student-info {display:grid;grid-template-columns:auto 1fr;gap:.15rem 1rem;align-items:baseline;margin:.65rem 0;padding:.5rem .8rem;background:#f5f5f5;border-radius:4px;font-size:.95rem}
+.student-info .fill-line {margin:0;min-height:1.3em}
+.checklist {list-style:none;padding-left:0;margin:.35rem 0}
+.checklist li {margin:.35rem 0}
+.footer {margin-top:.9rem;font-size:.8rem;color:#666;page-break-before:avoid;break-before:avoid}
+.sheet {margin:0 auto}
+.picto-row {display:flex;gap:.6rem;margin:.5rem 0;align-items:stretch;break-inside:avoid}
+.choice {flex:1;min-width:0;border:2px solid #aaa;border-radius:6px;text-align:center;padding:.4rem .25rem;background:white}
+.choice svg {width:72px;height:72px;stroke:var(--theme);fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.choice .label {display:block;font-weight:600;font-size:1rem}
+.big-circle {display:inline-block;width:1.2em;height:1.2em;border:2px solid var(--theme);border-radius:50%;vertical-align:middle}
+.adapted .sketch-box {min-height:230px}
+.adapted h2 {margin:.7rem 0 .4rem}
+@page {size:letter;margin:.5in}
+@media print {body{padding:.5rem} .sheet:first-child{line-height:1.38} .sheet:first-child h2{margin:.65rem 0 .35rem} .sheet:first-child .subtitle{margin-bottom:.4rem} .sheet:first-child .student-info{padding:.35rem .6rem;margin:.4rem 0} .sheet:first-child .intro-box{padding:.4rem .65rem;margin:.45rem 0} .sheet:first-child p{margin:.25rem 0 .45rem} .sheet:first-child ol{margin:.2rem 0 .35rem} .sheet:first-child ol li{margin:.2rem 0 .35rem} .sheet:first-child .fill-line{min-height:1.35em;margin:.12rem 0} .sheet:first-child th,.sheet:first-child td{padding:.28rem .45rem} .sheet:first-child table{margin:.35rem 0} .sheet:not(:last-child){break-after:page;page-break-after:always} h2{break-after:avoid;page-break-after:avoid} .intro-box,table,.part,.scenario-box,.sketch-box,.checklist-wrapper,.picto-row{break-inside:avoid;page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style></head><body>
+<div class="sheet"><h1>Image Data: Technical Worksheet</h1><p class="subtitle"><strong>Grade 7 · Worksheet · About 25 minutes</strong><br>Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.</p><div class="student-info"><strong>Name:</strong><span class="fill-line"></span><strong>Grade/Section:</strong><span class="fill-line"></span><strong>Date:</strong><span class="fill-line"></span></div><div class="intro-box"><strong>How to use this worksheet</strong><ul><li>Do the parts <strong>in order</strong> from top to bottom.</li><li>Each part has a <strong>time</strong> so you know how long to spend.</li><li>Read every instruction before you write. You can do this on your own.</li></ul></div><section class="part"><h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2><p><strong>What you will learn:</strong> Raster <strong>image data</strong> stores pixel values in a grid. A bit has two possible values, 0 or 1. Bit depth describes how many bits represent a pixel in a simple model.</p><p><strong>Do this:</strong></p><ol><li>How many values can one bit represent?<span class="fill-line"></span></li><li>Name the two values.<span class="fill-line"></span></li></ol></section>
+<section class="part"><h2>Part 2 – Bits and color values <span class="time">(about 5 minutes)</span></h2><p>With n bits, a code has 2 raised to n possible values. A 1-bit image can represent two values; a 2-bit code has four. This simplified model does not define real image file formats.</p><p><strong>Do this:</strong></p><ol><li>Complete the table.<table><thead><tr><th scope="col">Bits per pixel</th><th scope="col">Possible pixel values</th></tr></thead><tbody><tr><td>1</td><td><span class="fill-line"></span></td></tr><tr><td>2</td><td><span class="fill-line"></span></td></tr><tr><td>3</td><td><span class="fill-line"></span></td></tr><tr><td>4</td><td><span class="fill-line"></span></td></tr></tbody></table></li><li>Explain why assigning colors to codes needs an agreed mapping.<span class="fill-line"></span></li></ol></section>
+</div>
+<div class="sheet"><section class="part"><h2>Part 3 – Estimate raw image size <span class="time">(about 5 minutes)</span></h2><p>Assume no header, padding or compression. Raw bits = width × height × bits per pixel. Eight bits make one byte.</p><p><strong>Do this:</strong></p><ol><li>Calculate ideal raw size.<table><thead><tr><th scope="col">Dimensions</th><th scope="col">Bits/pixel</th><th scope="col">Total bits</th><th scope="col">Bytes</th></tr></thead><tbody><tr><td>8×8</td><td>1</td><td><span class="fill-line"></span></td><td><span class="fill-line"></span></td></tr><tr><td>8×8</td><td>8</td><td><span class="fill-line"></span></td><td><span class="fill-line"></span></td></tr><tr><td>10×10</td><td>24</td><td><span class="fill-line"></span></td><td><span class="fill-line"></span></td></tr></tbody></table></li><li>Which example stores the most bytes?<span class="fill-line"></span></li></ol></section>
+<section class="part"><h2>Part 4 – Reconstruct exact values <span class="time">(about 5 minutes)</span></h2><p>In a 2-bit grayscale code, 00=white, 01=light gray, 10=dark gray, 11=black. Each row uses four pixel codes separated by spaces.</p><p><strong>Do this:</strong></p><ol><li>Draw and shade a 4×2 grid using rows 00 01 10 11 and 11 10 01 00. Label it.<div class="sketch-box mini-sketch"></div></li><li>Count the black and white pixels.<span class="fill-line"></span></li></ol></section>
+</div>
+<div class="sheet"><section class="part"><h2>Part 5 – Design and test data <span class="time">(about 5 minutes)</span></h2><p>A data representation needs dimensions, bit depth, code mapping and row order. Without that information, a bit sequence can be ambiguous.</p><p><strong>Do this:</strong></p><ol><li>Draw a 4×4 two-value image and write a row code for each row. Define what 0 and 1 mean.<div class="sketch-box"></div></li><li>Write a reconstruction test for a classmate using only your codes and rules.<span class="fill-line"></span></li></ol></section>
+<section class="part checklist-wrapper"><h2>Part 6 – Check what you learned <span class="time">(about 2 minutes)</span></h2><p>Put a ✓ in the box when the statement is true for you.</p><ul class="checklist"><li>□ I can explain pixel data.</li><li>□ I can distinguish bit depth and dimensions.</li><li>□ I can calculate ideal uncompressed size.</li><li>□ I can represent a simple image code.</li><li>□ I can test reconstruction.</li></ul><p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p><p class="footer">Worksheet on Image Data (Technical). Central topic: Image Data. Main technology area: Image data and representation.</p></section></div>
+</body></html>
