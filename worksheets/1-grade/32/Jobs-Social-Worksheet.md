@@ -81,6 +81,7 @@ When you need help with a computer, you can ask a teacher or another trusted adu
    ```
    +-------------------------------------------+
    |                                           |
+   |                                           |
    +-------------------------------------------+
    ```
 
@@ -104,7 +105,11 @@ People can use many different tools and skills to help others.
 
 2. Write or draw a kind thank-you message.
 
-   _________________________
+   ```
+   +-------------------------------------------+
+   |                                           |
+   +-------------------------------------------+
+   ```
 
 ---
 

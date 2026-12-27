@@ -37,7 +37,7 @@ A useful plan connects a desired skill with an activity that provides evidence o
 
 **Do this:**
 
-1. Match each skill to the most relevant example activity from the word bank: organize a fictional table; sketch a labeled interface; trace a sequence of written commands; explain a problem clearly.
+1. Match each skill to the best activity. Write A, B, C or D: A = organize a fictional table; B = sketch a labeled interface; C = trace a sequence of written commands; D = explain a problem clearly.
 
    | Skill | Practice activity |
    | --- | --- |
@@ -68,7 +68,7 @@ Skill progress can be assessed against an explicit criterion. In a fictional ten
 
 **Do this:**
 
-1. Calculate both rates and the change in percentage points.
+1. Calculate both rates.
 
    | Session | Correct out of 10 | Correct-task rate % |
    | --- | --- | --- |
@@ -76,6 +76,8 @@ Skill progress can be assessed against an explicit criterion. In a fictional ten
    | Later | 8 | _____ |
 
 2. Write the change in percentage points. Explain why two different practice sessions do not prove improvement in every skill.
+
+   _________________________
 
    _________________________
 

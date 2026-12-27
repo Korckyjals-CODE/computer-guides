@@ -43,6 +43,8 @@ Two fictional learners want to explore interface design. One has regular access 
 
    _________________________
 
+   _________________________
+
 ---
 
 ## Part 3 – Question an assumption (about 5 minutes)
@@ -66,6 +68,8 @@ Mentors and teammates can explain tasks, suggest practice and give feedback. A u
 **Do this:**
 
 1. Suggest two useful supports for a learner who wants to practice a new technology skill but has limited device access. Explain why one of them may help.
+
+   _________________________
 
    _________________________
 
