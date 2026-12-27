@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Information Flow: Technical Worksheet – 8</title><style>:root{--theme:#2e6da4;--tint:#e3ecf3}
+* {box-sizing:border-box}
+body {font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;max-width:700px;margin:0 auto;padding:1rem 1.5rem;color:#1a1a1a;line-height:1.5;background:#fff}
+h1 {font-size:1.5rem;color:var(--theme);border-bottom:3px solid var(--theme);padding-bottom:.25rem;margin:0 0 .4rem}
+.subtitle {font-size:.9rem;color:#555;margin:0 0 .75rem}
+h2 {font-size:1.1rem;color:var(--theme);margin:1rem 0 .45rem}
+.time {font-size:.85rem;font-weight:normal;color:#666}
+.intro-box {background:var(--tint);border-left:4px solid var(--theme);padding:.55rem .85rem;margin:.7rem 0}
+.intro-box ul {margin:.25rem 0 0 1.1rem;padding:0}
+.part {page-break-inside:avoid;break-inside:avoid}
+p {margin:.35rem 0 .6rem}
+ol {margin:.3rem 0 .6rem;padding-left:1.5rem}
+ol li {margin:.35rem 0 .55rem}
+table {width:100%;border-collapse:collapse;margin:.55rem 0;font-size:.95rem;page-break-inside:avoid;break-inside:avoid}
+th,td {border:1px solid #bbb;padding:.4rem .55rem;text-align:left;vertical-align:top}
+th {background:var(--tint)}
+td:has(.fill-line) {min-width:6rem}
+.fill-line {display:block;border-bottom:1px solid #999;min-height:1.65em;margin:.25rem 0}
+.sketch-box {border:2px solid #999;min-height:225px;margin:.5rem 0;background:#fafafa}
+.mini-sketch {min-height:78px;}
+.scenario-box {border-left:3px solid var(--theme);background:#f5f5f5;padding:.45rem .8rem;margin:.55rem 0}
+.student-info {display:grid;grid-template-columns:auto 1fr;gap:.15rem 1rem;align-items:baseline;margin:.65rem 0;padding:.5rem .8rem;background:#f5f5f5;border-radius:4px;font-size:.95rem}
+.student-info .fill-line {margin:0;min-height:1.3em}
+.checklist {list-style:none;padding-left:0;margin:.35rem 0}
+.checklist li {margin:.35rem 0}
+.footer {margin-top:.9rem;font-size:.8rem;color:#666;page-break-before:avoid;break-before:avoid}
+.sheet {margin:0 auto}
+.picto-row {display:flex;gap:.6rem;margin:.5rem 0;align-items:stretch;break-inside:avoid}
+.choice {flex:1;min-width:0;border:2px solid #aaa;border-radius:6px;text-align:center;padding:.4rem .25rem;background:white}
+.choice svg {width:72px;height:72px;stroke:var(--theme);fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.choice .label {display:block;font-weight:600;font-size:1rem}
+.big-circle {display:inline-block;width:1.2em;height:1.2em;border:2px solid var(--theme);border-radius:50%;vertical-align:middle}
+.adapted .sketch-box {min-height:230px}
+.adapted h2 {margin:.7rem 0 .4rem}
+@page {size:letter;margin:.5in}
+@media print {body{padding:.5rem} .sheet:first-child{line-height:1.38} .sheet:first-child h2{margin:.65rem 0 .35rem} .sheet:first-child .subtitle{margin-bottom:.4rem} .sheet:first-child .student-info{padding:.35rem .6rem;margin:.4rem 0} .sheet:first-child .intro-box{padding:.4rem .65rem;margin:.45rem 0} .sheet:first-child p{margin:.25rem 0 .45rem} .sheet:first-child ol{margin:.2rem 0 .35rem} .sheet:first-child ol li{margin:.2rem 0 .35rem} .sheet:first-child .fill-line{min-height:1.35em;margin:.12rem 0} .sheet:first-child th,.sheet:first-child td{padding:.28rem .45rem} .sheet:first-child table{margin:.35rem 0} .sheet:not(:last-child){break-after:page;page-break-after:always} h2{break-after:avoid;page-break-after:avoid} .intro-box,table,.part,.scenario-box,.sketch-box,.checklist-wrapper,.picto-row{break-inside:avoid;page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+
+table:has(th:nth-child(2):last-child) th:nth-child(2){width:42%}@media print {.sheet:nth-child(2){line-height:1.4} .sheet:nth-child(2) h2{margin:.65rem 0 .3rem} .sheet:nth-child(2) p{margin:.25rem 0 .4rem} .sheet:nth-child(2) table{margin:.35rem 0} .sheet:nth-child(2) th,.sheet:nth-child(2) td{padding:.28rem .45rem} .sheet:nth-child(2) ol{margin:.2rem 0 .35rem} .sheet:nth-child(2) ol li{margin:.2rem 0 .35rem}}
+
+table:has(th:nth-child(2):last-child) th:nth-child(2){width:42%}
+table:has(th:nth-child(2):last-child) th:nth-child(2){width:42%}</style></head><body>
+<div class="sheet"><h1>Information Flow: Technical Worksheet</h1><p class="subtitle"><strong>Grade 8 · Worksheet · About 25 minutes</strong><br>Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.</p><div class="student-info"><strong>Name:</strong><span class="fill-line"></span><strong>Grade/Section:</strong><span class="fill-line"></span><strong>Date:</strong><span class="fill-line"></span></div><div class="intro-box"><strong>How to use this worksheet</strong><ul><li>Do the parts <strong>in order</strong> from top to bottom.</li><li>Each part has a <strong>time</strong> so you know how long to spend.</li><li>Read every instruction before you write. You can do this on your own.</li></ul></div><section class="part"><h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2><p><strong>What you will learn:</strong> <strong>Information flow</strong> describes how information moves through a system. Inputs enter, processes transform or route them, and outputs reach a destination. A <strong>data flow diagram</strong> represents those movements using labeled components and arrows.</p><p><strong>Do this:</strong></p><ol><li>Name an input and an output in a fictional library request system.<span class="fill-line"></span><span class="fill-line"></span></li></ol></section>
+<section class="part"><h2>Part 2 – Identify transformations <span class="time">(about 5 minutes)</span></h2><p>A fictional system receives a request, checks its category and forwards it to a suitable desk. The input is the submitted record, the process checks the category, and the output is a routed record.</p><p><strong>Do this:</strong></p><ol><li>Classify each item using I = input, P = process, O = output.<table><thead><tr><th scope="col">Event</th><th scope="col">Code</th></tr></thead><tbody><tr><td>Routed request record arrives at the assigned desk</td><td><span class="fill-line"></span></td></tr><tr><td>Category is checked</td><td><span class="fill-line"></span></td></tr><tr><td>New request is received for processing</td><td><span class="fill-line"></span></td></tr></tbody></table></li></ol></section>
+</div>
+<div class="sheet"><section class="part"><h2>Part 3 – Apply a routing rule <span class="time">(about 5 minutes)</span></h2><p>In this model, a request has a category code. B routes to Books, E routes to Equipment and missing codes route to Review. The system preserves the original record and does not guess missing information.</p><p><strong>Do this:</strong></p><ol><li>Assign each request to its destination.<table><thead><tr><th scope="col">Request</th><th scope="col">Category</th><th scope="col">Destination</th></tr></thead><tbody><tr><td>R1</td><td>E</td><td><span class="fill-line"></span></td></tr><tr><td>R2</td><td>Missing</td><td><span class="fill-line"></span></td></tr><tr><td>R3</td><td>B</td><td><span class="fill-line"></span></td></tr><tr><td>R4</td><td>E</td><td><span class="fill-line"></span></td></tr></tbody></table></li><li>Explain why the review route is useful.<span class="fill-line"></span></li></ol></section>
+<section class="part"><h2>Part 4 – Check record totals <span class="time">(about 5 minutes)</span></h2><p>In this simplified model, every received request is placed in exactly one destination and is counted once. A summary should therefore include all received requests, even those needing review.</p><p><strong>Do this:</strong></p><ol><li>Complete the counts based on the four records in Part 3.<table><thead><tr><th scope="col">Destination</th><th scope="col">Count</th></tr></thead><tbody><tr><td>Books</td><td><span class="fill-line"></span></td></tr><tr><td>Equipment</td><td><span class="fill-line"></span></td></tr><tr><td>Review</td><td><span class="fill-line"></span></td></tr><tr><td>Total</td><td><span class="fill-line"></span></td></tr></tbody></table></li><li>Explain what a difference between received and routed totals would suggest checking.<span class="fill-line"></span><span class="fill-line"></span></li></ol></section>
+</div>
+<div class="sheet"><section class="part"><h2>Part 5 – Design an information flow <span class="time">(about 5 minutes)</span></h2><p>A responsible system checks relevant information before routing, protects records and gives only authorized staff access to details needed for their work. An error or missing field should have a review path.</p><p><strong>Do this:</strong></p><ol><li>Draw a flow diagram for the fictional request system. Include input, category check, Books, Equipment and Review. Label each arrow and mark where permission is checked before a staff member views request details.<div class="sketch-box"></div></li></ol></section>
+<section class="part checklist-wrapper"><h2>Part 6 – Check what you learned <span class="time">(about 2 minutes)</span></h2><p>Put a ✓ in the box when the statement is true for you.</p><ul class="checklist"><li>□ I can describe information flow between system components.</li><li>□ I can identify input, processing and output.</li><li>□ I can apply a simple routing rule.</li><li>□ I can check conservation of records in a flow model.</li><li>□ I can diagram a workflow with validation and appropriate access.</li></ul><p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p><p class="footer">Worksheet on Information Flow (Technical). Central topic: Information Flow. Main technology area: Information flow, transformations and validation.</p></section></div>
+</body></html>
