@@ -1,13 +1,12 @@
 # Protection: Social Worksheet
 
-**Grade 4 · Worksheet · About 25 minutes**
-
-Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.
+**Grade 4 · Worksheet · About 25 minutes**\
+*Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________\
+**Grade/Section:** _________________________\
 **Date:** _________________________
 
 ---
@@ -22,85 +21,94 @@ Work with pen and paper. Use color pencils if you like. You do not need a comput
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Protection is about **choices** and **trust**. In this worksheet you will learn when to share information and when not to, who to trust, and how to help others stay safe. Your choices online matter—for you and for people around you.
+**What you will learn:** Digital **protection** includes choices about information, trust and safety. Your choices can affect those around you.
 
 **Do this:**
 
-1. **Name one person** you trust with your personal information (e.g. mom, dad, teacher).
+1. Name one role of a trusted adult you could ask for guidance, without personal names.
+
    _________________________
 
-2. **In one sentence**, why do we choose who to trust with our information?
-   _________________________
+2. Why should people choose carefully what information they share?
+
    _________________________
 
 ---
 
 ## Part 2 – Who can you trust? (about 5 minutes)
 
-**Trusted** people are those you know in real life and who care about you—like family, teachers, or close friends. **Strangers** online might not be who they say they are. Even friends can accidentally share your information with others. When someone asks for personal details online, ask yourself: Do I know them in real life? Would I tell them this in person?
+People online may not be who they claim to be. Even familiar people may accidentally share information. Use personal details only for legitimate reasons with appropriate adult guidance.
 
-**Real-life scenario:** Someone in a game chat says "I'm a kid too! What school do you go to? We could be friends."
+**Do this:**
 
-**Discuss with a partner or think:** Why is sharing your school name risky? What could happen if the person is not really a kid?
+1. An unknown player asks “What school do you go to?” Circle a safe response: Tell them my school · Stop answering and tell a trusted adult · Ask their name first.
 
-**Do this:** Circle what you would do: *Tell them my school*  *Don't answer and tell a grown-up*  *Ask them their name first*
+2. Explain why sharing a school name may be risky.
+
+   _________________________
 
 ---
 
-## Part 3 – When friends ask for your password (about 5 minutes)
+## Part 3 – When friends ask for a password (about 5 minutes)
 
-Even if a friend means well, sharing your **password** weakens your protection. Your friend might accidentally tell someone else, use your account on an unsafe device, or have their own account hacked—and then your password could be stolen too. Saying no does not mean you are a bad friend. It means you care about staying safe.
+Sharing a password can let another person use your account or expose the password accidentally. Saying no does not mean you are a bad friend.
 
-**Scenario:** Your friend says "I'm stuck on level 10! Can you give me your game password so I can try it on your account? I promise I won't tell anyone."
+**Do this:**
 
-**Critical thinking:** What could go wrong if you shared your password? (Hint: Think about who else might see it, or what could happen to your account.)
+1. A friend asks for your game password to try a level. Write a possible risk.
 
-_________________________
+   _________________________
 
-**Do this:** Write one way you could say no kindly.
-_________________________
+2. Write one kind way to say no.
+
+   _________________________
 
 ---
 
 ## Part 4 – Protecting others (about 5 minutes)
 
-You can help family and friends stay safe too. Tell a grown-up if you see something strange. Do not spread rumours or share things that could hurt someone. When a friend has a problem online, you can listen and suggest they tell a trusted adult.
+Listen when a friend asks for help. Avoid spreading rumors or clicking suspicious messages. Tell a trusted adult when needed.
 
-**Do this:** Match each situation to the helpful or safe response. Use the word bank.
+**Do this:**
 
-| Situation | Helpful or safe response |
-|-----------|--------------------------|
-| Your sibling gets an email: "You won! Click here!" | _________________________ |
-| A friend says "Someone was mean to me online." | _________________________ |
-| Someone shares a rumour about a classmate online. | _________________________ |
+1. Write the appropriate letter. A: Listen and offer to tell a trusted adult together. B: Do not spread it and ask an adult for guidance. C: Avoid clicking and ask an adult.
 
-*Word bank:* Tell a grown-up together  Don't spread it; tell a grown-up if it's serious  Tell them not to click; ask a grown-up first
+| Situation | Response |
+| --- | --- |
+| Sibling gets “You won!” message | _____ |
+| Friend reports a mean message | _____ |
+| Someone shares a rumor about a classmate | _____ |
 
 ---
 
 ## Part 5 – Your choices matter (about 5 minutes)
 
-Saying no to sharing a password or personal information can feel awkward. But you can do it in a kind way. You do not have to share to be a good friend. Your choices also set an example—when you protect yourself, others may learn from you.
+You need not share private information to be a good friend. Safe choices can set an example.
 
-**Do this:** Write **2 ways** to say no when someone asks for your password. Example: "I'd rather not share, but we can play together at my house."
+**Do this:**
 
-1. _________________________
-2. _________________________
+1. Write two respectful ways to refuse a request for a password, including a safe alternative such as playing with separate accounts.
+
+   ```
+   +-------------------------------------------+
+   |                                           |
+   |                                           |
+   |                                           |
+   +-------------------------------------------+
+   ```
 
 ---
 
 ## Part 6 – Check what you learned (about 2 minutes)
 
-**Checklist.** Put a ✓ in the box when it is true for you.
+Put a ✓ in the box when the statement is true for you.
 
-- [ ] I know who to trust with my information and who not to.
-- [ ] I understand why sharing passwords is risky, even with friends.
-- [ ] I know how to say no kindly when someone asks for my password.
-- [ ] I know how to help others stay safe (e.g. tell a grown-up, don't spread rumours).
-- [ ] I know my choices online matter for me and for others.
+- [ ] I choose appropriate sharing.
+- [ ] I understand why sharing passwords is risky.
+- [ ] I say no kindly.
+- [ ] I help others stay safe.
+- [ ] I explain how safe choices influence others.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
----
-
-Worksheet on Protection (Social). Central topic: Safety. Main technology area: Protection / Digital citizenship.
+*Worksheet on Protection (Social). Central topic: Protection. Main technology area: Protection and digital citizenship.*

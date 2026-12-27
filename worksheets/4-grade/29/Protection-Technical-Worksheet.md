@@ -1,13 +1,12 @@
 # Protection: Technical Worksheet
 
-**Grade 4 · Worksheet · About 25 minutes**
-
-Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.
+**Grade 4 · Worksheet · About 25 minutes**\
+*Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________\
+**Grade/Section:** _________________________\
 **Date:** _________________________
 
 ---
@@ -22,92 +21,96 @@ Work with pen and paper. Use color pencils if you like. You do not need a comput
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Protection** means keeping your devices and your information safe. In this worksheet you will learn about passwords, lock screens, secure websites, and safe habits. You will find out what to protect and how.
+**What you will learn:** **Protection** means keeping your devices and information safe. It includes passwords, lock screens, protected connections and safe habits.
 
 **Do this:**
 
-1. **Name 2 things** you use a computer or tablet for (e.g. homework, games, email).
-   _________________________  _________________________
+1. Name two ways a computer or tablet can be used.
 
-2. **In one sentence**, why is it important to protect your device and information?
    _________________________
+
+2. Why should devices and information be protected?
+
    _________________________
 
 ---
 
 ## Part 2 – Passwords and lock screens (about 5 minutes)
 
-A **password** is like a key to your accounts. A **strong** password has letters, numbers, and is hard for others to guess (e.g. *Sunshine7!*). A **weak** password is easy to guess (e.g. *12345* or *password*). A **lock screen** keeps your device private when you step away. Always lock your screen when you leave your device.
-
-**Real-life scenario:** Your friend leaves their tablet unlocked on their desk while they go to the bathroom. When they come back, someone has changed their wallpaper and opened their games. They feel upset.
-
-**Discuss with a partner or think:** Why does locking the screen help? What could have been worse if someone had more time?
+A **strong password** is long, unique and hard to guess. Several unrelated words can be stronger than a short password with predictable changes. A **lock screen** helps prevent unauthorized access when you step away.
 
 **Do this:**
 
-1. **Circle** the stronger password: *abc123*  *Mountain9!*  *111111*  *MyDog2024*
+1. Circle a better approach: A common word with a number · Four or more privately chosen unrelated words · A birthday.
 
-2. **Write one rule** you will follow about locking your device.
+2. Write one rule about locking your device. Never write any real or example passwords.
+
    _________________________
 
 ---
 
-## Part 3 – Secure websites (about 5 minutes)
+## Part 3 – Protected connections (about 5 minutes)
 
-A **secure** website uses a special connection so others cannot easily see what you type. Look for a **lock icon** (padlock) near the web address. Trusted sites (e.g. school, known games, your bank) usually have it. If a website looks strange or asks for your password in a pop-up, do not click. Ask a grown-up first.
+HTTPS helps protect information in transit. A **lock icon**, if shown, is not proof a site is trustworthy. Check the expected address or ask a trusted adult before entering information.
 
-**Scenario:** A pop-up appears: "Your device is infected! Click here to fix it now!" The message looks urgent and scary.
+**Do this:**
 
-**Critical thinking:** Why might someone fake a warning like that? (Hint: What do they want you to do? Is clicking always safe?)
+1. A pop-up says “Your device is infected! Click here to fix it now!” Why might someone fake this warning?
 
-_________________________
+   _________________________
 
-**Do this:** What would you do if you saw that pop-up? Write 1–2 sentences.
-_________________________
-_________________________
+2. Write the safer response.
+
+   _________________________
 
 ---
 
 ## Part 4 – What to protect (about 5 minutes)
 
-Some information is **personal**. We share it only with people we trust (like family or teachers). We never share it with strangers online. Think before you type or click.
+Personal information may need to be shared for legitimate purposes with trusted adult guidance. Passwords stay private and are entered only in the intended sign-in process.
 
-**Do this:** Put each item in the right column. Write "Share only with trusted people" or "Never share online."
+**Do this:**
 
-| Information | Your answer |
-|-------------|-------------|
-| Your full name | _________________________ |
-| Your home address | _________________________ |
-| Your school name | _________________________ |
-| Photos of yourself | _________________________ |
-| Your passwords | _________________________ |
+1. Classify each item: A = share only for a legitimate reason with adult guidance. B = keep private, use only in intended sign-in.
 
-*Word bank:* Share only with trusted people  Never share online
+| Information | A or B |
+| --- | --- |
+| Full name | _____ |
+| Home address | _____ |
+| School name | _____ |
+| Personal photos | _____ |
+| Password | _____ |
 
 ---
 
 ## Part 5 – Protection habits (about 5 minutes)
 
-Good **protection habits** keep you safer over time. Examples: Install **updates** when your device asks (they often fix security problems). Keep a **backup** of important files (a copy in another place, like the cloud or a USB drive). Do not click links or download files from people you do not know.
+Official **updates** from trusted device settings, with adult guidance, often fix security problems. Do not install updates from unexpected pop-ups. A **backup** is a copy of files in another approved place. Avoid unexpected links or downloads; ask an adult if unsure.
 
-**Do this:** Draw or list **3 protection habits** you will use for your device. You can draw simple pictures or write short phrases.
+**Do this:**
 
-(Draw here or write)
+1. Draw or list three protection habits. Show how one helps prevent problems and one helps recover from loss.
+
+   ```
+   +-------------------------------------------+
+   |                                           |
+   |                                           |
+   |                                           |
+   +-------------------------------------------+
+   ```
 
 ---
 
 ## Part 6 – Check what you learned (about 2 minutes)
 
-**Checklist.** Put a ✓ in the box when it is true for you.
+Put a ✓ in the box when the statement is true for you.
 
-- [ ] I know what protection means (keeping devices and information safe).
-- [ ] I know the difference between a strong and weak password.
-- [ ] I know to lock my screen when I step away.
-- [ ] I know to look for the lock icon on websites and not to click fake warnings.
-- [ ] I know which information to protect and how.
+- [ ] I explain digital protection.
+- [ ] I choose stronger password habits.
+- [ ] I recognize limits of protected connections.
+- [ ] I protect private information.
+- [ ] I describe updates and backups.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
----
-
-Worksheet on Protection (Technical). Central topic: Safety. Main technology area: Protection / Security basics.
+*Worksheet on Protection (Technical). Central topic: Protection. Main technology area: Protection and security basics.*

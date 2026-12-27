@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T02:34:23Z",
+  "lastUpdated": "2026-12-27T02:48:24Z",
   "items": [
     {
       "grade": "1",
@@ -696,6 +696,31 @@
         },
         {
           "file": "adapted/spanish/La-Idea-De-La-IA-Tecnica-Worksheet.html",
+          "type": "technical",
+          "locale": "es-adapted"
+        }
+      ]
+    },
+    {
+      "grade": "1",
+      "week": 29,
+      "topic": "Safety",
+      "worksheets": [
+        {
+          "file": "Safety-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Safety-Technical-Worksheet.html",
+          "type": "technical"
+        },
+        {
+          "file": "adapted/spanish/Seguridad-Social-Worksheet.html",
+          "type": "social",
+          "locale": "es-adapted"
+        },
+        {
+          "file": "adapted/spanish/Seguridad-Tecnica-Worksheet.html",
           "type": "technical",
           "locale": "es-adapted"
         }
@@ -1597,6 +1622,21 @@
         },
         {
           "file": "AI-Examples-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "3",
+      "week": 29,
+      "topic": "Passwords",
+      "worksheets": [
+        {
+          "file": "Passwords-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Passwords-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -2533,6 +2573,21 @@
     },
     {
       "grade": "5",
+      "week": 29,
+      "topic": "Security basics",
+      "worksheets": [
+        {
+          "file": "Security-Basics-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Security-Basics-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "5",
       "week": 34,
       "topic": "LMS idea",
       "worksheets": [
@@ -2962,6 +3017,21 @@
         },
         {
           "file": "Learning-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "6",
+      "week": 29,
+      "topic": "Threats",
+      "worksheets": [
+        {
+          "file": "Threats-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Threats-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -3437,11 +3507,11 @@
       "topic": "Cyber basics",
       "worksheets": [
         {
-          "file": "Security-Layers-Social-Worksheet.html",
+          "file": "Cyber-Basics-Social-Worksheet.html",
           "type": "social"
         },
         {
-          "file": "Security-Layers-Technical-Worksheet.html",
+          "file": "Cyber-Basics-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -3862,6 +3932,21 @@
         },
         {
           "file": "AI-Systems-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "8",
+      "week": 29,
+      "topic": "Security layers",
+      "worksheets": [
+        {
+          "file": "Security-Layers-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Security-Layers-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -4303,6 +4388,21 @@
     },
     {
       "grade": "9",
+      "week": 29,
+      "topic": "Security systems",
+      "worksheets": [
+        {
+          "file": "Security-Systems-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Security-Systems-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "9",
       "week": 34,
       "topic": "Education tech",
       "worksheets": [
@@ -4738,6 +4838,21 @@
     },
     {
       "grade": "10",
+      "week": 29,
+      "topic": "Risk",
+      "worksheets": [
+        {
+          "file": "Risk-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Risk-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "10",
       "week": 34,
       "topic": "Product design",
       "worksheets": [
@@ -5167,6 +5282,21 @@
         },
         {
           "file": "AI-Ethics-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "11",
+      "week": 29,
+      "topic": "Security models",
+      "worksheets": [
+        {
+          "file": "Security-Models-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Security-Models-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -6043,6 +6173,21 @@
     },
     {
       "grade": "DC3A",
+      "week": 29,
+      "topic": "Capas de seguridad",
+      "worksheets": [
+        {
+          "file": "Capas-De-Seguridad-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Capas-De-Seguridad-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3A",
       "week": 34,
       "topic": "Plataformas",
       "worksheets": [
@@ -6472,6 +6617,21 @@
         },
         {
           "file": "Negocios-De-IA-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3B",
+      "week": 29,
+      "topic": "Riesgo",
+      "worksheets": [
+        {
+          "file": "Riesgo-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Riesgo-Technical-Worksheet.html",
           "type": "technical"
         }
       ]

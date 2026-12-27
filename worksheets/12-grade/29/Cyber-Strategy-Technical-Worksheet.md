@@ -1,7 +1,13 @@
 # Cyber Strategy: Technical Worksheet
 
-**Grade 12 · Worksheet · About 25 minutes**  
+**Grade 12 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
+
+---
+
+**Name:** _________________________\
+**Grade/Section:** _________________________\
+**Date:** _________________________
 
 ---
 
@@ -15,115 +21,112 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **cyber strategy** is a plan for how an organization protects its systems, data, and people from digital threats. In this worksheet you will learn about **threat modeling**, **risk assessment**, and **security architecture**—the technical building blocks of cyber strategy. You will learn how to identify risks, design layered defenses, and plan for incidents.
+**What you will learn:** A **cyber strategy** protects systems, data and people. **Threat modeling**, **risk assessment** and **security architecture** support layered defense.
 
 **Do this:**
 
-1. **In one sentence**, what is a cyber strategy?
+1. Define cyber strategy in one sentence.
 
-   _________________________________________  
-   _________________________________________
+   _________________________
 
-2. **Name two technical elements** of cyber strategy that you will learn in this worksheet.
+2. Name two technical elements of a cyber strategy.
 
-   - 1. _________________________  2. _________________________
+   _________________________
 
 ---
 
 ## Part 2 – Threat modeling and risk (about 5 minutes)
 
-**Threat modeling** means thinking about who might attack (e.g. hackers, insiders) and how (e.g. through email, weak passwords, unpatched software). An **attack surface** is all the points where an attacker could try to get in. **Risk** is the chance that a threat will happen and how bad the impact would be.
+Threat modeling identifies what needs protection and possible threats. A vulnerability is a weakness that may permit harm. **Risk** combines likelihood and impact.
 
-**Real-life scenario:** A small clinic stores patient records on one computer. The computer has no backup, the staff use simple passwords, and they open emails from unknown senders. One day, **ransomware** locks all files. The clinic cannot access patient data and must decide whether to pay the ransom.
+**Real-life scenario:** A fictional clinic lacks backups, reuses passwords and lacks a message review procedure. Malware makes records unavailable.
 
 **Do this:**
 
-1. **List 3 risks** the clinic had before the attack. (Think about what made them vulnerable.)
+1. Identify three weaknesses. For one, describe a possible harm and explain its priority using likelihood and impact.
 
-   - 1. _________________________________________
-   - 2. _________________________________________
-   - 3. _________________________________________
+   _________________________
 
-2. **Rank these risks from 1 (most important to fix first) to 3.** Write your order and one reason for your top priority.
-
-   Order: _____ , _____ , _____  
-
-   Reason for #1: _________________________________________
+   _________________________
 
 ---
 
 ## Part 3 – Defense-in-depth (about 5 minutes)
 
-**Defense-in-depth** means using many layers of security. If one layer fails, others may still protect you. For example: strong passwords + two-factor authentication + firewalls + backups. No single layer is perfect.
+**Defense-in-depth** uses multiple safeguards. If one layer fails, another may still protect information or support recovery. No single layer is perfect.
 
-**Discuss with a partner or reflect in writing:** Why might one layer fail? Why do organizations use multiple layers instead of just one?
-
-**Do this:** Match each security control to a typical layer. Use the word bank.
-
-**Word bank:** *Network / Perimeter* · *User / Identity* · *Data / Backup*
-
-| Control | Layer (your answer) |
-|---------|---------------------|
+| Control | Layer |
+| --- | --- |
 | Firewall that blocks unwanted traffic | _____ |
-| Two-factor authentication (2FA) | _____ |
-| Daily backup of important files | _____ |
+| Multi-factor authentication | _____ |
+| Tested backup of important files | _____ |
+
+**Do this:**
+
+1. Match each control to Network / Perimeter, User / Identity, or Data / Backup.
+
+2. Explain why multiple layers are useful.
+
+   _________________________
 
 ---
 
 ## Part 4 – Incident response (about 5 minutes)
 
-When a **security incident** happens (e.g. data breach, ransomware), organizations follow an **incident response** process: **Detect** → **Respond** → **Recover**. The order matters.
+An **incident response** plan includes detection, containment, investigation, recovery and notification when required. Actions may overlap, and authorized responders follow the approved plan while preserving evidence.
 
-**Scenario:** A company discovers that customer data has been stolen. Some employees want to shut down everything immediately. Others want to investigate first.
+**Real-life scenario:** A fictional company discovers that private customer records may have been exposed. Its authorized incident response team begins checking the situation.
 
 **Do this:**
 
-1. **Number these steps 1, 2, 3** in the order you think they should happen:
+1. Suggest one action to limit additional harm and one action to preserve information for review.
 
-   _____ Contain the breach (stop more data from leaving)  
-   _____ Notify affected customers and authorities (if required)  
-   _____ Investigate what was taken and how it happened  
+   _________________________
 
-2. **In one or two sentences**, why is the order of these steps important?
+   _________________________
 
-   _________________________________________  
-   _________________________________________
+2. Explain why notifying affected people may be necessary before a full investigation is complete.
+
+   _________________________
 
 ---
 
 ## Part 5 – Security trade-offs (about 5 minutes)
 
-Security decisions often involve **trade-offs**: more security can mean more cost or less convenience. For example, **stricter passwords** might reduce risk but frustrate users; **multi-factor authentication (MFA)** adds a step but blocks many attacks.
-
-**Discuss with a partner or reflect in writing:** Would you rather use stricter passwords (longer, more complex) or add MFA (an extra step when you log in)? Why?
+Security decisions balance risk, cost and usability. Long, unique passphrases and **multi-factor authentication (MFA)** work together. Accessible recovery procedures can reduce barriers without removing safeguards.
 
 **Do this:**
 
-1. **Compare two approaches** for a school’s student portal:
+1. Compare two plans: A uses long unique passphrases alone; B uses the same passphrases plus MFA and an accessible recovery process. Circle the stronger layered plan: A · B.
 
-   - **Option A:** Passwords must be 16 characters with symbols. No MFA.  
-   - **Option B:** Passwords can be 8 characters. MFA required (e.g. code on phone).
+2. Draw the layers in the chosen plan and show where authorized recovery support fits.
 
-   **Which option do you think is better?** Circle A or B.  
-   **In one sentence**, explain your choice.
+   ```
+   +-------------------------------------+
+   |                                     |
+   |                                     |
+   |                                     |
+   +-------------------------------------+
+   ```
 
-   Choice: _____  
-   Reason: _________________________________________
+3. Explain one security or usability reason for your choice.
+
+   _________________________
 
 ---
 
 ## Part 6 – Check what you learned (about 2 minutes)
 
-**Checklist.** Put a ✓ in the box when it is true for you.
+Put a ✓ in the box when the statement is true for you.
 
 - [ ] I know what a cyber strategy is and its technical focus.
-- [ ] I understand threat modeling and risk (threat actors, attack surface, risk ranking).
+- [ ] I understand threat modeling and risk (assets, weaknesses, likelihood, impact).
 - [ ] I understand defense-in-depth (layered security).
-- [ ] I understand incident response (Detect, Respond, Recover).
+- [ ] I understand incident response and authorized review.
 - [ ] I have thought about security trade-offs (cost, usability, risk).
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
 ---
 
-*Worksheet on Cyber Strategy (Technical). Central topic: Cyber strategy. Main technology area: Security systems.*
+*Worksheet on Cyber Strategy (Technical). Central topic: Cyber Strategy. Main technology area: Security systems.*

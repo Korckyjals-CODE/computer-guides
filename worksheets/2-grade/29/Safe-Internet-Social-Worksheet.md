@@ -1,13 +1,12 @@
 # Safe Internet: Social Worksheet
 
-**Grade 2 · Worksheet · About 25 minutes**
-
-Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.
+**Grade 2 · Worksheet · About 25 minutes**\
+*Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________\
+**Grade/Section:** _________________________\
 **Date:** _________________________
 
 ---
@@ -22,90 +21,105 @@ Work with pen and paper. Use color pencils if you like. You do not need a comput
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** In this worksheet you will learn how to stay safe on the internet by being kind and knowing who to trust. You will find out how to treat people online, when to be careful, and who to tell if something feels wrong.
+**What you will learn:** **Safe internet** use means being kind and careful about who you trust. A person online may not be who they claim to be.
 
 **Do this:**
 
-1. **Name one person** online that you know in real life (e.g. a friend, a cousin).
+1. Write one type of person you know in real life, such as a cousin, without naming them.
+
    _________________________
 
-2. **Name one person** you should tell if something feels wrong online (e.g. mom, dad, teacher).
+2. Write one trusted adult's role, such as teacher.
+
    _________________________
 
 ---
 
 ## Part 2 – Kind words online (about 5 minutes)
 
-Words online can hurt, just like words in real life. We use **kind words** online. If someone says mean things to you, tell a grown-up. Do not say mean things back.
-
-**Real-life scenario:** Someone in a game says "You are bad at this!" How does that feel? What can you do?
-
-**Discuss with a partner or think:** Is it okay to say mean things online? Why or why not?
+Words on a screen can hurt. If someone writes “You are bad at this!”, do not send mean words back. Ask a trusted adult for help.
 
 **Do this:**
 
-1. **Draw a face** showing how you feel when someone says something mean online.
-   (Draw here)
+1. Draw a face showing how the message might make someone feel.
 
-2. **Write or draw** one kind thing you could say instead of something mean.
+   ```
+   +-------------------------------------------+
+   |                                           |
+   +-------------------------------------------+
+   ```
+
+2. Write or draw a kind thing to say during a game.
+
    _________________________
 
 ---
 
 ## Part 3 – Strangers and trust (about 5 minutes)
 
-People online might not be who they say they are. Do not share your **name**, **school**, or **photos** with people you do not know in real life. When in doubt, ask a grown-up.
+An unknown person may claim to be a child. Do not share your name, school, or photos with strangers online.
 
-**Scenario:** Someone says "I am a kid too! What is your name and school?" What should you do?
+**Do this:**
 
-**Critical thinking:** Why might someone pretend to be a kid? (Hint: Maybe they are not a kid. Why would that be dangerous?)
+1. Someone asks “What is your name and school?” Circle the best answer: Tell them my school · Stop answering and tell a trusted adult · Ask their name first.
 
-_________________________
+2. Why might you not be able to trust what the person says?
 
-**Do this:** Circle what you would do: *Tell them my name*  *Don't answer and tell a grown-up*  *Ask them their name first*
+   _________________________
 
 ---
 
 ## Part 4 – When something feels wrong (about 5 minutes)
 
-Trust your feelings. If something feels weird, scary, or sad online, **stop** and **tell a grown-up**. You will not get in trouble. Grown-ups want to help you.
+If a message feels strange, scary, or sad, stop and tell a trusted adult. If they cannot help, ask another trusted adult.
 
-**Do this:** Fill in who you would tell if something felt wrong. Then draw their face or write their name.
+**Do this:**
 
-**If something online feels weird, scary, or sad, I will tell:** _________________________
+1. Draw someone asking a trusted adult for help. You do not need to write a real name.
 
-(Draw here)
+   ```
+   +-------------------------------------------+
+   |                                           |
+   |                                           |
+   +-------------------------------------------+
+   ```
 
-**Discuss with a partner:** Why is it important to tell a grown-up even if you are not sure?
+2. Why is asking for help useful even if you are unsure?
+
+   _________________________
 
 ---
 
 ## Part 5 – Helping others (about 5 minutes)
 
-If a friend tells you something bad happened online, you can help. You can tell a grown-up together. You can be a good friend by being kind and listening.
-
-**Scenario:** Your friend says "Someone was mean to me online." What would you do?
+Listen kindly if a friend has a problem online. You can tell a trusted adult together.
 
 **Do this:**
 
-1. **Circle** what you would do: *Laugh*  *Tell a grown-up with your friend*  *Ignore it*  *Say "That's not nice, let's tell someone"*
+1. A friend says “Someone was mean to me online.” Circle the helpful response: Laugh · Ignore it · Offer to tell a trusted adult together.
 
-2. **Draw or write** one way to be a good friend online.
-   (Draw here)
+2. Draw or write one way to support your friend.
+
+   ```
+   +-------------------------------------------+
+   |                                           |
+   |                                           |
+   |                                           |
+   +-------------------------------------------+
+   ```
 
 ---
 
 ## Part 6 – Check what you learned (about 2 minutes)
 
-**Checklist.** Put a ✓ in the box when it is true for you.
+Put a ✓ in the box when the statement is true for you.
 
-- [ ] I know to use kind words online.
-- [ ] I know not to share my name, school, or photos with strangers.
-- [ ] I know to tell a grown-up when something feels wrong.
-- [ ] I know I can help a friend by telling a grown-up together.
+- [ ] I choose kind words online.
+- [ ] I protect private details.
+- [ ] I know online identity can be uncertain.
+- [ ] I tell a trusted adult when unsure.
+- [ ] I know how to help a friend.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
----
-
-Worksheet on Safe Internet (Social). Central topic: Safety. Main technology area: Online behaviour / Digital citizenship.
+*Worksheet on Safe Internet (Social). Central topic: Safe Internet. Main technology area: Safe internet and kindness.*
