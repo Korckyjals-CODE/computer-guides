@@ -41,7 +41,7 @@ No compartir datos privados cuida nuestra información. Pedir ayuda permite revi
 
 **Haz esto:**
 
-1. Relaciona cada situación con una ayuda: guardar copia, mantenerla privada o pedir ayuda.
+1. Relaciona cada situación con una ayuda: buscar una copia, mantener privada la contraseña o pedir ayuda.
 
 ---
 
