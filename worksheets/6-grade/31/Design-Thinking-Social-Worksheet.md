@@ -1,7 +1,13 @@
 # Design Thinking: Social Worksheet
 
-**Grade 6 · Worksheet · About 25 minutes**  
+**Grade 6 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
+
+---
+
+**Name:** _________________________\
+**Grade/Section:** _________________________\
+**Date:** _________________________
 
 ---
 
@@ -15,97 +21,96 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Design thinking puts **people first**. We learn what others need and create solutions that help them. In this worksheet you will learn about the **user** (who you design for), how different people have different needs, working in a design team, and how design can help the community.
+**What you will learn:** **Design thinking** puts people first. A **user** is a person who uses a design. Understanding different people's needs can help a team make solutions that are easier to use and more useful.
 
 **Do this:**
 
-1. **Have you ever designed something for someone else?** Circle: Yes or No
-
-2. **Name one person** you could design something for (e.g. a friend, family member, classmate).
+1. Name a fictional person you could design something for and one need they might have.
 
    _________________________
 
 ---
 
-## Part 2 – Understanding who you design for (about 5 minutes)
+## Part 2 – Understand the user (about 5 minutes)
 
-The **user** is the person who will use what you design. To design well, you need to understand their life, their challenges, and what they like. Talking to the user helps you see the problem from their point of view.
+A fictional classmate walks to school for 20 minutes carrying heavy books. They say their backpack straps slip and hurt their shoulders. Listening to the user gives a designer evidence about the problem; a padded, adjustable strap is one idea to test.
 
-**Real-life scenario:** You design a backpack for a classmate who walks 20 minutes to school and carries heavy books. You ask them: "What bothers you about your backpack?" They say it hurts their shoulders and the straps slip. Now you know you need wide straps and maybe extra padding.
+**Do this:**
 
-**Discuss with a partner or reflect in writing:** How does talking to the user change your design? What if you had guessed instead of asking?
+1. Write why asking the classmate is better than guessing about the backpack.
 
-**Do this:** Fill in the table. Choose a user and think about what they need.
+   _________________________
 
-| User | What they need | One design idea |
-|------|----------------|-----------------|
-| _____ | _____ | _____ |
+2. Suggest a design idea for a different fictional user.
 
----
-
-## Part 3 – Designing for different people (about 5 minutes)
-
-Different users have different needs. A left-handed person may need scissors that fit their hand. A younger child may need bigger buttons. A ramp helps people in wheelchairs, while stairs work for others. One design cannot always work for everyone.
-
-**Scenario:** A school has only stairs at the front entrance. A student who uses a wheelchair cannot get in that way. The school adds a ramp. Now everyone can enter. The ramp was designed for people who need it, but it helps others too (e.g. someone pushing a cart).
-
-**Critical thinking:** Why can one design not work for everyone? How does thinking about different people make design better?
-
-_________________________________________
-_________________________________________
-
-**Do this:** Think of one product (e.g. a lunch bag, a desk, a game). Choose two different users. Write how their needs differ.
-
-| Product | User 1 and their need | User 2 and their need |
-|---------|------------------------|------------------------|
-| _____ | _____ | _____ |
+   | User | Need | Design idea |
+   | --- | --- | --- |
+   | _____ | _____ | _____ |
 
 ---
 
-## Part 4 – Working in a design team (about 5 minutes)
+## Part 3 – Design for different needs (about 5 minutes)
 
-When we design with others, we combine ideas. Listening to teammates and building on their ideas leads to better solutions. A good teammate shares ideas, listens to others, and respects different opinions.
+Different users may need different features. A younger child may benefit from larger buttons; a person using a wheelchair may benefit from a properly designed ramp. Removing one barrier can also help other people, but does not guarantee that every access need is met.
 
-**Scenario:** Three students design a mural for the classroom. One suggests a space theme. Another adds: "We could include our school mascot floating in space." The third says: "And each student could draw a small star with their name." Each idea builds on the last.
+**Do this:**
 
-**Discuss with a partner or reflect in writing:** How does teamwork improve design? What happens when only one person makes all the decisions?
+1. A school entrance has stairs only. Explain whom a suitable ramp could help and why it is useful to check the remaining access needs.
 
-**Do this:** Write 2 ways to be a good teammate when designing with others.
+   _________________________
 
-- _________________________
-- _________________________
+2. Choose a fictional product and describe two user needs that may differ.
+
+   | Product | User 1 and need | User 2 and need |
+   | --- | --- | --- |
+   | _____ | _____ | _____ |
 
 ---
 
-## Part 5 – Design that helps the community (about 5 minutes)
+## Part 4 – Work in a design team (about 5 minutes)
 
-Design can help many people—your school, your neighborhood, or the environment. When we think about the community, we design solutions that make life better for more people.
+A good team listens, combines ideas and allows everyone a chance to contribute. In a fictional classroom mural, one student suggests an original space scene, another adds a school-created symbol, and a third proposes a shared pattern of stars. A drawing can include ideas without using any person's name.
 
-**Scenario:** A school wants to recycle more. Students design a system: color-coded bins (blue for paper, green for plastic), labels with pictures so everyone knows where to put each item, and roles for who empties the bins each week. The whole school benefits.
+**Do this:**
 
-**Critical thinking:** How can design make the community better? What problem in your school or neighborhood could design help solve?
+1. Describe two ways teammates can listen and build on each other's ideas respectfully.
 
-_________________________________________
+   _________________________
 
-**Do this:** Name one problem in your school or community. Then write one design idea that could help.
+   _________________________
 
-- **Problem:** _________________________
-- **Design idea:** _________________________
+---
+
+## Part 5 – Help a community (about 5 minutes)
+
+Design can respond to a community need. For example, a fictional school recycling plan uses bins distinguished by both written and picture labels, so identification does not depend on color alone. Roles for collecting materials can make the system easier to maintain.
+
+**Do this:**
+
+1. Draw or write an idea for a problem in a fictional school or neighborhood. Include the need, a feature that could help, who benefits and one way to ask for feedback. Use no names or private information.
+
+   ```
+   +-------------------------------------------+
+   |                                           |
+   |                                           |
+   |                                           |
+   +-------------------------------------------+
+   ```
 
 ---
 
 ## Part 6 – Check what you learned (about 2 minutes)
 
-**Checklist.** Put a ✓ in the box when it is true for you.
+Put a ✓ in the box when the statement is true for you.
 
-- [ ] I know that the user is the person I design for.
-- [ ] I understand that different people have different needs.
-- [ ] I know how teamwork can improve design.
-- [ ] I can think of ways design helps the community.
-- [ ] I have thought about a problem I could help solve with design.
+- [ ] I can explain who a user is.
+- [ ] I can recognize that different people have different needs.
+- [ ] I can describe how teamwork helps design.
+- [ ] I can suggest ways design can help a community.
+- [ ] I can propose an idea that responds to a user need.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
 ---
 
-*Worksheet on Design Thinking. Central topic: Creativity. Main technology area: Design thinking / Problem solving.*
+*Worksheet on Design Thinking (Social). Central topic: Design Thinking. Main technology area: People-centered design and community problem solving.*
