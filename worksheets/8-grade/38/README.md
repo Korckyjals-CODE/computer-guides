@@ -1,39 +1,30 @@
-# Impact of Technology – Worksheets (Grade 8, Week 38)
+# Impact Of Technology – Grade 8, Week 38
 
-## For the teacher
-
-- **Use:** Use these worksheets **whenever** the topic of impact of technology fits your curriculum. They are self-contained learning activities, not tied to a specific computer project.
-- **Format:** Students work **offline**, with **pen and paper** (and color pencils if you like). No computer or internet needed.
-- **Time:** About **25 minutes** per worksheet. Each part has a suggested time (roughly 3–6 minutes) so students can pace themselves.
-- **Guidance:** The text is written so that students can complete it **on their own**; no teacher guidance is required during the activity.
-- **Standalone value:** Each worksheet teaches on its own. No computer project is required; TBox projects may complement them optionally.
-
-## Files
-
-### Worksheet 1 – Technical
-
-- **Impact-Of-Technology-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Impact-Of-Technology-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
-
-### Worksheet 2 – Social
-
-- **Impact-Of-Technology-Social-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Impact-Of-Technology-Social-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+**Use:** Whenever the topic is taught, in two independent sessions. **Format:** Offline, pen and paper; about 25 minutes per worksheet. **Guidance:** Self-guided and self-contained, not tied to a computer project. Print on Letter paper without browser headers or footers.
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
+- I can distinguish intended from unintended effects.
+- I can identify effects across system components.
+- I can calculate a simple resource comparison.
+- I can interpret data-summary privacy limits.
+- I can design an evaluation of technology impacts.
 
-- Technology impact from a technical angle: intended vs unintended effects, systems thinking.
-- Efficiency and automation: how planned changes can create new problems.
-- Data trails: types of data digital systems collect and why they matter.
-- Resource and environmental impact: energy, e-waste, device lifespan.
-- Trade-offs when choosing technology (cost, privacy, features, reliability).
+### Social
+- I can explain social impacts of technology.
+- I can recognize unequal access and opportunity.
+- I can recommend healthy and respectful digital habits.
+- I can explain why consent and privacy matter.
+- I can design a community evaluation that includes affected people.
 
-### Social worksheet
+## Files
 
-- Social impact of technology: relationships, access, jobs, and well-being.
-- Digital divide: who benefits and who is left out when services move online.
-- Communication and well-being: pressure, boundaries, and group norms.
-- Ethics and responsibility: consent, privacy, and respect when sharing online.
-- Personal and community action: digital impact pledges and supportive policies.
+HTML: browser printing; MD: editable source text; PDF (where listed): print-ready Letter format.
+
+- `Impact-Of-Technology-Technical-Worksheet.html`
+- `Impact-Of-Technology-Technical-Worksheet.md`
+- `Impact-Of-Technology-Technical-Worksheet.pdf`
+- `Impact-Of-Technology-Social-Worksheet.html`
+- `Impact-Of-Technology-Social-Worksheet.md`
+- `Impact-Of-Technology-Social-Worksheet.pdf`

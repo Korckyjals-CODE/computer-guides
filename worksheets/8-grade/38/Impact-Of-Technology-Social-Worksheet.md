@@ -1,12 +1,12 @@
-# Impact of Technology: Social Worksheet
+# Impact Of Technology: Social Worksheet
 
-**Grade 8 · Worksheet · About 25 minutes**  
+**Grade 8 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________\
+**Grade/Section:** _________________________\
 **Date:** _________________________
 
 ---
@@ -21,118 +21,94 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Social impact** means how technology changes **relationships**, **access** to opportunities, **jobs**, and **well-being**. In this worksheet you will learn about the **digital divide**, healthy **boundaries** online, **ethics** when sharing, and actions you can take in your community.
+**What you will learn:** The **social impact** of technology includes changes in participation, relationships, opportunities and well-being. A **digital divide** is a gap in access to or ability to use digital tools. A useful technology may benefit some people while creating barriers for others.
 
 **Do this:**
 
-1. **In one sentence**, what is social impact of technology?
+1. Name one possible social benefit and one possible barrier of a fictional online learning service.
 
-   _________________________________________  
-   _________________________________________
-
-2. **Name one way** technology changed how you talk to friends or family (e.g. group chat, video call, social feed).
+   _________________________
 
    _________________________
 
 ---
 
-## Part 2 – Who benefits and who is left out (about 5 minutes)
+## Part 2 – Consider unequal access (about 5 minutes)
 
-The **digital divide** means unequal access to devices, reliable internet, or digital skills. When homework, jobs, or services move online, people without access can be left behind—even when the change helps others.
-
-**Real-life scenario:** A town adds free Wi‑Fi downtown but not in rural neighborhoods. Teachers assign homework that must be submitted online.
-
-**Discuss with a partner or reflect in writing:** Who likely gains? Who might struggle?
+A fictional town adds public Wi-Fi in its central library. People who live nearby may access online resources more easily, while people far away may still face barriers. Free connection is useful but does not ensure suitable devices or digital skills.
 
 **Do this:**
 
-| Group | Likely benefit or barrier (write one) |
-|-------|--------------------------------------|
-| Students with home internet | _____ |
-| Students in rural areas with weak signal | _____ |
-| Families who share one phone | _____ |
-| Local businesses downtown | _____ |
+1. Suggest two ways to improve access for people who cannot reach the library. Explain one possible limitation of either suggestion.
 
-**Critical thinking:** **Write one fair policy** the town or school could try so more students can complete online work (e.g. library hours, loaner devices, offline alternatives).
+   _________________________
 
-_________________________________________
+   _________________________
+
+   _________________________
 
 ---
 
-## Part 3 – Communication and well-being (about 5 minutes)
+## Part 3 – Support healthy communication (about 5 minutes)
 
-Technology can connect people, but it can also create **pressure** (comparison, fear of missing out) or hurt feelings. **Boundaries** are limits you set—for example, no messages after a certain time, or asking before sharing someone’s photo.
-
-**Real-life scenario:** A group chat gets busy at night. One student sees memes that seem to make fun of them. They feel excluded and cannot sleep well.
-
-**Discuss with a partner or reflect in writing:** How could group **rules** help without banning all technology?
-
-**Do this:** **Write 2 group norms** (rules) that could help this chat. For each norm, circle what it mainly protects: **privacy**, **kindness**, or **rest**.
-
-1. Norm: _________________________________________  
-   Protects: *privacy* / *kindness* / *rest* (circle one)
-
-2. Norm: _________________________________________  
-   Protects: *privacy* / *kindness* / *rest* (circle one)
-
----
-
-## Part 4 – Ethics and responsibility (about 5 minutes)
-
-**Consent** means getting permission before you share someone’s photo, video, or personal story. **Privacy** means respecting what others want to keep to themselves. **Respect** online is the same idea as respect in person: treat others the way you would want to be treated.
-
-**Real-life scenario:** A friend posts a photo of you at a party without asking. The post gets many comments and shares. You feel embarrassed.
+Group messages can support cooperation, but unwanted late-night notifications and disrespectful comments may affect rest or participation. Agreed hours, respectful moderation and trusted support can reduce problems.
 
 **Do this:**
 
-1. **List 2 respectful actions** the friend could have taken instead.
+1. Write one useful group communication rule and one action that helps someone who receives an unkind message.
 
-   - 1. _________________________________________  
-   - 2. _________________________________________  
+   _________________________
 
-2. **List 2 respectful actions** you could take now (not revenge—solutions).
-
-   - 1. _________________________________________  
-   - 2. _________________________________________  
-
-**Discuss with a partner or reflect in writing:** Is “everyone does it” a good reason to post photos of others without asking? **In one sentence**, explain your view.
-
-_________________________________________
+   _________________________
 
 ---
 
-## Part 5 – Personal and community action (about 5 minutes)
+## Part 4 – Respect privacy and consent (about 5 minutes)
 
-You can influence how technology is used around you. Small, steady actions often work better than trying to change everything at once.
+**Consent** means permission. **Privacy** means appropriate control and protection of personal information. A photo posted without permission can expose a person's information or private moment. Respect includes asking before sharing and helping limit further distribution when a mistake occurs. School rules and approved reporting channels still apply.
 
-**Do this:** Design a **digital impact pledge**—three actions you are willing to try (examples: ask before posting, balance screen time, speak up about mean comments, help a classmate with tech trouble).
+**Do this:**
 
-1. _________________________________________  
-2. _________________________________________  
-3. _________________________________________  
+1. A fictional group shares a classmate's photo without consent. Describe two respectful actions to address it and one prevention rule.
 
-**Critical thinking:**
+   _________________________
 
-- **Which pledge will be hardest for you?** Why?  
-  _________________________________________  
+   _________________________
 
-- **In one sentence**, how could adults or your school **support** healthy technology use without controlling every choice?  
-  _________________________________________
+   _________________________
+
+---
+
+## Part 5 – Plan community action (about 5 minutes)
+
+A fair evaluation seeks input from people with different access needs and looks at benefits as well as problems. Community decisions can include alternatives, training and privacy protections rather than assuming one tool is right for everyone.
+
+**Do this:**
+
+1. Sketch a plan to evaluate a fictional public learning service. Include access, participation, well-being, privacy and a way to collect feedback without unnecessary personal information.
+
+   ```
+   +-------------------------------------------+
+   |                                           |
+   |                                           |
+   |                                           |
+   +-------------------------------------------+
+   ```
 
 ---
 
 ## Part 6 – Check what you learned (about 2 minutes)
 
-**Checklist.** Put a ✓ in the box when it is true for you.
+Put a ✓ in the box when the statement is true for you.
 
-- [ ] I know what social impact of technology means.
-- [ ] I understand the digital divide and who may be left out.
-- [ ] I understand boundaries and well-being in online communication.
-- [ ] I understand consent, privacy, and respect when sharing online.
-- [ ] I have thought about personal actions and community support.
+- [ ] I can explain social impacts of technology.
+- [ ] I can recognize unequal access and opportunity.
+- [ ] I can recommend healthy and respectful digital habits.
+- [ ] I can explain why consent and privacy matter.
+- [ ] I can design a community evaluation that includes affected people.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
 ---
 
-*Worksheet on Impact of Technology (Social). Central topic: Impact of technology. Main technology area: Technology and society.*
+*Worksheet on Impact Of Technology (Social). Central topic: Impact Of Technology. Main technology area: Impact of technology, equitable access and well-being.*

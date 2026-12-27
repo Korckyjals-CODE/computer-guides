@@ -1,39 +1,30 @@
-# Problems Technology Solves – Worksheets (Grade 6, Week 38)
+# Technology Pros And Cons – Grade 6, Week 38
 
-## For the teacher
-
-- **Use:** Use these worksheets **whenever** the topic of how technology solves real-world problems fits your curriculum. They are self-contained learning activities, not tied to a specific computer project.
-- **Format:** Students work **offline**, with **pen and paper** (and color pencils if you like). No computer or internet needed.
-- **Time:** About **25 minutes** per worksheet. Each part has a suggested time (roughly 3–6 minutes) so students can pace themselves.
-- **Guidance:** The text is written so that students can complete it **on their own**; no teacher guidance is required during the activity.
-- **Standalone value:** Each worksheet teaches on its own. The two sheets are **independent**—either can be used first in the same week. No computer project is required.
-
-## Files
-
-### Worksheet 1 – Technical
-
-- **Problems-Technology-Solves-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Problems-Technology-Solves-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
-
-### Worksheet 2 – Social
-
-- **Problems-Technology-Solves-Social-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Problems-Technology-Solves-Social-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+**Use:** Whenever the topic is taught, in two independent sessions. **Format:** Offline, pen and paper; about 25 minutes per worksheet. **Guidance:** Self-guided and self-contained, not tied to a computer project. Print on Letter paper without browser headers or footers.
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
+- I can explain advantages and disadvantages of a technology.
+- I can compare tools for a stated goal.
+- I can identify inputs, processes and outputs.
+- I can calculate a simple resource comparison.
+- I can design a test of a technology choice.
 
-- Explain that technology is designed to address **problems** (a gap between how things are and how we want them).
-- Name common **problem types** technology tackles (repetitive work, distance, information overload, safety, communication).
-- Match everyday **problems** to **tools** that help solve them.
-- Describe **input → process → output** and optional **feedback** in simple systems.
-- Use a basic **solve-it process**: define the problem, list options, pick and test, improve—and notice **constraints** and **tradeoffs**.
+### Social
+- I can explain technology's benefits and disadvantages for people.
+- I can identify who may miss out on a benefit.
+- I can compare access needs fairly.
+- I can recommend respectful and healthy use.
+- I can design an inclusive technology choice.
 
-### Social worksheet
+## Files
 
-- Ask **whose problem** gets solved when technology is introduced, and who may be left out.
-- Describe **access** gaps (devices, connectivity, language, accessibility) and fairness when technology is required.
-- Recognize that technology can solve one problem and create **new concerns** (privacy, pressure, distraction).
-- Use questions to decide when technology is the **right** choice (need, simpler fix, affected voices).
-- Practice **respectful communication** and naming a **trusted adult** when a “solution” feels unfair.
+HTML: browser printing; MD: editable source text; PDF (where listed): print-ready Letter format.
+
+- `Technology-Pros-And-Cons-Technical-Worksheet.html`
+- `Technology-Pros-And-Cons-Technical-Worksheet.md`
+- `Technology-Pros-And-Cons-Technical-Worksheet.pdf`
+- `Technology-Pros-And-Cons-Social-Worksheet.html`
+- `Technology-Pros-And-Cons-Social-Worksheet.md`
+- `Technology-Pros-And-Cons-Social-Worksheet.pdf`

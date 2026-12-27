@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T04:45:33Z",
+  "lastUpdated": "2026-12-27T04:49:25Z",
   "items": [
     {
       "grade": "1",
@@ -921,6 +921,31 @@
         },
         {
           "file": "adapted/spanish/Proyecto-Creativo-Tecnica-Worksheet.html",
+          "type": "technical",
+          "locale": "es-adapted"
+        }
+      ]
+    },
+    {
+      "grade": "1",
+      "week": 38,
+      "topic": "My favorite technology",
+      "worksheets": [
+        {
+          "file": "My-Favorite-Technology-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "My-Favorite-Technology-Technical-Worksheet.html",
+          "type": "technical"
+        },
+        {
+          "file": "adapted/spanish/Mi-Tecnologia-Favorita-Social-Worksheet.html",
+          "type": "social",
+          "locale": "es-adapted"
+        },
+        {
+          "file": "adapted/spanish/Mi-Tecnologia-Favorita-Tecnica-Worksheet.html",
           "type": "technical",
           "locale": "es-adapted"
         }
@@ -3192,6 +3217,21 @@
       ]
     },
     {
+      "grade": "5",
+      "week": 38,
+      "topic": "Problems technology solves",
+      "worksheets": [
+        {
+          "file": "Problems-Technology-Solves-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Problems-Technology-Solves-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
       "grade": "6",
       "week": 1,
       "topic": "Types of computers",
@@ -3752,11 +3792,11 @@
       "topic": "Technology pros and cons",
       "worksheets": [
         {
-          "file": "Problems-Technology-Solves-Social-Worksheet.html",
+          "file": "Technology-Pros-And-Cons-Social-Worksheet.html",
           "type": "social"
         },
         {
-          "file": "Problems-Technology-Solves-Technical-Worksheet.html",
+          "file": "Technology-Pros-And-Cons-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -4312,6 +4352,21 @@
         },
         {
           "file": "System-Project-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "7",
+      "week": 38,
+      "topic": "Technology in my future",
+      "worksheets": [
+        {
+          "file": "Technology-In-My-Future-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Technology-In-My-Future-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -5442,6 +5497,21 @@
       ]
     },
     {
+      "grade": "9",
+      "week": 38,
+      "topic": "Technology in society",
+      "worksheets": [
+        {
+          "file": "Technology-In-Society-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Technology-In-Society-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
       "grade": "10",
       "week": 1,
       "topic": "Architecture basics",
@@ -5992,6 +6062,21 @@
         },
         {
           "file": "Product-Idea-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "10",
+      "week": 38,
+      "topic": "Technology and business",
+      "worksheets": [
+        {
+          "file": "Technology-And-Business-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Technology-And-Business-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -6552,6 +6637,21 @@
       ]
     },
     {
+      "grade": "11",
+      "week": 38,
+      "topic": "Technology and ethics",
+      "worksheets": [
+        {
+          "file": "Technology-And-Ethics-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Technology-And-Ethics-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
       "grade": "12",
       "week": 1,
       "topic": "Evolution of computing",
@@ -7102,6 +7202,21 @@
         },
         {
           "file": "Venture-Plan-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "12",
+      "week": 38,
+      "topic": "Technology and humanity",
+      "worksheets": [
+        {
+          "file": "Technology-And-Humanity-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Technology-And-Humanity-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -7662,6 +7777,21 @@
       ]
     },
     {
+      "grade": "DC3A",
+      "week": 38,
+      "topic": "Impacto de la tecnología",
+      "worksheets": [
+        {
+          "file": "Impacto-De-La-Tecnologia-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Impacto-De-La-Tecnologia-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
       "grade": "DC3B",
       "week": 1,
       "topic": "Fundamentos de arquitectura",
@@ -8212,6 +8342,21 @@
         },
         {
           "file": "Idea-De-Producto-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3B",
+      "week": 38,
+      "topic": "Tecnología y negocios",
+      "worksheets": [
+        {
+          "file": "Tecnologia-Y-Negocios-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Tecnologia-Y-Negocios-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
