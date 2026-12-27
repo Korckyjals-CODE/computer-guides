@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T03:06:39Z",
+  "lastUpdated": "2026-12-27T03:16:41Z",
   "items": [
     {
       "grade": "1",
@@ -778,6 +778,31 @@
     },
     {
       "grade": "1",
+      "week": 32,
+      "topic": "Jobs",
+      "worksheets": [
+        {
+          "file": "Jobs-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Jobs-Technical-Worksheet.html",
+          "type": "technical"
+        },
+        {
+          "file": "adapted/spanish/Trabajos-Social-Worksheet.html",
+          "type": "social",
+          "locale": "es-adapted"
+        },
+        {
+          "file": "adapted/spanish/Trabajos-Tecnica-Worksheet.html",
+          "type": "technical",
+          "locale": "es-adapted"
+        }
+      ]
+    },
+    {
+      "grade": "1",
       "week": 34,
       "topic": "School tech",
       "worksheets": [
@@ -1252,6 +1277,21 @@
         },
         {
           "file": "Draw-Ideas-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "2",
+      "week": 32,
+      "topic": "Tech jobs",
+      "worksheets": [
+        {
+          "file": "Tech-Jobs-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Tech-Jobs-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -1753,6 +1793,21 @@
     },
     {
       "grade": "3",
+      "week": 32,
+      "topic": "Roles",
+      "worksheets": [
+        {
+          "file": "Roles-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Roles-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "3",
       "week": 34,
       "topic": "Digital learning",
       "worksheets": [
@@ -2242,6 +2297,21 @@
         },
         {
           "file": "Solve-Creatively-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "4",
+      "week": 32,
+      "topic": "Skills",
+      "worksheets": [
+        {
+          "file": "Skills-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Skills-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -2743,6 +2813,21 @@
     },
     {
       "grade": "5",
+      "week": 32,
+      "topic": "Careers",
+      "worksheets": [
+        {
+          "file": "Careers-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Careers-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "5",
       "week": 34,
       "topic": "LMS idea",
       "worksheets": [
@@ -3217,6 +3302,21 @@
         },
         {
           "file": "Design-Thinking-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "6",
+      "week": 32,
+      "topic": "Tech careers",
+      "worksheets": [
+        {
+          "file": "Tech-Careers-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Tech-Careers-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -3717,6 +3817,21 @@
       ]
     },
     {
+      "grade": "7",
+      "week": 32,
+      "topic": "Career paths",
+      "worksheets": [
+        {
+          "file": "Career-Paths-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Career-Paths-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
       "grade": "8",
       "week": 1,
       "topic": "Data vs information",
@@ -4177,6 +4292,21 @@
         },
         {
           "file": "Product-Ideas-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "8",
+      "week": 32,
+      "topic": "Industry overview",
+      "worksheets": [
+        {
+          "file": "Industry-Overview-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Industry-Overview-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -4663,6 +4793,21 @@
     },
     {
       "grade": "9",
+      "week": 32,
+      "topic": "Tech economy",
+      "worksheets": [
+        {
+          "file": "Tech-Economy-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Tech-Economy-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "9",
       "week": 34,
       "topic": "Education tech",
       "worksheets": [
@@ -5137,6 +5282,21 @@
         },
         {
           "file": "Business-Ideas-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "10",
+      "week": 32,
+      "topic": "Digital jobs",
+      "worksheets": [
+        {
+          "file": "Digital-Jobs-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Digital-Jobs-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -5623,6 +5783,21 @@
     },
     {
       "grade": "11",
+      "week": 32,
+      "topic": "Future jobs",
+      "worksheets": [
+        {
+          "file": "Future-Jobs-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Future-Jobs-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "11",
       "week": 34,
       "topic": "EdTech business",
       "worksheets": [
@@ -6102,6 +6277,21 @@
       ]
     },
     {
+      "grade": "12",
+      "week": 32,
+      "topic": "Workforce evolution",
+      "worksheets": [
+        {
+          "file": "Workforce-Evolution-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Workforce-Evolution-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
       "grade": "DC3A",
       "week": 1,
       "topic": "Datos vs información",
@@ -6562,6 +6752,21 @@
         },
         {
           "file": "Ideas-De-Producto-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3A",
+      "week": 32,
+      "topic": "Panorama de la industria",
+      "worksheets": [
+        {
+          "file": "Panorama-De-La-Industria-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Panorama-De-La-Industria-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -7042,6 +7247,21 @@
         },
         {
           "file": "Ideas-De-Negocio-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3B",
+      "week": 32,
+      "topic": "Empleos digitales",
+      "worksheets": [
+        {
+          "file": "Empleos-Digitales-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Empleos-Digitales-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
