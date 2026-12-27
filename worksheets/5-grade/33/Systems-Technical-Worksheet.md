@@ -74,7 +74,7 @@ A payment record should match the confirmed amount. A fictional system receives 
 
 **Do this:**
 
-1. Mark paid or check status/amount.
+1. Mark Paid or Check. Use Check when the status is not completed or the amount does not match.
 
 | Expected | Status | Recorded | Result |
 | --- | --- | --- | --- |

@@ -76,6 +76,8 @@ An unexpected charge might be an error or an unauthorized payment. A trusted adu
 
    _________________________
 
+   _________________________
+
 2. Explain why checking evidence is better than blaming someone.
 
    _________________________
