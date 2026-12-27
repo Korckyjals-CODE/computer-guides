@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T02:25:10Z",
+  "lastUpdated": "2026-12-27T02:34:23Z",
   "items": [
     {
       "grade": "1",
@@ -678,6 +678,31 @@
     },
     {
       "grade": "1",
+      "week": 28,
+      "topic": "AI idea",
+      "worksheets": [
+        {
+          "file": "AI-Idea-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "AI-Idea-Technical-Worksheet.html",
+          "type": "technical"
+        },
+        {
+          "file": "adapted/spanish/La-Idea-De-La-IA-Social-Worksheet.html",
+          "type": "social",
+          "locale": "es-adapted"
+        },
+        {
+          "file": "adapted/spanish/La-Idea-De-La-IA-Tecnica-Worksheet.html",
+          "type": "technical",
+          "locale": "es-adapted"
+        }
+      ]
+    },
+    {
+      "grade": "1",
       "week": 34,
       "topic": "School tech",
       "worksheets": [
@@ -1092,6 +1117,21 @@
         },
         {
           "file": "Machines-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "2",
+      "week": 28,
+      "topic": "Smart machines",
+      "worksheets": [
+        {
+          "file": "Smart-Machines-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Smart-Machines-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -1548,6 +1588,21 @@
     },
     {
       "grade": "3",
+      "week": 28,
+      "topic": "AI examples",
+      "worksheets": [
+        {
+          "file": "AI-Examples-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "AI-Examples-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "3",
       "week": 31,
       "topic": "Design ideas",
       "worksheets": [
@@ -1992,6 +2047,21 @@
         },
         {
           "file": "Control-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "4",
+      "week": 28,
+      "topic": "Decisions",
+      "worksheets": [
+        {
+          "file": "Decisions-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Decisions-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -2448,6 +2518,21 @@
     },
     {
       "grade": "5",
+      "week": 28,
+      "topic": "Patterns",
+      "worksheets": [
+        {
+          "file": "Patterns-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Patterns-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "5",
       "week": 34,
       "topic": "LMS idea",
       "worksheets": [
@@ -2862,6 +2947,21 @@
         },
         {
           "file": "Systems-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "6",
+      "week": 28,
+      "topic": "Learning",
+      "worksheets": [
+        {
+          "file": "Learning-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Learning-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -3318,6 +3418,21 @@
     },
     {
       "grade": "7",
+      "week": 28,
+      "topic": "ML concept",
+      "worksheets": [
+        {
+          "file": "ML-Concept-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "ML-Concept-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "7",
       "week": 29,
       "topic": "Cyber basics",
       "worksheets": [
@@ -3732,6 +3847,21 @@
         },
         {
           "file": "Automation-Systems-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "8",
+      "week": 28,
+      "topic": "AI systems",
+      "worksheets": [
+        {
+          "file": "AI-Systems-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "AI-Systems-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -4158,6 +4288,21 @@
     },
     {
       "grade": "9",
+      "week": 28,
+      "topic": "AI impact",
+      "worksheets": [
+        {
+          "file": "AI-Impact-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "AI-Impact-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "9",
       "week": 34,
       "topic": "Education tech",
       "worksheets": [
@@ -4572,6 +4717,21 @@
         },
         {
           "file": "Industry-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "10",
+      "week": 28,
+      "topic": "AI business",
+      "worksheets": [
+        {
+          "file": "AI-Business-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "AI-Business-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -4998,6 +5158,21 @@
     },
     {
       "grade": "11",
+      "week": 28,
+      "topic": "AI ethics",
+      "worksheets": [
+        {
+          "file": "AI-Ethics-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "AI-Ethics-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "11",
       "week": 34,
       "topic": "EdTech business",
       "worksheets": [
@@ -5412,6 +5587,21 @@
         },
         {
           "file": "Future-Robotics-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "12",
+      "week": 28,
+      "topic": "AI future",
+      "worksheets": [
+        {
+          "file": "AI-Future-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "AI-Future-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -5838,6 +6028,21 @@
     },
     {
       "grade": "DC3A",
+      "week": 28,
+      "topic": "Sistemas de inteligencia artificial",
+      "worksheets": [
+        {
+          "file": "Sistemas-De-Inteligencia-Artificial-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Sistemas-De-Inteligencia-Artificial-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3A",
       "week": 34,
       "topic": "Plataformas",
       "worksheets": [
@@ -6252,6 +6457,21 @@
         },
         {
           "file": "Industria-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3B",
+      "week": 28,
+      "topic": "Negocios de IA",
+      "worksheets": [
+        {
+          "file": "Negocios-De-IA-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Negocios-De-IA-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
