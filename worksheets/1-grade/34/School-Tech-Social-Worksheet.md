@@ -1,13 +1,12 @@
 # School Tech: Social Worksheet
 
-**Grade 1 · Worksheet · About 25 minutes**
-
-Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.
+**Grade 1 · Worksheet · About 25 minutes**\
+*Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________\
+**Grade/Section:** _________________________\
 **Date:** _________________________
 
 ---
@@ -22,90 +21,99 @@ Work with pen and paper. Use color pencils if you like. You do not need a comput
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** School technology is shared by many people. In this worksheet you will learn how to take **turns**, use **kind words**, respect others’ work on screens, and follow **classroom rules** when devices are part of the day.
+**What you will learn:** **School technology** is often shared. Taking turns and treating others kindly helps everyone learn.
 
 **Do this:**
 
-1. **Write one rule** your class has about tablets or computers (or ask your teacher in your mind and write a fair rule).  
-   _________________________
+1. Circle a fair choice: Take turns · Keep the tablet all to yourself.
 
-2. **Circle:** Using school tech is mostly *alone time*  *time shared with classmates*  *both*
+2. Draw a tablet.
+
+   ```
+   +-------------------------------------------+
+   |                                           |
+   +-------------------------------------------+
+   ```
 
 ---
 
 ## Part 2 – Fair turns (about 5 minutes)
 
-When the class shares tablets or computers, people take **turns**. Waiting can be hard, but turns help everyone get a chance. You can use calm words or quietly read until it is your turn.
-
-**Real-life scenario:** Two friends reach for the same tablet at the same time. The teacher is helping another group.
-
-**Discuss with a partner or think:** What could each friend say or do so the problem feels fair?
+Two friends reach for the same tablet. One can use it first, then the other. While waiting, they can look at a book.
 
 **Do this:**
 
-1. **Write** one calm thing you can do while you wait for a turn (e.g. take a deep breath, look at a book).  
-   _________________________
+1. Circle what helps: Grab the tablet · Ask to take turns.
 
-2. **Draw** a smile in the box to show “fair turns help our class.”
+2. Draw two friends sharing a tablet fairly.
 
-(Draw here)
+   ```
+   +-------------------------------------------+
+   |                                           |
+   |                                           |
+   +-------------------------------------------+
+   ```
 
 ---
 
 ## Part 3 – My work, your screen (about 5 minutes)
 
-What is on a classmate’s **screen** is their work unless the teacher says it is **group work**. **Peek** means looking without permission. It is polite to **ask first** before you touch someone else’s device or look at their answers.
+A classmate's work is private unless they and the teacher agree to share it. Ask before looking at or touching a classmate's device.
 
-**Real-life scenario:** You finish early and want to see your friend’s game level on their tablet. They did not invite you to look.
+**Do this:**
 
-**Critical thinking:** Is peeking at their screen without asking usually **okay** or **not okay**? Write one reason for your answer.
+1. Circle the kinder choice: Ask before looking · Look without asking.
 
-_________________________
-
-**Do this:** **Circle** the kinder choice: *Look without asking*  *Say, “Can I look when you are ready?”*
+2. Circle what to say: “Let me see now!” · “May I look when you are ready?”
 
 ---
 
-## Part 4 – Kind words while we learn (about 5 minutes)
+## Part 4 – Kind words (about 5 minutes)
 
-People learn at different speeds with school tech. **Kind words** encourage others. Laughing at mistakes on a screen can hurt feelings. **Helping** can mean showing where a button is—only if your teacher says peer help is allowed.
+People learn at different speeds. Laughing at a mistake can hurt. Ask a teacher before helping with an answer.
 
-**Real-life scenario:** A classmate taps the wrong icon and the whole class sees it. Someone giggles loudly.
+**Do this:**
 
-**Discuss with a partner or think:** How might that classmate feel? What is one **kind** thing someone could do or say next?
+1. Circle a kind response: “We can ask the teacher.” · “That's a silly mistake.”
 
-**Do this:** **Write** one encouraging sentence you could say to a friend who is stuck (e.g. “We can ask the teacher together.”).
+2. Draw a friendly face.
 
-_________________________
+   ```
+   +-------------------------------------------+
+   |                                           |
+   +-------------------------------------------+
+   ```
 
 ---
 
 ## Part 5 – Rules keep us safe and fair (about 5 minutes)
 
-Your teacher sets rules for **where** devices go, **when** they are open, and **how** we walk in the room with them. Rules protect people and equipment. If you forget a rule, you can **listen**, **try again**, and **ask** when you are unsure.
+Carry tablets with two hands, walk and put devices where the teacher says. Ask if you forget a rule.
 
-**Real-life scenario:** The class is supposed to carry tablets with two hands. You see someone holding theirs with one hand while running.
+**Do this:**
 
-**Critical thinking:** Why might the **two-hands** rule matter for classmates and the device?
+1. Draw two learners taking turns, with the tablet resting safely on a desk. Add one kind speech bubble.
 
-_________________________
-
-**Do this:** **Fill in:** “If I am not sure about a device rule, I will ______________.”  
-_________________________
+   ```
+   +-------------------------------------------+
+   |                                           |
+   |                                           |
+   |                                           |
+   +-------------------------------------------+
+   ```
 
 ---
 
 ## Part 6 – Check what you learned (about 2 minutes)
 
-**Checklist.** Put a ✓ in the box when it is true for you.
+Put a ✓ in the box when the statement is true for you.
 
-- [ ] I know why taking turns matters when we share school tech.
-- [ ] I know to ask before I look at or touch someone else’s screen.
-- [ ] I know kind words and calm actions help classmates learn.
-- [ ] I know classroom rules help keep people and devices safe.
+- [ ] I wait for a fair turn.
+- [ ] I respect others' screens.
+- [ ] I use kind words.
+- [ ] I follow classroom rules.
+- [ ] I draw safe and fair sharing.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
----
-
-Worksheet on School Tech (Social). Central topic: Technology at school. Main technology area: Digital literacy.
+*Worksheet on School Tech (Social). Central topic: School Tech. Main technology area: School technology and classmates.*

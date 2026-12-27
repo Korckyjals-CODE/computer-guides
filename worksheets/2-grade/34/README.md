@@ -1,37 +1,30 @@
-# Learning Tools – Worksheets (Grade 2, Week 34)
+# Learning Tools – Grade 2, Week 34
 
-## For the teacher
-
-- **Use:** Use these worksheets **whenever** the topic of learning tools fits your curriculum. They are self-contained learning activities, not tied to a specific computer project.
-- **Format:** Students work **offline**, with **pen and paper** (and color pencils if you like). No computer or internet needed.
-- **Time:** About **25 minutes** per worksheet. Each part has a suggested time (roughly 3–5 minutes) so students can pace themselves.
-- **Guidance:** The text is written so that students can complete it **on their own**; no teacher guidance is required during the activity.
-- **Standalone value:** Each worksheet teaches on its own. No computer project is required; optional hands-on activities may complement them if you choose.
-
-## Files
-
-### Worksheet 1 – Technical
-
-- **Learning-Tools-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Learning-Tools-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
-
-### Worksheet 2 – Social
-
-- **Learning-Tools-Social-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Learning-Tools-Social-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+**Use:** Whenever the topic is taught, in two independent sessions. **Format:** Offline, pen and paper; about 25 minutes per worksheet. **Guidance:** Self-guided and self-contained, not tied to a computer project. Print on Letter paper without browser headers or footers.
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
+- I identify learning tools.
+- I match tools to learning tasks.
+- I distinguish input and output.
+- I use feedback to improve.
+- I compare tools for a task.
 
-- Name **learning tools** that are paper-based and **digital** (screen and sound).
-- Tell how a learner **sends** something to a tool (tap, click, type) and how the tool **responds** with pictures, sound, or messages.
-- Describe **steps** in a lesson and what **feedback** means for learning.
-- Compare a **book** and a **screen tool** for the same learning job and reflect on why teachers choose different tools.
+### Social
+- I share tools fairly.
+- I respect others' work.
+- I use kind words.
+- I ask for a break or help.
+- I protect accounts.
 
-### Social worksheet
+## Files
 
-- Use **fair turns** and **kind language** when sharing devices or learning stations.
-- Recognize **peeking** and copying as unfair; use **encouraging** words instead.
-- **Ask trusted adults** for help when confused; plan **healthy breaks** for eyes and body during screen use.
-- Protect **privacy**: keep **passwords** secret, do not log in as others, and **ask before** touching someone else’s device.
+HTML: browser printing; MD: editable source text; technical PDF: print-ready Letter format.
+
+- `Learning-Tools-Technical-Worksheet.html`
+- `Learning-Tools-Technical-Worksheet.md`
+- `Learning-Tools-Technical-Worksheet.pdf`
+- `Learning-Tools-Social-Worksheet.html`
+- `Learning-Tools-Social-Worksheet.md`
+- `Learning-Tools-Social-Worksheet.pdf`

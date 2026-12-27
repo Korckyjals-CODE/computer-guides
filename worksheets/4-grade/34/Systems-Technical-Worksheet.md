@@ -1,12 +1,12 @@
 # Systems: Technical Worksheet
 
-**Grade 4 · Worksheet · About 25 minutes**  
+**Grade 4 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________\
+**Grade/Section:** _________________________\
 **Date:** _________________________
 
 ---
@@ -21,126 +21,100 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **system** is a group of parts that work together to do a job. In this worksheet, you will learn how systems use **input**, **process**, and **output**, how system parts connect, how to find problems, and how to improve a system.
+**What you will learn:** A **system** is a group of parts working together for a purpose. School systems may use technology and people. **Input**, **process** and **output** describe what enters, what the system does, and what leaves. Inputs and outputs may be information or materials.
 
 **Do this:**
-1. **Write one system** you use in daily life (e.g. school cafeteria, traffic lights, washing machine).  
+
+1. Name one school system that helps with learning.
+
    _________________________
-2. **In one sentence**, explain what makes it a system.  
-   _________________________________________  
-   _________________________________________
 
 ---
 
 ## Part 2 – Input, process, output (about 5 minutes)
 
-Many systems follow this pattern:
-- **Input:** what goes in
-- **Process:** what happens to it
-- **Output:** the result
+A school printer receives a file, reads and prints it, and produces a paper copy. It may stop if paper is missing.
 
-Example: In a toaster, bread goes in (input), it heats up (process), and toast comes out (output).
+**Do this:**
 
-**Real-life scenario:** The school office uses a printer system. A student sends homework from a tablet (input). The printer reads the file and prints it (process). A paper copy comes out (output).
+1. Label each stage: input, process or output.
 
-**Discuss with a partner or reflect in writing:** What could cause the output to fail, even if the input is correct?
-
-**Do this:** Fill in the table.
-
-| System | Input | Process | Output |
-|--------|-------|---------|--------|
-| Blender | Fruit + water | Blades spin | _____ |
-| Classroom speaker | Audio file | Speaker changes signal to sound | _____ |
-| Hand sanitizer dispenser | Pressing the pump | _____ | Sanitizer on hands |
+| Stage | Label |
+| --- | --- |
+| Homework file received | _____ |
+| Paper copy comes out | _____ |
+| Printer reads and prints the file | _____ |
 
 ---
 
 ## Part 3 – Parts and connections (about 5 minutes)
 
-In a system, each part has a **role**. If one part does not work, the whole system may slow down or stop. Good systems have clear connections between parts.
-
-**Scenario:** A school bell system has a timer, a control box, and speakers. The timer works, but one cable is loose, so one hallway does not hear the bell.
-
-**Critical thinking:** Why can one small connection change the result for many people?
-
-_________________________________________  
-_________________________________________
+A school bell system has a timer, a controller and speakers. The timer sends a signal, the controller directs it and speakers produce sound.
 
 **Do this:**
-1. **Draw a simple system map** for a school water fountain in the box below. Include at least 3 parts and arrows.
-   - Example parts: button, pipe, water outlet
 
-```
-+------------------------------------------+
-|                                          |
-|         (Draw your system map)           |
-|                                          |
-+------------------------------------------+
-```
+1. Number the stages in order.
 
-2. **Label one part** as “most important” and explain why.
+| Stage | Number |
+| --- | --- |
+| Speaker makes sound | _____ |
+| Timer sends signal | _____ |
+| Controller directs signal | _____ |
 
-_________________________________________
+2. If a hallway cannot hear the bell, name one possible issue to report to an authorized adult.
+
+   _________________________
 
 ---
 
-## Part 4 – Finding and fixing problems (about 5 minutes)
+## Part 4 – Find a problem safely (about 5 minutes)
 
-Engineers often troubleshoot by checking one part at a time. This helps find the **root cause** (the main reason for the problem), not just a symptom.
+An observed problem does not prove its cause. If a printer does not print, it may lack paper or be disconnected. Do not pull cables or open equipment; report the problem.
 
-**Do this:** Number these troubleshooting steps from 1 to 5 in a useful order.
+**Do this:**
 
-| Step | Order (1-5) |
-|------|-------------|
-| Test if the system works now | _____ |
-| Notice and describe the problem clearly | _____ |
-| Check simple causes first (power, cables, settings) | _____ |
-| Change one thing and test | _____ |
-| Record what worked and what did not | _____ |
+1. Write two observations that could help a teacher or technician investigate without touching the equipment.
 
-**Discussion question:** Why is it better to change one thing at a time instead of changing everything at once?
+   _________________________
 
-_________________________________________  
-_________________________________________
+   _________________________
+
+   _________________________
 
 ---
 
-## Part 5 – Making systems better (about 5 minutes)
+## Part 5 – Make a system better (about 5 minutes)
 
-A system can be improved to be faster, safer, or easier to use. Improvement means comparing options and choosing what works best for people.
+A library checkout system is slow because learners cannot find books. Clear shelf labels and a search list could help.
 
-**Real-life scenario:** The line at the school lunch system is very slow. Students wait too long and lose recess time.
+**Do this:**
 
-**Critical thinking activity:** Suggest two improvements and compare them.
+1. Draw the system with input, process and output. Include one improvement and a way to test whether it helps fictional users find books.
 
-1. Improvement idea A: _________________________  
-2. Improvement idea B: _________________________
+   ```
+   +-------------------------------------------+
+   |                                           |
+   |                                           |
+   |                                           |
+   +-------------------------------------------+
+   ```
 
-Which idea is better for your school and why?
+2. Explain one reason to check whether the change works.
 
-_________________________________________  
-_________________________________________
-
-**Do this:** Circle the main goal of your best idea.
-- Speed
-- Safety
-- Fairness
-- Easy to use
+   _________________________
 
 ---
 
 ## Part 6 – Check what you learned (about 2 minutes)
 
-**Checklist.** Put a ✓ in the box when it is true for you.
+Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can explain a system as parts working together.
-- [ ] I know input, process, and output.
-- [ ] I can identify parts and connections in a real system.
-- [ ] I can order basic troubleshooting steps.
-- [ ] I can suggest and compare system improvements.
+- [ ] I identify system parts.
+- [ ] I distinguish input, process and output.
+- [ ] I trace connections.
+- [ ] I investigate problems safely.
+- [ ] I plan an improvement.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
----
-
-*Worksheet on Systems (Technical). Central topic: Systems. Main technology area: System thinking / Technical foundations.*
+*Worksheet on Systems (Technical). Central topic: Systems. Main technology area: School systems and information flow.*

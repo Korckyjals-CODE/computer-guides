@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T03:28:14Z",
+  "lastUpdated": "2026-12-27T04:56:23Z",
   "items": [
     {
       "grade": "1",
@@ -838,6 +838,166 @@
         {
           "file": "School-Tech-Technical-Worksheet.html",
           "type": "technical"
+        },
+        {
+          "file": "adapted/spanish/Tecnologia-Escolar-Social-Worksheet.html",
+          "type": "social",
+          "locale": "es-adapted"
+        },
+        {
+          "file": "adapted/spanish/Tecnologia-Escolar-Tecnica-Worksheet.html",
+          "type": "technical",
+          "locale": "es-adapted"
+        }
+      ]
+    },
+    {
+      "grade": "1",
+      "week": 35,
+      "topic": "Communication",
+      "worksheets": [
+        {
+          "file": "Communication-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Communication-Technical-Worksheet.html",
+          "type": "technical"
+        },
+        {
+          "file": "adapted/spanish/Comunicacion-Social-Worksheet.html",
+          "type": "social",
+          "locale": "es-adapted"
+        },
+        {
+          "file": "adapted/spanish/Comunicacion-Tecnica-Worksheet.html",
+          "type": "technical",
+          "locale": "es-adapted"
+        }
+      ]
+    },
+    {
+      "grade": "1",
+      "week": 36,
+      "topic": "Teamwork",
+      "worksheets": [
+        {
+          "file": "Teamwork-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Teamwork-Technical-Worksheet.html",
+          "type": "technical"
+        },
+        {
+          "file": "adapted/spanish/Trabajo-En-Equipo-Social-Worksheet.html",
+          "type": "social",
+          "locale": "es-adapted"
+        },
+        {
+          "file": "adapted/spanish/Trabajo-En-Equipo-Tecnica-Worksheet.html",
+          "type": "technical",
+          "locale": "es-adapted"
+        }
+      ]
+    },
+    {
+      "grade": "1",
+      "week": 37,
+      "topic": "Creativity project",
+      "worksheets": [
+        {
+          "file": "Creativity-Project-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Creativity-Project-Technical-Worksheet.html",
+          "type": "technical"
+        },
+        {
+          "file": "adapted/spanish/Proyecto-Creativo-Social-Worksheet.html",
+          "type": "social",
+          "locale": "es-adapted"
+        },
+        {
+          "file": "adapted/spanish/Proyecto-Creativo-Tecnica-Worksheet.html",
+          "type": "technical",
+          "locale": "es-adapted"
+        }
+      ]
+    },
+    {
+      "grade": "1",
+      "week": 38,
+      "topic": "My favorite technology",
+      "worksheets": [
+        {
+          "file": "My-Favorite-Technology-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "My-Favorite-Technology-Technical-Worksheet.html",
+          "type": "technical"
+        },
+        {
+          "file": "adapted/spanish/Mi-Tecnologia-Favorita-Social-Worksheet.html",
+          "type": "social",
+          "locale": "es-adapted"
+        },
+        {
+          "file": "adapted/spanish/Mi-Tecnologia-Favorita-Tecnica-Worksheet.html",
+          "type": "technical",
+          "locale": "es-adapted"
+        }
+      ]
+    },
+    {
+      "grade": "1",
+      "week": 39,
+      "topic": "Challenge",
+      "worksheets": [
+        {
+          "file": "Challenge-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Challenge-Technical-Worksheet.html",
+          "type": "technical"
+        },
+        {
+          "file": "adapted/spanish/Desafio-Social-Worksheet.html",
+          "type": "social",
+          "locale": "es-adapted"
+        },
+        {
+          "file": "adapted/spanish/Desafio-Tecnica-Worksheet.html",
+          "type": "technical",
+          "locale": "es-adapted"
+        }
+      ]
+    },
+    {
+      "grade": "1",
+      "week": 40,
+      "topic": "Fun thinking challenge",
+      "worksheets": [
+        {
+          "file": "Fun-Thinking-Challenge-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Fun-Thinking-Challenge-Technical-Worksheet.html",
+          "type": "technical"
+        },
+        {
+          "file": "adapted/spanish/Desafio-De-Pensamiento-Divertido-Social-Worksheet.html",
+          "type": "social",
+          "locale": "es-adapted"
+        },
+        {
+          "file": "adapted/spanish/Desafio-De-Pensamiento-Divertido-Tecnica-Worksheet.html",
+          "type": "technical",
+          "locale": "es-adapted"
         }
       ]
     },
@@ -1353,6 +1513,51 @@
     },
     {
       "grade": "2",
+      "week": 35,
+      "topic": "Talking",
+      "worksheets": [
+        {
+          "file": "Talking-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Talking-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "2",
+      "week": 36,
+      "topic": "Working together",
+      "worksheets": [
+        {
+          "file": "Working-Together-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Working-Together-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "2",
+      "week": 37,
+      "topic": "Small project",
+      "worksheets": [
+        {
+          "file": "Small-Project-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Small-Project-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "2",
       "week": 38,
       "topic": "How I use technology",
       "worksheets": [
@@ -1362,6 +1567,36 @@
         },
         {
           "file": "How-I-Use-Technology-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "2",
+      "week": 39,
+      "topic": "Fun challenge",
+      "worksheets": [
+        {
+          "file": "Fun-Challenge-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Fun-Challenge-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "2",
+      "week": 40,
+      "topic": "Puzzle challenge",
+      "worksheets": [
+        {
+          "file": "Puzzle-Challenge-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Puzzle-Challenge-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -1878,6 +2113,51 @@
     },
     {
       "grade": "3",
+      "week": 35,
+      "topic": "Digital talk",
+      "worksheets": [
+        {
+          "file": "Digital-Talk-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Digital-Talk-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "3",
+      "week": 36,
+      "topic": "Roles",
+      "worksheets": [
+        {
+          "file": "Roles-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Roles-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "3",
+      "week": 37,
+      "topic": "Guided project",
+      "worksheets": [
+        {
+          "file": "Guided-Project-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Guided-Project-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "3",
       "week": 38,
       "topic": "Technology in my day",
       "worksheets": [
@@ -1887,6 +2167,36 @@
         },
         {
           "file": "Technology-In-My-Day-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "3",
+      "week": 39,
+      "topic": "Logic challenge",
+      "worksheets": [
+        {
+          "file": "Logic-Challenge-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Logic-Challenge-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "3",
+      "week": 40,
+      "topic": "Logic puzzle",
+      "worksheets": [
+        {
+          "file": "Logic-Puzzle-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Logic-Puzzle-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -2403,6 +2713,51 @@
     },
     {
       "grade": "4",
+      "week": 35,
+      "topic": "Systems",
+      "worksheets": [
+        {
+          "file": "Systems-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Systems-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "4",
+      "week": 36,
+      "topic": "Collaboration",
+      "worksheets": [
+        {
+          "file": "Collaboration-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Collaboration-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "4",
+      "week": 37,
+      "topic": "Problem project",
+      "worksheets": [
+        {
+          "file": "Problem-Project-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Problem-Project-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "4",
       "week": 38,
       "topic": "Benefits of technology",
       "worksheets": [
@@ -2412,6 +2767,36 @@
         },
         {
           "file": "Benefits-Of-Technology-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "4",
+      "week": 39,
+      "topic": "Problem challenge",
+      "worksheets": [
+        {
+          "file": "Problem-Challenge-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Problem-Challenge-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "4",
+      "week": 40,
+      "topic": "Step challenge",
+      "worksheets": [
+        {
+          "file": "Step-Challenge-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Step-Challenge-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -2922,6 +3307,96 @@
         },
         {
           "file": "LMS-Idea-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "5",
+      "week": 35,
+      "topic": "Channels",
+      "worksheets": [
+        {
+          "file": "Channels-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Channels-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "5",
+      "week": 36,
+      "topic": "Teams",
+      "worksheets": [
+        {
+          "file": "Teams-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Teams-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "5",
+      "week": 37,
+      "topic": "Design project",
+      "worksheets": [
+        {
+          "file": "Design-Project-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Design-Project-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "5",
+      "week": 38,
+      "topic": "Problems technology solves",
+      "worksheets": [
+        {
+          "file": "Problems-Technology-Solves-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Problems-Technology-Solves-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "5",
+      "week": 39,
+      "topic": "System challenge",
+      "worksheets": [
+        {
+          "file": "System-Challenge-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "System-Challenge-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "5",
+      "week": 40,
+      "topic": "Problem-solving challenge",
+      "worksheets": [
+        {
+          "file": "Problem-Solving-Challenge-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Problem-Solving-Challenge-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -3438,15 +3913,90 @@
     },
     {
       "grade": "6",
+      "week": 35,
+      "topic": "Models",
+      "worksheets": [
+        {
+          "file": "Models-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Models-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "6",
+      "week": 36,
+      "topic": "Systems",
+      "worksheets": [
+        {
+          "file": "Systems-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Systems-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "6",
+      "week": 37,
+      "topic": "Logic project",
+      "worksheets": [
+        {
+          "file": "Logic-Project-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Logic-Project-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "6",
       "week": 38,
       "topic": "Technology pros and cons",
       "worksheets": [
         {
-          "file": "Problems-Technology-Solves-Social-Worksheet.html",
+          "file": "Technology-Pros-And-Cons-Social-Worksheet.html",
           "type": "social"
         },
         {
-          "file": "Problems-Technology-Solves-Technical-Worksheet.html",
+          "file": "Technology-Pros-And-Cons-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "6",
+      "week": 39,
+      "topic": "Strategy challenge",
+      "worksheets": [
+        {
+          "file": "Strategy-Challenge-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Strategy-Challenge-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "6",
+      "week": 40,
+      "topic": "Multi-step challenge",
+      "worksheets": [
+        {
+          "file": "Multi-Step-Challenge-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Multi-Step-Challenge-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -3942,6 +4492,111 @@
         },
         {
           "file": "Payment-Systems-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "7",
+      "week": 34,
+      "topic": "Learning systems",
+      "worksheets": [
+        {
+          "file": "Learning-Systems-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Learning-Systems-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "7",
+      "week": 35,
+      "topic": "Communication systems",
+      "worksheets": [
+        {
+          "file": "Communication-Systems-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Communication-Systems-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "7",
+      "week": 36,
+      "topic": "Team workflows",
+      "worksheets": [
+        {
+          "file": "Team-Workflows-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Team-Workflows-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "7",
+      "week": 37,
+      "topic": "System project",
+      "worksheets": [
+        {
+          "file": "System-Project-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "System-Project-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "7",
+      "week": 38,
+      "topic": "Technology in my future",
+      "worksheets": [
+        {
+          "file": "Technology-In-My-Future-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Technology-In-My-Future-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "7",
+      "week": 39,
+      "topic": "Complex challenge",
+      "worksheets": [
+        {
+          "file": "Complex-Challenge-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Complex-Challenge-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "7",
+      "week": 40,
+      "topic": "System challenge",
+      "worksheets": [
+        {
+          "file": "System-Challenge-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "System-Challenge-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -4443,6 +5098,66 @@
     },
     {
       "grade": "8",
+      "week": 34,
+      "topic": "Platforms",
+      "worksheets": [
+        {
+          "file": "Platforms-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Platforms-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "8",
+      "week": 35,
+      "topic": "Information flow",
+      "worksheets": [
+        {
+          "file": "Information-Flow-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Information-Flow-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "8",
+      "week": 36,
+      "topic": "Collaboration tools",
+      "worksheets": [
+        {
+          "file": "Collaboration-Tools-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Collaboration-Tools-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "8",
+      "week": 37,
+      "topic": "Analysis project",
+      "worksheets": [
+        {
+          "file": "Analysis-Project-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Analysis-Project-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "8",
       "week": 38,
       "topic": "Impact of technology",
       "worksheets": [
@@ -4452,6 +5167,36 @@
         },
         {
           "file": "Impact-Of-Technology-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "8",
+      "week": 39,
+      "topic": "Case study",
+      "worksheets": [
+        {
+          "file": "Case-Study-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Case-Study-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "8",
+      "week": 40,
+      "topic": "Analysis challenge",
+      "worksheets": [
+        {
+          "file": "Analysis-Challenge-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Analysis-Challenge-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -4967,6 +5712,96 @@
       ]
     },
     {
+      "grade": "9",
+      "week": 35,
+      "topic": "Systems thinking",
+      "worksheets": [
+        {
+          "file": "Systems-Thinking-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Systems-Thinking-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "9",
+      "week": 36,
+      "topic": "Org systems",
+      "worksheets": [
+        {
+          "file": "Org-Systems-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Org-Systems-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "9",
+      "week": 37,
+      "topic": "Business idea",
+      "worksheets": [
+        {
+          "file": "Business-Idea-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Business-Idea-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "9",
+      "week": 38,
+      "topic": "Technology in society",
+      "worksheets": [
+        {
+          "file": "Technology-In-Society-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Technology-In-Society-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "9",
+      "week": 39,
+      "topic": "Business case",
+      "worksheets": [
+        {
+          "file": "Business-Case-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Business-Case-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "9",
+      "week": 40,
+      "topic": "Real-world scenario",
+      "worksheets": [
+        {
+          "file": "Real-World-Scenario-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Real-World-Scenario-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
       "grade": "10",
       "week": 1,
       "topic": "Architecture basics",
@@ -5472,6 +6307,96 @@
         },
         {
           "file": "Product-Design-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "10",
+      "week": 35,
+      "topic": "Organizational comms",
+      "worksheets": [
+        {
+          "file": "Organizational-Comms-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Organizational-Comms-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "10",
+      "week": 36,
+      "topic": "Productivity teams",
+      "worksheets": [
+        {
+          "file": "Productivity-Teams-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Productivity-Teams-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "10",
+      "week": 37,
+      "topic": "Product idea",
+      "worksheets": [
+        {
+          "file": "Product-Idea-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Product-Idea-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "10",
+      "week": 38,
+      "topic": "Technology and business",
+      "worksheets": [
+        {
+          "file": "Technology-And-Business-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Technology-And-Business-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "10",
+      "week": 39,
+      "topic": "System case",
+      "worksheets": [
+        {
+          "file": "System-Case-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "System-Case-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "10",
+      "week": 40,
+      "topic": "Business scenario",
+      "worksheets": [
+        {
+          "file": "Business-Scenario-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Business-Scenario-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -5987,6 +6912,96 @@
       ]
     },
     {
+      "grade": "11",
+      "week": 35,
+      "topic": "Leadership comms",
+      "worksheets": [
+        {
+          "file": "Leadership-Comms-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Leadership-Comms-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "11",
+      "week": 36,
+      "topic": "Leadership",
+      "worksheets": [
+        {
+          "file": "Leadership-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Leadership-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "11",
+      "week": 37,
+      "topic": "Startup idea",
+      "worksheets": [
+        {
+          "file": "Startup-Idea-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Startup-Idea-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "11",
+      "week": 38,
+      "topic": "Technology and ethics",
+      "worksheets": [
+        {
+          "file": "Technology-And-Ethics-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Technology-And-Ethics-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "11",
+      "week": 39,
+      "topic": "Strategy case",
+      "worksheets": [
+        {
+          "file": "Strategy-Case-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Strategy-Case-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "11",
+      "week": 40,
+      "topic": "Strategy scenario",
+      "worksheets": [
+        {
+          "file": "Strategy-Scenario-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Strategy-Scenario-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
       "grade": "12",
       "week": 1,
       "topic": "Evolution of computing",
@@ -6477,6 +7492,111 @@
         },
         {
           "file": "Platform-Economy-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "12",
+      "week": 34,
+      "topic": "Future education",
+      "worksheets": [
+        {
+          "file": "Future-Education-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Future-Education-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "12",
+      "week": 35,
+      "topic": "Strategic comms",
+      "worksheets": [
+        {
+          "file": "Strategic-Comms-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Strategic-Comms-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "12",
+      "week": 36,
+      "topic": "Org design",
+      "worksheets": [
+        {
+          "file": "Org-Design-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Org-Design-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "12",
+      "week": 37,
+      "topic": "Venture plan",
+      "worksheets": [
+        {
+          "file": "Venture-Plan-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Venture-Plan-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "12",
+      "week": 38,
+      "topic": "Technology and humanity",
+      "worksheets": [
+        {
+          "file": "Technology-And-Humanity-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Technology-And-Humanity-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "12",
+      "week": 39,
+      "topic": "Capstone case",
+      "worksheets": [
+        {
+          "file": "Capstone-Case-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Capstone-Case-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "12",
+      "week": 40,
+      "topic": "Capstone scenario",
+      "worksheets": [
+        {
+          "file": "Capstone-Scenario-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Capstone-Scenario-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -6982,11 +8102,101 @@
       "topic": "Plataformas",
       "worksheets": [
         {
-          "file": "Platforms-Social-Worksheet.html",
+          "file": "Plataformas-Social-Worksheet.html",
           "type": "social"
         },
         {
-          "file": "Platforms-Technical-Worksheet.html",
+          "file": "Plataformas-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3A",
+      "week": 35,
+      "topic": "Flujo de información",
+      "worksheets": [
+        {
+          "file": "Flujo-De-Informacion-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Flujo-De-Informacion-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3A",
+      "week": 36,
+      "topic": "Herramientas de colaboración",
+      "worksheets": [
+        {
+          "file": "Herramientas-De-Colaboracion-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Herramientas-De-Colaboracion-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3A",
+      "week": 37,
+      "topic": "Proyecto de análisis",
+      "worksheets": [
+        {
+          "file": "Proyecto-De-Analisis-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Proyecto-De-Analisis-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3A",
+      "week": 38,
+      "topic": "Impacto de la tecnología",
+      "worksheets": [
+        {
+          "file": "Impacto-De-La-Tecnologia-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Impacto-De-La-Tecnologia-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3A",
+      "week": 39,
+      "topic": "Estudio de caso",
+      "worksheets": [
+        {
+          "file": "Estudio-De-Caso-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Estudio-De-Caso-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3A",
+      "week": 40,
+      "topic": "Desafío de análisis",
+      "worksheets": [
+        {
+          "file": "Desafio-De-Analisis-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Desafio-De-Analisis-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -7492,11 +8702,101 @@
       "topic": "Diseño de producto",
       "worksheets": [
         {
-          "file": "Product-Design-Social-Worksheet.html",
+          "file": "Diseno-De-Producto-Social-Worksheet.html",
           "type": "social"
         },
         {
-          "file": "Product-Design-Technical-Worksheet.html",
+          "file": "Diseno-De-Producto-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3B",
+      "week": 35,
+      "topic": "Comunicación organizacional",
+      "worksheets": [
+        {
+          "file": "Comunicacion-Organizacional-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Comunicacion-Organizacional-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3B",
+      "week": 36,
+      "topic": "Equipos de productividad",
+      "worksheets": [
+        {
+          "file": "Equipos-De-Productividad-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Equipos-De-Productividad-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3B",
+      "week": 37,
+      "topic": "Idea de producto",
+      "worksheets": [
+        {
+          "file": "Idea-De-Producto-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Idea-De-Producto-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3B",
+      "week": 38,
+      "topic": "Tecnología y negocios",
+      "worksheets": [
+        {
+          "file": "Tecnologia-Y-Negocios-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Tecnologia-Y-Negocios-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3B",
+      "week": 39,
+      "topic": "Caso de sistemas",
+      "worksheets": [
+        {
+          "file": "Caso-De-Sistemas-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Caso-De-Sistemas-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3B",
+      "week": 40,
+      "topic": "Escenario de negocio",
+      "worksheets": [
+        {
+          "file": "Escenario-De-Negocio-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Escenario-De-Negocio-Technical-Worksheet.html",
           "type": "technical"
         }
       ]

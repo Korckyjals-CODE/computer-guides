@@ -1,12 +1,12 @@
-# Benefits of Technology: Technical Worksheet
+# Benefits Of Technology: Technical Worksheet
 
-**Grade 4 · Worksheet · About 25 minutes**  
+**Grade 4 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________\
+**Grade/Section:** _________________________\
 **Date:** _________________________
 
 ---
@@ -21,128 +21,96 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **benefit** is a helpful result that **technology** gives people—such as learning faster, staying in touch, saving time, or staying safer. In this worksheet you will name kinds of benefits, match tools to benefits, compare **before and after** technology is used, and notice that benefits depend on **good use** and **working tools**.
+**What you will learn:** A **benefit** is a helpful result. Technology can support learning, communication, time-saving or access to information. A benefit depends on the situation, how the tool is used and whether it works.
 
 **Do this:**
 
-1. **Name one benefit** you got from technology today (any tool counts).
+1. Name a benefit of a fictional classroom search tool.
 
    _________________________
-
-2. **Circle** one: A bicycle’s main benefit is that it “uses electricity.” — *Yes* / *No*
 
 ---
 
 ## Part 2 – Kinds of benefits (about 5 minutes)
 
-Technology can help people in different ways. Four common benefit types are:
+A video call may help people communicate at a distance. A file search can help locate a document. A screen reader may help a person access text through speech.
 
-- **Learn** — find information, practice skills, or follow lessons.
-- **Communicate** — share messages, calls, or videos with others.
-- **Save time / get things done** — finish tasks faster or with less effort.
-- **Stay safe or healthy** — warnings, locks, lights, or tools that protect health.
+**Do this:**
 
-**Do this:** Match each example to one benefit type from the word bank. Write the phrase on the line.
+1. Match A = File search, B = Screen reader, C = Video call.
 
-**Word bank:** *Learn* · *Communicate* · *Save time / get things done* · *Stay safe or healthy*
-
-| Example | Your answer (one phrase from the word bank) |
-|---------|---------------------------------------------|
-| An online encyclopedia helps you research animals for a report | _____ |
-| A parent sends a text that you are on the way home | _____ |
-| A microwave heats lunch in two minutes instead of twenty on a stove | _____ |
-| A smoke alarm beeps when it senses smoke | _____ |
-| A classroom tablet shows a math practice game | _____ |
-
-**Discuss with a partner or reflect in writing:** Which benefit type matters most to you at school right now? Why?
-
-_________________________________________  
-_________________________________________
+| Benefit | Letter |
+| --- | --- |
+| Talk and see a distant person | _____ |
+| Locate a document | _____ |
+| Hear digital text | _____ |
 
 ---
 
-## Part 3 – Before and after (about 5 minutes)
+## Part 3 – Compare evidence (about 5 minutes)
 
-A benefit often shows up when you compare **before** (without the tool) and **after** (with the tool).
+In a fictional task, a learner finds 4 of 6 library books in ten minutes before a search guide is added and 6 of 6 in ten minutes after it is added. This is a small trial.
 
-**Real-life scenario:** For a country report, Maria used only library books. She could find good facts, but it took a long time to search many shelves. The next year, her class also used a trusted school search tool. She still had to **choose good sources**, but she found facts faster.
+**Do this:**
 
-**Critical thinking:** What improved for Maria? What still needs **human thinking** (not only the tool)?
+1. Calculate how many more books are found within ten minutes.
 
-_________________________________________  
-_________________________________________
+   _________________________
 
-**Do this:** Pick one school task. Fill in **before** and **after** when technology helps.
+2. Name one thing the trial does not prove.
 
-| School task you choose | Before (without much technology) | After (with technology) |
-|------------------------|----------------------------------|-------------------------|
-| e.g. Final copy of writing | Handwrite or re-copy by hand | Type and fix mistakes easily |
-| Your task: _____ | _____ | _____ |
+   _________________________
 
 ---
 
-## Part 4 – Right tool for the benefit (about 5 minutes)
+## Part 4 – Right tool for a benefit (about 5 minutes)
 
-Different tools give different benefits. The **best** tool fits the job—not always the newest or flashiest one.
+A paper letter can preserve a handwritten message; a phone call supports a live conversation. A video call can show faces if both people have appropriate access and a connection.
 
-**Real-life scenario:** You want to tell a cousin abroad “Happy birthday” tonight. You could write a letter, make a poster, call on the phone, or use a video call. Each choice has a different benefit (speed, personal touch, seeing faces).
+**Do this:**
 
-**Discuss with a partner or reflect in writing:** Why is the “coolest” tool not always the best tool for the job?
+1. Choose the tool that best fits each purpose.
 
-_________________________________________  
-_________________________________________
-
-**Do this:** For each need, write the **best tool** from the list and **one benefit** it gives.
-
-*Tools you may use:* phone call · video call · typed message · handwritten letter
-
-| Need | Best tool | One benefit it gives |
-|------|-----------|----------------------|
-| Tell someone far away good news right now | _____ | _____ |
-| Share a drawing you made today (photo or scan) | _____ | _____ |
-| Practice spelling words with sound and pictures | _____ | _____ |
+| Purpose | Circle one |
+| --- | --- |
+| Handwritten keepsake | Letter / Phone call |
+| Live conversation without video | Letter / Phone call |
+| See someone far away during conversation | Video call / Paper card |
 
 ---
 
 ## Part 5 – Benefits need care (about 5 minutes)
 
-Benefits do not appear by magic. Tools need **power** (electricity or batteries), **care** (charging, gentle use, updates), and **wise use** (knowing when to turn them off). A broken or misused tool may give little or no benefit.
-
-**Scenario:** A class tablet will not charge. Students cannot use the homework app until it is fixed. The **benefit** of practice at home is lost until the tool works again.
-
-**Critical thinking:** Name two care habits that keep technology helpful. Why is “more screen time” not always an extra benefit?
-
-_________________________________________  
-_________________________________________
+A tablet that cannot charge may prevent a learner from using an activity. A paper alternative can help while an authorized adult investigates. Benefits are not automatic.
 
 **Do this:**
 
-1. **List two care habits** for school or home technology (e.g. charge devices, tell a teacher if something is broken).
+1. Draw a plan for a fictional lesson: digital practice when the device works, paper practice when it does not. Label the benefit of each option.
 
-   - 1. _________________________
-   - 2. _________________________
+   ```
+   +-------------------------------------------+
+   |                                           |
+   |                                           |
+   |                                           |
+   +-------------------------------------------+
+   ```
 
-2. **Circle** when more screen time is *not* an extra benefit:
+2. Write one safe step if a device stops working.
 
-   - When you are too tired to sleep  
-   - When you already finished your homework and need rest or play outside  
-   - When a grown-up says screens are off for family time  
-   - All of the above
+   _________________________
 
 ---
 
 ## Part 6 – Check what you learned (about 2 minutes)
 
-**Checklist.** Put a ✓ in the box when it is true for you.
+Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can explain what a **benefit** of technology is.
-- [ ] I can name benefit types such as learn, communicate, save time, and stay safe.
-- [ ] I can compare **before and after** when technology helps a task.
-- [ ] I can choose a tool that fits the benefit I need.
-- [ ] I know benefits need **power**, **care**, and **wise use**.
+- [ ] I explain a technology benefit.
+- [ ] I match tools to benefits.
+- [ ] I compare before-and-after evidence.
+- [ ] I choose tools based on purpose.
+- [ ] I recognize limits and care needs.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
----
-
-*Worksheet on Benefits of Technology (Technical). Central topic: Benefits of technology. Main technology area: Digital literacy / How technology helps us.*
+*Worksheet on Benefits Of Technology (Technical). Central topic: Benefits Of Technology. Main technology area: Technology benefits and evidence.*

@@ -1,7 +1,13 @@
 # Education Tech: Technical Worksheet
 
-**Grade 9 · Worksheet · About 25 minutes**  
+**Grade 9 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
+
+---
+
+**Name:** _________________________\
+**Grade/Section:** _________________________\
+**Date:** _________________________
 
 ---
 
@@ -15,118 +21,102 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Education technology (EdTech)** is the hardware and software schools use to organize courses, turn in work, give grades and feedback, and communicate. A **learning platform** is often the “hub” where those pieces connect. In this worksheet you will learn how a platform differs from a single app, how **accounts** and **roles** work at a basic level, what **data** is created when you learn online, and how **accessibility** and **security** choices protect learners.
+**What you will learn:** **Education technology (EdTech)** includes hardware and software that support learning. A single-purpose app may teach one skill; a learning platform can connect lessons, assignments, feedback and course records. A shared record can link those services.
 
 **Do this:**
 
-1. **Name one school system or app** you have used for learning (course page, gradebook, chat, video meeting—any example).
+1. Give one example of a task suited to a single-purpose app and one reason a connected learning platform may be useful.
 
    _________________________
 
-2. **In one sentence**, what do you want to understand better about how that system works behind the screen?
+   _________________________
+
+---
+
+## Part 2 – Design roles and access (about 5 minutes)
+
+An **account** identifies a user; a **role** assigns permissions. In this fictional system, learners see their own feedback, teachers of the course review submissions, and administrators manage settings. Users must have verified identity and authorized role.
+
+**Do this:**
+
+1. Use L = learner, T = course teacher, A = administrator for the primary responsibility.
+
+   | Action | Role code |
+   | --- | --- |
+   | Manage course-wide access settings | _____ |
+   | Read one's own private feedback | _____ |
+   | Review assigned course submissions | _____ |
+
+2. Explain why knowing a user's name cannot replace verifying their identity and permissions.
 
    _________________________
 
 ---
 
-## Part 2 – Platform vs single app (about 5 minutes)
+## Part 3 – Trace data between services (about 5 minutes)
 
-A **single-purpose learning app** usually does one job well (flashcards, graphing, language drills). A **learning platform** connects many jobs in one place: announcements, lessons, assignments, a gradebook, calendars, and sometimes video or chat. Data can **flow** between parts so teachers do not retype the same roster in ten tools.
+A fictional platform stores original submissions, teacher feedback and a progress summary. A **log** records events; it is not the original student work. When a record is inconsistent, staff should verify the original and the relevant events.
 
-**Real-life scenario:** Your school posts the syllabus in the platform, you submit an essay there, you check feedback in the same course, and you see the due date on the calendar—all without opening five unrelated websites.
+**Do this:**
 
-**Discuss with a partner or reflect in writing:** When is a simple app enough? When does a whole platform make school life easier or harder? Give one reason for each.
+1. For task R7, the original is marked Received but the progress summary shows Not received. Write two checks an authorized support worker should perform before changing the summary.
 
-_________________________________________
-_________________________________________
+   _________________________
 
-**Do this:** Write **Platform** or **Single app** for each description.
-
-| Description | Platform or Single app? |
-|-------------|-------------------------|
-| One tool only for vocabulary quizzes | _____ |
-| One school login opens courses, assignments, and messages | _____ |
-| A calculator app you use for homework but it is not tied to your class roster | _____ |
-| A course site that lists units, files, discussions, and grades together | _____ |
+   _________________________
 
 ---
 
-## Part 3 – Accounts, roles, and sign-in (about 5 minutes)
+## Part 4 – Review backup and accessibility (about 5 minutes)
 
-Your **account** is your digital identity at school: it ties your name to your work and permissions. **Roles** set what someone is allowed to do. A **student** role usually submits work and sees their own grades. A **teacher** role can create assignments and give feedback. An **administrator** (or IT staff) keeps accounts safe and fixes system-wide settings. Many schools use **single sign-on**: one school username and password opens several approved tools so you are not juggling unsafe duplicates.
+A **backup** is a separate recoverable copy of data. Recovery needs testing. **Accessibility** includes meaningful headings, text alternatives and status words rather than color alone. Neither a backup nor an accessible display guarantees correct access permissions.
 
-**Scenario:** A pop-up asks you to log in to “ClassHelper Pro” with your personal email, not your school account. The logo looks almost like a tool your teacher mentioned.
+**Do this:**
 
-**Critical thinking:** Why might using your school account only on **official** school pages be safer? What is one question you could ask a teacher or librarian before you enter a password anywhere new?
+1. For each observation, identify the issue using B = backup, A = accessibility, P = permission.
 
-_________________________________________
-_________________________________________
+   | Observation | Issue code |
+   | --- | --- |
+   | A learner can open someone else's private result | _____ |
+   | The only status cue is red or green | _____ |
+   | A saved copy cannot be restored in a test | _____ |
 
-**Do this:** Match each term to the best short definition. Use the word bank.
+2. Suggest one improvement for one of the observations.
 
-**Word bank:** *Account* · *Role* · *Single sign-on*
-
-| Definition | Your answer |
-|------------|-------------|
-| A package of permissions like “student” or “teacher” | _____ |
-| One approved login that opens multiple school tools | _____ |
-| Your school identity linked to your submissions and messages | _____ |
+   _________________________
 
 ---
 
-## Part 4 – Data, visibility, and backups (about 5 minutes)
+## Part 5 – Map a responsible workflow (about 5 minutes)
 
-When you use EdTech, the system creates **data**: files you upload, quiz answers, timestamps, discussion posts, and sometimes **logs** (records that an action happened). **Visibility rules** decide who can see what—only you, your teacher, the class, or IT for support. **Backups** are saved copies so work can be recovered if a server fails or someone deletes the wrong file. Good systems limit **permissions** so people only access what their job needs.
+A reliable platform verifies authorized roles, confirms submitted records and presents accessible feedback. Recovery procedures preserve appropriate access. Unexpected requests for passwords should be verified through approved school channels.
 
-**Real-life scenario:** You post a rough draft in a class discussion by mistake. A classmate screenshots your unfinished work and shares it in a group chat.
+**Do this:**
 
-**Discuss with a partner or reflect in writing:** Which mix of **tool settings** and **class norms** could reduce harm in situations like this? Name one setting or habit (e.g. private draft folder, ask before screenshot).
+1. Sketch a workflow from authorized sign-in to task selection, submission, confirmation and private feedback. Label a record check, a recovery check and an accessibility feature. Add one safe response to an unexpected sign-in request.
 
-_________________________________________
-_________________________________________
-
-**Do this:** Who should usually be able to see each item? Write **Student only**, **Teacher only**, or **Teacher and student** (choose the best fit for a typical school policy).
-
-| Item | Who should see it? |
-|------|-------------------|
-| Your saved answers before you click “Submit” | _____ |
-| A teacher-only answer key for the final exam | _____ |
-| A submitted lab report after the due date | _____ |
-
----
-
-## Part 5 – Accessibility and security hygiene (about 5 minutes)
-
-**Accessibility** means more people can use the tool: captions on videos, readable fonts and contrast, headings for screen readers, and designs that do not rely only on color to mean “correct” or “wrong.” **Security hygiene** includes unique strong passwords (or school-approved password managers), not sharing logins, and spotting **phishing**: fake messages that rush you to click a dangerous link or “confirm” your password.
-
-**Scenario:** An email says your grade will be deleted unless you log in within an hour. The link spelling is slightly wrong (`sch00l-login.net`).
-
-**Critical thinking:** List **two clues** that this message might be phishing, not a real school notice.
-
-1. _________________________  
-2. _________________________
-
-**Do this:** Circle the better habit: **A** or **B**.
-
-| Choice A | Choice B | Circle A or B |
-|----------|----------|---------------|
-| Reuse the same weak password for school and games | Use a strong, unique password for school (or follow school password rules) | A / B |
-| Click a login link from a random text message | Open the school site from a bookmark or link your teacher or IT shared | A / B |
+   ```
+   +-------------------------------------------+
+   |                                           |
+   |                                           |
+   |                                           |
+   +-------------------------------------------+
+   ```
 
 ---
 
 ## Part 6 – Check what you learned (about 2 minutes)
 
-**Checklist.** Put a ✓ in the box when it is true for you.
+Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can explain EdTech and how a learning platform differs from a single-purpose app.
-- [ ] I understand accounts, roles, and why single sign-on is used in many schools.
-- [ ] I can describe examples of learning data and why visibility rules and backups matter.
-- [ ] I can name accessibility ideas and security habits that protect students.
-- [ ] I can spot at least one sign of a phishing-style message.
+- [ ] I can distinguish a single-purpose app from a learning platform.
+- [ ] I can identify roles and appropriate permissions.
+- [ ] I can trace and verify a record across services.
+- [ ] I can explain backup and accessibility checks.
+- [ ] I can diagram a secure, accessible learning workflow.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
 ---
 
-*Worksheet on Education Tech. Central topic: Education technology. Main technology area: Learning platforms / Information systems.*
+*Worksheet on Education Tech (Technical). Central topic: Education Tech. Main technology area: Education technology, system architecture and information management.*

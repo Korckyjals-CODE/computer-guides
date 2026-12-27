@@ -1,7 +1,13 @@
 # Digital Learning: Social Worksheet
 
-**Grade 3 · Worksheet · About 25 minutes**  
+**Grade 3 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
+
+---
+
+**Name:** _________________________\
+**Grade/Section:** _________________________\
+**Date:** _________________________
 
 ---
 
@@ -15,13 +21,11 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Digital learning** means learning together or alone using screens, headphones, or other school technology. How we act still matters: we show respect, take turns, and protect privacy. In this worksheet you will learn about **fair sharing** of devices, **respect** for classmates' screens and work, **kind communication** in digital spaces, and **healthy habits** while learning.
+**What you will learn:** **Digital learning** still involves people, even when a screen is used. Fair sharing, privacy and kind communication help learners work together.
 
 **Do this:**
 
-1. **Have you ever shared a device or a learning station with someone else?** Circle: Yes or No
-
-2. **Write one word** that describes how you want others to treat you when you are learning with technology (e.g. fair, kind, patient).
+1. Explain why everyone needs a chance to use a shared device.
 
    _________________________
 
@@ -29,89 +33,84 @@
 
 ## Part 2 – Fair turns and time (about 5 minutes)
 
-When devices or seats at a computer table are shared, **taking turns** keeps learning fair. A timer, a list, or a teacher's plan can help everyone know when it is their time. Rushing someone or skipping a turn breaks trust.
+Four learners have two tablets for 20 minutes. Two learners each use one tablet for the first 10 minutes, then the other two use them for 10 minutes.
 
-**Real-life scenario:** Four students have 20 minutes with two tablets. The group agrees: each pair gets 10 minutes, then they switch. One student tries to keep the tablet an extra five minutes because "I am not done yet."
+**Do this:**
 
-**Discuss with a partner or reflect in writing:** How does keeping extra time affect the other pair? What is a fair way to solve "I am not done yet" without stealing someone else's turn?
+1. How many minutes does each learner receive?
 
-**Do this:** Write two agreements your class could use when sharing devices.
+   _________________________
 
-- _________________________
-- _________________________
+2. A learner wants five extra minutes. Suggest a fair response.
 
----
-
-## Part 3 – Privacy and respect on screens (about 5 minutes)
-
-A classmate's screen can show **private** things: their answers, their name, their photo, or their score. You should **ask before you look** or touch someone else's device. Do not read their messages over their shoulder unless they invite you. Helping is great—**ask first** ("Can I show you this button?") instead of grabbing.
-
-**Scenario:** During silent reading on tablets, you finish early. You lean over to see your friend's game because it looks fun. They did not say you could watch.
-
-**Critical thinking:** Why can leaning over feel different from looking at a poster on the wall? What could you say or do instead next time?
-
-_________________________________________
-_________________________________________
-
-**Do this:** For each action, write **Kind** or **Not kind**.
-
-| Action | Kind or Not kind? |
-|--------|-------------------|
-| Asking, "May I look at your screen to help?" | _____ |
-| Closing someone else's tab without asking | _____ |
-| Looking away if you see a password on their screen | _____ |
+   _________________________
 
 ---
 
-## Part 4 – Kind and clear messages (about 5 minutes)
+## Part 3 – Privacy on screens (about 5 minutes)
 
-Sometimes digital learning includes **messages** to a teacher or classmates: a short comment, a chat box, or a question field. Use the same respect as face to face: greet if it fits, use polite words, stay on topic, and do not type in ALL CAPS (it can sound like shouting).
+Do not look at another learner's work without permission. A friend may not want to share an answer or a screen.
 
-**Real-life scenario:** A student types "this is stupid" in the class chat because the activity is hard. Other students feel upset or distracted.
+**Do this:**
 
-**Discuss with a partner or reflect in writing:** What is a kinder way to ask for help when something feels hard? Who could you ask?
+1. Choose a safe response.
 
-**Do this:** Rewrite each message to be kind and clear.
-
-| Not helpful | Your kind version |
-|-------------|-------------------|
-| "I hate this." | _____ |
-| "Hurry up!!!" | _____ |
+| Situation | Circle one |
+| --- | --- |
+| Another learner's answer is visible | Copy it / Look away |
+| Teacher assigns shared work | Follow the agreed roles / Take over |
+| Friend asks for login | Share it / Keep it private |
 
 ---
 
-## Part 5 – Focus, help, and healthy breaks (about 5 minutes)
+## Part 4 – Kind messages (about 5 minutes)
 
-Learning with technology works best when we **focus** and avoid distracting others (quiet voices, sensible volume in headphones). If you are stuck, **ask a teacher or trusted adult** for help. **Never share passwords** or try to log in as someone else—say no and tell a grown-up if someone asks for your password.
+A message saying “This is stupid” can upset others. Explain a problem clearly and respectfully instead.
 
-**Short breaks** for eyes and body are important: look away from the screen, stretch, or stand when the teacher says it is time. That helps you stay ready to learn.
+**Do this:**
 
-**Scenario:** A friend asks for your login so they can "just check the answers." You feel pressured because they say they will not be your friend otherwise.
+1. Rewrite the message as a polite request for help with the activity.
 
-**Critical thinking:** What is the safest choice? What could you say? Who should know about pressure like this?
+   _________________________
 
-_________________________________________
-_________________________________________
+2. Why might that help the teacher respond?
 
-**Do this:** List **two** healthy things you can do during a learning break (e.g. stretch, drink water).
+   _________________________
 
-- _________________________
-- _________________________
+---
+
+## Part 5 – Focus and healthy breaks (about 5 minutes)
+
+Use breaks when appropriate, ask for help when stuck and keep passwords private. A good routine allows time for learning and rest.
+
+**Do this:**
+
+1. Draw a routine for a fictional study session: read instructions, practice, ask for help if stuck, and take an agreed break. Include a reminder to sign out when finished.
+
+   ```
+   +-------------------------------------------+
+   |                                           |
+   |                                           |
+   |                                           |
+   +-------------------------------------------+
+   ```
+
+2. Write a respectful way to refuse a request for your login.
+
+   _________________________
 
 ---
 
 ## Part 6 – Check what you learned (about 2 minutes)
 
-**Checklist.** Put a ✓ in the box when it is true for you.
+Put a ✓ in the box when the statement is true for you.
 
-- [ ] I understand why taking turns and fair time matter when devices are shared.
-- [ ] I know to ask before I look at or touch someone else's screen or work.
-- [ ] I can write or choose kind, clear messages in digital learning spaces.
-- [ ] I know to ask adults for help and not to share passwords or log in as others.
-- [ ] I can name healthy break habits that support focus and well-being.
+- [ ] I share learning time fairly.
+- [ ] I respect private work.
+- [ ] I write kind and clear messages.
+- [ ] I ask for help safely.
+- [ ] I plan a healthy learning routine.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
----
-
-*Worksheet on Digital Learning. Central topic: Digital learning. Main technology area: Digital citizenship / Collaboration.*
+*Worksheet on Digital Learning (Social). Central topic: Digital Learning. Main technology area: Digital learning and responsible habits.*
