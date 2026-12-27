@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T02:48:24Z",
+  "lastUpdated": "2026-12-27T02:55:38Z",
   "items": [
     {
       "grade": "1",
@@ -728,6 +728,31 @@
     },
     {
       "grade": "1",
+      "week": 30,
+      "topic": "Safe vs unsafe situations",
+      "worksheets": [
+        {
+          "file": "Safe-Vs-Unsafe-Situations-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Safe-Vs-Unsafe-Situations-Technical-Worksheet.html",
+          "type": "technical"
+        },
+        {
+          "file": "adapted/spanish/Situaciones-Seguras-E-Inseguras-Social-Worksheet.html",
+          "type": "social",
+          "locale": "es-adapted"
+        },
+        {
+          "file": "adapted/spanish/Situaciones-Seguras-E-Inseguras-Tecnica-Worksheet.html",
+          "type": "technical",
+          "locale": "es-adapted"
+        }
+      ]
+    },
+    {
+      "grade": "1",
       "week": 34,
       "topic": "School tech",
       "worksheets": [
@@ -1172,6 +1197,21 @@
         },
         {
           "file": "Safe-Internet-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "2",
+      "week": 30,
+      "topic": "Spot safe choices",
+      "worksheets": [
+        {
+          "file": "Spot-Safe-Choices-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Spot-Safe-Choices-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -1637,6 +1677,21 @@
         },
         {
           "file": "Passwords-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "3",
+      "week": 30,
+      "topic": "Identify risky actions",
+      "worksheets": [
+        {
+          "file": "Identify-Risky-Actions-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Identify-Risky-Actions-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -2123,6 +2178,21 @@
     },
     {
       "grade": "4",
+      "week": 30,
+      "topic": "What would you do? scenarios",
+      "worksheets": [
+        {
+          "file": "What-Would-You-Do-Scenarios-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "What-Would-You-Do-Scenarios-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "4",
       "week": 34,
       "topic": "Systems",
       "worksheets": [
@@ -2588,6 +2658,21 @@
     },
     {
       "grade": "5",
+      "week": 30,
+      "topic": "Protect your information",
+      "worksheets": [
+        {
+          "file": "Protect-Your-Information-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Protect-Your-Information-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "5",
       "week": 34,
       "topic": "LMS idea",
       "worksheets": [
@@ -3032,6 +3117,21 @@
         },
         {
           "file": "Threats-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "6",
+      "week": 30,
+      "topic": "Identify digital risks",
+      "worksheets": [
+        {
+          "file": "Identify-Digital-Risks-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Identify-Digital-Risks-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -3517,6 +3617,21 @@
       ]
     },
     {
+      "grade": "7",
+      "week": 30,
+      "topic": "Analyze security situations",
+      "worksheets": [
+        {
+          "file": "Analyze-Security-Situations-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Analyze-Security-Situations-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
       "grade": "8",
       "week": 1,
       "topic": "Data vs information",
@@ -3947,6 +4062,21 @@
         },
         {
           "file": "Security-Layers-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "8",
+      "week": 30,
+      "topic": "Evaluate protection methods",
+      "worksheets": [
+        {
+          "file": "Evaluate-Protection-Methods-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Evaluate-Protection-Methods-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -4403,6 +4533,21 @@
     },
     {
       "grade": "9",
+      "week": 30,
+      "topic": "Risk vs benefit decisions",
+      "worksheets": [
+        {
+          "file": "Risk-Vs-Benefit-Decisions-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Risk-Vs-Benefit-Decisions-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "9",
       "week": 34,
       "topic": "Education tech",
       "worksheets": [
@@ -4847,6 +4992,21 @@
         },
         {
           "file": "Risk-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "10",
+      "week": 30,
+      "topic": "Security case analysis",
+      "worksheets": [
+        {
+          "file": "Security-Case-Analysis-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Security-Case-Analysis-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -5303,6 +5463,21 @@
     },
     {
       "grade": "11",
+      "week": 30,
+      "topic": "Design a protection strategy",
+      "worksheets": [
+        {
+          "file": "Design-A-Protection-Strategy-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Design-A-Protection-Strategy-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "11",
       "week": 34,
       "topic": "EdTech business",
       "worksheets": [
@@ -5752,6 +5927,21 @@
       ]
     },
     {
+      "grade": "12",
+      "week": 30,
+      "topic": "Security strategy evaluation",
+      "worksheets": [
+        {
+          "file": "Security-Strategy-Evaluation-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Security-Strategy-Evaluation-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
       "grade": "DC3A",
       "week": 1,
       "topic": "Datos vs información",
@@ -6182,6 +6372,21 @@
         },
         {
           "file": "Capas-De-Seguridad-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3A",
+      "week": 30,
+      "topic": "Evaluar métodos de protección",
+      "worksheets": [
+        {
+          "file": "Evaluar-Metodos-De-Proteccion-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Evaluar-Metodos-De-Proteccion-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -6632,6 +6837,21 @@
         },
         {
           "file": "Riesgo-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3B",
+      "week": 30,
+      "topic": "Análisis de casos de seguridad",
+      "worksheets": [
+        {
+          "file": "Analisis-De-Casos-De-Seguridad-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Analisis-De-Casos-De-Seguridad-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
