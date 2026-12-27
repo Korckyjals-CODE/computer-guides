@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T01:49:30Z",
+  "lastUpdated": "2026-12-27T02:02:10Z",
   "items": [
     {
       "grade": "1",
@@ -603,6 +603,31 @@
     },
     {
       "grade": "1",
+      "week": 25,
+      "topic": "Video",
+      "worksheets": [
+        {
+          "file": "Video-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Video-Technical-Worksheet.html",
+          "type": "technical"
+        },
+        {
+          "file": "adapted/spanish/Video-Social-Worksheet.html",
+          "type": "social",
+          "locale": "es-adapted"
+        },
+        {
+          "file": "adapted/spanish/Video-Tecnica-Worksheet.html",
+          "type": "technical",
+          "locale": "es-adapted"
+        }
+      ]
+    },
+    {
+      "grade": "1",
       "week": 34,
       "topic": "School tech",
       "worksheets": [
@@ -972,6 +997,21 @@
         },
         {
           "file": "Audio-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "2",
+      "week": 25,
+      "topic": "Moving images",
+      "worksheets": [
+        {
+          "file": "Moving-Images-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Moving-Images-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -1383,6 +1423,21 @@
     },
     {
       "grade": "3",
+      "week": 25,
+      "topic": "Frames",
+      "worksheets": [
+        {
+          "file": "Frames-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Frames-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "3",
       "week": 31,
       "topic": "Design ideas",
       "worksheets": [
@@ -1782,6 +1837,21 @@
         },
         {
           "file": "Signals-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "4",
+      "week": 25,
+      "topic": "Video idea",
+      "worksheets": [
+        {
+          "file": "Video-Idea-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Video-Idea-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -2193,6 +2263,21 @@
     },
     {
       "grade": "5",
+      "week": 25,
+      "topic": "Video systems",
+      "worksheets": [
+        {
+          "file": "Video-Systems-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Video-Systems-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "5",
       "week": 34,
       "topic": "LMS idea",
       "worksheets": [
@@ -2562,6 +2647,21 @@
         },
         {
           "file": "Encoding-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "6",
+      "week": 25,
+      "topic": "Compression",
+      "worksheets": [
+        {
+          "file": "Compression-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Compression-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -2973,6 +3073,21 @@
     },
     {
       "grade": "7",
+      "week": 25,
+      "topic": "Media pipelines",
+      "worksheets": [
+        {
+          "file": "Media-Pipelines-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Media-Pipelines-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "7",
       "week": 29,
       "topic": "Cyber basics",
       "worksheets": [
@@ -3334,6 +3449,21 @@
     {
       "grade": "8",
       "week": 24,
+      "topic": "Formats",
+      "worksheets": [
+        {
+          "file": "Formats-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Formats-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "8",
+      "week": 25,
       "topic": "Formats",
       "worksheets": [
         {
@@ -3723,6 +3853,21 @@
     },
     {
       "grade": "9",
+      "week": 25,
+      "topic": "Streaming systems",
+      "worksheets": [
+        {
+          "file": "Streaming-Systems-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Streaming-Systems-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "9",
       "week": 34,
       "topic": "Education tech",
       "worksheets": [
@@ -4092,6 +4237,21 @@
         },
         {
           "file": "Media-Systems-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "10",
+      "week": 25,
+      "topic": "Optimization",
+      "worksheets": [
+        {
+          "file": "Optimization-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Optimization-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -4473,6 +4633,21 @@
     },
     {
       "grade": "11",
+      "week": 25,
+      "topic": "Media infra",
+      "worksheets": [
+        {
+          "file": "Media-Infra-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Media-Infra-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "11",
       "week": 34,
       "topic": "EdTech business",
       "worksheets": [
@@ -4848,6 +5023,21 @@
     },
     {
       "grade": "12",
+      "week": 25,
+      "topic": "Media architecture",
+      "worksheets": [
+        {
+          "file": "Media-Architecture-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Media-Architecture-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "12",
       "week": 29,
       "topic": "Cyber strategy",
       "worksheets": [
@@ -5209,6 +5399,21 @@
     {
       "grade": "DC3A",
       "week": 24,
+      "topic": "Formatos",
+      "worksheets": [
+        {
+          "file": "Formatos-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Formatos-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3A",
+      "week": 25,
       "topic": "Formatos",
       "worksheets": [
         {
@@ -5592,6 +5797,21 @@
         },
         {
           "file": "Sistemas-Multimedia-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3B",
+      "week": 25,
+      "topic": "Sistemas de transmisión en continuo",
+      "worksheets": [
+        {
+          "file": "Sistemas-De-Transmision-En-Continuo-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Sistemas-De-Transmision-En-Continuo-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
