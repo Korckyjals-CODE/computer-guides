@@ -72,7 +72,7 @@ A tool learned from examples of red apples and yellow bananas. A green apple may
 
 **Do this:**
 
-1. Circle the fruit that is different from all the apple examples and may be harder to label: Yellow banana · Green apple.
+1. Circle the fruit whose color was not shown for that type of fruit in the examples and may be harder to label: Yellow banana · Green apple.
 
 2. Explain why showing green apples in the examples might help.
 
