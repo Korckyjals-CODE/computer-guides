@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T04:49:25Z",
+  "lastUpdated": "2026-12-27T04:52:42Z",
   "items": [
     {
       "grade": "1",
@@ -952,6 +952,31 @@
       ]
     },
     {
+      "grade": "1",
+      "week": 39,
+      "topic": "Challenge",
+      "worksheets": [
+        {
+          "file": "Challenge-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Challenge-Technical-Worksheet.html",
+          "type": "technical"
+        },
+        {
+          "file": "adapted/spanish/Desafio-Social-Worksheet.html",
+          "type": "social",
+          "locale": "es-adapted"
+        },
+        {
+          "file": "adapted/spanish/Desafio-Tecnica-Worksheet.html",
+          "type": "technical",
+          "locale": "es-adapted"
+        }
+      ]
+    },
+    {
       "grade": "2",
       "week": 1,
       "topic": "Devices at home",
@@ -1517,6 +1542,21 @@
         },
         {
           "file": "How-I-Use-Technology-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "2",
+      "week": 39,
+      "topic": "Fun challenge",
+      "worksheets": [
+        {
+          "file": "Fun-Challenge-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Fun-Challenge-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -2092,6 +2132,21 @@
       ]
     },
     {
+      "grade": "3",
+      "week": 39,
+      "topic": "Logic challenge",
+      "worksheets": [
+        {
+          "file": "Logic-Challenge-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Logic-Challenge-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
       "grade": "4",
       "week": 1,
       "topic": "Parts of a computer",
@@ -2657,6 +2712,21 @@
         },
         {
           "file": "Benefits-Of-Technology-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "4",
+      "week": 39,
+      "topic": "Problem challenge",
+      "worksheets": [
+        {
+          "file": "Problem-Challenge-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Problem-Challenge-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -3232,6 +3302,21 @@
       ]
     },
     {
+      "grade": "5",
+      "week": 39,
+      "topic": "System challenge",
+      "worksheets": [
+        {
+          "file": "System-Challenge-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "System-Challenge-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
       "grade": "6",
       "week": 1,
       "topic": "Types of computers",
@@ -3797,6 +3882,21 @@
         },
         {
           "file": "Technology-Pros-And-Cons-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "6",
+      "week": 39,
+      "topic": "Strategy challenge",
+      "worksheets": [
+        {
+          "file": "Strategy-Challenge-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Strategy-Challenge-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -4372,6 +4472,21 @@
       ]
     },
     {
+      "grade": "7",
+      "week": 39,
+      "topic": "Complex challenge",
+      "worksheets": [
+        {
+          "file": "Complex-Challenge-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Complex-Challenge-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
       "grade": "8",
       "week": 1,
       "topic": "Data vs information",
@@ -4937,6 +5052,21 @@
         },
         {
           "file": "Impact-Of-Technology-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "8",
+      "week": 39,
+      "topic": "Case study",
+      "worksheets": [
+        {
+          "file": "Case-Study-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Case-Study-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -5512,6 +5642,21 @@
       ]
     },
     {
+      "grade": "9",
+      "week": 39,
+      "topic": "Business case",
+      "worksheets": [
+        {
+          "file": "Business-Case-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Business-Case-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
       "grade": "10",
       "week": 1,
       "topic": "Architecture basics",
@@ -6077,6 +6222,21 @@
         },
         {
           "file": "Technology-And-Business-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "10",
+      "week": 39,
+      "topic": "System case",
+      "worksheets": [
+        {
+          "file": "System-Case-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "System-Case-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -6652,6 +6812,21 @@
       ]
     },
     {
+      "grade": "11",
+      "week": 39,
+      "topic": "Strategy case",
+      "worksheets": [
+        {
+          "file": "Strategy-Case-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Strategy-Case-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
       "grade": "12",
       "week": 1,
       "topic": "Evolution of computing",
@@ -7217,6 +7392,21 @@
         },
         {
           "file": "Technology-And-Humanity-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "12",
+      "week": 39,
+      "topic": "Capstone case",
+      "worksheets": [
+        {
+          "file": "Capstone-Case-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Capstone-Case-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -7792,6 +7982,21 @@
       ]
     },
     {
+      "grade": "DC3A",
+      "week": 39,
+      "topic": "Estudio de caso",
+      "worksheets": [
+        {
+          "file": "Estudio-De-Caso-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Estudio-De-Caso-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
       "grade": "DC3B",
       "week": 1,
       "topic": "Fundamentos de arquitectura",
@@ -8357,6 +8562,21 @@
         },
         {
           "file": "Tecnologia-Y-Negocios-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3B",
+      "week": 39,
+      "topic": "Caso de sistemas",
+      "worksheets": [
+        {
+          "file": "Caso-De-Sistemas-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Caso-De-Sistemas-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
