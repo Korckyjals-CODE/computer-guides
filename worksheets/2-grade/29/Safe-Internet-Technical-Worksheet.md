@@ -1,13 +1,12 @@
 # Safe Internet: Technical Worksheet
 
-**Grade 2 · Worksheet · About 25 minutes**
-
-Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.
+**Grade 2 · Worksheet · About 25 minutes**\
+*Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________\
+**Grade/Section:** _________________________\
 **Date:** _________________________
 
 ---
@@ -22,92 +21,106 @@ Work with pen and paper. Use color pencils if you like. You do not need a comput
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** In this worksheet you will learn how to stay safe on the internet. You will find out what is safe and what is not. You will learn what to look for and what to avoid when you use a computer or a tablet.
+**What you will learn:** **Safe internet** habits help protect you when using computers or tablets. Ask a trusted adult before using something unfamiliar.
 
 **Do this:**
 
-1. **Name 2 places** where you use the internet (e.g. at home, at school).
-   _________________________  _________________________
+1. Name two places where you might use the internet.
 
-2. **Draw or write** one thing that helps you know a website is okay to use.
-   (Draw here)
+   _________________________
+
+2. Draw or write one way you can check whether a website is okay to use.
+
+   ```
+   +-------------------------------------------+
+   |                                           |
+   +-------------------------------------------+
+   ```
 
 ---
 
 ## Part 2 – Safe vs unsafe websites (about 5 minutes)
 
-Some websites are **safe**. They are from grown-ups, school, or games you know. Some websites are **not safe**. A safe website may have a **lock** (padlock) near the address. When you are not sure, ask a grown-up.
-
-**Real-life scenario:** Maya wants to play a new game. A pop-up says "Click here for free games!" Her friend says to ask mom first. What should Maya do?
-
-**Discuss with a partner or think:** Why is it good to ask before clicking?
+Use websites approved by trusted adults or school. A **lock** icon, if shown, indicates a protected connection, not that the whole website is trustworthy. Ask when unsure.
 
 **Do this:**
 
-1. **Circle** the safe actions: *Ask a grown-up first*  *Click any pop-up*  *Use websites mom or dad said are okay*  *Click "You won!" buttons*
+1. Maya sees “Click here for free games!” Circle TWO safer actions: Ask a grown-up first · Click any pop-up · Use a website approved by a trusted adult · Click “You won!” buttons.
 
-2. **Draw a lock** in the box below to remember to look for it on safe websites.
-   (Draw here)
+2. Draw a lock to represent a protected connection, not a guarantee of safety.
+
+   ```
+   +-------------------------------------------+
+   |                                           |
+   +-------------------------------------------+
+   ```
 
 ---
 
 ## Part 3 – Links and pop-ups (about 5 minutes)
 
-**Links** take you to new places on the internet. **Pop-ups** are small windows that appear. Never click if you are not sure. A grown-up can help you decide.
+**Links** take you to new places online. **Pop-ups** are small windows that appear. Do not click unfamiliar ones. Ask a trusted adult.
 
-**Scenario:** A big button appears on the screen: "You won! Click here!" What should you do?
+**Do this:**
 
-**Critical thinking:** Why might someone make a button that says "You won!"? (Hint: Maybe they want you to click. Is that always good?)
+1. A button says “You won! Click here!” Why might someone want you to click it?
 
-_________________________
+   _________________________
 
-**Do this:** Write or draw what you would do if you saw "You won! Click here!":
-_________________________
-_________________________
+2. Write or draw what to do instead of clicking.
+
+   _________________________
 
 ---
 
-## Part 4 – Passwords and devices (about 4 minutes)
+## Part 4 – Passwords and devices (about 5 minutes)
 
-A **password** is like a key. Keep it secret. Do not tell friends. Use your device in safe places where grown-ups can see (e.g. the living room, not alone in your room with the door closed).
+A **password** is like a key. Keep it private; do not tell friends. Use devices where trusted adults can help. Lock the screen before leaving a shared device so others cannot use your session.
 
-**Do this:** Match the action to the situation. Draw a line or write the letter.
+**Do this:**
 
-| Situation | What to do |
-|-----------|------------|
-| Someone asks for your password | _________________________ |
-| You see something strange on the screen | _________________________ |
-| You have a password for a game | _________________________ |
+1. Match each situation to the best response. Write A, B or C. A: Keep it private and refuse. B: Stop clicking and ask an adult. C: Lock the screen.
 
-*Word bank:* Tell a grown-up  Keep it secret  Don't click
+| Situation | Letter |
+| --- | --- |
+| Someone asks for your password | _____ |
+| A strange pop-up appears | _____ |
+| You leave a shared classroom device | _____ |
 
 ---
 
 ## Part 5 – What to do when unsure (about 5 minutes)
 
-When something feels wrong or you do not know what to do, **stop** and **tell a grown-up**. You will not get in trouble. Grown-ups are there to help.
+When something feels wrong, stop and tell a trusted adult. They can help.
 
 **Do this:**
 
-1. **Fill in:** "If I see something strange on the internet, I will ______________."
+1. Finish the sentence: If I see something strange on the internet, I will...
+
    _________________________
 
-2. **Draw or write** the name of one grown-up you can tell (e.g. mom, dad, teacher).
-   (Draw here)
+2. Draw a trusted adult you could ask for help. Do not write their real name.
+
+   ```
+   +-------------------------------------------+
+   |                                           |
+   |                                           |
+   |                                           |
+   +-------------------------------------------+
+   ```
 
 ---
 
 ## Part 6 – Check what you learned (about 2 minutes)
 
-**Checklist.** Put a ✓ in the box when it is true for you.
+Put a ✓ in the box when the statement is true for you.
 
-- [ ] I know what a safe website looks like (e.g. lock, websites grown-ups said are okay).
-- [ ] I know not to click pop-ups I do not trust.
-- [ ] I know to keep my password secret.
-- [ ] I know to tell a grown-up when I am unsure or see something strange.
+- [ ] I recognize approved websites.
+- [ ] I know a secure connection is not proof of trust.
+- [ ] I avoid unknown pop-ups.
+- [ ] I keep passwords private.
+- [ ] I ask a trusted adult when unsure.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
----
-
-Worksheet on Safe Internet (Technical). Central topic: Safety. Main technology area: Internet safety basics.
+*Worksheet on Safe Internet (Technical). Central topic: Safe Internet. Main technology area: Internet safety basics.*

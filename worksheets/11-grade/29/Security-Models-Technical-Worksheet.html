@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Security models: Technical Worksheet – 11</title><style>:root{--theme:#0d5a7c;--tint:#e3edf2}
+* {box-sizing:border-box}
+body {font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;max-width:700px;margin:0 auto;padding:1rem 1.5rem;color:#1a1a1a;line-height:1.5;background:#fff}
+h1 {font-size:1.5rem;color:var(--theme);border-bottom:3px solid var(--theme);padding-bottom:.25rem;margin:0 0 .4rem}
+.subtitle {font-size:.9rem;color:#555;margin:0 0 .75rem}
+h2 {font-size:1.1rem;color:var(--theme);margin:1rem 0 .45rem}
+.time {font-size:.85rem;font-weight:normal;color:#666}
+.intro-box {background:var(--tint);border-left:4px solid var(--theme);padding:.55rem .85rem;margin:.7rem 0}
+.intro-box ul {margin:.25rem 0 0 1.1rem;padding:0}
+.part {page-break-inside:avoid;break-inside:avoid}
+p {margin:.35rem 0 .6rem}
+ol {margin:.3rem 0 .6rem;padding-left:1.5rem}
+ol li {margin:.35rem 0 .55rem}
+table {width:100%;border-collapse:collapse;margin:.55rem 0;font-size:.95rem;page-break-inside:avoid;break-inside:avoid}
+th,td {border:1px solid #bbb;padding:.4rem .55rem;text-align:left;vertical-align:top}
+th {background:var(--tint)}
+td:has(.fill-line) {min-width:6rem}
+.fill-line {display:block;border-bottom:1px solid #999;min-height:1.65em;margin:.25rem 0}
+.sketch-box {border:2px solid #999;min-height:225px;margin:.5rem 0;background:#fafafa}
+.mini-sketch {min-height:78px;}
+.scenario-box {border-left:3px solid var(--theme);background:#f5f5f5;padding:.45rem .8rem;margin:.55rem 0}
+.student-info {display:grid;grid-template-columns:auto 1fr;gap:.15rem 1rem;align-items:baseline;margin:.65rem 0;padding:.5rem .8rem;background:#f5f5f5;border-radius:4px;font-size:.95rem}
+.student-info .fill-line {margin:0;min-height:1.3em}
+.checklist {list-style:none;padding-left:0;margin:.35rem 0}
+.checklist li {margin:.35rem 0}
+.footer {margin-top:.9rem;font-size:.8rem;color:#666;page-break-before:avoid;break-before:avoid}
+.sheet {margin:0 auto}
+.picto-row {display:flex;gap:.6rem;margin:.5rem 0;align-items:stretch;break-inside:avoid}
+.choice {flex:1;min-width:0;border:2px solid #aaa;border-radius:6px;text-align:center;padding:.4rem .25rem;background:white}
+.choice svg {width:72px;height:72px;stroke:var(--theme);fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.choice .label {display:block;font-weight:600;font-size:1rem}
+.big-circle {display:inline-block;width:1.2em;height:1.2em;border:2px solid var(--theme);border-radius:50%;vertical-align:middle}
+.adapted .sketch-box {min-height:230px}
+.adapted h2 {margin:.7rem 0 .4rem}
+@page {size:letter;margin:.5in}
+@media print {body{padding:.5rem} .sheet:first-child{line-height:1.38} .sheet:first-child h2{margin:.65rem 0 .35rem} .sheet:first-child .subtitle{margin-bottom:.4rem} .sheet:first-child .student-info{padding:.35rem .6rem;margin:.4rem 0} .sheet:first-child .intro-box{padding:.4rem .65rem;margin:.45rem 0} .sheet:first-child p{margin:.25rem 0 .45rem} .sheet:first-child ol{margin:.2rem 0 .35rem} .sheet:first-child ol li{margin:.2rem 0 .35rem} .sheet:first-child .fill-line{min-height:1.35em;margin:.12rem 0} .sheet:first-child th,.sheet:first-child td{padding:.28rem .45rem} .sheet:first-child table{margin:.35rem 0} .sheet:not(:last-child){break-after:page;page-break-after:always} h2{break-after:avoid;page-break-after:avoid} .intro-box,table,.part,.scenario-box,.sketch-box,.checklist-wrapper,.picto-row{break-inside:avoid;page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style></head><body>
+<div class="sheet"><h1>Security models: Technical Worksheet</h1><p class="subtitle"><strong>Grade 11 · Worksheet · About 25 minutes</strong><br>Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.</p><div class="student-info"><strong>Name:</strong><span class="fill-line"></span><strong>Grade/Section:</strong><span class="fill-line"></span><strong>Date:</strong><span class="fill-line"></span></div><div class="intro-box"><strong>How to use this worksheet</strong><ul><li>Do the parts <strong>in order</strong> from top to bottom.</li><li>Each part has a <strong>time</strong> so you know how long to spend.</li><li>Read every instruction before you write. You can do this on your own.</li></ul></div>
+<section class="part"><h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2><p><strong>What you will learn:</strong> <strong>Security models</strong> describe rules for protecting information and deciding who may access it. Access control should match a person’s authorized task, not merely the fact that they have an account.</p><p><strong>Do this:</strong></p><ol><li>Name one action that should require authorization in a fictional document library.<span class="fill-line"></span></li></ol></section>
+<section class="part"><h2>Part 2 – Confidentiality, integrity and availability <span class="time">(about 5 minutes)</span></h2><p><strong>Confidentiality</strong> protects information from unauthorized access. <strong>Integrity</strong> protects against unauthorized or unintended changes. <strong>Availability</strong> means authorized people can access resources when needed.</p><table><thead><tr><th scope="col">Concern</th><th scope="col">Security goal</th></tr></thead><tbody><tr><td>Private file exposed to unauthorized readers</td><td><span class="fill-line"></span></td></tr><tr><td>An official record changes incorrectly</td><td><span class="fill-line"></span></td></tr><tr><td>Authorized users cannot open a needed service</td><td><span class="fill-line"></span></td></tr></tbody></table><p><strong>Do this:</strong></p><ol><li>Classify each concern as Confidentiality, Integrity or Availability.</li></ol></section>
+</div><div class="sheet">
+<section class="part"><h2>Part 3 – Use role-based access <span class="time">(about 5 minutes)</span></h2><p><strong>Role-based access control</strong> assigns permissions according to responsibilities. <strong>Least privilege</strong> means giving only the permissions needed for a task.</p><div class="scenario-box"><strong>Real-life scenario:</strong> A fictional club archive has three roles: reader can view approved records; editor can view approved records and update drafts; supervisor can view approved records and approve publication. All actions not expressly permitted by these rules are denied.</div><table><thead><tr><th scope="col">Role</th><th scope="col">View approved record</th><th scope="col">Update draft</th><th scope="col">Approve publication</th></tr></thead><tbody><tr><td>Reader</td><td><span class="fill-line"></span></td><td><span class="fill-line"></span></td><td><span class="fill-line"></span></td></tr><tr><td>Editor</td><td><span class="fill-line"></span></td><td><span class="fill-line"></span></td><td><span class="fill-line"></span></td></tr><tr><td>Supervisor</td><td><span class="fill-line"></span></td><td><span class="fill-line"></span></td><td><span class="fill-line"></span></td></tr></tbody></table><p><strong>Do this:</strong></p><ol><li>Complete the permissions using Allow or Deny for each role.</li></ol></section>
+<section class="part"><h2>Part 4 – Identify complementary controls <span class="time">(about 5 minutes)</span></h2><p>Different safeguards address different problems. Access controls limit permitted actions; version history can support checking changes; backups support restoring data after loss.</p><p><strong>Do this:</strong></p><ol><li>Suggest one control for review of incorrect changes and one for recovery after loss.<span class="fill-line"></span><span class="fill-line"></span></li><li>Explain why permission controls and backups are not interchangeable.<span class="fill-line"></span></li></ol></section>
+</div><div class="sheet">
+<section class="part"><h2>Part 5 – Map a security model <span class="time">(about 5 minutes)</span></h2><p>A useful model connects roles, assets, permissions, verification and recovery. It should be possible to explain which actions are permitted and why.</p><p><strong>Do this:</strong></p><ol><li>Draw a role-to-permission map for the club archive and add a backup and review route.<div class="sketch-box"></div></li><li>Write one example of an action a reader should not be able to perform.<span class="fill-line"></span></li></ol></section>
+<section class="part checklist-wrapper"><h2>Part 6 – Check what you learned <span class="time">(about 2 minutes)</span></h2><p>Put a ✓ in the box when the statement is true for you.</p><ul class="checklist"><li>□ I can explain a security model.</li><li>□ I can distinguish confidentiality, integrity and availability.</li><li>□ I can apply role-based permissions.</li><li>□ I can distinguish prevention and recovery controls.</li><li>□ I can sketch an access-control model.</li></ul><p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p><p class="footer">Worksheet on Security models (Technical). Central topic: Security models. Main technology area: Security models and access-control principles.</p></section></div></body></html>

@@ -1,7 +1,13 @@
 # Cyber Strategy: Social Worksheet
 
-**Grade 12 · Worksheet · About 25 minutes**  
+**Grade 12 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
+
+---
+
+**Name:** _________________________\
+**Grade/Section:** _________________________\
+**Date:** _________________________
 
 ---
 
@@ -15,112 +21,116 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **cyber strategy** is not only about technology. It also involves **people**, **policies**, **culture**, and **ethics**. In this worksheet you will learn about the social side of cyber strategy: how human behaviour affects security, who is responsible for protecting data, and what ethical choices we face online.
+**What you will learn:** A **cyber strategy** involves technology, people, policy, culture and ethics. Shared responsibility helps protect information.
 
 **Do this:**
 
-1. **In one sentence**, what is the “social” side of cyber strategy?
+1. Describe the social side of cyber strategy in one sentence.
 
-   _________________________________________  
-   _________________________________________
+   _________________________
 
-2. **Name two social elements** of cyber strategy that you will learn in this worksheet.
+2. Name two social elements of cyber strategy.
 
-   - 1. _________________________  2. _________________________
+   _________________________
 
 ---
 
 ## Part 2 – Human factors in security (about 5 minutes)
 
-**Human factors** in security mean how people’s behaviour affects safety. People make mistakes, trust too easily, or ignore warnings. **Phishing** is when attackers trick people into clicking links or giving passwords by pretending to be someone trustworthy. Training and awareness help, but they are not enough by themselves.
+**Human factors** describe how people interact with technology. **Phishing** uses deceptive requests for information or action. Training and safeguards work together.
 
-**Real-life scenario:** An employee at a company receives an email that looks like it is from the IT department. It says “Your password expires in 24 hours. Click here to update.” The employee clicks, enters their password, and within hours the company’s systems are breached. Customer data is stolen.
+**Real-life scenario:** A fictional employee receives an unexpected request for credentials that claims to come from IT.
 
 **Do this:**
 
-1. **List 2 things** the employee could have done differently to avoid falling for the phishing email.
+1. List two safe actions before acting on the request.
 
-   - 1. _________________________________________
-   - 2. _________________________________________
+   _________________________
 
-2. **Discuss with a partner or reflect in writing:** What could the organization do differently to reduce the chance of this happening? (Think beyond blaming the employee.)
+2. Suggest one organizational safeguard.
 
-   _________________________________________  
-   _________________________________________
+   _________________________
 
 ---
 
 ## Part 3 – Policy and responsibility (about 5 minutes)
 
-Who is responsible when something goes wrong? **Individuals** (e.g. using strong passwords, not sharing credentials), **organizations** (e.g. training, policies, technical controls), and **governments** (e.g. laws, standards) all play a role. Responsibility is often shared.
+**Individuals**, **organizations** and **governments** all play a role in security through their choices, safeguards, policies or applicable rules. Responsibility is often shared.
 
-**Scenario:** A student’s school account is hacked. The attacker posts embarrassing messages. The student used the same password on several sites, including one that was breached. The school did not require two-factor authentication.
+**Real-life scenario:** A fictional student reuses a password on different services. One service reports a breach, and the school did not require a second sign-in factor.
 
-**Do this:** Fill in the table. For each party, write one thing they could have done to reduce the risk.
-
-| Party | What they could have done |
-|-------|---------------------------|
+| Party | Action |
+| --- | --- |
 | The student | _____ |
 | The school | _____ |
-| (Optional) A company whose site was breached | _____ |
+| The service operator | _____ |
 
-**Critical thinking:** Who do you think bears more responsibility in this case—the student or the school? In one sentence, explain why.
+**Do this:**
 
-_________________________________________
+1. Suggest a risk-reduction action for each party.
+
+2. Explain why responsibility should not be assigned using only the student’s mistake.
+
+   _________________________
 
 ---
 
 ## Part 4 – Ethical dilemmas (about 5 minutes)
 
-**Ethics** in cyber security are about what is right or wrong when we use or protect technology. Sometimes there is no clear answer.
+A **vulnerability** is a weakness that could cause harm. Responsible disclosure means notifying an authorized contact without accessing private records, exploiting the issue or sharing sensitive details publicly.
 
-**Scenario:** You discover a serious **vulnerability** (a weakness that attackers could exploit) in a popular app that millions of people use. You could: (A) Report it quietly to the company, (B) Sell information about it to the highest bidder, or (C) Say nothing and hope no one finds it.
+**Real-life scenario:** A student notices a possible weakness in a fictional school app during approved ordinary use.
 
 **Do this:**
 
-1. **Which option would you choose?** Circle A, B, or C.
+1. Choose the responsible action: publish private details · report privately through an authorized channel · try to access more records.
 
-2. **Discuss with a partner or reflect in writing:** What are the trade-offs of each option? Who benefits or is harmed by each?
+2. Explain who benefits from responsible reporting and what harm the other actions could cause.
 
-   _________________________________________  
-   _________________________________________
+   _________________________
 
-3. **In one sentence**, why did you choose your option?
-
-   _________________________________________
+   _________________________
 
 ---
 
 ## Part 5 – Organizational culture (about 5 minutes)
 
-**Security culture** means that everyone in an organization values and practices security—not because they fear punishment, but because it matters. A **blame culture** is when people hide mistakes because they are afraid of being blamed. In a blame culture, security incidents may go unreported, and lessons are not learned.
+A **security culture** encourages people to protect information and report problems. A blame culture may discourage reporting, delay support and prevent learning.
 
 **Do this:**
 
-1. **In one sentence**, why might a blame culture make security worse?
+1. Explain why a blame culture could make security worse.
 
-   _________________________________________
+   _________________________
 
-2. **Design 2–3 actions** a company could take to build a stronger security culture. (e.g. reward people for reporting suspicious emails, run regular training, make it easy to ask questions.)
+2. Draw a reporting process with a person reporting, an authorized reviewer, and a feedback or support step.
 
-   - 1. _________________________________________
-   - 2. _________________________________________
-   - 3. _________________________________________
+   ```
+   +-------------------------------------+
+   |                                     |
+   |                                     |
+   |                                     |
+   +-------------------------------------+
+   ```
+
+3. Write one action that promotes a stronger security culture.
+
+   _________________________
 
 ---
 
 ## Part 6 – Check what you learned (about 2 minutes)
 
-**Checklist.** Put a ✓ in the box when it is true for you.
+Put a ✓ in the box when the statement is true for you.
 
 - [ ] I know what the social side of cyber strategy involves (people, policy, culture, ethics).
-- [ ] I understand human factors in security (e.g. phishing, awareness).
-- [ ] I understand how responsibility is shared (individual, organization, government).
-- [ ] I have thought about ethical choices in cyber security.
+- [ ] I understand human factors in security (phishing and awareness).
+- [ ] I understand shared responsibility.
+- [ ] I can explain responsible disclosure.
 - [ ] I understand the difference between security culture and blame culture.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
 ---
 
-*Worksheet on Cyber Strategy (Social). Central topic: Cyber strategy. Main technology area: Policy / Human factors in security.*
+*Worksheet on Cyber Strategy (Social). Central topic: Cyber Strategy. Main technology area: Policy and human factors in security.*
