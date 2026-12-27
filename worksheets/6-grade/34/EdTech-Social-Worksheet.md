@@ -1,7 +1,13 @@
 # EdTech: Social Worksheet
 
-**Grade 6 · Worksheet · About 25 minutes**  
+**Grade 6 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
+
+---
+
+**Name:** _________________________\
+**Grade/Section:** _________________________\
+**Date:** _________________________
 
 ---
 
@@ -15,98 +21,90 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** School technology affects **people**, not just screens. In this worksheet you will think about **fair access** (who can use devices and when), **respect and privacy** around classmates’ work, **honesty** when you turn in digital assignments, and **healthy habits** so learning technology helps you without hurting focus or well-being.
+**What you will learn:** **EdTech** (educational technology) uses digital tools to support learning. It affects people as well as screens. Fair access means helping learners participate when devices or internet access are limited. Respect also includes privacy, honest work and healthy study habits.
 
 **Do this:**
 
-1. **Do you share devices or Wi-Fi with others at home?** Circle: Often · Sometimes · Rarely
-
-2. **Write one way** digital schoolwork could feel unfair if people have different resources at home.
+1. Give one reason that a fictional class might offer both a digital and a paper version of the same activity.
 
    _________________________
 
 ---
 
-## Part 2 – Fair access and patience (about 5 minutes)
+## Part 2 – Plan fair turns (about 5 minutes)
 
-Not everyone has the same **device**, **quiet space**, or **internet** at home. At school, **computer carts** and lab seats are often shared. **Fair access** means taking turns, following time limits, and not judging people for what they do or do not have.
+A fictional classroom has one free computer and two learners who each need 10 minutes to finish a task. There are 25 minutes available. Equal turns and a clear transition can help both learners complete their work.
 
-**Real-life scenario:** Two students need to finish the same online practice before lunch. There is one free computer. They agree: each gets 10 minutes, then they switch. They both finish on time.
+**Do this:**
 
-**Discuss with a partner or reflect in writing:** Why are agreements and turns important when technology is limited? What could go wrong if one person hogs the device?
+1. Plan the two turns and calculate how many minutes remain for a transition. Explain one rule that would help the learners share fairly.
 
-**Do this:** List **two** fair rules your class could use when sharing devices or stations.
+   _________________________
 
-1. _________________________
+   _________________________
 
-2. _________________________
-
----
-
-## Part 3 – Respect and privacy on screens (about 5 minutes)
-
-A classmate’s screen may show **grades**, **messages**, or **personal information**. Looking without permission is not respectful. **Ask before you look** or touch someone else’s device. In **comments** or **chat**, use a calm tone and the same kindness you would use face to face.
-
-**Real-life scenario:** During independent work, Jordan leans over to “help” and reads Riley’s answers without asking. Riley feels exposed and upset. The teacher reminds everyone: ask first, and keep your eyes on your own work unless you are invited to collaborate.
-
-**Critical thinking:** How is “peeking” at a screen similar to or different from reading someone’s paper on a desk without permission?
-
-_________________________
-
-**Do this:** Write one **respectful** sentence you could post in a class discussion when you disagree with someone’s idea.
-
-_________________________________________
+   _________________________
 
 ---
 
-## Part 4 – Honesty and collaboration (about 5 minutes)
+## Part 3 – Respect privacy (about 5 minutes)
 
-**Your own work** means ideas and answers you understand and can explain. Sometimes teachers allow **group submissions** or **partners**—that is collaboration when the rules say so. Copying answers you do not understand, or logging in as someone else, breaks **trust** and **academic honesty**.
+A classmate's screen may show private grades, answers or messages. Being invited to help with one task does not mean permission to read unrelated information.
 
-**Real-life scenario:** A friend messages: “Send me a photo of your worksheet upload so I can copy it fast.” You know the teacher asked for individual work. Saying **no** and offering to explain a step instead protects both of you.
+**Do this:**
 
-**Discuss with a partner or reflect in writing:** How can you help a friend **without** doing their assignment for them?
+1. A learner sees a peer's answer by accident. Write one respectful action and one sentence offering help without reading private work.
 
-**Do this:** Circle the best response when you feel pressured to share your finished file. Then explain in one sentence why.
+   _________________________
 
-- A) Send the file so they stay your friend  
-- B) Say no and suggest they ask the teacher for extra help  
-- C) Change a few words so it looks different  
-
-**Why:** _________________________
+   _________________________
 
 ---
 
-## Part 5 – Group work, breaks, and trusted adults (about 5 minutes)
+## Part 4 – Choose honest help (about 5 minutes)
 
-In **group EdTech** projects, fair teams agree on roles (who researches, who writes, who presents). One person should not do everything in the app while others watch. **Short breaks** (stretch, water, eyes off the screen) can help focus. If someone bullies you online, asks for your **password**, or shares something that scares you, tell a **trusted adult** at school or home.
+Individual work should reflect the learner's own thinking. When the teacher allows collaboration, learners may discuss methods under the agreed rules. Copying a finished response is different from explaining a method.
 
-**Real-life scenario:** For a slide deck, one student creates every slide while teammates chat. Before the next class, the group agrees on a checklist: each person owns one section and initials the notes in the shared plan.
+**Do this:**
 
-**Discuss with a partner or reflect in writing:** Why is it unfair if one person does almost all the digital work in a group? How does that hurt learning for everyone?
+1. A classmate asks for an answer file for an individual assignment. Write two responses: one that sets a respectful boundary and one that offers allowed help.
 
-**Do this:** Fill in the table.
+   _________________________
 
-| Question | Your answer |
-|----------|-------------|
-| One sign that group work on EdTech is **unfair** | _________________________ |
-| One **healthy break** habit you can use during long screen tasks | _________________________ |
-| One **trusted adult** you could tell if something online at school felt unsafe | _________________________ |
+   _________________________
+
+---
+
+## Part 5 – Plan healthy teamwork (about 5 minutes)
+
+Fair teams share roles and opportunities. Short breaks and agreed work times can support concentration. A trusted adult can help when online behavior feels unsafe or someone asks for private sign-in information.
+
+**Do this:**
+
+1. Sketch a group work plan for three fictional learners. Assign three roles, one rotation rule, one break and one safe way to ask for help.
+
+   ```
+   +-------------------------------------------+
+   |                                           |
+   |                                           |
+   |                                           |
+   +-------------------------------------------+
+   ```
 
 ---
 
 ## Part 6 – Check what you learned (about 2 minutes)
 
-**Checklist.** Put a ✓ in the box when it is true for you.
+Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can explain why fair access and turns matter when technology is shared.
-- [ ] I know to respect privacy on classmates’ screens and in class chat.
-- [ ] I understand the difference between honest help and copying someone else’s work.
-- [ ] I can describe one fair way to share roles in a group EdTech task.
-- [ ] I know when to take a break and when to ask a trusted adult for help.
+- [ ] I can explain why fair device access matters.
+- [ ] I can plan fair turns with limited resources.
+- [ ] I can respect classmates' digital privacy.
+- [ ] I can distinguish permitted help from copying.
+- [ ] I can propose healthy and safe group routines.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
 ---
 
-*Worksheet on EdTech. Central topic: People, fairness, and well-being with school technology. Main technology area: Digital citizenship / Educational technology.*
+*Worksheet on EdTech (Social). Central topic: EdTech. Main technology area: Educational technology, fairness and responsible use.*

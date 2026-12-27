@@ -1,12 +1,12 @@
 # Systems: Social Worksheet
 
-**Grade 4 · Worksheet · About 25 minutes**  
+**Grade 4 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________\
+**Grade/Section:** _________________________\
 **Date:** _________________________
 
 ---
@@ -21,112 +21,96 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Systems are not only machines. A **social system** is a group of people, rules, and actions working together. In this worksheet, you will learn how systems in school and community depend on fairness, communication, and responsibility.
+**What you will learn:** A **social system** combines people, rules and actions to achieve a purpose. School systems work better when people understand roles and have fair access.
 
 **Do this:**
-1. **Write one social system** you know (e.g. classroom routines, library checkout, bus line).  
+
+1. Explain how a classroom library depends on more than the books themselves.
+
    _________________________
-2. **In one sentence**, explain why people must follow shared rules in that system.  
-   _________________________________________  
-   _________________________________________
 
 ---
 
-## Part 2 – Roles and rules in a system (about 5 minutes)
+## Part 2 – Roles in a system (about 5 minutes)
 
-In a social system, people have **roles** (what each person does) and **rules** (how the system works). If roles are unclear, people get confused. If rules are ignored, the system becomes unfair.
+A classroom cleanup system has roles: return books, tidy supplies and check progress. If one role is not done, others may need extra work.
 
-**Real-life scenario:** In a classroom cleanup system, one student puts away books, another wipes tables, and another checks the floor. One student refuses to do their role, so others have to do extra work.
+**Do this:**
 
-**Discuss with a partner or reflect in writing:** How does one person not doing their role affect everyone else?
+1. Suggest what a team should do if a learner needs help completing a role.
 
-**Do this:** Match each role with the best responsibility.
+   _________________________
 
-| Role | Responsibility |
-|------|----------------|
-| Librarian helper | _____ |
-| Bus monitor | _____ |
-| Classroom materials helper | _____ |
+2. Why could rotating roles be fair?
 
-*Word bank:* Checks that line order is fair · Returns and organizes books · Distributes and collects shared supplies
+   _________________________
 
 ---
 
-## Part 3 – Fairness and access (about 5 minutes)
+## Part 3 – Fair access (about 5 minutes)
 
-A good system gives people fair access. Fair does not always mean exactly the same. It means the rules help everyone participate safely and respectfully.
+A shared device list can show who is next. A system should allow equal opportunity and appropriate support when needed.
 
-**Scenario:** The drinking fountain line has no order. Taller students move ahead, and younger students wait too long.
+**Do this:**
 
-**Critical thinking:** What is the difference between “fast for some” and “fair for all”?
+1. Choose a helpful rule.
 
-_________________________________________  
-_________________________________________
-
-**Do this:** Create 3 rules to make the fountain line system fair.
-1. _________________________________________
-2. _________________________________________
-3. _________________________________________
+| Situation | Circle one |
+| --- | --- |
+| Two learners need one tablet | Take turns / Let one keep it |
+| A learner needs assistance | Ignore them / Offer approved help |
+| A turn ends | Pass device as agreed / Keep it |
 
 ---
 
-## Part 4 – Communication inside systems (about 5 minutes)
+## Part 4 – Communication (about 5 minutes)
 
-Social systems work best when communication is clear. People need to know what to do, when to do it, and who to ask for help. Poor communication causes mistakes and frustration.
+If a schedule changes and only some people hear, others may go to the wrong place. Clear communication through approved channels helps.
 
-**Real-life scenario:** The school announces a schedule change, but not all students hear it. Some classes go to the wrong place.
+**Do this:**
 
-**Do this:** Fill in the table with one clear communication action for each case.
+1. Write two ways a school could communicate a schedule change clearly.
 
-| Situation | Clear communication action |
-|----------|-----------------------------|
-| New homework deadline | _____ |
-| Fire drill instructions | _____ |
-| Group project task division | _____ |
+   _________________________
 
-**Discussion question:** Why should important messages be repeated in more than one way (for example, spoken + written)?
+   _________________________
 
-_________________________________________  
-_________________________________________
+   _________________________
 
 ---
 
-## Part 5 – Improving a social system (about 5 minutes)
+## Part 5 – Improve a social system (about 5 minutes)
 
-Social systems can be improved when people observe problems, listen to others, and test better ideas. Improvement should help the group, not only one person.
+A fictional school has a slow system for lending play equipment. Some learners get little time to use it. Clear roles, fair turns and a simple record can help.
 
-**Scenario:** Recess equipment checkout is slow. Some students get the ball very late and have little play time.
+**Do this:**
 
-**Critical thinking activity:** Propose two improvement ideas and evaluate which one is better for most students.
+1. Draw a revised checkout plan showing roles, turn order and a way to request help. Use fictional roles instead of names.
 
-1. Idea A: _________________________  
-2. Idea B: _________________________
+   ```
+   +-------------------------------------------+
+   |                                           |
+   |                                           |
+   |                                           |
+   +-------------------------------------------+
+   ```
 
-Which idea should the school try first, and why?
+2. How would you check whether it became fairer?
 
-_________________________________________  
-_________________________________________
-
-**Do this:** Circle the main value of your best idea.
-- Fairness
-- Speed
-- Safety
-- Teamwork
+   _________________________
 
 ---
 
 ## Part 6 – Check what you learned (about 2 minutes)
 
-**Checklist.** Put a ✓ in the box when it is true for you.
+Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can explain a social system as people, roles, and rules working together.
-- [ ] I understand how one person’s actions can affect the whole group.
-- [ ] I can suggest rules that improve fairness and access.
-- [ ] I can identify clear communication actions in a system.
-- [ ] I can compare ideas to improve a social system.
+- [ ] I explain roles and rules.
+- [ ] I recognize fair access.
+- [ ] I communicate changes clearly.
+- [ ] I support shared responsibility.
+- [ ] I plan a fair improvement.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
----
-
-*Worksheet on Systems (Social). Central topic: Systems. Main technology area: System thinking / Social impact.*
+*Worksheet on Systems (Social). Central topic: Systems. Main technology area: School systems and fairness.*

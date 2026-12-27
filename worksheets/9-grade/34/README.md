@@ -1,39 +1,30 @@
-# Education Tech – Worksheets (Grade 9, Week 34)
+# Education Tech – Grade 9, Week 34
 
-## For the teacher
-
-- **Use:** Use these worksheets **whenever** the topic of education technology fits your curriculum. They are self-contained learning activities, not tied to a specific computer project.
-- **Format:** Students work **offline**, with **pen and paper** (and color pencils if you like). No computer or internet needed.
-- **Time:** About **25 minutes** per worksheet. Each part has a suggested time (roughly 3–6 minutes) so students can pace themselves.
-- **Guidance:** The text is written so that students can complete it **on their own**; no teacher guidance is required during the activity.
-- **Standalone value:** Each worksheet teaches on its own. No computer project is required; optional hands-on activities may complement them if you choose.
-
-## Files
-
-### Worksheet 1 – Technical
-
-- **Education-Tech-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Education-Tech-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
-
-### Worksheet 2 – Social
-
-- **Education-Tech-Social-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Education-Tech-Social-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+**Use:** Whenever the topic is taught, in two independent sessions. **Format:** Offline, pen and paper; about 25 minutes per worksheet. **Guidance:** Self-guided and self-contained, not tied to a computer project. Print on Letter paper without browser headers or footers.
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
+- I can distinguish a single-purpose app from a learning platform.
+- I can identify roles and appropriate permissions.
+- I can trace and verify a record across services.
+- I can explain backup and accessibility checks.
+- I can diagram a secure, accessible learning workflow.
 
-- Describe **education technology (EdTech)** as systems schools use to deliver courses, collect work, give feedback, and communicate.
-- Compare a **learning platform** (hub with many connected parts) to a **single-purpose learning app**.
-- Explain **accounts** and **roles** (e.g. student, teacher, administrator) and why **school sign-in** is used instead of many separate passwords when possible.
-- Identify kinds of **data** created during normal use (submissions, messages, logs) and why **permissions**, **visibility rules**, and **backups** matter.
-- Recognize basics of **accessibility** (captions, readable text, keyboard-friendly design) and **security hygiene** (strong passwords, phishing awareness) in school contexts.
+### Social
+- I can explain how access affects participation.
+- I can assess fairness of learning measures.
+- I can recommend privacy-respecting responses.
+- I can distinguish permitted help from academic dishonesty.
+- I can propose a balanced digital-learning policy.
 
-### Social worksheet
+## Files
 
-- Discuss **equity and access** when learning depends on devices, connectivity, time, and language support.
-- Analyze **privacy and boundaries** around classmates’ screens, screenshots, and what organizations may collect at a high level.
-- Apply **participation norms** for chats, comments, and group work in digital learning spaces.
-- Reflect on **academic integrity** when using digital help (including generative tools) and how to show your own thinking fairly.
-- Name strategies for **well-being and attention** (breaks, notifications, social comparison) while using learning technology.
+HTML: browser printing; MD: editable source text; PDF (where listed): print-ready Letter format.
+
+- `Education-Tech-Technical-Worksheet.html`
+- `Education-Tech-Technical-Worksheet.md`
+- `Education-Tech-Technical-Worksheet.pdf`
+- `Education-Tech-Social-Worksheet.html`
+- `Education-Tech-Social-Worksheet.md`
+- `Education-Tech-Social-Worksheet.pdf`

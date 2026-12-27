@@ -1,15 +1,17 @@
 # LMS Idea: Social Worksheet
 
-**Grade 5 · Worksheet · About 25 minutes**  
-Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.
+**Grade 5 · Worksheet · About 25 minutes**\
+*Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________ **Grade/Section:** _________________________ **Date:** _________________________
+**Name:** _________________________\
+**Grade/Section:** _________________________\
+**Date:** _________________________
 
 ---
 
-### How to use this worksheet
+## How to use this worksheet
 
 - Do the parts **in order** from top to bottom.
 - Each part has a **time** so you know how long to spend.
@@ -19,118 +21,95 @@ Work with pen and paper. Use color pencils if you like. You do not need a comput
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** When classes use a **learning platform**, people still make choices about **respect**, **honesty**, **privacy**, and **kindness**. This worksheet helps you think about how your words and actions affect classmates and teachers online—not about clicking buttons, but about **being a good digital citizen** in spaces where school work and conversations happen.
+**What you will learn:** An **LMS** (learning management system) helps people organize schoolwork and communicate. It is a learning space, so respect, honesty, privacy and kindness matter.
 
 **Do this:**
 
-1. Write one **goal** you have for yourself in online class spaces this year (one short sentence).  
-   _______________________________
+1. Write one reason respectful communication helps a class learn.
 
-2. Circle the word that fits best for you right now: I feel **confident** / **curious** / **nervous** about posting in class discussions.
+   _________________________
 
 ---
 
-## Part 2 – Respect in comments and replies (about 5 minutes)
+## Part 2 – Respect in comments (about 5 minutes)
 
-**Tone** is how your message *sounds* to others. ALL CAPS can sound like shouting. Short replies like “Whatever” can sound rude, even if you did not mean that. **Clear, calm** sentences help teachers and peers understand you.
+Online messages can lack the tone of face-to-face speech. Describe the problem politely rather than attacking someone.
 
 **Do this:**
 
-1. Rewrite this comment so it sounds **respectful** and **clear** (you may add a greeting or “please”):
+1. Circle the useful reply: “Your answer is awful.” · “Can you explain how you got this answer?”
 
-   > Original: “This is stupid and nobody gets it.”
+2. Rewrite a fictional message “This is impossible” into a respectful request for help.
 
-   Your improved version:  
-   _______________________________  
-   _______________________________
-
-2. **Discussion (2–3 sentences):** Why is respectful tone especially important when the other person cannot see your face?
-
-___________________________  
-___________________________  
-___________________________  
+   _________________________
 
 ---
 
-## Part 3 – Honesty with your work (about 5 minutes)
+## Part 3 – Honest work (about 5 minutes)
 
-On a learning platform, it can be tempting to copy a classmate’s file, share answers in a private chat, or let someone else log in as you. Those choices break **trust** and often break **school rules**. **Honest work** means the ideas and answers you submit are fairly yours, with allowed help (like your teacher or family explaining a *concept*, not giving you every answer).
-
-**Real-life scenario**
-
-> A friend messages you: “Send me your essay doc; I’ll change a few words so it’s ‘different.’”
+Honest work means doing your own thinking, following teacher rules about help, and acknowledging appropriate sources. Do not share logins or copy someone else's answers.
 
 **Do this:**
 
-1. Write what **you** would say or do. Then write **one consequence** (for you, your friend, or the class) if everyone cheated this way.
+1. Choose the responsible response.
 
-   - What I would say or do: _______________________________  
-   - One consequence: _______________________________
-
-2. Circle **True** or **False:** Getting “help” that writes the whole assignment for you is still *your* learning. **True** / **False**
+| Situation | Circle one |
+| --- | --- |
+| Friend asks for your login | Keep it private / Share it |
+| Tool offers full answer against class rules | Copy it / Ask teacher |
+| A source helps explain a concept | Acknowledge it as required / Claim you made it up |
 
 ---
 
-## Part 4 – Privacy and what not to share (about 5 minutes)
+## Part 4 – Private information (about 5 minutes)
 
-**Personal information** includes your full name with address, phone numbers, passwords, family payment details, and embarrassing stories about others. Class spaces are **school spaces**, not a public billboard.
+A class discussion does not need home addresses, passwords or sensitive information about other people. Share appropriate material using approved channels and permission.
 
 **Do this:**
 
-1. Which **three** should you *never* post in a class discussion or comment? Put a ✓ in exactly three rows (or circle three options on paper).
+1. Mark appropriate or keep private.
 
-| Option | Never post? (mark 3) |
-|--------|----------------------|
-| Your favorite book | |
-| A classmate’s nickname they hate | |
-| A photo of your dog | |
-| Your home address | |
-| A joke meme | |
-| Someone’s medical information | |
-
-*On paper, put a small ✓ in the second column for exactly three rows.*
-
-2. **Critical thinking:** Give **one example** of sharing that is *probably fine* in a school platform, and **one example** that is *not fine*, even if you “didn’t mean harm.”
-
-   - Probably fine: _______________________________
-   - Not fine: _______________________________
+| Information | Choice |
+| --- | --- |
+| Fictional book title | _____ |
+| Someone's medical information | _____ |
+| A made-up chart | _____ |
+| Private account password | _____ |
 
 ---
 
-## Part 5 – Asking for help and including others (about 5 minutes)
+## Part 5 – Help and inclusion (about 5 minutes)
 
-Good **help-seeking** uses the channel your teacher prefers (e.g. a private message to the teacher, a “question” thread, or speaking after class). **Including others** means not making jokes at someone’s expense and inviting quiet classmates into group work when roles are shared fairly.
-
-**Scenario box — Side chat pressure**
-
-> During an online discussion, a few students start a side joke about another student’s answer. You are not the one who started it, but you see the thread.
+If a side chat mocks a classmate's answer, do not join in or forward it. Use approved teacher support channels. Speak kindly and help classmates participate.
 
 **Do this:**
 
-1. List **two actions** that help (examples: defend the classmate kindly, change the subject, tell a trusted adult, remind others of class rules).
+1. Draw or write a three-step response plan: avoid joining, support the learner respectfully, seek help as needed. Include a sample polite message that returns the conversation to the lesson.
 
-   1. _______________________________
-   2. _______________________________
+   ```
+   +-------------------------------------------+
+   |                                           |
+   |                                           |
+   |                                           |
+   +-------------------------------------------+
+   ```
 
-2. **Write a short reply** (1–2 sentences) you could post **publicly** to move the conversation back to the lesson **without** attacking anyone.
+2. Explain why this helps the group.
 
-   _______________________________  
-   _______________________________
+   _________________________
 
 ---
 
 ## Part 6 – Check what you learned (about 2 minutes)
 
-**Checklist.** Put a ✓ in the box when it is true for you.
+Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can describe why tone and respectful language matter in class platforms.
-- [ ] I know what honest work means and why copying or shared logins are wrong.
-- [ ] I can name types of personal information that should stay private at school.
-- [ ] I have ideas for asking for help in a clear, appropriate way.
-- [ ] I thought through a peer-pressure scenario and a positive response.
+- [ ] I recognize the LMS as a learning space.
+- [ ] I choose respectful communication.
+- [ ] I protect honest work.
+- [ ] I keep private data private.
+- [ ] I plan help and inclusion.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
----
-
-*Worksheet on LMS Idea: Social. Central topic: Digital citizenship in learning spaces. Main technology area: Learning platforms and communication.*
+*Worksheet on LMS Idea (Social). Central topic: LMS Idea. Main technology area: Responsible learning platforms.*

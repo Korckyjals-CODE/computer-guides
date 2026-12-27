@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T03:28:14Z",
+  "lastUpdated": "2026-12-27T04:33:22Z",
   "items": [
     {
       "grade": "1",
@@ -838,6 +838,16 @@
         {
           "file": "School-Tech-Technical-Worksheet.html",
           "type": "technical"
+        },
+        {
+          "file": "adapted/spanish/Tecnologia-Escolar-Social-Worksheet.html",
+          "type": "social",
+          "locale": "es-adapted"
+        },
+        {
+          "file": "adapted/spanish/Tecnologia-Escolar-Tecnica-Worksheet.html",
+          "type": "technical",
+          "locale": "es-adapted"
         }
       ]
     },
@@ -3947,6 +3957,21 @@
       ]
     },
     {
+      "grade": "7",
+      "week": 34,
+      "topic": "Learning systems",
+      "worksheets": [
+        {
+          "file": "Learning-Systems-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Learning-Systems-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
       "grade": "8",
       "week": 1,
       "topic": "Data vs information",
@@ -4437,6 +4462,21 @@
         },
         {
           "file": "Fintech-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "8",
+      "week": 34,
+      "topic": "Platforms",
+      "worksheets": [
+        {
+          "file": "Platforms-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Platforms-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -6482,6 +6522,21 @@
       ]
     },
     {
+      "grade": "12",
+      "week": 34,
+      "topic": "Future education",
+      "worksheets": [
+        {
+          "file": "Future-Education-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Future-Education-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
       "grade": "DC3A",
       "week": 1,
       "topic": "Datos vs información",
@@ -6982,11 +7037,11 @@
       "topic": "Plataformas",
       "worksheets": [
         {
-          "file": "Platforms-Social-Worksheet.html",
+          "file": "Plataformas-Social-Worksheet.html",
           "type": "social"
         },
         {
-          "file": "Platforms-Technical-Worksheet.html",
+          "file": "Plataformas-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -7492,11 +7547,11 @@
       "topic": "Diseño de producto",
       "worksheets": [
         {
-          "file": "Product-Design-Social-Worksheet.html",
+          "file": "Diseno-De-Producto-Social-Worksheet.html",
           "type": "social"
         },
         {
-          "file": "Product-Design-Technical-Worksheet.html",
+          "file": "Diseno-De-Producto-Technical-Worksheet.html",
           "type": "technical"
         }
       ]

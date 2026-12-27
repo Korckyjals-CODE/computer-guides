@@ -1,7 +1,13 @@
-# EdTech Business: Social Worksheet
+# EdTech business: Social Worksheet
 
-**Grade 11 · Worksheet · About 25 minutes**  
+**Grade 11 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
+
+---
+
+**Name:** _________________________\
+**Grade/Section:** _________________________\
+**Date:** _________________________
 
 ---
 
@@ -15,115 +21,100 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** EdTech companies influence **who gets opportunities**, how **teachers spend their time**, and how **students experience trust, privacy, and pressure** at school. This worksheet explores **equity of access**, **commercial nudges** (ads, upsells, streaks), **surveillance and discipline**, **global labor** behind support and content, and how communities can **push for fair rules** without blaming individual families.
+**What you will learn:** **EdTech (educational technology) business** decisions influence access, teacher workload, privacy and support. Educational goals should guide adoption.
 
 **Do this:**
 
-1. **Circle** the theme you want to focus on most today: *Access* · *Ads and upsells* · *Surveillance* · *Teacher workload* · *Global fairness*
+1. Name one benefit and one concern for a fictional school tool.
 
-2. **Write one sentence** about why that theme matters in your school or city.
+   _________________________
 
    _________________________
 
 ---
 
-## Part 2 – Access, prestige, and the “digital divide” (about 5 minutes)
+## Part 2 – Consider access (about 5 minutes)
 
-**Equitable access** is not only devices; it includes quiet space, translation help, assistive tech training, and time to learn new platforms while still doing coursework. When some schools get one-to-one devices and premium tutoring bundles while others patch together old laptops, **opportunity gaps** widen. Marketing that shows only “elite” college acceptances can make families feel they must buy add-ons to keep up.
+Two fictional schools have different connectivity. One has reliable computers; the other shares devices and has interrupted internet.
 
-**Real-life scenario:** Two schools in the same city share a stadium but one receives a donated STEM suite with mentors; the other shares two computer carts for the whole grade.
+**Do this:**
 
-**Discuss with a partner or reflect in writing:** What is one **public policy or school partnership** (not an individual purchase) that could narrow that gap?
+1. Suggest one arrangement to improve access in the second school.
 
-_________________________________________
-_________________________________________
+   _________________________
 
-**Do this:** Label each idea **Helpful** or **Harmful** for fairness when resources are uneven.
+2. Explain how the provider could support it.
 
-| Idea | Helpful or Harmful? |
-|------|---------------------|
-| District publishes a clear list of free, approved tools every student can use | _____ |
-| Exclusive “premium track” badges appear on profiles only for paid subscribers | _____ |
-| Libraries host evening tech help in several languages | _____ |
+   _________________________
 
 ---
 
-## Part 3 – Commercial pressure inside classrooms (about 5 minutes)
+## Part 3 – Recognize commercial pressure (about 5 minutes)
 
-**Freemium** learning apps may show ads, sell add-on reports, or push streaks that keep users opening the app daily. **Upselling** moves families from a free trial to paid tiers with urgency (“last chance pricing”). Students can feel **shame** if they cannot afford extras classmates use. Teachers may face tension between district mandates and what they think is healthy for teens.
+Clear terms help schools evaluate costs without disrupting learning. Classify each practice.
 
-**Scenario:** A literacy app awards flashy coins for rapid responses; the leaderboard is visible to the whole class. Students with slower reading speeds appear at the bottom every week.
+| Practice | Judgment |
+| --- | --- |
+| Show all required costs before agreement | _____ |
+| Interrupt an assignment with purchase prompts | _____ |
+| Provide a usable help channel | _____ |
 
-**Critical thinking:** Name **two design changes** (policy or product) that could keep motivation high without publicly ranking struggling readers.
+**Do this:**
 
-1. _________________________  
-2. _________________________
-
-**Do this:** Match the situation to a respectful first step. Use the word bank.
-
-**Word bank:** *Talk to a trusted adult at school* · *Suggest a class norm about opt-ins* · *Research the privacy label together*
-
-| Situation | Your answer |
-|-----------|---------------|
-| A sponsor wants to place brand logos on every homework PDF | _____ |
-| Classmates pressure you to buy a tutor subscription to stay in the study group | _____ |
-| You notice the app requests microphone access for a spelling game | _____ |
+1. Write Responsible or Concerning.
 
 ---
 
-## Part 4 – Surveillance, trust, and student agency (about 5 minutes)
+## Part 4 – Review evidence fairly (about 5 minutes)
 
-Some EdTech includes **proctoring**, keystroke logs, location checks, or always-on cameras. Supporters say it reduces cheating; critics say it can harm **privacy**, **mental health**, and **trust**, especially for students already watched more closely because of bias. **Student agency** means learners understand what is collected, can ask questions, and have paths to fix mistakes (like a false flag).
+A fictional dashboard reports when a browser loses focus. That event cannot establish misconduct; technical problems can also explain it.
 
-**Real-life scenario:** A dashboard emails parents every time a student’s tab loses focus during remote practice—without explaining internet glitches or siblings walking into the room.
+**Do this:**
 
-**Discuss with a partner or reflect in writing:** When might **aggregate** information (trends for a whole class) serve learning better than **individual alerts** sent home automatically?
+1. Suggest one verification step before drawing a conclusion.
 
-_________________________________________
-_________________________________________
+   _________________________
 
-**Do this:** Write **Strong oversight**, **Light oversight**, or **Depends on context** for each practice (choose the stance you defend in most schools).
+2. Explain why human review matters.
 
-| Practice | Your stance |
-|----------|-------------|
-| Random audio scans during high-stakes tests | _____ |
-| Anonymous pulse survey after each unit | _____ |
-| Public wall monitors showing each student’s live focus score | _____ |
+   _________________________
 
 ---
 
-## Part 5 – Global labor, sustainability, and community voice (about 5 minutes)
+## Part 5 – Plan a responsible purchase review (about 5 minutes)
 
-EdTech depends on **global supply chains** for devices, **content moderators**, **customer support agents**, and **data centers** that use energy and water. Benefits and harms are uneven across countries. **Community voice** includes student councils, parent associations, unions, and local journalists asking who profits from student data and who answers when systems fail.
+Schools should consider learning value, privacy, access and ongoing support. A review should include affected users.
 
-**Real-life scenario:** A company closes a regional support office; schools wait weeks for fixes during exam season while chatbots repeat unhelpful scripts.
+**Do this:**
 
-**Critical thinking:** List **two questions** you would ask at a school board listening session about a new district-wide EdTech contract.
+1. Draw a four-item review card for the fictional school.
 
-1. _________________________  
-2. _________________________
+   ```
+   +-------------------------------------+
+   |                                     |
+   |                                     |
+   |                                     |
+   +-------------------------------------+
+   ```
 
-**Do this:** Circle the stronger civic habit: **A** or **B**.
+2. Name one group to consult before making a decision.
 
-| Choice A | Choice B | Circle A or B |
-|----------|----------|---------------|
-| Assume vendors always act in students’ best interest | Read summaries, attend one public meeting, and ask how data and labor practices were reviewed | A / B |
-| Treat tech complaints as “someone else’s job” | Organize a student-faculty panel to report friction points with required tools | A / B |
+   _________________________
 
 ---
 
 ## Part 6 – Check what you learned (about 2 minutes)
 
-**Checklist.** Put a ✓ in the box when it is true for you.
+Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can describe how uneven access or marketing can widen opportunity gaps.
-- [ ] I can explain how ads, upsells, or gamification can create social pressure at school.
-- [ ] I can weigh tradeoffs between surveillance-style monitoring and learner trust.
-- [ ] I can connect EdTech to global labor or environmental questions in plain language.
-- [ ] I can name at least one way students or families can participate in decisions fairly.
+- [ ] I can discuss EdTech impacts.
+- [ ] I can suggest access improvements.
+- [ ] I can recognize commercial pressure.
+- [ ] I can question incomplete evidence.
+- [ ] I can plan an adoption review.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
 ---
 
-*Worksheet on EdTech Business. Central topic: Social impacts of the EdTech industry. Main technology area: Digital citizenship / Society and technology.*
+*Worksheet on EdTech business (Social). Central topic: EdTech business. Main technology area: EdTech business, equity and trust.*
