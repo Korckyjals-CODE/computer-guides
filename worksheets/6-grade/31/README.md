@@ -1,39 +1,29 @@
-# Design Thinking – Worksheets (Grade 6)
+# Design Thinking – Grade 6, Week 31
 
-## For the teacher
-
-- **Use:** Use these worksheets **whenever** the topic of design thinking fits your curriculum. They are self-contained learning activities, not tied to a specific computer project.
-- **Format:** Students work **offline**, with **pen and paper** (and color pencils if you like). No computer or internet needed.
-- **Time:** About **25 minutes** per worksheet. Each part has a suggested time (roughly 3–6 minutes) so students can pace themselves.
-- **Guidance:** The text is written so that students can complete it **on their own**; no teacher guidance is required during the activity.
-- **Standalone value:** Each worksheet teaches on its own. No computer project is required; TBox projects may complement them optionally.
-
-## Files
-
-### Worksheet 1 – Technical
-
-- **Design-Thinking-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Design-Thinking-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
-
-### Worksheet 2 – Social
-
-- **Design-Thinking-Social-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Design-Thinking-Social-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+**Use:** Whenever the topic is taught, in two independent sessions. **Format:** Offline, pen and paper; about 25 minutes per worksheet. **Guidance:** Self-guided and self-contained, not tied to a computer project. Print on Letter paper without browser headers or footers.
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
+- I can identify the five design-thinking phases.
+- I can explain why understanding a user helps define a problem.
+- I can brainstorm and create a simple prototype.
+- I can explain how testing informs improvement.
+- I can plan to use the phases for a problem of my own.
 
-- The five phases of design thinking: Empathize, Define, Ideate, Prototype, Test.
-- Why we empathize and define the problem before solving.
-- Ideate (brainstorm many ideas) and prototype (make a simple version).
-- How testing helps us improve our design.
-- Applying the phases to a problem of your own.
+### Social
+- I can explain who a user is.
+- I can recognize that different people have different needs.
+- I can describe how teamwork helps design.
+- I can suggest ways design can help a community.
+- I can propose an idea that responds to a user need.
 
-### Social worksheet
+## Files
 
-- The user: who we design for and why understanding them matters.
-- Different people have different needs; one design cannot always work for everyone.
-- Working in a design team: sharing ideas, listening, building on others’ ideas.
-- How design can help the school, neighborhood, or community.
-- Identifying a real problem and a design idea that could help.
+HTML: browser printing; MD: editable source text; technical PDF: print-ready Letter format.
+
+- `Design-Thinking-Technical-Worksheet.html`
+- `Design-Thinking-Technical-Worksheet.md`
+- `Design-Thinking-Technical-Worksheet.pdf`
+- `Design-Thinking-Social-Worksheet.html`
+- `Design-Thinking-Social-Worksheet.md`

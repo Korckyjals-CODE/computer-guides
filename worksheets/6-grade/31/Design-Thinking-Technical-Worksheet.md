@@ -1,7 +1,13 @@
 # Design Thinking: Technical Worksheet
 
-**Grade 6 · Worksheet · About 25 minutes**  
+**Grade 6 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
+
+---
+
+**Name:** _________________________\
+**Grade/Section:** _________________________\
+**Date:** _________________________
 
 ---
 
@@ -15,94 +21,113 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Design thinking** is a process to solve problems creatively. You understand who you are helping, state the problem clearly, brainstorm many ideas, make a simple version (a **prototype**), and test it to get feedback. In this worksheet you will learn each phase and how they fit together.
+**What you will learn:** **Design thinking** is an approach to solving problems creatively around people's needs. You understand who you are helping, state the problem, brainstorm ideas, make a simple **prototype**, and test it to receive feedback. You may return to earlier phases as you learn.
 
 **Do this:**
 
-1. **Have you ever heard of design thinking?** Circle: Yes or No
-
-2. **Name one problem** you could use design thinking for (e.g. a messy locker, a broken pencil case, a boring lunch routine).
+1. Name one problem design thinking could help solve, such as a messy locker or broken pencil case.
 
    _________________________
 
 ---
 
-## Part 2 – The five phases of design thinking (about 5 minutes)
+## Part 2 – Match the five phases (about 5 minutes)
 
-Design thinking has five phases. **Empathize**—understand who you help and what they need. **Define**—state the problem clearly. **Ideate**—brainstorm many ideas. **Prototype**—make a simple version. **Test**—try it and get feedback.
+One useful model has five phases: **Empathize** (understand people and their needs), **Define** (state the problem), **Ideate** (generate ideas), **Prototype** (make a simple version) and **Test** (try it and learn from feedback).
 
-**Do this:** Match each phase to what you do. Use the word bank.
+**Do this:**
 
-**Word bank:** *Empathize* · *Define* · *Ideate* · *Prototype* · *Test*
+1. Match each action to its phase.
 
-| What you do | Phase (your answer) |
-|-------------|---------------------|
-| Understand who you help and what they need | _____ |
-| State the problem clearly in one sentence | _____ |
-| Brainstorm many ideas without judging | _____ |
-| Make a simple version (drawing or model) | _____ |
-| Try it and get feedback to improve | _____ |
-
----
-
-## Part 3 – Empathize and Define (about 5 minutes)
-
-Before solving, you must **understand** the person you design for. What do they do? What bothers them? Then you **define** the problem in one clear sentence.
-
-**Real-life scenario:** A team designs a lunch bag for students. They observe: students forget it, it gets squished in the backpack, and they cannot tell what is inside. They define: "Students need a lunch bag that is easy to remember, protects food, and shows what is inside."
-
-**Discuss with a partner or reflect in writing:** Why is understanding people before solving important? What if the team had skipped this step?
-
-**Do this:** Choose a user (e.g. a friend, family member, or yourself). Write one sentence that defines a problem they have.
-
-_________________________________________
-_________________________________________
+   | Action | Phase |
+   | --- | --- |
+   | Make a simple sketch or model | _____ |
+   | Understand who needs help | _____ |
+   | Try the model and gather feedback | _____ |
+   | Brainstorm several ideas | _____ |
+   | State the problem clearly | _____ |
 
 ---
 
-## Part 4 – Ideate and Prototype (about 5 minutes)
+## Part 3 – Empathize and define (about 5 minutes)
 
-**Ideate** means brainstorming many ideas without judging. At first, every idea counts. Then you pick the best ones and make a **prototype**—a simple sketch or model.
+A fictional team designs a lunch bag. They observe that students forget their bags, food containers get squished and students cannot tell what is inside. The team uses these observations to identify needs without guessing what the users feel.
 
-**Scenario:** You brainstorm 10 ways to keep a water bottle cold at school: insulated sleeve, frozen gel pack, double wall, put it in the fridge between classes, and more. You pick the best 2 ideas and sketch them.
+**Do this:**
 
-**Critical thinking:** Why do we brainstorm many ideas before choosing one?
+1. Write a problem statement for the team using two of the observations.
 
-_________________________
+   _________________________
 
-**Do this:** Use the problem you defined in Part 3 (or another problem). Sketch a simple prototype in the box below. It can be a drawing, not a real product.
+2. Explain why asking the users about their needs helps the team decide what to design.
 
-(Your sketch)
+   _________________________
+
+---
+
+## Part 4 – Ideate and prototype (about 5 minutes)
+
+When brainstorming, consider several ideas before choosing one. To keep a water bottle cold, possible ideas include an insulated sleeve, a sealed cold pack or another insulated container. A paper sketch makes an idea visible without needing to build it.
+
+**Do this:**
+
+1. Write two possible ideas for the lunch-bag problem from Part 3 or another problem you choose.
+
+   _________________________
+
+   _________________________
+
+2. Sketch one simple prototype and label two features that address the user's needs.
+
+   ```
+   +-------------------------------------------+
+   |                                           |
+   |                                           |
+   |                                           |
+   +-------------------------------------------+
+   ```
 
 ---
 
 ## Part 5 – Test and improve (about 5 minutes)
 
-When you **test**, you show your prototype to the user. You ask what works and what does not. Then you improve it. Testing helps you find problems before you finish.
+Testing a prototype helps reveal what needs revision. In a fictional example, a pencil holder tips over when someone removes a pencil. The designer adds a wider, more stable base and would test the changed version again.
 
-**Scenario:** A student designs a pencil holder for their desk. They show it to a friend. The friend says it tips over when they reach for a pencil. The student adds a heavier base. Now it works better.
+**Do this:**
 
-**Do this:** Fill in the table. Think of the prototype you sketched in Part 4.
+1. Plan a hypothetical test of your Part 4 prototype.
 
-| Question | Your answer |
-|----------|-------------|
-| What would you ask the user when testing? | _________________________ |
-| What might you change if they say something does not work? | _________________________ |
+   | Question | Your answer |
+   | --- | --- |
+   | What would you ask or observe during the test? | _____ |
+   | What might you improve if a problem is found? | _____ |
+
+2. Explain why the revised design needs another test.
+
+   _________________________
+
+3. Sketch a small before-and-after change for the fictional pencil holder, labeling the possible improvement.
+
+   ```
+   +-------------------------------------------+
+   |                                           |
+   +-------------------------------------------+
+   ```
 
 ---
 
 ## Part 6 – Check what you learned (about 2 minutes)
 
-**Checklist.** Put a ✓ in the box when it is true for you.
+Put a ✓ in the box when the statement is true for you.
 
-- [ ] I know the five phases of design thinking (Empathize, Define, Ideate, Prototype, Test).
-- [ ] I understand why we empathize and define the problem before solving.
-- [ ] I know what ideate (brainstorm) and prototype mean.
-- [ ] I understand that testing helps us improve our design.
-- [ ] I have used the phases for a problem of my own.
+- [ ] I can identify the five design-thinking phases.
+- [ ] I can explain why understanding a user helps define a problem.
+- [ ] I can brainstorm and create a simple prototype.
+- [ ] I can explain how testing informs improvement.
+- [ ] I can plan to use the phases for a problem of my own.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
 ---
 
-*Worksheet on Design Thinking. Central topic: Creativity. Main technology area: Design thinking / Problem solving.*
+*Worksheet on Design Thinking (Technical). Central topic: Design Thinking. Main technology area: Design thinking and problem solving.*
