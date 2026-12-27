@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T03:16:41Z",
+  "lastUpdated": "2026-12-27T03:28:14Z",
   "items": [
     {
       "grade": "1",
@@ -803,6 +803,31 @@
     },
     {
       "grade": "1",
+      "week": 33,
+      "topic": "Money",
+      "worksheets": [
+        {
+          "file": "Money-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Money-Technical-Worksheet.html",
+          "type": "technical"
+        },
+        {
+          "file": "adapted/spanish/Dinero-Social-Worksheet.html",
+          "type": "social",
+          "locale": "es-adapted"
+        },
+        {
+          "file": "adapted/spanish/Dinero-Tecnica-Worksheet.html",
+          "type": "technical",
+          "locale": "es-adapted"
+        }
+      ]
+    },
+    {
+      "grade": "1",
       "week": 34,
       "topic": "School tech",
       "worksheets": [
@@ -1292,6 +1317,21 @@
         },
         {
           "file": "Tech-Jobs-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "2",
+      "week": 33,
+      "topic": "Buying",
+      "worksheets": [
+        {
+          "file": "Buying-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Buying-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -1808,6 +1848,21 @@
     },
     {
       "grade": "3",
+      "week": 33,
+      "topic": "Digital buying",
+      "worksheets": [
+        {
+          "file": "Digital-Buying-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Digital-Buying-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "3",
       "week": 34,
       "topic": "Digital learning",
       "worksheets": [
@@ -2312,6 +2367,21 @@
         },
         {
           "file": "Skills-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "4",
+      "week": 33,
+      "topic": "Payments",
+      "worksheets": [
+        {
+          "file": "Payments-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Payments-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -2828,6 +2898,21 @@
     },
     {
       "grade": "5",
+      "week": 33,
+      "topic": "Systems",
+      "worksheets": [
+        {
+          "file": "Systems-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Systems-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "5",
       "week": 34,
       "topic": "LMS idea",
       "worksheets": [
@@ -3317,6 +3402,21 @@
         },
         {
           "file": "Tech-Careers-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "6",
+      "week": 33,
+      "topic": "Transactions",
+      "worksheets": [
+        {
+          "file": "Transactions-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Transactions-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -3832,6 +3932,21 @@
       ]
     },
     {
+      "grade": "7",
+      "week": 33,
+      "topic": "Payment systems",
+      "worksheets": [
+        {
+          "file": "Payment-Systems-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Payment-Systems-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
       "grade": "8",
       "week": 1,
       "topic": "Data vs information",
@@ -4307,6 +4422,21 @@
         },
         {
           "file": "Industry-Overview-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "8",
+      "week": 33,
+      "topic": "Fintech",
+      "worksheets": [
+        {
+          "file": "Fintech-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Fintech-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -4808,6 +4938,21 @@
     },
     {
       "grade": "9",
+      "week": 33,
+      "topic": "Digital economy",
+      "worksheets": [
+        {
+          "file": "Digital-Economy-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Digital-Economy-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "9",
       "week": 34,
       "topic": "Education tech",
       "worksheets": [
@@ -5297,6 +5442,21 @@
         },
         {
           "file": "Digital-Jobs-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "10",
+      "week": 33,
+      "topic": "Business models",
+      "worksheets": [
+        {
+          "file": "Business-Models-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Business-Models-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -5798,6 +5958,21 @@
     },
     {
       "grade": "11",
+      "week": 33,
+      "topic": "SaaS",
+      "worksheets": [
+        {
+          "file": "SaaS-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "SaaS-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "11",
       "week": 34,
       "topic": "EdTech business",
       "worksheets": [
@@ -6292,6 +6467,21 @@
       ]
     },
     {
+      "grade": "12",
+      "week": 33,
+      "topic": "Platform economy",
+      "worksheets": [
+        {
+          "file": "Platform-Economy-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Platform-Economy-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
       "grade": "DC3A",
       "week": 1,
       "topic": "Datos vs información",
@@ -6767,6 +6957,21 @@
         },
         {
           "file": "Panorama-De-La-Industria-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3A",
+      "week": 33,
+      "topic": "Tecnología financiera",
+      "worksheets": [
+        {
+          "file": "Tecnologia-Financiera-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Tecnologia-Financiera-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
@@ -7262,6 +7467,21 @@
         },
         {
           "file": "Empleos-Digitales-Technical-Worksheet.html",
+          "type": "technical"
+        }
+      ]
+    },
+    {
+      "grade": "DC3B",
+      "week": 33,
+      "topic": "Modelos de negocio",
+      "worksheets": [
+        {
+          "file": "Modelos-De-Negocio-Social-Worksheet.html",
+          "type": "social"
+        },
+        {
+          "file": "Modelos-De-Negocio-Technical-Worksheet.html",
           "type": "technical"
         }
       ]
