@@ -12,11 +12,11 @@
 - I can revise an unclear rule.
 
 ### Social
-- I can explain why a rule is useful.
-- I can include everyone.
-- I can make a privacy rule.
-- I can test a group rule.
-- I can improve a rule fairly.
+- I can give a reason for a technology rule.
+- I can choose a fair way to share a device.
+- I can write rules to keep photos and passwords safe.
+- I can use a rule to decide when to change a file.
+- I can improve a rule using feedback from others.
 
 ## Files
 
