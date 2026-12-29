@@ -21,11 +21,11 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Podemos usar **símbolos** para representar información. Un círculo azul puede decir «agua» si todos conocen ese significado.
+**Qué aprenderás:** Podemos usar **símbolos** para representar información. Un círculo con la etiqueta «agua» puede representar agua en un mapa. Las computadoras también usan símbolos para representar datos.
 
 **Haz esto:**
 
-1. Encierra un símbolo: Una estrella · Un vaso real.
+1. Encierra lo que puede representar el agua en ese mapa: Círculo con la etiqueta Agua · Vaso real.
 
 2. Dibuja o escribe una señal que conozcas.
 
@@ -55,7 +55,7 @@ La clave dice qué significa cada símbolo. En esta actividad, A significa árbo
 
 ## Parte 3 – Cuenta símbolos (unos 5 minutos)
 
-La secuencia A, F, A tiene dos A y una F. Contar ayuda a obtener información.
+Ejemplo: A, F contiene una A y una F. Ahora cuenta la secuencia F, A, A, F, A. Suma las cantidades para hallar el total.
 
 **Haz esto:**
 
@@ -77,7 +77,7 @@ Un símbolo puede tener otro significado en una clave diferente. Primero revisa 
 
 1. Encierra qué haces: Adivinar · Mirar la clave.
 
-2. Comenta o piensa: ¿qué haces si ves una letra que no está en la clave?
+2. Escribe qué harías si ves una letra que no está en la clave.
 
    _________________________
 
@@ -89,7 +89,7 @@ Puedes inventar símbolos distintos para dos objetos. La clave debe mostrar cuá
 
 **Haz esto:**
 
-1. Dibuja dos señales para libro y lápiz. Une cada señal con el objeto correcto.
+1. Dibuja un libro y un lápiz. Inventa un símbolo distinto para cada uno y únelos con flechas dentro del recuadro.
 
    ```
    +-------------------------------------------+

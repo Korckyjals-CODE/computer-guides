@@ -1,12 +1,12 @@
 # Diseño de procesos: Hoja de trabajo social
 
-**DC3A · Hoja de trabajo · Unos 25 minutos**  
+**DC3A · Hoja de trabajo · Unos 25 minutos**<br>
 *Trabaja con bolígrafo y papel. Puedes usar colores si quieres. No necesitas computadora ni internet.*
 
 ---
 
-**Nombre:** _________________________  
-**Grado o grupo:** _________________________  
+**Nombre:** _________________________<br>
+**Grado o grupo:** _________________________<br>
 **Fecha:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Los procesos afectan a **personas**. Un buen diseño escucha a los usuarios, evita barreras injustas y protege la **privacidad**. Un proceso debe servir a todos.
+**Qué aprenderás:** Un **proceso** es una serie de pasos para lograr un resultado. Los procesos afectan a **personas**. Un buen diseño escucha a los usuarios, evita barreras injustas y protege la **privacidad**. Un proceso debe servir a todos.
 
 **Haz esto:**
 
@@ -37,7 +37,7 @@
 
 Un proceso afecta a **usuarios**, **trabajadores** y la **comunidad**. Quien diseña debe pensar en todos.
 
-**Escenario de la vida real:** Un nuevo proceso de salida escolar ayuda al personal pero confunde a las familias.
+**Escenario de la vida real:** En una salida escolar, el personal usa una nueva lista de turnos que confunde a las familias. Esta lista solo se usa dentro del colegio.
 
 **Comenta con un compañero o reflexiona por escrito:** ¿A quién no se consideró?
 
@@ -47,15 +47,15 @@ _________________________________________
 
 | Elemento | Opción |
 |---|---|
-| Familias que usan el proceso | Afectado · No afectado |
-| Personal que lo ejecuta | Afectado · No afectado |
-| Vecinos de la escuela | Afectado · No afectado |
+| Familias que usan el proceso | Afectado · No afectado directamente |
+| Personal que lo ejecuta | Afectado · No afectado directamente |
+| Personas que no usan ni participan en esta lista | Afectado · No afectado directamente |
 
 ---
 
 ## Parte 3 – Procesos accesibles (unos 5 minutos)
 
-Un proceso **accesible** puede usarse por personas con distintas capacidades, idiomas y recursos.
+Un proceso **accesible** facilita el uso a personas con distintas necesidades. Es **inclusivo** cuando permite participar a más personas.
 
 **Escenario de la vida real:** Un formulario solo funciona en teléfonos nuevos con internet rápido.
 
@@ -69,7 +69,7 @@ _________________________________________
 
 | Oración | Palabra |
 |---|---|
-| Un proceso que todos pueden usar es ... | _____ |
+| Un proceso que facilita la participación de distintas personas es ... | _____ |
 | Ofrecer más de un ... ayuda a más personas | _____ |
 | Un buen diseño piensa en el ... para todos | _____ |
 
@@ -99,10 +99,13 @@ _________________________________________
 
 Los comentarios de los usuarios muestran cómo mejorar un proceso.
 
-**Haz esto:** Dibuja un buzón o encuesta para evaluar un proceso.
+**Haz esto:** Dibuja un buzón de opiniones sobre la lista de turnos, sin pedir nombres.
 
 ```
-(Dibuja aquí)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Escribe una pregunta para los usuarios.

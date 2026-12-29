@@ -13,13 +13,13 @@ _________________________
 
 **Cómo usar esta hoja de trabajo**
 
-- Haz las partes **en orden** , de arriba abajo.
+- Haz las partes **en orden**, de arriba abajo.
 - Cada parte indica un **tiempo** aproximado para que organices tu ritmo.
 - Lee cada instrucción antes de escribir. Puedes hacer esta actividad por tu cuenta.
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-Cuando un equipo del aula deja de funcionar, quienes lo usan pueden colaborar con calma. Un reporte describe hechos sin culpar.
+Cuando un equipo del aula deja de funcionar, quienes lo usan pueden colaborar con calma. Un **aviso** cuenta lo que ocurrió sin culpar. Ejemplo: «Profe, la pantalla no muestra el dibujo».
 
 **Haz esto:** Escribe una frase amable para avisar que el ratón no responde.
 
@@ -47,16 +47,16 @@ _________________________
 
 ## Parte 3 – Dar información (unos 5 minutos)
 
-Los reportes útiles dicen qué se vio, dónde ocurrió y cuándo. No hacen suposiciones sobre quién causó el problema.
+Los reportes útiles dicen qué se vio y dónde ocurrió. Si sabemos la hora, también la anotamos. No hacen suposiciones sobre quién causó el problema.
 
-**Escenario de la vida real:** En una estación aparece un símbolo de carga y la actividad no abre.
+**Escenario de la vida real:** En la computadora 2 aparece un símbolo de carga y la actividad no abre.
 
 Piensa: ¿Qué hecho puedes comunicar?
 
 _________________________
 _________________________
 
-**Haz esto:** Completa: En la estación ___ vi ___.
+**Haz esto:** Completa: En la computadora ___ vi ___.
 
 _________________________
 _________________________
@@ -79,7 +79,10 @@ Una tarjeta con frases breves ayuda a comunicar una dificultad y mantener el res
 **Haz esto:** Dibuja una tarjeta con una frase de aviso y otra de apoyo.
 
 ```
-(Dibuja aquí)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Explica cómo ayudaría a un compañero.
@@ -91,11 +94,11 @@ _________________________
 
 Lista de comprobación. Marca las afirmaciones que sean ciertas para ti.
 
-- □ Puedo contar un problema sin culpar.
-- □ Escucho a quien necesita ayuda.
-- □ Doy información clara.
-- □ Respeto turnos.
-- □ Propongo una ayuda amable.
+- [ ] Puedo contar un problema sin culpar.
+- [ ] Escucho a quien necesita ayuda.
+- [ ] Doy información clara.
+- [ ] Respeto turnos.
+- [ ] Propongo una ayuda amable.
 
 Cuando tengas todas las casillas marcadas, has repasado las ideas principales de esta hoja de trabajo.
 

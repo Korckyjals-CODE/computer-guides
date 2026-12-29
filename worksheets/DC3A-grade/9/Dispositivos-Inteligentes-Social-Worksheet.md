@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Un dispositivo inteligente puede ayudar, pero no siempre entiende lo que necesita una persona. Podemos usarlo con cuidado y ayudar a otros.
+**Qué aprenderás:** Un dispositivo inteligente recibe señales y sigue reglas para realizar acciones. Puede ayudar, pero una regla no siempre cubre las necesidades de todas las personas. Podemos usarlo con cuidado y ayudar a otros.
 
 **Haz esto:**
 
@@ -45,7 +45,7 @@ Una puerta automática facilita el paso. Si alguien se mueve despacio, puede nec
 
 1. Encierra lo que ayuda: Esperar con calma · Empujar a la persona.
 
-2. Encierra la acción segura si la puerta se cierra: Correr hacia ella · Esperar.
+2. Encierra la acción segura si la puerta se está cerrando: Esperar a distancia segura y pedir ayuda si hace falta · Correr hacia ella.
 
 ---
 
@@ -60,20 +60,20 @@ Algunos dispositivos se mueven, giran o se calientan. Mira antes de acercarte y 
    | Situación | Acción |
    | --- | --- |
    | Un ventilador gira | Tocar las aspas · Mantener distancia |
-   | Un aparato no funciona | Avisar · Abrirlo |
+   | Un aparato no funciona | Avisar a un adulto · Abrirlo |
    | Un grifo no se detiene | Dejarlo así · Avisar a un adulto |
 
 ---
 
 ## Parte 4 – Cuida tu información (unos 5 minutos)
 
-Un dispositivo puede pedir datos. No compartas la contraseña de otra persona. Si no entiendes una pantalla, pide ayuda.
+Un dispositivo puede pedir datos. No compartas contraseñas propias ni ajenas. Si no entiendes una pantalla, pide ayuda.
 
 **Haz esto:**
 
 1. Encierra la acción segura: Mostrar la contraseña a todos · Pedir ayuda a un adulto de confianza.
 
-2. Comenta o piensa: ¿A quién pedirías ayuda?
+2. Escribe a qué adulto de confianza pedirías ayuda. No hace falta escribir su nombre.
 
    _________________________
 

@@ -6,7 +6,7 @@
 
 ### Técnica
 - Puedo usar una clave.
-- Puedo cambiar letras por símbolos.
+- Puedo representar objetos con letras.
 - Puedo leer un código corto.
 - Puedo reconocer un código que no conozco.
 - Puedo crear un mensaje.

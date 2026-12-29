@@ -1,12 +1,12 @@
 # Sistemas de Colaboración: Hoja de trabajo técnica
 
-**DC3A · Hoja de trabajo · Unos 25 minutos**  
+**DC3A · Hoja de trabajo · Unos 25 minutos**<br>
 *Trabaja con bolígrafo y papel. Puedes usar colores si quieres. No necesitas computadora ni internet.*
 
 ---
 
-**Nombre:** _________________________  
-**Grado o grupo:** _________________________  
+**Nombre:** _________________________<br>
+**Grado o grupo:** _________________________<br>
 **Fecha:** _________________________
 
 ---
@@ -43,7 +43,7 @@ Cada canal tiene un propósito: el **chat** para dudas rápidas, el **documento*
 
 _________________________________________
 
-**Haz esto:** Une cada necesidad con el canal más adecuado.
+**Haz esto:** Encierra el canal más adecuado en cada fila.
 
 | Necesidad | Canal |
 |---|---|
@@ -55,7 +55,7 @@ _________________________________________
 
 ## Parte 3 – Roles y responsables (unos 5 minutos)
 
-Los roles evitan el caos: **editor**, **revisor**, **facilitador** y **dueño de la tarea**. Cada rol tiene permisos y deberes distintos.
+Los **roles** indican qué hace cada persona: el **editor** escribe o modifica, el **revisor** comprueba la calidad y el **responsable de la tarea** responde por terminarla. Solo se actúa con los permisos correspondientes.
 
 **Escenario de la vida real:** Tres personas editan el mismo párrafo a la vez y nadie revisa la versión final.
 
@@ -63,7 +63,7 @@ Los roles evitan el caos: **editor**, **revisor**, **facilitador** y **dueño de
 
 _________________________________________
 
-**Banco de palabras:** *editor* · *revisor* · *dueño*
+**Banco de palabras:** *editor* · *revisor* · *responsable*
 
 **Haz esto:** Completa con la palabra correcta.
 
@@ -77,7 +77,7 @@ _________________________________________
 
 ## Parte 4 – Registro y seguimiento (unos 5 minutos)
 
-Un buen sistema deja **rastro**: comentarios fechados, checklist de avance y un lugar para decisiones. Así el equipo no depende de la memoria.
+Un buen sistema deja **rastro**: comentarios con fecha, lista de avances y un lugar para decisiones. Así el equipo no depende de la memoria.
 
 **Escenario de la vida real:** Un integrante se enferma y el resto no sabe qué archivos o pasos faltan.
 
@@ -102,10 +102,13 @@ Un **mapa de canales** muestra qué herramienta usa el equipo para hablar, escri
 **Haz esto:** Dibuja chat, documento y tablero conectados a un proyecto escolar.
 
 ```
-(Dibuja aquí)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
-Rotula quién es dueño de una tarea.
+Escribe el rol «responsable» junto a una tarea del tablero.
 
 _________________________
 

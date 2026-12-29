@@ -31,19 +31,19 @@
 
 ## Parte 2 – Reconoce tres partes (unos 5 minutos)
 
-Un sensor detecta algo; un control usa la información y una regla; una salida enciende una luz o muestra un resultado.
+Un **sensor** detecta algo; un **control** usa la información y una regla para decidir; la **salida** realiza una acción, como encender una luz.
 
 **Escenario de la vida real:** Una maqueta de un jardín tiene una luz que se enciende en la oscuridad.
 
 | Elemento | Función |
 | --- | --- |
-| Sensor de luz | _____ |
-| Control | _____ |
-| Lámpara | _____ |
+| Sensor de luz | Detecta · Actúa |
+| Control | Detecta · Decide |
+| Lámpara | Actúa · Decide |
 
 **Haz esto:**
 
-1. Escribe Detecta, Decide o Actúa junto a cada elemento.
+1. Encierra la función de cada elemento.
 
 ---
 
@@ -53,13 +53,13 @@ Una regla puede decir: si hay oscuridad, la luz está encendida; si hay claridad
 
 | Situación | Luz |
 | --- | --- |
-| Hay claridad | _____ |
-| Hay oscuridad | _____ |
-| Vuelve la claridad | _____ |
+| Hay claridad | Encendida · Apagada |
+| Hay oscuridad | Encendida · Apagada |
+| Vuelve la claridad | Apagada · Encendida |
 
 **Haz esto:**
 
-1. Escribe Encendida o Apagada en cada fila.
+1. Encierra el estado de la luz en cada fila.
 
 ---
 
@@ -73,9 +73,7 @@ Si el resultado no coincide con la regla, conviene avisar a una persona responsa
 
 1. Encierra qué conviene hacer: manipular los cables · avisar a un adulto.
 
-2. Explica qué resultado esperabas.
-
-   _________________________
+2. Encierra qué esperabas según la regla: luz encendida · luz apagada.
 
 ---
 
@@ -85,7 +83,7 @@ Las cajas y flechas permiten representar el recorrido de información: entrada �
 
 **Haz esto:**
 
-1. Dibuja un sensor, una caja de control y una lámpara. Agrega flechas entre los tres.
+1. Dibuja tres cuadros y copia SENSOR, CONTROL y LUZ. Une los cuadros con flechas en ese orden.
 
    ```
    +-------------------------------------+

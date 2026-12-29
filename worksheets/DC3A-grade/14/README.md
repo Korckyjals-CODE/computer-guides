@@ -10,20 +10,20 @@
 
 ## Archivos
 
-### Hoja 1 – Técnica
+### Técnica
 
-- **Sistemas-De-Archivos-Technical-Worksheet.html** — Abrir en el navegador e **imprimir**.
-- **Sistemas-De-Archivos-Technical-Worksheet.md** — Texto fuente para editar si hace falta.
-- **Sistemas-De-Archivos-Technical-Worksheet.pdf** — PDF listo para imprimir.
+- `Sistemas-De-Archivos-Technical-Worksheet.html` — Vista en navegador e impresión.
+- `Sistemas-De-Archivos-Technical-Worksheet.md` — Fuente editable del contenido.
+- `Sistemas-De-Archivos-Technical-Worksheet.pdf` — PDF tamaño carta listo para imprimir.
 
-### Hoja 2 – Social
+### Social
 
-- **Sistemas-De-Archivos-Social-Worksheet.html** — Abrir en el navegador e **imprimir**.
-- **Sistemas-De-Archivos-Social-Worksheet.md** — Texto fuente para editar si hace falta.
+- `Sistemas-De-Archivos-Social-Worksheet.html` — Vista en navegador e impresión.
+- `Sistemas-De-Archivos-Social-Worksheet.md` — Fuente editable del contenido.
 
 ## Objetivos de aprendizaje
 
-### Hoja técnica
+### Técnica
 
 - Distingo archivo de carpeta.
 - Sé qué hace el sistema de archivos.
@@ -31,7 +31,7 @@
 - Puedo explicar guardar y abrir.
 - Puedo organizar una carpeta.
 
-### Hoja social
+### Social
 
 - Sé qué es un archivo compartido.
 - Pregunto antes de editar.

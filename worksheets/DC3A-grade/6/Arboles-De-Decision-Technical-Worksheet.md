@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Un **árbol de decisión** muestra preguntas y caminos. Cada pregunta nos ayuda a elegir una acción.
+**Qué aprenderás:** Un **árbol de decisión** muestra preguntas y caminos. Una computadora puede seguir una regla de este tipo: pregunta, respuesta y acción.
 
 **Haz esto:**
 
@@ -41,21 +41,21 @@ La pregunta “¿Tienes un lápiz?” lleva a Sí: escribe; No: pide uno.
 
 ## Parte 3 – Dos decisiones (unos 5 minutos)
 
-Podemos hacer otra pregunta después. Si tienes una hoja, pregunta si está limpia. Si no tienes hoja, pide una.
+Primero pregunta: ¿Tienes hoja? No: pide una. Sí: pregunta ¿Está limpia? Si está limpia, úsala. Si no, pide otra.
 
 **Haz esto:**
 
-1. Tienes una hoja limpia. Encierra la acción: usarla · pedir otra.
+1. Tienes una hoja limpia. Encierra la acción: pedir otra · usarla.
 
 ---
 
 ## Parte 4 – Revisa el camino (unos 5 minutos)
 
-Una flecha muestra hacia dónde seguir. Al final vemos si la acción responde a la pregunta.
+Una flecha muestra hacia dónde seguir. Ejemplo: ¿Hay lápiz? Sí → Escribir. No → Pedir uno.
 
 **Haz esto:**
 
-1. Dibuja flechas desde Sí y No hacia dos acciones diferentes.
+1. Dentro del recuadro, escribe Sí y No. Une cada respuesta con su acción del ejemplo usando una flecha.
 
    ```
    +-------------------------------------------+
@@ -71,7 +71,7 @@ Un árbol sencillo tiene una pregunta, dos caminos y dos resultados. Los dibujos
 
 **Haz esto:**
 
-1. Dibuja la pregunta ¿Está libre el equipo? Sí: úsalo con permiso. No: espera. Une cada respuesta a su acción.
+1. Escribe o dibuja la pregunta «¿Está libre el equipo?». Marca dos caminos: Sí (pide permiso para usarlo) y No (espera el turno). Une con flechas.
 
    ```
    +-------------------------------------------+
@@ -90,7 +90,7 @@ Marca ✓ cuando cada afirmación sea verdadera para ti.
 - [ ] Puedo reconocer una pregunta.
 - [ ] Puedo elegir Sí o No.
 - [ ] Puedo seguir dos caminos.
-- [ ] Puedo revisar el resultado.
+- [ ] Puedo relacionar una respuesta con su acción.
 - [ ] Puedo dibujar un árbol sencillo.
 
 Cuando todas las casillas tengan ✓, repasaste las ideas principales de esta hoja de trabajo.

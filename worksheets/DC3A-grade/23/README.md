@@ -8,7 +8,7 @@
 - Reconozco una imagen.
 - Reconozco audio y video.
 - Identifico un archivo por su uso.
-- Elijo un formato sencillo.
+- Distingo imágenes, audio y video por su uso.
 - Dibujo un ejemplo.
 
 ### Social
@@ -16,7 +16,7 @@
 - Elijo una forma de aprender.
 - Puedo respetar fotos de otros.
 - Puedo pedir ayuda.
-- Dibujo una idea que incluya a todos.
+- Puedo mostrar una idea con dibujos y palabras.
 
 ## Archivos
 

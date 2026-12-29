@@ -5,14 +5,14 @@
 ## Objetivos
 
 ### Técnica
-- Puedo mirar una pantalla.
+- Puedo identificar una etiqueta clara.
 - Puedo reconocer un botón.
 - Puedo elegir una acción.
 - Puedo revisar el mensaje.
 - Puedo dibujar una pantalla.
 
 ### Social
-- Puedo escuchar a otros.
+- Puedo reconocer necesidades de otras personas.
 - Puedo reconocer una pantalla clara.
 - Puedo ayudar con calma.
 - Puedo cuidar los datos.

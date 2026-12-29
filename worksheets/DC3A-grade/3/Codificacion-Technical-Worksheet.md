@@ -21,11 +21,11 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** **Codificar** es cambiar algo por un símbolo usando una clave. Por ejemplo, podemos representar un árbol con la letra A. Para saber qué representa, miramos la clave.
+**Qué aprenderás:** **Codificar** es representar información con símbolos usando una clave. Las computadoras usan códigos para representar datos. Por ejemplo, podemos representar un árbol con la letra A. Para saber qué representa, miramos la clave.
 
 **Haz esto:**
 
-1. Encierra lo que ayuda a entender un código: Clave · Adivinar.
+1. Encierra lo que ayuda a entender un código: Adivinar · Clave.
 
 2. Dibuja o escribe un objeto y una letra para representarlo.
 
@@ -78,7 +78,7 @@ Cada letra debe estar en la clave. Si recibes una letra que no está, pregunta a
 
 1. Encierra la letra que no está en la clave: A · X.
 
-2. Comenta o piensa: ¿qué haces si un símbolo no se entiende?
+2. Escribe qué harías si un símbolo no se entiende.
 
    _________________________
 
@@ -90,7 +90,7 @@ Una clave muestra la relación entre objetos y símbolos. Dos objetos distintos 
 
 **Haz esto:**
 
-1. Dibuja un libro y un lápiz. Inventa una letra o símbolo para cada uno y muestra su significado.
+1. Dibuja un libro y un lápiz. Inventa un símbolo distinto para cada uno y únelos. Debajo, escribe los dos símbolos en orden: libro y lápiz.
 
    ```
    +-------------------------------------------+
@@ -109,7 +109,7 @@ Una clave muestra la relación entre objetos y símbolos. Dos objetos distintos 
 Marca ✓ cuando cada afirmación sea verdadera para ti.
 
 - [ ] Puedo usar una clave.
-- [ ] Puedo cambiar letras por símbolos.
+- [ ] Puedo representar objetos con letras.
 - [ ] Puedo leer un código corto.
 - [ ] Puedo reconocer un código que no conozco.
 - [ ] Puedo crear un mensaje.

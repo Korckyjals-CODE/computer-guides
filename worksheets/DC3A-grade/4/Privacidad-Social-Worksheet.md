@@ -31,7 +31,7 @@
 
 ## Parte 2 – Una foto (unos 5 minutos)
 
-Antes de mostrar a otras personas una foto de un compañero, pregunta si está de acuerdo.
+Antes de compartir una foto de un compañero por una aplicación, consulta a un adulto de confianza y pide permiso a la persona que aparece. Si dice que no, respeta su decisión.
 
 **Haz esto:**
 
@@ -41,11 +41,11 @@ Antes de mostrar a otras personas una foto de un compañero, pregunta si está d
 
 ## Parte 3 – Un mensaje (unos 5 minutos)
 
-Un desconocido puede pedir un dato privado. No tienes que responder de inmediato; busca ayuda de una persona de confianza.
+Un desconocido puede pedir un dato privado. No respondas ni envíes datos. Busca ayuda de un adulto de confianza.
 
 **Haz esto:**
 
-1. Dibuja a una persona de confianza a quien pedirías ayuda.
+1. Dibuja a un adulto de confianza a quien pedirías ayuda. No hace falta escribir su nombre.
 
    ```
    +-------------------------------------------+
@@ -57,7 +57,7 @@ Un desconocido puede pedir un dato privado. No tienes que responder de inmediato
 
 ## Parte 4 – Un error (unos 5 minutos)
 
-Si viste información privada por accidente, puedes cerrar la pantalla y avisar sin repetir el dato.
+Si ves información privada por accidente, deja de mirar y avisa en privado a un adulto de confianza sin repetir el dato.
 
 **Haz esto:**
 
@@ -67,11 +67,11 @@ Si viste información privada por accidente, puedes cerrar la pantalla y avisar 
 
 ## Parte 5 – Cuidemos la privacidad (unos 5 minutos)
 
-Podemos usar tecnología y respetar a los demás al mismo tiempo. Compartimos solo con permiso.
+Podemos usar tecnología y respetar a los demás. No compartimos fotos ajenas sin permiso ni ayuda de un adulto de confianza.
 
 **Haz esto:**
 
-1. Dibuja dos personas preguntando antes de mostrar una foto. Añade un símbolo de respeto.
+1. Dibuja dos personas: una pregunta «¿Puedo mostrar tu foto?» y la otra responde. Muestra cómo se respeta la respuesta.
 
    ```
    +-------------------------------------------+
@@ -88,7 +88,7 @@ Podemos usar tecnología y respetar a los demás al mismo tiempo. Compartimos so
 Marca ✓ cuando cada afirmación sea verdadera para ti.
 
 - [ ] Puedo pedir permiso para compartir.
-- [ ] Puedo guardar un dato privado.
+- [ ] Puedo elegir no compartir datos privados.
 - [ ] Puedo respetar un no.
 - [ ] Puedo cuidar a mis compañeros.
 - [ ] Puedo buscar ayuda.

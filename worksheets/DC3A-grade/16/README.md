@@ -10,29 +10,31 @@
 
 ## Archivos
 
-### Hoja 1 – Técnica
+### Técnica
 
-- **Sistemas-De-Colaboracion-Technical-Worksheet.html** — Abrir en el navegador e **imprimir**.
-- **Sistemas-De-Colaboracion-Technical-Worksheet.md** — Texto fuente para editar si hace falta.
-- **Sistemas-De-Colaboracion-Technical-Worksheet.pdf** — PDF listo para imprimir.
+- `Sistemas-De-Colaboracion-Technical-Worksheet.html` — Vista en navegador e impresión.
+- `Sistemas-De-Colaboracion-Technical-Worksheet.md` — Fuente editable del contenido.
+- `Sistemas-De-Colaboracion-Technical-Worksheet.pdf` — PDF tamaño carta listo para imprimir.
 
-### Hoja 2 – Social
+### Social
 
-- **Sistemas-De-Colaboracion-Social-Worksheet.html** — Abrir en el navegador e **imprimir**.
-- **Sistemas-De-Colaboracion-Social-Worksheet.md** — Texto fuente para editar si hace falta.
+- `Sistemas-De-Colaboracion-Social-Worksheet.html` — Vista en navegador e impresión.
+- `Sistemas-De-Colaboracion-Social-Worksheet.md` — Fuente editable del contenido.
 
 ## Objetivos de aprendizaje
 
-### Hoja técnica
+### Técnica
 
-- Elegir el **canal** correcto (chat, documento, tablero).
-- Entender **roles** (editor, revisor, dueño).
-- Dejar un **registro** claro de avances y decisiones.
-- Diseñar un **mapa de canales** para un proyecto.
+- Sé elegir el **canal** correcto.
+- Entiendo los **roles** en un sistema.
+- Sé por qué importa el **registro**.
+- Puedo proponer un **tablero** útil.
+- Puedo dibujar un mapa de canales.
 
-### Hoja social
+### Social
 
-- Cuidar la **confianza** y la transparencia.
-- Promover la **inclusión** y el acceso.
-- Acordar un **ritmo** humano de respuesta.
-- Redactar un **acuerdo** del equipo.
+- Cuido la **confianza** y la transparencia.
+- Pienso en la **inclusión** y el acceso.
+- Puedo proponer horarios de respuesta respetuosos.
+- Sé redactar un **acuerdo** del equipo.
+- Puedo dibujar reglas claras.

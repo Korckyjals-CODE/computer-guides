@@ -31,19 +31,19 @@
 
 ## Parte 2 – Reconoce tres pasos (unos 5 minutos)
 
-Un sistema recibe información, propone una respuesta y una persona puede comprobar el resultado. La propuesta no es una respuesta segura por sí sola.
+La **entrada** es lo que recibe el programa; la **sugerencia** es lo que propone; la **revisión** es lo que hace una persona al comprobar. La propuesta no es una respuesta segura por sí sola.
 
 **Escenario de la vida real:** Un programa ayuda a ordenar dibujos de árboles y animales.
 
 | Paso | Tipo |
 | --- | --- |
-| Recibe un dibujo de un árbol | _____ |
-| Propone el grupo Plantas | _____ |
-| Una persona comprueba el dibujo | _____ |
+| Recibe un dibujo de un árbol | Entrada · Revisión |
+| Propone el grupo Plantas | Entrada · Sugerencia |
+| Una persona comprueba el dibujo | Revisión · Sugerencia |
 
 **Haz esto:**
 
-1. Escribe Entrada, Sugerencia o Revisión en cada fila.
+1. Encierra el tipo de paso en cada fila.
 
 ---
 
@@ -57,29 +57,29 @@ Un programa puede sugerir un grupo equivocado si un dibujo es difícil de recono
 
 1. Encierra qué hacer: aceptar siempre · comprobar el dibujo.
 
-2. Escribe el grupo correcto: Plantas o Animales.
-
-   _________________________
+2. Encierra el grupo correcto: Plantas · Animales.
 
 ---
 
 ## Parte 4 – Comprueba más ejemplos (unos 5 minutos)
 
-Probar varios ejemplos ayuda a reconocer errores. Un programa puede acertar unas veces y equivocarse otras.
+Probar varios ejemplos ayuda a reconocer errores. Un programa puede acertar unas veces y equivocarse otras. Un árbol pertenece a Plantas; un perro y un pez pertenecen a Animales. Compara cada sugerencia con estos grupos.
 
 | Dibujo | Sugerencia | Resultado |
 | --- | --- | --- |
-| Árbol | Plantas | Correcto |
-| Perro | Animales | Correcto |
-| Pez | Plantas | Incorrecto |
+| Árbol | Plantas | Correcto · Incorrecto |
+| Perro | Animales | Incorrecto · Correcto |
+| Pez | Plantas | Correcto · Incorrecto |
 
 **Haz esto:**
 
-1. Cuenta cuántas sugerencias fueron correctas y cuántas no.
+1. Encierra Correcto o Incorrecto en cada fila.
 
-   _________________________
+2. Cuenta los resultados.
 
-   _________________________
+   Correctas: _________________________
+
+   Incorrectas: _________________________
 
 ---
 
@@ -89,7 +89,7 @@ Un diagrama muestra cómo una entrada lleva a una sugerencia y una revisión. La
 
 **Haz esto:**
 
-1. Dibuja tres cajas: dibujo de entrada, sugerencia del programa y revisión de una persona. Une con flechas.
+1. Dibuja tres cuadros. En el primero, un árbol. En el segundo, copia «Plantas». En el tercero, una lupa para revisar. Une con flechas.
 
    ```
    +-------------------------------------+

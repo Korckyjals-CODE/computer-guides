@@ -10,20 +10,21 @@
 
 ## Archivos
 
-### Hoja 1 – Técnica
+### Técnica
 
-- **Limites-De-La-Entrada-Humana-Technical-Worksheet.html** — Abrir en el navegador e **imprimir**.
-- **Limites-De-La-Entrada-Humana-Technical-Worksheet.md** — Texto fuente para editar si hace falta.
-- **Limites-De-La-Entrada-Humana-Technical-Worksheet.pdf** — PDF listo para imprimir.
+- `Limites-De-La-Entrada-Humana-Technical-Worksheet.html` — Vista en navegador e impresión.
+- `Limites-De-La-Entrada-Humana-Technical-Worksheet.md` — Fuente editable del contenido.
+- `Limites-De-La-Entrada-Humana-Technical-Worksheet.pdf` — PDF tamaño carta listo para imprimir.
 
-### Hoja 2 – Social
+### Social
 
-- **Limites-De-La-Entrada-Humana-Social-Worksheet.html** — Abrir en el navegador e **imprimir**.
-- **Limites-De-La-Entrada-Humana-Social-Worksheet.md** — Texto fuente.
+- `Limites-De-La-Entrada-Humana-Social-Worksheet.html` — Vista en navegador e impresión.
+- `Limites-De-La-Entrada-Humana-Social-Worksheet.md` — Fuente editable del contenido.
 
 ## Objetivos de aprendizaje
 
 ### Técnica
+
 - Reconozco formas de entrada.
 - Identifico una barrera.
 - Propongo una mejora.
@@ -31,6 +32,7 @@
 - Dibujo una alternativa.
 
 ### Social
+
 - Reconozco diferentes maneras de participar.
 - Pregunto antes de ayudar.
 - Ofrezco alternativas.

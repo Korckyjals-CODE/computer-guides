@@ -13,18 +13,23 @@ _________________________
 
 **Cómo usar esta hoja de trabajo**
 
-- Haz las partes **en orden** , de arriba abajo.
+- Haz las partes **en orden**, de arriba abajo.
 - Cada parte indica un **tiempo** aproximado para que organices tu ritmo.
 - Lee cada instrucción antes de escribir. Puedes hacer esta actividad por tu cuenta.
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-Las personas usan equipos de distintas maneras. Dar tiempo y ofrecer alternativas permite participar sin que todas tengan que usar el mismo método.
+Hay varias maneras de dar información a una computadora: teclado, ratón o voz. Las personas usan equipos de distintas maneras. Dar tiempo y ofrecer alternativas permite participar sin que todas tengan que usar el mismo método.
 
-**Haz esto:** Escribe o dibuja cómo pedirías ayuda para completar una actividad.
+**Haz esto:** Escribe una frase o dibuja una escena en que pides ayuda para completar una actividad.
 
-_________________________
-_________________________
+```
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
+```
+
 
 ## Parte 2 – Respetar preferencias (unos 5 minutos)
 
@@ -67,19 +72,27 @@ El equipo puede acordar turnos y tiempo suficiente sin comparar la rapidez de la
 
 **Escenario de la vida real:** Dos alumnos comparten una estación y el primero necesita un poco más de tiempo.
 
-**Haz esto:** Escribe un acuerdo justo para ambos.
+**Haz esto:** Escribe o dibuja un acuerdo: ¿cómo sabrán los dos cuándo les toca usar el equipo?
 
-_________________________
-_________________________
+```
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
+```
+
 
 ## Parte 5 – Tarjeta de inclusión (unos 5 minutos)
 
 Una tarjeta de ayuda comunica opciones y permite que cada persona elija.
 
-**Haz esto:** Dibuja una tarjeta de ayuda con dos opciones para responder.
+**Haz esto:** Dibuja una tarjeta con dos opciones para elegir una respuesta, por ejemplo escribir o señalar.
 
 ```
-(Dibuja aquí)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Escribe una frase para preguntar qué opción prefiere.
@@ -91,11 +104,11 @@ _________________________
 
 Lista de comprobación. Marca las afirmaciones que sean ciertas para ti.
 
-- □ Reconozco diferentes maneras de participar.
-- □ Pregunto antes de ayudar.
-- □ Ofrezco alternativas.
-- □ Respeto los turnos.
-- □ Puedo crear una tarjeta de inclusión.
+- [ ] Reconozco diferentes maneras de participar.
+- [ ] Pregunto antes de ayudar.
+- [ ] Ofrezco alternativas.
+- [ ] Respeto los turnos.
+- [ ] Puedo crear una tarjeta de inclusión.
 
 Cuando tengas todas las casillas marcadas, has repasado las ideas principales de esta hoja de trabajo.
 

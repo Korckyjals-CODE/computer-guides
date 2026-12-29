@@ -31,7 +31,7 @@
 
 ## Parte 2 – Reconoce necesidades (unos 5 minutos)
 
-Los objetos pueden ayudar a guardar, organizar o cuidar materiales. Cada producto tiene una función.
+Los objetos pueden ayudar a guardar, organizar o cuidar materiales. La **función** de un producto es para qué sirve.
 
 | Necesidad | Producto |
 | --- | --- |
@@ -47,7 +47,7 @@ Los objetos pueden ayudar a guardar, organizar o cuidar materiales. Cada product
 
 ## Parte 3 – Elige una característica (unos 5 minutos)
 
-Una característica describe cómo es un objeto. Una buena característica debe ayudar a resolver la necesidad.
+Una **característica** describe cómo es un objeto. Una buena característica debe ayudar a resolver la necesidad.
 
 **Escenario de la vida real:** Luz necesita una caja que mantenga sus lápices sin que se caigan.
 
@@ -87,7 +87,7 @@ Una idea de producto debe mostrar para qué sirve y cómo se usa. Un dibujo con 
 
 **Haz esto:**
 
-1. Dibuja una carpeta con espacio para hojas. Añade una etiqueta que diga para qué sirve.
+1. Dibuja una carpeta con hojas dentro. Escribe “Hojas” o dibuja una hoja en su etiqueta.
 
    ```
    +-------------------------------------+

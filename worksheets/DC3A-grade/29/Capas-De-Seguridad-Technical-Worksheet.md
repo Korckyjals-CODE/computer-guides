@@ -31,17 +31,17 @@
 
 ## Parte 2 – Reconoce las capas (unos 5 minutos)
 
-Una contraseña protege el acceso. Un segundo método de verificación ayuda a confirmar quién entra; no consiste en escribir otra vez la misma contraseña. Una copia de respaldo permite recuperar un archivo perdido.
+Una contraseña protege el acceso. Un segundo método de **verificación** comprueba quién entra de otra forma: por ejemplo, un código que no se comparte. No es repetir la contraseña. Una copia de respaldo permite recuperar un archivo perdido.
 
 | Función | Capa |
 | --- | --- |
-| Ayuda a proteger el acceso | _____ |
-| Confirma el acceso con otro método | _____ |
-| Permite recuperar un archivo | _____ |
+| Ayuda a proteger el acceso | Contraseña · Copia |
+| Confirma el acceso con otro método | Copia · Segundo método |
+| Permite recuperar un archivo | Copia · Contraseña |
 
 **Haz esto:**
 
-1. Escribe Contraseña, Segundo método o Copia en cada fila.
+1. Encierra la capa en cada fila.
 
 ---
 
@@ -55,9 +55,7 @@ Puede ocurrir un problema aunque exista una protección. Tener una copia de un a
 
 1. Encierra qué ayuda a recuperar el dibujo: copia de respaldo · cambio de color de pantalla.
 
-2. ¿Qué archivo podrías cuidar con una copia?
-
-   _________________________
+2. Encierra un archivo que puedes cuidar con una copia autorizada: un dibujo propio · la contraseña de otra persona.
 
 ---
 
@@ -69,9 +67,7 @@ Una contraseña no se comparte. Cuando una persona solicita información privada
 
 1. Encierra qué hacer: dar la contraseña · avisar al adulto.
 
-2. Escribe o explica una razón para no compartir una contraseña.
-
-   _________________________
+2. Encierra por qué no debes compartir la contraseña: protege el acceso · debe conocerla cualquiera.
 
 ---
 

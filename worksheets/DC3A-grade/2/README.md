@@ -13,7 +13,7 @@
 
 ### Social
 - Puedo usar una señal para informar.
-- Puedo mirar qué significa.
+- Puedo leer una señal con su clave.
 - Puedo ayudar a quien necesita otra señal.
 - Puedo evitar mostrar datos privados.
 - Puedo crear un aviso claro.

@@ -6,13 +6,13 @@
 
 ### Técnica
 - Puedo reconocer grupos.
-- Puedo ordenar por tipo.
+- Puedo agrupar archivos por tipo.
 - Puedo reconocer una lista.
 - Puedo seguir el orden.
 - Puedo dibujar una estructura.
 
 ### Social
-- Puedo compartir materiales.
+- Puedo identificar una forma clara de organizar materiales.
 - Puedo usar etiquetas.
 - Puedo respetar el trabajo de otros.
 - Puedo pedir permiso.

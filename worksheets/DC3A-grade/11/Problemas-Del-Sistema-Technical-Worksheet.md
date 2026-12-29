@@ -13,26 +13,31 @@ _________________________
 
 **Cómo usar esta hoja de trabajo**
 
-- Haz las partes **en orden** , de arriba abajo.
+- Haz las partes **en orden**, de arriba abajo.
 - Cada parte indica un **tiempo** aproximado para que organices tu ritmo.
 - Lee cada instrucción antes de escribir. Puedes hacer esta actividad por tu cuenta.
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-Un **problema del sistema** aparece cuando un equipo o programa no hace lo esperado. Un **síntoma** es lo que vemos u oímos; todavía no revela la **causa** .
+Un **problema del sistema** aparece cuando un equipo o programa no hace lo esperado. Un **síntoma** es lo que vemos u oímos; todavía no revela la **causa**.
 
 **Haz esto:** Escribe o dibuja un síntoma de una impresora que no imprime.
 
-_________________________
-_________________________
+```
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
+```
+
 
 ## Parte 2 – Mirar sin tocar (unos 5 minutos)
 
-El hardware es la parte física; el software son los programas. Podemos observar antes de pedir ayuda.
+El **hardware** son las partes físicas, como el ratón. El **software** son los programas, como el editor de dibujos. La **red** conecta los equipos y permite usar internet. Podemos observar antes de pedir ayuda.
 
 **Escenario de la vida real:** En el aula, una pantalla enciende pero el dibujo no aparece.
 
-Piensa: ¿Está encendida la pantalla? ¿Qué dato falta?
+Piensa: ¿Qué puedes decir de la pantalla? ¿Qué no sabemos todavía?
 
 _________________________
 _________________________
@@ -41,13 +46,13 @@ _________________________
 
 | Situación | Marca una opción |
 | --- | --- |
-| El botón del ratón no responde | Hardware / Software |
-| El editor muestra un aviso | Hardware / Software |
-| No abre una página en línea | Red / Pantalla |
+| El botón del ratón está roto | Hardware / Software |
+| El programa editor de dibujos muestra un aviso | Hardware / Software |
+| Aparece un aviso de «Sin conexión a internet» | Red / Pantalla |
 
 ## Parte 3 – Probar con cuidado (unos 5 minutos)
 
-Una prueba segura cambia una sola cosa. No abras equipos ni manipules cables.
+Primero observa y anota el mensaje. Después, con ayuda si hace falta, prueba una sola acción segura. No abras equipos ni manipules cables.
 
 **Escenario de la vida real:** Al abrir una actividad, aparece un mensaje que dice «archivo no encontrado».
 
@@ -56,7 +61,7 @@ Piensa: ¿Qué puedes anotar para pedir ayuda?
 _________________________
 _________________________
 
-**Haz esto:** Marca una prueba segura: copiar el mensaje / abrir la carcasa.
+**Haz esto:** Marca una acción segura: copiar el mensaje / abrir la carcasa.
 
 _________________________
 _________________________
@@ -67,7 +72,7 @@ Una buena nota dice qué pasó, dónde y qué necesitamos. El humo y las chispas
 
 **Escenario de la vida real:** En la computadora del rincón se congela una actividad.
 
-**Haz esto:** Completa una nota con el lugar, el síntoma y qué ayuda pedirías.
+**Haz esto:** Completa una nota: «En el rincón, la actividad ___. ¿Me puede ayudar?».
 
 _________________________
 _________________________
@@ -79,10 +84,13 @@ Un dibujo de observar, anotar y avisar recuerda el orden de un diagnóstico segu
 **Haz esto:** Dibuja tres recuadros con esos pasos.
 
 ```
-(Dibuja aquí)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
-Explica con una palabra o frase qué paso protege el equipo.
+Marca el paso en que pides ayuda antes de tocar el equipo.
 
 _________________________
 _________________________
@@ -91,11 +99,11 @@ _________________________
 
 Lista de comprobación. Marca las afirmaciones que sean ciertas para ti.
 
-- □ Reconozco un síntoma.
-- □ Distingo parte física y programa.
-- □ Puedo anotar un mensaje.
-- □ Sé cuándo detenerme y avisar.
-- □ Ordeno tres pasos de diagnóstico.
+- [ ] Reconozco un síntoma.
+- [ ] Distingo parte física y programa.
+- [ ] Puedo anotar un mensaje.
+- [ ] Sé cuándo detenerme y avisar.
+- [ ] Ordeno tres pasos de diagnóstico.
 
 Cuando tengas todas las casillas marcadas, has repasado las ideas principales de esta hoja de trabajo.
 

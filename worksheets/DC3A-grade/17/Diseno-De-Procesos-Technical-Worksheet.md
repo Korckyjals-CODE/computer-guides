@@ -1,12 +1,12 @@
 # Diseño de procesos: Hoja de trabajo técnica
 
-**DC3A · Hoja de trabajo · Unos 25 minutos**  
+**DC3A · Hoja de trabajo · Unos 25 minutos**<br>
 *Trabaja con bolígrafo y papel. Puedes usar colores si quieres. No necesitas computadora ni internet.*
 
 ---
 
-**Nombre:** _________________________  
-**Grado o grupo:** _________________________  
+**Nombre:** _________________________<br>
+**Grado o grupo:** _________________________<br>
 **Fecha:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** **Diseñar un proceso** es planificar cómo se hará el trabajo para que sea claro, repetible y eficiente. Aprenderás a **mapear** un proceso, asignar **responsables** y reglas, y **probarlo** para mejorarlo.
+**Qué aprenderás:** **Diseñar un proceso** es planificar cómo se hará el trabajo para que sea claro, repetible y eficiente. Aprenderás a **mapear** un proceso, reconocer **responsables** y reglas, y **probarlo** para mejorarlo.
 
 **Haz esto:**
 
@@ -35,7 +35,7 @@
 
 ## Parte 2 – Mapa del proceso (unos 5 minutos)
 
-Un **mapa de proceso** muestra el **inicio**, los **pasos**, las **decisiones** y el **fin**. Se usan formas: óvalo, rectángulo y rombo.
+Un **mapa de proceso** muestra el **inicio**, los **pasos**, las **decisiones** y el **fin**. Un óvalo marca inicio o fin; un rectángulo indica un paso; un rombo indica una pregunta o decisión.
 
 **Escenario de la vida real:** Una biblioteca presta libros pero nadie escribió los pasos.
 
@@ -77,7 +77,7 @@ _________________________________________
 
 ## Parte 4 – Probar y mejorar (unos 5 minutos)
 
-Un proceso nuevo se **prueba** con un grupo pequeño. Los comentarios muestran puntos débiles y luego se **mide** de nuevo.
+Un proceso nuevo se **prueba** con un grupo pequeño. Los comentarios muestran puntos débiles y luego se **mide** de nuevo. Por ejemplo, contar cuántas personas se confunden antes y después de aclarar las instrucciones.
 
 **Escenario de la vida real:** En la prueba, la mayoría de usuarios se confunde en el registro.
 
@@ -99,10 +99,13 @@ _________________________________________
 
 Un proceso simple tiene inicio, pasos, una decisión y un fin.
 
-**Haz esto:** Dibuja el mapa del proceso para pedir prestado un libro escolar.
+**Haz esto:** Dibuja el proceso para pedir prestado un libro: preguntar si está disponible; si está, anotarlo y prestarlo; si no, elegir otro. Usa flechas.
 
 ```
-(Dibuja aquí)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Marca dónde podría ocurrir un error.
@@ -117,7 +120,7 @@ _________________________
 
 - [ ] Puedo explicar qué es **diseñar un proceso**.
 - [ ] Sé leer un **mapa de proceso**.
-- [ ] Puedo asignar **responsables** y reglas.
+- [ ] Puedo reconocer **responsables** y reglas.
 - [ ] Sé por qué se debe **probar** un proceso.
 - [ ] Puedo dibujar un mapa de proceso.
 

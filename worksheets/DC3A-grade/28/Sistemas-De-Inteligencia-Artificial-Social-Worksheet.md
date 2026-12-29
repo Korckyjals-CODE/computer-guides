@@ -35,7 +35,7 @@ Un programa no necesita conocer la contraseña, dirección de casa o nombre comp
 
 **Escenario de la vida real:** El grupo quiere pedir una idea para un cartel de reciclaje.
 
-| Dato para el cartel | Compartir o Cuidar |
+| Dato para el cartel | Marca |
 | --- | --- |
 | Tema del cartel | _____ |
 | Contraseña personal | _____ |
@@ -44,7 +44,7 @@ Un programa no necesita conocer la contraseña, dirección de casa o nombre comp
 
 **Haz esto:**
 
-1. Escribe Compartir o Cuidar junto a cada ejemplo. Usa datos ficticios.
+1. Escribe C (Compartir) o P (Privado) junto a cada ejemplo. No escribas datos reales.
 
 ---
 
@@ -58,9 +58,7 @@ Una idea que ofrece un programa puede contener un error. Comprueba con una fuent
 
 1. Encierra qué hacer primero: comprobar el horario · repetir la respuesta sin revisar.
 
-2. ¿A quién podrías pedir ayuda?
-
-   _________________________
+2. Encierra a quién puedes pedir ayuda: un docente · un desconocido que pide tu contraseña.
 
 ---
 
@@ -72,7 +70,7 @@ Algunas sugerencias pueden ser difíciles de leer o entender. Una persona puede 
 
 1. Encierra una ayuda útil: palabras más difíciles · una explicación corta y clara.
 
-2. Escribe una frase amable para pedir otra explicación.
+2. Copia o completa: «¿Puedes explicarlo con palabras sencillas?».
 
    _________________________
 
@@ -84,7 +82,7 @@ Un dibujo o cartel ayuda a recordar que la tecnología puede ofrecer ideas, pero
 
 **Haz esto:**
 
-1. Dibuja dos símbolos: uno para revisar una idea y otro para cuidar información privada.
+1. Dibuja una lupa junto a un dibujo para recordar revisar. Dibuja un candado para recordar cuidar datos privados.
 
    ```
    +-------------------------------------+
@@ -94,7 +92,7 @@ Un dibujo o cartel ayuda a recordar que la tecnología puede ofrecer ideas, pero
    +-------------------------------------+
    ```
 
-2. Escribe una regla debajo de uno de los símbolos.
+2. Copia una regla: «Revisar antes» o «No compartir claves».
 
    _________________________
 

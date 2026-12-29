@@ -31,7 +31,7 @@
 
 ## Parte 2 – Distingue qué información cuidar (unos 5 minutos)
 
-Un comprobante puede mostrar un producto o su cantidad. No hace falta compartir contraseñas ni datos privados con otras personas para explicar una compra.
+Un **comprobante** es un registro de lo comprado o pagado. Puede mostrar el producto o su cantidad. No hace falta compartir contraseñas ni datos privados con otras personas para explicar una compra.
 
 | Dato ficticio | Tipo |
 | --- | --- |
@@ -42,13 +42,13 @@ Un comprobante puede mostrar un producto o su cantidad. No hace falta compartir 
 
 **Haz esto:**
 
-1. Escribe Dato de compra o Dato privado en cada fila.
+1. Escribe C = dato de compra o P = dato privado.
 
 ---
 
 ## Parte 3 – Pregunta antes de aceptar (unos 5 minutos)
 
-Un aviso inesperado que pide un pago o información privada necesita revisión. No realices pagos ni compartas información; avisa a un adulto responsable.
+Un aviso inesperado que pide un pago o información privada necesita revisión. No abras enlaces inesperados, no pagues ni compartas información. Avisa a un adulto responsable.
 
 **Escenario de la vida real:** Una persona recibe un mensaje inesperado que pide confirmar un pago.
 

@@ -31,7 +31,7 @@
 
 ## Parte 2 – Reconoce un registro (unos 5 minutos)
 
-Un registro de pago muestra qué producto se recibió, cuánto costó y qué cantidad se entregó. Un comprobante permite revisar el resultado.
+Un registro de pago muestra qué producto se recibió, cuánto costó y qué cantidad se entregó. Un **comprobante** es un registro de la compra que permite revisar el resultado.
 
 | Dato del recibo ficticio | Tipo |
 | --- | --- |
@@ -51,7 +51,7 @@ Si cada cuaderno cuesta tres fichas imaginarias, podemos sumar el precio por cad
 
 **Haz esto:**
 
-1. Calcula el total de dos cuadernos.
+1. Calcula 3 + 3. Puedes dibujar tres marcas para cada cuaderno y contarlas.
 
    _________________________
 

@@ -35,13 +35,13 @@ No compartir datos privados cuida nuestra información. Pedir ayuda permite revi
 
 | Situación | Ayuda |
 | --- | --- |
-| Perdí el dibujo original | _____ |
-| Alguien pide mi contraseña | _____ |
-| Llegó un mensaje inesperado | _____ |
+| Perdí el dibujo original | Copia · Contraseña privada |
+| Alguien pide mi contraseña | No compartirla · Copia |
+| Llegó un mensaje inesperado | Copia · Pedir ayuda |
 
 **Haz esto:**
 
-1. Relaciona cada situación con una ayuda: buscar una copia, mantener privada la contraseña o pedir ayuda.
+1. Encierra una ayuda por fila.
 
 ---
 
@@ -55,9 +55,7 @@ Un mensaje puede parecer conocido y aun así ser inesperado. No abras enlaces ni
 
 1. Encierra qué conviene hacer: abrir sin preguntar · avisar a un adulto.
 
-2. ¿A quién puedes pedir ayuda en la escuela?
-
-   _________________________
+2. Encierra a quién pedir ayuda: un docente · una persona desconocida que pide claves.
 
 ---
 
@@ -85,7 +83,7 @@ Un buen hábito puede combinar distintas capas: guardar el trabajo, respetar el 
 
 **Haz esto:**
 
-1. Dibuja una persona que guarda su trabajo y otra que pide ayuda. Añade una palabra de cuidado.
+1. Dibuja una persona que guarda su trabajo y otra que pide ayuda. Copia «CUIDADO».
 
    ```
    +-------------------------------------+

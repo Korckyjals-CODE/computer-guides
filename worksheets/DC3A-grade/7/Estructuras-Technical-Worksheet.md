@@ -21,11 +21,11 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Una **estructura** ayuda a organizar cosas. Una lista pone elementos en orden. Una carpeta agrupa archivos.
+**Qué aprenderás:** Una **estructura** ayuda a organizar cosas. Una lista organiza elementos, incluso si contiene uno solo. Una carpeta digital agrupa archivos.
 
 **Haz esto:**
 
-1. Encierra una lista: Sol, casa, flor · Solo casa.
+1. Encierra un ejemplo de lista con tres elementos: Sol, casa, flor · Un dibujo de una casa.
 
 2. Dibuja o escribe algo que puedes ordenar.
 
@@ -39,7 +39,7 @@
 
 ## Parte 2 – Agrupa por tipo (unos 5 minutos)
 
-Podemos poner los dibujos en una carpeta y los sonidos en otra.
+En este ejemplo, la carpeta Dibujos guarda fotos y dibujos; la carpeta Sonidos guarda archivos de audio.
 
 **Haz esto:**
 
@@ -71,13 +71,13 @@ Una lista tiene primero, segundo y tercero. Si cambias el orden, puede cambiar l
 
 ## Parte 4 – Revisa la estructura (unos 5 minutos)
 
-Si una canción está en Dibujos, revisa el tipo de archivo. Luego colócala en Sonidos.
+En tu propia carpeta, si un archivo de sonido está en Dibujos, revisa el tipo y colócalo en Sonidos. No muevas los archivos ajenos sin permiso.
 
 **Haz esto:**
 
-1. Encierra la acción útil: Dejarla allí · Moverla a Sonidos.
+1. Encierra la acción útil: Dejarlo allí · Moverlo a Sonidos.
 
-2. Comenta o piensa: ¿A quién puedes pedir ayuda?
+2. Escribe a quién pedirías ayuda si no encuentras un archivo.
 
    _________________________
 
@@ -89,7 +89,7 @@ Una carpeta puede tener otras carpetas dentro. Esto nos ayuda a encontrar las co
 
 **Haz esto:**
 
-1. Dibuja una carpeta grande y dos carpetas pequeñas, Dibujos y Sonidos. Dibuja un ejemplo en cada una.
+1. Dibuja una carpeta grande. Dentro, pon dos carpetas pequeñas: Dibujos y Sonidos. Dibuja un ejemplo en cada carpeta pequeña.
 
    ```
    +-------------------------------------------+
@@ -108,7 +108,7 @@ Una carpeta puede tener otras carpetas dentro. Esto nos ayuda a encontrar las co
 Marca ✓ cuando cada afirmación sea verdadera para ti.
 
 - [ ] Puedo reconocer grupos.
-- [ ] Puedo ordenar por tipo.
+- [ ] Puedo agrupar archivos por tipo.
 - [ ] Puedo reconocer una lista.
 - [ ] Puedo seguir el orden.
 - [ ] Puedo dibujar una estructura.

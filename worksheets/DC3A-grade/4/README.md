@@ -8,12 +8,12 @@
 - Puedo reconocer un dato privado.
 - Puedo distinguir un dato necesario.
 - Puedo cuidar una contraseña.
-- Puedo cerrar una sesión.
+- Puedo ordenar los pasos para cerrar sesión.
 - Puedo pedir apoyo si dudo.
 
 ### Social
 - Puedo pedir permiso para compartir.
-- Puedo guardar un dato privado.
+- Puedo elegir no compartir datos privados.
 - Puedo respetar un no.
 - Puedo cuidar a mis compañeros.
 - Puedo buscar ayuda.

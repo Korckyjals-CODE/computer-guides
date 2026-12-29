@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Los **sistemas de automatización** pueden facilitar tareas en lugares como una biblioteca o un edificio. Deben funcionar de forma segura y tener en cuenta a las personas que los usan.
+**Qué aprenderás:** Un **sistema de automatización** realiza una tarea siguiendo una regla, como encender una luz cuando oscurece. Puede facilitar tareas en lugares como una biblioteca o un edificio. Deben funcionar de forma segura y tener en cuenta a las personas que los usan.
 
 **Haz esto:**
 
@@ -37,12 +37,12 @@ Un aviso automático puede mostrar palabras, dibujos o luz. Usar más de una se�
 
 | Necesidad | Ayuda |
 | --- | --- |
-| Le cuesta leer letras pequeñas | _____ |
-| No escucha un aviso sonoro | _____ |
+| Le cuesta leer letras pequeñas | Texto grande · Texto pequeño |
+| No escucha un aviso sonoro | Solo sonido · Señal visible |
 
 **Haz esto:**
 
-1. Sugiere una ayuda para cada persona: texto grande o señal visible.
+1. Encierra una ayuda en cada fila.
 
 ---
 
@@ -54,9 +54,7 @@ Una máquina automática puede detenerse o actuar de manera inesperada. Es impor
 
 1. Encierra qué hacer si una puerta automática no responde: intentar forzarla · avisar a un adulto.
 
-2. Escribe o explica por qué conviene pedir ayuda.
-
-   _________________________
+2. Encierra por qué: una persona responsable sabe cómo revisar · podemos tocar cables.
 
 ---
 
@@ -68,7 +66,7 @@ La automatización puede apagar luces cuando no se necesitan y ayudar a ahorrar 
 
 **Haz esto:**
 
-1. Encierra qué revisar primero si alguien aún usa el lugar: apagar siempre sin mirar · si necesita luz.
+1. Encierra qué debe comprobar la persona responsable antes de apagar: si alguien necesita luz · el color de la mesa.
 
 2. Dibuja una señal de ahorro de energía.
 
@@ -86,7 +84,7 @@ Una señal clara ayuda a entender un sistema automático y permite pedir ayuda c
 
 **Haz esto:**
 
-1. Dibuja una señal que indique “mesa disponible” con un dibujo y letras grandes. Agrega una forma de pedir ayuda.
+1. Dibuja una mesa vacía y copia «LIBRE» en letras grandes. Dibuja al lado una mano levantada para pedir ayuda.
 
    ```
    +-------------------------------------+

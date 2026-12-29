@@ -41,11 +41,11 @@ Para prestar un libro, puede ser útil escribir un nombre. No hace falta pedir u
 
 ## Parte 3 – Cuida el acceso (unos 5 minutos)
 
-Una contraseña protege una cuenta. No la escribas en una hoja pública ni la entregues a otra persona que la pida sin permiso.
+Una contraseña ayuda a proteger una cuenta. Guárdala en privado: no la escribas en una hoja pública ni la compartas con otra persona. Si tienes problemas para entrar, pide ayuda a un adulto de confianza por el canal autorizado.
 
 **Haz esto:**
 
-1. Elige la acción: dejar la contraseña visible · pedir ayuda si no sabes entrar.
+1. Elige la acción: dejar la contraseña visible · pedir ayuda si no sabes entrar. Escribe a qué adulto de confianza pedirías ayuda.
 
    _________________________
 
@@ -53,11 +53,11 @@ Una contraseña protege una cuenta. No la escribas en una hoja pública ni la en
 
 ## Parte 4 – Cierra una sesión (unos 5 minutos)
 
-Al cerrar sesión, otra persona no debería entrar en tu cuenta desde la misma computadora sin identificarse.
+Cerrar sesión termina tu acceso a la cuenta en esa computadora. Guarda el trabajo antes de cerrar sesión. Luego puedes dejar el equipo.
 
 **Haz esto:**
 
-1. Ordena: guardar el trabajo, cerrar sesión, terminar de usar el equipo. Escribe los números 1, 2 y 3 sobre los pasos.
+1. Ordena los pasos. Escribe 1, 2 y 3 en estos espacios: ___ cerrar sesión; ___ dejar el equipo; ___ guardar el trabajo.
 
    _________________________
 
@@ -65,11 +65,11 @@ Al cerrar sesión, otra persona no debería entrar en tu cuenta desde la misma c
 
 ## Parte 5 – Dibuja datos protegidos (unos 5 minutos)
 
-Una cuenta puede tener información personal. La puerta de acceso ayuda a protegerla.
+Una cuenta puede tener información personal. El inicio de sesión ayuda a limitar quién entra; un candado dibujado no garantiza por sí solo la seguridad.
 
 **Haz esto:**
 
-1. Dibuja una pantalla con un candado y una persona que pide apoyo antes de compartir sus datos.
+1. Dibuja una pantalla con una casilla vacía de contraseña y una persona que pide ayuda a un adulto de confianza. No escribas datos ni contraseñas reales.
 
    ```
    +-------------------------------------------+
@@ -88,7 +88,7 @@ Marca ✓ cuando cada afirmación sea verdadera para ti.
 - [ ] Puedo reconocer un dato privado.
 - [ ] Puedo distinguir un dato necesario.
 - [ ] Puedo cuidar una contraseña.
-- [ ] Puedo cerrar una sesión.
+- [ ] Puedo ordenar los pasos para cerrar sesión.
 - [ ] Puedo pedir apoyo si dudo.
 
 Cuando todas las casillas tengan ✓, repasaste las ideas principales de esta hoja de trabajo.

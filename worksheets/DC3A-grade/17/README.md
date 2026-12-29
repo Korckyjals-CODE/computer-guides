@@ -10,31 +10,31 @@
 
 ## Archivos
 
-### Hoja 1 – Técnica
+### Técnica
 
-- **Diseno-De-Procesos-Technical-Worksheet.html** — Abrir en el navegador e **imprimir**.
-- **Diseno-De-Procesos-Technical-Worksheet.md** — Texto fuente para editar si hace falta.
-- **Diseno-De-Procesos-Technical-Worksheet.pdf** — PDF listo para imprimir.
+- `Diseno-De-Procesos-Technical-Worksheet.html` — Vista en navegador e impresión.
+- `Diseno-De-Procesos-Technical-Worksheet.md` — Fuente editable del contenido.
+- `Diseno-De-Procesos-Technical-Worksheet.pdf` — PDF tamaño carta listo para imprimir.
 
-### Hoja 2 – Social
+### Social
 
-- **Diseno-De-Procesos-Social-Worksheet.html** — Abrir en el navegador e **imprimir**.
-- **Diseno-De-Procesos-Social-Worksheet.md** — Texto fuente para editar si hace falta.
+- `Diseno-De-Procesos-Social-Worksheet.html` — Vista en navegador e impresión.
+- `Diseno-De-Procesos-Social-Worksheet.md` — Fuente editable del contenido.
 
 ## Objetivos de aprendizaje
 
-### Hoja técnica
+### Técnica
 
-- Explicar qué es **diseñar un proceso**
-- Leer un **mapa de proceso**
-- Asignar **responsables** y reglas
-- Por qué se debe **probar** un proceso
-- Dibujar un mapa de proceso
+- Puedo explicar qué es **diseñar un proceso**.
+- Sé leer un **mapa de proceso**.
+- Puedo reconocer **responsables** y reglas.
+- Sé por qué se debe **probar** un proceso.
+- Puedo dibujar un mapa de proceso.
 
-### Hoja social
+### Social
 
-- Pienso en todos los **usuarios** de un proceso
-- Por qué importa el **acceso**
-- Protejo la **privacidad**
-- Propongo reglas **justas**
-- Pedir **comentarios**
+- Pienso en todos los **usuarios** de un proceso.
+- Sé por qué importa el **acceso**.
+- Protejo la **privacidad**.
+- Propongo reglas **justas**.
+- Puedo pedir **comentarios**.

@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Internet conecta a personas y permite aprender. Podemos usarlo con respeto y cuidado.
+**Qué aprenderás:** **Internet** conecta equipos para enviar y recibir mensajes. También permite aprender y comunicarnos. Podemos usarlo con respeto y cuidado.
 
 **Haz esto:**
 
@@ -57,13 +57,13 @@ Cuando enviamos mensajes, usamos palabras amables. Si no entendemos algo, podemo
 
 ## Parte 3 – Protege tus datos (unos 5 minutos)
 
-La contraseña y la dirección de tu casa son datos **privados**. No los compartas con quien te los pida por internet.
+La contraseña y la dirección de tu casa son datos **privados**. No compartas contraseñas. Si alguien pide tu dirección, no se la envíes y pide ayuda a un adulto de confianza.
 
 **Haz esto:**
 
 1. Encierra lo que puedes usar en una actividad inventada: dibujo de una flor · contraseña.
 
-2. Dibuja una flor.
+2. Dibuja una flor para un mensaje inventado. No escribas datos privados.
 
    ```
    +-------------------------------------------+
@@ -81,7 +81,7 @@ Si una conexión falla o aparece un mensaje que te preocupa, puedes detenerte y 
 
 1. Encierra la acción segura: pedir ayuda · aceptar cualquier mensaje.
 
-2. Dibuja a alguien de confianza.
+2. Dibuja una persona pidiendo ayuda a un adulto. Usa personajes inventados.
 
    ```
    +-------------------------------------------+
@@ -93,7 +93,7 @@ Si una conexión falla o aparece un mensaje que te preocupa, puedes detenerte y 
 
 ## Parte 5 – Dibuja un uso útil (unos 5 minutos)
 
-Una conexión puede servir para aprender o comunicarte con respeto. Un dibujo inventado no necesita datos privados.
+Una conexión puede servir para aprender o comunicarte con respeto. Un dibujo inventado no necesita datos privados. Si quieres compartir una foto o voz de otra persona, pide su permiso y explica con quién la compartirás. Si no hay permiso, no la envíes.
 
 **Haz esto:**
 

@@ -60,7 +60,7 @@ El resultado muestra las elecciones de las cinco personas; no nos dice qué pref
 
 ## Parte 4 – Cuida datos privados (unos 5 minutos)
 
-Podemos compartir cantidades sin poner nombres ni información privada. Usa solo datos autorizados.
+Podemos compartir cantidades sin poner nombres ni información privada. Pide permiso antes de recoger respuestas. Explica para qué las necesitas y quién verá el resultado. Recoge solo lo necesario.
 
 **Haz esto:**
 

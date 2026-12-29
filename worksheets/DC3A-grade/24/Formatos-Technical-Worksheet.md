@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** El **formato** dice cómo se guarda la información en un archivo. Un archivo puede contener una imagen, audio o video. El nombre puede terminar en letras que indican su formato.
+**Qué aprenderás:** El **formato** dice cómo se guarda la información en un archivo. Un archivo puede contener una imagen, audio o video. El nombre puede terminar en letras que indican su formato: .png para una imagen y .mp3 para audio.
 
 **Haz esto:**
 
@@ -31,17 +31,17 @@
 
 ## Parte 2 – Reconoce extensiones (unos 5 minutos)
 
-La extensión al final del nombre ayuda a identificar el formato. PNG y JPG pueden guardar imágenes; MP3 guarda audio; MP4 puede guardar video.
+La **extensión** (las letras después del último punto del nombre) ayuda a identificar el formato. PNG y JPG pueden guardar imágenes; MP3 guarda audio; MP4 puede guardar video.
 
 | Nombre del archivo | Tipo |
 | --- | --- |
-| Perro.jpg | _____ |
-| Saludo.mp3 | _____ |
-| Paseo.mp4 | _____ |
+| Perro.jpg | Imagen · Audio |
+| Saludo.mp3 | Video · Audio |
+| Paseo.mp4 | Video · Imagen |
 
 **Haz esto:**
 
-1. Escribe Imagen, Audio o Video en cada fila.
+1. Encierra el tipo en cada fila.
 
 ---
 
@@ -55,9 +55,7 @@ Para mirar una foto necesitas un visor de imágenes. Para escuchar una grabació
 
 1. Encierra lo que usarías: visor de imágenes · reproductor de audio.
 
-2. Explica qué harías si no puedes abrir el archivo.
-
-   _________________________
+2. Encierra qué harías si un archivo esperado no abre: pedir ayuda · cambiar su nombre al azar.
 
 ---
 
@@ -71,9 +69,7 @@ Cambiar las letras del nombre no convierte un archivo en otro formato. Para conv
 
 1. Encierra la acción correcta: cambiar .png por .mp3 · pedir ayuda para usar un programa que convierta formatos.
 
-2. ¿Por qué conviene conservar la foto original?
-
-   _________________________
+2. Encierra por qué guardar el dibujo original: para volver a usarlo · para perderlo.
 
 ---
 
@@ -83,7 +79,7 @@ Una etiqueta con el nombre y la extensión permite reconocer qué tipo de archiv
 
 **Haz esto:**
 
-1. Dibuja dos tarjetas: una foto de una planta con extensión .jpg y una grabación de voz con extensión .mp3.
+1. Dibuja una planta en una tarjeta y copia Planta.jpg. En la otra, dibuja una boca hablando y copia Voz.mp3.
 
    ```
    +-------------------------------------+
@@ -93,7 +89,7 @@ Una etiqueta con el nombre y la extensión permite reconocer qué tipo de archiv
    +-------------------------------------+
    ```
 
-2. Encierra la tarjeta que se escucha.
+2. Encierra la tarjeta que representa un archivo de audio.
 
 ---
 

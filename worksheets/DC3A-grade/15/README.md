@@ -10,20 +10,20 @@
 
 ## Archivos
 
-### Hoja 1 – Técnica
+### Técnica
 
-- **Metadatos-Technical-Worksheet.html** — Abrir en el navegador e **imprimir**.
-- **Metadatos-Technical-Worksheet.md** — Texto fuente para editar si hace falta.
-- **Metadatos-Technical-Worksheet.pdf** — PDF listo para imprimir.
+- `Metadatos-Technical-Worksheet.html` — Vista en navegador e impresión.
+- `Metadatos-Technical-Worksheet.md` — Fuente editable del contenido.
+- `Metadatos-Technical-Worksheet.pdf` — PDF tamaño carta listo para imprimir.
 
-### Hoja 2 – Social
+### Social
 
-- **Metadatos-Social-Worksheet.html** — Abrir en el navegador e **imprimir**.
-- **Metadatos-Social-Worksheet.md** — Texto fuente para editar si hace falta.
+- `Metadatos-Social-Worksheet.html` — Vista en navegador e impresión.
+- `Metadatos-Social-Worksheet.md` — Fuente editable del contenido.
 
 ## Objetivos de aprendizaje
 
-### Hoja técnica
+### Técnica
 
 - Sé que los metadatos describen.
 - Reconozco el nombre.
@@ -31,7 +31,7 @@
 - Puedo distinguir tamaño.
 - Puedo buscar por un detalle.
 
-### Hoja social
+### Social
 
 - Sé que una foto puede tener detalles.
 - Reviso antes de compartir.

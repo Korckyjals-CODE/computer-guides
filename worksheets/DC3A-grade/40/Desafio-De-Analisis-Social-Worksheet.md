@@ -60,7 +60,7 @@ Los datos hablan de las seis personas, no de todas las personas de la escuela.
 
 ## Parte 4 – Respeta distintas preferencias (unos 5 minutos)
 
-Aunque una actividad tenga menos votos, podemos escuchar a quienes la eligieron.
+Aunque una actividad tenga menos votos, podemos escuchar a quienes la eligieron. Pide permiso antes de recoger respuestas. Explica para qué y quién verá el resultado. Recoge solo lo necesario y comparte cantidades, no nombres.
 
 **Haz esto:**
 
@@ -78,7 +78,7 @@ Un cartel puede mostrar cantidades y recordar que todas las opiniones merecen re
 
 **Haz esto:**
 
-1. Dibuja cuatro marcas para lectura y dos para dibujo, con sus nombres.
+1. Dibuja cuatro marcas junto a la palabra “Lectura” y dos junto a “Dibujo”. No escribas nombres de personas.
 
    ```
    +-------------------------------------+

@@ -39,7 +39,22 @@
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
       @page { size: letter; margin: 0.5in; }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:23px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:43%}td:has(.fill-line) .fill-line{min-height:23px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}table{font-size:13px;table-layout:auto}th,td{padding:3px;overflow-wrap:normal;word-break:normal}th{min-width:42px}td:has(.fill-line){min-width:40px}}
+</style>
 </head>
 <body>
 
@@ -69,8 +84,8 @@
 <p>No se debe <strong>editar</strong> o borrar el trabajo de otra persona sin autorización.</p>
 <div class="scenario-box"><strong>Escenario de la vida real:</strong> En la computadora aparece un dibujo de un compañero. Inés pregunta antes de abrirlo.</div>
 <p><strong>Comenta con un compañero o reflexiona por escrito:</strong> ¿Por qué es respetuoso preguntar?</p><p><span class="fill-line"></span></p>
-<p><strong>Haz esto:</strong> Encierra Sí si la acción ayuda; No si no ayuda.</p><table><thead><tr><th>Acción</th><th>¿Ayuda?</th></tr></thead><tbody><tr><td>Preguntar antes de editar</td><td>Sí · No</td></tr><tr><td>Borrar el dibujo ajeno</td><td>Sí · No</td></tr><tr><td>Cerrar un archivo que no te pertenece</td><td>Sí · No</td></tr></tbody></table></div>
-<div class="part"><h2>Parte 3 – Permisos claros <span class="time">(unos 5 minutos)</span></h2>
+<p><strong>Haz esto:</strong> Encierra Sí si la acción ayuda; No si no ayuda.</p><table><thead><tr><th>Acción</th><th>¿Ayuda?</th></tr></thead><tbody><tr><td>Preguntar antes de editar</td><td>Sí · No</td></tr><tr><td>Borrar el dibujo ajeno</td><td>Sí · No</td></tr><tr><td>Cerrar sin cambiar un archivo abierto por error y avisar al docente</td><td>Sí · No</td></tr></tbody></table></div>
+<div class="part page-start"><h2>Parte 3 – Permisos claros <span class="time">(unos 5 minutos)</span></h2>
 <p>Un permiso puede permitir leer o editar un archivo. Si no sabemos si tenemos permiso, preguntamos.</p>
 <div class="scenario-box"><strong>Escenario de la vida real:</strong> En una carpeta de lectura hay un cuento para toda la clase. El docente explica que solo se puede leer.</div>
 <p><strong>Pensamiento crítico:</strong> ¿Se debe cambiar el cuento?</p><p><span class="fill-line"></span></p>
@@ -80,9 +95,9 @@
 <div class="scenario-box"><strong>Escenario de la vida real:</strong> Una compañera recibe por error un documento privado. Lo cierra y avisa al docente.</div>
 <p><strong>Comenta con un compañero o reflexiona por escrito:</strong> ¿Qué hizo bien?</p><p><span class="fill-line"></span></p>
 <p><strong>Haz esto:</strong></p><ol><li>Escribe o di una regla de cuidado para una carpeta compartida.<span class="fill-line"></span></li><li>Encierra la opción que mejor ayuda en esta tarea: Avisar al docente · Compartir con todos</li></ol></div>
-<div class="part"><h2>Parte 5 – Una carpeta respetuosa <span class="time">(unos 5 minutos)</span></h2>
+<div class="part page-start"><h2>Parte 5 – Una carpeta respetuosa <span class="time">(unos 5 minutos)</span></h2>
 <p>Separar los archivos personales de los compartidos ayuda a cuidar el trabajo de otras personas.</p>
-<p><strong>Haz esto:</strong> Dibuja dos carpetas: una compartida y una personal.</p><div class="sketch-box"></div><p>Marca cuál debes abrir solo con permiso.</p><span class="fill-line"></span></div>
+<p><strong>Haz esto:</strong> Dibuja dos carpetas: una compartida y una personal.</p><div class="sketch-box"></div><p>Marca la carpeta personal. Si no tienes permiso para abrir cualquier carpeta, pregunta primero.</p><span class="fill-line"></span></div>
 <div class="part checklist-wrapper"><h2>Parte 6 – Revisa lo que aprendiste <span class="time">(unos 2 minutos)</span></h2>
 <p>Marca ✓ en cada casilla cuando sea verdad para ti.</p>
 <ul class="checklist"><li>□ Sé qué es un archivo compartido.</li><li>□ Pregunto antes de editar.</li><li>□ Distingo leer y editar.</li><li>□ Cuido los archivos privados.</li><li>□ Puedo explicar una regla.</li></ul><p>Cuando todas las casillas estén marcadas, habrás repasado las ideas principales de esta hoja.</p><p class="footer">Hoja sobre Sistemas de Archivos (Social). Tema central: Cómo funcionan los sistemas de archivos. Área tecnológica principal: Sistemas operativos y almacenamiento.</p></div>

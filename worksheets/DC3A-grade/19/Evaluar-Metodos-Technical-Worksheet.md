@@ -91,7 +91,7 @@ Para encontrar un dibujo, puedes mirar los nombres o abrir archivos al azar. Mir
 
 **Haz esto:**
 
-1. Dibuja dos archivos con dibujos distintos. Señala el método que usarías para encontrar una flor.
+1. Dibuja dos archivos, uno llamado Flor y otro Árbol. Traza una flecha hacia el archivo que abrirías al leer el nombre «Flor».
 
    ```
    +-------------------------------------------+
@@ -110,7 +110,7 @@ Para encontrar un dibujo, puedes mirar los nombres o abrir archivos al azar. Mir
 Marca ✓ cuando cada afirmación sea verdadera para ti.
 
 - [ ] Puedo mirar qué pasó.
-- [ ] Puedo probar dos ideas.
+- [ ] Puedo comparar dos maneras de buscar.
 - [ ] Puedo comprobar el resultado.
 - [ ] Puedo elegir un método útil.
 - [ ] Puedo pedir apoyo.

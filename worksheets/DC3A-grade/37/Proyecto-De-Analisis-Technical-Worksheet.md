@@ -31,7 +31,7 @@
 
 ## Parte 2 – Organiza una tabla (unos 5 minutos)
 
-Una tabla usa filas y columnas. Cada fila muestra una categoría y su cantidad.
+Una tabla usa **filas** (de lado a lado) y **columnas** (de arriba abajo). Cada fila muestra una categoría y su cantidad.
 
 | Grupo | Cantidad |
 | --- | --- |
@@ -53,7 +53,7 @@ Podemos mirar qué cantidad es mayor o menor.
 
 1. Encierra el grupo más numeroso según tu tabla: mapas · dibujos.
 
-2. ¿Cuántos elementos hay en total?
+2. ¿Cuántos elementos hay en total? Suma 2 + 3 + 4.
 
    _________________________
 
@@ -61,11 +61,11 @@ Podemos mirar qué cantidad es mayor o menor.
 
 ## Parte 4 – Comprueba los datos (unos 5 minutos)
 
-Antes de explicar un resultado, comparamos la tabla con los datos originales. Si un dato no coincide, lo corregimos.
+Antes de explicar un resultado, comparamos la tabla con los datos originales. Si un dato no coincide, revisamos la fuente original y pedimos ayuda antes de corregirlo.
 
 **Haz esto:**
 
-1. Un registro muestra 2 mapas, pero hay 3. ¿Qué cantidad debe aparecer?
+1. La lista original dice 3 mapas. Un registro equivocado muestra 2. ¿Qué cantidad debe aparecer?
 
    _________________________
 
@@ -75,19 +75,15 @@ Antes de explicar un resultado, comparamos la tabla con los datos originales. Si
 
 ## Parte 5 – Dibuja el resultado (unos 5 minutos)
 
-Un gráfico de barras muestra cantidades con barras de distinta longitud. Usa cuadritos del mismo tamaño; cada uno representa un elemento. La longitud de la barra representa la cantidad.
+Un **gráfico de barras** muestra cantidades con barras de distinta longitud. Usa cuadritos del mismo tamaño; cada uno representa un elemento. La longitud de la barra representa la cantidad.
 
 **Haz esto:**
 
-1. Dibuja barras de 2, 3 y 4 cuadritos para cuentos, mapas y dibujos. Escribe los nombres.
+1. Marca los cuadritos de izquierda a derecha para formar tres barras: cuentos 2, mapas 3 y dibujos 4. Puedes usar una X o colorear.
 
-   ```
-   +-------------------------------------+
-   |                                     |
-   |                                     |
-   |                                     |
-   +-------------------------------------+
-   ```
+   Cuentos  □ □ □ □\
+   Mapas  □ □ □ □\
+   Dibujos  □ □ □ □
 
 2. Marca la barra más larga.
 

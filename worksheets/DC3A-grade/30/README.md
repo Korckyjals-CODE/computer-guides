@@ -16,7 +16,7 @@
 - Puedo pedir permiso.
 - No comparto contraseñas.
 - Aviso cuando algo no funciona.
-- Puedo explicar una regla de cuidado.
+- Puedo reconocer y representar una regla de cuidado.
 
 ## Archivos
 

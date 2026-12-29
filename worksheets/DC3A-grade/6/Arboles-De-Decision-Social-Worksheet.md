@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Cuando tomamos una decisión con otras personas, preguntar antes de actuar nos ayuda a respetar sus necesidades.
+**Qué aprenderás:** Un árbol de decisión sencillo puede tener una pregunta y dos caminos. Nos ayuda a elegir una acción respetuosa. Ejemplo: ¿Puedo usar tu dibujo digital? Sí: sigo las reglas de la clase. No: no lo uso.
 
 **Haz esto:**
 
@@ -31,21 +31,21 @@
 
 ## Parte 2 – Escucha la respuesta (unos 5 minutos)
 
-Si una persona dice que no quiere mostrar su dibujo, respetamos su decisión.
+Si una persona dice que no quiere mostrar su dibujo en la pantalla, respetamos su decisión.
 
 **Haz esto:**
 
-1. Encierra qué hacer: respetar el no · mostrarlo igual.
+1. Encierra qué hacer: mostrarlo igual · respetar el no.
 
 ---
 
 ## Parte 3 – Espera un turno (unos 5 minutos)
 
-Si el equipo está ocupado, pregunta cuándo será tu turno. Si está libre, pide permiso para usarlo.
+Pregunta: ¿Está ocupado el equipo? Sí: espera el turno. No: pide permiso para usarlo.
 
 **Haz esto:**
 
-1. Dibuja una persona esperando con calma junto a otra que usa el equipo.
+1. Dibuja una persona esperando su turno junto a otra que usa la computadora.
 
    ```
    +-------------------------------------------+
@@ -67,11 +67,11 @@ A veces no sabemos qué camino elegir. Una persona de confianza nos puede orient
 
 ## Parte 5 – Decisión justa (unos 5 minutos)
 
-Una pregunta sencilla puede llevar a una acción justa según la respuesta.
+Una pregunta tiene dos caminos. Puedes dibujar la pregunta arriba y dos flechas con Sí y No hacia las acciones.
 
 **Haz esto:**
 
-1. Dibuja dos caminos: si tu amigo quiere ayuda, acompáñalo; si prefiere hacerlo solo, respeta su decisión.
+1. Dibuja una pregunta: «¿Quieres ayuda con el dibujo digital?». Une con flechas Sí → acompaña y No → respeta su decisión.
 
    ```
    +-------------------------------------------+
@@ -87,7 +87,7 @@ Una pregunta sencilla puede llevar a una acción justa según la respuesta.
 
 Marca ✓ cuando cada afirmación sea verdadera para ti.
 
-- [ ] Puedo hacer una pregunta amable.
+- [ ] Puedo elegir preguntar antes de actuar.
 - [ ] Puedo respetar una respuesta.
 - [ ] Puedo esperar si no hay un turno.
 - [ ] Puedo pedir ayuda.

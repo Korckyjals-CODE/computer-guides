@@ -8,7 +8,7 @@
 - Escucho antes de proponer una solución.
 - Reconozco una necesidad.
 - Ordeno los pasos de una idea.
-- Puedo probar y mejorar una solución.
+- Puedo elegir una prueba y una mejora.
 - Dibujo un modelo sencillo.
 
 ### Social

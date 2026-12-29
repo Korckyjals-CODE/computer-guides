@@ -1,12 +1,12 @@
 # Metadatos: Hoja de trabajo técnica
 
-**DC3A · Hoja de trabajo · Unos 25 minutos**  
+**DC3A · Hoja de trabajo · Unos 25 minutos**<br>
 *Trabaja con bolígrafo y papel. Puedes usar colores si quieres. No necesitas computadora ni internet.*
 
 ---
 
-**Nombre:** _________________________  
-**Grado o grupo:** _________________________  
+**Nombre:** _________________________<br>
+**Grado o grupo:** _________________________<br>
 **Fecha:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Los **metadatos** describen otros datos. Un archivo puede tener **nombre**, **fecha**, formato y **tamaño**.
+**Qué aprenderás:** Los **metadatos** describen otros datos. Un archivo puede tener **nombre**, **fecha**, **formato** (tipo de archivo, como PNG) y **tamaño** (espacio que ocupa, por ejemplo 1 MB).
 
 **Haz esto:**
 
@@ -49,7 +49,7 @@ _________________________
 |---|---|
 | Ordenar por fecha | Sí · No |
 | Adivinar sin mirar | Sí · No |
-| Buscar por nombre | Sí · No |
+| Mirar el nombre y la fecha | Sí · No |
 
 ---
 
@@ -79,7 +79,7 @@ _________________________
 
 Una lista de archivos se puede ordenar con metadatos como nombre o fecha.
 
-**Escenario de la vida real:** Nora busca el dibujo más reciente y ordena los archivos por fecha.
+**Escenario de la vida real:** Nora busca el dibujo creado más recientemente y ordena los archivos por fecha de creación.
 
 **Comenta con un compañero o reflexiona por escrito:** ¿Qué criterio usa Nora?
 
@@ -99,13 +99,16 @@ _________________________
 
 Los metadatos describen un archivo: por ejemplo, su nombre, fecha o formato. Ayudan a buscarlo.
 
-**Haz esto:** Dibuja una ficha de un archivo con nombre, fecha y tipo.
+**Haz esto:** Dibuja una ficha ficticia con nombre, fecha y formato. Por ejemplo, el nombre puede terminar en .png si es una imagen PNG.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
-Señala un metadato de tu dibujo.
+Señala uno de los tres metadatos de la ficha.
 
 _________________________
 
