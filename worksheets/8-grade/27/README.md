@@ -9,7 +9,7 @@
 - I can identify input, rule and output stages.
 - I can trace threshold-based decisions.
 - I can explain why separate thresholds reduce frequent switching.
-- I can diagram and test an automation rule.
+- I can diagram an automation rule and predict test outcomes.
 
 ### Social
 - I can explain benefits and limits of automation.

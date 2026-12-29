@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** User-centered design considers different people affected by a product. It asks what they need, what barriers exist and how success can be checked.
+**What you will learn:** User-centered design starts with the goals and needs of people affected by a product. It asks what they need, what barriers exist and how success can be checked.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Consider barriers (about 5 minutes)
 
-Some readers need high contrast, plain instructions or keyboard access. A design can offer support without requiring users to reveal private information.
+Some readers need high contrast (strong difference between text and background), plain instructions or keyboard access (operating controls without a mouse). A design can offer support without requiring users to reveal private information.
 
 **Do this:**
 
@@ -65,17 +65,17 @@ Instead of asking intrusive questions, ask what someone wants to accomplish and 
 
 ## Part 4 – Evaluate inclusion (about 5 minutes)
 
-A feature may help one group without harming others. Check if all important users can complete the task; ask for feedback and revise.
+A feature may help one group without harming others. In a fictional test, six of eight users complete a task with keyboard-only controls. Completion rate is a possible measure; eight users may not represent everyone.
 
 **Do this:**
 
-1. Write one measure of inclusion and one limitation.
+1. Calculate the fraction or percentage who completed the keyboard-only task, and write one limitation of this trial.
 
    _________________________
 
    _________________________
 
-2. Discuss or reflect: What might be missed by testing only experienced users?
+2. What might be missed by testing only experienced users?
 
    _________________________
 
@@ -97,7 +97,9 @@ Sketch a fictional sign-up page with readable labels, a keyboard-friendly action
    +-------------------------------------------+
    ```
 
-2. Write one test to confirm the features work.
+2. Write one fictional paper test and expected result to check a feature.
+
+   _________________________
 
    _________________________
 
@@ -111,7 +113,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can consider barriers.
 - [ ] I can ask respectful questions.
 - [ ] I can choose accessible features.
-- [ ] I can revise based on feedback.
+- [ ] I can plan an accessibility test and interpret its limits.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

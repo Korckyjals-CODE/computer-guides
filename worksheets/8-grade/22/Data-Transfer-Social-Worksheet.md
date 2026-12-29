@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Data transfer supports learning and teamwork. Large transfers can consume limited data, take time or require a stable connection. Responsible choices match file size, access needs and privacy.
+**What you will learn:** **Data transfer** moves digital information between devices and supports learning and teamwork. Large transfers can consume limited data, take time or require a stable connection. Responsible choices match file size, access needs and privacy.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Compare materials (about 5 minutes)
 
-A fictional class uses three resource types. Text notes use 2 MB, an audio clip uses 8 MB and a video uses 30 MB. Different formats can communicate similar ideas with different data needs.
+**MB** (megabyte) measures file size. A fictional class uses three resource types. Text notes use 2 MB, an audio clip uses 8 MB and a video uses 30 MB. The text notes include all essential instructions. Different formats can communicate similar ideas with different data needs.
 
 **Do this:**
 
@@ -65,13 +65,13 @@ A fictional learner has 20 MB available. A file package should fit that allowanc
 
 ## Part 4 – Transfer responsibly (about 5 minutes)
 
-Sharing data should use approved recipients and minimal information. Files may contain private details. Avoid transfers sent to unknown recipients or on insecure channels when sensitive information is involved.
+Sharing data should use approved recipients and minimal information. Files may contain private details. Before sharing a file, obtain any required permission from the creator or affected people, check the intended recipients and use an approved secure channel. Do not share if permission is missing.
 
 **Do this:**
 
 1. Circle a safe action: Check file and recipient · Send private work to everyone.
 
-2. Discuss or reflect: how could the class share an important notice without requiring a video download?
+2. Write how the class could share an important notice without requiring a video download while keeping its essential details.
 
    _________________________
 
@@ -83,7 +83,7 @@ A fair distribution plan includes an essential lightweight resource, optional ri
 
 **Do this:**
 
-1. Draw a resource distribution plan for a fictional lesson. Include file size, essential content and a lower-data route.
+1. Draw a resource distribution plan using the Part 2 materials. Identify the essential 2 MB notes, optional audio/video versions and an offline printed equivalent. Show who receives the material and a way to request help.
 
    ```
    +-------------------------------------------+

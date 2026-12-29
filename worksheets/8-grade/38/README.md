@@ -1,4 +1,4 @@
-# Impact Of Technology – Grade 8, Week 38
+# Impact of Technology – Grade 8, Week 38
 
 **Use:** Whenever the topic is taught, in two independent sessions. **Format:** Offline, pen and paper; about 25 minutes per worksheet. **Guidance:** Self-guided and self-contained, not tied to a computer project. Print on Letter paper without browser headers or footers.
 

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** An **AI system** can recommend an action or assign a predicted category. People choose its purpose, input information, review rules and how to use the result. Its predictions are not a guarantee of truth.
+**What you will learn:** An **artificial intelligence (AI) system** can use a model to recommend an action or assign a predicted category. A **model** finds or uses patterns to make predictions. People choose its purpose, input information, review rules and how to use the result. Its predictions are not a guarantee of truth.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Assess the decision (about 5 minutes)
 
-A fictional library assistant predicts which of two shelves contains a book from a photographed subject label. The model may make errors, particularly if a label is unusual or blurry. A prediction should not be treated automatically as a verified fact.
+A fictional library assistant predicts the book’s designated subject shelf (History or Science) from the book’s photographed subject label or its cover/title, not its actual physical location. The model may make errors, particularly if a label is unusual or blurry. A prediction should not be treated automatically as a verified fact.
 
 **Do this:**
 
@@ -49,7 +49,7 @@ A fictional library assistant predicts which of two shelves contains a book from
 
 ## Part 3 – Minimize input (about 5 minutes)
 
-A book-category classifier may need its title, subject label or an image of a book's cover. It does not need a student's home address or other unrelated personal details. Collecting less information can reduce privacy risks.
+A book-category **classifier** (a system assigning categories) may use a title, subject label or book-cover image. It does not need a student's home address or other unrelated personal details. Collecting less information can reduce privacy risks.
 
 **Do this:**
 
@@ -69,7 +69,7 @@ A book-category classifier may need its title, subject label or an image of a bo
 
 ## Part 4 – Make the result accessible (about 5 minutes)
 
-A result should clearly distinguish a verified answer from a prediction that needs checking. Text labels and clear instructions can help users understand uncertain results instead of relying on a colored light alone.
+A result should distinguish a verified answer from a prediction that still needs checking. For example, a written notice can say Prediction — needs review, and explain how to ask a librarian. Text labels and clear instructions can help users understand uncertain results instead of relying on a colored light alone.
 
 **Do this:**
 
@@ -87,7 +87,7 @@ An accountable AI workflow communicates the prediction, review status and a way 
 
 **Do this:**
 
-1. Draw a four-stage plan for the fictional library assistant: choose relevant input, show a prediction, request review when needed, and correct verified errors. Label one privacy safeguard and one accessibility improvement.
+1. Draw a four-stage plan for that library assistant: input relevant label, cover or title only, predict History or Science, ask librarian to review unreadable labels, and update a category after verification. Label one privacy safeguard and one accessibility improvement.
 
    ```
    +-------------------------------------------+

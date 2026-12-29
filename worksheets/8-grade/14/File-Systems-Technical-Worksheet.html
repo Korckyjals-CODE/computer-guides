@@ -39,7 +39,22 @@
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
       @page { size: letter; margin: 0.5in; }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:22px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:42%}td:has(.fill-line) .fill-line{min-height:22px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}table{font-size:13px;table-layout:auto}th,td{padding:3px;overflow-wrap:normal;word-break:normal}th{min-width:42px}td:has(.fill-line){min-width:40px}}
+</style>
 </head>
 <body>
 
@@ -64,7 +79,7 @@
 
 <div class="part">
 <h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2>
-<p><strong>What you will learn:</strong> A <strong>file system</strong> is how an operating system names, stores, and finds files on a drive. Examples: <strong>NTFS</strong>, <strong>FAT32</strong>, <strong>exFAT</strong>, <strong>ext4</strong>, and <strong>APFS</strong>. It tracks <strong>names</strong>, <strong>locations</strong>, <strong>sizes</strong>, and <strong>permissions</strong>.</p>
+<p><strong>What you will learn:</strong> A <strong>file system</strong> is how an operating system names, stores, and finds files on a drive. Examples: <strong>NTFS</strong>, <strong>FAT32</strong>, <strong>exFAT</strong>, <strong>ext4</strong>, and <strong>APFS</strong>. It tracks <strong>names</strong>, <strong>locations</strong>, <strong>sizes</strong>, and, in some systems, <strong>permissions</strong>.</p>
 <p><strong>Do this:</strong></p>
 <ol>
 <li><strong>Name</strong> one operating system you have used and where it saves files.<br><span class="fill-line"></span></li>
@@ -73,7 +88,7 @@
 </div>
 <div class="part">
 <h2>Part 2 – What a file system does <span class="time">(about 5 minutes)</span></h2>
-<p>It splits a drive into small blocks, keeps a table of where each file's blocks are, and records details like size and date.</p>
+<p>In a simplified model, the drive has numbered storage blocks. The file system records which blocks belong to each file and details such as size and date. Actual implementations differ.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> When you open Report.docx, the file system finds its blocks and delivers them.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> Why is a table of locations important?</p>
 <p><span class="fill-line"></span></p>
@@ -87,11 +102,11 @@
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Common file systems <span class="time">(about 5 minutes)</span></h2>
-<p>Different file systems fit different needs. <strong>FAT32</strong> works widely but has a file-size limit of just under 4 GiB (about 4.29 billion bytes). <strong>NTFS</strong> adds permissions. <strong>exFAT</strong> is good for large files on USB drives.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> A 6 GB video will not copy to a FAT32 USB.</div>
-<p><strong>Critical thinking:</strong> Which file system could fix this?</p>
+<p>Different file systems fit different needs. <strong>FAT32</strong> works widely but has a file-size limit of just under 4 GiB (about 4.29 billion bytes). <strong>NTFS</strong> supports detailed permissions and is common on Windows. <strong>exFAT</strong> is good for large files on USB drives.</p>
+<div class="scenario-box"><strong>Real-life scenario:</strong> A single 6 GB video cannot fit on a FAT32 USB because of that file-size limit.</div>
+<p><strong>Critical thinking:</strong> Which file system from the list is suitable for a large file on compatible USB devices?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Word bank:</strong> <em>FAT32</em> · <em>NTFS</em> · <em>exFAT</em></p>
 <p><strong>Do this:</strong> Write the best file system.</p>
@@ -106,20 +121,20 @@
 </div>
 <div class="part">
 <h2>Part 4 – Formatting and fragmentation <span class="time">(about 5 minutes)</span></h2>
-<p><strong>Formatting</strong> prepares a drive with a file system and erases data. <strong>Fragmentation</strong> means a file's pieces are scattered, which can slow old hard drives.</p>
+<p><strong>Formatting</strong> prepares a drive with a file system and may erase access to existing files. It is not a secure erasure method. Only authorized staff should format a school drive after a verified backup. <strong>Fragmentation</strong> means a file's pieces are scattered, which can slow old hard drives.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> A student formats a USB without copying the files first.</div>
-<p><strong>Discuss with a partner or reflect in writing:</strong> What was lost and why?</p>
+<p><strong>Discuss with a partner or reflect in writing:</strong> What may no longer be accessible and why?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong></p>
 <ol>
 <li><strong>Write</strong> one step to do before formatting.<br><span class="fill-line"></span></li>
-<li><strong>Circle</strong> the safer habit: Back up first · Format right away</li>
+<li><strong>Circle</strong> the safer habit: Ask authorized staff and verify backup first · Format right away</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – File system sketch <span class="time">(about 5 minutes)</span></h2>
 <p>A file system organizes files, folders and their locations so a computer can store and retrieve them.</p>
-<p><strong>Do this:</strong> Draw a drive split into blocks with a table pointing to a file.</p>
+<p><strong>Do this:</strong> Draw a simplified drive with six numbered blocks. File Report uses blocks 2 and 5. Mark those blocks and draw a table entry showing the filename and its block numbers.</p>
 <div class="sketch-box"></div>
 <p>Write what the table stores.</p>
 <p><span class="fill-line"></span></p>
@@ -130,9 +145,9 @@
 <ul class="checklist">
 <li>□ I know what a <strong>file system</strong> is.</li>
 <li>□ I can name <strong>three</strong> file systems.</li>
-<li>□ I know the <strong>4 GB</strong> FAT32 limit.</li>
-<li>□ I know <strong>formatting</strong> erases data.</li>
-<li>□ I back up before formatting.</li>
+<li>□ I know the FAT32 single-file limit is just under <strong>4 GiB</strong>.</li>
+<li>□ I know <strong>formatting</strong> can make existing files inaccessible.</li>
+<li>□ I can identify a safe pre-formatting step.</li>
 </ul>
 <p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p>
 

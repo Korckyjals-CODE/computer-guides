@@ -1,12 +1,12 @@
 # Process Design: Technical Worksheet
 
-**Grade 8 · Worksheet · About 25 minutes**  
+**Grade 8 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -35,7 +35,7 @@
 
 ## Part 2 – Mapping a process (about 5 minutes)
 
-A **process map** shows the **start**, **steps**, **decisions**, and **end**. It makes hidden steps visible.
+A **process map** shows the start, actions, decisions and end. Use ovals for start/end, rectangles for actions, diamonds for decisions, and arrows for direction. It makes hidden steps visible.
 
 **Real-life scenario:** A library lends books but nobody has written the steps.
 
@@ -55,7 +55,7 @@ _________________________________________
 
 ## Part 3 – Rules and roles (about 5 minutes)
 
-Good process design names **who** does each step, **what rule** applies, and **what tool** is used.
+Good process design names the **owner** (person responsible), the **rule** (condition and resulting action), and the **tool** (equipment or software used).
 
 **Real-life scenario:** A help desk has unclear rules about who answers requests.
 
@@ -70,7 +70,7 @@ _________________________________________
 | Sentence | Word |
 |---|---|
 | The person in charge of a step is the ... | _____ |
-| A condition that guides decisions is a ... | _____ |
+| A condition and its resulting action form a ... | _____ |
 | Software used in a step is a ... | _____ |
 
 ---
@@ -99,10 +99,13 @@ _________________________________________
 
 Design a simple process with a clear start, steps, a decision, and end.
 
-**Do this:** Draw a process map for borrowing a school book.
+**Do this:** Draw a fictional school book-loan map. Include a staff-owned check for loan eligibility: if eligible, record loan; otherwise offer staff review. Label start/end, owners, one tool, and decision branches.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Mark where a mistake could happen.

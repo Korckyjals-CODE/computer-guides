@@ -1,12 +1,12 @@
 # Metadata: Technical Worksheet
 
-**Grade 8 · Worksheet · About 25 minutes**  
+**Grade 8 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Metadata** is data that describes other data. A photo is the data; its **date**, **size**, **camera** and **location** are metadata. Metadata makes files easy to search, sort, and manage.
+**What you will learn:** **Metadata** is data that describes other data. A photo is the data; its **date**, **size**, **camera** and possible **location** are metadata, when stored. Metadata makes files easy to search, sort, and manage.
 
 **Do this:**
 
@@ -35,9 +35,9 @@
 
 ## Part 2 – Types of metadata (about 5 minutes)
 
-Common metadata: **descriptive** (title, author), **technical** (size, format), and **administrative** (date, permissions). Files carry it automatically or you add it.
+Common metadata: **descriptive** (title, author), **technical** (size, format), and **administrative** (access permissions and management dates). Categories can overlap depending on purpose. Files carry it automatically or you add it.
 
-**Real-life scenario:** A photo shows 2.4 MB, JPG, taken on 12 Nov, and created by Ana.
+**Real-life scenario:** A fictional photo record lists 2.4 MB, JPG (file format), taken on 12 Nov, and creator Artist A.
 
 **Discuss with a partner or reflect in writing:** Which details are technical and which are descriptive?
 
@@ -56,7 +56,7 @@ _________________________________________
 
 ## Part 3 – How we use metadata (about 5 minutes)
 
-Search engines, libraries and music apps use metadata. Without **tags** and titles, finding a song among thousands would be very slow.
+Search engines, libraries and music apps use metadata. Without **tags** (descriptive labels) and titles, finding a song among thousands would be very slow.
 
 **Real-life scenario:** A music app shows songs by artist, album and year.
 
@@ -72,13 +72,13 @@ _________________________________________
 |---|---|
 | Finding all songs from 2020 | _____ |
 | Showing the biggest files first | _____ |
-| Finding photos by Ana | _____ |
+| Finding photos by Artist A | _____ |
 
 ---
 
 ## Part 4 – Viewing and editing (about 5 minutes)
 
-In most systems you can open **Properties** or **Details** to see metadata. You can edit titles and tags but not always size.
+In most systems you can open **Properties** or **Details** to see metadata. Depending on the app and access rights, you can edit titles and tags; file size is calculated from the file contents and is not freely editable as a label.
 
 **Real-life scenario:** A student wants to add the tag “school project” to a file.
 
@@ -92,6 +92,8 @@ _________________________________________
 
    _________________________
 
+   _________________________
+
 2. **Circle** the field you cannot freely change: File size · Title
 
 ---
@@ -100,10 +102,13 @@ _________________________________________
 
 Metadata describes a file or other data, such as its author, creation date or format. It helps users search and organize.
 
-**Do this:** Draw a file with an information card showing five metadata fields.
+**Do this:** Draw a fictional file information card with five fields, including title, format, size, date and an invented creator label.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Explain how one field helps.
@@ -117,10 +122,10 @@ _________________________
 **Checklist.** Put a ✓ in the box when it is true for you.
 
 - [ ] I know **metadata** is data about data.
-- [ ] I can name **three types** of metadata.
+- [ ] I can distinguish descriptive and technical metadata.
 - [ ] I know how apps **use** metadata.
-- [ ] I can find **Properties**.
-- [ ] I can add useful metadata.
+- [ ] I know where to look for **Properties**.
+- [ ] I can propose useful metadata.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

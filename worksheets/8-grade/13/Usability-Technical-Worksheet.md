@@ -1,12 +1,12 @@
 # Usability: Technical Worksheet
 
-**Grade 8 · Worksheet · About 25 minutes**  
+**Grade 8 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -35,9 +35,9 @@
 
 ## Part 2 – Usability goals (about 5 minutes)
 
-Five goals guide usability: **learnability** (easy to learn), **efficiency** (fast to use), **memorability** (easy to remember), **errors** (few and easy to fix), and **satisfaction** (pleasant).
+Five goals guide usability: **learnability** (easy to learn), **efficiency** (achieve the task with few unnecessary steps or little time), **memorability** (easy to remember), **error tolerance** (mistakes are few and easy to fix), and **satisfaction** (pleasant).
 
-**Real-life scenario:** Kai opens a new app and completes the task in one minute without help.
+**Real-life scenario:** Kai opens a new app and completes a task in one minute without help. The same task took three minutes in another app.
 
 **Discuss with a partner or reflect in writing:** Which goals does Kai's experience show?
 
@@ -47,23 +47,25 @@ _________________________________________
 
 | Situation | Goal |
 |---|---|
-| A new user finishes without help | Learnability · Efficiency · Errors |
-| A frequent user finishes in few steps | Learnability · Efficiency · Errors |
-| A mistake is fixed with Undo | Learnability · Efficiency · Errors |
+| A new user finishes without help | Learnability · Efficiency · Error tolerance |
+| A frequent user finishes in few steps | Learnability · Efficiency · Error tolerance |
+| A mistake is fixed with Undo | Learnability · Efficiency · Error tolerance |
 
 ---
 
 ## Part 3 – Testing usability (about 5 minutes)
 
-A **usability test** has a user try tasks while observers note problems. We measure **time**, **success**, and **mistakes**.
+A **usability test** has a user try tasks while observers note problems. We measure **time**, **success**, and **mistakes**. **Success rate** = number completing the task ÷ total tested × 100%.
 
 **Real-life scenario:** Five students test a school website. Three cannot find the schedule.
 
-**Critical thinking:** What would you change after seeing this result?
+**Critical thinking:** Calculate the success rate (two of five complete it), then suggest one change.
 
-_________________________________________
+_________________________
 
-**Word bank:** *Task* · *Observer* · *Success rate* · *Time*
+_________________________
+
+**Word bank:** *Task* · *Observer* · *Success rate*
 
 **Do this:** Complete each description.
 
@@ -79,7 +81,7 @@ _________________________________________
 
 After testing, designers fix the biggest problems first. Small changes, like clearer labels, can help a lot.
 
-**Real-life scenario:** The schedule link is renamed from “Resources” to “Class Schedule.” More students find it.
+**Real-life scenario:** The schedule link is renamed from “Resources” to “Class Schedule.” In a second similar test, four of five students find it.
 
 **Discuss with a partner or reflect in writing:** How do you decide which problem to fix first?
 
@@ -87,7 +89,9 @@ _________________________________________
 
 **Do this:**
 
-1. **Write** one usability problem you have seen and a fix.
+1. **Write** one fictional usability problem and a fix.
+
+   _________________________
 
    _________________________
 
@@ -102,7 +106,10 @@ Usability depends on whether real people can complete their tasks effectively an
 **Do this:** Draw a before/after of a screen where you improved one label or button.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write the usability goal your change supports.
@@ -115,9 +122,9 @@ _________________________
 
 **Checklist.** Put a ✓ in the box when it is true for you.
 
-- [ ] I know five **usability goals**.
+- [ ] I can identify **usability goals** from examples.
 - [ ] I can explain a **usability test**.
-- [ ] I can measure time and success.
+- [ ] I can calculate a success rate.
 - [ ] I can suggest a fix.
 - [ ] I can compare two designs.
 

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Defense in depth** uses complementary **security layers** so that one failed control does not necessarily leave a system without protection. Layers may include physical security, account protection, network controls, software protection and recovery. No set of controls eliminates all risk.
+**What you will learn:** **Defense in depth** uses complementary **security layers** (different protective measures) so that one failed control does not necessarily leave a system without protection. Layers may include physical security, account protection, network controls, software protection and recovery. No set of controls eliminates all risk.
 
 **Do this:**
 
@@ -49,7 +49,7 @@ A **preventive control** reduces the chance of an unwanted event, a **detective 
 
 ## Part 3 – Match layers to problems (about 5 minutes)
 
-Layered security protects different points in a system. Physical security limits unauthorized access to hardware; account controls restrict authorized actions; software updates reduce known weaknesses; backups support restoring data.
+Layered security protects different points in a system. Physical security limits unauthorized access to hardware. A screen lock helps prevent access to an unattended session. Account controls verify identity and limit actions to granted permissions; software updates reduce known weaknesses; backups support restoring data.
 
 **Do this:**
 
@@ -57,7 +57,7 @@ Layered security protects different points in a system. Physical security limits
 
    | Problem | Suitable control type |
    | --- | --- |
-   | Unattended device access | _____ |
+   | Unauthorized use of an unattended unlocked device | _____ |
    | A known software weakness | _____ |
    | A damaged working file | _____ |
 
@@ -69,7 +69,7 @@ Layered security protects different points in a system. Physical security limits
 
 ## Part 4 – Trace a control failure (about 5 minutes)
 
-In a fictional shared-document service, a user sign-in is required and only approved editors may change documents. A backup is also maintained and checked. If a sign-in check mistakenly permits a session, an independently verified identity and Editor permission are still required at the editing check. Deny editing when identity cannot be validated or the verified permission is missing; never accept a claimed role as proof. A checked backup can still help restore data if unauthorized changes occur.
+In a fictional shared-document service, a user sign-in is required and only approved editors may change documents. A backup is also maintained and checked. If a sign-in check mistakenly permits a session, the editing operation must independently verify identity and Editor permission rather than trust that session’s claimed role. Deny editing when identity cannot be validated or the verified permission is missing; never accept a claimed role as proof. A checked backup can still help restore data if unauthorized changes occur.
 
 **Do this:**
 

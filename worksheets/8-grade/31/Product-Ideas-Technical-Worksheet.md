@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **product idea** proposes something that could solve a problem for users. A useful design begins with a need, describes **requirements** it should meet, and creates a prototype or small model to test whether it helps.
+**What you will learn:** A **product idea** proposes something that could solve a problem for users. A useful design begins with a need, describes **requirements** it should meet, and creates a **prototype** or small model to test whether it helps.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ A requirement should describe an observable property. For a fictional study-spac
 
 ## Part 3 – Compare candidates (about 5 minutes)
 
-A **decision matrix** can compare ideas using explicit criteria. Candidate A is a printed status board; B is a simple screen display. Fictional trial ratings from 1 to 5 are shown. To prioritize readability, calculate score = 2 × readability + ease of updating.
+A **decision matrix** can compare ideas using explicit **criteria** (rules for comparing ideas). Candidate A is a printed status board; B is a simple screen display. Fictional trial ratings from 1 (poor) to 5 (excellent) are shown. To prioritize readability, calculate score = 2 × readability + ease of updating.
 
 **Do this:**
 

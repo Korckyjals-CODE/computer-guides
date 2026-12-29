@@ -27,7 +27,7 @@
 
 1. Circle a correct statement: A publicly documented code may be readable by everyone · Any encoding always keeps data secret.
 
-2. Name an encoded symbol used in daily life.
+2. Name one encoded symbol used in daily life, such as a transport or weather icon.
 
    _________________________
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Understand a legend (about 5 minutes)
 
-A fictional club's code uses R=reading, D=drawing and M=music. A label should explain what the letters mean.
+A fictional club's code uses R=reading, D=drawing and M=music. A space separates different activities; one person can select more than one. A legend explains the letters.
 
 **Do this:**
 
@@ -67,13 +67,13 @@ A symbol might mean something different in another language or system. A confusi
 
 ## Part 4 – Protect privacy (about 5 minutes)
 
-A readable code such as replacing names with numbers may reduce accidental exposure but does not by itself make information safe. Someone with the mapping can recover the names.
+A readable code such as replacing names with numbers may reduce accidental exposure but does not by itself make information safe. Someone with the mapping can recover the names, and other details may identify people even without that mapping. Only authorized staff should access private records.
 
 **Do this:**
 
 1. Circle a safe practice: Control access to the mapping · Publish the mapping with private records.
 
-2. Discuss or reflect: why should a public report avoid identifiers unnecessary to its purpose?
+2. Explain why a public report should omit identifiers unnecessary to its purpose.
 
    _________________________
 
@@ -81,11 +81,11 @@ A readable code such as replacing names with numbers may reduce accidental expos
 
 ## Part 5 – Design an understandable code (about 5 minutes)
 
-A legend can include distinct codes, labels, an error message for unknown values and an accessible visual option.
+A legend can include distinct codes, labels, an Unknown category for missing data, and a message for invalid codes. Use shapes and text, not color alone.
 
 **Do this:**
 
-1. Draw a legend for fictional recycling categories. Include an unknown option and an explanation for each symbol.
+1. Draw a legend for fictional recycling categories such as paper, glass and metal. Include Unknown and text labels for your symbols.
 
    ```
    +-------------------------------------------+
@@ -95,7 +95,9 @@ A legend can include distinct codes, labels, an error message for unknown values
    +-------------------------------------------+
    ```
 
-2. Write one question to ask when testing the legend with users.
+2. Write one fictional legend test question and the expected answer.
+
+   _________________________
 
    _________________________
 

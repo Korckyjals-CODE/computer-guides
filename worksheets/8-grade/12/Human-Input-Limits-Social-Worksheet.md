@@ -1,12 +1,12 @@
 # Human Input Limits: Social Worksheet
 
-**Grade 8 · Worksheet · About 25 minutes**  
+**Grade 8 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,11 +21,11 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Recognizing human limits shapes **fair policies**—timed tests, accessibility, and how we treat mistakes made under stress.
+**What you will learn:** **Human input limits** include attention, memory and movement. Recognizing these limits shapes **fair policies**—timed tests, accessibility, and how we treat mistakes made under stress.
 
 **Do this:**
 
-1. **Name a school rule or system** that assumes people never get tired or distracted.
+1. **Describe a fictional rule** that assumes people never get tired or distracted.
 
    _________________________
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Empathy over mockery (about 5 minutes)
 
-Laughing at typos or slow clicks ignores limits of stress, language, and ability. Empathy improves collaboration and inclusion.
+Laughing at typos or slow clicks ignores limits of stress, language, and ability. **Empathy** means trying to understand another person’s experience; supportive responses can improve collaboration.
 
 **Real-life scenario:** A student learning in a second language is mocked for slow form completion during a group task.
 
@@ -55,9 +55,9 @@ _________________________________________
 
 ## Part 3 – Equity in timed input (about 5 minutes)
 
-Strict timers on typing-heavy tasks can unfairly punish students with motor, language, or attention differences—even when they know the content.
+Strict timers on tasks that assess knowledge rather than typing speed may disadvantage learners with motor, language or attention differences even when they know the content.
 
-**Real-life scenario:** A “speed typing warm-up” counts for a grade. A student with hand strain scores low despite strong understanding.
+**Real-life scenario:** A science knowledge quiz is graded partly by typing speed, although typing speed is not an intended learning goal. A student with hand strain scores low despite strong understanding.
 
 **Critical thinking:** How could assessment separate understanding from raw input speed?
 
@@ -75,7 +75,7 @@ _________________________________________
 
 ## Part 4 – Policy: breaks and undo culture (about 5 minutes)
 
-Class and workplace culture can normalize breaks, undo, and “fix it forward” instead of shame. Policies encode whether limits are respected.
+Class and workplace rules can allow breaks, undo (reversing an action), and correcting mistakes without shame. Policies encode whether limits are respected.
 
 **Real-life scenario:** A club requires continuous 2-hour data entry with no stretch break. Errors rise; blame rises faster.
 
@@ -100,7 +100,10 @@ An advocacy memo explains a barrier and proposes a practical, respectful alterna
 **Do this:** Write a short memo to a teacher/IT team: one human-limit problem in a school system + one respectful fix.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 **Keep a respectful tone**—facts, impact, request.

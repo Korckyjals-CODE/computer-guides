@@ -15,7 +15,7 @@
 - I can explain why categories need context.
 - I can identify information lost through a code.
 - I can consider accessible representation.
-- I can avoid harmful labels.
+- I can use neutral, inclusive labels.
 - I can recommend clear data documentation.
 
 ## Files

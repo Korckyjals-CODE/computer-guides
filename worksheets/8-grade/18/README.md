@@ -14,32 +14,31 @@
 
 ## Files
 
-- `Root-Cause-Technical-Worksheet.html` and `Root-Cause-Technical-Worksheet.md`: print-ready HTML and editable source text; `Root-Cause-Technical-Worksheet.pdf`: letter-size PDF.
+### Technical
 
-- `Root-Cause-Social-Worksheet.html` and `Root-Cause-Social-Worksheet.md`: print-ready HTML and editable source text.
+- `Root-Cause-Technical-Worksheet.html` — Browser view and print.
+- `Root-Cause-Technical-Worksheet.md` — Editable content source.
+- `Root-Cause-Technical-Worksheet.pdf` — Letter-size print-ready PDF.
+
+### Social
+
+- `Root-Cause-Social-Worksheet.html` — Browser view and print.
+- `Root-Cause-Social-Worksheet.md` — Editable content source.
 
 ## Learning objectives
 
 ### Technical
 
 - I can distinguish symptoms from causes.
-
 - I can ask useful why questions.
-
-- I can test competing explanations.
-
+- I can propose checks for competing explanations.
 - I avoid claiming a cause without evidence.
-
-- I can verify a lasting improvement.
+- I can plan how to verify a lasting improvement.
 
 ### Social
 
 - I can separate facts from assumptions.
-
 - I can ask respectful questions.
-
 - I can identify possible barriers.
-
 - I can recommend an evidence-based improvement.
-
-- I can check who benefits from the change.
+- I can propose a way to check who benefits from the change.

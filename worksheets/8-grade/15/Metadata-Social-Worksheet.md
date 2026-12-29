@@ -1,12 +1,12 @@
 # Metadata: Social Worksheet
 
-**Grade 8 · Worksheet · About 25 minutes**  
+**Grade 8 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Metadata can reveal personal information such as **location** and **time**. Sharing files without checking metadata can affect privacy and safety.
+**What you will learn:** **Metadata** is information describing other data. It can reveal personal information such as **location** and **time**. Sharing files without checking metadata can affect privacy and safety.
 
 **Do this:**
 
@@ -35,28 +35,28 @@
 
 ## Part 2 – Hidden details (about 5 minutes)
 
-A photo can store **GPS location** and **time**. Posting it online may show where you live or study.
+A photo may store **GPS location** (geographic coordinates) and **time**, depending on device settings. Posting it online may show where you live or study.
 
-**Real-life scenario:** A student posts a photo from home. Others use its location tag to find the address.
+**Real-life scenario:** A student posts a photo from home. The posted file includes a location tag that reveals the home, so the student’s privacy is at risk.
 
 **Discuss with a partner or reflect in writing:** What could she do before sharing?
 
 _________________________________________
 
-**Do this:** Circle **Safe** or **Risky**.
+**Do this:** For an approved photo intended for a public audience, circle **Safer** or **Riskier** for location privacy.
 
-| Action | Safe? |
+| Action | Location privacy |
 |---|---|
-| Remove location | Safe · Risky |
-| Share with location on | Safe · Risky |
-| Check settings first | Safe · Risky |
-| Post and forget | Safe · Risky |
+| Remove location metadata and check visible details | Safer · Riskier |
+| Share exact home location | Safer · Riskier |
+| Check settings first | Safer · Riskier |
+| Post and forget | Safer · Riskier |
 
 ---
 
 ## Part 3 – Consent and metadata (about 5 minutes)
 
-Before sharing a photo of others, ask for **consent**. Their names or tags are metadata too.
+**Consent** means freely agreeing after understanding what will be shared. A name **tag** can identify someone in a photo. Follow school policy and ask the responsible adult before sharing others’ photos or names.
 
 **Real-life scenario:** A teacher tags every student's full name in a public album.
 
@@ -78,7 +78,7 @@ _________________________________________
 
 ## Part 4 – Using metadata well (about 5 minutes)
 
-Good metadata can also help: captions with **alternative text** help people who cannot see images, and credits respect authors.
+Metadata can be useful: **alternative text** describes important image content for people who cannot see it; a **caption** is visible text that describes an image. Approved credits recognize authors.
 
 **Real-life scenario:** A designer adds a credit and description to her poster.
 
@@ -88,11 +88,11 @@ _________________________________________
 
 **Do this:**
 
-1. **Write** a good caption for a school event photo.
+1. **Write** a caption for a fictional photo of three drawings on a display board, without any people’s names.
 
    _________________________
 
-2. **Circle** the responsible habit: Credit the author · Remove the author's name
+2. **Circle** the responsible habit: Use an approved author credit · Claim someone else’s work
 
 ---
 
@@ -100,13 +100,16 @@ _________________________________________
 
 Metadata can reveal private information even when the file itself seems harmless. Share only what is needed.
 
-**Do this:** Draw a poster about checking metadata before sharing.
+**Do this:** Draw a poster with three privacy checks before sharing an approved photo.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
-Write three steps.
+Write one reason to check both metadata and what is visible in the photo.
 
 _________________________
 

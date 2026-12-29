@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **media format** defines how information is represented in a file. Raster images use pixels (for example, PNG); vector graphics use shapes and paths (for example, SVG). Formats differ in capabilities, compression and compatibility.
+**What you will learn:** A **media format** defines how information is represented in a file. **Raster images** use a grid of pixels (for example, PNG). **Vector graphics** use shapes and paths (for example, SVG) that can scale without pixelation from resizing the shapes. Formats differ in compression (ways to reduce data) and compatibility (whether software supports them).
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Compare image formats (about 5 minutes)
 
-PNG is a raster format supporting lossless compression and transparency; JPEG commonly uses lossy compression for photos; SVG represents scalable vector graphics. Actual sizes depend on content and settings.
+**PNG** supports lossless compression (exact pixel recovery) and transparency (areas without an opaque background). **JPEG** commonly uses lossy compression (some detail may be discarded) for photos. **SVG** represents scalable vector graphics. Actual sizes depend on content and settings.
 
 **Do this:**
 
@@ -55,7 +55,7 @@ PNG is a raster format supporting lossless compression and transparency; JPEG co
 
 ## Part 3 – Audio and video formats (about 5 minutes)
 
-WAV commonly stores PCM audio; MP3 compresses audio lossily; MP4 is a container that can hold encoded video and audio. A container is not the same as a codec (encoding/decoding method).
+**WAV** typically holds PCM (uncompressed sample values in this model). **MP3** uses lossy audio compression. **MP4** is a container holding encoded audio, video or both. A **container** organizes streams; a **codec** defines how a stream is encoded and decoded. A file extension identifies an expected format, not every codec it contains.
 
 **Do this:**
 
@@ -75,7 +75,7 @@ WAV commonly stores PCM audio; MP3 compresses audio lossily; MP4 is a container 
 
 ## Part 4 – Estimate data sizes (about 5 minutes)
 
-Assume a constant media rate of 2 megabits per second for a 40-second clip, excluding overhead. Size in megabits = rate × time; eight bits make a byte.
+Assume a constant media rate of 2 megabits per second (Mb/s) for a 40-second clip, excluding file metadata. Size in megabits (Mb) = rate × time. Eight bits make one byte, so divide Mb by 8 for decimal megabytes (MB). Example: 16 Mb = 2 MB.
 
 **Do this:**
 
@@ -95,7 +95,7 @@ A good test defines whether editing, transparency, scalability, playback or file
 
 **Do this:**
 
-1. Draw a decision diagram for selecting a logo, photo and audio file format. Include one compatibility test and one quality check.
+1. Draw a decision plan for three tasks: editable scalable icon; small photographic viewing copy; small speech recording for a player that supports WAV and MP3. Choose an appropriate format taught above for each, with one planned compatibility test and one quality check.
 
    ```
    +-------------------------------------------+
@@ -119,7 +119,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can choose a format based on content.
 - [ ] I can distinguish media containers and encoding.
 - [ ] I can estimate file sizes and rates.
-- [ ] I can compare formats with a test.
+- [ ] I can plan compatibility and quality tests for formats.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

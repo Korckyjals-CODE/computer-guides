@@ -54,7 +54,7 @@ Lists can contain items in order. A record combines named fields, such as title 
 
 ## Part 3 – Compare stack and queue (about 5 minutes)
 
-A stack removes the last item added; a queue removes the first item added. Imagine adding A, B, C in that order.
+In simple structures, a stack removes the last item still present (last in, first out); a queue removes the first item still present (first in, first out). Imagine adding A, B, C in that order.
 
 **Do this:**
 
@@ -73,7 +73,7 @@ Starting with an empty queue, add Red, add Blue, remove first, add Green. The qu
 
 **Do this:**
 
-1. Write the queue after each operation.
+1. Write the queue from front to back after each operation, with brackets and commas.
 
    | Operation | Queue |
    | --- | --- |
@@ -100,7 +100,7 @@ Choose a structure based on access needs. Tasks completed in arrival order often
    +-------------------------------------------+
    ```
 
-2. Discuss or reflect: Which structure fits a printer waiting list, and why?
+2. Which structure fits a printer serving requests in arrival order, and why?
 
    _________________________
 

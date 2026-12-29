@@ -14,7 +14,7 @@
 ### Social
 - I can describe why protective methods affect users differently.
 - I can compare benefits and inconvenience.
-- I can distinguish useful security checks from unnecessary data collection.
+- I can include privacy safeguards in a protection plan.
 - I can identify evidence needed to evaluate a claim.
 - I can recommend a fair and effective safeguard.
 

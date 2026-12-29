@@ -25,7 +25,9 @@
 
 **Do this:**
 
-1. Describe one group project and two useful subtasks.
+1. Describe one fictional digital group project and two useful subtasks.
+
+   _________________________
 
    _________________________
 
@@ -39,7 +41,7 @@ Assign responsibility clearly. Giving one person all the difficult tasks may be 
 
 **Do this:**
 
-1. A 60-minute task has parts of 10, 20 and 30 minutes. Explain why equal numbers of parts are not equal workloads.
+1. A project has three independent tasks estimated at 10, 20 and 30 minutes. Three members take one each. Explain why this is not an equal time workload and suggest a fairer plan.
 
    _________________________
 
@@ -49,11 +51,13 @@ Assign responsibility clearly. Giving one person all the difficult tasks may be 
 
 ## Part 3 – Handoffs (about 5 minutes)
 
-A handoff is the transfer of an output to another person. Clear formats, deadlines and checks prevent confusion.
+A handoff transfers an output to another person. A dependency means a task needs another task’s output before it can begin. Agree on formats, deadlines and checks.
 
 **Do this:**
 
-1. A designer gives text to an editor. Name two things the editor needs to know and one check before accepting the handoff.
+1. A writer gives draft newsletter text to an editor. Name two things the editor needs to know and one check before accepting the handoff.
+
+   _________________________
 
    _________________________
 
@@ -81,7 +85,7 @@ Divide a task into parts, assign roles according to skills and needs, and review
 
 **Do this:**
 
-1. Draw a task map for a fictional class newsletter. Label four subtasks, dependencies, responsible roles and a review checkpoint.
+1. Draw a task map for a fictional class newsletter: choose four subtasks, label roles, show which must happen before others, and mark a review checkpoint before publication. Use fictional roles only.
 
    ```
    +-------------------------------------------+

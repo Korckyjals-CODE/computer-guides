@@ -21,11 +21,15 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Privacy** concerns appropriate control and use of information. Identifiers can reveal an individual directly or together with other details.
+**What you will learn:** **Privacy** concerns appropriate control and use of information. A direct identifier, such as a full name, may identify a person. Indirect identifiers, such as a room and schedule, may identify someone when combined. A group total without names is usually less identifying, but small groups still need care.
 
 **Do this:**
 
-1. Classify a full name and anonymous total as identifying or less identifying.
+1. Classify a full name, a distinctive room-and-schedule combination, and a total of many bookings without names: direct, indirect or less identifying.
+
+   _________________________
+
+   _________________________
 
    _________________________
 
@@ -33,7 +37,7 @@
 
 ## Part 2 – Collect what is necessary (about 5 minutes)
 
-A school room sign-up needs a reservation time and authorized requester. It does not need the requester's home address.
+A school room sign-up needs a reservation time and authorized requester. It does not need the requester's home address. Data minimization means collecting only what is necessary for the stated purpose.
 
 **Do this:**
 
@@ -53,7 +57,7 @@ A retention period states how long records are kept. Deletion from the visible i
 
 **Do this:**
 
-1. A service keeps logs 30 days. Explain why this may be useful and why the limit should be communicated.
+1. A fictional service keeps booking logs for 30 days to investigate booking errors. Explain why a defined retention limit is useful and why users should know it.
 
    _________________________
 
@@ -63,7 +67,7 @@ A retention period states how long records are kept. Deletion from the visible i
 
 ## Part 4 – Limit access (about 5 minutes)
 
-Access controls can allow different roles to view different information. A group may need totals while an authorized administrator needs individual records.
+Access controls can allow different roles to view different information. A general viewer may need only available slots. Authorized booking administrators may need requester accounts, dates and times to manage reservations; no more than needed.
 
 **Do this:**
 
@@ -81,7 +85,7 @@ A data flow shows where information is collected, stored and viewed. Minimizatio
 
 **Do this:**
 
-1. Draw collector, data store and viewers with arrows. Mark where one unnecessary field is removed and where access is checked.
+1. Draw the fictional booking system: requester form → data store → general viewer or authorized administrator. Mark where home address is omitted, where role is checked and what each role may view. Label a retention limit.
 
    ```
    +-------------------------------------------+

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **file format** describes how data and related information are organized. A **codec** encodes or decodes the audio data. WAV commonly contains uncompressed PCM audio; FLAC uses lossless compression; MP3 uses lossy compression.
+**What you will learn:** A **file format** describes how data and related information are organized. A **codec** encodes or decodes the audio data. **WAV** commonly contains uncompressed PCM (sample values stored as digital numbers). **FLAC** uses **lossless compression**, allowing exact sample recovery. **MP3** uses **lossy compression**, which may discard detail to reduce size.
 
 **Do this:**
 
@@ -55,7 +55,7 @@ An audio file may store uncompressed samples, lossless compressed samples or los
 
 ## Part 3 – Estimate size (about 5 minutes)
 
-For uncompressed PCM, data bits = sample rate × bit depth × channels × seconds. Divide by 8 for bytes, ignoring file overhead. A 1-second mono clip at 8000 samples/s and 8 bits/sample uses 8000 bytes.
+For uncompressed PCM, **sample rate** is samples per second, **bit depth** is bits per sample, and **channels** are separate audio streams. Data bits = sample rate × bit depth × channels × seconds. Divide by 8 for bytes, ignoring file overhead. A 1-second mono (one-channel) clip at 8000 samples/s and 8 bits/sample uses 8000 × 8 × 1 × 1 ÷ 8 = 8000 bytes.
 
 **Do this:**
 
@@ -74,7 +74,7 @@ For uncompressed PCM, data bits = sample rate × bit depth × channels × second
 
 ## Part 4 – Check compatibility (about 5 minutes)
 
-A file extension identifies an expected format, but changing the extension does not convert its data. A player must support both the actual file structure and audio encoding.
+A **file extension** (such as .mp3) identifies an expected format, but changing the extension does not convert its data. A player must support both the actual file structure and audio encoding. Approved conversion software can decode a file and export a new copy in a supported format without replacing its original.
 
 **Do this:**
 
@@ -84,7 +84,7 @@ A file extension identifies an expected format, but changing the extension does 
 
    _________________________
 
-2. Name a valid way to create a supported copy without destroying the original.
+2. Describe how to create a compatible separate copy of the FLAC file for this device. Name a supported format and explain why keeping the original matters.
 
    _________________________
 
@@ -96,7 +96,7 @@ Conversion should begin with a preserved original, a target format chosen for a 
 
 **Do this:**
 
-1. Draw a flow for producing two copies from a lossless original of an invented spoken notice: a compatible playback copy and a lossless archive copy. Label the format for each and add a verification step.
+1. Draw a flow for producing two copies from a lossless original of an invented spoken notice: a smaller compatible playback copy for the Part 4 player and a lossless archive copy (the archive can use a FLAC-compatible player). Label the format for each. Add a playback check for the listening copy and an exact sample-value comparison for the lossless archive.
 
    ```
    +-------------------------------------------+

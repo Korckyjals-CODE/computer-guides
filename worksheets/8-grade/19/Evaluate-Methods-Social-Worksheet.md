@@ -70,7 +70,7 @@ A trial of printed instructions has 15 of 20 students complete a task; online in
 
 ## Part 4 – Respect privacy (about 5 minutes)
 
-Evaluators need enough information to understand problems, not unnecessary personal records. Anonymous feedback can reduce privacy risks.
+Evaluators need enough information to understand problems, not unnecessary personal records. **Anonymous feedback** does not identify respondents and can reduce privacy risks. Avoid unnecessary details that could identify them.
 
 **Do this:**
 
@@ -108,9 +108,9 @@ A good evaluation reports what happened, identifies limits and proposes a furthe
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can define a fair evaluation.
+- [ ] I can identify a useful evaluation outcome.
 - [ ] I can identify a biased sample.
-- [ ] I can measure access and quality.
+- [ ] I can calculate completion percentages and propose an access measure.
 - [ ] I can protect personal information.
 - [ ] I can recommend a cautious next step.
 

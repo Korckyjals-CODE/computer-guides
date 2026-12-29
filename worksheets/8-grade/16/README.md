@@ -10,31 +10,31 @@
 
 ## Files
 
-### Worksheet 1 – Technical
+### Technical
 
-- **Collaboration-Systems-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Collaboration-Systems-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
-- **Collaboration-Systems-Technical-Worksheet.pdf** — Print-ready PDF (exported from the HTML).
+- `Collaboration-Systems-Technical-Worksheet.html` — Browser view and print.
+- `Collaboration-Systems-Technical-Worksheet.md` — Editable content source.
+- `Collaboration-Systems-Technical-Worksheet.pdf` — Letter-size print-ready PDF.
 
-### Worksheet 2 – Social
+### Social
 
-- **Collaboration-Systems-Social-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Collaboration-Systems-Social-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+- `Collaboration-Systems-Social-Worksheet.html` — Browser view and print.
+- `Collaboration-Systems-Social-Worksheet.md` — Editable content source.
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- Key **features**.
-- Understand **sync** and conflicts.
-- **permissions**.
-- Apply **least privilege**.
-- Diagram a system.
+- I know key **features**.
+- I understand **sync** and conflicts.
+- I know **permissions**.
+- I can choose an access level using **least privilege**.
+- I can diagram a system.
 
-### Social worksheet
+### Social
 
-- See **benefits and risks**.
-- Care about **fair access**.
-- Respect **privacy**.
-- Manage **notifications**.
-- Map impacts.
+- I see **benefits and risks**.
+- I care about **fair access**.
+- I respect **privacy**.
+- I can suggest a way to manage **notifications**.
+- I can map impacts.

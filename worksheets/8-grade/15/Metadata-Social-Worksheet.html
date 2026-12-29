@@ -39,7 +39,22 @@
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
       @page { size: letter; margin: 0.5in; }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:22px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:42%}td:has(.fill-line) .fill-line{min-height:22px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}table{font-size:13px;table-layout:auto}th,td{padding:3px;overflow-wrap:normal;word-break:normal}th{min-width:42px}td:has(.fill-line){min-width:40px}}
+</style>
 </head>
 <body>
 
@@ -64,7 +79,7 @@
 
 <div class="part">
 <h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2>
-<p><strong>What you will learn:</strong> Metadata can reveal personal information such as <strong>location</strong> and <strong>time</strong>. Sharing files without checking metadata can affect privacy and safety.</p>
+<p><strong>What you will learn:</strong> <strong>Metadata</strong> is information describing other data. It can reveal personal information such as <strong>location</strong> and <strong>time</strong>. Sharing files without checking metadata can affect privacy and safety.</p>
 <p><strong>Do this:</strong></p>
 <ol>
 <li><strong>Name</strong> one piece of metadata that could reveal where you were.<br><span class="fill-line"></span></li>
@@ -73,24 +88,24 @@
 </div>
 <div class="part">
 <h2>Part 2 – Hidden details <span class="time">(about 5 minutes)</span></h2>
-<p>A photo can store <strong>GPS location</strong> and <strong>time</strong>. Posting it online may show where you live or study.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> A student posts a photo from home. Others use its location tag to find the address.</div>
+<p>A photo may store <strong>GPS location</strong> (geographic coordinates) and <strong>time</strong>, depending on device settings. Posting it online may show where you live or study.</p>
+<div class="scenario-box"><strong>Real-life scenario:</strong> A student posts a photo from home. The posted file includes a location tag that reveals the home, so the student’s privacy is at risk.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> What could she do before sharing?</p>
 <p><span class="fill-line"></span></p>
-<p><strong>Do this:</strong> Circle <strong>Safe</strong> or <strong>Risky</strong>.</p>
+<p><strong>Do this:</strong> For an approved photo intended for a public audience, circle <strong>Safer</strong> or <strong>Riskier</strong> for location privacy.</p>
 <table>
-<thead><tr><th>Action</th><th>Safe?</th></tr></thead>
+<thead><tr><th>Action</th><th>Location privacy</th></tr></thead>
 <tbody>
-<tr><td>Remove location</td><td>Safe · Risky</td></tr>
-<tr><td>Share with location on</td><td>Safe · Risky</td></tr>
-<tr><td>Check settings first</td><td>Safe · Risky</td></tr>
-<tr><td>Post and forget</td><td>Safe · Risky</td></tr>
+<tr><td>Remove location metadata and check visible details</td><td>Safer · Riskier</td></tr>
+<tr><td>Share exact home location</td><td>Safer · Riskier</td></tr>
+<tr><td>Check settings first</td><td>Safer · Riskier</td></tr>
+<tr><td>Post and forget</td><td>Safer · Riskier</td></tr>
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Consent and metadata <span class="time">(about 5 minutes)</span></h2>
-<p>Before sharing a photo of others, ask for <strong>consent</strong>. Their names or tags are metadata too.</p>
+<p><strong>Consent</strong> means freely agreeing after understanding what will be shared. A name <strong>tag</strong> can identify someone in a photo. Follow school policy and ask the responsible adult before sharing others’ photos or names.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> A teacher tags every student's full name in a public album.</div>
 <p><strong>Critical thinking:</strong> What concern does this raise?</p>
 <p><span class="fill-line"></span></p>
@@ -107,22 +122,22 @@
 </div>
 <div class="part">
 <h2>Part 4 – Using metadata well <span class="time">(about 5 minutes)</span></h2>
-<p>Good metadata can also help: captions with <strong>alternative text</strong> help people who cannot see images, and credits respect authors.</p>
+<p>Metadata can be useful: <strong>alternative text</strong> describes important image content for people who cannot see it; a <strong>caption</strong> is visible text that describes an image. Approved credits recognize authors.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> A designer adds a credit and description to her poster.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> Why is this helpful?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong></p>
 <ol>
-<li><strong>Write</strong> a good caption for a school event photo.<br><span class="fill-line"></span></li>
-<li><strong>Circle</strong> the responsible habit: Credit the author · Remove the author's name</li>
+<li><strong>Write</strong> a caption for a fictional photo of three drawings on a display board, without any people’s names.<br><span class="fill-line"></span></li>
+<li><strong>Circle</strong> the responsible habit: Use an approved author credit · Claim someone else’s work</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – Safety poster <span class="time">(about 5 minutes)</span></h2>
 <p>Metadata can reveal private information even when the file itself seems harmless. Share only what is needed.</p>
-<p><strong>Do this:</strong> Draw a poster about checking metadata before sharing.</p>
+<p><strong>Do this:</strong> Draw a poster with three privacy checks before sharing an approved photo.</p>
 <div class="sketch-box"></div>
-<p>Write three steps.</p>
+<p>Write one reason to check both metadata and what is visible in the photo.</p>
 <p><span class="fill-line"></span></p>
 </div>
 <div class="part checklist-wrapper">

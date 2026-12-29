@@ -35,7 +35,7 @@
 
 ## Part 2 – Separate evidence from inference (about 5 minutes)
 
-In the pilot, 24 requests are recorded online. Six learners ask staff for help with the form. These observations do not establish whether everyone who needed supplies submitted a request or why help was needed.
+In the **pilot** (small trial), 24 requests are recorded online. Six learners ask staff for help with the form. These observations do not establish whether everyone who needed supplies submitted a request or why help was needed.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ In the pilot, 24 requests are recorded online. Six learners ask staff for help w
 
 ## Part 3 – Consider who is represented (about 5 minutes)
 
-The form requires a network connection. If someone cannot access it, their missing request may not appear in the dataset. A paper or authorized staff-assisted route could preserve the same process.
+The form requires a network connection. If someone cannot access it, their missing request may not appear in the **dataset** (collection of recorded information). A paper or authorized staff-assisted route could preserve the same process.
 
 **Do this:**
 
@@ -67,7 +67,7 @@ The form requires a network connection. If someone cannot access it, their missi
 
 ## Part 4 – Protect information (about 5 minutes)
 
-A case study can often use combined counts and general observations rather than names or personal details. Feedback should be collected through appropriate channels and only shared with an authorized audience when needed.
+A case study can often use combined counts and general observations rather than names or personal details. Ask people for permission before collecting feedback. Use an approved channel, collect only needed details and share results only with an authorized audience.
 
 **Do this:**
 

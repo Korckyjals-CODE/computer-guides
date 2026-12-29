@@ -13,7 +13,7 @@
 
 ### Social
 - I can recognize diverse user needs.
-- I can distinguish a product benefit from an assumption.
+- I can distinguish an observation from an assumption.
 - I can evaluate accessibility and privacy in product ideas.
 - I can recommend constructive testing with users.
 - I can compare product ideas using a fair decision process.

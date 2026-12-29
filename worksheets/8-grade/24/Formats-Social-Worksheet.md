@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Different **audio formats** are useful for different needs. A smaller file may use less mobile data; another may preserve fidelity or work better on a given player. Sharing choices also affect accessibility and privacy.
+**What you will learn:** Different **audio formats** are useful for different needs. A smaller file may use less mobile data; another may preserve original sound detail (**fidelity**) or work better on a given player. Sharing choices also affect accessibility and privacy.
 
 **Do this:**
 
@@ -33,11 +33,11 @@
 
 ## Part 2 – Balance requirements (about 5 minutes)
 
-The same fictional 20-second speech is available in three versions. The archive needs exact samples; some learners have limited data and older players. In this example, observed clarity is adequate in all three versions.
+The same fictional 20-second speech is available in three versions. The archive needs exact **samples** (stored sound measurements); some learners have limited data and older players. MB and KB measure file size; for this paper model 1 MB = 1000 KB. In this example, observed clarity is adequate in all three versions.
 
 **Do this:**
 
-1. Use the information to choose a version for each purpose.
+1. Read the comparison table. Exact samples means the original stored values can be recovered.
 
    | Format | Size | Supported in basic player | Exact samples |
    | --- | --- | --- | --- |
@@ -45,7 +45,7 @@ The same fictional 20-second speech is available in three versions. The archive 
    | FLAC | 1 MB | No | Yes |
    | MP3 | 200 KB | Yes | No |
 
-2. Recommend one archive format and one compatible, low-data listening format. Justify both.
+2. Recommend one archive format that preserves exact samples (the archive can use a player supporting all three) and one compatible, low-data listening format for the basic player. Justify both.
 
    _________________________
 
@@ -59,7 +59,7 @@ Not all devices support the same formats. A notice should not rely on a single u
 
 **Do this:**
 
-1. Draft a message announcing the file type and providing a way to get an alternative version. Do not include any private details.
+1. Draft a notice about the listening format you chose in Part 2, with an approved way to request the same essential content in text. Do not include any private details.
 
    _________________________
 
@@ -69,7 +69,7 @@ Not all devices support the same formats. A notice should not rely on a single u
 
 ## Part 4 – Consider permissions (about 5 minutes)
 
-Changing an audio file from one format to another does not change who has rights to the recorded material. Consent and appropriate sharing still matter even when a copy is small.
+Changing an audio file from one format to another does not change who has rights to the recorded material. Obtain permission to record and permission to share with the intended audience from the person interviewed. Check the creator’s/owner’s sharing permission, avoid unnecessary private details, and do not share without required agreement.
 
 **Do this:**
 
@@ -87,7 +87,7 @@ A fair plan identifies the audience and purpose, then offers an appropriate form
 
 **Do this:**
 
-1. Draw a distribution plan for an original science-club notice. Identify archive, small listening copy and written text version. Add one check for compatibility and one for permission.
+1. Draw a distribution plan for a fictional science-club notice using the Part 2 archive and listening choices, plus the same message in text. Add checks for actual player support and permission to record and share with intended listeners; stop sharing if permission is absent.
 
    ```
    +-------------------------------------------+

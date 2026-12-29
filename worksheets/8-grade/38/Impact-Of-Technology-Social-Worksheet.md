@@ -1,4 +1,4 @@
-# Impact Of Technology: Social Worksheet
+# Impact of Technology: Social Worksheet
 
 **Grade 8 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
@@ -111,4 +111,4 @@ When all boxes are checked, you have reviewed the main ideas from this worksheet
 
 ---
 
-*Worksheet on Impact Of Technology (Social). Central topic: Impact Of Technology. Main technology area: Impact of technology, equitable access and well-being.*
+*Worksheet on Impact of Technology (Social). Central topic: Impact of Technology. Main technology area: Impact of technology, equitable access and well-being.*

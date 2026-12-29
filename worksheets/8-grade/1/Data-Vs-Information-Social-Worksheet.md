@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Data can inform decisions, but information can mislead if the context is missing. A responsible user considers data quality, privacy and whether an interpretation is supported.
+**What you will learn:** Data are recorded observations, such as counts. A claim is a statement about what they mean. Information can mislead if the context is missing. A responsible user considers data quality, privacy and whether an interpretation is supported.
 
 **Do this:**
 
@@ -35,13 +35,13 @@
 
 ## Part 2 – Compare contexts (about 5 minutes)
 
-Two clubs each have six absent members. Club A has 10 members and club B has 30. Absence percentage equals absent ÷ total × 100.
+At one fictional meeting, two clubs each have six absent members. Club A has 10 members and club B has 30. Absence percentage equals absent ÷ total × 100.
 
 **Do this:**
 
 1. Calculate percentages.
 
-   | Club | Absent | Members | Percent |
+   | Club | Absent | Total | Percent |
    | --- | --- | --- | --- |
    | A | 6 | 10 | _____ |
    | B | 6 | 30 | _____ |
@@ -54,7 +54,7 @@ A survey from online volunteers may miss people who cannot connect. A sample of 
 
 **Do this:**
 
-1. Name one excluded group and how to ask for its views.
+1. For each survey method, name one possibly missed group and a respectful way to include its views.
 
    | Method | Group possibly missed | Improve access |
    | --- | --- | --- |
@@ -65,13 +65,13 @@ A survey from online volunteers may miss people who cannot connect. A sample of 
 
 ## Part 4 – Respect privacy (about 5 minutes)
 
-A public summary can present totals without showing individual names. Collecting private details needs a clear, authorized reason.
+A public summary can present totals without showing individual names. In a small group, other details may still reveal who a record describes. Collecting private details needs a clear, authorized reason.
 
 **Do this:**
 
 1. Circle the safer output: Publish names and attendance records · Publish appropriate group-level totals.
 
-2. Discuss or reflect: why might even a group total from a very small group need care?
+2. Explain why a total of one absent member in a tiny group might reveal who was absent.
 
    _________________________
 
@@ -83,7 +83,7 @@ A useful report states what was observed, the period, how data was collected, an
 
 **Do this:**
 
-1. Draw a report layout containing a chart, source and limitation, using fictional data.
+1. Draw a report layout for the fictional club counts from Part 2: chart comparing percentages, source (one fictional meeting), and a limitation (no other meetings observed). Label the values and groups.
 
    ```
    +-------------------------------------------+

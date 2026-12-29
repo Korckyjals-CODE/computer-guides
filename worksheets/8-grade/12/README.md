@@ -10,31 +10,31 @@
 
 ## Files
 
-### Worksheet 1 – Technical
+### Technical
 
-- **Human-Input-Limits-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Human-Input-Limits-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
-- **Human-Input-Limits-Technical-Worksheet.pdf** — Print-ready PDF (exported from the HTML).
+- `Human-Input-Limits-Technical-Worksheet.html` — Browser view and print.
+- `Human-Input-Limits-Technical-Worksheet.md` — Editable content source.
+- `Human-Input-Limits-Technical-Worksheet.pdf` — Letter-size print-ready PDF.
 
-### Worksheet 2 – Social
+### Social
 
-- **Human-Input-Limits-Social-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Human-Input-Limits-Social-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+- `Human-Input-Limits-Social-Worksheet.html` — Browser view and print.
+- `Human-Input-Limits-Social-Worksheet.md` — Editable content source.
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- Identify major **human input limits**.
-- Link working memory to interface design.
-- Apply motor/target placement ideas.
-- Relate fatigue to error rates.
-- Sketch a limit-aware redesign.
+- I can name key **human input limits**.
+- I relate working memory to form design.
+- I consider target size/placement for motor limits.
+- I connect fatigue to error rates.
+- I can sketch a limit-aware redesign.
 
-### Social worksheet
+### Social
 
-- Practice **empathy** around input mistakes.
-- Argue for equitable assessment beyond speed.
-- Propose break/undo-friendly culture.
-- Avoid public shaming of errors.
-- Write an advocacy memo for a fix.
+- I connect human limits to **fairness**.
+- I replace mockery with **empathy**.
+- I question timed input as the only measure.
+- I can suggest limit-aware **policies**.
+- I can write a short advocacy memo.

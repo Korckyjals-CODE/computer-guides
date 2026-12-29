@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Data** is recorded values or observations. **Information** is data organized or interpreted with context to support understanding. A number alone may have no meaning without its unit or label.
+**What you will learn:** **Data** consists of recorded values or observations. **Information** is data organized or interpreted with context to support understanding. A number alone may have no meaning without its unit or label.
 
 **Do this:**
 
@@ -35,23 +35,23 @@
 
 ## Part 2 – Give data context (about 5 minutes)
 
-A data table may contain labels, units and values. A column of 12, 8 and 10 becomes informative when labeled as library visits by day. Example: Monday, 12 visitors (people).
+A data table may contain labels, units and values. The numbers 12, 8 and 10 become informative when labeled as library visits by day. Example: Monday, 12 visits (each entry counts as one visit, even if a person enters twice).
 
 **Do this:**
 
-1. Identify context in the sample.
+1. Explain what each field means in the sample.
 
    | Field | Meaning |
    | --- | --- |
    | Day | _____ |
-   | Visitors | _____ |
+   | Visits | _____ |
    | Count unit | _____ |
 
 ---
 
 ## Part 3 – Process a data table (about 5 minutes)
 
-The total is the sum of the observations. The average is the total divided by the number of observations.
+The total is the sum of the recorded visit counts. The daily average is the total divided by the number of days with recorded counts.
 
 | Day | Visits |
 | --- | --- |
@@ -78,7 +78,7 @@ A blank means no value was recorded. It is different from an observed zero. Trea
 
 1. Circle the correct statement: A blank always equals zero · A blank may indicate missing data.
 
-2. Discuss or reflect: how could replacing missing visits with zero change the average?
+2. Imagine Thursday is blank. Explain how adding a zero for Thursday could wrongly change the average of the recorded days.
 
    _________________________
 
@@ -86,7 +86,7 @@ A blank means no value was recorded. It is different from an observed zero. Trea
 
 ## Part 5 – Communicate information (about 5 minutes)
 
-A chart can make a pattern easier to see, but label what the values represent. A conclusion should not exceed the evidence.
+A bar chart compares values using bars that start at zero and share the same scale. Label the days and number of visits. A conclusion should not exceed the evidence.
 
 **Do this:**
 
@@ -114,7 +114,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can identify context and units.
 - [ ] I can summarize data correctly.
 - [ ] I can identify missing values.
-- [ ] I can explain a processing chain.
+- [ ] I can present data in a labeled chart.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

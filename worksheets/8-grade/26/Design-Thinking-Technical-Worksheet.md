@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Design thinking** is an iterative approach to solving problems around people's needs. One useful model involves understanding people, defining the problem, generating ideas, prototyping and testing. Testing may lead back to earlier stages.
+**What you will learn:** **Design thinking** is an iterative (repeating and improving) approach to solving problems around people's needs. One useful model involves understanding people, defining the problem, generating ideas, prototyping and testing. Testing may lead back to earlier stages.
 
 **Do this:**
 
@@ -47,7 +47,7 @@ A fictional puzzle has a small help symbol next to the rule text. Two test playe
 
 ## Part 3 – Compare ideas (about 5 minutes)
 
-During **ideation**, consider more than one possible solution before choosing. In a paper prototype, designs might be evaluated against clarity, space and effort. Imagine two candidate solutions, a label reading Help or a larger icon without text.
+During **ideation** (generating possible solutions), consider more than one idea before choosing. In a paper prototype, compare designs using **criteria** (rules for comparing ideas), such as clarity, space and effort. Compare two ideas: a clearly visible text button labeled Help or a larger icon without text. For players who can read the label, words may clarify meaning; an icon may save space but still be misunderstood.
 
 **Do this:**
 
@@ -86,7 +86,7 @@ A **prototype** is an early model made to test an idea. The same test for both v
 
 **Do this:**
 
-1. Sketch two versions of a fictional puzzle screen: an initial help-control design and a revised one after a hypothetical test. Label the evidence that would justify the revision, and one check to repeat.
+1. Sketch the Part 2 puzzle screen with its original small help icon. Suppose an early test finds two players overlook it and one misunderstands it. Sketch a revised help-control design; label the specific evidence for the revision and one measurable test to repeat using the Part 4 criterion.
 
    ```
    +-------------------------------------------+
@@ -95,6 +95,10 @@ A **prototype** is an early model made to test an idea. The same test for both v
    |                                           |
    +-------------------------------------------+
    ```
+
+   Observed evidence: _________________________
+
+   Repeated test: _________________________
 
 ---
 
@@ -102,7 +106,7 @@ A **prototype** is an early model made to test an idea. The same test for both v
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can identify the main design-thinking stages.
+- [ ] I can explain why user needs should guide design.
 - [ ] I can turn observations into a problem statement.
 - [ ] I can compare potential solutions.
 - [ ] I can define a measurable prototype test.

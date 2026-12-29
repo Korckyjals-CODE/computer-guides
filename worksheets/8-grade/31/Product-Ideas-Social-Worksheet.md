@@ -49,7 +49,7 @@ A fictional library has two signs outside study spaces. During a trial, three pe
 
 ## Part 3 – Consider accessibility and privacy (about 5 minutes)
 
-A design can support some users while excluding others. A sign that relies only on color may be difficult for someone who cannot distinguish the colors; a sign showing personal names unnecessarily may expose information.
+**Accessibility** means making a design usable by people with different needs. A design can support some users while excluding others. A sign that relies only on color may be difficult for someone who cannot distinguish the colors; a sign showing personal names unnecessarily may expose information.
 
 **Do this:**
 
@@ -63,7 +63,7 @@ A design can support some users while excluding others. A sign that relies only 
 
 ## Part 4 – Test respectfully (about 5 minutes)
 
-Designers can ask permission before collecting feedback and avoid asking for unrelated personal information. A test can measure whether users accomplish a task rather than assuming answers represent every possible user.
+Designers should ask permission before collecting **feedback** (comments about how a design works or could improve) and avoid asking for unrelated personal information. A test can measure whether users accomplish a task rather than assuming answers represent every possible user.
 
 **Do this:**
 
@@ -98,7 +98,7 @@ A fair comparison of ideas considers intended users, observed needs, likely bene
 Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can recognize diverse user needs.
-- [ ] I can distinguish a product benefit from an assumption.
+- [ ] I can distinguish an observation from an assumption.
 - [ ] I can evaluate accessibility and privacy in product ideas.
 - [ ] I can recommend constructive testing with users.
 - [ ] I can compare product ideas using a fair decision process.

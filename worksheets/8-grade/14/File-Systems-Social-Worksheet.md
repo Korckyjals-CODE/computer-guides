@@ -1,12 +1,12 @@
 # File Systems: Social Worksheet
 
-**Grade 8 · Worksheet · About 25 minutes**  
+**Grade 8 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** File systems affect people through access, privacy, and ownership. Permissions decide who can read or change data, and shared drives need clear etiquette.
+**What you will learn:** A **file system** organizes files and folders. It affects people through access, privacy, and ownership. Permissions decide who can read or change data, and shared drives need clear etiquette.
 
 **Do this:**
 
@@ -56,7 +56,7 @@ _________________________________________
 
 ## Part 3 – Ownership (about 5 minutes)
 
-The owner of a file decides who can use it. Respecting ownership builds trust.
+An **owner** or authorized administrator manages access within school policy. **Permission** means allowed access. Respecting ownership builds trust.
 
 **Real-life scenario:** A student renames a team file without telling the team.
 
@@ -70,15 +70,15 @@ _________________________________________
 
 | Situation | Word |
 |---|---|
-| The ... decides who can edit | _____ |
-| Always ask for ... | _____ |
+| The file ... manages access within school rules | _____ |
+| Ask for ... before changing shared work | _____ |
 | Honesty builds ... | _____ |
 
 ---
 
 ## Part 4 – Shared drive etiquette (about 5 minutes)
 
-Name files clearly, keep folders tidy, and do not leave junk files on shared drives.
+Name files clearly and keep folders tidy. Check retention rules and ask the owner before removing shared files.
 
 **Real-life scenario:** A shared drive is full of files named “test1”, “test2”.
 
@@ -92,7 +92,7 @@ _________________________________________
 
    _________________________
 
-2. **Circle** the better habit: Delete your own old files · Delete others' files
+2. **Circle** the better habit: Review obsolete files with the owner · Delete others' files
 
 ---
 
@@ -103,7 +103,10 @@ A file system can support safe collaboration by separating access to shared and 
 **Do this:** Draw a poster with three rules for a shared drive.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write which rule matters most.
@@ -120,7 +123,7 @@ _________________________
 - [ ] I respect **ownership**.
 - [ ] I follow **drive etiquette**.
 - [ ] I keep shared spaces **tidy**.
-- [ ] I report access mistakes.
+- [ ] I can choose to report access mistakes.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

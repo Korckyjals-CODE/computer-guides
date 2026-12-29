@@ -1,12 +1,12 @@
 # Collaboration Systems: Technical Worksheet
 
-**Grade 8 · Worksheet · About 25 minutes**  
+**Grade 8 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Collaboration systems** are software platforms where people share documents, messages, calendars, and tasks. They store data in a **central place** and track **changes**.
+**What you will learn:** **Collaboration systems** are software platforms where people share documents, messages, calendars, and tasks. Many store shared data in a central service and track **changes**.
 
 **Do this:**
 
@@ -35,11 +35,11 @@
 
 ## Part 2 – Features (about 5 minutes)
 
-Typical features: **shared storage**, **real-time editing**, **version history**, **comments**, and **permissions**.
+Typical features: **shared storage** (approved common file location), **real-time editing** (editing together), **version history** (saved earlier states), **comments** (notes), and **permissions** (access rights).
 
 **Real-life scenario:** A team edits one document at the same time and one person undoes another's change.
 
-**Discuss with a partner or reflect in writing:** Which feature can recover the older text?
+**Discuss with a partner or reflect in writing:** Which feature could help recover older text if that version was recorded?
 
 _________________________________________
 
@@ -55,9 +55,9 @@ _________________________________________
 
 ## Part 3 – Cloud and sync (about 5 minutes)
 
-Cloud systems keep data on **servers**; devices **sync** copies. Without internet, changes may sync later.
+Cloud systems store data on remote **servers** (computers providing a service); **sync** means exchanging changes to keep copies consistent. If offline editing is supported, changes may sync later.
 
-**Real-life scenario:** A student edits offline and later two versions conflict.
+**Real-life scenario:** A student and teammate edit the same paragraph in separate offline copies. When they reconnect the system cannot automatically combine changes, creating a **conflict**.
 
 **Critical thinking:** Why did the conflict appear?
 
@@ -77,9 +77,9 @@ _________________________________________
 
 ## Part 4 – Security (about 5 minutes)
 
-Systems protect data with **accounts**, **passwords**, and **permissions**. Least privilege means giving only the access needed.
+Systems protect data with **accounts**, **passwords**, and **permissions**. **Least privilege** means giving only the access needed, such as view-only (read without editing) for instructions. An **administrator** can manage settings and permissions.
 
-**Real-life scenario:** A system gives every student administrator rights.
+**Real-life scenario:** A fictional system gives every student administrator rights even though students only need to read the assignment instructions.
 
 **Discuss with a partner or reflect in writing:** What is the risk?
 
@@ -87,7 +87,7 @@ _________________________________________
 
 **Do this:**
 
-1. **Write** the safer setting.
+1. **Write** the minimum access needed to read instructions.
 
    _________________________
 
@@ -102,7 +102,10 @@ A **system diagram** shows users, devices, servers, and how data moves in a coll
 **Do this:** Draw users, devices, server, and data flow in a collaboration system.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Label one security control.
@@ -118,7 +121,7 @@ _________________________
 - [ ] I know key **features**.
 - [ ] I understand **sync** and conflicts.
 - [ ] I know **permissions**.
-- [ ] I apply **least privilege**.
+- [ ] I can choose an access level using **least privilege**.
 - [ ] I can diagram a system.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

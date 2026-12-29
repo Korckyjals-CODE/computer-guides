@@ -1,12 +1,12 @@
 # Smart Devices: Technical Worksheet
 
-**Grade 8 · Worksheet · About 25 minutes**  
+**Grade 8 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________\
+**Grade/Section:** _________________________\
 **Date:** _________________________
 
 ---
@@ -21,115 +21,104 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **smart device** is more than a sensor or a switch. It senses, decides, connects, and acts. In this worksheet you will learn its four parts, the difference between a decision made **on the device** and a decision made **in the cloud**, what **data** the device creates, and what should still work when the network drops.
+**What you will learn:** A **smart device** uses processing to perform tasks and may use sensors or network connections. For example, a connected thermostat measures temperature and acts on settings; local and remote jobs can differ.
 
 **Do this:**
 
-1. **Name one smart device** you have used or seen (speaker, watch, lock, thermostat, light, or another).
+1. Name one smart device and one added function compared with a simple version.
 
    _________________________
 
-2. **In one sentence**, what can it do that a simple version of the same object cannot do?
-
-   _________________________________________
+   _________________________
 
 ---
 
-## Part 2 – Four parts that work together (about 5 minutes)
+## Part 2 – Parts and jobs (about 5 minutes)
 
-Most smart devices combine four jobs. A **sensor** measures something, such as temperature, motion, or sound. A **processor** decides what that measurement means. A **connection** sends or receives messages, often over Wi-Fi. An **action** is the response: showing a message, turning a motor, changing a setting, or playing a sound. If you remove one part, the device may still turn on, but it is no longer doing the “smart” job.
-
-**Real-life scenario:** A smart thermostat measures the room, compares it with the schedule, and can also take a change from a phone app. The heater or air conditioner is what actually changes the room.
-
-**Discuss with a partner or reflect in writing:** Which part senses, which part decides, which part needs the network, and which part changes the room?
-
-_________________________________________
-_________________________________________
-
-**Do this:** Write Sensor, Processor, Connection, or Action.
-
-| What happens | Which part? |
-|--------------|-------------|
-| The thermostat notices the room is 18°C | _____ |
-| It compares 18°C with the 21°C schedule | _____ |
-| A phone app sends “set it to 23°C” | _____ |
-| The heater switches on | _____ |
-| The app shows the new temperature | _____ |
-
----
-
-## Part 3 – On the device or in the cloud (about 5 minutes)
-
-**On the device** means the processor in the house makes the decision with information it already has. **In the cloud** means the device sends data to a computer somewhere else and waits for an answer. A local decision can be faster and can keep working when Wi-Fi fails. A cloud decision can use a larger history, an account, or a phone that is not at home. A good design says which jobs must work with no network.
-
-**Real-life scenario:** A smart lock can be opened with a keypad code stored in the lock. It can also be opened from an app when the phone is online. During a storm, the home Wi-Fi goes out. Someone arrives with the keypad code. Someone else tries the app from the driveway.
-
-**Discuss with a partner or reflect in writing:** Which method should still work, and why is that a safety choice rather than only a convenience?
-
-_________________________________________
-
-**Do this:** Mark where each job should be handled. Write **On the device** or **In the cloud**.
-
-| Job | Where it should work | Why |
-|-----|----------------------|-----|
-| Unlock with the keypad code during an outage | _____ | _____ |
-| Show a month-long temperature graph in the app | _____ | _____ |
-| Turn the heater on when the room is below the set point | _____ | _____ |
-| Let a family member who is across town change the thermostat | _____ | _____ |
-
----
-
-## Part 4 – The record the device keeps (about 5 minutes)
-
-A smart device does not only act. It often creates **data**: temperature over time, when a lock opened, which account sent a command, or a short voice clip after a wake word. Data can help the device learn a schedule. It can also describe people’s routines more closely than a normal appliance would.
-
-**Critical thinking:** A fitness watch can store heart rate on the watch or upload every reading to an account. Name one benefit of uploading and one risk. Then say which choice you would want as the default, and why.
-
-_________________________________________
-_________________________________________
-
-**Do this:** For each device, list one kind of data it might store and whether that data must leave the house for the main job to work. Write **Must leave** or **Can stay**.
-
-| Device and main job | One kind of data | Must leave or can stay? |
-|---------------------|------------------|-------------------------|
-| Thermostat keeping a room comfortable | _____ | _____ |
-| Speaker setting a kitchen timer by voice | _____ | _____ |
-| Lock showing “who unlocked the door today” in an app | _____ | _____ |
-
----
-
-## Part 5 – Trace one device (about 5 minutes)
-
-A clear diagram shows what stays in the home and what crosses the network. That diagram is a way to check the design before anyone buys the device.
+A sensor measures a physical quantity; a processor runs instructions; a network connection carries messages; an action changes an output. A thermostat may sense temperature, compare it with a target, receive an app request and switch heating.
 
 **Do this:**
 
-1. **Choose one device:** smart speaker, smart lock, or smart thermostat. **Sketch** sensor → processor → action, and show the connection. Label one message that stays in the home and one message that leaves.
+1. Label each Sensor, Processor, Connection or Action, once each.
 
-```
-┌─────────────────────────────────────────┐
-│  (Sketch the flow. Label stay / leave.) │
-│                                         │
-│                                         │
-│                                         │
-└─────────────────────────────────────────┘
-```
+   | Task | Job |
+   | --- | --- |
+   | Measure room temperature | _____ |
+   | Compare reading with goal | _____ |
+   | Send setting over Wi-Fi | _____ |
+   | Switch heater on | _____ |
 
-2. **Write one sentence.** What should this device still do if the connection fails?
+---
 
-   _________________________________________
+## Part 3 – Local or remote (about 5 minutes)
+
+**On-device processing** runs locally without a remote server. **Cloud processing** uses a network to reach a remote service. In this fictional thermostat, heating uses the local sensor and saved target. Its phone app shows an account history sent to the remote service and permits authorized remote changes.
+
+**Do this:**
+
+1. Mark where each job occurs in this model: Local or Cloud-dependent. State one reason.
+
+   | Job | Where? | Why? |
+   | --- | --- | --- |
+   | Heat using saved target during outage | _____ | _____ |
+   | View remote-account history | _____ | _____ |
+   | Receive an authorized change from outside the home | _____ | _____ |
+
+---
+
+## Part 4 – Data and privacy (about 5 minutes)
+
+Connected devices may collect readings and activity records. A simple local voice timer could process speech on the device; a remote voice service sends a request to a server. Designs differ. Sharing optional data may improve remote features but reveal routines.
+
+**Do this:**
+
+1. For each fictional mode, name data processed and whether the main task can work without sending data to a server.
+
+   | Mode | Data | Can stay local? |
+   | --- | --- | --- |
+   | Thermostat keeps saved target | _____ | _____ |
+   | On-device voice timer | _____ | _____ |
+   | Remote app history synced to service | _____ | _____ |
+
+2. State one benefit and one privacy risk of syncing a temperature history.
+
+   _________________________
+
+   _________________________
+
+---
+
+## Part 5 – Trace the connection (about 5 minutes)
+
+A diagram shows the path of a measurement, local processing, an action and any remote message. Choose a design that preserves basic useful functions when connectivity fails.
+
+**Do this:**
+
+1. Draw the fictional thermostat: sensor → local processor → heater; show the optional remote history connection. Label one local value and one message sent remotely.
+
+   ```
+   +-------------------------------------------+
+   |                                           |
+   |                                           |
+   |                                           |
+   +-------------------------------------------+
+   ```
+
+2. Write what must still work during a network outage, assuming power is available.
+
+   _________________________
 
 ---
 
 ## Part 6 – Check what you learned (about 2 minutes)
 
-**Checklist.** Put a ✓ in the box when it is true for you.
+Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can name the four jobs of a **smart device**: sensor, processor, connection, and action.
-- [ ] I can tell a decision **on the device** from a decision **in the cloud**.
-- [ ] I can say which jobs should keep working when the network drops.
-- [ ] I can identify data a device creates and whether that data must leave the home.
-- [ ] I can sketch what stays local and what crosses the connection.
+- [ ] I can identify smart device functions.
+- [ ] I can distinguish sensor, processor, connection and action.
+- [ ] I can compare local and remote jobs.
+- [ ] I can identify data that may be sent to a server.
+- [ ] I can diagram local and remote paths and plan for an outage.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

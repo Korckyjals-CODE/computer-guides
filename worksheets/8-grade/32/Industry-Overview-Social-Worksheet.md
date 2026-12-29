@@ -33,7 +33,7 @@
 
 ## Part 2 – Consider shared roles (about 5 minutes)
 
-In this fictional service, designers plan the interface, developers implement it, operators maintain access and support staff help users. A confusing interface, unavailable service or unclear instructions can create different problems for users.
+In this fictional service, designers plan the **interface** (the screen and controls users interact with), developers implement it, operators maintain access and support staff help users. A confusing interface, unavailable service or unclear instructions can create different problems for users.
 
 **Do this:**
 
@@ -63,7 +63,7 @@ People may have different devices, connection quality or accessibility needs. A 
 
 ## Part 4 – Examine resources and responsibility (about 5 minutes)
 
-Technology requires resources to operate and maintain equipment. Responsible decisions can consider repair, reuse, training and support, as well as cost and user needs. A team should avoid assuming that replacing equipment is always the best option.
+Technology requires resources to operate and maintain equipment. Repair or reuse can reduce **electronic waste** (discarded devices), when equipment remains safe and suitable. Responsible decisions also consider training, support, cost and user needs. A team should avoid assuming that replacing equipment is always the best option.
 
 **Do this:**
 
@@ -77,7 +77,7 @@ Technology requires resources to operate and maintain equipment. Responsible dec
 
 ## Part 5 – Plan responsible improvement (about 5 minutes)
 
-Responsible service improvement considers evidence about user needs, technical operation, support and accessibility. It can involve different teams and should protect private information when collecting feedback.
+Responsible service improvement considers evidence about user needs, technical operation, support and accessibility. It can involve different teams and should ask people for permission before collecting feedback, collect only needed details and share results only with an approved audience.
 
 **Do this:**
 

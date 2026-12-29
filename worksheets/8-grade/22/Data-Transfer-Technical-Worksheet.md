@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Data transfer** moves digital data between devices. Data has a size, such as megabytes (MB). Transfer rate is the amount moved each second, such as MB/s. Time depends on size and effective rate.
+**What you will learn:** **Data transfer** moves digital data between devices. File size may be measured in **megabytes (MB)**. **Transfer rate** is the amount moved per unit time, such as MB/s (megabytes per second). Time depends on size and effective rate.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Compare sizes and rates (about 5 minutes)
 
-MB measures size; MB/s measures transfer speed. In this worksheet, use MB and MB/s consistently. A larger file takes longer at the same rate.
+MB measures size; MB/s measures transfer speed. In this worksheet, use MB and MB/s consistently; MB/s is not megabits per second. A larger file takes longer at the same rate.
 
 **Do this:**
 
@@ -68,15 +68,15 @@ For a simplified constant rate, time in seconds equals size divided by rate. Exa
 
 ## Part 4 – Compare actual time (about 5 minutes)
 
-A 100 MB transfer takes 25 seconds in a test. Its average effective rate is size divided by elapsed time. Overhead, congestion and changing wireless conditions may reduce usable throughput.
+The earlier calculation estimated that 100 MB at 10 MB/s would take 10 seconds. In a test, it actually takes 25 seconds. Average **effective rate** = size ÷ elapsed time. Extra network information (overhead), many simultaneous transfers (congestion) and varying signal conditions can reduce the effective rate.
 
 **Do this:**
 
-1. Calculate the effective rate.
+1. Calculate the effective rate and the extra time beyond the ideal 10 seconds.
 
    _________________________
 
-2. Discuss or reflect: why may the actual time differ from the ideal time?
+2. Write one reason the actual time may exceed the ideal time.
 
    _________________________
 
@@ -88,7 +88,7 @@ An informative test uses known file sizes, measured elapsed times and repeated t
 
 **Do this:**
 
-1. Draw a test plan for two different fictional file sizes. Include a table or labels for size, time, average rate and conditions.
+1. Design an offline plan for a future transfer test with two fictional file sizes, 40 MB and 80 MB. Plan two trials of each, record elapsed times/average rates and keep network conditions consistent. Do not perform a real transfer.
 
    ```
    +-------------------------------------------+
@@ -112,7 +112,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can distinguish size from rate.
 - [ ] I can calculate ideal transfer time.
 - [ ] I can compare observed and ideal times.
-- [ ] I can design a transfer test.
+- [ ] I can plan a fair transfer test and its measurements.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

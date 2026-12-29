@@ -16,7 +16,7 @@
 - I can distinguish counts from evidence of quality.
 - I can compare using appropriate denominators.
 - I can recommend responsible data sharing.
-- I can design a fair analysis plan.
+- I can report a fair comparison and recommend better evidence.
 
 ## Files
 

@@ -35,7 +35,7 @@
 
 ## Part 2 – Build a mapping (about 5 minutes)
 
-Use this fictional two-bit code: A=00, B=01, C=10, D=11. Each code has two positions and each position can be 0 or 1.
+Use this fictional two-bit code: A=00, B=01, C=10, D=11. A bit is one binary digit, 0 or 1. Each code has two bit positions.
 
 **Do this:**
 
@@ -52,7 +52,7 @@ Use this fictional two-bit code: A=00, B=01, C=10, D=11. Each code has two posit
 
 ## Part 3 – Code capacity (about 5 minutes)
 
-If a code has two options per position, each new position doubles possible combinations. With n positions, capacity = 2 to the power n.
+If a code has two options per position, each new position doubles possible combinations. With n positions, capacity = 2 to the power n (multiply 2 by itself n times). Example: five positions give 2 × 2 × 2 × 2 × 2 = 32 combinations.
 
 **Do this:**
 
@@ -69,7 +69,7 @@ If a code has two options per position, each new position doubles possible combi
 
 ## Part 4 – Decode sequences (about 5 minutes)
 
-To decode the fictional message 01 10, use the mapping in Part 2 from left to right. A decoder needs agreed boundaries and valid symbols.
+To decode, convert each two-bit group to its letter using the mapping in Part 2, from left to right. Example: 01 10 becomes BC. A decoder needs agreed boundaries and valid symbols.
 
 **Do this:**
 
@@ -77,7 +77,7 @@ To decode the fictional message 01 10, use the mapping in Part 2 from left to ri
 
    _________________________
 
-2. Discuss or reflect: what would happen if a code contained a 2?
+2. Explain why a code containing a 2 is invalid in this mapping.
 
    _________________________
 
@@ -89,7 +89,7 @@ A code should assign a distinct symbol to each category and explain unassigned c
 
 **Do this:**
 
-1. Draw a code table for three weather categories using two bits, and label the unused combination.
+1. Draw a code table for Sunny, Rainy and Cloudy with distinct two-bit codes. Label the fourth combination as unassigned.
 
    ```
    +-------------------------------------------+
@@ -99,7 +99,7 @@ A code should assign a distinct symbol to each category and explain unassigned c
    +-------------------------------------------+
    ```
 
-2. Write a test to check a decoder.
+2. Write one sample code and its expected decoding according to your table.
 
    _________________________
 

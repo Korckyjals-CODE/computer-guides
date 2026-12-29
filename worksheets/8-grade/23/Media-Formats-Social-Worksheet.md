@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Different formats can communicate the same idea in different ways. A person may need text, audio, captions, or a smaller file. More data does not always mean better access.
+**What you will learn:** A **media format** is a way to represent content, such as text, an image or a recording. Different formats can communicate the same idea in different ways. A person may need text, audio, captions, or a smaller file. More data does not always mean better access.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Select an inclusive format (about 5 minutes)
 
-A video may need captions; an image may need a text description; an audio file may need a transcript. These alternatives should preserve the key message.
+**Captions** show spoken words and important sounds in text. An image may need a text description of its visual information; audio may need a **transcript** (written record of the speech). A video with speech may need captions and a video with visual actions may also need a description. These alternatives should preserve the key message.
 
 **Do this:**
 
@@ -55,7 +55,7 @@ A video may need captions; an image may need a text description; an audio file m
 
 ## Part 3 – Compare data use (about 5 minutes)
 
-A fictional 40 MB video and a 4 MB transcript convey the same essential instructions; an illustrated 8 MB guide adds context. A learner can use up to 10 MB for the lesson.
+**MB** measures file size in megabytes. A fictional 40 MB video and 4 MB transcript convey the same essential instructions; an illustrated 8 MB guide adds context. A learner can use up to 10 MB for the lesson.
 
 **Do this:**
 
@@ -71,7 +71,7 @@ A fictional 40 MB video and a 4 MB transcript convey the same essential instruct
 
 ## Part 4 – Permission and compatibility (about 5 minutes)
 
-A file that opens easily is not necessarily authorized to share. Check the creator's sharing permissions and whether personal information is present.
+A file that opens easily is not necessarily authorized to share. Check permission from the creator or authorized owner and obtain permission from people shown/recorded or whose private details appear, for the intended audience. Remove unnecessary private information using approved tools; do not share if required permission is absent.
 
 **Do this:**
 
@@ -89,7 +89,7 @@ Choose essential information, access alternatives, optional media and sharing sa
 
 **Do this:**
 
-1. Sketch a distribution plan for a fictional lesson with a small essential file, a richer optional file and an accessible alternative.
+1. Sketch a distribution plan using Part 3’s 4 MB transcript as an essential text route, 40 MB video as an optional richer route and a printed equivalent or illustrated guide when practical. Show how different learners can obtain the same essential instructions.
 
    ```
    +-------------------------------------------+
