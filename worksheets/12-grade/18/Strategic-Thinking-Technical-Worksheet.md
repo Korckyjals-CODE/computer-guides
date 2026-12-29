@@ -52,7 +52,7 @@ A strategic objective describes an outcome, not just an action. Constraints incl
 
 ## Part 3 – Compare priorities (about 5 minutes)
 
-A decision matrix can make trade-offs explicit. With a budget of 8 effort points, choose initiatives: A costs 5 and offers impact 8; B costs 3 and offers impact 4; C costs 4 and offers impact 7; D costs 4 and offers impact 6. Assume impacts add and initiatives are independent.
+A **decision matrix** compares options using stated criteria. It can make trade-offs explicit. With a maximum budget of 8 effort points, choose exactly two initiatives: A costs 5 and offers impact 8; B costs 3 and offers impact 4; C costs 4 and offers impact 7; D costs 4 and offers impact 6. Assume impacts add and initiatives are independent.
 
 **Do this:**
 
@@ -120,7 +120,7 @@ A **metric** tracks progress toward an objective; a review date lets a team deci
 Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can define an outcome objective.
-- [ ] I can recognize constraints and dependencies.
+- [ ] I can recognize constraints and outcome objectives.
 - [ ] I can compare strategic trade-offs.
 - [ ] I can plan for uncertainty.
 - [ ] I can use evidence to adapt a strategy.

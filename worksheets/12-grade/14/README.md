@@ -10,31 +10,31 @@
 
 ## Files
 
-### Worksheet 1 – Technical
+### Technical
 
-- **Data-Architecture-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Data-Architecture-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
-- **Data-Architecture-Technical-Worksheet.pdf** — Print-ready PDF (exported from the HTML).
+- `Data-Architecture-Technical-Worksheet.html` — Browser view and print.
+- `Data-Architecture-Technical-Worksheet.md` — Editable content source.
+- `Data-Architecture-Technical-Worksheet.pdf` — Letter-size print-ready PDF.
 
-### Worksheet 2 – Social
+### Social
 
-- **Data-Architecture-Social-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Data-Architecture-Social-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+- `Data-Architecture-Social-Worksheet.html` — Browser view and print.
+- `Data-Architecture-Social-Worksheet.md` — Editable content source.
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- **ETL**.
-- **warehouse** versus **lake**.
-- Key **principles**.
-- Plan **integration**.
-- Draw an **architecture**.
+- I know **ETL**.
+- I know **warehouse** versus **lake**.
+- I know key **principles**.
+- I can plan **integration**.
+- I can draw an **architecture**.
 
-### Social worksheet
+### Social
 
-- Design for **privacy**.
-- Design for **access**.
-- Support **transparency**.
-- Document **flows**.
-- Weigh **ethics** in architecture.
+- I can propose safeguards for **privacy**.
+- I can propose safeguards for **access**.
+- I support **transparency**.
+- I can explain why documenting **flows** matters.
+- I weigh **ethics** in architecture.

@@ -36,7 +36,7 @@
 
 ## Part 2 – Engage stakeholders (about 5 minutes)
 
-A strategy should account for those who will use or be affected by it. Consultation reveals needs that may be invisible to the people purchasing a tool. Ask for feedback without demanding private information.
+A **stakeholder** is anyone who uses or is affected by a decision. A strategy should account for stakeholders. Consultation reveals needs that may be invisible to the people purchasing a tool. Ask for feedback without demanding private information.
 
 **Do this:**
 

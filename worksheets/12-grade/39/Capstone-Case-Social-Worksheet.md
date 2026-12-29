@@ -35,7 +35,7 @@
 
 ## Part 2 – Consider stakeholder needs (about 5 minutes)
 
-A **stakeholder** is affected by a decision. A responsible system should listen to users, support staff and administrators.
+A **stakeholder** is affected by a decision. A responsible system should listen to users, support staff and administrators. Ask permission before gathering feedback, explain purpose and intended audience, and collect only what is needed.
 
 | Group | Safeguard |
 | --- | --- |

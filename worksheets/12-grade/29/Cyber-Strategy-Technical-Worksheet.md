@@ -37,13 +37,17 @@
 
 ## Part 2 – Threat modeling and risk (about 5 minutes)
 
-Threat modeling identifies what needs protection and possible threats. A vulnerability is a weakness that may permit harm. **Risk** combines likelihood and impact.
+Threat modeling identifies what needs protection and possible threats. A **vulnerability** is a weakness that may permit harm. A **threat** is a possible cause of harm; an **asset** is something valuable to protect. **Risk** combines likelihood and impact.
 
 **Real-life scenario:** A fictional clinic lacks backups, reuses passwords and lacks a message review procedure. Malware makes records unavailable.
 
 **Do this:**
 
-1. Identify three weaknesses. For one, describe a possible harm and explain its priority using likelihood and impact.
+1. Identify three weaknesses. For one, describe a possible harm and explain why it deserves review using likelihood and impact. If either is uncertain, state what evidence is needed rather than inventing a score.
+
+   _________________________
+
+   _________________________
 
    _________________________
 
@@ -53,7 +57,7 @@ Threat modeling identifies what needs protection and possible threats. A vulnera
 
 ## Part 3 – Defense-in-depth (about 5 minutes)
 
-**Defense-in-depth** uses multiple safeguards. If one layer fails, another may still protect information or support recovery. No single layer is perfect.
+**Defense-in-depth** uses multiple safeguards. A firewall filters network traffic; multi-factor authentication uses more than one independent type of identity verification; a backup is a separate tested recovery copy. If one layer fails, another may still protect information or support recovery. No single layer is perfect.
 
 | Control | Layer |
 | --- | --- |
@@ -85,7 +89,7 @@ An **incident response** plan includes detection, containment, investigation, re
 
    _________________________
 
-2. Explain why notifying affected people may be necessary before a full investigation is complete.
+2. Explain why an authorized, factual notification may be necessary before a full investigation is complete; avoid assuming exposure is confirmed.
 
    _________________________
 
@@ -97,7 +101,7 @@ Security decisions balance risk, cost and usability. Long, unique passphrases an
 
 **Do this:**
 
-1. Compare two plans: A uses long unique passphrases alone; B uses the same passphrases plus MFA and an accessible recovery process. Circle the stronger layered plan: A · B.
+1. Compare two plans: A uses long unique passphrases alone; B uses the same passphrases plus MFA and an accessible recovery process. Circle the stronger layered plan for reducing unauthorized access while preserving recovery: A · B.
 
 2. Draw the layers in the chosen plan and show where authorized recovery support fits.
 
@@ -119,11 +123,11 @@ Security decisions balance risk, cost and usability. Long, unique passphrases an
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I know what a cyber strategy is and its technical focus.
-- [ ] I understand threat modeling and risk (assets, weaknesses, likelihood, impact).
-- [ ] I understand defense-in-depth (layered security).
-- [ ] I understand incident response and authorized review.
-- [ ] I have thought about security trade-offs (cost, usability, risk).
+- [ ] I can explain cyber strategy and its technical focus.
+- [ ] I can identify weaknesses and reason about likelihood and impact.
+- [ ] I can distinguish layers of defense-in-depth.
+- [ ] I can propose protective actions and authorized evidence review.
+- [ ] I can compare layered sign-in protection and usability.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

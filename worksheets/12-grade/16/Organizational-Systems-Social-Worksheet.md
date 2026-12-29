@@ -1,12 +1,12 @@
 # Organizational Systems: Social Worksheet
 
-**Grade 12 · Worksheet · About 25 minutes**  
+**Grade 12 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Organizational systems affect **society**: workers, customers, privacy, jobs, and power. Good governance balances efficiency with ethics.
+**What you will learn:** An **organizational system** coordinates people, processes and technology to achieve shared goals. These systems affect **society**: workers, customers, privacy, jobs, and power. Good governance balances efficiency with ethics.
 
 **Do this:**
 
@@ -56,9 +56,9 @@ _________________________________________
 
 ## Part 3 – Privacy and data (about 5 minutes)
 
-Organizations hold personal data. Laws and policies require **consent**, minimization, and security.
+Organizations hold personal data. Respect applicable laws and school policies: **consent** (freely given, informed permission) when required, collect only necessary data, and protect it.
 
-**Real-life scenario:** A system keeps customer data forever.
+**Real-life scenario:** A system keeps customer data forever even after its approved retention period ends.
 
 **Critical thinking:** What principle is broken?
 
@@ -70,8 +70,8 @@ _________________________________________
 
 | Sentence | Word |
 |---|---|
-| Ask for ... first | _____ |
-| Collect only what is needed to ... | _____ |
+| When permission is required, ask for ... | _____ |
+| Collect only necessary data to ... collection | _____ |
 | Keep data ... | _____ |
 
 ---
@@ -100,13 +100,16 @@ _________________________________________
 
 A **stakeholder map** shows who is affected by a system and balances benefits with risks for each group.
 
-**Do this:** Draw stakeholders affected by one system.
+**Do this:** Draw three stakeholder groups affected by one fictional school system.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
-Write one benefit and one risk for each.
+Label one benefit and one risk for each group inside your map.
 
 _________________________
 

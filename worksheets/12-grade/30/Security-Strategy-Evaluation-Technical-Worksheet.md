@@ -43,7 +43,7 @@ A strategy should satisfy mandatory requirements before optional improvements ar
 
 **Do this:**
 
-1. Circle the plan satisfying both limits: at least 9 of 10 test restores succeed and within 4 hours (A · B · C).
+1. Circle the plan satisfying both limits: at least 9 of 10 test restores succeed and at most 4 hours (A · B · C).
 
 2. Name one additional condition to investigate.
 
@@ -78,7 +78,7 @@ A strategy may meet its recovery target but still have other weaknesses, such as
 
 **Do this:**
 
-1. Propose one evidence check for access restrictions and one for recovery.
+1. Propose one evidence check for access restrictions and one for recovery, using authorized synthetic accounts and files only.
 
    _________________________
 
@@ -96,7 +96,7 @@ A strategy review compares mandatory goals, measured outcomes, limitations and r
 
 **Do this:**
 
-1. Sketch a decision flow: requirements, test evidence, remaining risks, approval or revision.
+1. Sketch a decision flow for Plan B from Part 2: requirements, fictional test evidence, remaining access risk, and approval, revision or further testing. Treat the Part 2 result as illustrative and the access review as unfinished.
 
    ```
    +-------------------------------------+

@@ -33,7 +33,7 @@
 
 ## Part 2 – Consider different stakeholders (about 5 minutes)
 
-**Stakeholders** are groups or people affected by a decision. A workforce transition should hear different perspectives, including people who may face barriers to training or reassignment.
+**Stakeholders** are groups or people affected by a decision. A workforce transition should hear different perspectives, including people who face training or reassignment barriers. Ask permission before collecting feedback, explain the purpose and who will see it, and avoid unnecessary personal information.
 
 **Real-life scenario:** A fictional public office changes the tools used to process records.
 

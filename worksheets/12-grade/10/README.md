@@ -7,7 +7,7 @@
 ### Technical
 - I can define a question.
 - I can calculate a rate.
-- I can compare distributions.
+- I can compare mean and range.
 - I can distinguish correlation and causation.
 - I can communicate limitations.
 

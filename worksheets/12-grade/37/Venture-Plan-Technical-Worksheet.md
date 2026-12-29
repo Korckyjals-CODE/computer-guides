@@ -92,7 +92,7 @@ A plan should connect user need, solution, resources, test outcome and a decisio
 
 **Do this:**
 
-1. Sketch a one-page plan with these five fields.
+1. Create a complete paper plan with the five fields, using your Part 2 proposal, both Part 3 financial scenarios and the Part 4 test result. State a conditional next step.
 
    ```
    +-------------------------------------+

@@ -33,7 +33,7 @@
 
 ## Part 2 – Sources and sinks (about 5 minutes)
 
-For this puzzle, a resource source adds units to the player’s inventory; a sink removes units from the player’s inventory. Tracking each change helps designers understand whether resources accumulate or become scarce.
+For this puzzle, a resource **source** adds units to the player’s inventory; a **sink** removes units from the player’s inventory. Tracking each change helps designers understand whether resources accumulate or become scarce.
 
 **Real-life scenario:** An original garden puzzle uses pretend water units to care for plants.
 
@@ -52,7 +52,7 @@ For this puzzle, a resource source adds units to the player’s inventory; a sin
 
 ## Part 3 – Calculate net flow (about 5 minutes)
 
-Ending inventory = starting inventory + units added − units used. The example starts with 6 pretend water units.
+Ending inventory = starting inventory + units added − units used. Total net change = final inventory − initial inventory. The example starts with 6 pretend water units.
 
 | Turn | Added | Used | Ending inventory |
 | --- | --- | --- | --- |
@@ -78,7 +78,7 @@ A resource limit can create an interesting choice, but rules should not make nor
 
 **Do this:**
 
-1. For a turn with 3 units needed and only 2 available, suggest one fair supply adjustment.
+1. For a turn with 3 units needed and only 2 available, suggest one fair in-game supply adjustment (no purchase).
 
    _________________________
 

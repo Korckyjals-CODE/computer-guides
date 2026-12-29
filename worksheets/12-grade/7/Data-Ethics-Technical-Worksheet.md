@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Data ethics** can be built into technical systems through validation, least-privilege access, retention limits and meaningful audit records. A safeguard must actually address a risk.
+**What you will learn:** **Data ethics** concerns responsible data use. Technical safeguards include validation (checking rules), least privilege (only needed access), retention (how long data are kept) and audit records (records of actions).
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Minimize records (about 5 minutes)
 
-A fictional booking system needs ID, time and status. Contact details should be included only if necessary; credentials never belong in ordinary booking records.
+A fictional same-day room booking needs room ID, start/end time and status. An authorized account links the record to the booker; contact details only if necessary. Credentials never belong in booking records.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ A fictional booking system needs ID, time and status. Contact details should be 
 
 ## Part 3 – Set role permissions (about 5 minutes)
 
-Role-based access gives people only permissions needed for their job. A visitor may see availability; an administrator may edit authorized reservations.
+Role-based access gives only permissions needed for a role. A visitor sees availability only; an authorized booker requests and views their own bookings; a designated administrator corrects reservations within assigned responsibility. Other record access is denied.
 
 **Do this:**
 
@@ -67,13 +67,13 @@ Role-based access gives people only permissions needed for their job. A visitor 
 
 ## Part 4 – Validate and audit (about 5 minutes)
 
-Validation rejects records that violate known rules. An audit trail can record the action, time and responsible role without leaking secrets.
+Validation rejects records that violate known rules. Here bookings are within one day and start must be before end. Authorization and availability are checked before saving. A restricted audit trail can record action, time, authorized actor or role and result without passwords or unnecessary personal details.
 
 **Do this:**
 
 1. Choose the invalid time range: 10:00–11:00 · 11:00–10:00.
 
-2. Discuss or reflect: Why should an audit log omit passwords?
+2. Explain why an audit log should omit passwords.
 
    _________________________
 
@@ -85,7 +85,7 @@ A responsible design documents purpose, field minimization, access, validation, 
 
 **Do this:**
 
-1. Sketch data flow from request through validation to storage, with an access check and audit event.
+1. Sketch data flow from request through access check and validation to storage with restricted audit events for allowed and denied changes. Include a retention step that removes records when their approved purpose expires.
 
    ```
    +-------------------------------------------+
@@ -95,7 +95,9 @@ A responsible design documents purpose, field minimization, access, validation, 
    +-------------------------------------------+
    ```
 
-2. Write a test that checks unauthorized editing is rejected.
+2. Write a fictional test with a synthetic visitor attempting to edit a synthetic booking; state the expected decision and record outcome.
+
+   _________________________
 
    _________________________
 
@@ -108,7 +110,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can identify sensitive fields.
 - [ ] I can set role-based permissions.
 - [ ] I can test validation rules.
-- [ ] I can compare retention choices.
+- [ ] I can include a retention limit in a data flow.
 - [ ] I can design audit safeguards.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

@@ -21,11 +21,11 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Formal logic helps clarify public arguments, but a valid form does not make a false premise true. Evidence and human values still matter.
+**What you will learn:** Formal logic helps clarify arguments: premises are starting claims, and a conclusion follows by reasoning. Valid means there is no case with all premises true and conclusion false; sound means valid with true premises. Evidence and human values still matter.
 
 **Do this:**
 
-1. Give an example of a claim whose reasoning is clear but whose premise needs checking.
+1. Give a fictional example of two premises leading to a conclusion, with one premise needing verification.
 
    _________________________
 
@@ -35,11 +35,13 @@
 
 ## Part 2 – Separate claims (about 5 minutes)
 
-A fictional policy states: Every eligible person received a notification. Person A is eligible. Therefore A received a notification.
+A fictional policy states: Every eligible person received a notification. Person A is eligible. Therefore A received a notification. A send log alone is not proof of receipt.
 
 **Do this:**
 
-1. Identify the general premise and explain what records would be needed to establish that A was eligible and the general premise was true.
+1. Identify the general premise, then explain what authorized eligibility and receipt records could establish whether both premises hold. Use only fictional information.
+
+   _________________________
 
    _________________________
 
@@ -49,7 +51,7 @@ A fictional policy states: Every eligible person received a notification. Person
 
 ## Part 3 – Avoid invalid reversal (about 5 minutes)
 
-“If a notification was sent, an activity record exists” does not prove that every activity record represents a notification. Other events may create records.
+“If a notification was sent, an activity record exists” does not establish its reverse. Other events may create records; a counterexample shows the reverse can fail.
 
 **Do this:**
 
@@ -63,7 +65,7 @@ A fictional policy states: Every eligible person received a notification. Person
 
 ## Part 4 – Assumptions and values (about 5 minutes)
 
-An automated policy may encode a logical rule while omitting an important value such as access or proportionality. Being formal is not the same as being fair.
+An automated policy may omit accessibility or proportionality (safeguards appropriate to risk). Being logically valid does not make a policy fair.
 
 **Do this:**
 
@@ -81,7 +83,7 @@ An accountable recommendation states premises, the reasoning form, evidence, unc
 
 **Do this:**
 
-1. Draw an argument map for a fictional school policy. Include two premises, a conclusion, one assumption to verify and a condition that would lead to reconsideration.
+1. Draw an argument map for a fictional policy that notifies eligible school-club members. Include two premises, the conclusion, one assumption to verify and a condition for reconsideration. Use no real records.
 
    ```
    +-------------------------------------------+

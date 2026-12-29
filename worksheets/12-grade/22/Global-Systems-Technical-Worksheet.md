@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Global digital systems connect devices and services across many networks and regions. Routing moves data through interconnected networks. A service may use distributed resources and alternative paths to manage demand and failures. A model simplifies real systems.
+**What you will learn:** **Global digital systems** connect devices and services across many networks and regions. Routing moves data through interconnected networks. A service may use distributed resources and alternative paths to manage demand and failures. A model simplifies real systems.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Map a distributed service (about 5 minutes)
 
-A user device accesses a local network; interconnected networks carry requests to a service. The service may have multiple locations, each serving users or storing approved data. Routing and service logic affect where a request goes.
+A user device accesses a local network; interconnected networks carry requests to a service. The service may have multiple locations, each serving users or storing approved data. Routing and service logic affect where a request goes. A client application creates the request and displays the answer; networks carry it; a service server handles it.
 
 **Do this:**
 
@@ -52,7 +52,7 @@ A user device accesses a local network; interconnected networks carry requests t
 
 ## Part 3 – Compare latency (about 5 minutes)
 
-In a fictional model, end-to-end one-way latency is the sum of delays along a path. Route A has delays of 12, 35 and 18 ms. Route B has 20, 20 and 20 ms. Neglect processing and queueing not included in these numbers.
+In a fictional model, end-to-end one-way **latency** (time delay) is the sum of delays along a path. Route A has delays of 12, 35 and 18 ms. Route B has 20, 20 and 20 ms. Neglect processing and queueing not included in these numbers.
 
 **Do this:**
 
@@ -69,13 +69,13 @@ In a fictional model, end-to-end one-way latency is the sum of delays along a pa
 
 ## Part 4 – Reason about shared dependencies (about 5 minutes)
 
-Two regional service sites may look independent but rely on a shared authentication service or network link. A shared failure can affect both. Redundancy is useful only if the alternate service meets requirements and can be reached.
+Two regional service sites may look independent but rely on a shared authentication service (which verifies identity) or network link. A shared failure can affect both. **Redundancy** means providing an alternative component or path that can serve when another fails. It is useful only if the alternate service meets requirements and can be reached.
 
 **Do this:**
 
 1. Circle a shared dependency: Both sites need one unavailable login service · One user changes screen brightness.
 
-2. Discuss or reflect: why is lower latency not the only criterion for global resilience?
+2. Explain in writing: why is lower latency not the only criterion for global resilience?
 
    _________________________
 
@@ -87,7 +87,7 @@ A useful technical model labels user regions, networks, service locations, share
 
 **Do this:**
 
-1. Draw a fictional service serving two user regions from two sites. Mark one shared dependency, one independent fallback and where you would measure latency and successful access.
+1. Draw a fictional service serving two user regions from two sites. Mark one shared dependency, one independent fallback that meets authorization requirements and where you would measure latency and successful access.
 
    ```
    +-------------------------------------------+

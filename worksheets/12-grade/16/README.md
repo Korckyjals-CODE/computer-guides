@@ -10,31 +10,31 @@
 
 ## Files
 
-### Worksheet 1 – Technical
+### Technical
 
-- **Organizational-Systems-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Organizational-Systems-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
-- **Organizational-Systems-Technical-Worksheet.pdf** — Print-ready PDF (exported from the HTML).
+- `Organizational-Systems-Technical-Worksheet.html` — Browser view and print.
+- `Organizational-Systems-Technical-Worksheet.md` — Editable content source.
+- `Organizational-Systems-Technical-Worksheet.pdf` — Letter-size print-ready PDF.
 
-### Worksheet 2 – Social
+### Social
 
-- **Organizational-Systems-Social-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Organizational-Systems-Social-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+- `Organizational-Systems-Social-Worksheet.html` — Browser view and print.
+- `Organizational-Systems-Social-Worksheet.md` — Editable content source.
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- Identify **system types**.
-- Understand **integration**.
-- **implementation** needs.
-- Value **change management**.
-- Diagram an architecture.
+- I identify **system types**.
+- I understand **integration**.
+- I know **implementation** needs.
+- I value **change management**.
+- I can diagram an architecture.
 
-### Social worksheet
+### Social
 
-- See **worker** impacts.
-- Respect **privacy**.
-- Demand **transparency**.
-- Identify **accountability**.
-- Map stakeholders.
+- I see **worker** impacts.
+- I respect **privacy**.
+- I demand **transparency**.
+- I identify **accountability**.
+- I can map stakeholders.

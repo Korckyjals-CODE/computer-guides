@@ -39,7 +39,22 @@
       .part, .scenario-box, .sketch-box, .checklist-wrapper { page-break-inside: avoid; break-inside: avoid; }
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:22px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:42%}td:has(.fill-line) .fill-line{min-height:22px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}table{font-size:13px;table-layout:auto}th,td{padding:3px;overflow-wrap:normal;word-break:normal}th{min-width:42px}td:has(.fill-line){min-width:40px}}
+</style>
 </head>
 <body>
 
@@ -73,7 +88,7 @@
 </div>
 <div class="part">
 <h2>Part 2 – Value and waste <span class="time">(about 5 minutes)</span></h2>
-<p><strong>Value</strong> is what the customer would pay for. <strong>Waste</strong> (muda) includes waiting, overproduction, defects, extra movement, and unused talent.</p>
+<p><strong>Value</strong> is what helps meet a user’s real need, including services without direct payment. <strong>Waste</strong> (muda) includes waiting, overproduction, defects, extra movement, and unused talent.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> A team builds many features that no one asked for.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> Which type of waste is this?</p>
 <p><span class="fill-line"></span></p>
@@ -81,13 +96,13 @@
 <table>
 <thead><tr><th>Item</th><th>Choice</th></tr></thead>
 <tbody>
-<tr><td>Customer asks for it</td><td>Value · Waste</td></tr>
+<tr><td>Useful feature that meets a confirmed user need</td><td>Value · Waste</td></tr>
 <tr><td>Waiting for approval for days</td><td>Value · Waste</td></tr>
 <tr><td>Fixing the same defect again</td><td>Value · Waste</td></tr>
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Flow and pull <span class="time">(about 5 minutes)</span></h2>
 <p><strong>Flow</strong> means work moves smoothly without long waits. <strong>Pull</strong> means starting new work only when there is a need, often shown with a <strong>Kanban</strong> board with limits on work in progress (<strong>WIP</strong>).</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> A team starts ten tasks and finishes none.</div>
@@ -106,7 +121,7 @@
 </div>
 <div class="part">
 <h2>Part 4 – Continuous improvement <span class="time">(about 5 minutes)</span></h2>
-<p><strong>Kaizen</strong> means small, regular improvements by everyone. Teams use the <strong>PDCA</strong> cycle: Plan, Do, Check, Act.</p>
+<p><strong>Kaizen</strong> emphasizes ongoing improvements involving team members. The <strong>PDCA</strong> cycle means Plan a change, Do a small test, Check results, and Act on evidence (adopt, adjust or retry).</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> A team reviews its process every week and fixes one issue.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> Why is this powerful?</p>
 <p><span class="fill-line"></span></p>
@@ -116,10 +131,10 @@
 <li><strong>Circle</strong> the lean approach: Small steady changes · One huge change rarely</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – Value stream map <span class="time">(about 5 minutes)</span></h2>
 <p>A <strong>value stream map</strong> shows steps from request to delivery and marks waiting time.</p>
-<p><strong>Do this:</strong> Draw a value stream with 4 steps and mark one waste.</p>
+<p><strong>Do this:</strong> Draw a four-step flow for a fictional school digital service; label an estimated waiting time at each step and mark one avoidable waste.</p>
 <div class="sketch-box"></div>
 <p>Write how you would remove that waste.</p>
 <p><span class="fill-line"></span></p>

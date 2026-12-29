@@ -43,9 +43,13 @@ A **data model** describes the information stored. **Role-based access** limits 
 
 **Do this:**
 
-1. Propose fields for each purpose, including separate start and end fields. Then name one role and its permission limited to assigned records.
+1. Propose fields for each purpose, including separate start and end fields.
 
-   _________________________
+2. Name one role and a permission limited to its assigned records.
+
+   Role: _________________________
+
+   Scoped permission: _________________________
 
 ---
 
@@ -61,7 +65,7 @@ Both candidate systems use the same 50 tests. System A passes 40; system B passe
 
    _________________________
 
-2. Calculate the percentage-point difference (subtract percentages).
+2. Calculate the **percentage-point difference** (subtract percentages).
 
    _________________________
 
@@ -69,7 +73,7 @@ Both candidate systems use the same 50 tests. System A passes 40; system B passe
 
 ## Part 4 – Resolve an important constraint (about 5 minutes)
 
-Neither candidate has been tested for conflicts with approved bookings. Reject a new booking that overlaps an already-approved booking for the same resource; adjacent bookings are allowed.
+Neither candidate has been tested for conflicts with approved bookings. Reject a new booking that overlaps an already-approved booking for the same resource; adjacent bookings are allowed. Check and reserve as one indivisible operation in the same official record before confirmation, including simultaneous requests.
 
 **Do this:**
 
@@ -89,7 +93,7 @@ A recommendation should include goal, data model, evidence, unresolved risk and 
 
 **Do this:**
 
-1. Draw a five-field recommendation card for the fictional center.
+1. Draw a completed five-field recommendation card for the fictional center, using the actual pass rates and your booking-conflict test. State the unresolved risk and a conditional adoption decision.
 
    ```
    +-------------------------------------+

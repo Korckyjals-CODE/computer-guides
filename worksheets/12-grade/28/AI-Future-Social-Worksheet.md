@@ -68,11 +68,17 @@ A technology that improves service for one group may not help everyone. Include 
 
    _________________________
 
+   _________________________
+
+   _________________________
+
+   _________________________
+
 ---
 
 ## Part 4 – Accountability as systems change (about 5 minutes)
 
-New models and settings can change performance. Institutions should record important changes, repeat relevant evaluations and maintain ways for people to report errors and obtain a human response.
+New AI models (software using learned patterns) and settings can change performance. Institutions should record important changes, repeat relevant evaluations and maintain ways for people to report errors and obtain a human response.
 
 **Do this:**
 
@@ -90,7 +96,7 @@ A long-term AI strategy can combine community needs, measured results, privacy l
 
 **Do this:**
 
-1. Draw a decision process with a needs check, evidence, impact review and feedback loop.
+1. Draw a decision process with a needs check, evidence, impact review and a voluntary feedback loop with consent for its purpose and audience and minimal personal data.
 
    ```
    +-------------------------------------+

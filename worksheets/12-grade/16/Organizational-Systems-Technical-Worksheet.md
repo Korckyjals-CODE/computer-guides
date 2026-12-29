@@ -1,12 +1,12 @@
 # Organizational Systems: Technical Worksheet
 
-**Grade 12 · Worksheet · About 25 minutes**  
+**Grade 12 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Organizational systems** (ERP, CRM, HR, and document systems) integrate data and processes across departments so an organization can operate and make decisions.
+**What you will learn:** **Organizational systems** (such as enterprise resource planning, ERP, which coordinates resources across departments, and systems for customer records, staff and documents) integrate data and processes across departments so an organization can operate and make decisions.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – System types (about 5 minutes)
 
-**ERP** manages resources, **CRM** manages customers, **HRIS** manages staff, and **DMS** manages documents.
+**ERP** (enterprise resource planning) coordinates resources, **CRM** (customer relationship management) supports customer records/interactions, **HRIS** (human resources information system) manages staff information, and **DMS** (document management system) manages documents.
 
 **Real-life scenario:** A company has separate customer lists in sales and in support.
 
@@ -55,7 +55,7 @@ _________________________________________
 
 ## Part 3 – Integration (about 5 minutes)
 
-Integration connects systems through **APIs** and shared databases so data is entered once and reused.
+Integration connects systems through **APIs** (application programming interfaces, agreed ways for software to exchange data) and shared databases, enabling authorized reuse and reducing unnecessary duplicate entry.
 
 **Real-life scenario:** Sales enters an order; finance enters it again by hand.
 
@@ -71,17 +71,17 @@ _________________________________________
 |---|---|
 | An ... connects systems | _____ |
 | A shared ... stores data | _____ |
-| ... avoids double entry | _____ |
+| ... can reduce duplicate entry | _____ |
 
 ---
 
 ## Part 4 – Selecting and implementing (about 5 minutes)
 
-Implementation needs **requirements**, **training**, **migration**, and **change management**. Many projects fail due to people, not technology.
+Implementation needs **requirements** (what must work), **training**, **migration** (moving and validating existing data), and **change management** (helping people adapt to a new process). Technical and organizational problems can both cause failure.
 
 **Real-life scenario:** A new system is installed but nobody is trained.
 
-**Discuss with a partner or reflect in writing:** Why will it fail?
+**Discuss with a partner or reflect in writing:** What could go wrong, and why?
 
 _________________________________________
 
@@ -102,7 +102,10 @@ An **architecture sketch** shows how organizational systems connect and where da
 **Do this:** Draw an organization with three systems and their data flows.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Label one integration risk.

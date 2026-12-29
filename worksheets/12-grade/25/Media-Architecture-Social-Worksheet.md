@@ -33,13 +33,13 @@
 
 ## Part 2 – Reduce exposure by design (about 5 minutes)
 
-Collecting raw recordings may reveal details that are irrelevant to the purpose. Processing near the source and passing only necessary outputs can reduce exposure, provided the output is checked.
+Collecting raw recordings may reveal details that are irrelevant to the purpose. Processing near the source and passing only necessary outputs can reduce exposure, provided the output is checked. Obtain required permission before identifiable recording or sharing; even restricted raw records should be minimized and retained only as necessary.
 
 **Real-life scenario:** A fictional building service estimates the number of visitors; staff need totals, not personal recordings.
 
 **Do this:**
 
-1. Identify what can be shared for the purpose and what should remain restricted.
+1. Identify what can be shared for the purpose and what should remain restricted. Use invented aggregate values only; do not include real recordings or identifying data.
 
    _________________________
 
@@ -89,7 +89,7 @@ A responsible architecture protects originals, limits permissions, records impor
 
 **Do this:**
 
-1. Draw a workflow with separate spaces for private input, approval, public output and review.
+1. Draw a workflow for the fictional building service with private input, aggregate visitor totals, approval, public or approved output, and review.
 
    ```
    +-------------------------------------+

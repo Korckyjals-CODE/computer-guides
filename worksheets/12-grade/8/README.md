@@ -5,7 +5,7 @@
 ## Learning objectives
 
 ### Technical
-- I can define HCI.
+- I can identify HCI questions.
 - I can identify interaction modes.
 - I can measure task efficiency.
 - I can test accessible interactions.
@@ -14,7 +14,7 @@
 ### Social
 - I can describe human needs.
 - I can identify accessibility barriers.
-- I can distinguish usability and consent.
+- I can distinguish voluntary from manipulative choices.
 - I can evaluate evidence limits.
 - I can recommend an inclusive design.
 

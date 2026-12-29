@@ -49,7 +49,7 @@ A **blended learning** plan combines in-person and digital activities. It needs 
 
 ## Part 3 – Compare fictional test results (about 5 minutes)
 
-A fictional trial records how many of 20 learners finish a task without help. Completion is one measure, not proof of learning. A percentage-point difference is the result of subtracting one percentage from another.
+A fictional trial tests each version with 20 learners under the same conditions and records how many finish the same task without help. Completion is one measure, not proof of learning. A **percentage-point difference** is the result of subtracting one percentage from another.
 
 | Version | Completed / 20 | Percent |
 | --- | --- | --- |
@@ -68,11 +68,11 @@ A fictional trial records how many of 20 learners finish a task without help. Co
 
 ## Part 4 – Evaluate an AI suggestion (about 5 minutes)
 
-An AI tutor may offer helpful feedback but can also make mistakes. A teacher reviews examples before use.
+An **AI (artificial intelligence)** tutor generates responses that may contain mistakes. A verified math example is 12 + 8 = 20; the fictional tutor suggests 21. A teacher checks the answer and explanation before use.
 
 **Do this:**
 
-1. Propose a way to compare advice with a verified answer.
+1. Compare the fictional AI answer with the verified calculation. Explain the difference and how you would check it.
 
    _________________________
 

@@ -27,7 +27,11 @@
 
 1. Circle a defensive goal: Protect authorized access and service availability · Bypass account controls.
 
-2. Name one system asset that needs protection.
+2. Name one system asset that needs protection and a possible threat, vulnerability and impact.
+
+   _________________________
+
+   _________________________
 
    _________________________
 
@@ -39,7 +43,7 @@ Confidentiality limits unauthorized disclosure. Integrity protects accuracy and 
 
 **Do this:**
 
-1. Match each objective.
+1. Identify the security objective harmed by each event.
 
    | Scenario | Objective |
    | --- | --- |
@@ -51,11 +55,11 @@ Confidentiality limits unauthorized disclosure. Integrity protects accuracy and 
 
 ## Part 3 – Match defensive controls (about 5 minutes)
 
-Access rules and strong authentication help limit access. Approved backups with tested recovery help availability. Logging and integrity checks can help detect unauthorized changes.
+Access rules and strong authentication (checking identity with suitable factors) help limit unauthorized access. Approved backups with tested recovery help availability. Logging and integrity checks can help detect unauthorized changes.
 
 **Do this:**
 
-1. Match control to its main purpose.
+1. Write a defensive control for each stated risk.
 
    | Risk | Defensive control |
    | --- | --- |
@@ -77,7 +81,7 @@ A fictional team has 60 files in a recovery test and successfully restores 57. R
 
    _________________________
 
-2. Discuss or reflect: why should the team investigate the three files separately and re-test?
+2. Explain why authorized staff should check the missing files separately and re-test.
 
    _________________________
 
@@ -99,7 +103,7 @@ A safe response records the issue, protects evidence, tells authorized staff and
    +-------------------------------------------+
    ```
 
-2. Write one test confirming the restored service works for an authorized user.
+2. Write a fictional test with a synthetic authorized account and expected result; include verification of restored record accuracy.
 
    _________________________
 

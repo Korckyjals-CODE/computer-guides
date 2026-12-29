@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Processed signals appear in monitoring, accessibility and communication. Filters and automation can support decisions, but the result may hide context or uncertainty.
+**What you will learn:** **Signal processing** transforms measured data to extract or emphasize information. Processed signals appear in monitoring, accessibility and communication. Filters and automation can support decisions, but the result may hide context or uncertainty.
 
 **Do this:**
 
@@ -33,7 +33,7 @@
 
 ## Part 2 – Noise or real event? (about 5 minutes)
 
-A spike can be caused by noise or a real event. Processing may suppress either; one filtered measurement is not proof of what occurred.
+A **spike** is a sudden high value. **Noise** is unwanted variation; a spike can be caused by noise or a real event. Processing may suppress either; one filtered measurement is not proof of what occurred.
 
 **Real-life scenario:** A fictional room sensor shows 20, 20, 35, 20, 20. A smoothed display hides the brief peak.
 
@@ -53,7 +53,7 @@ A spike can be caused by noise or a real event. Processing may suppress either; 
 
 ## Part 3 – Consider affected people (about 5 minutes)
 
-A threshold controls when a system flags a condition. A false positive flags a normal event; a false negative misses a real event. Choose thresholds with the consequences in mind.
+A **threshold** is a limit used to decide when a system flags a condition. A **false positive** flags a normal event; a **false negative** misses a real event. Choose thresholds with the consequences in mind.
 
 | Actual event | Alert? | Result |
 | --- | --- | --- |
@@ -65,7 +65,9 @@ A threshold controls when a system flags a condition. A false positive flags a n
 
 1. For each row, mark correct, false positive or false negative.
 
-2. Explain which error matters more in a safety alert and why.
+2. In a fictional safety alert where missing a real hazard could cause harm, which error should receive special attention? Explain, and mention one cost of too many false alarms.
+
+   _________________________
 
    _________________________
 
@@ -93,7 +95,7 @@ Use processing as a source of evidence, not as automatic proof. A good decision 
 
 **Do this:**
 
-1. Draw a flow showing measurement, processing, uncertainty check, decision and review.
+1. Draw a flow for the fictional outdoor activity decision in Part 4, showing measurement, processing, uncertainty check, decision and review.
 
    ```
    +-------------------------------------+

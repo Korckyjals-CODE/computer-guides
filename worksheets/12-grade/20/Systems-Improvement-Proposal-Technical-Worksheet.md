@@ -35,7 +35,7 @@
 
 ## Part 2 – Establish the baseline (about 5 minutes)
 
-Assume three independent sequential stations can overlap work on different items; adequate demand and no downtime. Hourly capacity = 60 ÷ minutes per item; sustainable throughput is the minimum station capacity.
+Assume three independent sequential stations can overlap work on different items; adequate demand and no downtime. **Hourly capacity** = 60 ÷ minutes per item. Sustainable **throughput** (items completed per hour) is limited by the minimum station capacity, the **bottleneck**.
 
 | Station | Min/item | Items/hour |
 | --- | --- | --- |
@@ -76,11 +76,11 @@ Option A reduces check to 3 minutes at cost points 8. Option B adds a parallel i
 
 ## Part 4 – Define validation (about 5 minutes)
 
-A pilot needs a baseline, matched workload, a success threshold and rollback. Original error rate 2/40; planned maximum error rate 5%. Error percentage = errors ÷ total × 100.
+A pilot (small trial) needs a baseline, matched workload, a success threshold and a **rollback trigger** (a condition for stopping and restoring a safer prior process). Original error rate 2/40; planned maximum error rate 5%. Error percentage = errors ÷ total × 100.
 
 **Do this:**
 
-1. Calculate original error percentage. If pilot has 3 errors/40, does it pass?
+1. Calculate initial error percentage. If pilot has 3 errors/40, does it pass?
 
    _________________________
 
@@ -109,6 +109,10 @@ A decision-ready proposal links expected value to measurements and constraints; 
    ```
 
 2. Summarize objective, expected throughput, cost, one risk and acceptance criterion.
+
+   _________________________
+
+   _________________________
 
    _________________________
 

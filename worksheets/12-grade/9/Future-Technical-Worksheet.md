@@ -35,7 +35,7 @@
 
 ## Part 2 – Compare architectures (about 5 minutes)
 
-A remote service processes requests on a data-center server. A local service processes some requests on the user's device. Both can be useful, depending on connectivity, privacy and processing requirements.
+A remote service processes requests on a data-center server; local processing runs on the user’s device. In a fictional study tool, downloaded public resources can be opened locally, while current online records require a connection. Local processing can reduce network dependence but has device capacity limits; remote processing may use stronger servers but needs suitable connectivity. Neither alone guarantees privacy.
 
 **Do this:**
 
@@ -50,11 +50,11 @@ A remote service processes requests on a data-center server. A local service pro
 
 ## Part 3 – Estimate capacity (about 5 minutes)
 
-A fictional service can handle 80 requests per minute. Today it receives 50 per minute. Two future demand estimates are 70 and 110. Capacity margin = capacity minus demand; a negative margin means demand exceeds capacity.
+A fictional service has a steady maximum capacity of 80 comparable requests per minute. Today it receives 50 per minute; future estimates are 70 and 110. Assume the same task mix and constant capacity. Capacity margin = capacity minus demand; a negative margin means demand exceeds capacity.
 
 **Do this:**
 
-1. Calculate capacity margin.
+1. Calculate margin in requests per minute; identify which scenario exceeds capacity.
 
    | Scenario | Demand | Margin |
    | --- | --- | --- |
@@ -66,7 +66,7 @@ A fictional service can handle 80 requests per minute. Today it receives 50 per 
 
 ## Part 4 – Plan for uncertainty (about 5 minutes)
 
-A **fallback** allows important functions to continue when a network or device fails. A design can cache non-sensitive resources for offline use or provide a manual alternative; it should not promise functions it cannot perform offline.
+A **fallback** allows important functions to continue when a network or device fails. A design can cache (keep a local copy of) non-sensitive resources for offline use or offer an approved manual route. It cannot promise current online records or successful submission before reconnection and confirmation.
 
 **Do this:**
 
@@ -74,7 +74,7 @@ A **fallback** allows important functions to continue when a network or device f
 
    _________________________
 
-2. Discuss or reflect: Why should a service measure actual demand after launch?
+2. Explain why a service should measure actual demand after launch.
 
    _________________________
 
@@ -86,7 +86,7 @@ A future-ready plan records assumptions, components, dependencies, capacity, saf
 
 **Do this:**
 
-1. Draw a system map for a fictional learning tool with a local device, a network service, data and a failure response.
+1. Draw a fictional study-tool map: local device, remote service, non-sensitive cached resources, network dependency and failure response. Show that new online records must be confirmed after reconnection.
 
    ```
    +-------------------------------------------+

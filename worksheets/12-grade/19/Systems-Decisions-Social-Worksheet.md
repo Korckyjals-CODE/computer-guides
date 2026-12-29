@@ -35,7 +35,7 @@
 
 ## Part 2 – Map stakeholders (about 5 minutes)
 
-Imagine a school adopts a new meeting-room system. Teachers need access, administrators need scheduling oversight and support staff need clear rules. A decision can change work for several groups.
+Imagine a school adopts a new meeting-room system. Teachers need access, administrators need scheduling oversight and support staff need clear rules. A **stakeholder** is anyone affected by the system; a decision can change work for several groups.
 
 **Do this:**
 
@@ -59,7 +59,7 @@ Automatic confirmations reduce waiting, but inaccurate availability could create
 
    | Approach | Benefit | Risk |
    | --- | --- | --- |
-   | Automatic confirmation with a conflict check | _____ | _____ |
+   | Automatic confirmation with a current conflict check and reservation in one indivisible step | _____ | _____ |
    | Manual confirmation by office staff | _____ | _____ |
 
 ---

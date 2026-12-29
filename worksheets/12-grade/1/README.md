@@ -6,13 +6,13 @@
 
 ### Technical
 - I can describe major technical transitions.
-- I can compare storage and performance changes.
-- I can distinguish hardware and software innovations.
+- I can calculate storage growth factors.
+- I can distinguish technical capabilities from constraints.
 - I can analyze a historical measure.
 - I can relate technical change to design decisions.
 
 ### Social
-- I can compare computer adoption across eras.
+- I can compare social opportunities and concerns across transitions.
 - I can identify societal benefits and risks.
 - I can interpret an illustrative adoption rate.
 - I can consider uneven access.

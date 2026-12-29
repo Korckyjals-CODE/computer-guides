@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Responsible analysis explains what the data show and what they do not show. Use relevant denominators, avoid unsupported causes and protect the people represented by the data.
+**What you will learn:** Responsible analysis explains what the data show and what they do not show. Use relevant denominators (totals used to calculate rates), avoid unsupported causes and protect the people represented by the data.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Compare population sizes (about 5 minutes)
 
-A fictional survey has 40 positive responses out of 80 in A, and 24 out of 40 in B. Compare percentages, not only totals. Positive response rate = positive responses ÷ total responses × 100.
+A fictional anonymous survey on access to a school resource uses the same question in two respondent groups: 40 positive responses out of 80 in A, and 24 out of 40 in B. Counts describe respondents, not all possible users. Compare percentages, not only totals. Positive response rate = positive responses ÷ total responses × 100.
 
 **Do this:**
 
@@ -54,7 +54,7 @@ A fictional survey has 40 positive responses out of 80 in A, and 24 out of 40 in
 
 ## Part 3 – Check coverage (about 5 minutes)
 
-A lower count could reflect fewer participants, fewer observation days or missing data. Verify coverage before comparing groups.
+A lower count could reflect fewer participants, fewer observation days or missing data. Coverage means which people or periods were represented. Verify coverage before comparing groups, including people who did not respond.
 
 **Do this:**
 
@@ -76,7 +76,7 @@ Small groups may be identifiable even in aggregated reports. Avoid naming indivi
 
 1. Circle a responsible report: Aggregate data with context · Publish names and unsupported labels.
 
-2. Discuss or reflect: How could a report encourage support rather than blame?
+2. Explain how a report could encourage support rather than blame.
 
    _________________________
 
@@ -88,7 +88,7 @@ Combine a clear question, counts, rates, limits and a proportionate recommendati
 
 **Do this:**
 
-1. Draw a report with two rate bars, a coverage note and a proposed action.
+1. Draw a report for the fictional survey with both rates and counts, two bars with the same scale starting at zero, a coverage note and a proposed support action. Do not claim the data establish the cause of a gap.
 
    ```
    +-------------------------------------------+

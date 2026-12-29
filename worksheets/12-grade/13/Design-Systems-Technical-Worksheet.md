@@ -1,12 +1,12 @@
 # Design Systems: Technical Worksheet
 
-**Grade 12 · Worksheet · About 25 minutes**  
+**Grade 12 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **design system** is a shared library of **design tokens** (colors, spacing, type), reusable **components** (buttons, forms), **patterns**, and **guidelines**. It keeps products consistent and speeds up teams.
+**What you will learn:** A **design system** is a shared library of **design tokens** (colors, spacing, type), reusable **components** (buttons, forms), **patterns** (repeated arrangements of components for common tasks), and **guidelines** (rules for use). It keeps products consistent and speeds up teams.
 
 **Do this:**
 
@@ -35,9 +35,9 @@
 
 ## Part 2 – Tokens and components (about 5 minutes)
 
-**Design tokens** store decisions as names and values (for example, color-primary = #0b5cad). **Components** use tokens so one change updates everywhere.
+**Design tokens** store decisions as names and values (for example, color-primary = #0b5cad). **Components** may reference shared tokens, so a token update can affect all components using that version and token.
 
-**Real-life scenario:** The team changes color-primary once and every button in the app updates.
+**Real-life scenario:** The team changes color-primary once and buttons referencing the token update when the new value is applied.
 
 **Discuss with a partner or reflect in writing:** What could go wrong if every team made its own button style?
 
@@ -55,7 +55,7 @@ _________________________________________
 
 ## Part 3 – Governance and documentation (about 5 minutes)
 
-A system needs **documentation**, **versioning**, and **contribution rules**. Teams must know how to use, request, and update components.
+A system needs **documentation** (usage guidance), **versioning** (release identifiers), a **changelog** (record of changes), **review** (quality checks), and contribution rules. Teams must know how to use, request, and update components.
 
 **Real-life scenario:** A new Date Picker is proposed, reviewed for accessibility, tested, documented, and released as v2.3.
 
@@ -65,9 +65,9 @@ _________________________________________
 
 **Word bank:** *Documentation* · *Versioning* · *Review* · *Changelog*
 
-**Do this:** Match each practice with its purpose.
+**Do this:** Write the practice that matches each purpose.
 
-| Practice | Purpose |
+| Purpose | Practice |
 |---|---|
 | Explains how to use a component | _____ |
 | Tracks what changed | _____ |
@@ -91,6 +91,8 @@ _________________________________________
 
    _________________________
 
+   _________________________
+
 2. **Circle** the stronger approach: Contribute reusable parts back · Copy and tweak in secret
 
 ---
@@ -102,7 +104,10 @@ Design tokens feed components, which combine into patterns and pages. This makes
 **Do this:** Draw a diagram with tokens → components → patterns → pages.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write where a change in a token would show up.

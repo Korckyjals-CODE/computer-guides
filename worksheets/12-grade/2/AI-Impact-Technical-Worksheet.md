@@ -35,11 +35,11 @@
 
 ## Part 2 – Trace a model (about 5 minutes)
 
-A simplified AI pipeline contains data preparation, model training, testing and inference. Test examples should be separated from training examples to estimate performance on new inputs.
+A simplified AI pipeline prepares relevant examples, adjusts a model using training data, assesses it using held-out test examples with known answers, and uses it for inference on new inputs. Separate test and training examples to estimate performance on unseen inputs.
 
 **Do this:**
 
-1. Match each stage with its purpose.
+1. Write each stage’s purpose in your own words.
 
    | Stage | Purpose |
    | --- | --- |
@@ -51,7 +51,7 @@ A simplified AI pipeline contains data preparation, model training, testing and 
 
 ## Part 3 – Calculate an evaluation metric (about 5 minutes)
 
-A fictional model classifies 100 test items and gets 88 correct. Another gets 85 correct out of 100. Accuracy = correct ÷ total × 100; error rate = incorrect ÷ total × 100.
+Fictional classifier A gets 88 of 100 test items correct; B gets 85 of the same 100 items correct. Each item receives one predicted class and has one reference answer. Accuracy = correct ÷ total × 100; error rate = incorrect ÷ total × 100.
 
 **Do this:**
 
@@ -72,7 +72,7 @@ An overall score may hide poor results on a subgroup or a different task. A mode
 
 1. Circle a better test: Representative new examples with checked outcomes · Only examples the model memorized.
 
-2. Discuss or reflect: why is accuracy on a sample not a guarantee for new situations?
+2. Explain why accuracy on a sample is not a guarantee for new situations.
 
    _________________________
 
@@ -84,7 +84,7 @@ A test plan specifies the task, reference outcomes, relevant sample, metrics, li
 
 **Do this:**
 
-1. Draw an evaluation workflow for a fictional text classification tool with a fallback for uncertain or incorrect results.
+1. Draw an evaluation workflow for a fictional tool that labels library requests as “borrow” or “return”: synthetic examples, checked reference labels, held-out test, metric, and authorized human review for uncertain or incorrect results.
 
    ```
    +-------------------------------------------+
@@ -94,7 +94,9 @@ A test plan specifies the task, reference outcomes, relevant sample, metrics, li
    +-------------------------------------------+
    ```
 
-2. Write one measure besides overall accuracy that you would inspect.
+2. Write one measure besides overall accuracy, such as accuracy for each request type or human-review referral rate, and explain its purpose.
+
+   _________________________
 
    _________________________
 

@@ -33,7 +33,7 @@
 
 ## Part 2 – A simple sampled signal (about 5 minutes)
 
-A sampled signal records values at separate times. With equal time steps, measurements form an ordered sequence. A moving average replaces a value with the average of nearby samples.
+A sampled signal records values at separate times. With equal time steps, measurements form an ordered sequence. A **moving average** replaces a value with the mean of nearby samples: add the selected values and divide by their count.
 
 **Real-life scenario:** A fictional vibration sensor takes five readings at equal time steps.
 
@@ -55,7 +55,7 @@ A sampled signal records values at separate times. With equal time steps, measur
 
 ## Part 3 – Apply a filter (about 5 minutes)
 
-A centered three-point moving average uses the sample before, the sample itself, and the sample after. For this exercise, keep endpoints unchanged and round to one decimal.
+A centered three-point moving average uses the sample before, the sample itself, and the sample after. For this exercise, keep the first and last samples unchanged and round to one decimal.
 
 **Do this:**
 
@@ -75,7 +75,7 @@ A centered three-point moving average uses the sample before, the sample itself,
 
 ## Part 4 – Sampling limits (about 5 minutes)
 
-A sampled sequence may miss fast changes. To represent a sinusoid with highest frequency f without aliasing in ideal band-limited conditions, use a sample rate greater than 2f.
+A sampled sequence may miss fast changes. **Aliasing** occurs when sampling too slowly makes a fast change appear to be a different, slower one. For ideal signals containing only frequencies up to f, use a sample rate greater than 2f samples per second. Frequency in hertz (Hz) means cycles per second; sampling rate in Hz means samples per second.
 
 **Do this:**
 
@@ -93,7 +93,7 @@ Choose processing to fit a goal. A smooth estimate may reduce random noise, but 
 
 **Do this:**
 
-1. Draw original and filtered values on labeled axes using your calculations.
+1. Draw original and filtered values on axes labeled Sample number (1–5) and Value (0–10). Plot both five-point sequences, keep endpoints from Part 3, and distinguish them with different symbols or line styles.
 
    ```
    +-------------------------------------+
@@ -117,7 +117,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can compute a moving average.
 - [ ] I can explain effects of smoothing.
 - [ ] I can apply a sampling-rate condition.
-- [ ] I can choose a filter for a purpose.
+- [ ] I can compare original and filtered signals and explain when to retain the original.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

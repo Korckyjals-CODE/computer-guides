@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Security tradeoffs involve value choices as well as engineering: reducing risk can limit access, autonomy or privacy. **Proportionality** means using safeguards appropriate to a risk.
+**What you will learn:** Security tradeoffs involve value choices as well as engineering: reducing risk can limit access, autonomy or privacy. For example, an additional identity check may protect accounts but be difficult without a suitable device. **Proportionality** means using safeguards appropriate to a risk.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Stakeholder analysis (about 5 minutes)
 
-Students, teachers, support staff and administrators may have different needs. A policy designed for one group can affect others.
+A fictional school document service requires an additional identity check. Stakeholders (affected people or groups) include students, teachers, support staff and administrators. A policy designed for one group can affect others.
 
 **Do this:**
 
@@ -45,11 +45,13 @@ Students, teachers, support staff and administrators may have different needs. A
 
    _________________________
 
+   _________________________
+
 ---
 
 ## Part 3 – Monitor with limits (about 5 minutes)
 
-Monitoring can help detect unusual activity, but collecting unnecessary information undermines privacy. Collect what is required and tell users about its purpose.
+Monitoring can help detect unusual activity, but collecting unnecessary information undermines privacy. Record only necessary events, limit access and retention, and tell users about purpose; never record account passwords or message contents for login monitoring.
 
 **Do this:**
 
@@ -63,11 +65,13 @@ Monitoring can help detect unusual activity, but collecting unnecessary informat
 
 ## Part 4 – Exceptions and appeals (about 5 minutes)
 
-A user may need a temporary exception because of accessibility or a legitimate task. A review process should use defined criteria, limited duration and accountability.
+A user may need an approved alternative identity check for accessibility or a legitimate task. An exception must not waive essential protection; use defined criteria, an authorized reviewer, limited duration and accountability.
 
 **Do this:**
 
-1. Design three criteria for a fictional exception request, avoiding arbitrary favoritism.
+1. List three criteria for approving an alternative check without weakening essential identity verification.
+
+   _________________________
 
    _________________________
 
@@ -81,7 +85,7 @@ A defensible policy compares alternatives, includes safeguards, explains the rem
 
 **Do this:**
 
-1. Draw a decision matrix comparing two school security practices with privacy, safety, accessibility and cost. Write a conditional recommendation.
+1. Draw a decision matrix comparing two approved identity-check methods: a device-based check and assisted identity verification. Compare privacy, safety, accessibility and staff cost; include one conditional recommendation and review measure.
 
    ```
    +-------------------------------------------+
@@ -100,7 +104,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can consider stakeholder interests.
 - [ ] I can distinguish privacy from surveillance.
 - [ ] I can identify proportional controls.
-- [ ] I can evaluate an exception process.
+- [ ] I can set criteria for a secure alternative.
 - [ ] I can write a defensible policy.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

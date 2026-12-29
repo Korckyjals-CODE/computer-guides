@@ -1,12 +1,12 @@
 # Data Architecture: Technical Worksheet
 
-**Grade 12 · Worksheet · About 25 minutes**  
+**Grade 12 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Data architecture** is the blueprint for how data is collected, stored, integrated, and delivered. Core pieces: **sources**, **pipelines (ETL)**, **databases**, **data warehouses** and **lakes**, and **access layers**.
+**What you will learn:** **Data architecture** is the blueprint for how data is collected, stored, integrated, and delivered. Core pieces: **sources**, **pipelines (ETL: extract, transform, load)**, **databases**, **data warehouses** and **lakes**, and **access layers**.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Core components (about 5 minutes)
 
-**Sources** produce data. **ETL pipelines** move and clean it. **Warehouses** hold structured data for analysis, while **lakes** hold raw data of many formats.
+**Sources** produce data. **ETL pipelines** extract, transform and load data. **Warehouses** typically organize structured data for analysis, while **data lakes** can hold data in many raw or processed formats.
 
 **Real-life scenario:** A store sends sales data through an ETL pipeline into a warehouse.
 
@@ -43,9 +43,9 @@
 
 _________________________________________
 
-**Do this:** Match each component to its role. Circle one.
+**Do this:** Match each role to a component. Circle one.
 
-| Component | Role |
+| Role | Component |
 |---|---|
 | Produces data | Source · Pipeline · Warehouse · Lake |
 | Moves and cleans data | Source · Pipeline · Warehouse · Lake |
@@ -55,7 +55,7 @@ _________________________________________
 
 ## Part 3 – Design principles (about 5 minutes)
 
-Good architecture is **scalable**, **secure**, **reliable**, and **governed**. Trade-offs include cost versus speed.
+Good architecture is **scalable** (grows with demand), **secure** (protects data and services), **reliable** (works as expected), and **governed** (managed with clear rules and responsibility). Trade-offs include cost versus speed.
 
 **Real-life scenario:** A company must handle ten times more data next year.
 
@@ -71,13 +71,13 @@ _________________________________________
 |---|---|
 | Grow with demand | _____ |
 | Protect from attacks | _____ |
-| Keep working when parts fail | _____ |
+| Continue serving essential tasks when a component fails | _____ |
 
 ---
 
 ## Part 4 – Integration and quality (about 5 minutes)
 
-Combining systems needs shared **definitions**, **master data**, and **quality checks** so reports agree.
+Combining systems needs shared **definitions** (common meanings), **master data** (authoritative core records), and **quality checks** so reports agree.
 
 **Real-life scenario:** Sales and finance report different customer counts.
 
@@ -91,7 +91,7 @@ _________________________________________
 
    _________________________
 
-2. **Circle** the stronger fix: A single master record · Two separate lists
+2. **Circle** the stronger fix: A governed authoritative record per customer · Two unrelated inconsistent lists
 
 ---
 
@@ -102,7 +102,10 @@ Data architecture connects sources, storage, processing and users so information
 **Do this:** Draw a diagram with two sources, a pipeline, a warehouse, and a dashboard.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write one risk and how you would reduce it.

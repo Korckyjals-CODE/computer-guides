@@ -27,7 +27,7 @@
 
 1. Circle a responsible question: Who gains and who may be left out? · What is the most fashionable device?
 
-2. Name one technology trend that could affect learning.
+2. Name one technology trend that could affect learning (such as offline-capable tools or AI-assisted feedback).
 
    _________________________
 
@@ -35,11 +35,11 @@
 
 ## Part 2 – Compare possible futures (about 5 minutes)
 
-Imagine two possible school futures. In one, learning tools work offline when needed. In the other, every activity requires a fast internet link. Neither is guaranteed without evidence.
+Imagine two possible school futures. In one, downloaded non-sensitive learning resources work offline when needed; current records require a connection. In the other, every activity requires a fast internet link. Neither is guaranteed without evidence.
 
 **Do this:**
 
-1. Write a possible benefit and risk for each.
+1. Write a possible benefit and risk for each, considering students with different access, teachers and school support staff.
 
    | Scenario | Benefit | Risk |
    | --- | --- | --- |
@@ -50,7 +50,7 @@ Imagine two possible school futures. In one, learning tools work offline when ne
 
 ## Part 3 – Check claims (about 5 minutes)
 
-A provider says a new system improves learning because it has many features. Features alone do not establish learning outcomes. A fair comparison measures meaningful results and includes different groups.
+A provider says a new system improves learning because it has many features. Features alone do not establish learning outcomes. A fair comparison measures meaningful results on comparable tasks and includes groups with different access; do not infer learning gains solely from features.
 
 **Do this:**
 
@@ -84,7 +84,7 @@ A future-focused policy should state goals, test assumptions, ask users for feed
 
 **Do this:**
 
-1. Draw a roadmap showing pilot, evidence, stakeholder review and follow-up decision.
+1. Draw a hypothetical roadmap for the school’s future learning tool: small pilot (paper plan only), learning outcomes, access/privacy/cost safeguards, review with affected groups and follow-up decision. No real personal data.
 
    ```
    +-------------------------------------------+
@@ -94,7 +94,7 @@ A future-focused policy should state goals, test assumptions, ask users for feed
    +-------------------------------------------+
    ```
 
-2. Discuss or reflect: Name one result that would cause you to stop or change the plan.
+2. Name one result that would cause you to stop or change the plan.
 
    _________________________
 

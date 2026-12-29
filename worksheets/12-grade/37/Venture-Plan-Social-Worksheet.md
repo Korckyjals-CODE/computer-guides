@@ -91,7 +91,7 @@ An impact plan states expected benefit, possible risk, protective action, eviden
 
 **Do this:**
 
-1. Draw a five-field impact review for the fictional venture.
+1. Draw a completed five-field impact review for the fictional equipment-sharing service. Use one observed pilot result, distinguish it from expected benefits and specify a privacy safeguard.
 
    ```
    +-------------------------------------+

@@ -1,12 +1,12 @@
 # Human Factors: Social Worksheet
 
-**Grade 12 · Worksheet · About 25 minutes**  
+**Grade 12 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Human factors is social when organizations choose **blameless learning** vs scapegoating, and when safety culture protects people who report near-misses.
+**What you will learn:** **Human factors** studies interactions between people, tools and their work conditions. It is a social issue when organizations choose **blameless learning** (improving the system rather than attacking people) instead of scapegoating (unfairly blaming one person). A near-miss is an incident that almost caused harm.
 
 **Do this:**
 
@@ -29,15 +29,15 @@
 
    _________________________
 
-2. **Circle** a healthier culture: Fix latent conditions · Only punish the last person to touch it
+2. **Circle** a healthier culture: Fix underlying system conditions · Only punish the last person to touch it
 
 ---
 
 ## Part 2 – Person approach vs system approach (about 5 minutes)
 
-The person approach blames individuals. The system approach asks which latent conditions (training gaps, poor UI, time pressure) invited the error—and redesigns them.
+The person approach blames individuals. The system approach asks which underlying conditions (training gaps, poor UI, time pressure) invited the error—and redesigns them.
 
-**Real-life scenario:** A wrong grade exports because columns are unlabeled similarly. Leadership suspends one student assistant; the spreadsheet UI stays identical.
+**Real-life scenario:** A wrong grade exports because similar-looking columns lack clear labels. Leadership suspends one student assistant; the spreadsheet UI stays identical.
 
 **Discuss with a partner or reflect in writing:** What system changes address the root better than punishment alone?
 
@@ -55,9 +55,9 @@ _________________________________________
 
 ## Part 3 – Reporting near-misses (about 5 minutes)
 
-If reporting a near-miss costs you socially, people hide problems until harm is large. Psychological safety is a human-factors control.
+If reporting a near-miss costs you socially, people hide problems until harm is large. **Psychological safety** means people feel able to report concerns without fear of humiliation; it can support early reporting.
 
-**Real-life scenario:** A lab monitor almost bricks devices with the wrong image but stays silent, fearing blame. Next week someone else fails fully.
+**Real-life scenario:** A fictional lab monitor nearly makes computers unusable by selecting the wrong installation file but stays silent, fearing blame. A similar error later causes downtime.
 
 **Critical thinking:** Design a reporting channel that invites honesty.
 
@@ -69,6 +69,10 @@ _________________________________________
 
    _________________________
 
+   _________________________
+
+   _________________________
+
 2. **Circle** safer leadership reply: “Thanks—let’s fix the checklist.” · “Who messed up?” only
 
 ---
@@ -77,7 +81,7 @@ _________________________________________
 
 Automation can reduce workload or hide complexity until failure. Human factors asks whether people still understand enough to intervene—and who is accountable.
 
-**Real-life scenario:** An AI filter auto-flags essays; staff stop reading samples. Bias slips through unnoticed for months.
+**Real-life scenario:** An AI filter auto-flags essays; staff stop reading samples. Unfair decisions may go unnoticed for months.
 
 **Discuss with a partner or reflect in writing:** What human oversight belongs in that workflow?
 
@@ -87,7 +91,7 @@ _________________________________________
 
 | Practice | Responsible? |
 |---|---|
-| Sample review of automated decisions | Yes · No |
+| Authorized sample review and human appeal of automated decisions | Yes · No |
 | Full trust with zero audits | Yes · No |
 | Clear escalation path when unsure | Yes · No |
 
@@ -97,10 +101,13 @@ _________________________________________
 
 A culture proposal turns human-factors insights into supportive team practices rather than blame.
 
-**Do this:** Propose a mini safety-culture plan for a school digital team: reporting, blameless postmortems, UI fix ownership.
+**Do this:** Propose a mini safety-culture plan for a school digital team: reporting, blameless reviews after incidents, UI fix ownership.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 **Name who** owns follow-up on each incident action.

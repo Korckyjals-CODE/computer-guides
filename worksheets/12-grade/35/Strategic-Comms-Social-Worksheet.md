@@ -1,4 +1,4 @@
-# Strategic comms: Social Worksheet
+# Strategic communication: Social Worksheet
 
 **Grade 12 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
@@ -43,7 +43,7 @@ A claim should be supported by evidence. A prediction should be labeled as such;
 
 **Do this:**
 
-1. Classify each statement as Verified fact, Prediction or Unsupported claim.
+1. Write V (verified fact), P (prediction) or U (unsupported claim) for each statement.
 
 ---
 
@@ -119,4 +119,4 @@ When all boxes are checked, you have reviewed the main ideas from this worksheet
 
 ---
 
-*Worksheet on Strategic comms (Social). Central topic: Strategic comms. Main technology area: Strategic communication, ethics and accountability.*
+*Worksheet on Strategic communication (Social). Central topic: Strategic communication. Main technology area: Strategic communication, ethics and accountability.*

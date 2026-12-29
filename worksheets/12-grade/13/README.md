@@ -10,31 +10,31 @@
 
 ## Files
 
-### Worksheet 1 – Technical
+### Technical
 
-- **Design-Systems-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Design-Systems-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
-- **Design-Systems-Technical-Worksheet.pdf** — Print-ready PDF (exported from the HTML).
+- `Design-Systems-Technical-Worksheet.html` — Browser view and print.
+- `Design-Systems-Technical-Worksheet.md` — Editable content source.
+- `Design-Systems-Technical-Worksheet.pdf` — Letter-size print-ready PDF.
 
-### Worksheet 2 – Social
+### Social
 
-- **Design-Systems-Social-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Design-Systems-Social-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+- `Design-Systems-Social-Worksheet.html` — Browser view and print.
+- `Design-Systems-Social-Worksheet.md` — Editable content source.
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- Define **design tokens**.
-- Explain **components** and **patterns**.
-- Why **governance** matters.
-- Weigh **consistency vs. flexibility**.
-- Plan how to propose a component.
+- I can define **design tokens**.
+- I can explain **components** and **patterns**.
+- I know why **governance** matters.
+- I can weigh **consistency vs. flexibility**.
+- I can plan how to propose a component.
 
-### Social worksheet
+### Social
 
-- A system carries **values**.
-- Describe **accessibility by default**.
-- Ownership and **collaboration** matter.
-- Think about **inclusive language**.
-- Propose a value for a system.
+- I know a system carries **values**.
+- I can describe **accessibility by default**.
+- I know ownership and **collaboration** matter.
+- I can think about **inclusive language**.
+- I can propose a value for a system.

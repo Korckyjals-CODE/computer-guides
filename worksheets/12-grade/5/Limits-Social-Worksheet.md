@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Technology cannot settle every question. **Limits** include incomplete data, resources, uncertainty and human values that cannot be fully measured.
+**What you will learn:** Technology cannot settle every question. A decision based on a model (a simplified representation of a situation) may still need evidence and human review. **Limits** include incomplete data, resources, uncertainty and human values that cannot be fully measured.
 
 **Do this:**
 
@@ -39,7 +39,7 @@ A service may predict a result using recorded information. If important observat
 
 **Do this:**
 
-1. A fictional attendance system lacks records for an hour. Explain why a count from it should be described as incomplete.
+1. A fictional attendance system had no data collection for an hour; some students may have arrived then. Explain why a count from it should be described as incomplete.
 
    _________________________
 
@@ -53,7 +53,7 @@ A model estimates possible outcomes and can be wrong. Explain uncertainty rather
 
 **Do this:**
 
-1. Rewrite “The model proves tomorrow's outcome” to reflect uncertainty and evidence limits.
+1. Rewrite “The model proves tomorrow’s outcome” as a cautious prediction; name one assumption to check.
 
    _________________________
 
@@ -81,7 +81,7 @@ A policy can define the kinds of decisions a tool may support, when a person mus
 
 **Do this:**
 
-1. Draw a governance map with data checks, model output, human review, exception handling and an appeal path.
+1. Draw a fictional attendance-support decision map: coverage checks, estimated result, authorized human review of missing data, correction/appeal route. Do not impose an automatic consequence for missing records.
 
    ```
    +-------------------------------------------+

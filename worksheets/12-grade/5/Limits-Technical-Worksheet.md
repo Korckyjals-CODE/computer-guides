@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Computing has **limits**: time, memory, available data and the suitability of an algorithm. Some tasks become impractical as inputs grow.
+**What you will learn:** Computing has **limits**: time, memory, available data and the suitability of an algorithm (a set of steps to solve a problem). Some tasks become impractical as inputs grow.
 
 **Do this:**
 
@@ -35,13 +35,13 @@
 
 ## Part 2 – Scaling (about 5 minutes)
 
-A linear process uses n operations; a quadratic process uses n². These are simplified models that illustrate growth.
+Here n is the number of items. A modeled linear process uses n operations (one per item); a quadratic process uses n² (one per ordered pair, including self-pairs). These simplified counts illustrate growth, not actual runtime.
 
 **Do this:**
 
 1. Compute counts.
 
-   | n | n | n² |
+   | Items (n) | Linear (n) | Quadratic (n²) |
    | --- | --- | --- |
    | 10 | _____ | _____ |
    | 100 | _____ | _____ |
@@ -51,11 +51,11 @@ A linear process uses n operations; a quadratic process uses n². These are simp
 
 ## Part 3 – Trade precision and cost (about 5 minutes)
 
-Exact solutions may demand more resources than approximate ones. For a scheduling task, a quick heuristic may find a useful but not proven optimal plan.
+Exact optimization may demand more resources than approximate methods. A heuristic is a practical rule that may find a useful solution without proving it is best. A school room schedule may use a heuristic to reduce unused time, but every accepted booking must still satisfy no-overlap and capacity constraints.
 
 **Do this:**
 
-1. Describe when an approximate schedule could be acceptable and when exact checking is required.
+1. Explain why an approximate objective (unused time) may be acceptable but overlap and capacity must still be checked exactly.
 
    _________________________
 
@@ -69,7 +69,9 @@ An operation count alone does not reveal memory use, input quality or real hardw
 
 **Do this:**
 
-1. List two assumptions behind comparing n with n² and describe one practical test.
+1. List two assumptions when estimating runtime from these operation counts, then describe one fictional comparable timing test.
+
+   _________________________
 
    _________________________
 
@@ -83,7 +85,7 @@ A system can set time or memory limits, report partial results honestly and requ
 
 **Do this:**
 
-1. Draw a decision chart for selecting an exact or approximate solution based on input size, correctness need and resource limit.
+1. Draw a decision chart for this fictional scheduling task: input size, required constraint checks, time limit and choice of exact or heuristic search. If no feasible result is found, report that honestly rather than booking an unchecked room.
 
    ```
    +-------------------------------------------+

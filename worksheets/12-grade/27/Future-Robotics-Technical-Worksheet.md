@@ -35,7 +35,7 @@
 
 A requirement defines an outcome a system must achieve. Constraints may include operating time, resources, maintenance and safety.
 
-**Real-life scenario:** A fictional greenhouse compares sensor platforms that record plant conditions.
+**Real-life scenario:** A fictional greenhouse compares sensor platforms that record plant conditions. Energy units are fictional and comparable only within this table.
 
 | Design | Operating hours | Energy units/shift |
 | --- | --- | --- |
@@ -66,7 +66,7 @@ If a device uses power at a steady rate, energy in watt-hours = power in watts Ã
 
 1. Calculate energy for each option.
 
-2. Which meets a 60 Wh budget?
+2. Which meets an energy budget of at most 60 Wh?
 
    _________________________
 
@@ -98,7 +98,7 @@ A design evaluation includes the required outcome, technical limits, evidence an
 
 **Do this:**
 
-1. Sketch a decision flow: requirement, evidence, constraint checks, supervised review and next test.
+1. Sketch a decision flow for the greenhouse platforms with the Part 2 time and energy constraints: requirement, evidence, constraint checks, supervised review and next test.
 
    ```
    +-------------------------------------+

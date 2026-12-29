@@ -52,6 +52,21 @@
     }
 
   @media print { .closing-block { break-inside: avoid; page-break-inside: avoid; } }
+@media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:22px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:42%}td:has(.fill-line) .fill-line{min-height:22px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}table{font-size:13px;table-layout:auto}th,td{padding:3px;overflow-wrap:normal;word-break:normal}th{min-width:42px}td:has(.fill-line){min-width:40px}}
 </style>
 </head>
 <body>
@@ -77,7 +92,7 @@
 
 <div class="part">
 <h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2>
-<p><strong>What you will learn:</strong> <strong>Human factors</strong> studies how humans perform with tools and systems—perception, cognition, error modes, and environment—so designs prevent harm and support reliable performance.</p>
+<p><strong>What you will learn:</strong> <strong>Human factors</strong> studies how humans perform with tools and systems—perception (noticing information), cognition (thinking and remembering), types of errors and work conditions—so designs prevent harm and support reliable performance.</p>
 <p><strong>Do this:</strong></p>
 <ol>
 <li><strong>Give an example</strong> where a confusing interface contributed to a mistake.<br><span class="fill-line"></span></li>
@@ -94,15 +109,15 @@
 <table>
 <thead><tr><th>Defense</th><th>Best for</th></tr></thead>
 <tbody>
-<tr><td>Checklist before deploy</td><td>Mistake-prone planning · Irrelevant</td></tr>
+<tr><td>Checklist before a software release</td><td>Remembering required release steps · Irrelevant</td></tr>
 <tr><td>Confirm dialog with consequences</td><td>Slip on destructive action · Never useful</td></tr>
 <tr><td>Remove almost-identical icons</td><td>Perception slip · Purely cosmetic always</td></tr>
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Mental models and feedback <span class="time">(about 5 minutes)</span></h2>
-<p>Users act on <strong>mental models</strong>. If the system’s feedback does not match the model, performance collapses. Visibility of system state is a human-factors essential.</p>
+<p>Users act on <strong>mental models</strong> (their understanding of how a system works). Misleading feedback can lead to errors. Visibility of system state is a human-factors essential.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> A cloud sync icon looks “done” while upload still runs. The laptop closes; a draft never reaches the teacher.</div>
 <p><strong>Critical thinking:</strong> What state signals should the UI show?</p>
 <p><span class="fill-line"></span></p>
@@ -114,7 +129,7 @@
 </div>
 <div class="part">
 <h2>Part 4 – Workload, stress, and performance <span class="time">(about 5 minutes)</span></h2>
-<p>Under high workload or stress, tunnel vision and skill regression appear. Critical systems should simplify choices, shed nonessential alarms, and support recovery.</p>
+<p>High workload or stress can narrow attention and increase mistakes. Critical systems should prioritize alerts, reduce redundant ones without hiding urgent information, and support recovery.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> During a timed outage drill, five red alerts flash at once with similar wording. Operators freeze.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> How would you prioritize alerts using human-factors thinking?</p>
 <p><span class="fill-line"></span></p>
@@ -128,7 +143,7 @@
 </tbody>
 </table>
 </div>
-<div class="closing-block">
+<div class="closing-block page-start">
 <div class="part">
 <h2>Part 5 – Human-factors case card <span class="time">(about 5 minutes)</span></h2>
     <p>A human-factors case card connects a design choice to user behavior, constraints and error prevention.</p>
@@ -142,9 +157,9 @@
 <p><strong>Checklist.</strong> Put a ✓ in the box when it is true for you.</p>
 <ul class="checklist">
 <li>□ I can define <strong>human factors</strong> in systems.</li>
-<li>□ I distinguish slips, mistakes, and lapses at a basic level.</li>
+<li>□ I can identify defenses for execution and memory errors.</li>
 <li>□ I value feedback that matches mental models.</li>
-<li>□ I design simpler paths under stress/workload.</li>
+<li>□ I can propose simpler paths under stress or heavy workload.</li>
 <li>□ I can propose a concrete design defense.</li>
 </ul>
 <p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p>

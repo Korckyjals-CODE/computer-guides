@@ -5,18 +5,18 @@
 ## Learning objectives
 
 ### Technical
-- I know what a cyber strategy is and its technical focus.
-- I understand threat modeling and risk (assets, weaknesses, likelihood, impact).
-- I understand defense-in-depth (layered security).
-- I understand incident response and authorized review.
-- I have thought about security trade-offs (cost, usability, risk).
+- I can explain cyber strategy and its technical focus.
+- I can identify weaknesses and reason about likelihood and impact.
+- I can distinguish layers of defense-in-depth.
+- I can propose protective actions and authorized evidence review.
+- I can compare layered sign-in protection and usability.
 
 ### Social
-- I know what the social side of cyber strategy involves (people, policy, culture, ethics).
-- I understand human factors in security (phishing and awareness).
-- I understand shared responsibility.
+- I can explain the social side of cyber strategy (people, policy, culture, ethics).
+- I can propose safe responses to a suspected phishing request.
+- I can distinguish shared responsibilities.
 - I can explain responsible disclosure.
-- I understand the difference between security culture and blame culture.
+- I can explain the difference between security culture and blame culture.
 
 ## Files
 

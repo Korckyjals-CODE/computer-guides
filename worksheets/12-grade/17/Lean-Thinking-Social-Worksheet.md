@@ -1,12 +1,12 @@
 # Lean Thinking: Social Worksheet
 
-**Grade 12 · Worksheet · About 25 minutes**  
+**Grade 12 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -35,7 +35,7 @@
 
 ## Part 2 – Respect for people (about 5 minutes)
 
-Lean teams trust workers, who know their jobs best. Asking them for ideas improves quality and morale.
+Lean teams value workers’ practical knowledge. Asking them for ideas can improve quality and morale.
 
 **Real-life scenario:** A manager changes a process without asking the people who use it daily.
 
@@ -55,11 +55,11 @@ _________________________________________
 
 ## Part 3 – Lean and layoffs (about 5 minutes)
 
-"Lean" is sometimes used as an excuse to cut jobs or push people harder. **Ethical lean** protects jobs, retrains workers, and shares gains.
+"Lean" is sometimes used as an excuse to cut jobs or push people harder. **Ethical lean** considers worker impacts, supports fair transitions and training, and aims to share gains.
 
 **Real-life scenario:** A company calls layoffs a "lean" plan after a record profit.
 
-**Critical thinking:** Is this respect for people? Why?
+**Critical thinking:** What information about consultation, alternatives and worker support would help evaluate whether this is respectful?
 
 _________________________________________
 
@@ -77,7 +77,7 @@ _________________________________________
 
 ## Part 4 – Sustainability and community (about 5 minutes)
 
-Lean waste includes environmental waste. Lean thinking can reduce **energy**, packaging, and pollution and support local communities.
+Lean waste includes environmental waste. Lean thinking can reduce unnecessary **energy** use, packaging, and related pollution and support local communities.
 
 **Real-life scenario:** A factory throws away materials it could reuse.
 
@@ -102,7 +102,10 @@ A lean culture mixes efficiency with respect, honesty, and care.
 **Do this:** Draw a poster with three lean values.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write the value you would practice first.
@@ -117,7 +120,7 @@ _________________________
 
 - [ ] I know lean includes **respect** for people.
 - [ ] I can name **unethical** uses of lean.
-- [ ] I can ask for **ideas** from workers.
+- [ ] I can explain why asking workers for **ideas** matters.
 - [ ] I care about **sustainability**.
 - [ ] I can make a lean values poster.
 

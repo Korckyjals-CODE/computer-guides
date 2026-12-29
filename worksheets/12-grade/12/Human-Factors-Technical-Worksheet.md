@@ -1,12 +1,12 @@
 # Human Factors: Technical Worksheet
 
-**Grade 12 · Worksheet · About 25 minutes**  
+**Grade 12 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Human factors** studies how humans perform with tools and systems—perception, cognition, error modes, and environment—so designs prevent harm and support reliable performance.
+**What you will learn:** **Human factors** studies how humans perform with tools and systems—perception (noticing information), cognition (thinking and remembering), types of errors and work conditions—so designs prevent harm and support reliable performance.
 
 **Do this:**
 
@@ -47,7 +47,7 @@ _________________________________________
 
 | Defense | Best for |
 |---|---|
-| Checklist before deploy | Mistake-prone planning · Irrelevant |
+| Checklist before a software release | Remembering required release steps · Irrelevant |
 | Confirm dialog with consequences | Slip on destructive action · Never useful |
 | Remove almost-identical icons | Perception slip · Purely cosmetic always |
 
@@ -55,7 +55,7 @@ _________________________________________
 
 ## Part 3 – Mental models and feedback (about 5 minutes)
 
-Users act on **mental models**. If the system’s feedback does not match the model, performance collapses. Visibility of system state is a human-factors essential.
+Users act on **mental models** (their understanding of how a system works). Misleading feedback can lead to errors. Visibility of system state is a human-factors essential.
 
 **Real-life scenario:** A cloud sync icon looks “done” while upload still runs. The laptop closes; a draft never reaches the teacher.
 
@@ -77,7 +77,7 @@ _________________________________________
 
 ## Part 4 – Workload, stress, and performance (about 5 minutes)
 
-Under high workload or stress, tunnel vision and skill regression appear. Critical systems should simplify choices, shed nonessential alarms, and support recovery.
+High workload or stress can narrow attention and increase mistakes. Critical systems should prioritize alerts, reduce redundant ones without hiding urgent information, and support recovery.
 
 **Real-life scenario:** During a timed outage drill, five red alerts flash at once with similar wording. Operators freeze.
 
@@ -102,7 +102,10 @@ A human-factors case card connects a design choice to user behavior, constraints
 **Do this:** Build a case card: Context → Human limit/factor → Failure → Design defense. Use a school or public example.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 **State one measurable** improvement you would expect.
@@ -116,9 +119,9 @@ _________________________
 **Checklist.** Put a ✓ in the box when it is true for you.
 
 - [ ] I can define **human factors** in systems.
-- [ ] I distinguish slips, mistakes, and lapses at a basic level.
+- [ ] I can identify defenses for execution and memory errors.
 - [ ] I value feedback that matches mental models.
-- [ ] I design simpler paths under stress/workload.
+- [ ] I can propose simpler paths under stress or heavy workload.
 - [ ] I can propose a concrete design defense.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

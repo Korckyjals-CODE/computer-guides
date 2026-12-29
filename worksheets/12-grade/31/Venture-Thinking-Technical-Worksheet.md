@@ -33,7 +33,7 @@
 
 ## Part 2 – Apply decision criteria (about 5 minutes)
 
-A venture can compare ideas using mandatory criteria. Rejecting ideas that fail a requirement helps avoid choosing solely on expected benefit.
+A venture can compare ideas using mandatory **criteria** (requirements a choice must meet). Rejecting ideas that fail a requirement helps avoid choosing solely on expected benefit.
 
 | Idea | Setup cost | Available test users |
 | --- | --- | --- |
@@ -53,7 +53,7 @@ A venture can compare ideas using mandatory criteria. Rejecting ideas that fail 
 
 ## Part 3 – Compare scenarios (about 5 minutes)
 
-The net result in this simplified scenario is revenue minus all stated costs. The same idea can have different outcomes if demand is lower or higher than expected.
+**Net result** in this simplified fictional scenario = revenue − all stated costs. No real investment or purchase is involved. The same idea can have different outcomes if demand is lower or higher than expected.
 
 | Scenario | Revenue | Total costs | Net result |
 | --- | --- | --- | --- |
@@ -95,7 +95,7 @@ A venture can stage its commitments. Identify an assumption, test it with limite
 
 **Do this:**
 
-1. Sketch a decision flow: opportunity, criteria, low-cost test, scenario review and next step.
+1. Sketch a decision flow for idea B in Part 2. Use its cost and test-user constraints, one low-cost test, the three scenario results and a conditional decision to expand, revise or stop.
 
    ```
    +-------------------------------------+

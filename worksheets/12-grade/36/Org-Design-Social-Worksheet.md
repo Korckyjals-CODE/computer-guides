@@ -1,4 +1,4 @@
-# Org design: Social Worksheet
+# Organizational design: Social Worksheet
 
 **Grade 12 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
@@ -43,7 +43,7 @@ Roles and decision routes can improve coordination, but should not silence peopl
 
 **Do this:**
 
-1. Classify each practice as Supports participation or Limits participation.
+1. Write S (supports participation) or L (limits participation) for each practice.
 
 ---
 
@@ -83,7 +83,7 @@ A fictional organization gives every team member the ability to edit confidentia
 
 ## Part 5 – Design a fair decision process (about 5 minutes)
 
-A transparent decision process includes evidence, appropriate authority, affected voices and a route for review.
+A transparent decision process includes evidence, appropriate authority, affected voices and a route for review. Before collecting comments, obtain permission and explain purpose and audience. Collect only needed information, restrict identifiable concerns to authorized reviewers and report only relevant themes.
 
 **Do this:**
 
@@ -117,4 +117,4 @@ When all boxes are checked, you have reviewed the main ideas from this worksheet
 
 ---
 
-*Worksheet on Org design (Social). Central topic: Org design. Main technology area: Organizational design, equity and accountability.*
+*Worksheet on Organizational design (Social). Central topic: Organizational design. Main technology area: Organizational design, equity and accountability.*

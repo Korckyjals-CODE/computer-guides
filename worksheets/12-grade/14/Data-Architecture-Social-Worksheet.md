@@ -1,12 +1,12 @@
 # Data Architecture: Social Worksheet
 
-**Grade 12 · Worksheet · About 25 minutes**  
+**Grade 12 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Architecture decisions shape privacy, fairness, and who benefits. Architects must design with ethics, accessibility, and accountability from the start.
+**What you will learn:** **Data architecture** describes how data flows between collection, storage, processing and use. Architecture decisions shape privacy, fairness, and who benefits. Architects must design with ethics, accessibility, and accountability from the start.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Privacy by design (about 5 minutes)
 
-Build privacy into the architecture from the start: collect less, encrypt, and limit access.
+**Privacy by design** builds protection into the architecture from the start: collect less, encrypt, and limit access.
 
 **Real-life scenario:** A system stores full birth dates when only age is needed.
 
@@ -56,9 +56,9 @@ _________________________________________
 
 ## Part 3 – Access and equity (about 5 minutes)
 
-Dashboards and tools should be usable by people with different needs and skills.
+**Accessibility** makes tools usable by people with different needs. **Inclusion** enables participation, and **equity** considers fair access and necessary support.
 
-**Real-life scenario:** A dashboard is unreadable for color-blind users.
+**Real-life scenario:** A dashboard uses only color to show important categories, making them difficult for some users to distinguish.
 
 **Critical thinking:** How could the design improve?
 
@@ -70,15 +70,15 @@ _________________________________________
 
 | Situation | Word |
 |---|---|
-| Design for ... use | _____ |
-| Include all users with an ... design | _____ |
+| Design for ... use with a keyboard or screen reader | _____ |
+| Invite participation from varied groups through an ... design | _____ |
 | Aim for ... of access | _____ |
 
 ---
 
 ## Part 4 – Accountability and transparency (about 5 minutes)
 
-Document data flows so anyone can explain where data came from and who used it.
+**Data lineage** documents where data came from, how it changed and where it went. Authorized people use it to explain decisions without exposing private records.
 
 **Real-life scenario:** A regulator asks how a decision was made. The team shows a data lineage diagram.
 
@@ -103,7 +103,10 @@ An architecture should support the people who depend on it while avoiding unnece
 **Do this:** Draw an architecture with three ethical safeguards.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write which safeguard you would add first.
@@ -116,10 +119,10 @@ _________________________
 
 **Checklist.** Put a ✓ in the box when it is true for you.
 
-- [ ] I design for **privacy**.
-- [ ] I design for **access**.
+- [ ] I can propose safeguards for **privacy**.
+- [ ] I can propose safeguards for **access**.
 - [ ] I support **transparency**.
-- [ ] I document **flows**.
+- [ ] I can explain why documenting **flows** matters.
 - [ ] I weigh **ethics** in architecture.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

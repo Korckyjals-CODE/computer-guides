@@ -27,7 +27,7 @@
 
 1. Circle an ethical question: Is this use necessary and fair? · Can we collect more data just because we can?
 
-2. Name a stakeholder in a school data system.
+2. Name a stakeholder (a person or group affected) in a school data system.
 
    _________________________
 
@@ -35,11 +35,13 @@
 
 ## Part 2 – Define purpose and consent (about 5 minutes)
 
-A dataset collected for attendance should not automatically be reused for unrelated publicity. Explain purpose and who can access it, and seek appropriate approval for a changed use.
+A dataset collected for attendance should not automatically be reused for unrelated publicity. Explain purpose and authorized readers. Consent is an informed, freely given, specific choice; follow school approval rules and respect refusal for optional sharing.
 
 **Do this:**
 
-1. Write one legitimate attendance purpose and one unrelated use that needs separate review.
+1. Write one legitimate attendance purpose and one unrelated optional use that requires separate consent or approval. State how refusal would be respected.
+
+   _________________________
 
    _________________________
 
@@ -49,7 +51,7 @@ A dataset collected for attendance should not automatically be reused for unrela
 
 ## Part 3 – Examine possible harms (about 5 minutes)
 
-Publishing a table can expose personal information or stigmatize groups. Small-group statistics may identify a person even without names.
+Publishing a table can expose personal information or stigmatize groups. Aggregate means combining individual records into totals; even small-group totals may identify someone when combined with other knowledge.
 
 **Do this:**
 
@@ -64,13 +66,13 @@ Publishing a table can expose personal information or stigmatize groups. Small-g
 
 ## Part 4 – Avoid misleading conclusions (about 5 minutes)
 
-Missing coverage, unequal populations and unmeasured factors limit comparisons. Explain uncertainty and avoid assigning blame without evidence.
+Missing coverage (times or people not recorded), unequal populations and unmeasured factors limit comparisons. Explain uncertainty and avoid assigning blame without evidence.
 
 **Do this:**
 
 1. Circle a careful claim: Records indicate a pattern in observed dates · Records prove the cause.
 
-2. Discuss or reflect: What might be missing from a report?
+2. Write one thing that might be missing from an attendance report and why it matters.
 
    _________________________
 
@@ -82,7 +84,7 @@ A good policy identifies data purpose, appropriate access, correction rights, re
 
 **Do this:**
 
-1. Draw a governance map with stakeholders, safeguards and an appeal/review route.
+1. Draw a governance map for fictional attendance reporting: purpose, students and authorized staff, access, retention limits, privacy-safe sharing and a private correction/review route.
 
    ```
    +-------------------------------------------+

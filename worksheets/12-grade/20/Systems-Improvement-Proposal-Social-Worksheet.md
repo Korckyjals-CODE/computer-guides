@@ -51,7 +51,7 @@ A system that reduces staff time may make work harder for users. A proposal shou
 
 ## Part 3 – Define safeguards (about 5 minutes)
 
-Mandatory accessibility, privacy and appeals requirements are constraints, not optional score bonuses. Use aggregate pilot data and avoid public names.
+A **constraint** is a mandatory requirement. Accessibility, privacy and appeals requirements are constraints, not optional score bonuses. Use aggregate pilot data and avoid public names.
 
 **Do this:**
 
@@ -81,7 +81,7 @@ Completion percentage = completed ÷ total × 100. Pilot A completes 90 of 100 e
 
 ## Part 5 – Propose responsible adoption (about 5 minutes)
 
-A proposal needs a decision owner, evidence, risk rating, staged pilot and rollback or review condition.
+A proposal needs a decision owner, evidence, risk assessment, staged pilot (small trial), and a rollback condition (when the change is stopped and a safer prior process restored).
 
 **Do this:**
 

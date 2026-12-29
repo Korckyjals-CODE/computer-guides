@@ -1,12 +1,12 @@
 # Lean Thinking: Technical Worksheet
 
-**Grade 12 · Worksheet · About 25 minutes**  
+**Grade 12 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -35,7 +35,7 @@
 
 ## Part 2 – Value and waste (about 5 minutes)
 
-**Value** is what the customer would pay for. **Waste** (muda) includes waiting, overproduction, defects, extra movement, and unused talent.
+**Value** is what helps meet a user’s real need, including services without direct payment. **Waste** (muda) includes waiting, overproduction, defects, extra movement, and unused talent.
 
 **Real-life scenario:** A team builds many features that no one asked for.
 
@@ -47,7 +47,7 @@ _________________________________________
 
 | Item | Choice |
 |---|---|
-| Customer asks for it | Value · Waste |
+| Useful feature that meets a confirmed user need | Value · Waste |
 | Waiting for approval for days | Value · Waste |
 | Fixing the same defect again | Value · Waste |
 
@@ -77,7 +77,7 @@ _________________________________________
 
 ## Part 4 – Continuous improvement (about 5 minutes)
 
-**Kaizen** means small, regular improvements by everyone. Teams use the **PDCA** cycle: Plan, Do, Check, Act.
+**Kaizen** emphasizes ongoing improvements involving team members. The **PDCA** cycle means Plan a change, Do a small test, Check results, and Act on evidence (adopt, adjust or retry).
 
 **Real-life scenario:** A team reviews its process every week and fixes one issue.
 
@@ -99,10 +99,13 @@ _________________________________________
 
 A **value stream map** shows steps from request to delivery and marks waiting time.
 
-**Do this:** Draw a value stream with 4 steps and mark one waste.
+**Do this:** Draw a four-step flow for a fictional school digital service; label an estimated waiting time at each step and mark one avoidable waste.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write how you would remove that waste.

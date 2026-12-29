@@ -49,7 +49,7 @@
 
 ## Part 3 – Compare fictional evidence (about 5 minutes)
 
-A pilot compares two designs with 20 testers per design, one task per tester. A has 14 successful task completions; B has 17. **Completion rate** = successful testers ÷ total testers × 100.
+A **pilot** is a small trial before wider adoption. This pilot compares two designs with 20 testers per design, one task per tester. A has 14 successful task completions; B has 17. **Completion rate** = successful testers ÷ total testers × 100.
 
 **Do this:**
 
@@ -59,7 +59,7 @@ A pilot compares two designs with 20 testers per design, one task per tester. A 
 
    _________________________
 
-2. Calculate the percentage-point difference.
+2. Calculate the **percentage-point difference** (subtract the two percentages).
 
    _________________________
 
@@ -83,7 +83,7 @@ Design B improves completion in the fictional pilot but takes longer to load. Di
 
 ## Part 5 – Design an evaluation plan (about 5 minutes)
 
-A human-centered evaluation combines task success, access needs, feedback and possible harms, with conditions for revising the design.
+A human-centered evaluation combines task success, access needs, feedback and possible harms, with conditions for revising the design. Ask permission before collecting feedback; explain audience and purpose, collect only needed information and restrict private records.
 
 **Do this:**
 
