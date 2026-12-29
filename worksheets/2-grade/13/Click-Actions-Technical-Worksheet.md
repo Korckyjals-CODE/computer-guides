@@ -29,7 +29,7 @@
 
    _________________________
 
-2. **Circle** the click that usually opens a file: Single click · Double click
+2. **Circle** the click that usually opens a desktop file: Single click · Double click
 
 ---
 
