@@ -33,7 +33,7 @@
 
 ## Part 2 – Consider the audience (about 5 minutes)
 
-Not every message belongs in a group chat. Some information is for the team; private issues belong in an appropriate authorized channel.
+Not every message belongs in a group chat. Some information is for the team; private issues belong in an appropriate authorized channel. Do not forward private messages without the affected person’s permission and an approved reason and channel.
 
 | Message | Audience |
 | --- | --- |
@@ -43,7 +43,7 @@ Not every message belongs in a group chat. Some information is for the team; pri
 
 **Do this:**
 
-1. Classify the audience: Whole team or Authorized recipient only.
+1. Classify the audience. Write W (whole team) or A (authorized recipient only).
 
 ---
 
@@ -53,7 +53,7 @@ A vague message can lead to different interpretations. Include the relevant task
 
 **Do this:**
 
-1. Rewrite “Get it done soon” as a clear, respectful fictional team instruction.
+1. Rewrite “Get it done soon” for a fictional library poster team. The draft is due Thursday at 2:00 p.m. and the coordinator needs confirmation when it is ready.
 
    _________________________
 

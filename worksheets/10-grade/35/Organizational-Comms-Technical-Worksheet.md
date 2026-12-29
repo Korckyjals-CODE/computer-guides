@@ -85,7 +85,7 @@ A reliable message flow identifies sender, audience, channel, acknowledgment and
 
 **Do this:**
 
-1. Draw a flow for a workshop reminder from coordinator to members and back.
+1. Draw a flow for a fictional workshop reminder from coordinator to eight members and back. Show an acknowledgment from six, a private check for the two missing replies, and a separate completed-task confirmation.
 
    ```
    +-------------------------------------+

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **AI business** uses technology to help deliver products and services. Responsible businesses protect privacy, communicate limitations and let people obtain human help when automated suggestions are wrong.
+**What you will learn:** **Artificial intelligence (AI)** applications in business use software to recognize patterns or make suggestions that help deliver products and services. Responsible businesses protect privacy, communicate limitations and let people obtain human help when automated suggestions are wrong.
 
 **Do this:**
 
@@ -92,7 +92,7 @@ A company may save time while workers take on new duties. Evaluate how the chang
 
 ## Part 5 – Plan a responsible service (about 5 minutes)
 
-A responsible service defines the purpose of AI, keeps a human review path and gathers relevant feedback without collecting unnecessary private information.
+A responsible service defines the purpose of AI, keeps a human review path and gathers relevant voluntary feedback with consent for its purpose and intended audience, without collecting unnecessary private information.
 
 **Do this:**
 

@@ -35,7 +35,7 @@
 
 ## Part 2 – Compare alternatives (about 5 minutes)
 
-Fictional options for an image are shown below. Quality ratings use a 1–5 rubric, where higher is better. Lower file size and load time are better.
+Fictional options for an image are shown below. Quality ratings use a 1–5 scoring scale (rubric), where higher is better. File size is measured in megabytes (MB) and loading time in seconds (s). Lower file size and load time are better.
 
 | Option | Size MB | Load s | Quality |
 | --- | --- | --- | --- |
@@ -79,7 +79,7 @@ Compare the same content, target device and intended use. Change one setting at 
 
 **Do this:**
 
-1. Suggest a test that keeps two conditions fixed and changes one compression setting.
+1. Suggest a test using the same image to vary one compression setting (the method or strength of reducing file size). Name two conditions to keep fixed.
 
    _________________________
 
@@ -119,7 +119,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can compare size, quality and speed.
 - [ ] I can calculate improvement percentages.
 - [ ] I can apply mandatory constraints.
-- [ ] I can select and test a media optimization.
+- [ ] I can select an eligible media option and plan a test.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

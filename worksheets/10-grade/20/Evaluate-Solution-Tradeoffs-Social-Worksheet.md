@@ -51,7 +51,7 @@ Method A uses 2 minutes but no help route; method B uses 4 minutes and offers st
 
 ## Part 3 – Mandatory safeguards (about 5 minutes)
 
-Some conditions are non-negotiable. A public dashboard should not show students' personal information even if it makes lookup faster.
+A **weighted score** combines ratings, giving selected criteria more importance. A **constraint** is a mandatory requirement regardless of the score. For example, a public dashboard should not show students' personal information even if it makes lookup faster.
 
 **Do this:**
 
@@ -69,7 +69,7 @@ Some conditions are non-negotiable. A public dashboard should not show students'
 
 ## Part 4 – Evaluate evidence (about 5 minutes)
 
-In pilot A, 18 of 20 fictional requests complete; in pilot B, 24 of 30 complete. A completion rate is completed divided by attempted.
+In pilot A, 18 of 20 fictional requests complete; in pilot B, 24 of 30 complete. **Completion percentage** = completed ÷ attempted × 100.
 
 **Do this:**
 
@@ -85,7 +85,7 @@ In pilot A, 18 of 20 fictional requests complete; in pilot B, 24 of 30 complete.
 
 ## Part 5 – Make a recommendation (about 5 minutes)
 
-A transparent proposal explains the reason, tradeoff, safeguard and method for checking impact.
+A transparent proposal explains the reason, tradeoff, safeguard and method for checking impact. A **pilot threshold** is a measurable minimum result required in a small trial before wider use.
 
 **Do this:**
 

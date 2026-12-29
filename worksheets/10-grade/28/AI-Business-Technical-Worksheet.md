@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **AI business** applications use software that learns or recognizes patterns to support tasks. A useful application must solve a real problem, produce acceptable results and justify the resources it uses.
+**What you will learn:** Business applications of **artificial intelligence (AI)** use software that learns or recognizes patterns to support tasks. A useful application must solve a real problem, produce acceptable results and justify the resources it uses.
 
 **Do this:**
 
@@ -65,9 +65,11 @@ Total task time includes both automated processing and human review. Time saved 
 
 **Do this:**
 
-1. Calculate the time saved per day.
+1. Calculate total assisted time and time saved per day.
 
-   _________________________
+   Assisted time: _________________________
+
+   Saved per day: _________________________
 
 2. Calculate time saved over 5 equal workdays.
 
@@ -79,7 +81,7 @@ Total task time includes both automated processing and human review. Time saved 
 
 An application with faster results is not automatically useful. The benefit must exceed its cost or meet a clear service goal while protecting accuracy and privacy.
 
-**Real-life scenario:** Fictional monthly savings are $120 and the tool costs $70. The result must still pass its quality requirement.
+**Real-life scenario:** Assume fictional monthly financial savings of $120 after staff review costs, and an additional tool cost of $70. Ignore other costs only for this simple model. The result must still pass its quality requirement.
 
 **Do this:**
 
@@ -99,7 +101,7 @@ A small trial should state the task, define a quality requirement, measure total
 
 **Do this:**
 
-1. Draw a trial flow showing input, suggestion, verification, time and quality checks, and a decision.
+1. Draw a trial flow for the Part 2 stationery shop using fictional requests only: input, suggestion, verification, total time and quality checks, and a decision. Include a privacy check.
 
    ```
    +-------------------------------------+

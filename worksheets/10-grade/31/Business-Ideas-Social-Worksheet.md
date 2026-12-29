@@ -87,7 +87,7 @@ A business idea can identify customer needs, offer a useful solution and include
 
 **Do this:**
 
-1. Draw a plan with customer need, service benefit, accessibility and feedback.
+1. Draw a plan for the tool-lending club from Part 2. Include customer need, service benefit, one access adjustment and one test of whether borrowers can obtain tools. Label how you would seek consent before feedback, and collect only needed information.
 
    ```
    +-------------------------------------+

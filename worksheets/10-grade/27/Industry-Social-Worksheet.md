@@ -63,7 +63,7 @@ People who work near machines need clear procedures, appropriate training and a 
 
 **Do this:**
 
-1. Choose a responsible response: report the issue to trained staff · continue work without reporting.
+1. Choose a responsible response: pause work safely and report the issue to trained staff · continue work without reporting.
 
 2. Write a question that workers could raise in a safety discussion.
 
@@ -73,9 +73,9 @@ People who work near machines need clear procedures, appropriate training and a 
 
 ## Part 4 – Compare production impacts (about 5 minutes)
 
-Production measures should include waste and resource use, not output alone. Consider quality, energy and the people affected.
+Production measures should include waste and resource use, not output alone. Consider quality, energy (measured here in kilowatt-hours, or kWh) and the people affected.
 
-| Option | Acceptable items/hour | Energy (units/hour) |
+| Option | Acceptable items/hour | Energy (kWh used in one hour) |
 | --- | --- | --- |
 | A | 40 | 10 |
 | B | 45 | 14 |
@@ -94,7 +94,7 @@ Production measures should include waste and resource use, not output alone. Con
 
 ## Part 5 – Plan a responsible transition (about 5 minutes)
 
-A responsible automation plan considers quality, worker training, safety and environmental effects. It needs feedback from the people who use and maintain the system.
+A responsible automation plan considers quality, worker training, safety and environmental effects. It needs voluntary feedback from the people who use and maintain the system; state the purpose and intended audience, obtain consent and collect only necessary information.
 
 **Do this:**
 

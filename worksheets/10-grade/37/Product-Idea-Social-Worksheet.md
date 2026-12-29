@@ -33,7 +33,7 @@
 
 ## Part 2 – Identify needs (about 5 minutes)
 
-Different users may need different accommodations. A clear design does not require people to disclose private information unnecessarily.
+Different users may need different **accommodations** (adjustments that help someone participate). A clear design does not require people to disclose private information unnecessarily.
 
 | Need | Improvement |
 | --- | --- |
@@ -66,7 +66,7 @@ A product should describe what it offers and collect only information needed for
 
 ## Part 4 – Review a user concern (about 5 minutes)
 
-A fictional reader finds the search tool confusing and cannot find a way to request help. Listening can reveal design barriers.
+A fictional reader finds the search tool confusing and cannot find a way to request help. Listening with permission can reveal design barriers; ask only relevant questions, do not collect identifiable private feedback unless needed and approved.
 
 **Do this:**
 
@@ -86,7 +86,7 @@ A product information card describes its benefit, accessibility, data needs and 
 
 **Do this:**
 
-1. Draw a card for a fictional library tool with these four elements.
+1. Create a finished information card for the fictional library search tool from Part 4 with benefit, accessibility, data needs and support. Include a clear instruction for someone who cannot find a book.
 
    ```
    +-------------------------------------+

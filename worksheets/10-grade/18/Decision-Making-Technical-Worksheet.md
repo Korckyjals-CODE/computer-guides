@@ -36,7 +36,7 @@
 
 ## Part 2 – Define criteria and constraints (about 5 minutes)
 
-A **criterion** is a feature you use to compare options. A constraint is a requirement an option must meet. For a laptop purchase with a $500 budget, cost is a constraint, while battery life and durability may be criteria.
+A **criterion** is a feature you use to compare options. A **constraint** is a requirement an option must meet. For a laptop purchase with a $500 budget, cost is a constraint, while battery life and durability may be criteria.
 
 **Do this:**
 
@@ -86,7 +86,7 @@ Scores are estimates unless supported by evidence. Test a decision's **sensitivi
    | B | _____ |
    | C | _____ |
 
-2. Does the preferred option change or tie? Explain.
+2. Does the preferred option change? Which options tie, if any? Explain.
 
    _________________________\
    _________________________
@@ -99,7 +99,7 @@ A decision is not the end of the process. Measure outcomes against the original 
 
 **Do this:**
 
-1. Sketch a decision flow: Goal → Criteria → Alternatives → Score → Check result.
+1. Sketch a decision flow: Goal → Criteria and constraints → Alternatives → Filter → Score → Check result.
 
    ```
    +-------------------------------------------+

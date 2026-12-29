@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Computer architecture affects performance, energy, cost and repairability. A responsible specification starts with the actual workload and user needs rather than the highest advertised numbers.
+**What you will learn:** Computer architecture is how processor, memory, storage and input/output are organized. It affects performance, energy use, cost and repairability. A responsible specification starts with the actual workload and user needs rather than the highest advertised numbers.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Consider workload requirements (about 5 minutes)
 
-More memory may help when many programs run at once; fast storage may help opening files; display and input accessibility may matter more than raw processor speed for some tasks.
+Memory holds active work; processor speed and memory may matter for large video editing; storage speed helps open files. For basic writing, accessible input and display may matter more. A screen reader converts interface text to speech or braille and needs compatible software.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ More memory may help when many programs run at once; fast storage may help openi
 
 ## Part 3 – Compare life-cycle cost (about 5 minutes)
 
-A fictional workstation A costs $500 to buy and $50 per year to operate. Workstation B costs $650 and $20 per year. Compare purchase plus three years of operating cost.
+A fictional workstation A costs $500 to buy and $50 per year to operate. Workstation B costs $650 and $20 per year. Assume equal suitability and operating costs remain constant; compare purchase plus three years of operating cost only.
 
 **Do this:**
 
@@ -76,7 +76,7 @@ Replacing a device may improve performance but creates cost and waste. An upgrad
 
 1. Circle an appropriate policy: Approved data removal and recycling · Donate an unreviewed drive with private records.
 
-2. Discuss or reflect: what is a limitation of the three-year cost calculation?
+2. Explain one missing cost or factor in this three-year estimate.
 
    _________________________
 
@@ -88,7 +88,7 @@ A recommendation names minimum performance, access requirements, total cost, evi
 
 **Do this:**
 
-1. Draw a comparison card for a fictional school's device choice, including a review criterion.
+1. Draw a comparison card for the fictional machines A and B: stated three-year costs, needed workload/accessibility, maintenance and one performance test to request.
 
    ```
    +-------------------------------------------+
@@ -98,7 +98,7 @@ A recommendation names minimum performance, access requirements, total cost, evi
    +-------------------------------------------+
    ```
 
-2. Write a conditional conclusion using the costs in Part 3.
+2. Write a conditional recommendation using Part 3 costs and your workload/accessibility requirements.
 
    _________________________
 
@@ -111,7 +111,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can explain architecture needs.
 - [ ] I can compare devices for workloads.
 - [ ] I can account for cost and privacy.
-- [ ] I can evaluate repair and lifespan.
+- [ ] I can consider repair, compatibility and disposal.
 - [ ] I can justify a decision.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

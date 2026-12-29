@@ -81,7 +81,7 @@ In a fictional test, six of eight users found an available title without help. *
 
    _________________________
 
-3. Suggest one improvement to the paper design.
+3. Suggest one improvement to the paper design. State a measurable criterion for repeating the test with the same task under similar conditions.
 
    _________________________
 
@@ -93,7 +93,7 @@ A product concept describes a need, feature, user benefit and a reasonable way t
 
 **Do this:**
 
-1. Write a short product description using your library idea and the four elements.
+1. Write a short product description using your library idea and the four elements. Include the test result from Part 4 and a specific improvement to test again.
 
    _________________________
 

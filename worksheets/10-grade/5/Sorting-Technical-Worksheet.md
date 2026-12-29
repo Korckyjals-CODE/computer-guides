@@ -33,11 +33,15 @@
 
 ## Part 2 – Adjacent exchanges (about 5 minutes)
 
-A pass compares adjacent items from left to right and swaps them if the left item is greater. Start with 4, 2, 3, 1.
+An ascending bubble-sort pass compares neighbors from left to right, swapping only when the left key is greater. Use the current list after every comparison; the largest remaining item moves to the end of the pass. Start with 4, 2, 3, 1.
 
 **Do this:**
 
-1. Trace the list after each of the three comparisons. Write the item at the final position.
+1. Write the list after each of the three comparisons, starting at the first pair. Then write the item at the final position.
+
+   _________________________
+
+   _________________________
 
    _________________________
 
@@ -47,11 +51,13 @@ A pass compares adjacent items from left to right and swaps them if the left ite
 
 ## Part 3 – Complete sorting (about 5 minutes)
 
-After one ascending pass, the largest item is at the end. Repeat on remaining items until sorted.
+After one full ascending pass, the largest item is fixed at the end. Repeat on the unfixed prefix, reducing its length by one after each pass.
 
 **Do this:**
 
-1. Starting with 2, 3, 1 after the largest item is fixed, perform another adjacent pass. What remains before final completion?
+1. Start with unfixed prefix 2, 3, 1 and fixed final value 4. Trace the next two comparisons, then state the last comparison needed to finish.
+
+   _________________________
 
    _________________________
 
@@ -61,7 +67,7 @@ After one ascending pass, the largest item is at the end. Repeat on remaining it
 
 ## Part 4 – Stability (about 5 minutes)
 
-A stable sort preserves the original order of records with equal keys. If you swap only when left key is greater, equal keys do not swap directly.
+A stable sort preserves the original order of records with equal keys. In this adjacent-exchange method, swapping only when the left key is greater preserves the order of equal keys.
 
 **Do this:**
 
@@ -77,7 +83,7 @@ Sorting correctness means ordered keys and no items lost or added. Boundary test
 
 **Do this:**
 
-1. Draw a small trace table for sorting 3, 1, 2. Include input, comparisons/swaps and final output; write one check that all items remain.
+1. Draw a trace table for 3, 1, 2 using the same shrinking-prefix passes: input, each comparison and resulting list, final output. Write one check that all original items remain.
 
    ```
    +-------------------------------------------+
@@ -86,6 +92,8 @@ Sorting correctness means ordered keys and no items lost or added. Boundary test
    |                                           |
    +-------------------------------------------+
    ```
+
+   _________________________
 
 ---
 
@@ -95,9 +103,9 @@ Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can explain sorting keys.
 - [ ] I can trace adjacent exchanges.
-- [ ] I can count comparisons in a pass.
+- [ ] I can complete successive sorting passes.
 - [ ] I can describe stability.
-- [ ] I can design and test a simple sorting process.
+- [ ] I can trace and test a simple sorting process.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

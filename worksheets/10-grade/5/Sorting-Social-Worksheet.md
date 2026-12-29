@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Sorting can make records easier to find. It does not prove that people or items are better simply because they appear first.
+**What you will learn:** Sorting can make records easier to find. Sorting orders records by a chosen key (field), such as name or date. It does not establish that the first item is better.
 
 **Do this:**
 
@@ -53,7 +53,7 @@ Two records may have the same key. A stable order respects the earlier relative 
 
 **Do this:**
 
-1. A fictional event has A and B with the same time. Explain why neither is automatically more important.
+1. Two fictional records, event A and event B, start at the same time; A was entered first. If sorted stably by time, write their order and explain why it does not indicate importance.
 
    _________________________
 
@@ -65,7 +65,7 @@ Sorting people using incomplete data can create unfair conclusions. A table migh
 
 **Do this:**
 
-1. Explain one problem with publicly listing students by a single participation count that ignores opportunities to participate.
+1. A fictional public list ranks students by participation counts despite different numbers of opportunities. Explain why the comparison may mislead and suggest a privacy-conscious alternative (no real names).
 
    _________________________
 
@@ -79,7 +79,7 @@ A responsible display states the chosen order, purpose, limitation and tie handl
 
 **Do this:**
 
-1. Draw a small fictional table (three events, not real people) ordered by date. Add a legend explaining how ties are displayed and why the order suits the goal.
+1. Draw a table of three fictional events ordered by date, including two on the same date. State a stable input order or explicit tie-break rule and explain why date suits a timeline.
 
    ```
    +-------------------------------------------+

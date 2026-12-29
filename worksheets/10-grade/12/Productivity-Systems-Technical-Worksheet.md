@@ -1,12 +1,12 @@
 # Productivity Systems: Technical Worksheet
 
-**Grade 10 · Worksheet · About 25 minutes**  
+**Grade 10 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -35,7 +35,7 @@
 
 ## Part 2 – Capture and clarify (about 5 minutes)
 
-**Capture** everything that needs action into one inbox. **Clarify** each item: Is it actionable? What’s the next physical step? What’s done looks like?
+**Capture** everything that needs action into one inbox. **Clarify** each item: Is it actionable? What’s the next physical step? What does done look like?
 
 **Real-life scenario:** Jay keeps tasks in chat, email, head, and three apps. Deadlines slip because nothing is complete or reviewed.
 
@@ -55,7 +55,7 @@ _________________________________________
 
 ## Part 3 – Prioritization frameworks (about 5 minutes)
 
-Simple systems: **Must / Should / Could**, due-date sorting, or Eisenhower-style urgent vs important. Pick one and apply it consistently.
+Simple systems: **Must / Should / Could** (required, important but not essential, optional), due-date sorting, or separating urgent (needs attention soon) from important (supports a goal). Pick one and apply it consistently.
 
 **Real-life scenario:** Before exams, Lea answers every chat instantly (urgent-feeling) and skips the study guide (important).
 
@@ -65,7 +65,13 @@ _________________________________________
 
 **Do this:**
 
-1. **List 4 real tasks.** Tag each Must/Should/Could.
+1. **List four fictional school tasks.** Tag each Must/Should/Could.
+
+   _________________________
+
+   _________________________
+
+   _________________________
 
    _________________________
 
@@ -89,7 +95,7 @@ _________________________________________
 |---|---|
 | Clear inbox to zero or defined lists | Yes · No |
 | Ignore calendar and hope | Yes · No |
-| Move dead tasks to Someday or delete | Yes · No |
+| Move optional tasks to Someday or remove cancelled tasks | Yes · No |
 
 ---
 
@@ -100,7 +106,10 @@ A system map connects capturing tasks, organizing priorities and reviewing progr
 **Do this:** Diagram your productivity system: Capture → Lists → Calendar → Review. Name the concrete tools.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 **Identify one weak link** you will fix this week.

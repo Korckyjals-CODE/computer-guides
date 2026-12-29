@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Media systems shape who can create, receive and understand information. Good choices balance access, privacy, reliability and fair use.
+**What you will learn:** **Media systems** capture, store, deliver and display information. They shape who can create, receive and understand information. Good choices balance access, privacy, reliability and fair use.
 
 **Do this:**
 
@@ -33,7 +33,7 @@
 
 ## Part 2 – Access in different settings (about 5 minutes)
 
-A single version of media may be unsuitable for a person with limited data, no speakers or a small screen. Multiple equivalent formats can reduce barriers.
+A single version of media may be unsuitable for a person with limited data, no speakers or a small screen. Multiple equivalent formats can reduce barriers. A **transcript** is a written version of spoken information; large high-contrast text uses clearly different text and background colors.
 
 **Real-life scenario:** A community library shares a short fictional announcement.
 
@@ -55,13 +55,13 @@ A single version of media may be unsuitable for a person with limited data, no s
 
 ## Part 3 – Privacy and permission (about 5 minutes)
 
-Recording or sharing identifiable people can affect their privacy. Share only what is needed for an agreed purpose; ask before sharing a recording.
+Recording or sharing identifiable people can affect their privacy. Share only what is needed for an agreed purpose; obtain permission from people shown or recorded for the recording and intended audience before sharing. Check creator rights and do not share if required permission is absent.
 
 **Real-life scenario:** A school club wants to share evidence of a completed poster. Its photo also shows a visitor.
 
 **Do this:**
 
-1. Write a respectful question to ask before sharing that photo.
+1. Write a respectful question asking the visitor for permission to share the photo with the intended school-club audience.
 
    _________________________
 
@@ -77,12 +77,12 @@ A fast channel may not be reliable for everyone. Consider whether people receive
 
 | Channel | Availability | Message |
 | --- | --- | --- |
-| A | Internet only | Video with captions |
+| A | Internet only | Video with captions (written speech and meaningful sounds) |
 | B | Paper notice | Same essential text |
 
 **Do this:**
 
-1. Choose A, B or both and justify your decision.
+1. The library needs to reach people with and without internet. Choose A, B or both and justify your decision.
 
    _________________________
 
@@ -96,7 +96,7 @@ A thoughtful media plan provides accessible information, respects privacy and al
 
 **Do this:**
 
-1. Draw a plan with two formats, a privacy check and a feedback route.
+1. Draw a plan for the library announcement with two formats, a privacy check and a feedback route.
 
    ```
    +-------------------------------------+

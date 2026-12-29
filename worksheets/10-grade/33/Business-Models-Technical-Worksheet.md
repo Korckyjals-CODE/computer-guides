@@ -43,13 +43,13 @@ A **value proposition** explains the customer benefit. A **delivery channel** is
 
 **Do this:**
 
-1. Match each example to Value proposition, Delivery channel or Revenue source.
+1. Match each example. Write V (value proposition), D (delivery channel) or R (revenue source).
 
 ---
 
 ## Part 3 – Compare revenue models (about 5 minutes)
 
-A one-time purchase earns revenue for each copy sold. A fixed monthly membership earns revenue for each active paying member per month. These fictional numbers exclude all other revenue.
+A one-time purchase earns revenue for each copy sold. A fixed monthly membership earns revenue for each active paying member per month. These fictional numbers exclude all other revenue and assume all listed payments were received. No real purchasing is involved.
 
 | Model | Units sold / paying members | Price this month | Revenue |
 | --- | --- | --- | --- |
@@ -91,7 +91,7 @@ A business model diagram connects customer needs, a useful offering, delivery, r
 
 **Do this:**
 
-1. Sketch a model for a fictional workshop organizer with boxes for need, offering, channel, revenue and costs.
+1. Sketch two models for the fictional workshop organizer, one-time copies and membership. Include need, offering, channel, revenue and costs. Use your Part 3 and 4 figures and mark unknown costs or demand as “Needs testing.”
 
    ```
    +-------------------------------------+

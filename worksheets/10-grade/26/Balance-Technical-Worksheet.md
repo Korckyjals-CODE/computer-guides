@@ -35,13 +35,13 @@
 
 A balanced choice can be useful under some conditions but not all. A path may be short yet difficult, while a longer path may require fewer difficult steps.
 
-**Real-life scenario:** In an original map puzzle, players move at the listed fixed speed. No random events are involved.
+**Real-life scenario:** In an original map puzzle, players move at the listed fixed speed. No random events are involved. Inspecting a gate is a separate challenge that does not change movement turns in this simplified calculation.
 
 | Path | Distance (spaces) | Spaces per turn | Turns |
 | --- | --- | --- | --- |
-| A (many barriers) | 12 | 3 | _____ |
-| B (few barriers) | 15 | 3 | _____ |
-| C (some barriers) | 12 | 2 | _____ |
+| A (many gates to inspect) | 12 | 3 | _____ |
+| B (few gates to inspect) | 15 | 3 | _____ |
+| C (some gates to inspect) | 12 | 2 | _____ |
 
 **Do this:**
 
@@ -55,7 +55,7 @@ A balanced choice can be useful under some conditions but not all. A path may be
 
 ## Part 3 – Check an outcome (about 5 minutes)
 
-A test can reveal whether an option dominates all others. A single test is not enough: compare several starting positions and control the other rules.
+An option dominates another if it is no worse in every compared condition and better in at least one. Compare several starting positions and keep other rules fixed; the following are completion times in seconds.
 
 | Tool | Test 1 | Test 2 | Test 3 |
 | --- | --- | --- | --- |
@@ -70,7 +70,9 @@ A test can reveal whether an option dominates all others. A single test is not e
 
    _________________________
 
-2. Which tool has the lower average under these test conditions?
+2. Which tool has the lower average under these test conditions? Does it win in every test? Explain using one result.
+
+   _________________________
 
    _________________________
 
@@ -121,7 +123,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can define game balance.
 - [ ] I can compare different playable choices.
 - [ ] I can calculate average test results.
-- [ ] I can change one rule at a time.
+- [ ] I can propose a one-rule change and controlled test.
 - [ ] I can plan a balance test.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

@@ -33,7 +33,7 @@
 
 ## Part 2 – Recognize different contributions (about 5 minutes)
 
-A digital service relies on people with different skills: designers, data workers, support staff, and others. Listening and teamwork help prevent problems.
+A digital service relies on people with different skills: designers who plan screens, data workers who organize records, support staff who resolve problems, and others. Listening and teamwork help prevent problems.
 
 **Real-life scenario:** A fictional library creates a digital map of its shelves.
 
@@ -83,11 +83,11 @@ A digital worker should use only information needed for an authorized task. Shar
 
 ## Part 5 – Plan a responsible team (about 5 minutes)
 
-A responsible digital team considers accessibility, privacy, accurate information and support. Team members can review their work and ask users whether the service is helpful.
+A responsible digital team considers accessibility, privacy, accurate information and support. Team members can review outcomes and ask users whether the service is helpful. Explain why feedback is collected, obtain permission and avoid unrelated personal details.
 
 **Do this:**
 
-1. Draw a team plan with a design role, information role, support role and feedback route.
+1. Draw a team plan for the library map from Part 2 with a design role, information role, support role and consent-based feedback route. Add one measurable check of whether visitors locate a shelf without help.
 
    ```
    +-------------------------------------+

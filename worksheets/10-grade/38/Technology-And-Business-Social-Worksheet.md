@@ -87,7 +87,7 @@ A review should consider users, accessibility, privacy, staff support and reliab
 
 **Do this:**
 
-1. Sketch a five-field review card for the fictional shop.
+1. Sketch a five-field review card for the fictional shop: user access, accessible alternatives, private data, staff training and service accuracy. Include an observable measure for two fields.
 
    ```
    +-------------------------------------+

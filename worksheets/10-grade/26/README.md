@@ -8,7 +8,7 @@
 - I can define game balance.
 - I can compare different playable choices.
 - I can calculate average test results.
-- I can change one rule at a time.
+- I can propose a one-rule change and controlled test.
 - I can plan a balance test.
 
 ### Social

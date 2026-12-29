@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **system case** examines a specific situation. A fictional school lends equipment using a digital booking tool. Fair operation matters as much as efficiency.
+**What you will learn:** A **system case** examines a specific situation. A fictional school lends equipment using a digital booking tool. Fair operation matters as much as efficiency. For example, a booking must not reserve the same kit twice for the same time.
 
 **Do this:**
 
@@ -59,13 +59,13 @@ A booking record should be available only to authorized staff who need it. Gener
 
 **Do this:**
 
-1. Classify as Public information or Authorized record only.
+1. Classify the data. Write P (public information) or A (authorized record only).
 
 ---
 
 ## Part 4 – Review a concern (about 5 minutes)
 
-Two fictional users receive conflicting confirmations for the same kit. A fair review checks relevant records and avoids blaming users before facts are known.
+Two fictional users receive conflicting confirmations for the same kit. A fair review checks the official record and time of each confirmation, and avoids blaming users before facts are known. Keep details restricted, and contact the affected borrowers privately.
 
 **Do this:**
 
@@ -85,7 +85,7 @@ A lending agreement can explain booking rules, accessible alternatives, privacy 
 
 **Do this:**
 
-1. Draw a four-field information card for the fictional desk.
+1. Draw a four-field information card for the fictional desk: booking rules, accessible alternative, privacy and how to resolve errors. Explain how staff check availability and reserve the exact kit as one indivisible step in the same official record before confirming, so two requests cannot reserve the same kit.
 
    ```
    +-------------------------------------+

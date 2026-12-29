@@ -33,7 +33,7 @@
 
 ## Part 2 – Compare access arrangements (about 5 minutes)
 
-A one-time purchase, a recurring membership and institutional sponsorship are different funding arrangements. Each can affect which people can use a service.
+A **one-time purchase** is paid once, a **recurring membership** repeats payment until cancellation, and **institutional sponsorship** means an organization pays for access. Each can affect which people can use a service.
 
 | Fictional offer | Arrangement |
 | --- | --- |
@@ -45,7 +45,7 @@ A one-time purchase, a recurring membership and institutional sponsorship are di
 
 1. Identify the arrangement: One-time, Recurring or Sponsored.
 
-2. Explain one effect on access.
+2. Compare the amount paid by a learner over three months for the $3 monthly membership and the $10 one-time copy. Assume both give useful access for all three months, then explain one access tradeoff.
 
    _________________________
 
@@ -87,7 +87,7 @@ A fair service information card explains the purpose, included features, cost or
 
 **Do this:**
 
-1. Draw a card for a fictional learning service with funding, included access, charge terms and a help route.
+1. Draw a card for a fictional learning service using one arrangement from Part 2. State funding, included access, charge/cancellation terms and a help route. Include what information is needed, and do not request unnecessary private data.
 
    ```
    +-------------------------------------+

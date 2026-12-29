@@ -35,7 +35,7 @@
 
 ## Part 2 – Compare delivery success (about 5 minutes)
 
-Success percentage equals successful attempts divided by total attempts times 100. Loss percentage equals failed attempts divided by total attempts times 100. Suppose each attempt has exactly one outcome.
+Success percentage equals successful attempts divided by total attempts times 100. Loss percentage equals failed attempts divided by total attempts times 100. Suppose each attempt has exactly one outcome. Failed attempts = total − successful attempts.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ Success percentage equals successful attempts divided by total attempts times 10
 
 ## Part 3 – Measure availability (about 5 minutes)
 
-Availability during an observation is time the service was usable divided by total observation time times 100. In the fictional example, all minutes are accounted for.
+Availability during an observation is time the service was usable divided by total observation time times 100. In the fictional example, all minutes are accounted for. Available minutes = observed minutes − unavailable minutes.
 
 **Do this:**
 
@@ -70,13 +70,13 @@ Availability during an observation is time the service was usable divided by tot
 
 ## Part 4 – Reason about redundancy (about 5 minutes)
 
-A backup route can carry traffic if a primary route fails, provided the backup works and the system detects the fault. Routes sharing a failed component may both stop working.
+**Redundancy** means having an alternative component or route available. A backup route can carry traffic if a primary route fails, provided the backup works and the system detects the fault. Routes sharing a failed component may both stop working.
 
 **Do this:**
 
 1. Circle the more independent backup: A second route through different equipment · A second route sharing the same failed link.
 
-2. Discuss or reflect: why is a backup that has never been tested insufficient evidence of reliability?
+2. Explain in writing: why is a backup that has never been tested insufficient evidence of reliability?
 
    _________________________
 
@@ -88,7 +88,7 @@ A network test defines the expected service, records results and separates obser
 
 **Do this:**
 
-1. Draw a fictional network with primary and alternative links. Mark a simulated primary-link fault, expected backup path and two measurements for assessing recovery.
+1. Draw a fictional network connecting a client and server with primary and alternative links. Mark a simulated primary-link fault, expected backup path and two measurements for assessing recovery.
 
    ```
    +-------------------------------------------+
@@ -110,7 +110,7 @@ Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can define reliability.
 - [ ] I can calculate success and loss rates.
-- [ ] I can compare repeated observations.
+- [ ] I can calculate availability and compare observations.
 - [ ] I can model a redundant route.
 - [ ] I can propose meaningful tests.
 

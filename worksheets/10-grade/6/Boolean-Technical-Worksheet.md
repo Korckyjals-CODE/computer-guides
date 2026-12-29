@@ -33,7 +33,7 @@
 
 ## Part 2 – AND and OR (about 5 minutes)
 
-AND is true only if both inputs are true. Inclusive OR is true if at least one input is true.
+T means True and F means False. AND is true only if both inputs are true. Inclusive OR is true if at least one input is true, including both.
 
 **Do this:**
 
@@ -62,7 +62,7 @@ NOT reverses a Boolean value. It turns True into False and False into True.
 
 ## Part 4 – Compound expressions (about 5 minutes)
 
-Parentheses are evaluated first. For (A OR B) AND NOT C, compute OR, then NOT C, then AND.
+Parentheses group an expression. For (A OR B) AND NOT C, evaluate the grouped OR and NOT C, then combine their results with AND.
 
 **Do this:**
 
@@ -76,11 +76,11 @@ Parentheses are evaluated first. For (A OR B) AND NOT C, compute OR, then NOT C,
 
 ## Part 5 – Design and test (about 5 minutes)
 
-A fictional printer job is permitted when authenticated AND (teacher OR approvedStudent) is true.
+In a fictional printer authorization model, authenticated means identity verified; teacher and approvedStudent indicate authorized roles. Permit a job only when authenticated AND (teacher OR approvedStudent) is true.
 
 **Do this:**
 
-1. Draw the logic expression as connected operator boxes. Test an authenticated teacher, an approved student without authentication and an authenticated student without approval.
+1. Draw the Boolean expression using OR and AND boxes. Below, test these distinct role cases: authenticated teacher; approved student not authenticated; authenticated student without approval. Write Permit or Deny for each.
 
    ```
    +-------------------------------------------+
@@ -89,6 +89,12 @@ A fictional printer job is permitted when authenticated AND (teacher OR approved
    |                                           |
    +-------------------------------------------+
    ```
+
+   _________________________
+
+   _________________________
+
+   _________________________
 
 ---
 
@@ -100,7 +106,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can compute AND and OR.
 - [ ] I can apply NOT.
 - [ ] I can evaluate a compound expression.
-- [ ] I can design a Boolean rule.
+- [ ] I can diagram and test a Boolean rule.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

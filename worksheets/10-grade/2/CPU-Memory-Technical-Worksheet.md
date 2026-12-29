@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** The **CPU** executes instructions. Registers and caches provide small, fast working storage; RAM supports active programs; persistent storage keeps saved files. A memory hierarchy balances speed, capacity and cost.
+**What you will learn:** The **CPU** executes instructions. Registers and caches provide small, fast working storage; RAM supports active programs and is typically volatile (loses its contents without power); persistent storage retains saved files. A memory hierarchy balances speed, capacity and cost.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Trace an operation (about 5 minutes)
 
-A conceptual CPU loads two values into registers, performs an arithmetic operation and writes a result. Suppose R1=8 and R2=3, and a subtraction stores R1−R2 in R3.
+A conceptual CPU loads two values into registers, performs an arithmetic operation and writes a result. Start with R1, R2 and R3 empty. Load 8 into R1, 3 into R2, then store R1−R2 in R3.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ A conceptual CPU loads two values into registers, performs an arithmetic operati
 
 ## Part 3 – Compare latency (about 5 minutes)
 
-In an illustrative model, cache access takes 2 ns and RAM access takes 60 ns. A simple sequence of 100 cache hits at 2 ns each and 10 RAM accesses at 60 ns each is treated as sequential.
+In an illustrative model, cache access takes 2 ns and RAM access takes 60 ns. In this simplified model, ns means nanoseconds. A cache hit finds requested data in the cache. Assume 100 independent cache hits (2 ns each) and 10 direct RAM accesses (60 ns each), sequentially with no overlap or extra overhead. Multiply count by latency, then sum both groups.
 
 **Do this:**
 
@@ -73,7 +73,7 @@ RAM normally loses current data when powered off; storage retains saved files. A
 
 1. Circle a correct conclusion: More RAM always makes every operation instantaneous · A cache hit can reduce access latency.
 
-2. Discuss or reflect: why is the illustrative calculation not a benchmark for a real processor?
+2. Explain why this illustrative calculation is not a measured benchmark of real hardware.
 
    _________________________
 
@@ -85,7 +85,7 @@ A simplified hierarchy orders registers and cache near the CPU, followed by RAM 
 
 **Do this:**
 
-1. Draw four levels and label increasing typical capacity and decreasing typical speed.
+1. Draw four levels from fastest/smallest to typically slowest/largest: registers, cache, RAM and persistent storage. Label the capacity and access-speed trends.
 
    ```
    +-------------------------------------------+
@@ -109,7 +109,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can trace a simplified operation.
 - [ ] I can compare memory speed and capacity.
 - [ ] I can identify volatile and persistent data.
-- [ ] I can analyze an example bottleneck.
+- [ ] I can estimate memory access time in a simplified model.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

@@ -67,7 +67,7 @@ The shop processes 10 orders one at a time. The paper method takes 7 minutes per
 
 ## Part 4 – Check a business constraint (about 5 minutes)
 
-A **constraint** limits a choice. The shop requires that all orders remain accessible during an outage. A digital tool may save time but needs a backup procedure.
+A **constraint** limits a choice. The shop requires that all orders remain accessible during an outage. A digital tool may save time but needs a backup procedure. Staff can use an approved restricted offline copy, assign a unique order ID to every new request, and compare IDs with the official record after service returns. Update existing records rather than adding duplicates; investigate conflicts before confirming orders.
 
 **Do this:**
 
@@ -87,7 +87,7 @@ A recommendation summarizes the goal, tool, evidence, constraint and test needed
 
 **Do this:**
 
-1. Draw a five-field recommendation card for the fictional shop.
+1. Draw a five-field recommendation card for the fictional shop: goal, tool, comparison of the modeled times, outage constraint and adoption test. State a conditional recommendation based on the evidence.
 
    ```
    +-------------------------------------+

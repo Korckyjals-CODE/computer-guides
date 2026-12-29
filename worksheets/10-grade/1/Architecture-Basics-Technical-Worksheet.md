@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Architecture** is how a computer's components are organized. In a stored-program system the CPU fetches an instruction and data from memory, decodes it and executes a corresponding operation.
+**What you will learn:** **Architecture** is how a computer's components are organized. In a stored-program system the central processing unit (CPU) fetches instructions from memory, decodes them, obtains any operands needed and executes operations. RAM holds active code and data.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Organize the architecture (about 5 minutes)
 
-RAM holds active data and code; long-term storage retains files. A bus or interconnect transfers information between components. I/O connects external devices.
+RAM holds active data and code; long-term storage retains files. A bus or interconnect carries data and control signals between components. Input/output (I/O) connects devices that send or receive information.
 
 **Do this:**
 
@@ -52,7 +52,7 @@ RAM holds active data and code; long-term storage retains files. A bus or interc
 
 ## Part 3 – Follow an instruction cycle (about 5 minutes)
 
-A simplified CPU fetches instructions, decodes what to do, executes the operation and stores a result. Suppose registers A and B contain 4 and 6 and the instruction is ADD A, B into C.
+A simplified CPU fetches instructions, decodes what to do, executes the operation and stores a result. Registers are small, fast storage locations inside the CPU. In this simplified model, registers A and B already contain 4 and 6; the instruction ADD A, B into C means add those values and store the sum in register C.
 
 **Do this:**
 
@@ -69,7 +69,7 @@ A simplified CPU fetches instructions, decodes what to do, executes the operatio
 
 ## Part 4 – Analyze a bottleneck (about 5 minutes)
 
-An interface transfers data at 50 MB/s in an idealized uninterrupted example. Time in seconds = size ÷ transfer rate. The same file may take longer in reality.
+In an idealized uninterrupted file transfer, a storage interface transfers 50 MB each second (MB means megabytes). Time in seconds = size ÷ transfer rate. The same file may take longer in reality.
 
 **Do this:**
 
@@ -81,7 +81,7 @@ An interface transfers data at 50 MB/s in an idealized uninterrupted example. Ti
    | 250 | _____ |
    | 500 | _____ |
 
-2. Discuss or reflect: why may the observed time be longer?
+2. Explain why observed time may be longer than this estimate (e.g., other tasks or transfer setup).
 
    _________________________
 
@@ -93,7 +93,7 @@ A block diagram shows relationships between CPU, memory, storage and input/outpu
 
 **Do this:**
 
-1. Draw the blocks and arrows for opening a saved document and showing it; indicate data paths.
+1. Draw a block model showing user input to open a document, storage → RAM, CPU/program processing the data, and output to display; label data paths and interconnect.
 
    ```
    +-------------------------------------------+
@@ -103,7 +103,9 @@ A block diagram shows relationships between CPU, memory, storage and input/outpu
    +-------------------------------------------+
    ```
 
-2. Write one possible bottleneck and how you might measure it without guessing.
+2. A bottleneck limits overall performance. Name one possible bottleneck in opening the document and one measurement to test it under comparable conditions.
+
+   _________________________
 
    _________________________
 

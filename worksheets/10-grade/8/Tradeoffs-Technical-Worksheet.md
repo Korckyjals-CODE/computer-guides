@@ -35,7 +35,7 @@
 
 ## Part 2 – Compare feasible options (about 5 minutes)
 
-A fictional app has a storage limit of 8 MB and requires accessibility score of at least 4. Three designs have scores from 1 to 5.
+A fictional app has a storage limit of 8 MB and requires accessibility score of at least 4. The fictional Access and Speed ratings run from 1 (low) to 5 (high); MB means megabytes. These illustrative scores are not accessibility certification or measured benchmarks.
 
 | Design | MB | Access | Speed |
 | --- | --- | --- | --- |
@@ -53,7 +53,7 @@ A fictional app has a storage limit of 8 MB and requires accessibility score of 
 
 ## Part 3 – Score feasible designs (about 5 minutes)
 
-Use score = 2 × access + speed, then compare only feasible designs.
+A feasible design meets both limits. Use score = 2 × Access + Speed; compare only feasible designs.
 
 **Do this:**
 
@@ -72,7 +72,7 @@ Use score = 2 × access + speed, then compare only feasible designs.
 
 ## Part 4 – Test sensitivity (about 5 minutes)
 
-Change speed weight to 2 and access weight to 1, with constraints unchanged. A choice may change when goals change.
+Use new score = Access + 2 × Speed, with both constraints unchanged. A choice may change when goals change.
 
 **Do this:**
 
@@ -83,7 +83,7 @@ Change speed weight to 2 and access weight to 1, with constraints unchanged. A c
    | A | _____ |
    | B | _____ |
 
-2. Discuss or reflect: Why must the infeasible option remain excluded?
+2. Explain why design C remains excluded even if its weighted score would be high.
 
    _________________________
 
@@ -95,7 +95,7 @@ A decision record states constraints, criteria, evidence, the selected option an
 
 **Do this:**
 
-1. Draw a decision diagram including constraints, score and verification.
+1. Draw a decision diagram for the three given designs: filter by both limits, score feasible A/B, handle a tie or select the higher score under the second weighting, then verify using real task tests.
 
    ```
    +-------------------------------------------+
@@ -105,7 +105,7 @@ A decision record states constraints, criteria, evidence, the selected option an
    +-------------------------------------------+
    ```
 
-2. Write one check to perform after selecting a design.
+2. Write one verification check and its criterion before relying on a selected design.
 
    _________________________
 

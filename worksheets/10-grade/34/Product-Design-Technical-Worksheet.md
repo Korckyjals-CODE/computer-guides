@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Product design** connects a user goal to useful features and tests. A **feature** is a function of the product; a goal is what the user wants to achieve.
+**What you will learn:** **Product design** connects a user goal to useful features and tests. A **feature** is a function of the product; a **goal** is what the user wants to achieve.
 
 **Do this:**
 
@@ -50,7 +50,7 @@ Design for the task rather than adding buttons without a purpose.
 
 ## Part 3 – Plan a wireframe (about 5 minutes)
 
-A **wireframe** shows a screen using simple boxes and labels. Information hierarchy helps users find the main action.
+A **wireframe** shows a screen using simple boxes and labels. **Information hierarchy** uses size, position and clear labels to help users find the main action.
 
 **Do this:**
 
@@ -72,15 +72,15 @@ A **wireframe** shows a screen using simple boxes and labels. Information hierar
 
 ## Part 4 – Test under constraints (about 5 minutes)
 
-A **constraint** limits a design. In a fictional paper prototype test, 3 of 5 users find the submit button without help.
+A **constraint** limits a design. A **prototype** is an early model. In a fictional paper prototype test, 3 of 5 users find the submit button without help. **Success rate** = successful users ÷ tested users × 100.
 
 **Do this:**
 
-1. How many did not find it without help?
+1. How many did not find it without help? Calculate the success percentage.
 
    _________________________
 
-2. Suggest one change and one way to test it.
+2. Suggest one change and one way to repeat the same test. Explain why a new trial is needed to know whether the change helps.
 
    _________________________
 

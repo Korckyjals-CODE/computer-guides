@@ -35,7 +35,7 @@
 
 ## Part 2 – Select attributes (about 5 minutes)
 
-An entity represents a type of object. Attributes describe it. For a room reservation model, a Room entity could have Room ID and capacity.
+An entity represents a type of object; attributes describe it. A key identifies one record uniquely, such as Room ID. For a room reservation model, a Room entity could have Room ID and capacity.
 
 **Do this:**
 
@@ -50,7 +50,7 @@ An entity represents a type of object. Attributes describe it. For a room reserv
 
 ## Part 3 – Relate entities (about 5 minutes)
 
-A room can have many reservations. A reservation belongs to one room. Use unique IDs to link records without duplicating room details. Room A has ID A; Room B has ID B.
+A room may have zero or many reservations; a reservation belongs to exactly one room. Use unique IDs to link records without duplicating room details. Room A has ID A; Room B has ID B.
 
 **Do this:**
 
@@ -66,13 +66,13 @@ A room can have many reservations. A reservation belongs to one room. Use unique
 
 ## Part 4 – Test constraints (about 5 minutes)
 
-A model should include valid conditions. A reservation must not use an unknown Room ID; two bookings for the same room cannot overlap.
+A data model defines constraints that the saving system must enforce. A reservation needs a known Room ID and valid start/end times. For bookings on the same date in the same room, one cannot overlap another; ending exactly when another starts is allowed.
 
 **Do this:**
 
 1. Circle invalid data: Room A booked 9–10 and 10–11 · Room A booked 9–10 and 9:30–10:30.
 
-2. Discuss or reflect: How could a model prevent an invalid booking?
+2. Explain what the reservation service must check when saving a new booking to enforce the modeled constraints.
 
    _________________________
 
@@ -84,7 +84,7 @@ A diagram helps communicate data entities and relationships. Show keys, attribut
 
 **Do this:**
 
-1. Draw Room and Reservation entities. Link Room ID and label the relationship.
+1. Draw Room (unique Room ID, capacity) and Reservation (unique Reservation ID, Room ID, date, start/end). Label each key and the link from one Room to zero or many Reservation records.
 
    ```
    +-------------------------------------------+

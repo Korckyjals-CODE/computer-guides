@@ -1,12 +1,12 @@
 # Data Quality: Social Worksheet
 
-**Grade 10 · Worksheet · About 25 minutes**  
+**Grade 10 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -43,20 +43,20 @@ A wrong address can delay medicine. A misspelled name can block a certificate. P
 
 _________________________________________
 
-**Do this:** Circle **High impact** or **Low impact**.
+**Do this:** For these fictional cases, circle **High impact** or **Low impact** based on the stated effect.
 
 | Error | Impact |
 |---|---|
 | Wrong medical allergy | High impact · Low impact |
-| Extra space in a name | High impact · Low impact |
+| Extra space in a name, no lookup problem | High impact · Low impact |
 | Wrong exam result | High impact · Low impact |
-| Slightly different font | High impact · Low impact |
+| Slightly different font, equally readable | High impact · Low impact |
 
 ---
 
 ## Part 3 – Shared responsibility (about 5 minutes)
 
-Data stewards, teachers and students all have roles: enter carefully, report mistakes, and verify before sharing.
+**Data stewards** (staff responsible for appropriate data management), teachers and students all have roles: enter carefully, report mistakes, and verify before sharing.
 
 **Real-life scenario:** A teacher notices a wrong grade but thinks someone else will fix it.
 
@@ -72,7 +72,7 @@ _________________________________________
 |---|---|
 | If I see an error I ... | _____ |
 | Before sharing I ... | _____ |
-| The owner will ... the data | _____ |
+| The authorized record owner will ... confirmed errors | _____ |
 
 ---
 
@@ -103,7 +103,10 @@ Poor data quality can affect real people. Checking and correcting records helps 
 **Do this:** Draw a poster about everyone's role in data quality.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write one promise.

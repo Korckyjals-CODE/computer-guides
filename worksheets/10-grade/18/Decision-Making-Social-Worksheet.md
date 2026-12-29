@@ -61,7 +61,7 @@ A decision may balance convenience, privacy, accessibility and cost. A quick opt
    | Option | Benefit | Concern |
    | --- | --- | --- |
    | A: stores names and detailed profiles | _____ | _____ |
-   | B: uses only necessary school IDs | _____ | _____ |
+   | B: stores only necessary school IDs (still protected personal data) | _____ | _____ |
 
 2. Which would you prefer if both meet the goal, and why?
 

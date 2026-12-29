@@ -1,12 +1,12 @@
 # Productivity Tools: Social Worksheet
 
-**Grade 10 · Worksheet · About 25 minutes**  
+**Grade 10 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -35,7 +35,7 @@
 
 ## Part 2 – Well-being (about 5 minutes)
 
-Constant notifications and multitasking reduce focus and increase stress. Healthy habits include breaks and focus time.
+Constant notifications and switching tasks can reduce focus and increase stress. Healthy habits include breaks and focus time.
 
 **Real-life scenario:** A student works until midnight with notifications on.
 
@@ -56,7 +56,7 @@ _________________________________________
 
 ## Part 3 – Respecting time (about 5 minutes)
 
-Meetings and messages use other people's time. Send clear agendas and avoid unnecessary interruptions.
+Meetings and messages use other people's time. Send clear **agendas** (lists of topics and goals) and avoid unnecessary interruptions.
 
 **Real-life scenario:** A teammate calls meetings with no agenda.
 
@@ -80,7 +80,7 @@ _________________________________________
 
 A tool can show who has too many tasks. Share the load fairly.
 
-**Real-life scenario:** One student has ten tasks; another has two.
+**Real-life scenario:** One student has ten tasks; another has two. Check task size, available time and support needs before redistributing.
 
 **Discuss with a partner or reflect in writing:** What should the team do?
 
@@ -89,6 +89,8 @@ _________________________________________
 **Do this:**
 
 1. **Write** a fair solution.
+
+   _________________________
 
    _________________________
 
@@ -103,7 +105,10 @@ A **balance plan** protects focus and rest so productivity tools help people ins
 **Do this:** Draw a balanced weekday schedule.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write one rule for rest.

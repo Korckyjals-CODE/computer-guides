@@ -33,7 +33,7 @@
 
 ## Part 2 – Trace an industrial process (about 5 minutes)
 
-A process moves materials through stages. Sensors can detect an item, controllers decide what the next action should be, and actuators perform movements. Workers maintain equipment and verify the process.
+A process moves materials through stages. **Sensors** can detect an item, **controllers** follow programmed rules to decide the next action, and **actuators** perform movements. Workers maintain equipment and verify the process.
 
 **Real-life scenario:** A fictional factory packages blank school notebooks.
 
@@ -55,7 +55,7 @@ A process moves materials through stages. Sensors can detect an item, controller
 
 ## Part 3 – Locate a production bottleneck (about 5 minutes)
 
-A **bottleneck** is the stage with the lowest capacity. In a simple steady process with no losses, the complete line cannot produce more than its slowest stage.
+A **bottleneck** is the stage with the lowest capacity. In a simple process already running steadily, with sufficient inputs and no losses or setup time, the complete line cannot produce more than its slowest stage.
 
 | Stage | Capacity (boxes/minute) |
 | --- | --- |
@@ -99,7 +99,7 @@ A process diagram shows the order of tasks and where quality is checked. It can 
 
 **Do this:**
 
-1. Draw a notebook process: receive, pack, inspect and release. Include a separate review path for a failed inspection.
+1. Draw the fictional notebook process: receive, pack, inspect against the agreed standard and release. Include a separate review path for a failed inspection.
 
    ```
    +-------------------------------------+

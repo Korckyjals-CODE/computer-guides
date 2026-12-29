@@ -35,11 +35,11 @@
 
 ## Part 2 – Trace a bottleneck (about 5 minutes)
 
-A bottleneck is a part that limits the entire system. A fictional service can receive 30 requests per minute, validate 20 and store 25. Overall capacity is limited by the slowest stage.
+A bottleneck is a part that limits the entire system. A fictional service can receive 30 requests per minute, validate 20 and store 25. Assume all requests pass through the three independent stages once, work can flow continuously, and enough requests are available. Maximum steady-state throughput equals the capacity of the slowest stage.
 
 **Do this:**
 
-1. Identify capacity and bottleneck.
+1. Read these hypothetical stage capacities.
 
    | Stage | Requests/min |
    | --- | --- |
@@ -47,7 +47,9 @@ A bottleneck is a part that limits the entire system. A fictional service can re
    | Validate | 20 |
    | Store | 25 |
 
-2. Write the maximum completed requests per minute.
+2. Name the bottleneck and write the maximum steady-state completed requests per minute.
+
+   _________________________
 
    _________________________
 
@@ -55,7 +57,7 @@ A bottleneck is a part that limits the entire system. A fictional service can re
 
 ## Part 3 – Calculate a backlog (about 5 minutes)
 
-Assume 28 requests arrive each minute for 3 minutes and 20 are completed each minute, with no backlog initially. Backlog grows by arrivals minus completed.
+Assume 28 requests arrive and exactly 20 are completed per minute for three minutes, initially no backlog. Ignore startup/transition delays. Backlog grows by arrivals minus completed.
 
 **Do this:**
 
@@ -81,7 +83,7 @@ A growing backlog can increase waiting; users may retry and create more requests
 
    _________________________
 
-2. Discuss or reflect: Why might adding storage capacity not fix the bottleneck?
+2. Explain why increasing the Store stage capacity above 25 requests/min will not raise overall throughput while Validate remains at 20.
 
    _________________________
 
@@ -93,7 +95,7 @@ A system model identifies assumptions and measures, such as arrival rate, comple
 
 **Do this:**
 
-1. Draw a three-stage flow, mark the bottleneck and a feedback loop.
+1. Draw Receive → Validate → Store with the stated capacities; mark the bottleneck, waiting queue, and duplicate-retry feedback. Label one monitoring measure.
 
    ```
    +-------------------------------------------+
@@ -103,7 +105,7 @@ A system model identifies assumptions and measures, such as arrival rate, comple
    +-------------------------------------------+
    ```
 
-2. Write one situation where your model may be inaccurate.
+2. Write one assumption that could fail in a real service and how it might change the model’s estimate.
 
    _________________________
 

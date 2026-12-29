@@ -35,11 +35,11 @@
 
 ## Part 2 – Manage running programs (about 5 minutes)
 
-The OS allocates time on processors and memory among processes. The running applications may need different resources and can be paused or restarted by authorized users.
+The OS allocates CPU time and RAM to processes, manages storage file operations, and communicates with devices via device drivers (software for device communication). The running applications may need different resources and can be paused or restarted by authorized users.
 
 **Do this:**
 
-1. Match the function to a resource.
+1. Match each function to CPU, RAM, Storage or Printer I/O, once each.
 
    | Function | Resource |
    | --- | --- |
@@ -52,7 +52,7 @@ The OS allocates time on processors and memory among processes. The running appl
 
 ## Part 3 – Model a scheduler (about 5 minutes)
 
-Imagine one CPU and three tasks A, B and C that each receive a two-second time slice in order. Repeat the sequence once; ignore scheduling overhead.
+In this simplified scheduling model, one CPU runs ready tasks A, B, C in that order, each for two seconds per turn. All remain ready for two full rounds. Ignore switching overhead.
 
 **Do this:**
 
@@ -77,7 +77,9 @@ The OS checks authorization for protected actions. A denied permission differs f
 
 1. Circle a suitable response to denied file access: Ask an authorized person · Disable the permission system.
 
-2. Discuss or reflect: why might different scheduling and permissions be necessary on a shared computer?
+2. Explain why CPU scheduling is needed for sharing processing time, and permissions are needed to protect users’ files.
+
+   _________________________
 
    _________________________
 
@@ -89,7 +91,7 @@ A layered model shows users, applications, the OS and hardware. Arrows indicate 
 
 **Do this:**
 
-1. Draw these four layers and include one permitted and one denied file request.
+1. Draw User → Application → OS → Hardware. Show an approved request for the user’s own file reaching storage and a denied request stopping at the OS. Label both responses.
 
    ```
    +-------------------------------------------+
@@ -99,7 +101,9 @@ A layered model shows users, applications, the OS and hardware. Arrows indicate 
    +-------------------------------------------+
    ```
 
-2. Write a test verifying that a user can access their own approved file.
+2. Write a fictional test and expected result for a user opening their own approved file.
+
+   _________________________
 
    _________________________
 

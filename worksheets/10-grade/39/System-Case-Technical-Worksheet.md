@@ -85,11 +85,11 @@ A **data mismatch** occurs when records that should agree show different values.
 
 ## Part 5 – Map the improved system (about 5 minutes)
 
-A system diagram shows the request, availability check, result and updated record. Include an error review route.
+A system diagram shows the request, current availability check, result and updated record. Checking availability and reserving the kit must be one indivisible step to prevent simultaneous conflicting confirmations. Include an error review route, preserve original records and log verified changes.
 
 **Do this:**
 
-1. Draw the four steps and an arrow to staff review if the records disagree.
+1. Draw the four steps, marking the indivisible check/reserve step, and an arrow to authorized staff review if records disagree.
 
    ```
    +-------------------------------------+

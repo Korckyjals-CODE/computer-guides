@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Decision models can help groups choose between alternatives. **Transparency** means explaining the rules, evidence and assumptions so that people can question the decision.
+**What you will learn:** **Decision models** represent alternatives, inputs and rules to help groups choose. **Transparency** means explaining the rules, evidence and assumptions so that people can question the decision.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ Imagine a school choosing a study platform. Relevant criteria include accessibil
 
 ## Part 3 – Use a model responsibly (about 5 minutes)
 
-Two platforms meet minimum requirements. A model scores access and privacy on a 1–5 scale, using score = access + 2 × privacy.
+Two platforms meet minimum requirements. A model scores access and privacy on a 1–5 scale (5 is strongest), using score = access + 2 × privacy.
 
 | Platform | Access | Privacy | Score |
 | --- | --- | --- | --- |
@@ -60,7 +60,7 @@ Two platforms meet minimum requirements. A model scores access and privacy on a 
 
 **Do this:**
 
-1. Which scores higher?
+1. Calculate both scores in the table. Which scores higher?
 
    _________________________
 
@@ -110,7 +110,7 @@ Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can identify decision criteria.
 - [ ] I can describe stakeholder needs.
-- [ ] I can test a model for bias.
+- [ ] I can identify a possible source of model bias.
 - [ ] I can protect private information.
 - [ ] I can explain an accountable decision.
 

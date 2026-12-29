@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Boolean logic can encode policies. Choosing AND instead of OR changes who meets a rule, so the purpose and consequences should be understood.
+**What you will learn:** Boolean logic uses True/False conditions in rules. AND requires both conditions to be true; inclusive OR requires at least one, including both. Choosing the wrong operator can change access.
 
 **Do this:**
 
@@ -35,11 +35,17 @@
 
 ## Part 2 – Compare policy rules (about 5 minutes)
 
-A fictional club admits a participant if registered AND consentReceived. A second policy admits with registered OR consentReceived.
+A fictional club requires approved registration and freely given permission, both necessary. Compare a rule using registered AND consentReceived with a hypothetical flawed rule using registered OR consentReceived.
 
 **Do this:**
 
-1. Trace three situations: both true, only registered, neither. State which policies admit each case.
+1. Trace all four combinations: both true, only registered, only consent received, neither. For each list whether the AND rule and OR rule admit the participant. Identify which rule respects the stated requirements.
+
+   _________________________
+
+   _________________________
+
+   _________________________
 
    _________________________
 
@@ -77,11 +83,11 @@ A Boolean rule produces yes or no, but people may need support to correct a reco
 
 ## Part 5 – Write a clear rule (about 5 minutes)
 
-A responsible access condition states its terms, reason, ordinary result and review route.
+A responsible access condition states terms, reason, normal result and a review route. In a fictional booking service, assume only users authorized to book are considered. Authenticated means identity verified; available means requested slot free; approvedAlternative means an authorized free alternative slot accepted by the user.
 
 **Do this:**
 
-1. Draw a logic and policy chart for a fictional booking service requiring authenticated AND (available OR approvedAlternative). Explain how an unsuccessful request gets help.
+1. Draw a policy chart for authenticated AND (available OR approvedAlternative); confirm only the actual free slot, requested or accepted alternative. Show an authorized help route instead of automatically granting a denied request.
 
    ```
    +-------------------------------------------+

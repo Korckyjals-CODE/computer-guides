@@ -9,7 +9,7 @@
 - I can compare size, quality and speed.
 - I can calculate improvement percentages.
 - I can apply mandatory constraints.
-- I can select and test a media optimization.
+- I can select an eligible media option and plan a test.
 
 ### Social
 - I can identify affected learners.

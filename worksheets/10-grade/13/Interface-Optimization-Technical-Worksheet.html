@@ -39,7 +39,22 @@
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
       @page { size: letter; margin: 0.5in; }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:22px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:42%}td:has(.fill-line) .fill-line{min-height:22px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}table{font-size:13px;table-layout:auto}th,td{padding:3px;overflow-wrap:normal;word-break:normal}th{min-width:42px}td:has(.fill-line){min-width:40px}}
+</style>
 </head>
 <body>
 
@@ -64,7 +79,7 @@
 
 <div class="part">
 <h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2>
-<p><strong>What you will learn:</strong> <strong>Interface optimization</strong> is improving a UI so users finish tasks faster, with fewer errors and less effort. Designers use <strong>Fitts's Law</strong>, <strong>Hick's Law</strong>, clear <strong>hierarchy</strong>, and <strong>performance</strong> improvements.</p>
+<p><strong>What you will learn:</strong> <strong>Interface optimization</strong> is improving a user interface (UI) so users finish tasks faster, with fewer errors and less effort. Designers use <strong>Fitts's Law</strong> (target size and distance), <strong>Hick's Law</strong> (number of choices), clear <strong>hierarchy</strong>, and <strong>performance</strong> improvements.</p>
 <p><strong>Do this:</strong></p>
 <ol>
 <li><strong>Name</strong> one interface you use often that you would improve.<br><span class="fill-line"></span></li>
@@ -73,24 +88,24 @@
 </div>
 <div class="part">
 <h2>Part 2 – Fitts and Hick <span class="time">(about 5 minutes)</span></h2>
-<p><strong>Fitts's Law</strong>: big, close targets are faster to hit. <strong>Hick's Law</strong>: more choices make decisions slower.</p>
+<p><strong>Fitts's Law</strong>: larger, closer targets generally take less time to point to. <strong>Hick's Law</strong>: more unfamiliar alternatives generally increase decision time when other conditions are similar.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> A page has 15 equal buttons. Users take longer to pick. The designer groups them into 4 clear sections.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> How does reducing choices speed users up?</p>
 <p><span class="fill-line"></span></p>
-<p><strong>Do this:</strong> Circle the faster design.</p>
+<p><strong>Do this:</strong> For each pair, circle Faster or Slower relative to the other design in that pair.</p>
 <table>
 <thead><tr><th>Design</th><th>Faster?</th></tr></thead>
 <tbody>
 <tr><td>Large Submit button near the form</td><td>Faster · Slower</td></tr>
 <tr><td>Tiny Submit button far away</td><td>Faster · Slower</td></tr>
 <tr><td>4 clear menu options</td><td>Faster · Slower</td></tr>
-<tr><td>20 unlabeled options</td><td>Faster · Slower</td></tr>
+<tr><td>20 equally unfamiliar menu options</td><td>Faster · Slower</td></tr>
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Visual hierarchy <span class="time">(about 5 minutes)</span></h2>
-<p><strong>Hierarchy</strong> shows what matters most using size, color, contrast, and position. The eye goes first to the biggest, boldest element.</p>
+<p><strong>Hierarchy</strong> shows what matters most using size, color, contrast, and position. A large, bold element often attracts attention first.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> In a sign-up form, the main button is large and colorful; Cancel is a plain link.</div>
 <p><strong>Critical thinking:</strong> What happens if everything is the same size and color?</p>
 <p><span class="fill-line"></span></p>
@@ -107,22 +122,22 @@
 </div>
 <div class="part">
 <h2>Part 4 – Performance <span class="time">(about 5 minutes)</span></h2>
-<p>Speed is part of the interface. <strong>Load time</strong>, <strong>lazy loading</strong>, and <strong>compressed images</strong> make pages feel faster.</p>
+<p>Speed is part of the interface. <strong>Load time</strong> measures how long a page takes to become usable. <strong>Lazy loading</strong> delays loading nonurgent content; <strong>compressed images</strong> reduce file size and can reduce load time.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> A page loads in 8 seconds. After compressing images, it loads in 2.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> Why do users leave slow pages?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong></p>
 <ol>
-<li><strong>Write</strong> two ways to make a web page load faster.<br><span class="fill-line"></span></li>
+<li><strong>Write</strong> two ways to make a web page load faster.<br><span class="fill-line"></span><span class="fill-line"></span></li>
 <li><strong>Circle</strong> the faster approach: Compress images · Use huge uncompressed photos</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – Before and after <span class="time">(about 5 minutes)</span></h2>
 <p>Interface optimization improves the steps, visibility and response speed of a task. A measurement can show whether a change helps.</p>
 <p><strong>Do this:</strong> Draw a cluttered screen and an optimized version with labels.</p>
 <div class="sketch-box"></div>
-<p>Write the metric you would measure to prove it is better.</p>
+<p>Write the metric you would measure to test whether it is better.</p>
 <p><span class="fill-line"></span></p>
 </div>
 <div class="part checklist-wrapper">

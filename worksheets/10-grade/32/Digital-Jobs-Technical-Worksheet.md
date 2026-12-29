@@ -33,7 +33,7 @@
 
 ## Part 2 – Match roles to tasks (about 5 minutes)
 
-A data assistant organizes information, a web designer plans interfaces, and a technical support worker helps users diagnose and resolve routine technology problems.
+A data assistant organizes information, a web designer plans **interfaces** (screens and controls users interact with), and a technical support worker helps users diagnose and resolve routine technology problems.
 
 **Real-life scenario:** A fictional community library updates its digital services.
 
@@ -45,7 +45,7 @@ A data assistant organizes information, a web designer plans interfaces, and a t
 
 **Do this:**
 
-1. Match each task with one of the three roles.
+1. Match each task. Write D (data assistant), W (web designer) or T (technical support worker).
 
 ---
 
@@ -85,7 +85,7 @@ Useful skill evidence shows what a person did and what result they achieved. A f
 
    _________________________
 
-2. Describe one way to verify that the work meets a requirement.
+2. Describe one observable check for each example, such as comparing table values with the source or confirming that labels are readable.
 
    _________________________
 

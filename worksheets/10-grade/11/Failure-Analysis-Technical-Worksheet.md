@@ -1,12 +1,12 @@
 # Failure Analysis: Technical Worksheet
 
-**Grade 10 · Worksheet · About 25 minutes**  
+**Grade 10 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -50,8 +50,8 @@ _________________________________________
 | Statement | S or C? |
 |-----------|---------|
 | The login page never loads | _____ |
-| DNS settings point to an unreachable server | _____ |
-| “Disk almost full” warning ignored for weeks | _____ |
+| Network settings point to an unreachable server | _____ |
+| A full disk prevents new files from being saved | _____ |
 | Files take minutes to open | _____ |
 
 ---
@@ -62,15 +62,15 @@ Good analysis **isolates** factors: Does it happen on one device or many? One ac
 
 **Real-life scenario:** Only Room 12 cannot print. Rooms 11 and 13 work. The shared printer is online. Someone swapped Room 12's network cable yesterday during a desk move.
 
-**Critical thinking:** Which clue most strongly points you toward the cable or local connection first? Why?
+**Critical thinking:** Which clues suggest a local connection issue? Why is the cable only a possible cause?
 
 _________________________________________
 
 **Do this:** List three questions you would ask to isolate a “Wi-Fi keeps dropping” report.
 
-1. _________________________
-2. _________________________
-3. _________________________
+Question 1: _________________________
+Question 2: _________________________
+Question 3: _________________________
 
 ---
 
@@ -78,14 +78,14 @@ _________________________________________
 
 Failures may be **hardware** (physical parts), **software** (apps/OS), **configuration**, or **human process** (wrong steps). Writing a short **incident note**—what happened, evidence, likely cause, fix, prevention—turns a one-off repair into organizational learning.
 
-**Real-life scenario:** A club laptop overheats and shuts down. Dust blocks the vents (hardware/environment). Fans spin at 100%. After cleaning, the team also writes: “Monthly vent check; don't block side vents with binders.”
+**Real-life scenario:** A club laptop overheats and shuts down. Dust blocks the vents (hardware/environment). Fans spin at 100%. After authorized staff safely clean the vents, the team also writes: “Monthly vent check; don't block side vents with binders.”
 
 **Do this:** Classify each failure mainly as **Hardware**, **Software**, or **Process** (best fit).
 
 | Failure | Category |
 |---------|----------|
-| App crashes after a rushed update with no test | _____ |
-| Frayed power cable arcs and cuts power | _____ |
+| An app has a coding error that causes a crash | _____ |
+| A damaged power cable cuts power (stop use and tell authorized staff) | _____ |
 | Two people overwrite the same file because there is no naming rule | _____ |
 
 **Write a 3-line incident note** for one failure from Part 1 (symptom / likely cause / prevention).
@@ -103,10 +103,13 @@ An analysis flow separates evidence from possible causes so that the next test i
 1. **Draw a flow**: Observe symptom → Gather clues → Form hypothesis → Test/isolate → Fix → Document prevention.
 
 ```
-(Your sketch)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
-2. **Star the step** teams most often skip, and say why skipping it is costly.
+2. **Star a step** a team might skip, and say why skipping it is costly.
 
    _________________________
 

@@ -35,7 +35,7 @@
 
 ## Part 2 – Compare options (about 5 minutes)
 
-Imagine a login screen that uses a short PIN or a password. A short PIN may be convenient but requires strict attempt limits; longer passwords can be harder to remember.
+Imagine two approved sign-in designs: A uses a device-bound PIN (usable only on an approved device) with limited attempts and secure recovery; B uses a unique long password with a trusted password manager and secure recovery. Security depends on the full design, not length alone.
 
 **Do this:**
 
@@ -43,8 +43,8 @@ Imagine a login screen that uses a short PIN or a password. A short PIN may be c
 
    | Option | Benefit | Concern |
    | --- | --- | --- |
-   | PIN with attempt limits | _____ | _____ |
-   | Long password | _____ | _____ |
+   | Device-bound PIN | _____ | _____ |
+   | Unique long password | _____ | _____ |
 
 ---
 
@@ -69,9 +69,9 @@ A design can reduce risks through safe defaults, minimal data and visible choice
 
 **Do this:**
 
-1. Circle the safer rule: Show all private profiles publicly · Authenticate before showing private records.
+1. Circle the safer rule: Show all private profiles publicly · Verify identity and permission before showing private records.
 
-2. Discuss or reflect: When might a slightly slower interface be worthwhile?
+2. Explain when a slightly slower interface may be worthwhile to protect data or prevent errors.
 
    _________________________
 
@@ -83,7 +83,7 @@ A balanced recommendation explains the goal, comparison, concerns and safeguards
 
 **Do this:**
 
-1. Draw a decision card comparing convenience and security, with a review question.
+1. Draw a decision card for the two fictional sign-in designs: user needs, convenience, safeguards, one remaining risk and a review question. Do not include real credentials.
 
    ```
    +-------------------------------------------+

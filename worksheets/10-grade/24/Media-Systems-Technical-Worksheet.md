@@ -33,7 +33,7 @@
 
 ## Part 2 – The media path (about 5 minutes)
 
-A camera captures pixels; an encoder writes a file; storage holds it; a player decodes and displays it.
+A camera sensor measures light and creates image data (pixels, the small picture elements). An **encoder** represents the data in a file format; storage holds it; a player **decodes** (interprets) it and displays it.
 
 **Real-life scenario:** A science club records a 20-second silent video and wants to show it at a meeting.
 
@@ -56,7 +56,7 @@ A camera captures pixels; an encoder writes a file; storage holds it; a player d
 
 ## Part 3 – Capacity and rate (about 5 minutes)
 
-A bit rate measures bits per second. At a constant rate, file size in megabits = rate in megabits per second × duration in seconds. Divide by 8 for megabytes; ignore overhead.
+A **bit rate** measures bits per second. At a constant rate, file size in megabits = rate in megabits per second × duration in seconds. Divide by 8 for megabytes (MB); ignore extra data such as file headers.
 
 | Version | Rate (Mb/s) | Duration (s) |
 | --- | --- | --- |
@@ -79,9 +79,9 @@ A bit rate measures bits per second. At a constant rate, file size in megabits =
 
 ## Part 4 – Identify a bottleneck (about 5 minutes)
 
-A bottleneck limits flow. When incoming data arrives faster than an output can handle, a backlog grows unless capacity, rate or scheduling changes.
+A **bottleneck** limits flow. When incoming data arrives faster than an output can handle, a backlog grows unless capacity, rate or scheduling changes.
 
-**Real-life scenario:** An encoder produces 6 Mb/s and a link sends 4 Mb/s. The queue starts empty.
+**Real-life scenario:** An encoder produces 6 Mb/s and a link sends 4 Mb/s. The waiting-data queue starts empty. Backlog = (input rate − output rate) × elapsed time in this model.
 
 **Do this:**
 
@@ -101,7 +101,7 @@ Connect the stages in order and mark where data is transformed, stored or viewed
 
 **Do this:**
 
-1. Draw a labeled path from camera to viewer. Mark one storage stage and one processing stage.
+1. Draw a labeled path from camera to viewer using capture → encoding → storage → transmission → decoding → display. Mark one storage stage and one processing stage.
 
    ```
    +-------------------------------------+

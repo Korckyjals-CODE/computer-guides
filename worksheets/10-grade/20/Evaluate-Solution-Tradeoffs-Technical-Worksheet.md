@@ -37,7 +37,7 @@
 
 ## Part 2 – Compare alternatives (about 5 minutes)
 
-Use consistent measurements. Lower time is better; higher accuracy is better. Accuracy percentage = correct ÷ total × 100. These fictional tests used 20 equal tasks.
+Use consistent measurements. Lower time is better; higher accuracy is better. Accuracy percentage = correct ÷ total × 100. Each fictional method was tested on the same 20 tasks.
 
 | Method | Mean time (min) | Correct of 20 |
 | --- | --- | --- |
@@ -61,7 +61,7 @@ Use consistent measurements. Lower time is better; higher accuracy is better. Ac
 
 ## Part 3 – Score against priorities (about 5 minutes)
 
-A **weighted score** multiplies each rating by its weight, then adds the products (higher is better). Use speed weight 2, accuracy weight 3, scale 1–5. Ratings: A=5,3; B=2,5; C=4,4.
+A **weighted score** multiplies each rating by its weight, then adds the products (higher is better). Use speed weight 2, accuracy weight 3, scale 1–5. Illustrative ratings (speed, accuracy): A=(5,3); B=(2,5); C=(4,4). Use these assigned ratings for the weighted score, not the raw time and accuracy values.
 
 **Do this:**
 
