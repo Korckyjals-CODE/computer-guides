@@ -52,6 +52,27 @@
     }
 
   @media print { .closing-block { break-inside: avoid; page-break-inside: avoid; } }
+@media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}
+ .intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}
+ li{margin:3px 0}.fill-line{min-height:25px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:40%}
+ td:has(.fill-line) .fill-line{min-height:25px}
+ .sketch-box{min-height:220px}
+ .checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}
+ .footer{margin-top:9px}
+ .closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}th,td{padding:4px;overflow-wrap:anywhere}}
 </style>
 </head>
 <body>
@@ -104,9 +125,9 @@
     </table>
   </div>
 
-  <div class="part">
+  <div class="part page-start">
     <h2>Part 3 – Borrow with care <span class="time">(about 5 minutes)</span></h2>
-    <p>When you <strong>borrow</strong> a device, treat it as carefully as if it were new. Return it charged enough to use, and in its place.</p>
+    <p>When you <strong>borrow</strong> a device, treat it as carefully as if it were new. Return it to its safe place. Tell an adult if it needs charging.</p>
     <div class="scenario-box">
       <strong>Real-life scenario:</strong> Diego borrows a classmate's headphones for listening time. He leaves them tangled on the floor. The next student trips on the cord.
     </div>
@@ -125,7 +146,7 @@
 
   <div class="part">
     <h2>Part 4 – If something goes wrong <span class="time">(about 5 minutes)</span></h2>
-    <p>Devices can drop, crack, or stop working. <strong>Telling the truth</strong> helps adults fix problems. Hiding a problem can make it worse for everyone.</p>
+    <p>A device may fall, crack, or stop working. Stop using it and tell an adult. <strong>Telling the truth</strong> helps adults fix problems. Hiding a problem can make it worse for everyone.</p>
     <div class="scenario-box">
       <strong>Real-life scenario:</strong> A class tablet slips from Sofia's hands onto a carpet. The screen still works, but a corner looks dented. Sofia is scared she will get in trouble.
     </div>
@@ -142,7 +163,7 @@
     </table>
   </div>
 
-  <div class="closing-block">
+  <div class="closing-block page-start">
 <div class="part">
     <h2>Part 5 – A sharing care sign <span class="time">(about 5 minutes)</span></h2>
     <p>A clear sign reminds everyone how to share safely.</p>
@@ -163,7 +184,7 @@
       <li>□ I know many devices are <strong>shared</strong> with family or classmates.</li>
       <li>□ I can <strong>ask</strong> before I use someone else's device.</li>
       <li>□ I can name steps for <strong>borrowing</strong> with care.</li>
-      <li>□ I know to <strong>tell the truth</strong> if a device is hurt or wet.</li>
+      <li>□ I know to <strong>tell the truth</strong> if a device is damaged or wet.</li>
       <li>□ I can make a short sign about sharing care.</li>
     </ul>
     <p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p>

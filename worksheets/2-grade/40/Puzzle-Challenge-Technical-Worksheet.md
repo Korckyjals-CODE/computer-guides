@@ -25,7 +25,7 @@
 
 **Do this:**
 
-1. A rule says add 1 to a number. If the input is 4, write the output.
+1. A rule says add 1 to a number. The **input** is the starting number; the **output** is the answer. Start with 4. Write the output.
 
    _________________________
 
@@ -33,7 +33,7 @@
 
 ## Part 2 – Number puzzle (about 5 minutes)
 
-A pattern may repeat an operation. Example: start 1, add 2 each time, giving 1, 3, 5, 7. Use the new rule add 3 each time.
+A **number pattern** repeats the same calculation. Example: start 1, add 2 each time, giving 1, 3, 5, 7. Use the new rule add 3 each time.
 
 **Do this:**
 
@@ -48,7 +48,7 @@ A pattern may repeat an operation. Example: start 1, add 2 each time, giving 1, 
 
 ## Part 3 – Arrow puzzle (about 5 minutes)
 
-A token moves along boxes 1 to 7. R means one box right and L means one box left. Example: start 5, L, finish 4.
+A counter moves along this row: [1] [2] [3] [4] [5] [6] [7]. R means one box right (→). L means one box left (←). Example: start 5, L, finish 4.
 
 **Do this:**
 
@@ -68,7 +68,7 @@ A learner starts at box 4 and follows R L L. They say the finish is 5. Trace eac
 
 **Do this:**
 
-1. Write each position after the three moves.
+1. Write the three box numbers, one after each move.
 
    _________________________
 
@@ -80,7 +80,7 @@ A learner starts at box 4 and follows R L L. They say the finish is 5. Trace eac
 
 ## Part 5 – Make a puzzle (about 5 minutes)
 
-Draw a row of seven numbered boxes. Mark one start box and write four R or L moves that stay inside the row. Leave an answer space for a solver.
+Draw seven numbered boxes and mark a start box. Write four R or L moves. Keep every move inside the row. Leave a blank for the finish number.
 
 **Do this:**
 
@@ -94,7 +94,7 @@ Draw a row of seven numbered boxes. Mark one start box and write four R or L mov
    +-------------------------------------------+
    ```
 
-2. Write the expected finish separately for checking.
+2. Write the finish number below the card. Check each move again.
 
    _________________________
 
@@ -104,7 +104,7 @@ Draw a row of seven numbered boxes. Mark one start box and write four R or L mov
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I explain puzzle rules.
+- [ ] I follow a number rule.
 - [ ] I complete a number pattern.
 - [ ] I trace arrow instructions.
 - [ ] I correct a mistaken result.

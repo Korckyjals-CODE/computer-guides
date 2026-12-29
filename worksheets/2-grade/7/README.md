@@ -12,11 +12,11 @@
 - I can check my work.
 
 ### Social
-- I can group items fairly.
+- I can group shared items.
 - I can choose helpful labels.
 - I can keep private information safe.
 - I can cooperate on a shared task.
-- I can check that others can find items.
+- I can check whether a label fits an item.
 
 ## Files
 

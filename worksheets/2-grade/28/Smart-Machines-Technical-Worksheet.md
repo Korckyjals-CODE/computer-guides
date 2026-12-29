@@ -21,11 +21,11 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **smart machine** uses information to choose an action. Some use patterns from examples. A timer alone can follow a fixed rule without AI.
+**What you will learn:** A **smart machine** uses information to choose an action. Some **AI tools** (artificial intelligence) learn patterns from many examples, like pictures of circles and squares. A timer can follow one fixed rule without AI.
 
 **Do this:**
 
-1. Circle the device that uses examples: Clock that rings at noon · App trained on examples to group pictures by shape.
+1. Circle the device that uses examples: Clock that rings at noon · App that learned from pictures to group shapes.
 
 2. Name one kind of information a camera can collect.
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Input and output (about 5 minutes)
 
-An **input** is information a machine receives. An **output** is the result it gives. A picture sorter receives a picture and shows a label.
+An **input** is information a machine receives. An **output** is the result it gives. A picture sorter receives a picture and shows a label (a name for the picture). If it gets a picture of a spoon, the correct label is Spoon.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ An **input** is information a machine receives. An **output** is the result it g
 
 ## Part 3 – Follow a rule (about 5 minutes)
 
-An automatic lamp receives a light reading. Its rule is: dark means turn on, bright means turn off. This rule does not need AI.
+A lamp can read whether a room is dark or bright. Its rule is: dark means turn on, bright means turn off. This rule does not need AI.
 
 **Do this:**
 
@@ -68,25 +68,27 @@ An automatic lamp receives a light reading. Its rule is: dark means turn on, bri
 
 ## Part 4 – Check a pattern (about 5 minutes)
 
-A tool learned from examples of red apples and yellow bananas. A green apple may be a difficult example because its color is new.
+A tool learned from pictures of red apples and yellow bananas. It has never seen a green apple. It might guess wrong when an apple is green.
 
 **Do this:**
 
-1. Circle the fruit whose color was not shown for that type of fruit in the examples and may be harder to label: Yellow banana · Green apple.
+1. Circle the fruit with a new color in its group: Yellow banana · Green apple.
 
 2. Explain why showing green apples in the examples might help.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 5 – Plan a sorter (about 5 minutes)
 
-A picture sorter may group by shape instead of color.
+A picture sorter can group by shape, not color. A circle picture goes in the circle group; a triangle picture goes in the triangle group. A person checks whether its final group matches its shape.
 
 **Do this:**
 
-1. Draw a machine sorting pictures of triangles and circles. Label input and output. Draw two examples for each group.
+1. Label the three boxes Input, Circle and Triangle. Draw a new triangle in Input and two example shapes in each group. Draw an arrow from Input to the right group.
 
    ```
    +-------------------------------------------+
@@ -96,9 +98,11 @@ A picture sorter may group by shape instead of color.
    +-------------------------------------------+
    ```
 
-2. Write a way to check an output.
+2. Write how you can check that the input picture went to the right group.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -113,5 +117,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I design a useful machine.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Smart Machines (Technical). Central topic: Smart Machines. Main technology area: Smart machines.*

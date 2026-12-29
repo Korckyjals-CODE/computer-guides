@@ -39,7 +39,28 @@
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
       @page { size: letter; margin: 0.5in; }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}
+ .intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}
+ li{margin:3px 0}.fill-line{min-height:25px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:40%}
+ td:has(.fill-line) .fill-line{min-height:25px}
+ .sketch-box{min-height:220px}
+ .checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}
+ .footer{margin-top:9px}
+ .closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}th,td{padding:4px;overflow-wrap:anywhere}}
+</style>
 </head>
 <body>
 
@@ -74,7 +95,7 @@
 <div class="part">
 <h2>Part 2 – My own folder <span class="time">(about 5 minutes)</span></h2>
 <p>On shared computers, each student needs a folder. This keeps work from getting mixed up.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> Two students save a file with the same name in the same folder. One file is lost.</div>
+<div class="scenario-box"><strong>Real-life scenario:</strong> Two students save a file with the same name in the same folder. One student chooses to replace the first file by mistake.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> How can students avoid this?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong> Circle <strong>Respectful</strong> or <strong>Not respectful</strong>.</p>
@@ -83,14 +104,14 @@
 <tbody>
 <tr><td>Use my own folder</td><td>Respectful · Not respectful</td></tr>
 <tr><td>Delete someone's file</td><td>Respectful · Not respectful</td></tr>
-<tr><td>Add my name to the file</td><td>Respectful · Not respectful</td></tr>
+<tr><td>Use my teacher-approved file label</td><td>Respectful · Not respectful</td></tr>
 <tr><td>Save over a classmate's work</td><td>Respectful · Not respectful</td></tr>
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Honest work <span class="time">(about 5 minutes)</span></h2>
-<p>Saved work shows what you did. We never put our name on another person's work.</p>
+<p>Saved work shows what you did. Be <strong>honest</strong>: never put your name on someone else's work. Give <strong>credit</strong> by saying who made it.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> Mia copies a friend's saved story and writes her own name.</div>
 <p><strong>Critical thinking:</strong> Why is that unfair?</p>
 <p><span class="fill-line"></span></p>
@@ -107,22 +128,22 @@
 </div>
 <div class="part">
 <h2>Part 4 – Backups and care <span class="time">(about 5 minutes)</span></h2>
-<p>We keep extra copies of important work. We ask a teacher before deleting anything.</p>
+<p>A <strong>backup</strong> is an extra copy of important work. We ask a teacher before deleting anything.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> Ben's file is deleted by mistake. Luckily a copy was saved.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> Why is a copy useful?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong></p>
 <ol>
-<li><strong>Write</strong> one thing you would ask a teacher before deleting.<br><span class="fill-line"></span></li>
+<li><strong>Write</strong> a question you could ask your teacher before deleting a file.<br><span class="fill-line"></span></li>
 <li><strong>Circle</strong> the best choice: Ask before deleting · Delete without asking</li>
 </ol>
 </div>
-<div class="part">
-<h2>Part 5 – Work I am proud of <span class="time">(about 5 minutes)</span></h2>
+<div class="part page-start">
+<h2>Part 5 – A safe shared folder plan <span class="time">(about 5 minutes)</span></h2>
 <p>Careful saving helps a group avoid losing work. Agree on where shared work belongs.</p>
-<p><strong>Do this:</strong> Draw one piece of work you saved and want to show with pride.</p>
+<p><strong>Do this:</strong> Draw a shared computer folder plan: one folder for Ana, one for Leo. Show where each person saves a drawing.</p>
 <div class="sketch-box"></div>
-<p>Write why you are proud of it.</p>
+<p>Write why separate folders help.</p>
 <p><span class="fill-line"></span></p>
 </div>
 <div class="part checklist-wrapper">

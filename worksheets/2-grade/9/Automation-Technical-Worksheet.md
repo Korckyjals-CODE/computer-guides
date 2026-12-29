@@ -39,17 +39,17 @@
 
 ## Part 2 – Notice a signal (about 5 minutes)
 
-A **sensor** notices something, like light or movement. It sends a signal to a machine. A light may turn on when a person walks nearby.
+A **sensor** notices something, like light or movement. It sends a signal to a machine. A light may turn on when a person walks nearby. A tap can sense a nearby hand. A night light can sense darkness. A door can sense motion.
 
 **Do this:**
 
-1. Match each signal to its machine.
+1. Circle the machine that uses each signal.
 
    | Signal | Machine |
    | --- | --- |
    | A hand comes near | Automatic tap · Clock |
    | Room becomes dark | Night light · Pencil |
-   | Toothbrush button is pressed | Electric toothbrush · Automatic tap |
+   | Motion near the entrance | Automatic door · Automatic tap |
 
 ---
 
@@ -75,9 +75,9 @@ A person can check whether a rule worked. If water keeps running, an adult shoul
 
 **Do this:**
 
-1. Circle a safe action: Tell an adult · Put objects in the tap.
+1. You move your hands away but the water keeps flowing. Circle a safe action: Tell an adult · Put objects in the tap.
 
-2. Discuss or think on your own: Why is it useful to stop the water when nobody needs it?
+2. Write one reason to stop water when nobody needs it.
 
    _________________________
 
@@ -85,11 +85,11 @@ A person can check whether a rule worked. If water keeps running, an adult shoul
 
 ## Part 5 – Draw the steps (about 5 minutes)
 
-A machine needs a signal, a rule and an action. We can show these with pictures and arrows.
+An automatic tap uses a sensor signal, a rule and an action. We can show these with pictures and arrows.
 
 **Do this:**
 
-1. Draw a hand, an automatic tap and water. Add arrows to show what happens.
+1. Draw two pictures in the box: the tap with hands near it and water flowing, then hands away and no water. Add an arrow between the pictures.
 
    ```
    +-------------------------------------------+
@@ -99,7 +99,7 @@ A machine needs a signal, a rule and an action. We can show these with pictures 
    +-------------------------------------------+
    ```
 
-2. Draw a small stop sign beside the tap when the hand leaves.
+2. Write the water states in order on the line: On or Off.
 
    _________________________
 
@@ -110,10 +110,10 @@ A machine needs a signal, a rule and an action. We can show these with pictures 
 Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can name an automatic action.
-- [ ] I can find a sensor.
-- [ ] I can explain a rule.
+- [ ] I can match sensor signals to machines.
+- [ ] I can show the tap rule with pictures.
 - [ ] I can predict a result.
-- [ ] I can name a safe stop.
+- [ ] I know to tell an adult if the tap does not stop.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

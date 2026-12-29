@@ -39,7 +39,28 @@
       .part, .scenario-box, .sketch-box, .checklist-wrapper { page-break-inside: avoid; break-inside: avoid; }
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}
+ .intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}
+ li{margin:3px 0}.fill-line{min-height:25px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:40%}
+ td:has(.fill-line) .fill-line{min-height:25px}
+ .sketch-box{min-height:220px}
+ .checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}
+ .footer{margin-top:9px}
+ .closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}th,td{padding:4px;overflow-wrap:anywhere}}
+</style>
 </head>
 <body>
 
@@ -75,7 +96,7 @@
 <h2>Part 2 – First, next, last <span class="time">(about 5 minutes)</span></h2>
 <p>The words <strong>first</strong>, <strong>next</strong>, and <strong>last</strong> tell the order of tasks.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> To make a drawing on a computer you open the program, then draw, then save.</div>
-<p><strong>Discuss with a partner or reflect in writing:</strong> What happens if you save before you draw?</p>
+<p><strong>Discuss with a partner or reflect in writing:</strong> If you save before drawing, why should you save again after drawing?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong> Circle the best choice in each row.</p>
 <table>
@@ -87,9 +108,9 @@
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Order matters <span class="time">(about 5 minutes)</span></h2>
-<p>Some tasks need another task to finish <strong>before</strong> they can start. We cannot wear shoes before socks.</p>
+<p>Some tasks need another task to finish <strong>before</strong> they can start. For a picture file, draw before saving the finished picture.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> A student turns off the computer before saving a file.</div>
 <p><strong>Critical thinking:</strong> What went wrong?</p>
 <p><span class="fill-line"></span></p>
@@ -98,8 +119,8 @@
 <table>
 <thead><tr><th>Sentence</th><th>Word</th></tr></thead>
 <tbody>
-<tr><td>We wash hands ... eating</td><td><span class="fill-line"></span></td></tr>
-<tr><td>We brush teeth ... breakfast</td><td><span class="fill-line"></span></td></tr>
+<tr><td>We open the drawing app ... drawing</td><td><span class="fill-line"></span></td></tr>
+<tr><td>We save the finished picture ... drawing it</td><td><span class="fill-line"></span></td></tr>
 <tr><td>Steps in the right ... help us</td><td><span class="fill-line"></span></td></tr>
 </tbody>
 </table>
@@ -107,19 +128,19 @@
 <div class="part">
 <h2>Part 4 – Fix the order <span class="time">(about 5 minutes)</span></h2>
 <p>When the order is wrong, the job does not work well. We can <strong>fix</strong> the order by moving steps.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> Steps: 3 Print, 1 Write, 2 Check. They are mixed up.</div>
-<p><strong>Discuss with a partner or reflect in writing:</strong> What is the right order?</p>
+<div class="scenario-box"><strong>Real-life scenario:</strong> The teacher wants a finished story. The mixed steps are: Print, Write, Check.</div>
+<p><strong>Discuss with a partner or reflect in writing:</strong> Which step checks for mistakes?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong></p>
 <ol>
-<li><strong>Write</strong> the numbers 1, 2, 3 in the right order.<br><span class="fill-line"></span></li>
+<li><strong>Write</strong> the three steps in the right order.<br><span class="fill-line"></span></li>
 <li><strong>Circle</strong> the right order: Write, check, print · Print, write, check</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – My steps <span class="time">(about 5 minutes)</span></h2>
 <p>Good order helps us finish tasks.</p>
-<p><strong>Do this:</strong> Draw three steps to make a sandwich in order.</p>
+<p><strong>Do this:</strong> Draw three boxes for making a picture on a computer. Show open, draw, and save in order with arrows.</p>
 <div class="sketch-box"></div>
 <p>Write which step is first.</p>
 <p><span class="fill-line"></span></p>

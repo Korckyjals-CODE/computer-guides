@@ -7,7 +7,7 @@
 ### Technical
 - I can name a need.
 - I can match features to jobs.
-- I can explain input and result.
+- I can show what goes into my tool and what comes out.
 - I can plan a simple test.
 - I can draw a useful tool.
 

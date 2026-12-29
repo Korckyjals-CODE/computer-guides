@@ -22,13 +22,13 @@
 
 ### Technical
 
-- I can state a clear goal.
+- I can identify a clear goal.
 
 - I can find a useful clue.
 
 - I can choose a safe step.
 
-- I can test one step at a time.
+- I can put safe test steps in order.
 
 - I can check whether I solved the problem.
 

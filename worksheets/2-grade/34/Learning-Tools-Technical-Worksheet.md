@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **learning tool** helps you learn. Books, paper, tablets and computers can all be learning tools. Digital activities can show questions and respond to answers.
+**What you will learn:** A **learning tool** helps you learn. Books, paper, tablets and computers can all be learning tools. A digital quiz can show questions and respond with **feedback** (a message about how you did).
 
 **Do this:**
 
@@ -41,7 +41,7 @@
 
 ## Part 2 – Match tools (about 5 minutes)
 
-A book can show a story. A whiteboard can display a diagram for a class. A digital quiz can show questions and respond to answers.
+A book can show a story. A whiteboard can display a diagram for a class. A digital quiz can show questions and respond to answers automatically (without waiting for a person).
 
 **Do this:**
 
@@ -74,13 +74,13 @@ An **input** is information you give a tool. An **output** is what the tool give
 
 ## Part 4 – Steps and feedback (about 5 minutes)
 
-**Feedback** tells how you did or what to try next. Read instructions before choosing an answer. A message “Try again” can help you revise.
+Feedback tells how you did or what to try next. A quiz asks you to spell CAT, but you type CT. It says “Try again”.
 
 **Do this:**
 
-1. Circle the useful next step: Close the activity immediately · Read the question again and try a new answer.
+1. Circle the useful next step: Close the activity immediately · Read the question and try again.
 
-2. Write why reading instructions first helps.
+2. Write the correct spelling.
 
    _________________________
 
@@ -92,7 +92,7 @@ Paper can help you practice without a device. A digital quiz can give automatic 
 
 **Do this:**
 
-1. Draw two ways to practice spelling: paper and a digital quiz. Label how each helps you learn.
+1. Draw two ways to practice spelling DOG: a paper word to copy and a digital quiz showing a question and feedback. Label Paper and Quiz.
 
    ```
    +-------------------------------------------+

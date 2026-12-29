@@ -1,12 +1,12 @@
 # Helping Others: Social Worksheet
 
-**Grade 2 · Worksheet · About 25 minutes**  
+**Grade 2 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -25,7 +25,7 @@
 
 **Do this:**
 
-1. **Write** a name of someone who helped you.
+1. **Write** one kind way a person can help with school work.
 
    _________________________
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Helping kindly (about 5 minutes)
 
-We help in a **kind** voice. We do not say “That is easy!”.
+We help in a **kind** voice. We do not say “That is easy!” to make a friend feel bad.
 
 **Real-life scenario:** A girl cannot find her file. Nobody helps.
 
@@ -48,7 +48,7 @@ _________________________________________
 | What we do | Kind? |
 |---|---|
 | Offer help | Kind · Not kind |
-| Say “That is easy!” | Kind · Not kind |
+| Say “That is easy! Why are you so slow?” | Kind · Not kind |
 | Show the way kindly | Kind · Not kind |
 | Ignore her | Kind · Not kind |
 
@@ -58,9 +58,9 @@ _________________________________________
 
 When we help, we learn too. Explaining makes us understand better.
 
-**Real-life scenario:** Eli explains to a friend how to print his name.
+**Real-life scenario:** Eli shows a friend how to find a saved drawing. Saying each step helps Eli remember the steps too.
 
-**Critical thinking:** What does Eli learn?
+**Critical thinking:** How does explaining help Eli remember?
 
 _________________________________________
 
@@ -100,10 +100,13 @@ _________________________________________
 
 A helper badge reminds us to be patient and kind. Good helpers make others feel safe to ask.
 
-**Do this:** Draw a badge for a good helper.
+**Do this:** Draw a helper badge with a picture of one kind help habit and a short word or label.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write why helpers are important.

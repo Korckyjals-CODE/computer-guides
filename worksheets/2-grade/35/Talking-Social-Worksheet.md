@@ -35,7 +35,7 @@
 
 ## Part 2 – Words and tone (about 5 minutes)
 
-Tone is how a message sounds. A calm voice can help people understand a request. Loud or angry words may hurt.
+**Tone** is how a message sounds to the listener. A calm voice can help people understand a request. Loud or angry words may hurt.
 
 **Do this:**
 
@@ -65,7 +65,7 @@ People may need time to think before answering. Listening and waiting are helpfu
 
 ## Part 4 – Privacy when talking (about 5 minutes)
 
-A recorded voice can identify someone. Ask permission from the person and get a trusted adult's guidance before recording or sharing their voice.
+A **voice recording** saves someone’s words. Ask the speaker and a trusted adult before recording or sharing it.
 
 **Do this:**
 
@@ -75,15 +75,17 @@ A recorded voice can identify someone. Ask permission from the person and get a 
 
    _________________________
 
+   _________________________
+
 ---
 
 ## Part 5 – Talk to help (about 5 minutes)
 
-Sometimes a classmate needs help understanding instructions. A calm explanation and a question can help.
+A classmate asks where to return books. The rule is: place books in the box near the door.
 
 **Do this:**
 
-1. Draw a three-scene comic: someone asks a question, the other person listens, and they check what the message means.
+1. Draw a three-scene comic: a classmate asks, a friend explains where books go, and the classmate points to the correct box.
 
    ```
    +-------------------------------------------+
@@ -93,7 +95,9 @@ Sometimes a classmate needs help understanding instructions. A calm explanation 
    +-------------------------------------------+
    ```
 
-2. Write one kind sentence to use.
+2. Write one kind sentence that tells where the books go.
+
+   _________________________
 
    _________________________
 

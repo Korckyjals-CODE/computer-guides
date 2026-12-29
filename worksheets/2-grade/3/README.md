@@ -16,7 +16,7 @@
 - I can ask before touching equipment.
 - I can share a device fairly.
 - I can protect school work.
-- I can plan a safe classroom activity.
+- I can make a fair classroom rule.
 
 ## Files
 

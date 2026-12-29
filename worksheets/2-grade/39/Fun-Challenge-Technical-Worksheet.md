@@ -37,15 +37,15 @@
 
 ## Part 2 – Pattern challenge (about 5 minutes)
 
-A repeating pattern has a small group that repeats. Example: star, star, moon, star, star, moon. A new pattern repeats a group of three shapes.
+A **pattern** repeats a small group in order. Example: star, star, moon, star, star, moon. A new pattern repeats a group of three shapes.
 
 **Do this:**
 
-1. Complete the new pattern.
+1. Draw or write the two missing shapes.
 
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |
-| Square | Circle | Circle | Square | _____ | _____ |
+| □ Square | ○ Circle | ○ Circle | □ Square | _____ | _____ |
 
 2. Write the three-shape repeating group.
 
@@ -55,7 +55,7 @@ A repeating pattern has a small group that repeats. Example: star, star, moon, s
 
 ## Part 3 – Move challenge (about 5 minutes)
 
-A token moves along numbered boxes 1 to 6. R means move one box right. L means move one box left. Example: start 2, R, finish 3.
+A counter moves along six boxes: [1] [2] [3] [4] [5] [6]. R means one box right (→). L means one box left (←). Example: start 2, R, finish 3.
 
 **Do this:**
 
@@ -79,7 +79,7 @@ A puzzle result can be checked one step at a time. A token starts at box 4 and f
 
    _________________________
 
-2. Write each position after each move in order.
+2. Write the three box numbers, one after each move.
 
    _________________________
 
@@ -91,7 +91,7 @@ A clear puzzle has a start, rules and a way to check the answer. Use the same si
 
 **Do this:**
 
-1. Draw six numbered boxes and mark a start position. Write three R or L moves that stay inside the row. Leave a space for the finish answer.
+1. Draw six numbered boxes. Mark one start box. Write three R or L moves. Keep each move inside the row. Leave a blank for the finish.
 
    ```
    +-------------------------------------------+
@@ -101,7 +101,7 @@ A clear puzzle has a start, rules and a way to check the answer. Use the same si
    +-------------------------------------------+
    ```
 
-2. Write the finish box separately to check your puzzle.
+2. Write the finish number below the card. Check it by moving one box at a time.
 
    _________________________
 

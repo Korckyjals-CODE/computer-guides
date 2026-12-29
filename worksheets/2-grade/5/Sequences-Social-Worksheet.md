@@ -21,11 +21,11 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** An orderly **sequence** can help classmates share a device and remember responsibilities.
+**What you will learn:** A **sequence** is a list of steps in order. It can help classmates share a device and remember what to do.
 
 **Do this:**
 
-1. Name one classroom routine you follow.
+1. Write one step in a classroom routine, such as sharing a computer.
 
    _________________________
 
@@ -37,7 +37,11 @@ Say hello, ask for a turn, wait until it is free and use the device. The order h
 
 **Do this:**
 
-1. Number the actions: use device, ask for turn, wait. Write 1, 2, 3.
+1. Write these actions in order: use device, ask for turn, wait.
+
+   _________________________
+
+   _________________________
 
    _________________________
 
@@ -45,11 +49,11 @@ Say hello, ask for a turn, wait until it is free and use the device. The order h
 
 ## Part 3 – Clean up (about 5 minutes)
 
-Save work, close the app and tidy the desk. If you tidy before saving, you may forget your work.
+In this class routine, save your own work, close the app and tidy the desk. If you tidy before saving, you may forget your work.
 
 **Do this:**
 
-1. Circle which should happen first: save · close the app.
+1. Circle which happens first: Save work · Close the app.
 
 ---
 
@@ -59,7 +63,7 @@ A friend may miss a step. A kind reminder helps without making them feel bad.
 
 **Do this:**
 
-1. Write a friendly sentence reminding someone to tidy a desk.
+1. Write a friendly reminder. Begin with “Please”.
 
    _________________________
 
@@ -71,7 +75,7 @@ People can understand a routine from drawings. Keep each action easy to recogniz
 
 **Do this:**
 
-1. Draw four simple pictures for the beginning, use, closing and cleaning of a shared computer station.
+1. Draw four pictures in order: ask for a turn, use the computer, save and close your work, tidy the desk. Add arrows.
 
    ```
    +-------------------------------------------+
@@ -88,7 +92,7 @@ People can understand a routine from drawings. Keep each action easy to recogniz
 Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can describe a shared routine.
-- [ ] I can wait for the next person's turn.
+- [ ] I can put steps for taking turns in order.
 - [ ] I can put cleanup actions in order.
 - [ ] I can help when a step is missed.
 - [ ] I can plan an orderly routine.

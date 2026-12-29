@@ -25,7 +25,7 @@
 
 **Do this:**
 
-1. Circle what helps a friend understand: Show them your clear sketch · Hide your drawing.
+1. Circle what helps a friend understand: Show them your clear drawing · Hide your drawing.
 
 2. Draw a simple picture of a pencil.
 
@@ -68,11 +68,13 @@ A sign can help people find materials. Use a large picture that shows the purpos
 
    _________________________
 
+   _________________________
+
 ---
 
 ## Part 4 – Give kind feedback (about 5 minutes)
 
-Helpful feedback says what works and suggests a change kindly.
+**Feedback** means words about someone’s work that help them improve. Say what you like and suggest a change kindly.
 
 **Do this:**
 
@@ -86,11 +88,11 @@ Helpful feedback says what works and suggests a change kindly.
 
 ## Part 5 – Draw a helpful sign (about 5 minutes)
 
-A drawing can help other learners know what to do.
+A sign can show new learners where to return crayons after drawing.
 
 **Do this:**
 
-1. Draw a sign for keeping art supplies tidy. Use a big picture and a short label that is easy to read.
+1. Draw a sign for the crayon box. Use a big crayon picture and copy the words Crayons Here.
 
    ```
    +-------------------------------------------+
@@ -100,7 +102,9 @@ A drawing can help other learners know what to do.
    +-------------------------------------------+
    ```
 
-2. Write one question to ask a viewer about your sign.
+2. Write one question you could ask to check if a viewer understands.
+
+   _________________________
 
    _________________________
 

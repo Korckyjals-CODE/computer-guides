@@ -25,9 +25,9 @@
 
 ### Technical worksheet
 
-- A **single click** selects.
-- A **double click** opens.
-- A **right click** shows a menu.
+- A **single click** often selects a desktop item.
+- A **double click** often opens a desktop file.
+- A **right click** often shows a menu.
 - Explain **drag and drop**.
 - Click slowly and gently.
 

@@ -39,7 +39,28 @@
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
       @page { size: letter; margin: 0.5in; }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}
+ .intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}
+ li{margin:3px 0}.fill-line{min-height:25px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:40%}
+ td:has(.fill-line) .fill-line{min-height:25px}
+ .sketch-box{min-height:220px}
+ .checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}
+ .footer{margin-top:9px}
+ .closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}th,td{padding:4px;overflow-wrap:anywhere}}
+</style>
 </head>
 <body>
 
@@ -64,7 +85,7 @@
 
 <div class="part">
 <h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2>
-<p><strong>What you will learn:</strong> When you save your work, the computer asks for a <strong>file name</strong>. A good name helps you <strong>find</strong> your work again later.</p>
+<p><strong>What you will learn:</strong> When you save a new file, the app may ask for a <strong>file name</strong>. A good name helps you <strong>find</strong> your work again later.</p>
 <p><strong>Do this:</strong></p>
 <ol>
 <li><strong>Write</strong> a name you could give to a story about a frog.<br><span class="fill-line"></span></li>
@@ -73,11 +94,11 @@
 </div>
 <div class="part">
 <h2>Part 2 – Saving with a name <span class="time">(about 5 minutes)</span></h2>
-<p>To save, you type a <strong>name</strong> and press <strong>Save</strong>. The name goes at the top of the box that opens.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> Eli saves a drawing but skips the name. The computer calls it “Untitled”.</div>
+<p>In a Save box, look for the File name field. Type a <strong>name</strong> and choose Save.</p>
+<div class="scenario-box"><strong>Real-life scenario:</strong> Eli saves a drawing with the offered name “Untitled”.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> What problem could this cause later?</p>
 <p><span class="fill-line"></span></p>
-<p><strong>Do this:</strong> Circle <strong>Helpful</strong> or <strong>Not helpful</strong>.</p>
+<p><strong>Do this:</strong> Circle <strong>Helpful</strong> or <strong>Not helpful</strong> for a folder of drawings. The pictures show a rainbow and a space trip.</p>
 <table>
 <thead><tr><th>Name</th><th>Helpful?</th></tr></thead>
 <tbody>
@@ -88,9 +109,9 @@
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – What goes in a name <span class="time">(about 5 minutes)</span></h2>
-<p>A name can use <strong>letters</strong>, <strong>numbers</strong>, and a dash. Some symbols are not allowed, like <strong>/</strong> or <strong>?</strong>.</p>
+<p>A Windows file name can use <strong>letters</strong>, <strong>numbers</strong>, and a dash. Windows does not allow symbols such as <strong>/</strong> or <strong>?</strong> in a file name.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> Mina types “Who?” as a name. The computer says the name is not allowed.</div>
 <p><strong>Critical thinking:</strong> What can she type instead?</p>
 <p><span class="fill-line"></span></p>
@@ -107,20 +128,20 @@
 </div>
 <div class="part">
 <h2>Part 4 – Same name, new name <span class="time">(about 5 minutes)</span></h2>
-<p>Two files in one folder cannot have exactly the same full filename, including its extension. We add a <strong>number</strong> to tell them apart, like Cat-1 and Cat-2.</p>
+<p>Two drawings of the same file type in one folder need different names, or one may replace the other. We add a <strong>number</strong> to tell them apart, like Cat-1 and Cat-2.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> Noah makes two drawings of the sun and wants both called Sun.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> What can he do?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong></p>
 <ol>
-<li><strong>Write</strong> two names for two sun drawings.<br><span class="fill-line"></span></li>
+<li><strong>Write</strong> two different names for two sun drawings.<br><span class="fill-line"></span></li>
 <li><strong>Circle</strong> the better pair: Sun-1 and Sun-2 · Sun and Sun</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – My file names <span class="time">(about 5 minutes)</span></h2>
 <p>A meaningful filename describes the work and helps distinguish different files.</p>
-<p><strong>Do this:</strong> Draw two files. Write a good name inside each file.</p>
+<p><strong>Do this:</strong> Draw two small rectangles to stand for two saved files. Write a clear file name inside each rectangle.</p>
 <div class="sketch-box"></div>
 <p>Write why the names are good.</p>
 <p><span class="fill-line"></span></p>

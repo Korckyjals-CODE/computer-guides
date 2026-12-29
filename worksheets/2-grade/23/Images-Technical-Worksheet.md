@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** An **image** is a visual representation of something. A photo captures a view with a camera; a drawing shows an idea using marks or shapes.
+**What you will learn:** An **image** is a picture that shows something. A **photo** is a picture made with a camera. A **drawing** is a picture made with lines or shapes.
 
 **Do this:**
 
@@ -43,22 +43,20 @@ Photos and drawings can show the same subject in different ways. A drawing may l
 
 **Do this:**
 
-1. Classify: a camera picture of a tree; a made-up sketch of a tree.
+1. Write Photo or Drawing in each row.
 
    | Example | Photo or drawing |
    | --- | --- |
    | Camera picture | _____ |
-   | Made-up sketch | _____ |
+   | Made-up picture drawn by hand | _____ |
 
-2. Explain which could show an imaginary tree.
-
-   _________________________
+2. Circle the clearer choice for making a made-up tree using shapes: Take a photo of a real tree · Draw a made-up tree.
 
 ---
 
 ## Part 3 – Shapes tell ideas (about 5 minutes)
 
-A symbol is a simple picture that represents an idea. A book symbol may mark the library; a cup may mark drinking water.
+A **symbol** is a simple picture that stands for an idea. A book symbol may mark the library; a cup may mark drinking water.
 
 **Do this:**
 
@@ -88,7 +86,7 @@ An image is clearer when the important parts stand out. More detail is not alway
    +-------------------------------------------+
    ```
 
-2. Write or draw where the sign tells someone to go.
+2. Write the direction your arrow points: Left or Right.
 
    _________________________
 
@@ -96,7 +94,7 @@ An image is clearer when the important parts stand out. More detail is not alway
 
 ## Part 5 – Design a useful image (about 5 minutes)
 
-Choose a goal and a few clear shapes. Test whether your picture tells the idea without a long explanation.
+A reading corner is a place to read books. A book symbol may show that idea. A second detail, like a chair, can help too.
 
 **Do this:**
 
@@ -110,7 +108,7 @@ Choose a goal and a few clear shapes. Test whether your picture tells the idea w
    +-------------------------------------------+
    ```
 
-2. Write how someone could recognize it.
+2. Write one detail in your sign that shows it is a reading corner.
 
    _________________________
 
@@ -127,6 +125,8 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can design an image that communicates.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 ---
 

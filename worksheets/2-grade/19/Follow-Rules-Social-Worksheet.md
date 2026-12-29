@@ -51,13 +51,13 @@ Two friends share a computer. A timer can tell them when to switch. Each friend 
 
 ## Part 3 – Protect private information (about 5 minutes)
 
-A **password** protects an account. A rule may say never share a password with another child. Ask a trusted adult if you are unsure.
+A **password** is a secret code that protects an account. Do not share a password, home address or phone number with anyone online. If a website or game asks, stop and ask a trusted adult.
 
 **Do this:**
 
 1. Circle the safe response when a game asks for a password: Tell a friend · Ask a trusted adult.
 
-2. Name one kind of information you should keep private.
+2. Name a kind of information to keep private. Do not write any real password, address or number.
 
    _________________________
 
@@ -69,7 +69,7 @@ Some messages may make us uncomfortable. A useful rule is to stop and tell a tru
 
 **Do this:**
 
-1. Circle the rule to follow: Tell an adult · Reply to a stranger.
+1. A strange message makes you uncomfortable. Circle the rule to follow: Tell an adult · Reply to the message.
 
 2. Discuss or think on your own: How does this rule help you?
 

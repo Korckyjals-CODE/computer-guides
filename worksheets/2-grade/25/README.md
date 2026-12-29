@@ -8,12 +8,12 @@
 - I can explain moving images.
 - I can identify a frame.
 - I can put a sequence in order.
-- I can explain how changes show motion.
+- I can choose the direction shown by a set of frames.
 - I can plan a short picture sequence.
 
 ### Social
 - I can choose useful moving images.
-- I can consider how viewers feel.
+- I can choose an action that helps a viewer understand.
 - I can recognize misleading order.
 - I can ask permission.
 - I can plan a fair story.

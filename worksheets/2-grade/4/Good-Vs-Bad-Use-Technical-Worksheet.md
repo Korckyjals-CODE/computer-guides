@@ -35,7 +35,7 @@ Water can damage electrical parts. Keep liquids away and use clean, dry hands.
 
 **Do this:**
 
-1. Circle: Dry hands · Wet hands.
+1. Circle the safe choice: Dry hands · Wet hands.
 
 2. Write why a cup should stay off a computer table.
 
@@ -49,7 +49,7 @@ A keyboard sends letters to the computer; a mouse controls the pointer. Gentle a
 
 **Do this:**
 
-1. Match the device to its action.
+1. Write Type letters or Move the pointer for each device.
 
    | Device | Action |
    | --- | --- |
@@ -74,7 +74,7 @@ Do not pull a cable or open a broken machine. Stop and ask an adult to check it.
 
 ## Part 5 – Plan a safe setup (about 5 minutes)
 
-A clear desk gives devices space and makes cables easier to keep safe.
+A clear desk gives devices space. Keep cables away from feet and drinks away from equipment.
 
 **Do this:**
 

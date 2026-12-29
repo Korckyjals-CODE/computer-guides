@@ -37,7 +37,11 @@ A task should have a beginning and a result. Opening a notebook comes before wri
 
 **Do this:**
 
-1. Number the steps: write name, open notebook, close notebook after writing.
+1. Write these steps in order: write name, open notebook, close notebook.
+
+   _________________________
+
+   _________________________
 
    _________________________
 
@@ -61,7 +65,7 @@ Compare the completed task with what it was meant to produce. Correct a missed s
 
 **Do this:**
 
-1. Draw a picture with two circles and one square. Count the shapes and write the total.
+1. Draw two circles and one square in the box. Write the total number of shapes inside the box.
 
    ```
    +-------------------------------------------+
@@ -77,7 +81,7 @@ Each step can be shown by a picture or a short instruction. The pictures can be 
 
 **Do this:**
 
-1. Draw three boxes for opening a folder, choosing a file and closing it. Add arrows in the correct order.
+1. A folder keeps files together. Draw three boxes: open a folder, open a file in it, close the file. Add arrows in order.
 
    ```
    +-------------------------------------------+

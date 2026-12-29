@@ -21,13 +21,13 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Images share ideas. Some pictures show real things; others are invented. A useful image can help people understand a message.
+**What you will learn:** An **image** is a picture. It can show real things or made-up things. A useful image can help people understand a message.
 
 **Do this:**
 
-1. Choose a helpful sign for a library: book symbol · confusing scribble.
+1. Circle a helpful sign for a library: a picture of a book · a scribble.
 
-2. Draw a symbol that helps a visitor.
+2. Draw a picture that helps a visitor find the library.
 
    ```
    +-------------------------------------------+
@@ -39,11 +39,11 @@
 
 ## Part 2 – Make signs clear (about 5 minutes)
 
-People may understand the same image differently. A familiar symbol and a short word can make a sign easier to understand.
+A **symbol** is a simple picture that stands for an idea. A book symbol can stand for a library. A familiar symbol and a short word can make a sign clear.
 
 **Do this:**
 
-1. Draw a sign for a place to recycle paper with a paper symbol and an arrow.
+1. Draw a sign pointing to a box for used paper. Draw a piece of paper and an arrow pointing toward the box.
 
    ```
    +-------------------------------------------+
@@ -53,13 +53,15 @@ People may understand the same image differently. A familiar symbol and a short 
 
 2. Write why a clear sign helps.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 3 – Respect ownership (about 5 minutes)
 
-Someone who makes a picture deserves respect. Ask permission before changing or sharing another person's work.
+Ask before changing or sharing a picture someone else made. If they say no, leave their picture alone.
 
 **Do this:**
 
@@ -73,7 +75,7 @@ Someone who makes a picture deserves respect. Ask permission before changing or 
 
 ## Part 4 – Protect private pictures (about 5 minutes)
 
-Photos can show personal information such as faces, names or home details. Ask a trusted adult before sharing pictures of people.
+Photos can show private things, like a face, name or home. Ask the person in a photo before sharing it. If they say no, do not share it. Ask a trusted adult for help.
 
 **Do this:**
 
@@ -81,7 +83,9 @@ Photos can show personal information such as faces, names or home details. Ask a
 
 2. Explain why the private photo should not be shared.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -91,7 +95,7 @@ Choose a message that helps rather than makes fun of someone. Use invented drawi
 
 **Do this:**
 
-1. Draw a poster showing how everyone can care for classroom materials. Include two simple symbols.
+1. Draw a poster with two helpful signs: a book going back on a shelf and a pencil going into a box.
 
    ```
    +-------------------------------------------+
@@ -118,6 +122,8 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can plan a helpful image.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 ---
 

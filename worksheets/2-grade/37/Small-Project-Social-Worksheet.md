@@ -74,11 +74,13 @@ A project message should be kind and clear. A sign for cleaning up can show wher
 
 **Do this:**
 
-1. Rewrite “You are messy!” as a kind instruction for putting books away.
+1. Change “You are messy!” to a kind request to put books in the box.
 
    _________________________
 
-2. Explain why the revised message is helpful.
+2. Write why the new message helps.
+
+   _________________________
 
    _________________________
 
@@ -86,11 +88,11 @@ A project message should be kind and clear. A sign for cleaning up can show wher
 
 ## Part 5 – Complete a useful project (about 5 minutes)
 
-Make a pretend library welcome sign for a new learner. It should use a book picture, a friendly message and a clear direction or arrow.
+The pretend library is to the right. Make a welcome sign with a book picture, a kind greeting and an arrow pointing right.
 
 **Do this:**
 
-1. Draw your finished sign. Include all three parts.
+1. Draw your sign. Add a book, the word Welcome and an arrow to the right.
 
    ```
    +-------------------------------------------+
@@ -104,6 +106,8 @@ Make a pretend library welcome sign for a new learner. It should use a book pict
 
    _________________________
 
+   _________________________
+
 ---
 
 ## Part 6 – Check what you learned (about 2 minutes)
@@ -113,7 +117,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I choose a useful project goal.
 - [ ] I consider a viewer's needs.
 - [ ] I respect others' ideas.
-- [ ] I check a friendly message.
+- [ ] I write a friendly message.
 - [ ] I complete a helpful project.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **machine** helps us do a job. It uses energy supplied by a person, electricity or another source. Machines have parts that work together. A robot is a type of machine that follows instructions.
+**What you will learn:** A **machine** helps us do a job. It needs energy to work, like a push from a person or electricity. Its parts work together. A robot is a machine that can follow instructions.
 
 **Do this:**
 
@@ -39,11 +39,11 @@
 
 ## Part 2 – Parts have jobs (about 5 minutes)
 
-A wheel can help something move. A handle helps a person hold or move a machine. A switch can start or stop some powered machines.
+A **wheel** helps something roll. A **handle** helps a person hold or push it. A **switch** can start or stop some machines that use electricity.
 
 **Do this:**
 
-1. Match each job with wheel, handle or switch.
+1. Write Wheel, Handle or Switch in each row.
 
 | Job | Part |
 | --- | --- |
@@ -55,11 +55,11 @@ A wheel can help something move. A handle helps a person hold or move a machine.
 
 ## Part 3 – Input and output (about 5 minutes)
 
-An **input** is something supplied to a machine, such as a push or electrical energy. An **output** is what the machine produces or does. A person pushes a cart and the cart moves.
+An **input** is what goes into a machine to make it work, like a push or electricity. An **output** is what the machine does. A push makes a cart move. A crank is a handle you turn; turning a fan’s crank makes it move air. A fan that uses electricity also moves air when switched on.
 
 **Do this:**
 
-1. Write the expected output.
+1. Write Cart moves or Air moves for each input.
 
 | Input | Output |
 | --- | --- |
@@ -71,15 +71,17 @@ An **input** is something supplied to a machine, such as a push or electrical en
 
 ## Part 4 – Follow a machine action (about 5 minutes)
 
-Some machines have a control a person uses to start or stop them. A hand-operated fan turns when its crank is turned and stops when the person stops turning.
+A hand-operated fan needs a person to turn its crank to keep it moving. When the person stops turning, the fan slows down and then stops.
 
 **Do this:**
 
 1. Circle which action makes the hand-operated fan turn: Stop turning the crank · Turn the crank.
 
-2. Think: why might a machine stop when its energy supply stops?
+2. Write why this fan stops after the person stops turning its crank.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -112,9 +114,11 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can recognize a machine.
 - [ ] I can name useful machine parts.
 - [ ] I can explain an input and output.
-- [ ] I can trace a simple machine action.
+- [ ] I can tell what makes a machine work.
 - [ ] I can draw a machine.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Machines (Technical). Central topic: Machines. Main technology area: Machines, parts and jobs.*

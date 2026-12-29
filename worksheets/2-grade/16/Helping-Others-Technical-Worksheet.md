@@ -1,12 +1,12 @@
 # Helping Others: Technical Worksheet
 
-**Grade 2 · Worksheet · About 25 minutes**  
+**Grade 2 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -35,11 +35,11 @@
 
 ## Part 2 – Showing steps (about 5 minutes)
 
-A friend is stuck. We help by telling the **steps**: first, next, last.
+A friend is stuck. We help with one step at a time: first choose Save, next choose a folder and name, last choose Save in the box if it appears.
 
 **Real-life scenario:** Pablo does not know how to save his drawing.
 
-**Discuss with a partner or reflect in writing:** How can you help him?
+**Discuss with a partner or reflect in writing:** Write the first step that you can tell Pablo.
 
 _________________________________________
 
@@ -80,7 +80,7 @@ _________________________________________
 
 Friends can help with small things. For big problems, we ask the **teacher**.
 
-**Real-life scenario:** A screen turns black and the computer smells hot.
+**Real-life scenario:** A screen turns black and the computer smells hot. Stop using it, move away and tell the teacher. Do not touch any cords.
 
 **Discuss with a partner or reflect in writing:** Who must you tell?
 
@@ -88,7 +88,7 @@ _________________________________________
 
 **Do this:**
 
-1. **Write** who you tell.
+1. **Write** one warning you could tell the teacher.
 
    _________________________
 
@@ -100,13 +100,16 @@ _________________________________________
 
 You can help at a computer by **showing steps** with your hands and kind words. Helpers wait and explain slowly.
 
-**Do this:** Draw yourself helping a friend at a computer.
+**Do this:** Draw a friend working at a computer and a helper who points at Save. Show the friend using the mouse.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
-Write one kind word for a helper.
+Write the first saving step the helper says.
 
 _________________________
 

@@ -8,12 +8,12 @@
 - I spot risks around devices.
 - I choose safe actions for cables.
 - I check unexpected messages.
-- I use screen locks.
+- I can choose when to lock the screen or sign out.
 - I plan a safe workstation.
 
 ### Social
 - I recognize careful sharing.
-- I check unknown requests.
+- I can choose what to do about an unknown request.
 - I choose kind messages.
 - I ask permission.
 - I help others report concerns.

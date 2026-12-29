@@ -8,7 +8,7 @@
 - I can define audio.
 - I can identify a microphone.
 - I can identify a speaker.
-- I can order recording and playback.
+- I can order recording steps and choose playback controls.
 - I can draw an audio system.
 
 ### Social

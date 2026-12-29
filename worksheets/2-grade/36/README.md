@@ -5,7 +5,7 @@
 ## Learning objectives
 
 ### Technical
-- I identify a shared goal.
+- I name a task that helps a team.
 - I match team tasks and tools.
 - I order work steps.
 - I check shared work.

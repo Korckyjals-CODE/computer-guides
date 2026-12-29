@@ -21,11 +21,11 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Smart machines** can use information to give a result. A person chooses their job and checks their results.
+**What you will learn:** **Smart machines** are tools that use information to choose what to do. A person gives them a job and checks what they do. People, not machines, are responsible for decisions.
 
 **Do this:**
 
-1. Circle the thing that can take responsibility for its choices: A computer label · A person.
+1. Circle who should check a machine’s work: A person · Nobody.
 
 2. Write one way a machine could help in a library.
 
@@ -35,11 +35,11 @@
 
 ## Part 2 – What can go wrong? (about 5 minutes)
 
-A tool may group pictures by color but miss their shape. It cannot check every kind of mistake by itself.
+A tool may group objects by color, even when their shapes are different. Imagine it is supposed to sort leaves from balls, but it only checks color. A person can check its mistakes.
 
 **Do this:**
 
-1. A green ball goes into a box for green leaves. Circle a better response: Check the objects · Assume the tool is right.
+1. A tool puts a green ball in the leaf box. Circle a better response: Check the objects · Assume the tool is right.
 
 2. Write one difference between a ball and a leaf.
 
@@ -49,29 +49,29 @@ A tool may group pictures by color but miss their shape. It cannot check every k
 
 ## Part 3 – Check results (about 5 minutes)
 
-People can look for errors in a machine's output.
+People can check a machine’s **output** (the result it gives). Some mistakes are easy to see: a cube has flat sides, not a round shape. A teacher can help check a lamp or a strange screen request.
 
 **Do this:**
 
-1. Choose the safer response.
+1. Circle one helpful response in each row.
 
 | Situation | Circle one |
 | --- | --- |
 | A toy sorter labels a cube as round. | Keep the label / Check the shape |
-| A lamp stays off when the room is dark. | Tell a teacher / Ignore it |
+| A lamp that should turn on in the dark stays off. | Tell a teacher / Ignore it |
 | A screen shows an unknown request. | Enter details / Ask a trusted adult |
 
 ---
 
 ## Part 4 – Use only needed data (about 5 minutes)
 
-A shape sorter needs shape pictures, not names or home addresses.
+A shape sorter needs pictures of shapes, not names or home addresses. Keep passwords and private details to yourself.
 
 **Do this:**
 
 1. Circle the information needed: Home address · Picture of a triangle.
 
-2. Write one thing to keep private.
+2. Write the name of one TYPE of private information. Do not write any real private details.
 
    _________________________
 
@@ -83,7 +83,7 @@ People should decide whether a smart tool is useful and safe.
 
 **Do this:**
 
-1. Draw a machine that helps organize art supplies. Show a person checking its work.
+1. Draw a machine sorting pencils and erasers into two boxes. Draw a person checking where one pencil goes.
 
    ```
    +-------------------------------------------+
@@ -93,7 +93,7 @@ People should decide whether a smart tool is useful and safe.
    +-------------------------------------------+
    ```
 
-2. What information does it need?
+2. Write one kind of information it needs, such as pictures of pencils and erasers.
 
    _________________________
 
@@ -110,5 +110,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I plan helpful use.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Smart Machines (Social). Central topic: Smart Machines. Main technology area: Smart machines and people.*

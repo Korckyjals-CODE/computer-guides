@@ -25,17 +25,21 @@
 
 **Do this:**
 
-1. Circle which has an order: wash, dry, put away · three colors on a wall.
+1. Circle the sequence for cleaning a cup: Wash, dry, put away · Put away, wash, dry.
 
 ---
 
 ## Part 2 – Order matters (about 5 minutes)
 
-Changing the order can change the result. You must open a drawing before adding a shape.
+Changing the order can change the result. In this drawing app, open a drawing first. Add a shape. Save the changed drawing last.
 
 **Do this:**
 
-1. Number the steps: Save drawing, open drawing, add shape. Use 1, 2 and 3.
+1. Write the three steps in order: Save drawing, open drawing, add shape.
+
+   _________________________
+
+   _________________________
 
    _________________________
 
@@ -59,7 +63,7 @@ After following steps, compare the result with what you wanted.
 
 **Do this:**
 
-1. A picture should have one circle, then one square. Draw the result.
+1. Draw one circle on the left and one square on the right. Check that both shapes are there.
 
    ```
    +-------------------------------------------+
@@ -75,7 +79,7 @@ A sequence is easier to follow when its steps are short and clear.
 
 **Do this:**
 
-1. Draw four boxes showing how to open a notebook, draw a sun, check it and close the notebook.
+1. Draw four boxes showing how to open a notebook, draw a sun, check the sun and close the notebook. Add arrows to show the order.
 
    ```
    +-------------------------------------------+
@@ -91,7 +95,7 @@ A sequence is easier to follow when its steps are short and clear.
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can explain a sequence.
+- [ ] I can recognize a sequence.
 - [ ] I can put steps in order.
 - [ ] I can identify an omitted step.
 - [ ] I can check a result.

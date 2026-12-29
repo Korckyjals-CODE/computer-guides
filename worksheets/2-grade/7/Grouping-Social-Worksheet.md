@@ -35,7 +35,7 @@
 
 ## Part 2 – Make useful groups (about 5 minutes)
 
-Imagine classmates sharing a folder. Pictures, stories and math notes need separate, clear names.
+Imagine a shared computer folder where people keep class files. Pictures, stories and math notes need separate, clear folder names.
 
 **Do this:**
 
@@ -71,7 +71,7 @@ If two people use different names for the same group, friends may get confused. 
 
 1. Circle the better approach: Everyone guesses · Agree on the label.
 
-2. Discuss or think: How can you help someone who does not understand a label?
+2. A friend does not know where a math file goes. Write a helpful folder name.
 
    _________________________
 
@@ -83,7 +83,7 @@ Both paper files and digital files need good groups. Create labels that help the
 
 **Do this:**
 
-1. Draw a shelf with three labeled groups for class supplies or files.
+1. Draw a shelf with three labeled groups for class supplies. Show one item in each group.
 
    ```
    +-------------------------------------------+
@@ -93,7 +93,7 @@ Both paper files and digital files need good groups. Create labels that help the
    +-------------------------------------------+
    ```
 
-2. Write a way to check if a classmate can find things.
+2. Choose one item you drew. Write the label that helps someone find it.
 
    _________________________
 
@@ -103,11 +103,11 @@ Both paper files and digital files need good groups. Create labels that help the
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can group items fairly.
+- [ ] I can group shared items.
 - [ ] I can choose helpful labels.
 - [ ] I can keep private information safe.
 - [ ] I can cooperate on a shared task.
-- [ ] I can check that others can find items.
+- [ ] I can check whether a label fits an item.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

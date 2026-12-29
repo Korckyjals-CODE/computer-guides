@@ -39,7 +39,28 @@
       .part, .scenario-box, .sketch-box, .checklist-wrapper { page-break-inside: avoid; break-inside: avoid; }
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}
+ .intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}
+ li{margin:3px 0}.fill-line{min-height:25px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:40%}
+ td:has(.fill-line) .fill-line{min-height:25px}
+ .sketch-box{min-height:220px}
+ .checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}
+ .footer{margin-top:9px}
+ .closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}th,td{padding:4px;overflow-wrap:anywhere}}
+</style>
 </head>
 <body>
 
@@ -67,13 +88,13 @@
 <p><strong>What you will learn:</strong> Helping others makes our class a kind team. Helping is not doing the work for someone: it is <strong>supporting</strong> them.</p>
 <p><strong>Do this:</strong></p>
 <ol>
-<li><strong>Write</strong> a name of someone who helped you.<br><span class="fill-line"></span></li>
+<li><strong>Write</strong> one kind way a person can help with school work.<br><span class="fill-line"></span></li>
 <li><strong>Circle</strong> the kind way to help: Support a friend · Take over</li>
 </ol>
 </div>
 <div class="part">
 <h2>Part 2 – Helping kindly <span class="time">(about 5 minutes)</span></h2>
-<p>We help in a <strong>kind</strong> voice. We do not say “That is easy!”.</p>
+<p>We help in a <strong>kind</strong> voice. We do not say “That is easy!” to make a friend feel bad.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> A girl cannot find her file. Nobody helps.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> What can the class do?</p>
 <p><span class="fill-line"></span></p>
@@ -82,17 +103,17 @@
 <thead><tr><th>What we do</th><th>Kind?</th></tr></thead>
 <tbody>
 <tr><td>Offer help</td><td>Kind · Not kind</td></tr>
-<tr><td>Say “That is easy!”</td><td>Kind · Not kind</td></tr>
+<tr><td>Say “That is easy! Why are you so slow?”</td><td>Kind · Not kind</td></tr>
 <tr><td>Show the way kindly</td><td>Kind · Not kind</td></tr>
 <tr><td>Ignore her</td><td>Kind · Not kind</td></tr>
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Learning together <span class="time">(about 5 minutes)</span></h2>
 <p>When we help, we learn too. Explaining makes us understand better.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> Eli explains to a friend how to print his name.</div>
-<p><strong>Critical thinking:</strong> What does Eli learn?</p>
+<div class="scenario-box"><strong>Real-life scenario:</strong> Eli shows a friend how to find a saved drawing. Saying each step helps Eli remember the steps too.</div>
+<p><strong>Critical thinking:</strong> How does explaining help Eli remember?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Word bank:</strong> <em>help</em> · <em>explain</em> · <em>learn</em></p>
 <p><strong>Do this:</strong> Fill in the best word.</p>
@@ -117,10 +138,10 @@
 <li><strong>Circle</strong> the kind choice: It's OK, let's try again · Ha ha ha</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – Helper badge <span class="time">(about 5 minutes)</span></h2>
 <p>A helper badge reminds us to be patient and kind. Good helpers make others feel safe to ask.</p>
-<p><strong>Do this:</strong> Draw a badge for a good helper.</p>
+<p><strong>Do this:</strong> Draw a helper badge with a picture of one kind help habit and a short word or label.</p>
 <div class="sketch-box"></div>
 <p>Write why helpers are important.</p>
 <p><span class="fill-line"></span></p>

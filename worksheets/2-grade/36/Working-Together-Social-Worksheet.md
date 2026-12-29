@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Working together** means sharing ideas and effort. Different people can help in different ways, and everyone should have a chance to participate.
+**What you will learn:** **Working together** means sharing ideas and effort. People can help in different ways. Everyone should have a turn.
 
 **Do this:**
 
@@ -52,7 +52,7 @@ Two classmates need one mouse. They can take turns using it and plan on paper wh
 
 ## Part 3 – Helpful feedback (about 5 minutes)
 
-If a drawing is difficult to read, a teammate can explain what could improve. Feedback should describe the work, not insult the person.
+If a drawing is difficult to read, a teammate can explain what could improve. **Feedback** is a helpful comment about work, not an insult to the person.
 
 **Do this:**
 
@@ -80,15 +80,17 @@ Two learners want different pictures for a sign. They can compare both or combin
 
    _________________________
 
+   _________________________
+
 ---
 
 ## Part 5 – Plan fair participation (about 5 minutes)
 
-A fictional group makes an art-supply sign. One person draws, another adds words and another checks. Later they can switch tasks to learn other skills.
+A pretend group makes a crayon-box sign. One person draws, one writes CRAYONS and one checks it. Next time they swap jobs.
 
 **Do this:**
 
-1. Draw a three-person plan and show how tasks can rotate. Use made-up roles rather than real names.
+1. Draw three people and label their jobs: draw, write, check. Draw arrows to show how they swap jobs next time.
 
    ```
    +-------------------------------------------+

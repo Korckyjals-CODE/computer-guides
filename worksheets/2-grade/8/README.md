@@ -14,7 +14,7 @@
 ### Social
 - I can describe a helpful interface.
 - I can choose clear labels.
-- I can use safe prompts.
+- I can choose a safe action when a message asks for private details.
 - I can ask for help.
 - I can design a friendly screen.
 

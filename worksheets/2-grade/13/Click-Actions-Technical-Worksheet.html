@@ -39,7 +39,28 @@
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
       @page { size: letter; margin: 0.5in; }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}
+ .intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}
+ li{margin:3px 0}.fill-line{min-height:25px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:40%}
+ td:has(.fill-line) .fill-line{min-height:25px}
+ .sketch-box{min-height:220px}
+ .checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}
+ .footer{margin-top:9px}
+ .closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}th,td{padding:4px;overflow-wrap:anywhere}}
+</style>
 </head>
 <body>
 
@@ -64,16 +85,16 @@
 
 <div class="part">
 <h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2>
-<p><strong>What you will learn:</strong> A <strong>click</strong> is a quick press of a mouse button. Different clicks do different things: <strong>single click</strong> selects, <strong>double click</strong> opens, <strong>right click</strong> shows a menu, and <strong>drag</strong> moves things.</p>
+<p><strong>What you will learn:</strong> A <strong>click</strong> is a quick press of a mouse button. Different clicks do different things: on the desktop, a <strong>single click</strong> often selects, a <strong>double click</strong> often opens, a <strong>right click</strong> often shows a menu, and a <strong>drag</strong> can move things.</p>
 <p><strong>Do this:</strong></p>
 <ol>
-<li><strong>Write</strong> one thing on a computer you can open with a double click.<br><span class="fill-line"></span></li>
-<li><strong>Circle</strong> the click that usually opens a file: Single click · Double click</li>
+<li><strong>Write</strong> one thing on the desktop you can usually open with a double click.<br><span class="fill-line"></span></li>
+<li><strong>Circle</strong> the click that usually opens a desktop file: Single click · Double click</li>
 </ol>
 </div>
 <div class="part">
 <h2>Part 2 – Types of clicks <span class="time">(about 5 minutes)</span></h2>
-<p>A single click <strong>selects</strong> an item. A double click usually <strong>opens</strong> it. A right click opens a small <strong>menu</strong> with choices.</p>
+<p>On the desktop, press the left button once to select. Press it twice quickly to open a file. Press the right button to show a small <strong>menu</strong> of choices.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> Carlos single-clicks a folder and it turns blue. Then he double-clicks and it opens.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> Why do we need different kinds of clicks?</p>
 <p><span class="fill-line"></span></p>
@@ -81,13 +102,13 @@
 <table>
 <thead><tr><th>Action</th><th>Click type</th></tr></thead>
 <tbody>
-<tr><td>Choose a picture</td><td>Single · Double · Right</td></tr>
-<tr><td>Open a folder</td><td>Single · Double · Right</td></tr>
+<tr><td>Select a picture file on the desktop</td><td>Single · Double · Right</td></tr>
+<tr><td>Open a desktop folder</td><td>Single · Double · Right</td></tr>
 <tr><td>See a menu to copy</td><td>Single · Double · Right</td></tr>
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Drag and drop <span class="time">(about 5 minutes)</span></h2>
 <p>To <strong>drag</strong>, hold the left button down, move the mouse, then let go to <strong>drop</strong>. You can drag a file into a folder.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> Ruby drags her homework file into the folder named Homework.</div>
@@ -107,19 +128,19 @@
 <div class="part">
 <h2>Part 4 – Click practice (on paper) <span class="time">(about 5 minutes)</span></h2>
 <p>Practice makes clicks easier. Use slow, gentle clicks. If nothing happens, wait a moment before clicking again.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> Dan clicks five times quickly and opens five windows by accident.</div>
+<div class="scenario-box"><strong>Real-life scenario:</strong> Dan clicks the same button many times. Several windows open by accident.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> What should Dan do instead?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong></p>
 <ol>
-<li><strong>Draw</strong> the symbol for a single click (one tap) and a double click (two taps).<br><span class="fill-line"></span></li>
+<li><strong>Draw</strong> one dot for a single click and two dots close together for a double click.<br><span class="fill-line"></span></li>
 <li><strong>Circle</strong> the best habit: Click once, then wait · Click many times fast</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – My click map <span class="time">(about 5 minutes)</span></h2>
-<p>A single click normally selects an item, while a double click can open a desktop file. Different buttons may show different actions.</p>
-<p><strong>Do this:</strong> Draw a mouse. Label the left button, right button, and wheel. Add an arrow showing a drag.</p>
+<p>A single click normally selects an item, while a double click can open a desktop file. A mouse often has a left button, a right button and a wheel between them.</p>
+<p><strong>Do this:</strong> Draw a mouse. Label the left button, right button, and wheel. Draw a file and folder beside it. Add an arrow from the file to the folder to show a drag.</p>
 <div class="sketch-box"></div>
 <p>Write what you do when a click does not work.</p>
 <p><span class="fill-line"></span></p>
@@ -128,8 +149,8 @@
 <h2>Part 6 – Check what you learned <span class="time">(about 2 minutes)</span></h2>
 <p><strong>Checklist.</strong> Put a ✓ in the box when it is true for you.</p>
 <ul class="checklist">
-<li>□ I know a <strong>single click</strong> selects.</li>
-<li>□ I know a <strong>double click</strong> opens.</li>
+<li>□ I know a <strong>single click</strong> often selects on the desktop.</li>
+<li>□ I know a <strong>double click</strong> often opens a desktop file.</li>
 <li>□ I know a <strong>right click</strong> shows a menu.</li>
 <li>□ I can explain <strong>drag and drop</strong>.</li>
 <li>□ I click slowly and gently.</li>

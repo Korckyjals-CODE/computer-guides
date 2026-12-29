@@ -1,4 +1,4 @@
-# What Is Internet – Grade 2, Week 21
+# What Is the Internet – Grade 2, Week 21
 
 **Use:** Whenever the topic is taught, in two independent sessions. **Format:** Offline, pen and paper; about 25 minutes per worksheet. **Guidance:** Self-guided and self-contained, not tied to a computer project. Print on Letter paper without browser headers or footers.
 
@@ -7,7 +7,7 @@
 ### Technical
 - I can explain the Internet.
 - I know messages need connections.
-- I can tell a device from a web page.
+- I can recognize a web page.
 - I can explain sending and receiving.
 - I can draw a small network.
 
@@ -16,7 +16,7 @@
 - I can choose a useful activity.
 - I can communicate kindly.
 - I can keep information private.
-- I can ask for help online.
+- I can show when to ask a trusted adult for help.
 
 ## Files
 

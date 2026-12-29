@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **safe choice** reduces the chance of harm to a device or person. An unsafe choice may damage the device or allow someone else to access it.
+**What you will learn:** A **safe choice** keeps people and devices from harm. Hold a tablet with both hands so it does not fall. A cable can break if you carry a device by it.
 
 **Do this:**
 
@@ -29,17 +29,19 @@
 
 2. Explain why the other choice is risky.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 2 – Spot device risks (about 5 minutes)
 
-Keep devices on steady surfaces. Put drinks away from devices, and ask a trusted adult about a damaged cable.
+Put devices on steady tables. Keep drinks far away because a spill can damage a device. A tablet near the edge can fall. Do not touch broken cables; tell a trusted adult.
 
 **Do this:**
 
-1. Choose the safer action.
+1. Circle one safer action in each row.
 
 | Situation | Circle one |
 | --- | --- |
@@ -51,7 +53,7 @@ Keep devices on steady surfaces. Put drinks away from devices, and ask a trusted
 
 ## Part 3 – Watch the screen (about 5 minutes)
 
-An unexpected pop-up may ask you to click a button. The message might not be true. Ask before clicking unfamiliar links.
+A **pop-up** is a small window that appears on a screen. A prize message may be made up to trick you into clicking. Do not click. Ask a trusted adult.
 
 **Do this:**
 
@@ -59,33 +61,35 @@ An unexpected pop-up may ask you to click a button. The message might not be tru
 
 2. Write why a reward message might be misleading.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 4 – Lock the screen (about 5 minutes)
 
-A **screen lock** helps keep other people out of your session when you are away. Use it before leaving a shared device.
+A **screen lock** keeps other people from opening your work when you step away for a short time. Use your own secret sign-in to unlock it. When you finish using a shared device, sign out (end your sign-in on that device).
 
 **Do this:**
 
-1. Choose the safest action.
+1. Circle one safe action in each row.
 
 | Situation | Circle one |
 | --- | --- |
-| You leave a classroom computer | Lock screen / Leave it open |
-| You return to your own locked session | Use friend's password / Use your own sign-in |
+| You step away from a classroom computer for a moment | Lock screen / Leave it open |
+| You return to your own locked screen | Use friend's password / Use your own sign-in |
 | You finish using a shared device | Sign out / Leave account open |
 
 ---
 
 ## Part 5 – Safe workstation plan (about 5 minutes)
 
-Good workspace habits prevent accidents and unwanted access.
+A safe place to work has a steady desk, drinks away and a clear path. A locked screen protects work if you step away.
 
 **Do this:**
 
-1. Draw a workstation with a stable device, drink away from it and no cables in the walkway. Label three safe choices.
+1. Draw a safe computer desk. Show a device in the middle, a drink far away and a cable beside the wall. Label Desk, Drink, Cable.
 
    ```
    +-------------------------------------------+
@@ -95,9 +99,11 @@ Good workspace habits prevent accidents and unwanted access.
    +-------------------------------------------+
    ```
 
-2. What do you do before stepping away?
+2. Write what you do to protect your screen before stepping away for a moment.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -108,9 +114,11 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I spot risks around devices.
 - [ ] I choose safe actions for cables.
 - [ ] I check unexpected messages.
-- [ ] I use screen locks.
+- [ ] I can choose when to lock the screen or sign out.
 - [ ] I plan a safe workstation.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Spot Safe Choices (Technical). Central topic: Spot Safe Choices. Main technology area: Safe use of digital devices.*

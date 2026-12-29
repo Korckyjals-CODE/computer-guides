@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Tech jobs** involve using, making or maintaining technology. A programmer creates instructions for a computer and can use a computer to write these instructions. A designer plans how something looks or works.
+**What you will learn:** **Tech jobs** involve using, making or maintaining technology. A **programmer** creates instructions for a computer and can use a computer to write these instructions. A **designer** plans how something looks or works.
 
 **Do this:**
 
@@ -35,11 +35,11 @@
 
 ## Part 2 – Jobs and tools (about 5 minutes)
 
-A technician helps maintain devices. A designer can use drawing software. A programmer can use a code editor to write instructions.
+A **technician** checks and fixes devices. **Drawing software** is a program for making pictures. A **code editor** is a program for writing computer instructions.
 
 **Do this:**
 
-1. Write the matching letter. A: Drawing software. B: Code editor. C: Device checking tools.
+1. Write the matching letter. A: Drawing software. B: Code editor. C: Tools for checking devices.
 
 | Job | Tool letter |
 | --- | --- |
@@ -51,7 +51,7 @@ A technician helps maintain devices. A designer can use drawing software. A prog
 
 ## Part 3 – Steps at work (about 5 minutes)
 
-A designer can sketch an idea, create a digital version and check the result.
+A designer can **sketch** (draw a quick plan), make it on a computer and check it.
 
 **Do this:**
 
@@ -61,7 +61,7 @@ A designer can sketch an idea, create a digital version and check the result.
 | --- | --- |
 | Check the result | _____ |
 | Sketch idea | _____ |
-| Create digital version | _____ |
+| Make it on a computer | _____ |
 
 ---
 
@@ -75,7 +75,7 @@ A programmer can make instructions for a game. A technician can help a device wo
 
 | Task | Circle one |
 | --- | --- |
-| Write game instructions | Working game behavior / Painted wall |
+| Write game instructions | A game that follows rules / Painted wall |
 | Check a faulty tablet | Clean plate / Find a device problem |
 | Plan a menu screen | Clear buttons / Book shelf |
 
@@ -83,7 +83,7 @@ A programmer can make instructions for a game. A technician can help a device wo
 
 ## Part 5 – Design a tool (about 5 minutes)
 
-Technology jobs help solve problems. A library might need a clear screen that shows where books belong.
+Technology jobs help solve problems. A library needs a screen where a learner can choose to find or return a book.
 
 **Do this:**
 
@@ -97,7 +97,7 @@ Technology jobs help solve problems. A library might need a clear screen that sh
    +-------------------------------------------+
    ```
 
-2. Write one way to check if the buttons are clear.
+2. Write what a learner should see when choosing Find a book.
 
    _________________________
 

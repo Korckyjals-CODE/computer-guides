@@ -35,13 +35,15 @@
 
 ## Part 2 – Clear rules (about 5 minutes)
 
-A group plays a paper pattern game. The rule is to find the next shape. Everyone should see the same pattern and rule before starting.
+A group plays a paper shape game. The rule is to circle the shape with three straight sides. Everyone should see the same rule.
 
 **Do this:**
 
 1. Circle the fair choice: Hide the rule from one player · Show the rule to everyone.
 
-2. Explain why knowing the rule matters.
+2. Write why knowing the rule matters.
+
+   _________________________
 
    _________________________
 
@@ -49,7 +51,7 @@ A group plays a paper pattern game. The rule is to find the next shape. Everyone
 
 ## Part 3 – Helpful hints (about 5 minutes)
 
-A hint guides someone without giving the whole answer. A friend needs to find a shape with three sides.
+A **hint** helps someone think without giving the answer. A friend needs to find a shape with three sides.
 
 **Do this:**
 
@@ -77,15 +79,17 @@ A wrong answer can help someone learn. Check the rule again, try another idea an
 
    _________________________
 
+   _________________________
+
 ---
 
 ## Part 5 – Design a fair puzzle (about 5 minutes)
 
-Make a pretend paper puzzle that asks a learner to find one shape. Include a clear rule, large shapes and a helpful hint that does not reveal the answer.
+Make a paper puzzle with a triangle, square and circle. Use this rule: find the shape with four equal straight sides. A hint can be: Count the sides.
 
 **Do this:**
 
-1. Draw the puzzle card with three different shapes, a rule and a hint.
+1. Draw the 3 shapes. Write the rule and a hint on the card. Do not mark the answer.
 
    ```
    +-------------------------------------------+
@@ -95,7 +99,9 @@ Make a pretend paper puzzle that asks a learner to find one shape. Include a cle
    +-------------------------------------------+
    ```
 
-2. Explain how another learner can check the answer.
+2. Write the answer separately. Explain how to check it.
+
+   _________________________
 
    _________________________
 
@@ -109,7 +115,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I encourage others.
 - [ ] I give useful hints.
 - [ ] I handle mistakes calmly.
-- [ ] I design an inclusive puzzle.
+- [ ] I design a fair puzzle.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

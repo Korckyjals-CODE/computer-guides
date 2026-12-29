@@ -21,13 +21,13 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Audio** is sound used in a recording or sent by a device. A microphone picks up sound. A speaker or headphones play sound for us to hear.
+**What you will learn:** **Audio** is sound used in a recording or sent by a device. A **microphone** picks up sound. A **speaker** or headphones play sound for us to hear.
 
 **Do this:**
 
 1. Circle the device that plays sound: Speaker · Pencil.
 
-2. Draw a microphone.
+2. Draw a microphone or a simple shape labeled Microphone.
 
    ```
    +-------------------------------------------+
@@ -39,11 +39,11 @@
 
 ## Part 2 – Match the parts (about 5 minutes)
 
-A microphone changes sound into a signal a device can use. A recording device saves the audio. A speaker changes a signal back into sound.
+A microphone changes sound into a signal a device can use. A **recorder** saves the audio. A speaker changes a signal back into sound.
 
 **Do this:**
 
-1. Match each job with microphone, recorder or speaker.
+1. Write Microphone, Recorder or Speaker in each row.
 
 | Job | Part |
 | --- | --- |
@@ -71,11 +71,11 @@ A recording can store a spoken message. First start the recording, then say the 
 
 ## Part 4 – Play and check (about 5 minutes)
 
-Playback lets us listen to saved audio. A play button starts playback, pause stops it for a while and volume changes how loud it sounds.
+**Playback** means listening to saved audio. **Play** starts it, **Pause** stops it for a moment, and **Volume** changes how loud it sounds.
 
 **Do this:**
 
-1. Choose a control.
+1. Circle one control in each row.
 
 | Goal | Control |
 | --- | --- |
@@ -87,11 +87,11 @@ Playback lets us listen to saved audio. A play button starts playback, pause sto
 
 ## Part 5 – Draw an audio path (about 5 minutes)
 
-A microphone, recorder and speaker work together. Audio travels from a voice to the recorder, then from saved audio to a speaker.
+A voice makes sound. A microphone picks it up and sends a signal to the recorder. The recorder saves the audio. When you play it, the speaker makes sound again.
 
 **Do this:**
 
-1. Draw a microphone, a recording device and a speaker. Add arrows to show the sound being recorded and played.
+1. Draw a microphone, recorder and speaker, or use three simple shapes labeled Microphone, Recorder and Speaker. Add arrows to show how audio is recorded and played.
 
    ```
    +-------------------------------------------+
@@ -101,7 +101,7 @@ A microphone, recorder and speaker work together. Audio travels from a voice to 
    +-------------------------------------------+
    ```
 
-2. Think: why should you listen to a recording to check it?
+2. Write one thing to listen for when checking a recording, such as whether the words can be heard clearly.
 
    _________________________
 
@@ -114,9 +114,11 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can define audio.
 - [ ] I can identify a microphone.
 - [ ] I can identify a speaker.
-- [ ] I can order recording and playback.
+- [ ] I can order recording steps and choose playback controls.
 - [ ] I can draw an audio system.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Audio (Technical). Central topic: Audio. Main technology area: Audio recording and playback.*

@@ -35,7 +35,7 @@
 
 ## Part 2 – Identify a feature (about 5 minutes)
 
-A feature is something you notice. A leaf and a tree can both be plants, even if they look different.
+A feature is something you notice. A rose and a tree are both plants. A cat and a dog are both animals.
 
 **Do this:**
 
@@ -44,14 +44,14 @@ A feature is something you notice. A leaf and a tree can both be plants, even if
    | Item | Plant or animal? |
    | --- | --- |
    | Dog | _____ |
-   | Leaf | _____ |
+   | Rose | _____ |
    | Cat | _____ |
 
 ---
 
 ## Part 3 – Give groups names (about 5 minutes)
 
-A folder name tells you what belongs inside. A good name is short and matches the contents.
+A folder holds files. Its name tells you what belongs inside. A good name is short and matches the contents.
 
 **Do this:**
 
@@ -71,7 +71,9 @@ Things can belong to different groups when the rule changes. A small red toy bel
 
 1. Circle which feature joins a red ball and red cup: Color · Shape.
 
-2. Discuss or think: Could two blue cars be grouped by both color and type?
+2. Write two possible group names for two blue cars: one by color and one by type.
+
+   _________________________
 
    _________________________
 
@@ -83,7 +85,7 @@ Computers can group files to make them easier to find. Imagine three animal pict
 
 **Do this:**
 
-1. Draw two labeled boxes with three matching pictures in each.
+1. Draw two boxes labeled Animals and Vehicles. Draw three pictures that belong in each box.
 
    ```
    +-------------------------------------------+
@@ -93,7 +95,7 @@ Computers can group files to make them easier to find. Imagine three animal pict
    +-------------------------------------------+
    ```
 
-2. Write how you would check the groups.
+2. Check the six pictures. Write how you know the groups follow their labels.
 
    _________________________
 

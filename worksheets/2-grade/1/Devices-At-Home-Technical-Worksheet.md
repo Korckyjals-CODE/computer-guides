@@ -39,7 +39,7 @@
 
 ## Part 2 – Match jobs (about 5 minutes)
 
-A television shows pictures and sound, a phone makes calls and a calculator works with numbers.
+A television shows pictures and plays sound. A phone makes calls, a speaker plays sound, and a calculator works with numbers.
 
 **Do this:**
 
@@ -59,25 +59,27 @@ An **input** is something you give to a device, such as pressing a button. Its *
 
 **Do this:**
 
-1. Fill the missing result.
+1. Fill in the missing result. Imagine each device works correctly.
 
    | Device | Input | Output |
    | --- | --- | --- |
    | Lamp | Switch on | _____ |
-   | Remote-controlled TV | Press power button | _____ |
+   | TV | Press power button when off | _____ |
    | Calculator | Press 2 + 3 = | _____ |
 
 ---
 
 ## Part 4 – Choose a tool (about 5 minutes)
 
-Different tools have different jobs. A phone can take pictures and a camera can record pictures, but neither is needed to sweep a floor.
+Different tools have different jobs. A phone can make calls and take pictures. It has tools for both jobs. A broom is better for sweeping a floor.
 
 **Do this:**
 
 1. Circle the tool for taking a picture: Camera · Broom.
 
-2. Discuss or think on your own: why can one device have several jobs?
+2. Write two jobs a phone can do.
+
+   _________________________
 
    _________________________
 
@@ -85,7 +87,7 @@ Different tools have different jobs. A phone can take pictures and a camera can 
 
 ## Part 5 – Design and explain (about 5 minutes)
 
-A useful device has a purpose and controls that help someone use it.
+A useful device has a job and controls. A music player can have a Play button and a speaker for sound.
 
 **Do this:**
 

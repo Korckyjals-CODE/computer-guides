@@ -29,15 +29,17 @@
 
    _________________________
 
+   _________________________
+
 ---
 
 ## Part 2 – Choose materials (about 5 minutes)
 
-A paper guide needs paper, a pencil and clear labels or drawings. It does not need a computer. Labels explain what each picture means.
+A paper guide needs paper and a pencil. **Labels** are words next to a drawing. It does not need a computer. Labels explain what each picture means.
 
 **Do this:**
 
-1. Draw a pencil and an eraser. Add a short label to each.
+1. Circle the two materials you need: Paper · Pencil · Tablet. Draw a pencil and an eraser. Label each.
 
    ```
    +-------------------------------------------+
@@ -83,11 +85,11 @@ A supply guide should show the correct item and label. Imagine a picture of a pe
 
 ## Part 5 – Complete your project (about 5 minutes)
 
-Make a small guide to help learners find two classroom supplies. Your finished guide should have a title, two pictures and labels.
+Pencils go in the box on the left. Erasers go in the box on the right. Your guide needs a title, two pictures and labels.
 
 **Do this:**
 
-1. Draw the finished guide in this box. Check that each label matches its picture.
+1. Draw your guide in the box. Put pencils on the left and erasers on the right. Add labels and a title. Tick each label after you check it.
 
    ```
    +-------------------------------------------+
@@ -98,6 +100,8 @@ Make a small guide to help learners find two classroom supplies. Your finished g
    ```
 
 2. Write one way the guide helps a learner.
+
+   _________________________
 
    _________________________
 

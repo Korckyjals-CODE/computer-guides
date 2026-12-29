@@ -1,4 +1,6 @@
-# Keys Types – Worksheets (Grade 2, Week 12)
+# Types of Keys – Worksheets (Grade 2, Week 12)
+
+Topic Matrix entry: Keys types (displayed as Types of Keys).
 
 ## For the teacher
 

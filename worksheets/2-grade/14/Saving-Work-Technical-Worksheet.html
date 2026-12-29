@@ -39,7 +39,28 @@
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
       @page { size: letter; margin: 0.5in; }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}
+ .intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}
+ li{margin:3px 0}.fill-line{min-height:25px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:40%}
+ td:has(.fill-line) .fill-line{min-height:25px}
+ .sketch-box{min-height:220px}
+ .checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}
+ .footer{margin-top:9px}
+ .closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}th,td{padding:4px;overflow-wrap:anywhere}}
+</style>
 </head>
 <body>
 
@@ -73,23 +94,23 @@
 </div>
 <div class="part">
 <h2>Part 2 – Why we save <span class="time">(about 5 minutes)</span></h2>
-<p>If the computer turns off before you save, your work can be lost. Saving protects it.</p>
+<p>If the computer turns off before you save, your work can be lost. Saving keeps your latest saved changes; new changes can still be lost.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> Carlos writes a story. The power goes out. He did not save.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> What should Carlos do next time?</p>
 <p><span class="fill-line"></span></p>
-<p><strong>Do this:</strong> Circle <strong>Save now</strong> or <strong>Wait</strong>.</p>
+<p><strong>Do this:</strong> Circle <strong>Save now</strong> or <strong>Wait</strong>. Imagine an open file in a drawing app. Choose Save now only if changes are not saved yet; otherwise choose Wait.</p>
 <table>
 <thead><tr><th>Moment</th><th>Best choice</th></tr></thead>
 <tbody>
-<tr><td>You finished a drawing</td><td>Save now · Wait</td></tr>
-<tr><td>You wrote one line only and will stop</td><td>Save now · Wait</td></tr>
-<tr><td>Before turning the computer off</td><td>Save now · Wait</td></tr>
+<tr><td>You finished an unsaved drawing</td><td>Save now · Wait</td></tr>
+<tr><td>You changed a file and will stop</td><td>Save now · Wait</td></tr>
+<tr><td>You just saved; nothing changed</td><td>Save now · Wait</td></tr>
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Where to save <span class="time">(about 5 minutes)</span></h2>
-<p>Work can be saved in a <strong>folder</strong> on the computer or on a <strong>USB stick</strong>. A clear name helps you find it.</p>
+<p>Work can be saved in a <strong>folder</strong>, a place for files. A teacher may also use a <strong>USB stick</strong>, a small tool that stores files. A clear name helps you find it.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> Ruby saves her homework in the folder Homework, in a file named Story-Ruby.</div>
 <p><strong>Critical thinking:</strong> Why are folders and names useful?</p>
 <p><span class="fill-line"></span></p>
@@ -106,7 +127,7 @@
 </div>
 <div class="part">
 <h2>Part 4 – Save often <span class="time">(about 5 minutes)</span></h2>
-<p>Save <strong>early</strong> and save <strong>often</strong>. Many people press Ctrl + S as a shortcut.</p>
+<p>Save <strong>early</strong> and save <strong>often</strong>. In many Windows apps, hold Ctrl and press S to save. If a Save box opens, choose the teacher-approved folder and name your file.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> Dan works for 20 minutes without saving. The computer freezes.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> How often would you save?</p>
 <p><span class="fill-line"></span></p>
@@ -116,7 +137,7 @@
 <li><strong>Circle</strong> the best habit: Save every few minutes · Save only at the end</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – My saving plan <span class="time">(about 5 minutes)</span></h2>
 <p>Saving keeps a copy of your work that you can open later. Save again after making changes.</p>
 <p><strong>Do this:</strong> Draw a computer, a folder, and an arrow showing where your work goes.</p>

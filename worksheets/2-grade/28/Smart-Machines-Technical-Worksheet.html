@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Smart Machines: Technical Worksheet – 2</title><style>:root{--theme:#2d7a4a;--tint:#e3ede7}
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Smart Machines: Technical Worksheet – 2</title><style>
+:root {--theme:#2d7a4a;--tint:#e3ede7}
 * {box-sizing:border-box}
 body {font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;max-width:700px;margin:0 auto;padding:1rem 1.5rem;color:#1a1a1a;line-height:1.5;background:#fff}
 h1 {font-size:1.5rem;color:var(--theme);border-bottom:3px solid var(--theme);padding-bottom:.25rem;margin:0 0 .4rem}
@@ -8,39 +9,56 @@ h2 {font-size:1.1rem;color:var(--theme);margin:1rem 0 .45rem}
 .time {font-size:.85rem;font-weight:normal;color:#666}
 .intro-box {background:var(--tint);border-left:4px solid var(--theme);padding:.55rem .85rem;margin:.7rem 0}
 .intro-box ul {margin:.25rem 0 0 1.1rem;padding:0}
-.part {page-break-inside:avoid;break-inside:avoid}
+.part {break-inside:avoid;page-break-inside:avoid}
 p {margin:.35rem 0 .6rem}
 ol {margin:.3rem 0 .6rem;padding-left:1.5rem}
 ol li {margin:.35rem 0 .55rem}
-table {width:100%;border-collapse:collapse;margin:.55rem 0;font-size:.95rem;page-break-inside:avoid;break-inside:avoid}
-th,td {border:1px solid #bbb;padding:.4rem .55rem;text-align:left;vertical-align:top}
+table {width:100%;border-collapse:collapse;table-layout:fixed;margin:.55rem 0;font-size:.95rem;break-inside:avoid;page-break-inside:avoid}
+th,td {border:1px solid #888;padding:.4rem .5rem;text-align:left;vertical-align:top;overflow-wrap:anywhere}
 th {background:var(--tint)}
-td:has(.fill-line) {min-width:6rem}
-.fill-line {display:block;border-bottom:1px solid #999;min-height:1.65em;margin:.25rem 0}
-.sketch-box {border:2px solid #999;min-height:225px;margin:.5rem 0;background:#fafafa}
-.mini-sketch {min-height:78px;}
-.scenario-box {border-left:3px solid var(--theme);background:#f5f5f5;padding:.45rem .8rem;margin:.55rem 0}
-.student-info {display:grid;grid-template-columns:auto 1fr;gap:.15rem 1rem;align-items:baseline;margin:.65rem 0;padding:.5rem .8rem;background:#f5f5f5;border-radius:4px;font-size:.95rem}
+.choice-table th:first-child {width:46%}
+.option {display:block;margin:0 0 .2rem}
+.pixel-grid td {height:2.25em}
+.pixel-grid td:first-child,.pixel-grid th {text-align:center}
+.fill-line {display:block;border-bottom:1px solid #777;min-height:1.65em;margin:.18rem 0}
+table .fill-line {min-height:1.5em;margin:.05rem 0}
+.sketch-box,.panel {border:2px solid #777;background:#fafafa}
+.sketch-box {min-height:155px;margin:.5rem 0}
+.mini-sketch {min-height:110px}
+.large-sketch {min-height:185px}
+.panels {display:grid;gap:.45rem;margin:.45rem 0;break-inside:avoid}
+.panels-2 {grid-template-columns:repeat(2,minmax(0,1fr))}
+.panels-3 {grid-template-columns:repeat(3,minmax(0,1fr))}
+.panels-4 {grid-template-columns:repeat(4,minmax(0,1fr))}
+.panels-5 {grid-template-columns:repeat(5,minmax(0,1fr))}
+.panel {min-height:140px}
+.student-info {display:grid;grid-template-columns:auto minmax(0,1fr);gap:.15rem 1rem;align-items:baseline;margin:.65rem 0;padding:.5rem .8rem;background:#f5f5f5;border-radius:4px;font-size:.95rem}
 .student-info .fill-line {margin:0;min-height:1.3em}
 .checklist {list-style:none;padding-left:0;margin:.35rem 0}
-.checklist li {margin:.35rem 0}
-.footer {margin-top:.9rem;font-size:.8rem;color:#666;page-break-before:avoid;break-before:avoid}
+.checklist li {display:flex;align-items:flex-start;gap:.45rem;margin:.35rem 0}
+.box {display:inline-block;width:1em;height:1em;min-width:1em;border:1.5px solid #333;margin-top:.22em}
+.footer {margin-top:.9rem;font-size:.8rem;color:#555;break-before:avoid;page-break-before:avoid}
 .sheet {margin:0 auto}
-.picto-row {display:flex;gap:.6rem;margin:.5rem 0;align-items:stretch;break-inside:avoid}
-.choice {flex:1;min-width:0;border:2px solid #aaa;border-radius:6px;text-align:center;padding:.4rem .25rem;background:white}
-.choice svg {width:72px;height:72px;stroke:var(--theme);fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
-.choice .label {display:block;font-weight:600;font-size:1rem}
-.big-circle {display:inline-block;width:1.2em;height:1.2em;border:2px solid var(--theme);border-radius:50%;vertical-align:middle}
-.adapted .sketch-box {min-height:230px}
-.adapted h2 {margin:.7rem 0 .4rem}
+@media screen and (max-width:450px) {.panels-3,.panels-4,.panels-5{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @page {size:letter;margin:.5in}
-@media print {body{padding:.5rem} .sheet:first-child{line-height:1.38} .sheet:first-child h2{margin:.65rem 0 .35rem} .sheet:first-child .subtitle{margin-bottom:.4rem} .sheet:first-child .student-info{padding:.35rem .6rem;margin:.4rem 0} .sheet:first-child .intro-box{padding:.4rem .65rem;margin:.45rem 0} .sheet:first-child p{margin:.25rem 0 .45rem} .sheet:first-child ol{margin:.2rem 0 .35rem} .sheet:first-child ol li{margin:.2rem 0 .35rem} .sheet:first-child .fill-line{min-height:1.35em;margin:.12rem 0} .sheet:first-child th,.sheet:first-child td{padding:.28rem .45rem} .sheet:first-child table{margin:.35rem 0} .sheet:not(:last-child){break-after:page;page-break-after:always} h2{break-after:avoid;page-break-after:avoid} .intro-box,table,.part,.scenario-box,.sketch-box,.checklist-wrapper,.picto-row{break-inside:avoid;page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
-.medium-sketch{min-height:136px}.medium-sketch{min-height:136px}.medium-sketch{min-height:136px}.medium-sketch{min-height:136px}.medium-sketch{min-height:136px}</style></head><body>
-<div class="sheet"><h1>Smart Machines: Technical Worksheet</h1><p class="subtitle"><strong>Grade 2 · Worksheet · About 25 minutes</strong><br>Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.</p><div class="student-info"><strong>Name:</strong><span class="fill-line"></span><strong>Grade/Section:</strong><span class="fill-line"></span><strong>Date:</strong><span class="fill-line"></span></div><div class="intro-box"><strong>How to use this worksheet</strong><ul><li>Do the parts <strong>in order</strong> from top to bottom.</li><li>Each part has a <strong>time</strong> so you know how long to spend.</li><li>Read every instruction before you write. You can do this on your own.</li></ul></div><section class="part"><h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2><p><strong>What you will learn:</strong> A <strong>smart machine</strong> uses information to choose an action. Some use patterns from examples. A timer alone can follow a fixed rule without AI.</p><p><strong>Do this:</strong></p><ol><li>Circle the device that uses examples: Clock that rings at noon · App trained on examples to group pictures by shape.</li><li>Name one kind of information a camera can collect.<span class="fill-line"></span></li></ol></section>
-<section class="part"><h2>Part 2 – Input and output <span class="time">(about 5 minutes)</span></h2><p>An <strong>input</strong> is information a machine receives. An <strong>output</strong> is the result it gives. A picture sorter receives a picture and shows a label.</p><p><strong>Do this:</strong></p><ol><li>Complete the expected output if the picture sorter is correct.<table><thead><tr><th scope="col">Input</th><th scope="col">Expected output</th></tr></thead><tbody><tr><td>Picture of a spoon</td><td>Label: spoon</td></tr><tr><td>Picture of a cup</td><td><span class="fill-line"></span></td></tr><tr><td>Picture of a fork</td><td><span class="fill-line"></span></td></tr></tbody></table></li></ol></section>
-</div>
-<div class="sheet"><section class="part"><h2>Part 3 – Follow a rule <span class="time">(about 5 minutes)</span></h2><p>An automatic lamp receives a light reading. Its rule is: dark means turn on, bright means turn off. This rule does not need AI.</p><p><strong>Do this:</strong></p><ol><li>Write on or off.<table><thead><tr><th scope="col">Reading</th><th scope="col">Lamp</th></tr></thead><tbody><tr><td>Bright</td><td><span class="fill-line"></span></td></tr><tr><td>Dark</td><td><span class="fill-line"></span></td></tr><tr><td>Dark</td><td><span class="fill-line"></span></td></tr><tr><td>Bright</td><td><span class="fill-line"></span></td></tr></tbody></table></li></ol></section>
-<section class="part"><h2>Part 4 – Check a pattern <span class="time">(about 5 minutes)</span></h2><p>A tool learned from examples of red apples and yellow bananas. A green apple may be a difficult example because its color is new.</p><p><strong>Do this:</strong></p><ol><li>Circle the fruit whose color was not shown for that type of fruit in the examples and may be harder to label: Yellow banana · Green apple.</li><li>Explain why showing green apples in the examples might help.<span class="fill-line"></span></li></ol></section>
-</div>
-<div class="sheet"><section class="part"><h2>Part 5 – Plan a sorter <span class="time">(about 5 minutes)</span></h2><p>A picture sorter may group by shape instead of color.</p><p><strong>Do this:</strong></p><ol><li>Draw a machine sorting pictures of triangles and circles. Label input and output. Draw two examples for each group.<div class="sketch-box"></div></li><li>Write a way to check an output.<span class="fill-line"></span></li></ol></section>
-<section class="part checklist-wrapper"><h2>Part 6 – Check what you learned <span class="time">(about 2 minutes)</span></h2><p>Put a ✓ in the box when the statement is true for you.</p><ul class="checklist"><li>□ I identify inputs and outputs.</li><li>□ I distinguish rules and patterns.</li><li>□ I apply a simple rule.</li><li>□ I check a machine result.</li><li>□ I design a useful machine.</li></ul><p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p><p class="footer">Worksheet on Smart Machines (Technical). Central topic: Smart Machines. Main technology area: Smart machines.</p></section></div></body></html>
+@media print {
+body {padding:.35rem .5rem;line-height:1.38} h2{margin:.6rem 0 .35rem}
+.subtitle{margin-bottom:.4rem} .student-info{padding:.35rem .6rem;margin:.4rem 0}
+.intro-box{padding:.4rem .65rem;margin:.45rem 0} p{margin:.25rem 0 .45rem}
+ol{margin:.2rem 0 .35rem} ol li{margin:.2rem 0 .35rem}
+th,td{padding:.26rem .4rem} table{margin:.35rem 0}
+.fill-line{min-height:1.65em;margin:.12rem 0} table .fill-line{min-height:1.5em;margin:.05rem 0}
+.sheet:first-child{line-height:1.30}
+.sheet:first-child .intro-box{padding:.25rem .6rem;margin:.3rem 0}
+.sheet:first-child .student-info{padding:.25rem .6rem;margin:.3rem 0}
+.sheet:first-child .fill-line{min-height:1.5em;margin:.08rem 0}
+.sheet:first-child .student-info .fill-line{min-height:1.2em;margin:0}
+.sheet:not(:last-child){break-after:page;page-break-after:always}
+h2{break-after:avoid;page-break-after:avoid}
+.intro-box,table,.part,.sketch-box,.panels,.checklist-wrapper{break-inside:avoid;page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style></head><body>
+<div class="sheet"><h1>Smart Machines: Technical Worksheet</h1><p class="subtitle"><strong>Grade 2 · Worksheet · About 25 minutes</strong><br>Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.</p><div class="student-info"><strong>Name:</strong><span class="fill-line"></span><strong>Grade/Section:</strong><span class="fill-line"></span><strong>Date:</strong><span class="fill-line"></span></div><div class="intro-box"><strong>How to use this worksheet</strong><ul><li>Do the parts <strong>in order</strong> from top to bottom.</li><li>Each part has a <strong>time</strong> so you know how long to spend.</li><li>Read every instruction before you write. You can do this on your own.</li></ul></div><section class="part"><h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2><p><strong>What you will learn:</strong> A <strong>smart machine</strong> uses information to choose an action. Some <strong>AI tools</strong> (artificial intelligence) learn patterns from many examples, like pictures of circles and squares. A timer can follow one fixed rule without AI.</p><p><strong>Do this:</strong></p><ol><li>Circle the device that uses examples: Clock that rings at noon · App that learned from pictures to group shapes.</li><li>Name one kind of information a camera can collect.<span class="fill-line"></span></li></ol></section><section class="part"><h2>Part 2 – Input and output <span class="time">(about 5 minutes)</span></h2><p>An <strong>input</strong> is information a machine receives. An <strong>output</strong> is the result it gives. A picture sorter receives a picture and shows a label (a name for the picture). If it gets a picture of a spoon, the correct label is Spoon.</p><p><strong>Do this:</strong></p><ol><li>Complete the expected output if the picture sorter is correct.<table class="answer-table"><thead><tr><th scope="col">Input</th><th scope="col">Expected output</th></tr></thead><tbody><tr><td>Picture of a spoon</td><td>Label: spoon</td></tr><tr><td>Picture of a cup</td><td><span class="fill-line"></span></td></tr><tr><td>Picture of a fork</td><td><span class="fill-line"></span></td></tr></tbody></table></li></ol></section></div>
+<div class="sheet"><section class="part"><h2>Part 3 – Follow a rule <span class="time">(about 5 minutes)</span></h2><p>A lamp can read whether a room is dark or bright. Its rule is: dark means turn on, bright means turn off. This rule does not need AI.</p><p><strong>Do this:</strong></p><ol><li>Write on or off.<table class="answer-table"><thead><tr><th scope="col">Reading</th><th scope="col">Lamp</th></tr></thead><tbody><tr><td>Bright</td><td><span class="fill-line"></span></td></tr><tr><td>Dark</td><td><span class="fill-line"></span></td></tr><tr><td>Dark</td><td><span class="fill-line"></span></td></tr><tr><td>Bright</td><td><span class="fill-line"></span></td></tr></tbody></table></li></ol></section><section class="part"><h2>Part 4 – Check a pattern <span class="time">(about 5 minutes)</span></h2><p>A tool learned from pictures of red apples and yellow bananas. It has never seen a green apple. It might guess wrong when an apple is green.</p><p><strong>Do this:</strong></p><ol><li>Circle the fruit with a new color in its group: Yellow banana · Green apple.</li><li>Explain why showing green apples in the examples might help.<span class="fill-line"></span><span class="fill-line"></span></li></ol></section></div>
+<div class="sheet"><section class="part"><h2>Part 5 – Plan a sorter <span class="time">(about 5 minutes)</span></h2><p>A picture sorter can group by shape, not color. A circle picture goes in the circle group; a triangle picture goes in the triangle group. A person checks whether its final group matches its shape.</p><p><strong>Do this:</strong></p><ol><li>Label the three boxes Input, Circle and Triangle. Draw a new triangle in Input and two example shapes in each group. Draw an arrow from Input to the right group.<div class="panels panels-3"><div class="panel"></div><div class="panel"></div><div class="panel"></div></div></li><li>Write how you can check that the input picture went to the right group.<span class="fill-line"></span><span class="fill-line"></span></li></ol></section><section class="part checklist-wrapper"><h2>Part 6 – Check what you learned <span class="time">(about 2 minutes)</span></h2><p>Put a ✓ in the box when the statement is true for you.</p><ul class="checklist"><li><span class="box" aria-hidden="true"></span>I identify inputs and outputs.</li><li><span class="box" aria-hidden="true"></span>I distinguish rules and patterns.</li><li><span class="box" aria-hidden="true"></span>I apply a simple rule.</li><li><span class="box" aria-hidden="true"></span>I check a machine result.</li><li><span class="box" aria-hidden="true"></span>I design a useful machine.</li></ul><p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p><p class="footer">Worksheet on Smart Machines (Technical). Central topic: Smart Machines. Main technology area: Smart machines.</p></section></div>
+</body></html>
