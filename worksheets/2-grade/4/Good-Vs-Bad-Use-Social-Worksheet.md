@@ -31,15 +31,15 @@
 
 ## Part 2 – Use time well (about 5 minutes)
 
-A class has 20 minutes for one activity. Playing a different game leaves less time to learn.
+A class has 20 minutes for one activity. Playing a different game leaves less time to learn. To find the time left, subtract the game time from 20 minutes.
 
 **Do this:**
 
-1. If 5 minutes are spent on a game, how many minutes remain?
+1. If 5 minutes are spent on a game, how many minutes remain for class work?
 
    _________________________
 
-2. Explain why following the task matters.
+2. Write one reason to use the time for class work.
 
    _________________________
 
@@ -47,13 +47,13 @@ A class has 20 minutes for one activity. Playing a different game leaves less ti
 
 ## Part 3 – Respect work (about 5 minutes)
 
-A saved drawing belongs to its creator. Changing it without permission can upset them.
+Respect the work that another person made. Changing it without permission can upset them.
 
 **Do this:**
 
 1. Circle: Ask to edit it · Delete it.
 
-2. Write a polite request to see a drawing.
+2. Write a polite request to edit a drawing.
 
    _________________________
 
@@ -67,7 +67,7 @@ A new video or link may be unsuitable. Ask a teacher or trusted adult when unsur
 
 1. Choose: Open every link · Ask first.
 
-2. Describe one helpful thing to do if a friend is unsure.
+2. A friend sees a strange link. Write what you can tell them to do.
 
    _________________________
 
@@ -79,7 +79,7 @@ Fair rules give every student a chance. A good rule states an action and a reaso
 
 **Do this:**
 
-1. Draw or write a poster with one good-use rule and its reason.
+1. Draw a poster with one good-use rule. Write a short reason on the poster.
 
    ```
    +-------------------------------------------+

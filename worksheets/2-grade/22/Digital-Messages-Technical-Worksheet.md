@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **digital message** is information sent using electronic devices. It can be text, picture or sound. The device sends the message to a chosen receiver.
+**What you will learn:** A **digital message** is information sent using electronic devices. It can be text, picture or sound. The device sends the message to the chosen person or group.
 
 **Do this:**
 
@@ -39,7 +39,7 @@
 
 ## Part 2 – Parts of a message (about 5 minutes)
 
-A sender writes or records a message. The receiver is the person who gets it. The content is what it says or shows.
+The **sender** sends a message. The **receiver** gets it. The **content** is what the message says or shows.
 
 **Do this:**
 
@@ -55,23 +55,23 @@ A sender writes or records a message. The receiver is the person who gets it. Th
 
 ## Part 3 – Text, picture or sound (about 5 minutes)
 
-Different messages represent different things. Text uses letters, a picture uses an image, and a voice message uses recorded sound.
+A text message uses letters or words. A picture shows what something looks like. A sound message lets us hear a voice or other sound.
 
 **Do this:**
 
-1. Circle a suitable type for each goal.
+1. Circle one message type in each row.
 
    | Goal | Message type |
    | --- | --- |
    | Show a flower | Picture · Sound |
-   | Spell a name | Text · Sound only |
-   | Show how a bird sounds | Text only · Sound |
+   | Show the letters in a made-up name | Text · Sound only |
+   | Let someone hear a bird chirp | Text only · Sound |
 
 ---
 
 ## Part 4 – Send and check (about 5 minutes)
 
-Choose a receiver, compose a message, then send. A delivered symbol may indicate that the message reached the service or device. It does not always mean someone read it.
+Choose a receiver. Compose means make a message. Check the receiver and the content, then send it. Some apps show “Delivered” when a message arrives. That does not mean the person read it.
 
 **Do this:**
 
@@ -83,7 +83,7 @@ Choose a receiver, compose a message, then send. A delivered symbol may indicate
    | Choose receiver | _____ |
    | Compose | _____ |
 
-2. Circle what you should check before sending: Receiver · Desk color.
+2. Circle what you should check before sending: Receiver’s name · Desk color.
 
 ---
 
@@ -93,7 +93,7 @@ Sending a message takes a few steps. A simple diagram can show the person, devic
 
 **Do this:**
 
-1. Draw a phone sending a picture to another device. Add an arrow and a label for the content.
+1. Draw two phones. Put a small picture on each. Draw an arrow from the sender to the receiver. Label the picture as Content.
 
    ```
    +-------------------------------------------+
@@ -105,7 +105,9 @@ Sending a message takes a few steps. A simple diagram can show the person, devic
 
 2. Write one check to do before sending.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -117,9 +119,11 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can identify sender and receiver.
 - [ ] I can compare message types.
 - [ ] I can order sending steps.
-- [ ] I can check a result.
+- [ ] I can name a check before sending a message.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 ---
 

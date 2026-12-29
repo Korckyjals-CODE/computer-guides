@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Moving pictures can show stories, changes and real events. Their order helps people understand what happened. We should share images respectfully and honestly.
+**What you will learn:** **Moving images** are pictures shown one after another. They can show stories or real events. Keeping a real event in its true order helps people understand what happened.
 
 **Do this:**
 
@@ -39,7 +39,7 @@ Some viewers enjoy a fast sequence; others need more time. A pause or a clear de
 
 **Do this:**
 
-1. Choose the useful action.
+1. Circle one helpful action in each row.
 
 | Need | Choice |
 | --- | --- |
@@ -57,21 +57,23 @@ Imagine someone opens a gift. First the gift is wrapped, then the paper is remov
 
 1. Circle the true order: Gift visible, wrapped gift, remove paper · Wrapped gift, remove paper, gift visible.
 
-2. Think: why might someone misunderstand a video if its order changes?
+2. Write why the gift video could be confusing if the unwrapped gift appears first.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 4 – Ask and protect (about 5 minutes)
 
-Do not record another person without permission. Do not put their name or private information in a video without permission to share it.
+Ask before making a video of a person. If they say no, do not record them. Ask a trusted adult for help before sharing. Keep names and private details out of school videos.
 
 **Do this:**
 
 1. Circle a respectful action: Ask before filming · Film a friend in secret.
 
-2. Draw a reminder about permission.
+2. Draw someone asking before filming. Add a question mark or a speech bubble.
 
    ```
    +-------------------------------------------+
@@ -83,11 +85,11 @@ Do not record another person without permission. Do not put their name or privat
 
 ## Part 5 – Plan a fair story (about 5 minutes)
 
-A clear sequence presents a useful idea in an honest order. Adding a short description or caption can help people understand it.
+A clear story shows events in order. A **caption** is a short sentence about a picture. It can help a viewer understand.
 
 **Do this:**
 
-1. Draw a three-frame story of a fictional paper boat being made: start, middle, end. Use a brief description for one frame.
+1. Draw three pictures in order: a piece of paper, a person folding it, then a finished paper boat. On the Caption line, write a short sentence about the last picture.
 
    ```
    +-------------------------------------------+
@@ -97,7 +99,9 @@ A clear sequence presents a useful idea in an honest order. Adding a short descr
    +-------------------------------------------+
    ```
 
-2. Write one thing that makes your story respectful.
+   Caption: ________________________________________________________
+
+2. Write one way your story helps the viewer understand the event.
 
    _________________________
 
@@ -108,11 +112,13 @@ A clear sequence presents a useful idea in an honest order. Adding a short descr
 Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can choose useful moving images.
-- [ ] I can consider how viewers feel.
+- [ ] I can choose an action that helps a viewer understand.
 - [ ] I can recognize misleading order.
 - [ ] I can ask permission.
 - [ ] I can plan a fair story.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Moving Images (Social). Central topic: Moving Images. Main technology area: Moving images and responsible storytelling.*

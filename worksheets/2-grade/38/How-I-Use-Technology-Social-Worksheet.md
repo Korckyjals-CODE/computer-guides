@@ -25,9 +25,9 @@
 
 **Do this:**
 
-1. Circle the safe action: Use another person's device without asking · Ask permission first.
+1. Circle the helpful use of a tablet: Hide it · Read a story.
 
-2. Write a kind way to ask.
+2. Write another way a tablet can help someone.
 
    _________________________
 
@@ -35,13 +35,13 @@
 
 ## Part 2 – Permission and limits (about 5 minutes)
 
-A tablet belongs to a cousin. The cousin is in another room. Ask the owner and follow trusted adult guidance before using it.
+A tablet belongs to a cousin who is in another room. Wait and ask the cousin and a trusted adult before using it.
 
 **Do this:**
 
-1. Circle the respectful choice: Ask before using · Open it right away.
+1. Circle the respectful choice: Wait and ask · Open it right away.
 
-2. Explain why asking matters.
+2. Write a kind way to ask.
 
    _________________________
 
@@ -82,11 +82,11 @@ If a screen activity makes your eyes tired or you want to move, ask for an agree
 
 ## Part 5 – Trusted adults and privacy (about 5 minutes)
 
-A game asks for a home address to win a prize. Do not give private details or follow unexpected links. Ask a trusted adult.
+A game asks for a home address to win a prize. Your home address is private. Do not send it or open strange links. Ask a trusted adult.
 
 **Do this:**
 
-1. Draw a pretend day plan with a learning activity, a screen-free activity and a trusted adult helping with a confusing screen. No private details.
+1. Draw two parts of a day: a learning activity on a screen and a break away from screens. Add an adult helping when the game asks for an address. Do not write a real address.
 
    ```
    +-------------------------------------------+

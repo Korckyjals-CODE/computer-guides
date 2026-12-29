@@ -1,12 +1,12 @@
 # Naming Files: Social Worksheet
 
-**Grade 2 · Worksheet · About 25 minutes**  
+**Grade 2 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** When we share files, our **names** help others. A clear file name is a kind gesture for the person who opens it.
+**What you will learn:** When we share files, their **file names** help others find them. A clear file name is a kind gesture for the person who opens it.
 
 **Do this:**
 
@@ -35,9 +35,9 @@
 
 ## Part 2 – Naming for others (about 5 minutes)
 
-If you share a file, your friend must find it. A name like **Class Story** helps your friend know what it is.
+If you share a file, your friend must find it. A name like **Class Story** helps your friend know what it is. Use a label approved by your teacher; do not share personal details online.
 
-**Real-life scenario:** Ava sends a file called “aaaa” to a friend. Her friend does not open it.
+**Real-life scenario:** Ava sends a file called “aaaa” to a friend. Her friend cannot tell which story it is and does not open it.
 
 **Discuss with a partner or reflect in writing:** Why might her friend ignore it?
 
@@ -48,9 +48,9 @@ _________________________________________
 | Choice | Kind? |
 |---|---|
 | A clear name | Kind · Not kind |
-| A secret name | Kind · Not kind |
-| Name plus my name | Kind · Not kind |
-| No name at all | Kind · Not kind |
+| Random letters with no clue | Kind · Not kind |
+| Story plus an approved group label | Kind · Not kind |
+| A name that says nothing about the story | Kind · Not kind |
 
 ---
 
@@ -103,7 +103,10 @@ Clear file names make sharing easier and help team members respect the work of o
 **Do this:** Draw a poster with one naming rule for our class.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write your rule.

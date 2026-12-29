@@ -65,11 +65,11 @@ A device may hold someone else's work. Ask before closing, moving or deleting it
 
 ## Part 4 – Find a fair plan (about 5 minutes)
 
-A solution is fair when each person has a chance. A timer or a list can help two people take turns. Everyone should understand the rule.
+A solution is fair when each person has a chance. A timer or a list can help two people take turns. Everyone should understand the rule. Two friends agree to use the same amount of time for each turn.
 
 **Do this:**
 
-1. Write 1 or 2 for a fair order. Both need one turn.
+1. Write 1 by the friend who goes first and 2 by the other friend. Either friend may go first.
 
    | Person | Turn |
    | --- | --- |
@@ -84,11 +84,11 @@ A solution is fair when each person has a chance. A timer or a list can help two
 
 ## Part 5 – Make a help card (about 5 minutes)
 
-When a problem is hard to explain, draw a card showing the problem and who can help. Tell a trusted adult if something unsafe appears.
+When a problem is hard to explain, draw a card showing the problem and who can help. If a strange message asks you for a password, stop and tell a trusted adult.
 
 **Do this:**
 
-1. Draw a help card for a computer that will not show a picture. Include the device and a person who can help.
+1. Draw a help card for a computer showing a strange message. Include the screen, a stop sign, and a trusted adult who can help.
 
    ```
    +-------------------------------------------+

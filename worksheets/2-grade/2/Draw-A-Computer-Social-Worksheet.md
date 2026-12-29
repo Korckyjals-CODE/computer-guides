@@ -69,7 +69,7 @@ A public or family computer may be used by more than one person. Ask for a turn 
 
 ## Part 4 – Consider different people (about 5 minutes)
 
-A person may need bigger letters, a keyboard, a wheelchair-friendly desk or captions. We can make computers easier for more people to use.
+People may use computers in different ways. Larger text helps someone read small letters. Captions are words on a screen that show what people say. Give people enough time to read.
 
 **Do this:**
 
@@ -78,8 +78,8 @@ A person may need bigger letters, a keyboard, a wheelchair-friendly desk or capt
    | Need | Feature |
    | --- | --- |
    | Hard to see small text | Bigger text · Smaller text |
-   | Needs to read sound | Mute without text · Captions |
-   | Needs more time | Allow time · Rush |
+   | Cannot hear the words in a video | Captions · Mute without text |
+   | Needs more time | Rush · Allow time |
 
 ---
 
@@ -99,7 +99,7 @@ A drawing can show both the computer and the person who uses it. Include a safe 
    +-------------------------------------------+
    ```
 
-2. Discuss or think: write one detail that makes your drawing helpful.
+2. Write one detail that makes your drawing helpful.
 
    _________________________
 

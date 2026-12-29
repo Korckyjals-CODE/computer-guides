@@ -27,7 +27,7 @@
 
 1. Circle a tool that shows a picture to a class: Projector · Stapler.
 
-2. Name a tool used in a school office.
+2. Name one of the two tools described above.
 
    _________________________
 
@@ -51,16 +51,16 @@ A printer makes a paper result, a camera takes photos, a computer works with doc
 
 ## Part 3 – Input and result (about 5 minutes)
 
-A computer can send a picture to a projector. The teacher uses keys or clicks as input and students see the projected picture as output.
+A computer can send a picture to a projector. Input is what we give the computer, such as keys or clicks. Output is the result, such as a picture. A speaker plays the sound.
 
 **Do this:**
 
-1. Write the part or result.
+1. Write Keyboard, Projector or Speaker for each action.
 
    | Action | Part or result |
    | --- | --- |
    | Enter a word | _____ |
-   | See a large picture | _____ |
+   | Show a large picture to the class | _____ |
    | Send sound to class | _____ |
 
 ---
@@ -73,7 +73,7 @@ If the power fails, a teacher may use a book or the board instead of a projector
 
 1. Circle a tool without electricity: Whiteboard · Projector.
 
-2. Discuss or reflect: why should a teacher have another way to show a lesson?
+2. If the projector stops working, write one other way to show a lesson.
 
    _________________________
 
@@ -81,7 +81,7 @@ If the power fails, a teacher may use a book or the board instead of a projector
 
 ## Part 5 – Draw a learning setup (about 5 minutes)
 
-A drawing can show a computer, input controls and an output device connected conceptually.
+A drawing can show how information moves. A keyboard or mouse gives input to the computer. The computer sends a picture to the projector.
 
 **Do this:**
 

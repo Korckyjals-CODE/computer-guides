@@ -16,7 +16,7 @@
 - I encourage others.
 - I give useful hints.
 - I handle mistakes calmly.
-- I design an inclusive puzzle.
+- I design a fair puzzle.
 
 ## Files
 

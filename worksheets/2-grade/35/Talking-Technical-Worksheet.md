@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Talking** is a way to send a spoken message. A microphone can collect sound and a speaker can play sound. No recording or device is needed for this activity.
+**What you will learn:** **Talking** is a way to send a spoken message. A **microphone** collects sound. A **speaker** plays sound. No recording or device is needed for this activity.
 
 **Do this:**
 
@@ -39,7 +39,7 @@
 
 ## Part 2 – Tools for talking (about 5 minutes)
 
-A microphone collects sound. A speaker or headphones play sound. A screen can show written words alongside a spoken message.
+A microphone collects sound. A speaker or **headphones** play sound. A screen can show written words alongside a spoken message.
 
 **Do this:**
 
@@ -72,13 +72,13 @@ An **input** is information a device receives. An **output** is what it gives ba
 
 ## Part 4 – Check a message (about 5 minutes)
 
-A recorded message can be hard to understand if there is background noise. Speak clearly and check whether the intended words are understandable.
+A **recorded message** is sound saved to play later. Noise can make the words hard to hear. Imagine a message says “Return the book”.
 
 **Do this:**
 
-1. Circle a useful action: Speak clearly in a quiet space · Make as much background noise as possible.
+1. Circle the best way to record it: Speak clearly in a quiet place · Speak near loud music.
 
-2. Write one way to tell if a spoken message is clear.
+2. Write the item the message tells someone to return.
 
    _________________________
 
@@ -90,7 +90,7 @@ A pretend classroom tool can collect a spoken message, play it back and show a w
 
 **Do this:**
 
-1. Draw a screen with a microphone button, a listen button and a written label for a fictional message.
+1. Draw a screen with a microphone button, a listen button and the label Book reminder.
 
    ```
    +-------------------------------------------+
@@ -113,7 +113,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I identify spoken messages.
 - [ ] I match digital tools to tasks.
 - [ ] I distinguish input and output.
-- [ ] I check a message.
+- [ ] I recognize ways to make a message clear.
 - [ ] I design a simple speaking tool.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

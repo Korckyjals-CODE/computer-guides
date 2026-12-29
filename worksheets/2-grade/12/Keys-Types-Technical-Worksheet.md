@@ -1,12 +1,12 @@
-# Keys Types: Technical Worksheet
+# Types of Keys: Technical Worksheet
 
-**Grade 2 · Worksheet · About 25 minutes**  
+**Grade 2 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -61,7 +61,7 @@ _________________________________________
 
 **Real-life scenario:** Sam writes the date for today's worksheet. He presses **1**, then **2**. Those are number keys.
 
-**Critical thinking:** Can you write the number twelve with letter keys only? Why or why not?
+**Critical thinking:** Which keys make the digits 12? Why are letter keys not the same?
 
 _________________________________________
 
@@ -79,12 +79,12 @@ _________________________
 
 **Special keys** do jobs that are not typing a letter or a number. Common ones:
 
-- **Space bar** — makes a blank space between words  
-- **Enter** (or Return) — starts a new line  
-- **Backspace** — erases the last thing you typed  
-- **Shift** — helps make a capital letter when you hold it and press a letter key  
+- **Space bar** — makes a blank space between words<br>
+- **Enter** (or Return) — starts a new line<br>
+- **Backspace** — usually erases the character to the left of where you type<br>
+- **Shift** — helps make a capital letter when you hold it and press a letter key<br>
 
-**Real-life scenario:** Leo typed “ilike cats” with no spaces. He puts the cursor between “i” and “like”, then taps the **space bar**. Now it reads “i like cats”.
+**Real-life scenario:** Leo typed “ilike cats” with one space missing. The **cursor** is the line showing where you type. He moves it between “i” and “like”, then taps the **space bar**. Now it reads “i like cats”.
 
 **Discuss with a partner or reflect in writing:** Which special key would you use if you typed the wrong letter by mistake?
 
@@ -98,7 +98,7 @@ _________________________________________
 |-----|-------------|
 | Make a blank between words | _____ |
 | Start a new line | _____ |
-| Erase the last letter | _____ |
+| Erase a letter just typed | _____ |
 | Help make a capital letter | _____ |
 
 ---
@@ -112,10 +112,13 @@ Sorting keys by their jobs makes it easier to find the key you need.
 1. **Draw a simple keyboard** (a few rows of keys is enough). Label at least one **letter key**, one **number key**, and one **special key**.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
-2. **Write one sentence** naming the three key types you labeled.
+2. **Write one job** for your special key.
 
    _________________________
 
@@ -135,4 +138,4 @@ When all boxes are checked, you have reviewed the main ideas from this worksheet
 
 ---
 
-*Worksheet on Keys Types (Technical). Central topic: Keys types. Main technology area: Keyboard and input devices.*
+*Worksheet on Types of Keys (Technical). Central topic: Types of Keys. Main technology area: Keyboard and input devices.*

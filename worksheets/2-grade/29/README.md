@@ -5,7 +5,7 @@
 ## Learning objectives
 
 ### Technical
-- I recognize approved websites.
+- I can choose a website a trusted adult recommends.
 - I know a secure connection is not proof of trust.
 - I avoid unknown pop-ups.
 - I keep passwords private.

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Buying** involves making a choice about money. A need is something important; a want is something we would like. People can think before spending.
+**What you will learn:** **Buying** involves making a choice about money. A **need** is something important to have; a **want** is something we would like but can do without. People can think before spending.
 
 **Do this:**
 
@@ -31,11 +31,13 @@
 
    _________________________
 
+   _________________________
+
 ---
 
 ## Part 2 – Compare prices (about 5 minutes)
 
-Imagine two identical notebooks in pretend shops. Shop A costs $3; Shop B costs $2. If nothing else differs, the lower price uses less of the budget.
+Imagine two identical notebooks in pretend shops. Shop A costs $3; Shop B costs $2. If nothing else differs, the lower price leaves more money for other things.
 
 **Do this:**
 
@@ -49,7 +51,7 @@ Imagine two identical notebooks in pretend shops. Shop A costs $3; Shop B costs 
 
 ## Part 3 – Ask before buying (about 5 minutes)
 
-A digital shop may show a button that buys an item. Ask a trusted adult before any real purchase. Never share payment details in a chat.
+A digital shop may show a button that buys an item. Ask a trusted adult before any real purchase. Keep card numbers and payment codes private. Never send them in a chat.
 
 **Do this:**
 
@@ -69,7 +71,7 @@ Customers and stores can check that a price and total match. If something seems 
 
 **Do this:**
 
-1. A pretend shop lists a $2 item but shows $3 at checkout. Circle the better response: Ask to check the price · Accuse the shop immediately.
+1. A pretend shop lists a $2 item but shows $3 on the payment screen (**checkout**). Circle the better response: Ask to check the price · Accuse the shop immediately.
 
 2. Write a polite question.
 
@@ -83,7 +85,7 @@ Imagine you have $5 in pretend money. A pencil costs $2, paper costs $2 and stic
 
 **Do this:**
 
-1. Draw the items you would choose. Label prices and total. Write or draw what you would do with any money left.
+1. Draw the items you need. Label the prices. Write your total and the money left. Draw or write what you will do with the money left.
 
    ```
    +-------------------------------------------+

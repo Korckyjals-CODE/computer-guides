@@ -8,14 +8,14 @@
 - I can recognize a machine.
 - I can name useful machine parts.
 - I can explain an input and output.
-- I can trace a simple machine action.
+- I can tell what makes a machine work.
 - I can draw a machine.
 
 ### Social
 - I can identify how machines help.
 - I can choose a safe action.
-- I can ask permission.
-- I can notice when help is needed.
+- I can show how to stay away from moving parts.
+- I can explain how a machine may help someone.
 - I can plan a useful machine.
 
 ## Files

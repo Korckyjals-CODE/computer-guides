@@ -6,10 +6,10 @@
 
 ### Technical
 - I can name an automatic action.
-- I can find a sensor.
-- I can explain a rule.
+- I can match sensor signals to machines.
+- I can show the tap rule with pictures.
 - I can predict a result.
-- I can name a safe stop.
+- I know to tell an adult if the tap does not stop.
 
 ### Social
 - I can say who a machine helps.

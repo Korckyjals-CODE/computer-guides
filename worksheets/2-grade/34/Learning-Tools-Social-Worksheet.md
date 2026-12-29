@@ -31,15 +31,17 @@
 
    _________________________
 
+   _________________________
+
 ---
 
 ## Part 2 – Fair turns (about 5 minutes)
 
-Two students want one tablet for a spelling game. Each could have a turn while the other practices on paper.
+Two students have one tablet for 10 minutes. Each gets 5 minutes. The other practices on paper.
 
 **Do this:**
 
-1. Draw or write a two-turn plan so both can practice.
+1. Draw or write two turns. Show who gets the tablet for the first 5 minutes and who gets it next.
 
    ```
    +-------------------------------------------+
@@ -58,7 +60,7 @@ A classmate's answer appears on their screen. It belongs to their own work. Do n
 
 1. Circle a fair choice: Copy the answer · Try your own answer and ask the teacher.
 
-2. Write one kind thing to say when someone makes a mistake.
+2. Write one kind thing to say if someone misspells a word.
 
    _________________________
 
@@ -82,11 +84,11 @@ If your eyes feel tired or you need to move, ask the teacher for a short break. 
 
 ## Part 5 – Privacy and respect (about 5 minutes)
 
-A password protects an account. Never write a real password here or share one with friends. If a friend cannot sign in, help them ask a teacher.
+A **password** is a secret word or code used to get into an account. Keep it private. If a friend cannot get in, help them ask a teacher.
 
 **Do this:**
 
-1. Draw a comic of a friend asking for a password and a learner saying no kindly, then suggesting teacher help.
+1. Draw two scenes: a friend asks for a password; the learner says no kindly and points to the teacher.
 
    ```
    +-------------------------------------------+

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Machines** help people move objects, clean or make things. Machines can reduce work, but they may have moving parts or use energy. People should use them responsibly and follow safe rules.
+**What you will learn:** **Machines** help people do jobs, like moving books or cleaning floors. Some have moving parts. Follow safe rules when using machines.
 
 **Do this:**
 
@@ -39,7 +39,7 @@ Different machines do different jobs. A cart helps move objects. A fan can move 
 
 **Do this:**
 
-1. Circle a useful choice.
+1. Circle one useful machine in each row.
 
 | Job | Machine |
 | --- | --- |
@@ -51,7 +51,7 @@ Different machines do different jobs. A cart helps move objects. A fan can move 
 
 ## Part 3 – Stay safe (about 5 minutes)
 
-Keep hands, hair and loose clothes away from moving parts. Use machines only with permission. If you notice a damaged part, stop and ask an adult.
+Keep hands, hair and loose clothes away from moving parts. Ask a trusted adult before using a machine. If a part looks broken, do not touch it. Tell an adult.
 
 **Do this:**
 
@@ -69,21 +69,23 @@ Keep hands, hair and loose clothes away from moving parts. Use machines only wit
 
 ## Part 4 – Consider others (about 5 minutes)
 
-A noisy or moving machine may disturb or block someone. We can respect others by choosing an appropriate time and keeping a clear path.
+A moving machine can block a path. A noisy machine may bother someone who needs quiet. Leave room for people to walk. Use noisy machines at a suitable time with an adult’s help.
 
 **Do this:**
 
 1. Circle the thoughtful choice: Leave a machine where others may trip · Keep the walkway clear.
 
-2. Think: how might a machine help someone who has difficulty carrying a heavy object?
+2. Write how a cart can help someone move a heavy object.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 5 – Create a safe machine plan (about 5 minutes)
 
-A good idea explains the job, the people using it and a safe way to operate it. It should leave room for people and avoid unnecessary risk.
+A safe cart plan shows the job, a handle for pushing and a clear path. Keep people away from moving wheels.
 
 **Do this:**
 
@@ -99,7 +101,9 @@ A good idea explains the job, the people using it and a safe way to operate it. 
 
 2. Write one rule for using the cart safely.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -109,10 +113,12 @@ Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can identify how machines help.
 - [ ] I can choose a safe action.
-- [ ] I can ask permission.
-- [ ] I can notice when help is needed.
+- [ ] I can show how to stay away from moving parts.
+- [ ] I can explain how a machine may help someone.
 - [ ] I can plan a useful machine.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Machines (Social). Central topic: Machines. Main technology area: Machines, useful work and safe behavior.*

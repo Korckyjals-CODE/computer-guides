@@ -1,12 +1,12 @@
 # Saving Work: Social Worksheet
 
-**Grade 2 · Worksheet · About 25 minutes**  
+**Grade 2 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -37,7 +37,7 @@
 
 On shared computers, each student needs a folder. This keeps work from getting mixed up.
 
-**Real-life scenario:** Two students save a file with the same name in the same folder. One file is lost.
+**Real-life scenario:** Two students save a file with the same name in the same folder. One student chooses to replace the first file by mistake.
 
 **Discuss with a partner or reflect in writing:** How can students avoid this?
 
@@ -49,14 +49,14 @@ _________________________________________
 |---|---|
 | Use my own folder | Respectful · Not respectful |
 | Delete someone's file | Respectful · Not respectful |
-| Add my name to the file | Respectful · Not respectful |
+| Use my teacher-approved file label | Respectful · Not respectful |
 | Save over a classmate's work | Respectful · Not respectful |
 
 ---
 
 ## Part 3 – Honest work (about 5 minutes)
 
-Saved work shows what you did. We never put our name on another person's work.
+Saved work shows what you did. Be **honest**: never put your name on someone else's work. Give **credit** by saying who made it.
 
 **Real-life scenario:** Mia copies a friend's saved story and writes her own name.
 
@@ -78,7 +78,7 @@ _________________________________________
 
 ## Part 4 – Backups and care (about 5 minutes)
 
-We keep extra copies of important work. We ask a teacher before deleting anything.
+A **backup** is an extra copy of important work. We ask a teacher before deleting anything.
 
 **Real-life scenario:** Ben's file is deleted by mistake. Luckily a copy was saved.
 
@@ -88,7 +88,7 @@ _________________________________________
 
 **Do this:**
 
-1. **Write** one thing you would ask a teacher before deleting.
+1. **Write** a question you could ask your teacher before deleting a file.
 
    _________________________
 
@@ -96,17 +96,20 @@ _________________________________________
 
 ---
 
-## Part 5 – Work I am proud of (about 5 minutes)
+## Part 5 – A safe shared folder plan (about 5 minutes)
 
 Careful saving helps a group avoid losing work. Agree on where shared work belongs.
 
-**Do this:** Draw one piece of work you saved and want to show with pride.
+**Do this:** Draw a shared computer folder plan: one folder for Ana, one for Leo. Show where each person saves a drawing.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
-Write why you are proud of it.
+Write why separate folders help.
 
 _________________________
 

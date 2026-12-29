@@ -35,7 +35,7 @@
 
 ## Part 2 – Notice the clue (about 5 minutes)
 
-A **clue** tells us what might be wrong. If a sound is missing and the speaker icon shows mute, that is a clue. Check the clue, not random buttons.
+A **clue** tells us what might be wrong. If a sound is missing and the speaker icon shows mute (sound is off), that is a clue. Check the clue, not random buttons.
 
 **Do this:**
 
@@ -55,7 +55,7 @@ A safe step does not risk deleting work or changing settings you do not understa
 
 **Do this:**
 
-1. Choose a safe first step: Delete all files · Look for the right file name.
+1. You opened a wrong drawing and closed it without changes. Choose a safe next step: Delete all files · Look for the right file name.
 
 2. Why is deleting everything a bad idea?
 
@@ -81,11 +81,11 @@ Try one step at a time. If you change many things, you may not know what helped.
 
 ## Part 5 – Show a solution (about 5 minutes)
 
-A simple plan can use arrows to show what comes next. Imagine your drawing is saved, but you cannot see it in the folder.
+A simple plan can use arrows to show what comes next. Imagine you are looking for Sun in a folder that holds many drawings.
 
 **Do this:**
 
-1. Draw three boxes: Look for the name, open the file, check the picture. Join them with arrows.
+1. Draw three boxes: Look for Sun, open the file, check that it shows a sun. Join them with arrows.
 
    ```
    +-------------------------------------------+
@@ -105,10 +105,10 @@ A simple plan can use arrows to show what comes next. Imagine your drawing is sa
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can state a clear goal.
+- [ ] I can identify a clear goal.
 - [ ] I can find a useful clue.
 - [ ] I can choose a safe step.
-- [ ] I can test one step at a time.
+- [ ] I can put safe test steps in order.
 - [ ] I can check whether I solved the problem.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

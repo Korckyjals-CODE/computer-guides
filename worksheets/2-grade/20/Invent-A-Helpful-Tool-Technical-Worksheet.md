@@ -71,13 +71,13 @@ A **feature** is a part or quality that helps. A wide scoop holds more; a handle
 
 ## Part 4 – Plan a test (about 5 minutes)
 
-A model is a drawing or example of a tool. A test checks whether it does its job. An input is what goes into a tool; a result is what comes out.
+A **model** is a drawing or example of a tool. A **test** checks whether it does its job. An **input** is what goes into a tool; a **result** is what comes out. A paper sorter takes loose paper in and puts sorted paper in a tray.
 
 **Do this:**
 
 1. Circle a test for a paper holder: see if a sheet stays in place · count its colors.
 
-2. If a sheet falls out, write one change.
+2. Imagine the holder is a box without a lid. If a sheet falls out, write one change.
 
    _________________________
 
@@ -85,11 +85,11 @@ A model is a drawing or example of a tool. A test checks whether it does its job
 
 ## Part 5 – Invent a tool (about 5 minutes)
 
-A labeled drawing explains your idea without building it. Show how the tool works.
+A labeled drawing explains your idea without building it. A tray and a handle could help gather scraps. Show how your tool works.
 
 **Do this:**
 
-1. Draw a tool for picking up classroom paper scraps. Label two useful parts, the input (loose scraps), and the result.
+1. Draw a tool for picking up classroom paper scraps. Label two useful parts. Draw arrows from loose scraps to the tool and from the tool to the collected scraps.
 
    ```
    +-------------------------------------------+
@@ -111,7 +111,7 @@ Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can name a need.
 - [ ] I can match features to jobs.
-- [ ] I can explain input and result.
+- [ ] I can show what goes into my tool and what comes out.
 - [ ] I can plan a simple test.
 - [ ] I can draw a useful tool.
 

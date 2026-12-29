@@ -5,7 +5,7 @@
 ## Learning objectives
 
 ### Technical
-- I explain puzzle rules.
+- I follow a number rule.
 - I complete a number pattern.
 - I trace arrow instructions.
 - I correct a mistaken result.

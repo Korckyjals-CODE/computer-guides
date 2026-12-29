@@ -39,7 +39,7 @@
 
 ## Part 2 – Identify parts (about 5 minutes)
 
-On a desktop, the screen and keyboard may be separate. A laptop keeps many parts together. A mouse can be separate or replaced with a touchpad.
+On a desktop, the screen and keyboard may be separate. A laptop keeps many parts together. A touchpad is a flat area you touch to move the pointer instead of using a mouse.
 
 **Do this:**
 
@@ -59,7 +59,7 @@ The keyboard or mouse sends a command into the computer. The screen shows a resu
 
 **Do this:**
 
-1. Write what you would touch or see.
+1. Write Keyboard, Screen or Mouse for each action.
 
    | Action | Part |
    | --- | --- |
@@ -83,7 +83,9 @@ A computer drawing can use shapes. Draw the screen as a rectangle, keyboard as a
    +-------------------------------------------+
    ```
 
-2. Discuss or reflect: why are the keyboard and screen different parts?
+2. Write the job of the keyboard and the job of the screen.
+
+   _________________________
 
    _________________________
 
@@ -95,7 +97,7 @@ A drawing becomes informative when it shows how a person uses the parts. The per
 
 **Do this:**
 
-1. Draw a complete computer with a person typing. Add arrows from the hands to the keyboard and from the eyes to the screen.
+1. Draw a complete computer with a person typing. Add an arrow from the hands to the keyboard. Add an arrow from the screen to the eyes.
 
    ```
    +-------------------------------------------+

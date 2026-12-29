@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Buying** means paying for an item or service. A shop may use a screen to record items and show prices. All purchases today are fictional paper exercises.
+**What you will learn:** **Buying** means paying for an item or service. A shop may use a screen to record items and show prices. Add prices to find the **total**: $1 + $2 = $3. All purchases today are fictional paper exercises.
 
 **Do this:**
 
@@ -33,7 +33,7 @@
 
 ## Part 2 – Make a total (about 5 minutes)
 
-A checkout adds item prices. If a person buys two of the same item, count both prices.
+A **checkout** shows the items and total before payment. Count each item, even if it is the same. Two $3 items cost $3 + $3 = $6.
 
 **Do this:**
 
@@ -49,7 +49,7 @@ A checkout adds item prices. If a person buys two of the same item, count both p
 
 ## Part 3 – Compare a budget (about 5 minutes)
 
-A **budget** is a limit on how much money can be spent. Imagine a pretend $6 budget.
+A **budget** is the most money you can spend. A pretend $6 budget allows totals of $6 or less.
 
 **Do this:**
 
@@ -65,7 +65,7 @@ A **budget** is a limit on how much money can be spent. Imagine a pretend $6 bud
 
 ## Part 4 – Check a receipt (about 5 minutes)
 
-A **receipt** lists the items and amounts paid. People can compare it with the prices. A fictional receipt lists a notebook for $3 and a pencil for $1, but the total is $5.
+A **receipt** lists the items and the money paid. People can check the total by adding prices. A fictional receipt lists a notebook for $3 and a pencil for $1, but the total is $5.
 
 **Do this:**
 
@@ -77,6 +77,8 @@ A **receipt** lists the items and amounts paid. People can compare it with the p
 
    _________________________
 
+   _________________________
+
 ---
 
 ## Part 5 – Design a checkout (about 5 minutes)
@@ -85,7 +87,7 @@ A checkout screen can show the selected items, prices and total before a pretend
 
 **Do this:**
 
-1. Draw a checkout screen showing a book for $4 and two pencils for $1 each. Write and label the total.
+1. Draw a checkout screen showing a book ($4) and two pencils ($1 each). Label the prices. Add them and write the total.
 
    ```
    +-------------------------------------------+

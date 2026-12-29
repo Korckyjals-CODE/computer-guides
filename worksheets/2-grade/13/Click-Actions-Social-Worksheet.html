@@ -39,7 +39,28 @@
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
       @page { size: letter; margin: 0.5in; }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}
+ .intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}
+ li{margin:3px 0}.fill-line{min-height:25px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:40%}
+ td:has(.fill-line) .fill-line{min-height:25px}
+ .sketch-box{min-height:220px}
+ .checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}
+ .footer{margin-top:9px}
+ .closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}th,td{padding:4px;overflow-wrap:anywhere}}
+</style>
 </head>
 <body>
 
@@ -73,7 +94,7 @@
 </div>
 <div class="part">
 <h2>Part 2 – Think before you click <span class="time">(about 5 minutes)</span></h2>
-<p>A click can open something helpful or something unsafe. We stop and think before clicking.</p>
+<p>A click can open something helpful or unsafe. A <strong>pop-up</strong> is a message that appears on the screen. Stop and think before clicking.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> A pop-up says “You won a prize! Click here!” Mia does not click and tells her teacher.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> Why is it smart to ask an adult first?</p>
 <p><span class="fill-line"></span></p>
@@ -81,15 +102,15 @@
 <table>
 <thead><tr><th>Situation</th><th>What to do</th></tr></thead>
 <tbody>
-<tr><td>Your teacher's learning page</td><td>Click · Ask first</td></tr>
+<tr><td>A learning page your teacher told you to open</td><td>Click · Ask first</td></tr>
 <tr><td>A pop-up that promises a prize</td><td>Click · Ask first</td></tr>
 <tr><td>An unknown link in a message</td><td>Click · Ask first</td></tr>
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Clicking with care <span class="time">(about 5 minutes)</span></h2>
-<p>Fast, careless clicking can delete work or open the wrong thing. Everyone benefits when we click carefully.</p>
+<p>Fast, careless clicking can delete work or open the wrong thing. Read a button before clicking it. Ask before changing a friend's work. <strong>Undo</strong> may reverse a change; ask an adult if you are unsure.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> Eli clicks Delete without reading. His group's drawing disappears.</div>
 <p><strong>Critical thinking:</strong> How can we avoid deleting a friend's work by accident?</p>
 <p><span class="fill-line"></span></p>
@@ -98,7 +119,7 @@
 <table>
 <thead><tr><th>Problem</th><th>Good habit</th></tr></thead>
 <tbody>
-<tr><td>Not sure what a button does</td><td><span class="fill-line"></span></td></tr>
+<tr><td>Need to know the words on a button</td><td><span class="fill-line"></span></td></tr>
 <tr><td>Clicked the wrong thing</td><td><span class="fill-line"></span></td></tr>
 <tr><td>Friend's work is on the screen</td><td><span class="fill-line"></span></td></tr>
 </tbody>
@@ -116,7 +137,7 @@
 <li><strong>Circle</strong> the best rule: Everyone gets a turn · The fastest one clicks</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – Our class click rules <span class="time">(about 5 minutes)</span></h2>
 <p>A careful click protects your work and other people's work. Pause before clicking anything unfamiliar.</p>
 <p><strong>Do this:</strong> Draw a poster with two click rules for your class.</p>

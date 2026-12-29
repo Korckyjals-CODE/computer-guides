@@ -57,25 +57,23 @@ Use school equipment with the responsible adult's permission. Wait until others 
 
 1. Circle the respectful action: Pull the tablet away · Ask and wait.
 
-2. Write or draw one way to leave a desk ready for the next person.
+2. Write one way to leave a desk ready for the next person.
 
-   ```
-   +-------------------------------------------+
-   |                                           |
-   +-------------------------------------------+
-   ```
+   _________________________
+
+   _________________________
 
 ---
 
 ## Part 4 – Protect work and information (about 5 minutes)
 
-A classmate's work and personal messages are not yours to change or share. Ask permission and tell a trusted adult if you need help.
+A classmate's work and personal messages are not yours to change or share. Asking first respects their choice. Tell a trusted adult if you need help.
 
 **Do this:**
 
 1. Circle a safe choice: Ask before changing a file · Open another person's private message.
 
-2. Discuss or reflect: why does asking protect trust?
+2. A friend left a private message open. Write what you should do.
 
    _________________________
 
@@ -111,7 +109,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can ask before touching equipment.
 - [ ] I can share a device fairly.
 - [ ] I can protect school work.
-- [ ] I can plan a safe classroom activity.
+- [ ] I can make a fair classroom rule.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

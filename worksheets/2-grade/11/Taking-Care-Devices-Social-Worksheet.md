@@ -1,12 +1,12 @@
 # Taking Care of Devices: Social Worksheet
 
-**Grade 2 · Worksheet · About 25 minutes**  
+**Grade 2 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -55,7 +55,7 @@ _________________________________________
 
 ## Part 3 – Borrow with care (about 5 minutes)
 
-When you **borrow** a device, treat it as carefully as if it were new. Return it charged enough to use, and in its place.
+When you **borrow** a device, treat it as carefully as if it were new. Return it to its safe place. Tell an adult if it needs charging.
 
 **Real-life scenario:** Diego borrows a classmate's headphones for listening time. He leaves them tangled on the floor. The next student trips on the cord.
 
@@ -75,7 +75,7 @@ _________________________________________
 
 ## Part 4 – If something goes wrong (about 5 minutes)
 
-Devices can drop, crack, or stop working. **Telling the truth** helps adults fix problems. Hiding a problem can make it worse for everyone.
+A device may fall, crack, or stop working. Stop using it and tell an adult. **Telling the truth** helps adults fix problems. Hiding a problem can make it worse for everyone.
 
 **Real-life scenario:** A class tablet slips from Sofia's hands onto a carpet. The screen still works, but a corner looks dented. Sofia is scared she will get in trouble.
 
@@ -102,7 +102,10 @@ A clear sign reminds everyone how to share safely.
 1. **Draw a sign** for a shared device area. Write one short rule (ask, wait, return, tell).
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 2. **Write who** the sign helps.
@@ -118,7 +121,7 @@ A clear sign reminds everyone how to share safely.
 - [ ] I know many devices are **shared** with family or classmates.
 - [ ] I can **ask** before I use someone else's device.
 - [ ] I can name steps for **borrowing** with care.
-- [ ] I know to **tell the truth** if a device is hurt or wet.
+- [ ] I know to **tell the truth** if a device is damaged or wet.
 - [ ] I can make a short sign about sharing care.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

@@ -1,4 +1,4 @@
-# Rules Games: Social Worksheet
+# Game Rules: Social Worksheet
 
 **Grade 2 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Game rules help people know what to expect. **Fair play** means following agreed rules, respecting other players and making sure everyone has a chance to participate.
+**What you will learn:** Game rules tell players what to do. **Fair play** means following the same rules, being kind and giving everyone a chance to play.
 
 **Do this:**
 
@@ -29,7 +29,9 @@
 
 2. Name one rule that helps people play together.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -39,7 +41,7 @@ Players should know the rules before a game begins. If a rule is unclear, ask ab
 
 **Do this:**
 
-1. Circle a helpful response.
+1. Circle one helpful response in each row.
 
 | Situation | Action |
 | --- | --- |
@@ -51,27 +53,29 @@ Players should know the rules before a game begins. If a rule is unclear, ask ab
 
 ## Part 3 – Resolve a disagreement (about 5 minutes)
 
-Two players may remember a rule differently. Stop, check the agreed rules, and ask for help if needed. A respectful question is better than an accusation.
+Two players may remember a rule in different ways. Stop and check the rules together. Ask a teacher for help if needed. Say, “Can we check the rule?”
 
 **Do this:**
 
 1. Circle the useful action: Shout until others agree · Check the rule together.
 
-2. Think: what could you say if a friend thinks your move was wrong?
+2. Write what you could say if a friend thinks your move was wrong.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 4 – Make rules accessible (about 5 minutes)
 
-A player may need clear pictures, a larger piece or more time. A group can agree on an adjustment so everyone can participate.
+A player may need clear pictures, a bigger game piece or more time. Ask what helps and agree on a rule together. That way more people can play.
 
 **Do this:**
 
 1. Circle the helpful option: Give a player larger pieces when needed · Leave the player out.
 
-2. Draw one adjustment that could help a player.
+2. Draw a small game piece and a bigger one that may be easier to see.
 
    ```
    +-------------------------------------------+
@@ -87,7 +91,7 @@ A good agreement tells players what to do, how to take turns, and how to settle 
 
 **Do this:**
 
-1. Draw a three-part rule card for an imaginary path game. Write or draw: turns, fair moves and respectful help.
+1. Make a rule card in three boxes. In box 1, show taking turns. In box 2, show one square per move. In box 3, show checking the rule together.
 
    ```
    +-------------------------------------------+
@@ -99,7 +103,9 @@ A good agreement tells players what to do, how to take turns, and how to settle 
 
 2. Write one reason that the rules should be shared before playing.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -110,9 +116,11 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can explain why rules matter.
 - [ ] I can choose a fair action.
 - [ ] I can handle disagreements.
-- [ ] I can offer an accessible rule.
+- [ ] I can choose a change that helps a player.
 - [ ] I can suggest a shared agreement.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
-*Worksheet on Rules Games (Social). Central topic: Rules Games. Main technology area: Clear and fair rules in games.*
+---
+
+*Worksheet on Game Rules (Social). Central topic: Rules Games. Main technology area: Clear and fair rules in games.*

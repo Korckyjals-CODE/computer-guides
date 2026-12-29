@@ -52,7 +52,7 @@ Two classmates want to solve a number puzzle. One may read the rule while the ot
 
 ## Part 3 – Give a clue (about 5 minutes)
 
-A clue guides thinking without giving the full answer. If a pattern adds 3 each time, a hint can remind someone to check the difference between numbers.
+A **clue** helps someone think without giving the answer. In 2, 5, 8, __, we add 3 each time. A hint is: Count 3 more from the last number.
 
 **Do this:**
 
@@ -60,7 +60,7 @@ A clue guides thinking without giving the full answer. If a pattern adds 3 each 
 
 | Situation | Circle one |
 | --- | --- |
-| Number pattern is confusing | “Check the difference” / “Copy mine” |
+| Number pattern is confusing | “Count 3 more” / “Copy mine” |
 | Learner needs time | Rush them / Wait |
 | A clue seems unclear | Ask politely / Laugh |
 
@@ -68,7 +68,7 @@ A clue guides thinking without giving the full answer. If a pattern adds 3 each 
 
 ## Part 4 – Mistakes can help (about 5 minutes)
 
-A wrong answer is a chance to check a rule again. Different solving methods can work if they follow the rule.
+A wrong answer is a chance to check a rule again. Two methods can work if both follow the rule: count on fingers or count on a number line.
 
 **Do this:**
 
@@ -76,7 +76,9 @@ A wrong answer is a chance to check a rule again. Different solving methods can 
 
    _________________________
 
-2. Write one way to check a number pattern yourself.
+2. Write the next number in 2, 5, 8, __. Write how you checked it.
+
+   _________________________
 
    _________________________
 
@@ -88,7 +90,7 @@ Create a pattern puzzle with the rule add 1. Start with any whole number between
 
 **Do this:**
 
-1. Draw or write the puzzle card. Add a helpful clue that does not show the two missing numbers.
+1. Draw or write the puzzle card. Leave the last two numbers blank. Add a helpful clue.
 
    ```
    +-------------------------------------------+
@@ -98,7 +100,9 @@ Create a pattern puzzle with the rule add 1. Start with any whole number between
    +-------------------------------------------+
    ```
 
-2. Write how a solver could check the result.
+2. Write both missing numbers separately. Explain how to check them.
+
+   _________________________
 
    _________________________
 

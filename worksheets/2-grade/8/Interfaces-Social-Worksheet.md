@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Good interfaces help people know what to do. Big clear labels, familiar pictures and safe choices can make a device easier to use.
+**What you will learn:** An interface is the part of a device we use to give instructions, like buttons and labels. Good interfaces help people know what to do. Big clear labels, familiar pictures and safe choices can make a device easier to use.
 
 **Do this:**
 
@@ -75,7 +75,7 @@ A strange message may ask for private information. Stop and ask a trusted adult 
 
 1. Circle the safe choice: Ask an adult · Enter a friend's password.
 
-2. Discuss or think: What could make a button easier to recognize?
+2. Write one change that could make a button easier to recognize.
 
    _________________________
 
@@ -83,11 +83,11 @@ A strange message may ask for private information. Stop and ask a trusted adult 
 
 ## Part 5 – Design a friendly interface (about 5 minutes)
 
-A clear screen has a simple goal, visible actions and a helpful way to ask questions.
+A clear screen has a simple goal and visible buttons. Home takes you to the main screen; Help gives instructions.
 
 **Do this:**
 
-1. Draw a friendly screen with a large Home button, Help button and one clear action.
+1. Draw a reading app screen with large Home, Help and Read buttons.
 
    ```
    +-------------------------------------------+
@@ -109,7 +109,7 @@ Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can describe a helpful interface.
 - [ ] I can choose clear labels.
-- [ ] I can use safe prompts.
+- [ ] I can choose a safe action when a message asks for private details.
 - [ ] I can ask for help.
 - [ ] I can design a friendly screen.
 

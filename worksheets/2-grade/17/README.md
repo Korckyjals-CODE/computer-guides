@@ -37,4 +37,4 @@
 - **wait** for my turn kindly
 - **teamwork** helps
 - **help** a friend kindly
-- Draw a team working
+- Draw a team doing computer-poster steps in order

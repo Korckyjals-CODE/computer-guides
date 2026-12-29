@@ -8,7 +8,7 @@
 - I identify spoken messages.
 - I match digital tools to tasks.
 - I distinguish input and output.
-- I check a message.
+- I recognize ways to make a message clear.
 - I design a simple speaking tool.
 
 ### Social

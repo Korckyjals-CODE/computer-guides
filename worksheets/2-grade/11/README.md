@@ -25,7 +25,7 @@
 ### Technical worksheet
 
 - Name a **device** and basic care items (case, charger, soft cloth).
-- Describe **safe charging** and unplugging.
+- Explain how to ask an adult for safe charging and unplugging.
 - Clean with a **soft, dry cloth** and store devices safely.
 - Show charge, clean, and store steps.
 

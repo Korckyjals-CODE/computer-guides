@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Technology** includes tools people make to help with tasks, not just electric devices. A tablet, a pencil and a bicycle are all examples. Digital tools can work with information.
+**What you will learn:** **Technology** includes tools people make to help with tasks, not just electric devices. A tablet, a pencil and a bicycle are all examples. **Digital tools**, like a tablet, use electricity to work with words, sounds or pictures.
 
 **Do this:**
 
@@ -68,11 +68,11 @@ An **input** is information or action sent to a tool; an **output** is what the 
 
 ## Part 4 – My day with technology (about 5 minutes)
 
-Tools fit different activities. Imagine a learner reads in the morning, completes a digital quiz at school and draws on paper in the evening.
+Tools fit different activities. Imagine a learner reads before school, takes a digital quiz at school and draws on paper after school.
 
 **Do this:**
 
-1. Write morning, school or evening for each activity.
+1. Write before school, at school or after school for each activity.
 
 | Activity | Time |
 | --- | --- |
@@ -98,7 +98,7 @@ A phone or tablet can support a call with a distant relative, with adult permiss
    +-------------------------------------------+
    ```
 
-2. Which can allow a live conversation if the connection works?
+2. Which lets the two people talk to each other right away if the connection works?
 
    _________________________
 

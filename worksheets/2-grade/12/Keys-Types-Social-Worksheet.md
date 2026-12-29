@@ -1,12 +1,12 @@
-# Keys Types: Social Worksheet
+# Types of Keys: Social Worksheet
 
-**Grade 2 · Worksheet · About 25 minutes**  
+**Grade 2 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -55,7 +55,7 @@ _________________________________________
 
 ## Part 3 – Fair turns with special keys (about 5 minutes)
 
-Special keys like **Space**, **Enter**, and **Backspace** are used by everyone. Hogging the keyboard so others cannot fix a mistake is not fair.
+Special keys have jobs: **Space** makes a gap, **Enter** starts a new line in a story, and **Backspace** can erase the letter just typed. Give each child a turn.
 
 **Real-life scenario:** Two partners write a class list. One child keeps holding Backspace and deleting the other's words for fun.
 
@@ -89,7 +89,7 @@ _________________________________________
 |---|---|
 | Wait and smile while a friend looks | Patient · Not |
 | Tap the desk and say “Too slow!” | Patient · Not |
-| Offer, “Numbers are in the top row.” | Patient · Not |
+| Offer, “Try the row above the letters.” | Patient · Not |
 
 ---
 
@@ -100,7 +100,10 @@ A helper tip reminds us to offer friendly guidance and wait for a classmate.
 **Do this:** Draw two children at one keyboard. Show a kind way to help find a key.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 **Write one helper tip** under your drawing.
@@ -123,4 +126,4 @@ When all boxes are checked, you have reviewed the main ideas from this worksheet
 
 ---
 
-*Worksheet on Keys Types (Social). Central topic: Keys types. Main technology area: Sharing keyboards and helping others.*
+*Worksheet on Types of Keys (Social). Central topic: Types of Keys. Main technology area: Sharing keyboards and helping others.*

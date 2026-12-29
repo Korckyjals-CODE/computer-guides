@@ -1,4 +1,4 @@
-# What Is Internet: Social Worksheet
+# What Is the Internet: Social Worksheet
 
 **Grade 2 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** People use the Internet to learn, communicate and find useful information. The **Internet** can connect people far away.
+**What you will learn:** The **Internet** connects devices, even far away. People use it to learn, send messages and find useful facts.
 
 **Do this:**
 
@@ -39,7 +39,7 @@
 
 ## Part 2 – Make a good choice (about 5 minutes)
 
-A useful website can help with a question. A pop-up that asks for private information is not needed for a simple school task.
+A **website** is a group of pages you can see on a screen. A **pop-up** is a small window that may appear. A **password** is a secret word or code. For a school question, use a page your teacher recommends. You do not need to give your password to a surprise box.
 
 **Do this:**
 
@@ -47,31 +47,35 @@ A useful website can help with a question. A pop-up that asks for private inform
 
 2. Write one question you want to learn about.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 3 – Be kind (about 5 minutes)
 
-A message cannot always show someone's voice. Use friendly words and ask questions politely.
+You cannot hear a person’s voice in a written message. Friendly words and polite questions help the reader understand.
 
 **Do this:**
 
 1. Circle the polite request: Please help me · Do it now!
 
-2. Write a friendly reply.
+2. A classmate writes, “Please help me.” Write a friendly reply.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 4 – Keep information private (about 5 minutes)
 
-Your home address and password are private. Ask a trusted adult if a website requests them.
+Your home address tells where you live. Your password is also private. Do not send them in a message or type them in a surprise box. Ask a trusted adult if a website asks for them.
 
 **Do this:**
 
-1. Circle what can be shared in a school activity: a fictional drawing · your password.
+1. Circle what can be shared in a school activity: a made-up drawing · your password.
 
 2. Draw a trusted adult.
 
@@ -89,7 +93,7 @@ A safe Internet plan includes a helpful goal, a kind message and a way to ask fo
 
 **Do this:**
 
-1. Draw a child learning about plants on a computer with help nearby. Add a speech bubble asking a question.
+1. Draw a plant on a computer screen. Draw a child and a trusted adult next to it. Add a short question in a speech bubble.
 
    ```
    +-------------------------------------------+
@@ -101,7 +105,9 @@ A safe Internet plan includes a helpful goal, a kind message and a way to ask fo
 
 2. Write one rule for keeping personal information safe.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -113,10 +119,12 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can choose a useful activity.
 - [ ] I can communicate kindly.
 - [ ] I can keep information private.
-- [ ] I can ask for help online.
+- [ ] I can show when to ask a trusted adult for help.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
 ---
 
-*Worksheet on What Is Internet (Social). Central topic: What Is Internet. Main technology area: Useful and safe Internet choices.*
+---
+
+*Worksheet on What Is the Internet (Social). Central topic: What Is Internet. Main technology area: Useful and safe Internet choices.*

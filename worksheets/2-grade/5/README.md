@@ -5,7 +5,7 @@
 ## Learning objectives
 
 ### Technical
-- I can explain a sequence.
+- I can recognize a sequence.
 - I can put steps in order.
 - I can identify an omitted step.
 - I can check a result.
@@ -13,7 +13,7 @@
 
 ### Social
 - I can describe a shared routine.
-- I can wait for the next person's turn.
+- I can put steps for taking turns in order.
 - I can put cleanup actions in order.
 - I can help when a step is missed.
 - I can plan an orderly routine.

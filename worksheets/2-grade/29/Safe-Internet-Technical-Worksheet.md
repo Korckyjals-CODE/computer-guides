@@ -21,13 +21,15 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Safe internet** habits help protect you when using computers or tablets. Ask a trusted adult before using something unfamiliar.
+**What you will learn:** **Safe internet** habits help protect you when using devices. Use sites a trusted adult or teacher shows you. Ask a trusted adult before opening a strange page.
 
 **Do this:**
 
 1. Name two places where you might use the internet.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 2. Draw or write one way you can check whether a website is okay to use.
 
@@ -41,11 +43,11 @@
 
 ## Part 2 – Safe vs unsafe websites (about 5 minutes)
 
-Use websites approved by trusted adults or school. A **lock** icon, if shown, indicates a protected connection, not that the whole website is trustworthy. Ask when unsure.
+Use websites a trusted adult or your school recommends. Some browsers show a **lock** symbol for a protected connection. This helps keep information private as it travels between your device and the website. It does not mean the website or its messages are safe. Ask an adult to check the website address.
 
 **Do this:**
 
-1. Maya sees “Click here for free games!” Circle TWO safer actions: Ask a grown-up first · Click any pop-up · Use a website approved by a trusted adult · Click “You won!” buttons.
+1. Maya sees “Click here for free games!” Circle TWO safer actions: Ask a trusted adult first · Press the free games button · Use a website a trusted adult recommends · Press “You won!” buttons.
 
 2. Draw a lock to represent a protected connection, not a guarantee of safety.
 
@@ -59,23 +61,27 @@ Use websites approved by trusted adults or school. A **lock** icon, if shown, in
 
 ## Part 3 – Links and pop-ups (about 5 minutes)
 
-**Links** take you to new places online. **Pop-ups** are small windows that appear. Do not click unfamiliar ones. Ask a trusted adult.
+**Links** can open new places online. **Pop-ups** are small windows that appear. A stranger may use a prize message to trick you into opening a page or sharing a secret. Do not click strange links or pop-ups. Ask a trusted adult.
 
 **Do this:**
 
-1. A button says “You won! Click here!” Why might someone want you to click it?
+1. A button says “You won! Click here!” Write why it might ask you to click.
 
-   _________________________
+   ________________________________________________________
 
-2. Write or draw what to do instead of clicking.
+   ________________________________________________________
 
-   _________________________
+2. Write what to do instead of clicking.
+
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 4 – Passwords and devices (about 5 minutes)
 
-A **password** is like a key. Keep it private; do not tell friends. Use devices where trusted adults can help. Lock the screen before leaving a shared device so others cannot use your session.
+A **password** is a secret word or code like a key. Do not share it. A **screen lock** closes access to your work until you unlock it again. Lock the screen if you step away. Sign out when you finish on a shared device. Ask a trusted adult for help.
 
 **Do this:**
 
@@ -85,7 +91,7 @@ A **password** is like a key. Keep it private; do not tell friends. Use devices 
 | --- | --- |
 | Someone asks for your password | _____ |
 | A strange pop-up appears | _____ |
-| You leave a shared classroom device | _____ |
+| You step away for a moment from your classroom device | _____ |
 
 ---
 
@@ -97,7 +103,9 @@ When something feels wrong, stop and tell a trusted adult. They can help.
 
 1. Finish the sentence: If I see something strange on the internet, I will...
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 2. Draw a trusted adult you could ask for help. Do not write their real name.
 
@@ -115,12 +123,14 @@ When something feels wrong, stop and tell a trusted adult. They can help.
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I recognize approved websites.
+- [ ] I can choose a website a trusted adult recommends.
 - [ ] I know a secure connection is not proof of trust.
 - [ ] I avoid unknown pop-ups.
 - [ ] I keep passwords private.
 - [ ] I ask a trusted adult when unsure.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Safe Internet (Technical). Central topic: Safe Internet. Main technology area: Internet safety basics.*

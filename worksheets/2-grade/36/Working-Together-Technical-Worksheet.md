@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Working together** means people contribute to a shared goal. A team can divide a task into smaller parts and use different tools.
+**What you will learn:** **Working together** means people work toward the same goal. A team can split a task into smaller parts and use different tools.
 
 **Do this:**
 
@@ -33,11 +33,11 @@
 
 ## Part 2 – Tools and tasks (about 5 minutes)
 
-A group can sketch a guide on paper, type labels on a computer and check that labels match the pictures.
+A group can draw a guide, type labels and check them using a **checklist** (a list of things to check).
 
 **Do this:**
 
-1. Match A = Check list, B = Keyboard, C = Pencil.
+1. Match A = Checklist, B = Keyboard, C = Pencil.
 
 | Task | Tool |
 | --- | --- |
@@ -82,11 +82,11 @@ A team wants to show three book topics: animals, space and plants. Its draft has
 
 ## Part 5 – Design a team process (about 5 minutes)
 
-A fictional team creates a classroom supply guide. It needs pictures, labels and a final check.
+A pretend class needs a guide to find pencils on the left shelf and erasers on the right.
 
 **Do this:**
 
-1. Draw a plan showing three tasks in order: draw pictures, add labels and check the labels. Show where the finished guide will go.
+1. Draw a plan with 3 steps: draw the shelves, label them and check the labels. Show the finished guide near the shelves.
 
    ```
    +-------------------------------------------+
@@ -96,7 +96,9 @@ A fictional team creates a classroom supply guide. It needs pictures, labels and
    +-------------------------------------------+
    ```
 
-2. What should the team check before calling it finished?
+2. Check your plan: are the pencils left and the erasers right? Write one thing the team should check.
+
+   _________________________
 
    _________________________
 
@@ -106,7 +108,7 @@ A fictional team creates a classroom supply guide. It needs pictures, labels and
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I identify a shared goal.
+- [ ] I name a task that helps a team.
 - [ ] I match team tasks and tools.
 - [ ] I order work steps.
 - [ ] I check shared work.

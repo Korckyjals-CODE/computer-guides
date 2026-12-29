@@ -39,7 +39,7 @@ A button tells a computer to do something when we select it. A Save button keeps
 
 **Do this:**
 
-1. Match the action.
+1. Write the action of each button in a few words.
 
    | Button | Action |
    | --- | --- |
@@ -51,7 +51,7 @@ A button tells a computer to do something when we select it. A Save button keeps
 
 ## Part 3 – Use icon clues (about 5 minutes)
 
-An icon is a small picture that stands for an action or object. A magnifying glass often means search.
+An icon is a small picture for an action or object. Here, a magnifying glass means Search, a trash can means Delete, and a speaker means Sound.
 
 **Do this:**
 
@@ -59,9 +59,9 @@ An icon is a small picture that stands for an action or object. A magnifying gla
 
    | Icon | Action |
    | --- | --- |
-   | Magnifying glass | Search · Close |
-   | Trash can | Save · Delete |
-   | Speaker | Sound · Print |
+   | <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" style="vertical-align:middle;fill:none;stroke:#1a1a1a;stroke-width:2;stroke-linecap:round;max-width:100%"><circle cx="12" cy="12" r="7"/><path d="M17 17l8 8"/></svg> Magnifying glass | Search · Close |
+   | <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" style="vertical-align:middle;fill:none;stroke:#1a1a1a;stroke-width:2;stroke-linecap:round;max-width:100%"><path d="M5 8h20M8 8l2 17h10l2-17M12 8V4h6v4M13 12v9M17 12v9"/></svg> Trash can | Save · Delete |
+   | <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" style="vertical-align:middle;fill:none;stroke:#1a1a1a;stroke-width:2;stroke-linecap:round;max-width:100%"><path d="M4 12h6l7-6v18l-7-6H4zM21 10q7 5 0 10M24 6q12 9 0 18"/></svg> Speaker | Sound · Print |
 
 ---
 
@@ -73,7 +73,7 @@ Before choosing a button, read its label or look at its icon. If you are not sur
 
 1. Circle what to do before deleting: Read the label · Click every button.
 
-2. Discuss or think: What might happen if you choose the wrong button?
+2. If you choose Delete instead of Save, write what could happen to your work.
 
    _________________________
 

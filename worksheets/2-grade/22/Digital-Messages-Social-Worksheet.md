@@ -21,13 +21,13 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Digital messages help people share news and work. Once a message leaves your device, others may save or forward it. Always think before sending.
+**What you will learn:** A **digital message** is a message sent using a device. People can share news and work. Someone may save a message or send it to other people. Think before sending.
 
 **Do this:**
 
 1. Circle the helpful use: Share class instructions · Send a mean joke.
 
-2. Name one person you could safely message with permission.
+2. Write one role of someone you could message with a trusted adult’s permission, such as a teacher. Do not write a real name.
 
    _________________________
 
@@ -39,7 +39,7 @@ Without a voice or face, a reader may misunderstand a message. Clear and friendl
 
 **Do this:**
 
-1. Circle a respectful reply.
+1. Circle one respectful reply in each row.
 
    | Situation | Reply |
    | --- | --- |
@@ -51,13 +51,13 @@ Without a voice or face, a reader may misunderstand a message. Clear and friendl
 
 ## Part 3 – Permission and privacy (about 5 minutes)
 
-Pictures of other people need permission before you share them. Passwords and home addresses do not belong in messages.
+Ask before sharing a photo of a person. If they say no, do not share it. Ask a trusted adult for help. A password is a secret word or code. Do not send it or your home address.
 
 **Do this:**
 
 1. Circle what can be shared safely with permission: A drawing of a tree · Your account password.
 
-2. Draw a permission reminder.
+2. Draw two people and a photo. Add a speech bubble that asks, “May I share it?”
 
    ```
    +-------------------------------------------+
@@ -75,9 +75,11 @@ A digital message can arrive quickly, but someone may not be ready to read it. D
 
 1. Circle the best choice: Wait patiently · Send ten angry messages.
 
-2. Discuss or think: why may a friend answer later?
+2. Write one reason a friend may answer later, such as being busy.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -87,7 +89,7 @@ A safe message has a clear reason, polite words and only information the reader 
 
 **Do this:**
 
-1. Draw a message card reminding a fictional class to bring a pencil. Use a greeting and no private details.
+1. In the box, make a message card for a made-up class. Write “Hello!” and a polite reminder to bring a pencil. Do not use private details.
 
    ```
    +-------------------------------------------+
@@ -97,9 +99,11 @@ A safe message has a clear reason, polite words and only information the reader 
    +-------------------------------------------+
    ```
 
-2. Write or draw how you would check it before sending.
+2. Write one thing you should check before sending your card.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -108,12 +112,14 @@ A safe message has a clear reason, polite words and only information the reader 
 Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can choose respectful words.
-- [ ] I can ask permission.
+- [ ] I can draw a reminder to ask permission.
 - [ ] I can protect private information.
 - [ ] I can wait for a reply.
 - [ ] I can make a safe message.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 ---
 

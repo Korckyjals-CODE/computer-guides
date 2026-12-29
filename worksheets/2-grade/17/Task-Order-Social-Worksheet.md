@@ -1,12 +1,12 @@
 # Task Order: Social Worksheet
 
-**Grade 2 · Worksheet · About 25 minutes**  
+**Grade 2 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -29,17 +29,17 @@
 
    _________________________
 
-2. **Circle** the choice that fits the topic: Help · Hide
+2. **Circle** the task that needs to happen first for a drawing: Draw · Color
 
 ---
 
 ## Part 2 – Who does what (about 5 minutes)
 
-In a group each friend can have a **job**. One friend draws, one colors, one cleans.
+In a group each friend can have a **job**. For a poster, one friend draws, one colors after the drawing, and one cleans after the coloring.
 
 **Real-life scenario:** Three friends make a poster, but all want to draw.
 
-**Discuss with a partner or reflect in writing:** What can they do?
+**Discuss with a partner or reflect in writing:** Who can go first, next and last? Use the three jobs above.
 
 _________________________________________
 
@@ -63,7 +63,7 @@ Sometimes we must **wait** for a friend to finish a task before we start. Waitin
 
 _________________________________________
 
-**Word bank:** *wait* · *teamwork* · *thank*
+**Word bank:** *wait* · *teamwork* · *thanks*
 
 **Do this:** Fill in the word that fits.
 
@@ -77,7 +77,7 @@ _________________________________________
 
 ## Part 4 – Helping each other (about 5 minutes)
 
-If a friend is slow, we can help in a kind way. We do not laugh.
+If a friend needs more time, we can help in a kind way. We do not laugh.
 
 **Real-life scenario:** A friend cannot finish his task in time.
 
@@ -97,12 +97,15 @@ _________________________________________
 
 ## Part 5 – Team order (about 5 minutes)
 
-A good team knows what comes first and who helps.
+A good team knows what comes first. For a shared computer poster, one friend draws, one checks the picture, one saves it.
 
-**Do this:** Draw three friends doing tasks in order.
+**Do this:** Draw three friends doing these jobs in order: draw, check, save. Use arrows between them.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write why teamwork is good.

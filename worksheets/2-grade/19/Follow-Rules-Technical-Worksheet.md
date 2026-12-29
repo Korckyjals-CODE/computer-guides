@@ -35,7 +35,7 @@
 
 ## Part 2 – Follow a rule (about 5 minutes)
 
-A rule should be clear. Imagine a drawing tool with one rule: circle the shapes with three sides.
+A square has four sides. A triangle has three sides. A circle is round. Imagine a drawing tool with one rule: circle only shapes with three sides.
 
 **Do this:**
 
@@ -51,11 +51,11 @@ A rule should be clear. Imagine a drawing tool with one rule: circle the shapes 
 
 ## Part 3 – Use if (about 5 minutes)
 
-An **if rule** has a condition and an action. If the condition is true, follow the action. If it is false, do not do that action.
+An **if rule** has a **condition** (what to check) and an **action** (what to do). When the check is true, do the action. When it is false, follow the other instruction if there is one.
 
 **Do this:**
 
-1. Choose the action if the rule says “If the page is full, turn the page.” The page is full: Turn it · Keep writing.
+1. Choose the action if the rule says “If the page is full, turn the page. If not, keep writing.” The page is full: Turn it · Keep writing.
 
 2. Write the action when the page is not full.
 
@@ -65,11 +65,13 @@ An **if rule** has a condition and an action. If the condition is true, follow t
 
 ## Part 4 – Check the result (about 5 minutes)
 
-After following a rule, compare the result with the rule. If a triangle was missed, review just that choice.
+After following a rule, compare the result with the rule. A player circled a square but missed a triangle. The rule is to circle only three-sided shapes.
 
 **Do this:**
 
-1. Circle the next step: Erase everything · Check the missed shape.
+1. Circle the next step: Erase everything · Check the square and triangle. Write which one to circle.
+
+   _________________________
 
 2. Discuss or think on your own: Why should two players following the same rule get the same result?
 
@@ -103,8 +105,8 @@ Rules help a computer respond in a predictable way. Imagine a robot that stops w
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can explain a rule.
-- [ ] I can follow a rule in order.
+- [ ] I can identify and write a rule.
+- [ ] I can follow a rule for each shape.
 - [ ] I can use an if rule.
 - [ ] I can check a result.
 - [ ] I can correct a mistake.

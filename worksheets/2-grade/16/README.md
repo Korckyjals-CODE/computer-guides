@@ -29,7 +29,7 @@
 - Ask for help **politely**.
 - Say **thank you**.
 - Tell the **teacher** about big problems.
-- Draw helping.
+- Draw help with saving a file without taking over.
 
 ### Social worksheet
 

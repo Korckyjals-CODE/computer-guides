@@ -51,13 +51,13 @@ A device may belong to the whole family. Ask permission, agree on a turn and ret
 
 ## Part 3 – Safe spaces (about 5 minutes)
 
-Water can damage devices. Never pull on plugs or touch broken cords. Tell a trusted adult if something seems broken.
+Water can damage devices. Do not pull a device by its cord or touch broken cords. Tell a trusted adult if something seems broken.
 
 **Do this:**
 
 1. Circle the safe place to use a tablet: Near a full sink · Dry table.
 
-2. Write one reason to tell an adult about a broken cord.
+2. A broken cord can hurt someone. Write who you should tell about it.
 
    _________________________
 
@@ -77,7 +77,7 @@ Screen time can be useful, but playing outside, reading and sleeping are importa
    | Movement | _____ |
    | Getting ready for bed | _____ |
 
-2. Discuss or reflect: how can a reminder help?
+2. A reminder can tell you when it is time to stop. Write a short reminder for bedtime.
 
    _________________________
 

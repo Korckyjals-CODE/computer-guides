@@ -21,11 +21,11 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Moving images** are pictures shown one after another so that we see movement or change. Each single picture is called a frame. The pictures may show an object in different places.
+**What you will learn:** **Moving images** are pictures shown one after another so that we see movement or change. Each single picture is a **frame**. The pictures may show an object in different places.
 
 **Do this:**
 
-1. Circle the thing that can show a change over time: One still photo · A sequence of photos.
+1. Circle the thing that can show a change over time: One still photo · Several photos shown in order.
 
 2. Draw one frame showing a star.
 
@@ -43,7 +43,7 @@ When pictures show small changes in position, the sequence may look like motion.
 
 **Do this:**
 
-1. Order the frames for a leaf moving left to right.
+1. Write 1 for first, 2 for next and 3 for last. The leaf moves left to right.
 
 | Frame | Order |
 | --- | --- |
@@ -59,13 +59,13 @@ A sequence can show movement in either direction. A sequence left, middle, right
 
 **Do this:**
 
-1. Fill the direction.
+1. Write Right, Left or Stays still in each row.
 
 | Sequence | Direction |
 | --- | --- |
-| Left, middle, right | _____ |
-| Right, middle, left | _____ |
-| Middle, middle, middle | _____ |
+| Middle, right, right | _____ |
+| Middle, left, left | _____ |
+| Left, left, left | _____ |
 
 ---
 
@@ -77,9 +77,11 @@ If the same pictures are shown more quickly, the same movement takes less time. 
 
 1. Circle what shows the sequence faster: Show each picture for one second · Show each picture for three seconds.
 
-2. Think: why should a sequence be shown in the correct order?
+2. Write why showing frames in the wrong order can confuse a viewer.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -89,7 +91,7 @@ A plan can show how an object changes across frames. Keep the object the same sh
 
 **Do this:**
 
-1. Draw four frames showing a toy boat moving from one side to the other. Number them in order and use one arrow to show direction.
+1. Draw a toy boat in four boxes. Make it move from left to right. Keep the boat the same shape. Write 1 to 4 inside the bottom of the boxes. Draw an arrow for the direction.
 
    ```
    +-------------------------------------------+
@@ -99,9 +101,11 @@ A plan can show how an object changes across frames. Keep the object the same sh
    +-------------------------------------------+
    ```
 
-2. Write one change that happens across your frames.
+2. Write what changes in your pictures: the boat’s place, its shape, or both.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -112,9 +116,11 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can explain moving images.
 - [ ] I can identify a frame.
 - [ ] I can put a sequence in order.
-- [ ] I can explain how changes show motion.
+- [ ] I can choose the direction shown by a set of frames.
 - [ ] I can plan a short picture sequence.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Moving Images (Technical). Central topic: Moving Images. Main technology area: Moving images and their order.*

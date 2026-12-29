@@ -1,4 +1,4 @@
-# Rules Games: Technical Worksheet
+# Game Rules: Technical Worksheet
 
 **Grade 2 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Game rules** tell players what actions are allowed and when a game begins or ends. A clear rule makes it possible to play the same game in the same way.
+**What you will learn:** **Game rules** tell players what actions are allowed and when a game begins or ends. A clear rule helps everyone know how to play.
 
 **Do this:**
 
@@ -39,11 +39,11 @@
 
 ## Part 2 – Follow movement rules (about 5 minutes)
 
-In a fictional garden path game, pieces start at square 1 and move either one or two squares forward each turn. They cannot move backwards during a turn.
+In a made-up garden path game, pieces start at square 1. On a turn, a player may move one or two squares forward. Moving backward is not allowed. The goal is square 6.
 
 **Do this:**
 
-1. Circle the allowed action.
+1. Circle Yes or No for each move.
 
 | Move | Allowed choice |
 | --- | --- |
@@ -55,7 +55,7 @@ In a fictional garden path game, pieces start at square 1 and move either one or
 
 ## Part 3 – Track a game (about 5 minutes)
 
-A game can keep track of the square a piece is on. Start at square 1. Move two squares on the first turn, one on the second and two on the third.
+A game can keep track of a piece’s place. Start at square 1. Move forward by the amount in each row. Each new move starts at the last square you reached.
 
 **Do this:**
 
@@ -78,9 +78,11 @@ The fictional game ends when a piece reaches square 6. A piece must stop at the 
 
 1. Circle where a piece stops if it is on square 5 and chooses a move of two: Square 6 · Square 7.
 
-2. Think: why does the rule say to stop at the goal?
+2. Write one reason the rule says to stop at the goal.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -90,7 +92,7 @@ A rule card explains the goal, the start, the allowed moves and the finish. Clea
 
 **Do this:**
 
-1. Draw a six-square path and mark Start and Finish. Write a rule for how a player moves and one rule for how the game ends.
+1. Draw six connected squares. Mark square 1 Start and square 6 Finish. Then write the move rule from Part 2 and the stopping rule from Part 4 on the lines.
 
    ```
    +-------------------------------------------+
@@ -99,6 +101,10 @@ A rule card explains the goal, the start, the allowed moves and the finish. Clea
    |                                           |
    +-------------------------------------------+
    ```
+
+   Move rule: ________________________________________________________
+
+   Stop rule: ________________________________________________________
 
 2. Write one move that is not allowed.
 
@@ -113,9 +119,11 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can define a game rule.
 - [ ] I can identify allowed moves.
 - [ ] I can track game positions.
-- [ ] I can find a winning condition.
+- [ ] I can find where a game ends.
 - [ ] I can write a clear rule.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
-*Worksheet on Rules Games (Technical). Central topic: Rules Games. Main technology area: Rules for games and movement.*
+---
+
+*Worksheet on Game Rules (Technical). Central topic: Rules Games. Main technology area: Rules for games and movement.*

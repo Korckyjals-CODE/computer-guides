@@ -67,13 +67,13 @@ A classroom tool may be shared. A turn system gives everyone a chance.
 
 ## Part 4 – Ask and respect (about 5 minutes)
 
-Before testing another person's invention, ask permission. A drawing can be tried safely before a real machine.
+Before testing another person's invention, ask permission. A drawing helps people talk about a plan before trying a real tool. Ask an adult before testing a tool that has moving parts.
 
 **Do this:**
 
 1. Choose what to say: Can I try your idea? · Give me that!
 
-2. Draw a safe place to discuss an invention.
+2. Draw two friends showing a plan to an adult before testing a real tool.
 
    ```
    +-------------------------------------------+

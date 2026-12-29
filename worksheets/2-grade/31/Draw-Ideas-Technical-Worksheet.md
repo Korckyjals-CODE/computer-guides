@@ -37,15 +37,17 @@
 
    _________________________
 
+   _________________________
+
 ---
 
 ## Part 2 – Show parts clearly (about 5 minutes)
 
-A drawing can use simple shapes and labels to explain the parts of an object.
+A drawing can use simple shapes and **labels** (words next to parts) to explain an object.
 
 **Do this:**
 
-1. Draw a lunchbox using rectangles and circles. Label lid and handle.
+1. Draw a lunchbox using rectangles and circles. Copy the labels Lid and Handle beside those parts.
 
    ```
    +-------------------------------------------+
@@ -81,7 +83,7 @@ To **revise** means to change a drawing to make it clearer or more useful. A bag
 
 **Do this:**
 
-1. Sketch a bag with two pockets. Label what each pocket holds.
+1. Look at your bag in Part 1. Sketch it again with two pockets. Label what each pocket holds.
 
    ```
    +-------------------------------------------+
@@ -94,11 +96,11 @@ To **revise** means to change a drawing to make it clearer or more useful. A bag
 
 ## Part 5 – Draw a useful idea (about 5 minutes)
 
-A good sketch helps others understand what you propose.
+A pencil and eraser holder needs two spaces. A wide opening or a handle can make it easy to use.
 
 **Do this:**
 
-1. Draw a design for a classroom pencil and eraser holder with separate spaces. Label the two spaces and one feature that makes it easy to use.
+1. Draw a holder for 3 pencils and 2 erasers. Label each space and add a feature that makes it easy to use.
 
    ```
    +-------------------------------------------+
@@ -108,7 +110,9 @@ A good sketch helps others understand what you propose.
    +-------------------------------------------+
    ```
 
-2. Write one way to improve the sketch later.
+2. Check that all 5 items fit in your plan. Write one change if needed.
+
+   _________________________
 
    _________________________
 

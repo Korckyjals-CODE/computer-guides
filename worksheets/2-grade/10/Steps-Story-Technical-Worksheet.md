@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **sequence** is a group of steps in order. A story can tell a series of actions, just as a computer follows instructions.
+**What you will learn:** A **sequence** is a list of steps in order. A story can tell a series of actions, just as a computer follows instructions.
 
 **Do this:**
 
@@ -57,7 +57,7 @@ Before means earlier. After means later. Draw a circle before coloring it.
 
 1. Circle the earlier action: Color the shape · Draw the shape.
 
-2. Write what comes after opening a blank drawing if you want to draw a star.
+2. In the drawing app, you open a blank drawing to make a star. Write the next step.
 
    _________________________
 
@@ -65,13 +65,13 @@ Before means earlier. After means later. Draw a circle before coloring it.
 
 ## Part 4 – Find a missing step (about 5 minutes)
 
-When a step is missing, a story may not make sense. Imagine open the file, then print it. Before printing, check the correct file is open.
+When a step is missing, a story may not make sense. In this pretend printing app, open the file first. Check that it is the correct file before you print. The list says Open file, Print.
 
 **Do this:**
 
 1. Circle the missing check: Check the file · Close without looking.
 
-2. Discuss or think: Why does checking help?
+2. Write one reason to check the file before printing.
 
    _________________________
 
@@ -83,7 +83,7 @@ A story about a task can show a beginning, actions and a result. Write or draw a
 
 **Do this:**
 
-1. Draw three or four boxes with arrows and a final check.
+1. Draw four boxes: get paper, draw a picture, check it, put the picture away. Add arrows in order.
 
    ```
    +-------------------------------------------+
@@ -93,7 +93,9 @@ A story about a task can show a beginning, actions and a result. Write or draw a
    +-------------------------------------------+
    ```
 
-2. Write the first and last step.
+2. Write the first and last step on the lines.
+
+   _________________________
 
    _________________________
 

@@ -21,13 +21,15 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Tech jobs** can help people create, fix or understand tools. Different workers may have different skills and work together.
+**What you will learn:** **Tech jobs** can help people create, fix or understand tools. A **designer** plans how things look. A **programmer** writes computer instructions. Workers learn different skills and can work together.
 
 **Do this:**
 
 1. A classroom needs a clearer computer menu. Circle one person who could help: Designer · Person delivering lunch.
 
 2. Write one way a technology worker can help others.
+
+   _________________________
 
    _________________________
 
@@ -39,7 +41,7 @@ People can develop technology skills through practice. Their interests and abili
 
 **Do this:**
 
-1. Circle a fair choice: Choose a programmer because of gender · Invite everyone who wants to learn.
+1. Circle a fair choice: Choose a programmer just because they are a boy · Invite everyone who wants to learn.
 
 2. Write one skill you would like to practice.
 
@@ -79,11 +81,11 @@ Workers do not know everything. They can ask others for help or learn a new skil
 
 ## Part 5 – Make a team plan (about 5 minutes)
 
-A fictional class wants to design a sign for the library. A team needs different tasks and a way to check its work.
+A pretend class makes a sign for the library door. It needs a book picture and the word Library.
 
 **Do this:**
 
-1. Draw three people working on the sign: one sketches, one makes it, one checks it. Show how they can help each other.
+1. Draw three people making the sign. One draws, one writes Library and one checks both. Draw an arrow to show how they pass the work.
 
    ```
    +-------------------------------------------+

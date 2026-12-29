@@ -1,12 +1,12 @@
 # Taking Care of Devices: Technical Worksheet
 
-**Grade 2 · Worksheet · About 25 minutes**  
+**Grade 2 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -35,7 +35,7 @@
 
 ## Part 2 – Devices we use (about 5 minutes)
 
-Different devices need care in similar ways. A **tablet**, a **laptop**, and a **phone** all have screens. Many need a **charger**. Some need a **case** or cover for protection.
+Different devices need care in similar ways. A **tablet**, a **laptop**, and a **phone** all have screens. A **charger** gives power. A **case** protects from bumps. A soft cloth wipes the screen.
 
 **Real-life scenario:** Nora's tablet has a soft case. When it slips off a sofa cushion, the case softens the bump. Tomas's tablet has no case. The same bump leaves a crack on the corner.
 
@@ -43,23 +43,23 @@ Different devices need care in similar ways. A **tablet**, a **laptop**, and a *
 
 _________________________________________
 
-**Do this:** Match each device with one care item from the word bank.
+**Do this:** Write the care item that fits each job. Use each word once.
 
 **Word bank:** *Case* · *Charger* · *Soft cloth*
 
-| Device | One care item it may need |
+| Job | Care item |
 |--------|---------------------------|
-| Tablet | _____ |
-| Laptop | _____ |
-| Phone | _____ |
+| Protect a tablet from bumps | _____ |
+| Give a laptop power | _____ |
+| Wipe a phone screen | _____ |
 
 ---
 
 ## Part 3 – Charge safely (about 5 minutes)
 
-A device needs **power**. Plug the charger into the wall and into the device. Do not yank the cord. Do not charge on a wet table. When the battery is full enough, you can unplug.
+A device needs **power**. Ask an adult to plug in or unplug the charger. Keep it on a dry desk. An adult holds the plug, not the cord.
 
-**Real-life scenario:** The class tablet beeps that the battery is low. Luis plugs it in, then pulls the cord hard when he needs the tablet again. The plug wiggles and feels loose.
+**Real-life scenario:** The class tablet beeps that the battery is low. An adult plugs it in. Luis pulls the cord hard. The plug feels loose. He stops and tells the adult.
 
 **Critical thinking:** Why is pulling the cord hard a problem?
 
@@ -69,18 +69,18 @@ _________________________________________
 
 | Action | Safe or Not safe? |
 |--------|-------------------|
-| Charge on a dry desk | _____ |
+| Ask an adult to charge on a dry desk | _____ |
 | Charge next to a spilled drink | _____ |
-| Hold the plug (not the wire) when unplugging | _____ |
+| Adult holds the plug, not the wire | _____ |
 | Yank the cord from across the room | _____ |
 
 ---
 
 ## Part 4 – Clean and store (about 5 minutes)
 
-Wipe a screen with a **soft, dry cloth**—not water sprayed straight onto the device, and not a rough towel. When you finish, put the device in its **safe place** (case, cart, shelf, or bag).
+Ask an adult before cleaning. Turn the device off safely with help. Use a **soft, dry cloth**, not spray or a wet towel. When you finish, put the device in its **safe place** (case, cart, shelf, or bag).
 
-**Real-life scenario:** After snack, crumbs are on a keyboard. Eva brushes them off gently into a trash can. Marco sprays cleaning spray right onto the keys.
+**Real-life scenario:** The keyboard has crumbs. Eva asks a teacher to help clean it. Marco sprays water onto the keys.
 
 **Discuss with a partner or reflect in writing:** Whose cleaning idea is safer for the device? Why?
 
@@ -102,10 +102,13 @@ Care steps are easier to remember when you put them in order.
 
 **Do this:**
 
-1. **Draw one device** and label three care steps: charge, clean, store.
+1. **Draw three pictures:** an adult helping charge a tablet, a dry cloth, and a safe place to store it. Label each with charge, clean, or store.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 2. **Write one sentence** about which step you will remember most.

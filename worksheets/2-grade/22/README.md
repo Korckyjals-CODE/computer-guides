@@ -9,11 +9,11 @@
 - I can identify sender and receiver.
 - I can compare message types.
 - I can order sending steps.
-- I can check a result.
+- I can name a check before sending a message.
 
 ### Social
 - I can choose respectful words.
-- I can ask permission.
+- I can draw a reminder to ask permission.
 - I can protect private information.
 - I can wait for a reply.
 - I can make a safe message.

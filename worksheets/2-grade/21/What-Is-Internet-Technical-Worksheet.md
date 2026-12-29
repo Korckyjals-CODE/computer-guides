@@ -1,4 +1,4 @@
-# What Is Internet: Technical Worksheet
+# What Is the Internet: Technical Worksheet
 
 **Grade 2 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** The **Internet** is a worldwide network of connected networks. A device uses it to send and receive information.
+**What you will learn:** A **network** is a group of linked devices. The **Internet** links many networks around the world. Devices use these links to send and receive information.
 
 **Do this:**
 
@@ -39,13 +39,13 @@
 
 ## Part 2 – Devices and paths (about 5 minutes)
 
-A connection may use a cable or wireless signals. Devices can connect through equipment that passes information along.
+A **connection** is a link between devices. A cable joins devices with a wire. **Wi-Fi** lets nearby devices connect without a cable. Other network equipment can pass messages along.
 
 **Do this:**
 
 1. Circle the way devices can connect: Wi-Fi · pencil mark.
 
-2. Draw two devices and an arrow showing a message path.
+2. Draw two devices. Draw a line with an arrow from one to the other to show a message path.
 
    ```
    +-------------------------------------------+
@@ -57,7 +57,7 @@ A connection may use a cable or wireless signals. Devices can connect through eq
 
 ## Part 3 – Information travels (about 5 minutes)
 
-A message, image or web page is information. A device can send something and another can receive it.
+A message or picture is information. A device sends it. Another device receives it.
 
 **Do this:**
 
@@ -75,7 +75,7 @@ A message, image or web page is information. A device can send something and ano
 
 ## Part 4 – Internet and web (about 5 minutes)
 
-A **website** is a collection of web pages. The web uses the Internet to deliver pages; the Internet can also carry other messages.
+A **web page** is a page you can open on a screen. A **website** is a group of web pages. The web uses the Internet to send these pages. The Internet also carries messages.
 
 **Do this:**
 
@@ -97,7 +97,7 @@ Models show ideas with shapes and lines. A connection lets a message travel; whe
 
 **Do this:**
 
-1. Draw three connected devices. Label one Send and another Receive; show the path with arrows.
+1. Draw three devices in a triangle. Join all three pairs with lines. Label one Send and another Receive. Draw an arrow on their direct line.
 
    ```
    +-------------------------------------------+
@@ -107,7 +107,7 @@ Models show ideas with shapes and lines. A connection lets a message travel; whe
    +-------------------------------------------+
    ```
 
-2. Cross out one path and draw a different path.
+2. Cross out the direct line from Send to Receive. Draw arrows along the other two lines to show a new path.
 
 ---
 
@@ -117,7 +117,7 @@ Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can explain the Internet.
 - [ ] I know messages need connections.
-- [ ] I can tell a device from a web page.
+- [ ] I can recognize a web page.
 - [ ] I can explain sending and receiving.
 - [ ] I can draw a small network.
 
@@ -125,4 +125,6 @@ When all boxes are checked, you have reviewed the main ideas from this worksheet
 
 ---
 
-*Worksheet on What Is Internet (Technical). Central topic: What Is Internet. Main technology area: Internet and information.*
+---
+
+*Worksheet on What Is the Internet (Technical). Central topic: What Is Internet. Main technology area: Internet and information.*

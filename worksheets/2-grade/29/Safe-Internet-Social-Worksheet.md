@@ -21,11 +21,11 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Safe internet** use means being kind and careful about who you trust. A person online may not be who they claim to be.
+**What you will learn:** **Safe internet** use means being kind and careful online. A person may say they are a child even if they are not. A trusted adult can help you decide what is safe.
 
 **Do this:**
 
-1. Write one type of person you know in real life, such as a cousin, without naming them.
+1. Write a kind of person you might know in real life, such as a cousin. Do not name a real person.
 
    _________________________
 
@@ -49,7 +49,7 @@ Words on a screen can hurt. If someone writes “You are bad at this!”, do not
    +-------------------------------------------+
    ```
 
-2. Write or draw a kind thing to say during a game.
+2. Write a few kind words to say during a game.
 
    _________________________
 
@@ -57,15 +57,17 @@ Words on a screen can hurt. If someone writes “You are bad at this!”, do not
 
 ## Part 3 – Strangers and trust (about 5 minutes)
 
-An unknown person may claim to be a child. Do not share your name, school, or photos with strangers online.
+A stranger online may say they are a child. A person’s screen name or picture can be made up. Do not send your name, school or private photos to a stranger. Show a trusted adult.
 
 **Do this:**
 
 1. Someone asks “What is your name and school?” Circle the best answer: Tell them my school · Stop answering and tell a trusted adult · Ask their name first.
 
-2. Why might you not be able to trust what the person says?
+2. Write why the stranger’s words might not be true.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -84,15 +86,17 @@ If a message feels strange, scary, or sad, stop and tell a trusted adult. If the
    +-------------------------------------------+
    ```
 
-2. Why is asking for help useful even if you are unsure?
+2. Write one reason to ask a trusted adult when you are unsure.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 5 – Helping others (about 5 minutes)
 
-Listen kindly if a friend has a problem online. You can tell a trusted adult together.
+Listen kindly if a friend has a problem online. Show the message privately to a trusted adult together. Do not pass it around to other children.
 
 **Do this:**
 
@@ -121,5 +125,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I know how to help a friend.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Safe Internet (Social). Central topic: Safe Internet. Main technology area: Safe internet and kindness.*

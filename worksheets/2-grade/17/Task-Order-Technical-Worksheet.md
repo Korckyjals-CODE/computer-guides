@@ -1,12 +1,12 @@
 # Task Order: Technical Worksheet
 
-**Grade 2 · Worksheet · About 25 minutes**  
+**Grade 2 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -39,7 +39,7 @@ The words **first**, **next**, and **last** tell the order of tasks.
 
 **Real-life scenario:** To make a drawing on a computer you open the program, then draw, then save.
 
-**Discuss with a partner or reflect in writing:** What happens if you save before you draw?
+**Discuss with a partner or reflect in writing:** If you save before drawing, why should you save again after drawing?
 
 _________________________________________
 
@@ -55,7 +55,7 @@ _________________________________________
 
 ## Part 3 – Order matters (about 5 minutes)
 
-Some tasks need another task to finish **before** they can start. We cannot wear shoes before socks.
+Some tasks need another task to finish **before** they can start. For a picture file, draw before saving the finished picture.
 
 **Real-life scenario:** A student turns off the computer before saving a file.
 
@@ -69,8 +69,8 @@ _________________________________________
 
 | Sentence | Word |
 |---|---|
-| We wash hands ... eating | _____ |
-| We brush teeth ... breakfast | _____ |
+| We open the drawing app ... drawing | _____ |
+| We save the finished picture ... drawing it | _____ |
 | Steps in the right ... help us | _____ |
 
 ---
@@ -79,15 +79,15 @@ _________________________________________
 
 When the order is wrong, the job does not work well. We can **fix** the order by moving steps.
 
-**Real-life scenario:** Steps: 3 Print, 1 Write, 2 Check. They are mixed up.
+**Real-life scenario:** The teacher wants a finished story. The mixed steps are: Print, Write, Check.
 
-**Discuss with a partner or reflect in writing:** What is the right order?
+**Discuss with a partner or reflect in writing:** Which step checks for mistakes?
 
 _________________________________________
 
 **Do this:**
 
-1. **Write** the numbers 1, 2, 3 in the right order.
+1. **Write** the three steps in the right order.
 
    _________________________
 
@@ -99,10 +99,13 @@ _________________________________________
 
 Good order helps us finish tasks.
 
-**Do this:** Draw three steps to make a sandwich in order.
+**Do this:** Draw three boxes for making a picture on a computer. Show open, draw, and save in order with arrows.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write which step is first.

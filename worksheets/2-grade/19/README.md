@@ -5,8 +5,8 @@
 ## Learning objectives
 
 ### Technical
-- I can explain a rule.
-- I can follow a rule in order.
+- I can identify and write a rule.
+- I can follow a rule for each shape.
 - I can use an if rule.
 - I can check a result.
 - I can correct a mistake.

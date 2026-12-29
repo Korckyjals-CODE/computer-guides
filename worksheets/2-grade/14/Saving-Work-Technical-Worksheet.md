@@ -1,12 +1,12 @@
 # Saving Work: Technical Worksheet
 
-**Grade 2 · Worksheet · About 25 minutes**  
+**Grade 2 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -35,7 +35,7 @@
 
 ## Part 2 – Why we save (about 5 minutes)
 
-If the computer turns off before you save, your work can be lost. Saving protects it.
+If the computer turns off before you save, your work can be lost. Saving keeps your latest saved changes; new changes can still be lost.
 
 **Real-life scenario:** Carlos writes a story. The power goes out. He did not save.
 
@@ -43,19 +43,19 @@ If the computer turns off before you save, your work can be lost. Saving protect
 
 _________________________________________
 
-**Do this:** Circle **Save now** or **Wait**.
+**Do this:** Circle **Save now** or **Wait**. Imagine an open file in a drawing app. Choose Save now only if changes are not saved yet; otherwise choose Wait.
 
 | Moment | Best choice |
 |---|---|
-| You finished a drawing | Save now · Wait |
-| You wrote one line only and will stop | Save now · Wait |
-| Before turning the computer off | Save now · Wait |
+| You finished an unsaved drawing | Save now · Wait |
+| You changed a file and will stop | Save now · Wait |
+| You just saved; nothing changed | Save now · Wait |
 
 ---
 
 ## Part 3 – Where to save (about 5 minutes)
 
-Work can be saved in a **folder** on the computer or on a **USB stick**. A clear name helps you find it.
+Work can be saved in a **folder**, a place for files. A teacher may also use a **USB stick**, a small tool that stores files. A clear name helps you find it.
 
 **Real-life scenario:** Ruby saves her homework in the folder Homework, in a file named Story-Ruby.
 
@@ -77,7 +77,7 @@ _________________________________________
 
 ## Part 4 – Save often (about 5 minutes)
 
-Save **early** and save **often**. Many people press Ctrl + S as a shortcut.
+Save **early** and save **often**. In many Windows apps, hold Ctrl and press S to save. If a Save box opens, choose the teacher-approved folder and name your file.
 
 **Real-life scenario:** Dan works for 20 minutes without saving. The computer freezes.
 
@@ -102,7 +102,10 @@ Saving keeps a copy of your work that you can open later. Save again after makin
 **Do this:** Draw a computer, a folder, and an arrow showing where your work goes.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write the name you would give to your work.

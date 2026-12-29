@@ -1,12 +1,12 @@
 # Click Actions: Social Worksheet
 
-**Grade 2 · Worksheet · About 25 minutes**  
+**Grade 2 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -35,7 +35,7 @@
 
 ## Part 2 – Think before you click (about 5 minutes)
 
-A click can open something helpful or something unsafe. We stop and think before clicking.
+A click can open something helpful or unsafe. A **pop-up** is a message that appears on the screen. Stop and think before clicking.
 
 **Real-life scenario:** A pop-up says “You won a prize! Click here!” Mia does not click and tells her teacher.
 
@@ -47,7 +47,7 @@ _________________________________________
 
 | Situation | What to do |
 |---|---|
-| Your teacher's learning page | Click · Ask first |
+| A learning page your teacher told you to open | Click · Ask first |
 | A pop-up that promises a prize | Click · Ask first |
 | An unknown link in a message | Click · Ask first |
 
@@ -55,7 +55,7 @@ _________________________________________
 
 ## Part 3 – Clicking with care (about 5 minutes)
 
-Fast, careless clicking can delete work or open the wrong thing. Everyone benefits when we click carefully.
+Fast, careless clicking can delete work or open the wrong thing. Read a button before clicking it. Ask before changing a friend's work. **Undo** may reverse a change; ask an adult if you are unsure.
 
 **Real-life scenario:** Eli clicks Delete without reading. His group's drawing disappears.
 
@@ -69,7 +69,7 @@ _________________________________________
 
 | Problem | Good habit |
 |---|---|
-| Not sure what a button does | _____ |
+| Need to know the words on a button | _____ |
 | Clicked the wrong thing | _____ |
 | Friend's work is on the screen | _____ |
 
@@ -102,7 +102,10 @@ A careful click protects your work and other people's work. Pause before clickin
 **Do this:** Draw a poster with two click rules for your class.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write the rule you will follow this week.

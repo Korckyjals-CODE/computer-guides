@@ -25,7 +25,7 @@
 
 **Do this:**
 
-1. Write one step in a classroom sharing routine.
+1. Write one action that helps people take turns with a computer.
 
    _________________________
 
@@ -37,7 +37,11 @@ It is polite to ask, wait and then use a shared device. Another person may alrea
 
 **Do this:**
 
-1. Put ask, use, wait in the correct order.
+1. Write Ask, Use and Wait in the correct order.
+
+   _________________________
+
+   _________________________
 
    _________________________
 
@@ -45,11 +49,11 @@ It is polite to ask, wait and then use a shared device. Another person may alrea
 
 ## Part 3 – Pass the turn (about 5 minutes)
 
-After using a device, save your own work and let the next person start. Do not leave the work open for someone to change.
+After using a device, save and close your own work so the next person can start. Do not erase or change another person’s work.
 
 **Do this:**
 
-1. Circle: close my own work · erase a friend's work. Explain your choice.
+1. Circle the safe action: Save and close my work · Erase a friend’s work. Write one reason.
 
    _________________________
 
@@ -73,7 +77,7 @@ A clear routine includes the beginning, shared use and cleanup. Pictures can hel
 
 **Do this:**
 
-1. Draw four pictures of children asking, waiting, using and sharing a device. Show the order with arrows.
+1. Draw four pictures: ask for a turn, wait, use and give the next child a turn. Show the order with arrows.
 
    ```
    +-------------------------------------------+

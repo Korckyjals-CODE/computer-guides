@@ -27,7 +27,7 @@
 
 1. Circle a machine that may help people: A school door that opens by itself · A pencil.
 
-2. Name a person who may need help using a machine.
+2. Name one reason a person might need help with a machine, such as reaching a high control.
 
    _________________________
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Notice different needs (about 5 minutes)
 
-A machine may help some people more than others. An automatic tap helps people avoid touching a dirty handle. A small child might not reach its sensor.
+A machine may help some people more than others. An automatic tap can turn water on when a sensor notices nearby hands. This means no handle needs to be touched. A small child might not reach the sensor.
 
 **Do this:**
 
@@ -62,7 +62,7 @@ A machine can move, spin or get hot. A good safety rule protects people, even wh
    | Situation | Choice |
    | --- | --- |
    | A door begins closing | Wait · Run into the doorway |
-   | A hand dryer stops | Tell an adult if broken · Open the machine |
+   | A hand dryer seems broken | Tell an adult · Open the machine |
    | A fan spins | Touch it · Keep hands away |
 
 ---
@@ -73,15 +73,15 @@ Even an automatic machine may be shared. If many people want to use a hand dryer
 
 **Do this:**
 
-1. Number the steps 1 to 3.
+1. You want to use a shared hand dryer. Number the three actions in order, 1 to 3.
 
    | Action | Number |
    | --- | --- |
    | Next child uses the dryer | _____ |
-   | Wait for your turn | _____ |
+   | Wait for your turn, then dry your hands | _____ |
    | Move aside after drying hands | _____ |
 
-2. Discuss or think on your own: Why should we move aside?
+2. Write one reason to move aside after drying hands.
 
    _________________________
 
@@ -103,13 +103,9 @@ A sign can remind people what to do without shouting at them. A picture is usefu
    +-------------------------------------------+
    ```
 
-2. Write or draw who your sign helps.
+2. Write who your sign helps.
 
-   ```
-   +-------------------------------------------+
-   |                                           |
-   +-------------------------------------------+
-   ```
+   _________________________
 
 ---
 

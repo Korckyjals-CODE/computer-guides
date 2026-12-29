@@ -15,7 +15,7 @@
 - I choose a useful project goal.
 - I consider a viewer's needs.
 - I respect others' ideas.
-- I check a friendly message.
+- I write a friendly message.
 - I complete a helpful project.
 
 ## Files
