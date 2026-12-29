@@ -21,13 +21,13 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Una computadora usa un procesador, memoria de trabajo y almacenamiento. Guardar y revisar ayuda a cuidar nuestro trabajo. También cuidamos los archivos de otras personas.
+**Qué aprenderás:** Una computadora usa una CPU (procesador), memoria de trabajo para datos en uso y almacenamiento para archivos guardados. Guardar y revisar ayuda a cuidar nuestro trabajo. También cuidamos los archivos de otras personas.
 
 **Haz esto:**
 
 1. Encierra la opción que protege tu trabajo: Guardar archivo · Apagar sin revisar.
 
-2. Dibuja o escribe algo que guardaste.
+2. Dibuja o escribe un ejemplo de archivo que podrías guardar.
 
    ```
    +-------------------------------------------+
@@ -39,7 +39,7 @@
 
 ## Parte 2 – Cuida archivos (unos 5 minutos)
 
-Si un archivo no es tuyo, pide permiso antes de cambiarlo. Si estás usando un equipo compartido, no borres trabajos de otros.
+Si un archivo no es tuyo, consulta a un adulto de confianza y pide permiso antes de cambiarlo. Si estás usando un equipo compartido, no borres trabajos de otros.
 
 **Haz esto:**
 
@@ -47,7 +47,7 @@ Si un archivo no es tuyo, pide permiso antes de cambiarlo. Si estás usando un e
 
    | Situación | Acción |
    | --- | --- |
-   | Ves un dibujo ajeno | Borrarlo · Pedir permiso |
+   | Quieres cambiar un dibujo ajeno | Borrarlo · Consultar y pedir permiso |
    | Terminas tu trabajo | Guardar · Cerrar sin guardar |
    | No sabes dónde guardar | Mover archivos al azar · Pedir ayuda |
 
@@ -55,7 +55,7 @@ Si un archivo no es tuyo, pide permiso antes de cambiarlo. Si estás usando un e
 
 ## Parte 3 – Compara lo que pasó (unos 5 minutos)
 
-Si una computadora tarda, no sabemos todavía por qué. Puede estar trabajando con muchos datos. Espera un momento y describe lo que ves.
+Si una computadora tarda, no sabemos todavía por qué. Puede estar trabajando con muchos datos, pero eso no prueba la causa. Espera un momento y describe lo que ves. Si sigue fallando, pide ayuda.
 
 **Haz esto:**
 
@@ -73,13 +73,13 @@ Si una computadora tarda, no sabemos todavía por qué. Puede estar trabajando c
 
 ## Parte 4 – Comparte el equipo (unos 5 minutos)
 
-Un programa puede usar recursos mientras trabaja. Si otra persona necesita la computadora, guarda tu trabajo antes del cambio de turno.
+Un programa usa recursos como CPU y memoria de trabajo mientras está abierto. Si otra persona necesita la computadora, guarda tu trabajo antes del cambio de turno.
 
 **Haz esto:**
 
 1. Encierra lo respetuoso: Quitar el teclado · Acordar turnos.
 
-2. Comenta o piensa: ¿qué puedes revisar al terminar tu turno?
+2. Escribe qué revisarías al terminar tu turno.
 
    _________________________
 
@@ -91,7 +91,7 @@ Una señal recuerda guardar, comprobar y dejar el equipo listo. Estas acciones a
 
 **Haz esto:**
 
-1. Dibuja dos personas y tres pasos con flechas: guardar, revisar, dar el turno.
+1. Dibuja tres pasos con flechas para cambiar de turno: guardar tu archivo, comprobar que se guardó y cerrar sesión si usas tu cuenta. Después, indica quién tiene el siguiente turno.
 
    ```
    +-------------------------------------------+
@@ -109,7 +109,7 @@ Una señal recuerda guardar, comprobar y dejar el equipo listo. Estas acciones a
 
 Marca ✓ cuando cada afirmación sea verdadera para ti.
 
-- [ ] Puedo guardar mi trabajo.
+- [ ] Puedo escoger guardar y revisar mi trabajo.
 - [ ] Puedo reconocer un problema sin adivinar.
 - [ ] Puedo pedir ayuda para guardar.
 - [ ] Puedo proteger archivos de otros.

@@ -1,12 +1,12 @@
 # Impacto de la tecnología: Hoja de trabajo técnica
 
-**DC3B · Hoja de trabajo · Unos 25 minutos**  
-*Trabaja con bolígrafo y papel. Puedes usar colores si quieres. No necesitas computadora ni internet.*
+**DC3B · Hoja de trabajo · Unos 25 minutos**\
+*Trabaja con lápiz y papel. Puedes usar colores si quieres. No necesitas computadora ni internet.*
 
 ---
 
-**Nombre:** _________________________  
-**Grado o grupo:** _________________________  
+**Nombre:** _________________________\
+**Grado o grupo:** _________________________\
 **Fecha:** _________________________
 
 ---
@@ -21,117 +21,98 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** El **impacto** de un sistema automatizado o conectado es el efecto que produce en personas, edificios y otros sistemas. Parte de ese efecto es **prevista** y parte es **imprevista**. En esta hoja aprenderás a describir un sistema como **entrada → proceso → salida**, a distinguir el ahorro de tiempo de los efectos no buscados, y a nombrar los **datos** que el sistema deja al funcionar.
+**Qué aprenderás:** El **impacto** es el efecto de una tecnología. Un sistema automático aplica reglas. Ejemplo ficticio: un sensor detecta movimiento y ayuda a apagar luces para ahorrar energía.
 
 **Haz esto:**
 
-1. **Nombra un sistema** de un edificio escolar que actúe con sensores o con reglas automáticas (luces, clima, puertas, horarios de salas, u otro).
+1. Encierra la meta de ese sistema: Ahorrar energía · Registrar nombres de personas.
+
+2. Escribe otro efecto que una luz automática podría tener.
 
    _________________________
 
-2. **En una oración**, escribe un efecto que ese sistema busca a propósito.
-
-   _________________________________________
-
 ---
 
-## Parte 2 – Previsto e imprevisto (unos 5 minutos)
+## Parte 2 – Compara efectos (unos 5 minutos)
 
-El **impacto previsto** es el resultado que quienes diseñan o compran el sistema esperan: menos energía, menos esperas, menos olvidos. El **impacto imprevisto** aparece aunque nadie lo haya puesto como meta: alguien queda fuera, un registro describe rutinas, o el edificio depende de un enlace que puede fallar. La **eficiencia** es hacer el trabajo con menos tiempo o menos recursos. No garantiza que el efecto sea justo.
-
-**Escenario de la vida real:** Una escuela instala sensores de ocupación. Las luces y la calefacción bajan en las salas vacías. El tablero también guarda a qué hora se usó cada sala. El ahorro de energía era la meta. El historial de uso de los clubes estudiantiles no estaba en el anuncio.
-
-**Comenta con un compañero o escribe tu reflexión:** ¿Cuál es el impacto previsto? ¿Cuál podría ser imprevisto? ¿Quién se entera del segundo solo después de que el sistema ya funciona?
-
-_________________________________________
-_________________________________________
-
-**Haz esto:** Clasifica cada efecto. Escribe **Previsto** o **Imprevisto**.
-
-| Efecto | ¿Previsto o imprevisto? | ¿A quién afecta? |
-|--------|-------------------------|------------------|
-| Las salas vacías consumen menos energía | _____ | _____ |
-| Un club que se reúne en silencio queda a oscuras porque el sensor no detecta gente quieta | _____ | _____ |
-| El personal ve un resumen de salas vacías después de las 17:00 | _____ | _____ |
-| El historial permite reconstruir qué grupo usó una sala cada tarde | _____ | _____ |
-
----
-
-## Parte 3 – Entrada, proceso y salida (unos 5 minutos)
-
-Para analizar un impacto hay que ver el sistema, no solo el aparato. La **entrada** es lo que el sistema recibe (una lectura, un horario, una orden). El **proceso** es la regla que aplica. La **salida** es lo que cambia en el mundo o en un registro. Si la entrada es pobre, el proceso puede ser coherente y la salida, injusta.
-
-**Pensamiento crítico:** Un sensor marca «vacío» cuando el grupo está sentado y en silencio. La regla dice: si está vacío 10 minutos, apagar luces y bajar la calefacción. ¿El error está en la entrada, en el proceso o en las dos? Escribe una corrección que no consista en «quitar todos los sensores».
-
-_________________________________________
-_________________________________________
-
-**Haz esto:** Completa la cadena de un sistema de clima por ocupación.
-
-| Etapa | Qué ocurre en este sistema |
-|-------|----------------------------|
-| Entrada | _____ |
-| Proceso | _____ |
-| Salida en el edificio | _____ |
-| Salida en los datos | _____ |
-
----
-
-## Parte 4 – El rastro que el sistema deja (unos 5 minutos)
-
-Además de actuar, muchos sistemas guardan un **rastro de datos**: hora, sala, cuenta que dio la orden, o cuánto duró una condición. Ese rastro puede servir para ajustar horarios. También puede describir la vida de un edificio con más detalle del que la meta de ahorro necesitaba. Un diseño sobrio guarda lo mínimo para la función y dice cuánto tiempo lo conserva.
-
-**Escenario:** El contrato del proveedor permite conservar el detalle de ocupación durante dos años y reutilizar «datos agregados» en otros clientes. La escuela solo quería apagar luces.
+En este caso ficticio, la escuela esperaba ahorrar energía al apagar luces en salas vacías. No esperaba que el sensor dejara a oscuras una sala ocupada y silenciosa. Tampoco esperaba que el equipo guardara las horas de uso. Previsto significa esperado; imprevisto, no esperado.
 
 **Haz esto:**
 
-1. **Escribe dos datos** que sí harían falta para ahorrar energía esta semana, y **un dato** que no haría falta para esa meta.
+1. Encierra si cada efecto era esperado o no esperado.
 
-   - Sí hace falta: _________________________________________
-   - Sí hace falta: _________________________________________
-   - No hace falta: _________________________________________
-
-2. **Elige** un plazo de conservación para el detalle por sala. Rodea una opción: *24 horas* · *un mes* · *dos años*. **En una oración**, justifica la elección.
-
-   _________________________________________
+   | Efecto | Clase |
+   | --- | --- |
+   | Menos energía en sala vacía | Previsto · Imprevisto |
+   | Sala ocupada queda oscura | Previsto · Imprevisto |
+   | Registro de horarios inesperado | Previsto · Imprevisto |
 
 ---
 
-## Parte 5 – Eficiencia y fragilidad (unos 5 minutos)
+## Parte 3 – Entrada y salida (unos 5 minutos)
 
-Un **compromiso** aparece cuando ganar eficiencia también concentra una dependencia. Automatizar el clima ahorra trabajo diario y puede dejar al edificio frágil si todo pasa por un solo tablero, una sola marca o un solo enlace. La **fragilidad** es esa facilidad de fallar cuando falla una pieza de la que todo depende.
+La entrada es lo que se detecta. El proceso aplica una regla. La salida es el resultado. En este caso: no detecta movimiento por 10 minutos → aplica la regla de apagado → apaga la luz y registra la hora.
 
 **Haz esto:**
 
-1. **Dibuja** el sistema de la escuela en cuatro cajas: sensores, controlador local, red y tablero. Encierra en un círculo el enlace que, si fuera el único camino, volvería frágil el ahorro de energía.
+1. Completa con las palabras del caso.
 
-```
-┌─────────────────────────────────────────┐
-│  (Dibuja las cuatro cajas y marca el    │
-│   enlace frágil.)                       │
-│                                         │
-│                                         │
-└─────────────────────────────────────────┘
-```
+   | Parte | Dato o acción |
+   | --- | --- |
+   | Entrada | _____ |
+   | Regla | _____ |
+   | Salida | _____ |
 
-2. **Escribe una regla de diseño** para que una función básica (luz o calor de una sala ocupada) siga cuando ese enlace falle.
-
-   _________________________________________
+2. ¿Detectar que nadie se mueve prueba que la sala está vacía? Encierra: Sí · No.
 
 ---
 
-## Parte 6 – Comprueba lo aprendido (unos 2 minutos)
+## Parte 4 – Cuida los datos (unos 5 minutos)
 
-**Lista de comprobación.** Marca con una ✓ cuando la afirmación sea cierta para ti.
+La escuela puede necesitar el total de energía y las horas de funcionamiento para revisar el ahorro. No necesita contraseñas ni nombres de quienes están en la sala.
 
-- [ ] Puedo distinguir un **impacto previsto** de un **impacto imprevisto** en un sistema automático.
-- [ ] Puedo describir un sistema como **entrada, proceso y salida**, incluida la salida en datos.
-- [ ] Puedo señalar si un fallo viene de la lectura, de la regla, o de ambas.
-- [ ] Puedo separar los datos que la meta necesita de los que solo amplían el rastro.
-- [ ] Puedo explicar un **compromiso** entre eficiencia y fragilidad, y proponer una regla que lo reduzca.
+**Haz esto:**
 
-Cuando tengas todas las casillas marcadas, has repasado las ideas principales de esta hoja de trabajo.
+1. Encierra un dato útil: Contraseñas · Horas de funcionamiento.
+
+2. Escribe un dato que no hace falta guardar.
+
+   _________________________
 
 ---
 
-*Hoja de trabajo sobre impacto de la tecnología (técnica). Tema central: Impacto de la automatización y de los sistemas conectados. Área tecnológica principal: Sistemas automatizados y datos.*
+## Parte 5 – Dibuja un sistema más resistente (unos 5 minutos)
+
+Un sistema puede depender de una red. Si la conexión falla, un control local aprobado puede mantener la luz según reglas seguras. El personal autorizado debe revisar fallas; no manipules sensores ni cables.
+
+**Haz esto:**
+
+1. Dibuja sensor → controlador local → luz. Añade una flecha del controlador a un tablero conectado por red. Marca qué parte puede seguir funcionando sin red si el control local sigue activo.
+
+   ```
+   +-------------------------------------------+
+   |                                           |
+   |                                           |
+   |                                           |
+   +-------------------------------------------+
+   ```
+
+2. Encierra qué hacer si una sala ocupada queda oscura: Avisar a un adulto responsable · Abrir el sensor.
+
+---
+
+## Parte 6 – Revisa lo que aprendiste (unos 2 minutos)
+
+Marca ✓ cuando cada afirmación sea verdadera para ti.
+
+- [ ] Puedo distinguir efectos previstos e imprevistos.
+- [ ] Puedo identificar entrada, regla y salida.
+- [ ] Puedo reconocer un límite del sensor.
+- [ ] Puedo elegir datos necesarios para la meta.
+- [ ] Puedo representar un sistema con respaldo seguro.
+
+Cuando todas las casillas tengan ✓, repasaste las ideas principales de esta hoja de trabajo.
+
+---
+
+*Hoja de trabajo sobre Impacto de la tecnología (Técnica). Tema central: Impacto. Área tecnológica principal: Sistemas automatizados y datos.*

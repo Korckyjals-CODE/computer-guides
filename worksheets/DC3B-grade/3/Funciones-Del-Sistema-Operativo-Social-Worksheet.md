@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** El sistema operativo ayuda a usar programas y archivos. En un equipo compartido, respetamos las cuentas y trabajos de otras personas.
+**Qué aprenderás:** El sistema operativo coordina programas, archivos y cuentas. En un equipo compartido, respetamos las cuentas y trabajos de otras personas.
 
 **Haz esto:**
 
@@ -47,9 +47,9 @@ Una cuenta puede proteger archivos y configuraciones. Usa tu cuenta y pide ayuda
 
    | Situación | Acción |
    | --- | --- |
-   | No recuerdas contraseña | Pedir ayuda · Adivinar la de un amigo |
-   | Terminas turno | Dejar cuenta abierta · Cerrar sesión si corresponde |
-   | Ves carpeta ajena | Pedir permiso · Abrir sin preguntar |
+   | No recuerdas contraseña | Adivinar la de un amigo · Pedir ayuda a un adulto |
+   | Terminas turno | Dejar cuenta abierta · Cerrar sesión al terminar de usar tu cuenta |
+   | Necesitas abrir una carpeta ajena | Pedir permiso a una persona autorizada · Abrir sin preguntar |
 
 ---
 
@@ -61,7 +61,7 @@ Al terminar una actividad, guarda un archivo en la carpeta indicada y revisa si 
 
 1. Encierra qué protege tu dibujo: Guardar y revisar · Cerrar sin guardar.
 
-2. Escribe o dibuja tu carpeta de trabajo.
+2. Dibuja o escribe el nombre de una carpeta ficticia donde guardas un dibujo.
 
    ```
    +-------------------------------------------+
@@ -79,7 +79,7 @@ El sistema puede mostrar un aviso que no entiendes. Pide ayuda al docente o enca
 
 1. Encierra lo apropiado: Cambiar todo · Mostrar el aviso a un adulto responsable.
 
-2. Comenta o piensa: ¿a quién puedes informar si no encuentras una aplicación?
+2. Escribe a quién informarías si no encuentras una aplicación.
 
    _________________________
 
@@ -87,11 +87,11 @@ El sistema puede mostrar un aviso que no entiendes. Pide ayuda al docente o enca
 
 ## Parte 5 – Deja listo el equipo (unos 5 minutos)
 
-Un turno respetuoso incluye cuidar el equipo y dejar los archivos propios guardados. Cuando corresponde, cierra la sesión.
+Un turno respetuoso incluye cuidar el equipo y dejar los archivos propios guardados. Si usas tu cuenta, cierra sesión antes de dejar el equipo a otra persona.
 
 **Haz esto:**
 
-1. Dibuja una guía de tres pasos para guardar, revisar y finalizar tu turno.
+1. Dibuja una guía de tres pasos para el final de tu turno: guardar tu trabajo, comprobar que está guardado y cerrar sesión si usas tu cuenta.
 
    ```
    +-------------------------------------------+
@@ -112,7 +112,7 @@ Marca ✓ cuando cada afirmación sea verdadera para ti.
 - [ ] Puedo respetar los turnos.
 - [ ] Puedo cuidar mi cuenta.
 - [ ] Puedo guardar archivos propios.
-- [ ] Puedo pedir apoyo al sistema.
+- [ ] Puedo pedir apoyo a una persona responsable.
 - [ ] Puedo dejar listo un equipo.
 
 Cuando todas las casillas tengan ✓, repasaste las ideas principales de esta hoja de trabajo.

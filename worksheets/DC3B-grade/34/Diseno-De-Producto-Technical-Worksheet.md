@@ -31,7 +31,7 @@
 
 ## Parte 2 – Elige funciones útiles (unos 5 minutos)
 
-Una función ayuda a realizar una acción. Las etiquetas claras indican qué hace cada botón.
+Una **función** ayuda a realizar una acción. Las etiquetas claras indican qué hace cada botón.
 
 | Necesidad | Botón |
 | --- | --- |
@@ -41,7 +41,7 @@ Una función ayuda a realizar una acción. Las etiquetas claras indican qué hac
 
 **Haz esto:**
 
-1. Relaciona la necesidad con Leer, Guardar o Enviar.
+1. Escribe L = leer, G = guardar o E = enviar.
 
 ---
 
@@ -51,7 +51,7 @@ Un **prototipo** es un modelo para probar una idea. En una prueba imaginaria, 4 
 
 **Haz esto:**
 
-1. ¿Cuántas no encontraron el botón?
+1. ¿Cuántas no encontraron el botón? Resta 5 − 4.
 
    _________________________
 
@@ -61,7 +61,7 @@ Un **prototipo** es un modelo para probar una idea. En una prueba imaginaria, 4 
 
 ## Parte 4 – Comprueba la claridad (unos 5 minutos)
 
-Una pantalla debe mostrar lo importante con letras legibles y suficiente contraste.
+Una pantalla debe mostrar lo importante con letras legibles. El **contraste** permite distinguir letras del fondo, por ejemplo letras negras sobre blanco.
 
 **Haz esto:**
 
@@ -79,7 +79,7 @@ Un dibujo de una pantalla permite probar el orden de las funciones.
 
 **Haz esto:**
 
-1. Dibuja una pantalla de biblioteca con título, botón Buscar y lugar para un resultado.
+1. Dibuja una pantalla “Biblioteca” con un espacio para escribir el nombre de un libro, botón “Buscar” y lugar para mostrar el resultado.
 
    ```
    +-------------------------------------+

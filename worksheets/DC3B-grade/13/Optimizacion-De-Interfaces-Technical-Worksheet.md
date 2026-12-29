@@ -1,12 +1,12 @@
 # Optimización de interfaces: Hoja de trabajo técnica
 
-**DC3B · Hoja de trabajo · Unos 25 minutos**  
+**DC3B · Hoja de trabajo · Unos 25 minutos**<br>
 *Trabaja con bolígrafo y papel. Puedes usar colores si quieres. No necesitas computadora ni internet.*
 
 ---
 
-**Nombre:** _________________________  
-**Grado o grupo:** _________________________  
+**Nombre:** _________________________<br>
+**Grado o grupo:** _________________________<br>
 **Fecha:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** La **optimización de interfaces** mejora pantallas y flujos para que las personas completen tareas con menos esfuerzo, menos errores y más claridad—sin añadir pasos innecesarios.
+**Qué aprenderás:** Una **interfaz** es la pantalla con la que usamos un programa. La **optimización de interfaces** busca hacerla más fácil de usar, con menos errores y pasos innecesarios.
 
 **Haz esto:**
 
@@ -35,9 +35,9 @@
 
 ## Parte 2 – Jerarquía visual y claridad (unos 5 minutos)
 
-La **jerarquía visual** guía la mirada: tamaño, contraste y posición dicen qué es primario. Una interfaz clara destaca la acción principal y reduce ruido.
+La **jerarquía visual** ayuda a reconocer qué es más importante. El botón principal debe verse bien. Otros elementos también deben ser legibles.
 
-**Escenario de la vida real:** En el formulario de inscripción, el botón “Cancelar” es grande y verde; “Enviar” es pequeño y gris. Muchas personas cancelan por error.
+**Escenario de la vida real:** En un formulario, queremos enviar la inscripción. «Cancelar» es grande y «Enviar» es pequeño y difícil de ver. Algunas personas cancelan por error.
 
 **Comenta con un compañero o escribe tu reflexión:** ¿Qué cambiarías en tamaño o contraste para proteger la acción correcta?
 
@@ -48,8 +48,8 @@ _________________________________________
 | Elemento | Prioridad (Alta / Media / Baja) |
 |---|---|
 | Botón principal de la tarea | _____ |
-| Texto legal secundario | _____ |
-| Anuncio promocional lateral | _____ |
+| Texto de ayuda | _____ |
+| Dibujo decorativo lateral | _____ |
 
 ---
 
@@ -57,15 +57,15 @@ _________________________________________
 
 Una **señal de uso** sugiere cómo usar un control (un botón parece pulsable). La **retroalimentación** confirma qué pasó (carga, éxito, error). Sin ambas, la gente duda o repite acciones.
 
-**Escenario de la vida real:** Sofía toca “Guardar” y la pantalla no cambia. Piensa que falló, pulsa otra vez y crea dos copias del archivo.
+**Escenario de la vida real:** Sofía toca “Guardar” y la pantalla no cambia. Piensa que falló y pulsa otra vez. Un programa sin protección contra repeticiones puede crear dos copias.
 
-**Pensamiento crítico:** ¿Qué mensaje o indicador evitaría el doble guardado?
+**Pensamiento crítico:** ¿Qué mensaje podría indicar que todavía se está guardando?
 
 _________________________________________
 
 **Haz esto:**
 
-1. **Escribe un mensaje breve** de éxito para “perfil actualizado”.
+1. **Escribe un mensaje breve** de éxito para un dibujo que ya se guardó.
 
    _________________________
 
@@ -75,21 +75,21 @@ _________________________________________
 
 ## Parte 4 – Fricción y carga cognitiva (unos 5 minutos)
 
-La **fricción** son pasos, clics o lecturas extra. La **carga cognitiva** es cuánto debe recordar o decidir la persona a la vez. Optimizar no siempre significa “más rápido”: a veces añade fricción útil (confirmar un borrado).
+La **fricción** es el esfuerzo al usar una pantalla, por ejemplo repetir pasos. La **carga cognitiva** es cuánto debe recordar o decidir una persona. Confirmar un borrado añade un paso útil para evitar errores.
 
 **Escenario de la vida real:** Un trámite escolar pide el mismo dato en tres pantallas distintas y no recuerda lo ya escrito.
 
-**Comenta con un compañero o escribe tu reflexión:** ¿Qué fricción conviene quitar y qué fricción conviene dejar?
+**Comenta con un compañero o escribe tu reflexión:** ¿Qué paso repetido quitarías? ¿Qué confirmación útil conservarías?
 
 _________________________________________
 
 **Haz esto:** Encierra **Sí** o **No**.
 
-| Cambio | ¿Reduce carga inútil? |
+| Cambio | ¿Ayuda a usar la pantalla con seguridad? |
 |---|---|
-| Reutilizar datos ya ingresados en el mismo flujo | Sí · No |
+| No pedir el mismo dato varias veces en el formulario | Sí · No |
 | Pedir confirmación antes de borrar un trabajo | Sí · No |
-| Mostrar 12 opciones iguales sin destacar la recomendada | Sí · No |
+| Mostrar 12 botones iguales sin nombres | Sí · No |
 
 ---
 
@@ -97,10 +97,13 @@ _________________________________________
 
 Una interfaz se mejora al quitar pasos innecesarios sin esconder las instrucciones importantes.
 
-**Haz esto:** Elige una pantalla real (app, sitio o kiosco). Dibuja un rediseño que mejore jerarquía, feedback o fricción. Etiqueta 2 cambios.
+**Haz esto:** Dibuja una nueva pantalla para guardar un trabajo: un botón «Guardar» fácil de ver y un mensaje «Guardado». Marca los dos cambios.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 **Nombra el problema principal** que estás corrigiendo.

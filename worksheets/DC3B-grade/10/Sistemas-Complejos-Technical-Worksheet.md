@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Un **sistema** tiene varias partes que trabajan juntas. Un sistema complejo tiene muchas partes conectadas.
+**Qué aprenderás:** Un **sistema** tiene partes que trabajan juntas. Un sistema complejo tiene muchas partes conectadas, de modo que un cambio en una puede afectar a otras.
 
 **Haz esto:**
 
@@ -39,7 +39,7 @@
 
 ## Parte 2 – Mira las conexiones (unos 5 minutos)
 
-La pantalla muestra información, el teclado escribe y el ratón ayuda a elegir. Cada parte tiene una función.
+La pantalla muestra información, el teclado permite introducir letras y el ratón ayuda a seleccionar objetos. Cada parte tiene una función.
 
 **Haz esto:**
 
@@ -55,7 +55,7 @@ La pantalla muestra información, el teclado escribe y el ratón ayuda a elegir.
 
 ## Parte 3 – Busca qué falta (unos 5 minutos)
 
-Si el ratón no se conecta, puede ser difícil seleccionar. Si la pantalla no muestra nada, revisa de forma segura o pide apoyo.
+Si el ratón no responde, puede ser difícil seleccionar. Una pantalla sin imagen tiene distintas causas posibles. Observa y pide ayuda a un adulto de confianza; no abras el equipo ni manipules cables.
 
 **Haz esto:**
 
@@ -71,7 +71,7 @@ Si el ratón no se conecta, puede ser difícil seleccionar. Si la pantalla no mu
 
 ## Parte 4 – Revisa la solución (unos 5 minutos)
 
-Mira qué pasa, prueba una acción segura y revisa el resultado. No cambies muchas partes a la vez.
+Mira qué pasa, elige una acción segura (por ejemplo, revisar si la aplicación está abierta), y revisa el resultado. No cambies muchas partes a la vez ni manipules componentes; si no sabes qué hacer, pide ayuda.
 
 **Haz esto:**
 
@@ -91,7 +91,7 @@ Un dibujo con flechas muestra cómo las partes se conectan. Usa pantalla, teclad
 
 **Haz esto:**
 
-1. Dibuja las tres partes de una computadora y flechas conectadas al equipo.
+1. Dibuja la computadora en el centro y tres cajas con nombres: pantalla, teclado y ratón. Traza flechas desde teclado y ratón hacia la computadora y de la computadora a la pantalla.
 
    ```
    +-------------------------------------------+
@@ -101,7 +101,7 @@ Un dibujo con flechas muestra cómo las partes se conectan. Usa pantalla, teclad
    +-------------------------------------------+
    ```
 
-2. Comenta o piensa: ¿Qué harías si una parte no funciona?
+2. Escribe qué harías si una parte no funciona y no sabes la causa.
 
    _________________________
 

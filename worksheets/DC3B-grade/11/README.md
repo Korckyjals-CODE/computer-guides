@@ -1,23 +1,29 @@
 # Análisis de fallos – Hojas de trabajo (DC3B, Semana 11)
 
-## Para el docente / Teacher notes
+## Para el docente
 
-- **Uso / Use:** Cuando el tema de análisis de fallos encaje en el currículo. Son actividades autónomas; no dependen de un proyecto en computadora. / Use whenever failure analysis fits your plan. Standalone; no computer project required.
-- **Formato / Format:** Offline, bolígrafo y papel. Unos **25 minutos** por hoja. / Offline, pen and paper. About **25 minutes** each.
-- **Autonomía / Guidance:** El alumnado puede completarlas por su cuenta. / Self-guided; no teacher help needed during the activity.
-- **Valor independiente / Standalone value:** Cada hoja enseña por sí misma. / Each worksheet teaches on its own.
+- **Uso:** Cuando el tema de análisis de fallos encaje en el currículo. Son actividades autónomas; no dependen de un proyecto en computadora.
+- **Formato:** En papel, sin conexión. Unos **25 minutos** por hoja.
+- **Autonomía:** Consignas autocontenidas; puede ofrecerse apoyo de acceso si se necesita.
+- **Valor independiente:** Cada hoja enseña por sí misma.
 
-## Archivos / Files
+## Archivos
 
-### Técnica / Technical
-- **Analisis-De-Fallos-Technical-Worksheet.html** / **.md**
+### Técnica
+
+- `Analisis-De-Fallos-Technical-Worksheet.html` — Vista en navegador e impresión.
+- `Analisis-De-Fallos-Technical-Worksheet.md` — Fuente editable del contenido.
+- `Analisis-De-Fallos-Technical-Worksheet.pdf` — PDF tamaño carta listo para imprimir.
 
 ### Social
-- **Analisis-De-Fallos-Social-Worksheet.html** / **.md**
+
+- `Analisis-De-Fallos-Social-Worksheet.html` — Vista en navegador e impresión.
+- `Analisis-De-Fallos-Social-Worksheet.md` — Fuente editable del contenido.
 
 ## Objetivos de aprendizaje
 
 ### Técnica
+
 - Identifico un fallo.
 - Distingo hecho y suposición.
 - Registro evidencia.
@@ -25,10 +31,9 @@
 - Puedo explicar mi ficha.
 
 ### Social
+
 - Describo hechos sin culpar.
 - Escucho a mi equipo.
 - Explico lo esperado y lo ocurrido.
 - Propongo una mejora.
 - Puedo compartir un acuerdo.
-
-- **Analisis-De-Fallos-Technical-Worksheet.pdf** — PDF listo para imprimir.

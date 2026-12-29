@@ -41,13 +41,13 @@ Una persona puede necesitar ayuda, texto legible o una forma de consultar su ped
 
 **Haz esto:**
 
-1. Relaciona con Ayuda, Texto grande o Consulta presencial.
+1. Escribe A = ayuda, T = texto grande o P = consulta presencial (en persona).
 
 ---
 
 ## Parte 3 – Comprueba una confirmación (unos 5 minutos)
 
-Un aviso dice que un pedido está listo, pero el personal todavía no lo encuentra. Se debe revisar con calma.
+Un aviso dice que un pedido está listo, pero el personal todavía no lo encuentra. Consulta el número del pedido en el registro autorizado y pide revisión al personal. No culpes a nadie.
 
 **Haz esto:**
 
@@ -79,7 +79,7 @@ Un aviso de atención muestra cómo consultar un pedido, pedir ayuda y usar una 
 
 **Haz esto:**
 
-1. Dibuja un aviso para la tienda ficticia con esos tres datos.
+1. Dibuja un aviso: “Consulta tu pedido con su número”. Añade señales para pedir ayuda y consultar en persona. No pongas datos privados.
 
    ```
    +-------------------------------------+

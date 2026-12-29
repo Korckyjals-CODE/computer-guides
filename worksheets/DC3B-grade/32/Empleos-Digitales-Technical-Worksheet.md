@@ -31,7 +31,7 @@
 
 ## Parte 2 – Relaciona una tarea con un empleo (unos 5 minutos)
 
-Una persona que organiza datos trabaja con listas y tablas. Una persona que diseña usa imágenes y texto. Una persona de soporte ayuda a resolver problemas de uso.
+Una persona que organiza datos trabaja con listas y tablas. Una persona que diseña usa imágenes y texto. Una persona de **soporte** (ayuda técnica) ayuda a resolver problemas de uso.
 
 | Tarea | Empleo |
 | --- | --- |
@@ -41,7 +41,7 @@ Una persona que organiza datos trabaja con listas y tablas. Una persona que dise
 
 **Haz esto:**
 
-1. Escribe Datos, Diseño o Soporte.
+1. Escribe A = datos, D = diseño o S = soporte.
 
 ---
 
@@ -56,7 +56,7 @@ Un trabajador que organiza datos puede contar objetos y anotarlos en una tabla. 
 
 **Haz esto:**
 
-1. Calcula el total de objetos.
+1. Suma 5 + 3. Puedes hacer marcas para contar.
 
    _________________________
 
@@ -76,7 +76,7 @@ Antes de entregar un resultado digital, conviene comprobarlo. Un cartel debe ent
 
 **Haz esto:**
 
-1. Relaciona cada tarea con una comprobación: abre el archivo, letra clara, cantidades correctas.
+1. Escribe A = abre el archivo, L = letra clara o C = cantidades correctas.
 
 ---
 
@@ -86,7 +86,7 @@ Un empleo digital combina una tarea, herramientas y una revisión del resultado.
 
 **Haz esto:**
 
-1. Dibuja una persona preparando una lista de materiales y otra que revisa la lista.
+1. Dibuja la lista “5 lápices, 3 reglas” y una marca de revisión junto a cada cantidad.
 
    ```
    +-------------------------------------+

@@ -13,7 +13,7 @@
 
 ### Social
 - Puedo reconocer roles.
-- Puedo escuchar dos necesidades.
+- Puedo proponer turnos según necesidades.
 - Puedo pedir ayuda.
 - Puedo cuidar el equipo.
 - Puedo revisar un acuerdo.

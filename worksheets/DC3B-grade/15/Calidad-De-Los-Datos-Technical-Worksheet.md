@@ -1,12 +1,12 @@
 # Calidad de los Datos: Hoja de trabajo técnica
 
-**DC3B · Hoja de trabajo · Unos 25 minutos**  
+**DC3B · Hoja de trabajo · Unos 25 minutos**<br>
 *Trabaja con bolígrafo y papel. Puedes usar colores si quieres. No necesitas computadora ni internet.*
 
 ---
 
-**Nombre:** _________________________  
-**Grado o grupo:** _________________________  
+**Nombre:** _________________________<br>
+**Grado o grupo:** _________________________<br>
 **Fecha:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Los **datos de calidad** son **correctos**, **completos** y **coherentes**. Se revisan antes de usarlos para decidir.
+**Qué aprenderás:** Los **datos de calidad** son **correctos** (coinciden con lo comprobado), **completos** (no falta lo necesario) y **coherentes** (no se contradicen). Se revisan antes de usarlos para decidir.
 
 **Haz esto:**
 
@@ -37,9 +37,9 @@ _________________________
 
 Un dato incorrecto puede cambiar un resultado. Una lista incompleta puede esconder información importante.
 
-**Escenario de la vida real:** La lista de materiales dice 6 cajas, pero el encargado cuenta 9.
+**Escenario de la vida real:** La lista de materiales dice 6 cajas, pero el encargado cuenta 9. Conviene revisar el conteo antes de corregir.
 
-**Comenta con un compañero o reflexiona por escrito:** ¿Qué cantidad conviene comprobar?
+**Comenta con un compañero o reflexiona por escrito:** ¿Qué diferencia observas entre la lista y el conteo?
 
 _________________________
 
@@ -55,7 +55,7 @@ _________________________
 
 ## Parte 3 – Distintos problemas (unos 5 minutos)
 
-Un dato puede faltar, estar equivocado o aparecer dos veces. Cada problema necesita una revisión.
+Un dato puede faltar, estar equivocado o aparecer dos veces por error (un **duplicado**). Cada problema necesita una revisión.
 
 **Escenario de la vida real:** La lista del festival tiene un nombre repetido y una casilla vacía.
 
@@ -63,7 +63,7 @@ Un dato puede faltar, estar equivocado o aparecer dos veces. Cada problema neces
 
 _________________________
 
-**Banco de palabras:** Falta · Error · **Duplicado**
+**Banco de palabras:** Falta · Error · Duplicado
 
 **Haz esto:** Completa cada fila con una palabra del banco.
 
@@ -99,13 +99,16 @@ _________________________
 
 Los datos útiles son correctos, completos y coherentes. Una revisión permite detectar errores.
 
-**Haz esto:** Dibuja una tabla de tres materiales con sus cantidades.
+**Haz esto:** Dibuja una tabla con estos materiales: cajas (9), balones (5) y lápices (cantidad desconocida).
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
-Marca el lugar donde comprobarías un dato.
+Marca la casilla que falta comprobar. No inventes la cantidad.
 
 _________________________
 

@@ -9,7 +9,7 @@
 - Identifico datos.
 - Cuento existencias.
 - Compruebo registros.
-- Dibujo una tabla.
+- Completo una tabla.
 
 ### Social
 - Reconozco atención responsable.

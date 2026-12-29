@@ -39,7 +39,22 @@
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
       @page { size: letter; margin: 0.5in; }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:23px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:43%}td:has(.fill-line) .fill-line{min-height:23px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}table{font-size:13px;table-layout:auto}th,td{padding:3px;overflow-wrap:normal;word-break:normal}th{min-width:42px}td:has(.fill-line){min-width:40px}}
+</style>
 </head>
 <body>
 
@@ -70,17 +85,17 @@
 <div class="scenario-box"><strong>Escenario de la vida real:</strong> En el club de lectura falta el nombre de una persona inscrita. El encargado verifica la lista original antes de corregir.</div>
 <p><strong>Comenta con un compañero o reflexiona por escrito:</strong> ¿Por qué conviene comprobarlo?</p><p><span class="fill-line"></span></p>
 <p><strong>Haz esto:</strong> Encierra Sí si la acción ayuda; No si no ayuda.</p><table><thead><tr><th>Acción</th><th>¿Ayuda?</th></tr></thead><tbody><tr><td>Revisar la inscripción</td><td>Sí · No</td></tr><tr><td>Ignorar el aviso</td><td>Sí · No</td></tr><tr><td>Corregir después de verificar</td><td>Sí · No</td></tr></tbody></table></div>
-<div class="part"><h2>Parte 3 – Informar un error <span class="time">(unos 5 minutos)</span></h2>
+<div class="part page-start"><h2>Parte 3 – Informar un error <span class="time">(unos 5 minutos)</span></h2>
 <p>Una persona puede avisar si observa información incorrecta. Se corrige con respeto y sin divulgar datos <strong>privados</strong>.</p>
-<div class="scenario-box"><strong>Escenario de la vida real:</strong> La lista de préstamos dice que Pablo tiene dos libros, pero entregó uno ayer. Pide revisar el registro.</div>
+<div class="scenario-box"><strong>Escenario de la vida real:</strong> Una lista ficticia de préstamos dice que Pablo tiene dos libros, pero él afirma que entregó uno ayer. Pide revisar el registro.</div>
 <p><strong>Pensamiento crítico:</strong> ¿Cómo se puede responder con respeto?</p><p><span class="fill-line"></span></p>
 <p><strong>Banco de palabras:</strong> Avisar · Verificar · Corregir</p><p><strong>Haz esto:</strong> Completa cada fila con una palabra del banco.</p><table><thead><tr><th>Descripción</th><th>Palabra</th></tr></thead><tbody><tr><td>Informar de un posible problema</td><td><span class="fill-line"></span></td></tr><tr><td>Consultar la evidencia</td><td><span class="fill-line"></span></td></tr><tr><td>Cambiar un dato confirmado como incorrecto</td><td><span class="fill-line"></span></td></tr></tbody></table></div>
 <div class="part"><h2>Parte 4 – Responsabilidad compartida <span class="time">(unos 5 minutos)</span></h2>
 <p>Quienes registran y usan información pueden ayudar a mantener su calidad.</p>
 <div class="scenario-box"><strong>Escenario de la vida real:</strong> Una encargada revisa la lista antes de repartir materiales y un compañero le avisa de un error.</div>
 <p><strong>Comenta con un compañero o reflexiona por escrito:</strong> ¿Cómo ayudan las dos personas?</p><p><span class="fill-line"></span></p>
-<p><strong>Haz esto:</strong></p><ol><li>Escribe o di una regla para usar datos de manera justa.<span class="fill-line"></span></li><li>Encierra la opción que mejor ayuda en esta tarea: Escuchar avisos · Culpar antes de <strong>comprobar</strong></li></ol></div>
-<div class="part"><h2>Parte 5 – Dibuja una revisión justa <span class="time">(unos 5 minutos)</span></h2>
+<p><strong>Haz esto:</strong></p><ol><li>Escribe o di una regla para usar datos de manera justa.<span class="fill-line"></span></li><li>Encierra la opción que mejor ayuda en esta tarea: Escuchar avisos · Culpar antes de comprobar</li></ol></div>
+<div class="part page-start"><h2>Parte 5 – Dibuja una revisión justa <span class="time">(unos 5 minutos)</span></h2>
 <p>Los errores en los datos pueden afectar a las personas. Corregirlos con cuidado ayuda a tomar decisiones justas.</p>
 <p><strong>Haz esto:</strong> Dibuja una persona que informa un error y otra que revisa la lista.</p><div class="sketch-box"></div><p>Marca una acción respetuosa.</p><span class="fill-line"></span></div>
 <div class="part checklist-wrapper"><h2>Parte 6 – Revisa lo que aprendiste <span class="time">(unos 2 minutos)</span></h2>

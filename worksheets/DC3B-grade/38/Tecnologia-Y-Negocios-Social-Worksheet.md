@@ -41,13 +41,13 @@ Un aviso digital debe ser claro. Algunas personas necesitan ayuda, texto grande 
 
 **Haz esto:**
 
-1. Relaciona con Texto grande, Ayuda o Aviso impreso.
+1. Escribe T = texto grande, A = ayuda o P = aviso impreso.
 
 ---
 
 ## Parte 3 – Cuida la información (unos 5 minutos)
 
-No se comparten contraseñas para conocer qué ofrece una tienda. Las dudas sobre pagos se consultan con un adulto responsable.
+No se comparten contraseñas para conocer qué ofrece una tienda. Si un mensaje inesperado pide datos o pagos, no abras enlaces ni pagues. Pide ayuda a un adulto responsable.
 
 **Haz esto:**
 
@@ -79,7 +79,7 @@ Un aviso de un negocio debe describir lo que ofrece, indicar cómo pedir ayuda y
 
 **Haz esto:**
 
-1. Dibuja un aviso para una tienda ficticia que presta materiales de dibujo.
+1. Dibuja un aviso claro: “Préstamo de lápices y papel”. Añade una señal de ayuda y letras grandes.
 
    ```
    +-------------------------------------+

@@ -10,29 +10,31 @@
 
 ## Archivos
 
-### Hoja 1 – Técnica
+### Técnica
 
-- **Herramientas-De-Productividad-Technical-Worksheet.html** — Abrir en el navegador e **imprimir**.
-- **Herramientas-De-Productividad-Technical-Worksheet.md** — Texto fuente para editar si hace falta.
-- **Herramientas-De-Productividad-Technical-Worksheet.pdf** — PDF listo para imprimir.
+- `Herramientas-De-Productividad-Technical-Worksheet.html` — Vista en navegador e impresión.
+- `Herramientas-De-Productividad-Technical-Worksheet.md` — Fuente editable del contenido.
+- `Herramientas-De-Productividad-Technical-Worksheet.pdf` — PDF tamaño carta listo para imprimir.
 
-### Hoja 2 – Social
+### Social
 
-- **Herramientas-De-Productividad-Social-Worksheet.html** — Abrir en el navegador e **imprimir**.
-- **Herramientas-De-Productividad-Social-Worksheet.md** — Texto fuente para editar si hace falta.
+- `Herramientas-De-Productividad-Social-Worksheet.html` — Vista en navegador e impresión.
+- `Herramientas-De-Productividad-Social-Worksheet.md` — Fuente editable del contenido.
 
 ## Objetivos de aprendizaje
 
-### Hoja técnica
+### Técnica
 
-- Elegir la herramienta según la **tarea**.
-- Usar **plantillas** y atajos con sentido.
-- Aplicar reglas de **nombres** y carpetas.
-- Diseñar un **kit** personal de productividad.
+- Elijo la herramienta según la **tarea**.
+- Reconozco **plantillas** y atajos útiles.
+- Aplico reglas de **nombres** y carpetas.
+- Puedo diseñar un **kit** personal.
+- Sé explicar por qué ahorra tiempo.
 
-### Hoja social
+### Social
 
-- Proteger el **enfoque** frente a distracciones.
-- Evitar la **presión** dañina al comparar.
-- Cuidar la **privacidad** de los datos.
-- Escribir un **compromiso** de hábitos.
+- Protejo mi **enfoque** frente a distracciones.
+- Evito la **presión** dañina al comparar.
+- Cuido la **privacidad** de mis datos.
+- Puedo escribir un **compromiso** de hábitos.
+- Sé apoyar a otros con el mismo sistema.

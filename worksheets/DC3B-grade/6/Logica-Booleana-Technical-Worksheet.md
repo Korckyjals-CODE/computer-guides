@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Un valor **booleano** puede ser Verdadero o Falso. Una regla lógica usa estos valores para decidir una acción.
+**Qué aprenderás:** Un valor **booleano** puede ser Verdadero o Falso. Una regla lógica usa estos valores para decidir una acción en un programa.
 
 **Haz esto:**
 
@@ -33,7 +33,7 @@
 
 ## Parte 2 – Operador Y (unos 5 minutos)
 
-Y es verdadero solo cuando ambas condiciones son verdaderas. Por ejemplo, para entrar, necesitas permiso Y una puerta abierta.
+Y es verdadero solo cuando ambas condiciones son verdaderas. En una regla ficticia para entrar, se necesitan dos condiciones: permiso Y puerta abierta.
 
 **Haz esto:**
 
@@ -45,7 +45,7 @@ Y es verdadero solo cuando ambas condiciones son verdaderas. Por ejemplo, para e
 
 ## Parte 3 – Operador O (unos 5 minutos)
 
-O es verdadero si al menos una condición es verdadera. Si tienes un lápiz O un bolígrafo, puedes escribir.
+O es verdadero si al menos una condición es verdadera, incluso si ambas lo son. Si tienes un lápiz O un bolígrafo, puedes escribir.
 
 **Haz esto:**
 
@@ -76,7 +76,7 @@ Podemos dibujar las condiciones y conectarlas con una operación lógica. Si amb
 
 **Haz esto:**
 
-1. Dibuja un candado que se abre con una llave válida Y permiso. Muestra el resultado si falta una condición.
+1. Dibuja una regla de una aplicación ficticia: cuenta autorizada Y permiso para abrir un archivo. Muestra el resultado cuando ambas son verdaderas y cuando falta un permiso.
 
    ```
    +-------------------------------------------+

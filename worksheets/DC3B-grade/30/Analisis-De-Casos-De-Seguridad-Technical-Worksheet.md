@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** El **análisis de casos de seguridad** ayuda a observar un problema, pensar qué información puede estar en riesgo y elegir una acción segura. No debemos asumir una causa sin comprobarla.
+**Qué aprenderás:** El **análisis de casos de seguridad** ayuda a observar un problema, pensar qué información puede estar en riesgo y elegir una acción segura. No debemos asumir una causa sin comprobarla. Una **observación** dice lo que vemos, no lo que creemos que pasó.
 
 **Haz esto:**
 
@@ -43,7 +43,7 @@ Un hecho describe algo que se observó. Una suposición es una idea que todavía
 
 **Haz esto:**
 
-1. Escribe Hecho o Suposición en cada fila.
+1. Escribe H (Hecho) o S (Suposición) en cada fila.
 
 ---
 
@@ -55,7 +55,7 @@ Una copia autorizada puede ayudar a recuperar un archivo. Una contraseña privad
 
 1. Encierra una acción útil: borrar todos los archivos · pedir ayuda y revisar una copia autorizada.
 
-2. Explica por qué conviene comprobar antes de borrar algo.
+2. Completa: «Antes de borrar, compruebo porque podría perder…».
 
    _________________________
 
@@ -83,7 +83,7 @@ Un dibujo de tres pasos ayuda a recordar cómo observar un problema, avisar y co
 
 **Haz esto:**
 
-1. Dibuja una persona que no encuentra su archivo, otra que recibe el aviso y las dos revisando juntos. Une con flechas.
+1. Dibuja tres cuadros: una carpeta donde falta el archivo, una persona avisando al encargado y una revisión con ayuda. Puedes copiar «Observar», «Avisar» y «Revisar». Une con flechas.
 
    ```
    +-------------------------------------+

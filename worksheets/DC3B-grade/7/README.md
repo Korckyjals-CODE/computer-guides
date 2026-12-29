@@ -14,7 +14,7 @@
 ### Social
 - Puedo usar un dibujo para explicar.
 - Puedo elegir información útil.
-- Puedo escuchar a otros.
+- Puedo elegir escuchar y preguntar con respeto.
 - Puedo proteger datos privados.
 - Puedo revisar un modelo.
 

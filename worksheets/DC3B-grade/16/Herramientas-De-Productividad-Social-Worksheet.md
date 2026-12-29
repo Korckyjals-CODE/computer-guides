@@ -1,12 +1,12 @@
 # Herramientas de Productividad: Hoja de trabajo social
 
-**DC3B · Hoja de trabajo · Unos 25 minutos**  
+**DC3B · Hoja de trabajo · Unos 25 minutos**<br>
 *Trabaja con bolígrafo y papel. Puedes usar colores si quieres. No necesitas computadora ni internet.*
 
 ---
 
-**Nombre:** _________________________  
-**Grado o grupo:** _________________________  
+**Nombre:** _________________________<br>
+**Grado o grupo:** _________________________<br>
 **Fecha:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Las herramientas de productividad influyen en hábitos, presión social y privacidad. Aprenderás a usarlas con **enfoque**, sin comparar de forma dañina y cuidando tus **datos**.
+**Qué aprenderás:** Las herramientas de productividad, como las listas y calendarios, ayudan a organizar tareas. También influyen en hábitos y privacidad. Aprenderás a usarlas con **enfoque**, sin comparar de forma dañina y cuidando tus **datos**.
 
 **Haz esto:**
 
@@ -35,7 +35,7 @@
 
 ## Parte 2 – Enfoque y distracciones (unos 5 minutos)
 
-Las notificaciones y muchas pestañas reducen el **enfoque**. Un bloque de tiempo sin alertas suele producir más que horas fragmentadas.
+Las notificaciones y muchas pestañas pueden distraer. **Enfoque** significa atender a una tarea. Un periodo de trabajo con pocas alertas y pausas puede ayudar.
 
 **Escenario de la vida real:** Una alumna abre la lista de tareas, pero también el chat y el video, y no avanza.
 
@@ -47,7 +47,7 @@ _________________________________________
 
 | Hábito | ¿Ayuda al enfoque? |
 |---|---|
-| Silenciar notificaciones 25 minutos | Sí · No |
+| Silenciar avisos no urgentes durante la tarea | Sí · No |
 | Abrir cinco apps a la vez “por si acaso” | Sí · No |
 | Definir una sola tarea del bloque | Sí · No |
 | Revisar el teléfono tras cada línea | Sí · No |
@@ -58,7 +58,7 @@ _________________________________________
 
 Ver el progreso de otros puede motivar o generar **presión**. Compara métodos, no tu valor personal. Pide ayuda en lugar de fingir.
 
-**Escenario de la vida real:** Un tablero público muestra que un compañero terminó todo y otro se siente “menos capaz”.
+**Escenario de la vida real:** Un tablero del equipo muestra que un compañero terminó todo y otro se siente “menos capaz”.
 
 **Pensamiento crítico:** ¿Cómo usarías el tablero para apoyar, no para juzgar?
 
@@ -78,17 +78,17 @@ _________________________________________
 
 ## Parte 4 – Privacidad de tus datos (unos 5 minutos)
 
-Muchas apps guardan **datos personales** (correo, ubicación, contactos). Revisa permisos y evita subir información sensible sin necesidad.
+Muchas apps guardan **datos personales** (correo, ubicación, contactos). Los **permisos** permiten que una aplicación acceda a información. Si pide algo que no necesita, detente y consulta a un adulto de confianza.
 
 **Escenario de la vida real:** Una app de “productividad” pide acceso a fotos y contactos para “mejorar recordatorios”.
 
-**Comenta con un compañero o reflexiona por escrito:** ¿Qué permiso negarías primero?
+**Comenta con un compañero o reflexiona por escrito:** ¿Necesita esa app fotos o contactos para recordar tareas?
 
 _________________________________________
 
 **Haz esto:**
 
-1. **Escribe** un dato que no debes subir a una app escolar innecesaria.
+1. **Escribe** un tipo de dato privado que no necesita una lista de tareas. No escribas un dato real.
 
    _________________________
 
@@ -103,7 +103,10 @@ Un **compromiso de hábitos** une enfoque, apoyo entre pares y cuidado de la pri
 **Haz esto:** Dibuja tres hábitos saludables al usar herramientas de productividad.
 
 ```
-(Dibuja aquí)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Escribe tu compromiso principal.

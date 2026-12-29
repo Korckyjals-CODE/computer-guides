@@ -1,12 +1,12 @@
 # Herramientas de Productividad: Hoja de trabajo técnica
 
-**DC3B · Hoja de trabajo · Unos 25 minutos**  
+**DC3B · Hoja de trabajo · Unos 25 minutos**<br>
 *Trabaja con bolígrafo y papel. Puedes usar colores si quieres. No necesitas computadora ni internet.*
 
 ---
 
-**Nombre:** _________________________  
-**Grado o grupo:** _________________________  
+**Nombre:** _________________________<br>
+**Grado o grupo:** _________________________<br>
 **Fecha:** _________________________
 
 ---
@@ -35,7 +35,7 @@
 
 ## Parte 2 – La herramienta según la tarea (unos 5 minutos)
 
-No toda herramienta sirve para todo. Una **lista** ordena pasos, una **hoja de cálculo** calcula y un **documento** desarrolla ideas largas.
+No toda herramienta sirve para todo. Una **lista** ordena pasos, una **hoja de cálculo** organiza números y hace cuentas, y un **documento** permite escribir textos.
 
 **Escenario de la vida real:** Un estudiante escribe un presupuesto largo solo en un chat y pierde los totales.
 
@@ -43,7 +43,7 @@ No toda herramienta sirve para todo. Una **lista** ordena pasos, una **hoja de c
 
 _________________________________________
 
-**Haz esto:** Une cada tarea con la herramienta.
+**Haz esto:** Encierra la herramienta más adecuada en cada fila.
 
 | Tarea | Herramienta |
 |---|---|
@@ -55,7 +55,7 @@ _________________________________________
 
 ## Parte 3 – Plantillas y atajos (unos 5 minutos)
 
-Una **plantilla** guarda la estructura. Los **atajos** (teclado o botones) ahorran tiempo repetitivo sin cambiar la calidad.
+Una **plantilla** guarda la estructura. Los **atajos** (teclado o botones) pueden ahorrar pasos repetidos. Conviene comprobar el resultado.
 
 **Escenario de la vida real:** Cada semana alguien vuelve a crear desde cero la misma portada del reporte.
 
@@ -71,13 +71,13 @@ _________________________________________
 |---|---|
 | Un modelo listo para rellenar es una ... | _____ |
 | Una combinación de teclas rápida es un ... | _____ |
-| Hacer lo mismo cada vez es ... trabajo | _____ |
+| Hacer lo mismo varias veces es ... el trabajo | _____ |
 
 ---
 
 ## Parte 4 – Nombres y carpetas (unos 5 minutos)
 
-Un sistema simple de **nombres** y **carpetas** (fecha, materia, versión) evita perder archivos y duplicar esfuerzo.
+Un sistema simple de **nombres** y **carpetas** (fecha, materia, versión) ayuda a encontrar archivos y evitar copias confusas. Ejemplo de nombre: Historia-03-dic-v1.
 
 **Escenario de la vida real:** Hay cinco archivos llamados “final” y nadie sabe cuál entregar.
 
@@ -97,15 +97,22 @@ _________________________________________
 
 ## Parte 5 – Kit personal (unos 5 minutos)
 
-Un **kit personal** reúne pocas herramientas, una plantilla y una regla de nombres para trabajar con menos fricción.
+Un **kit personal** reúne pocas herramientas, una plantilla y una regla de nombres para trabajar con menos pasos repetidos.
 
 **Haz esto:** Dibuja tu kit: dos herramientas, una plantilla y una carpeta.
 
 ```
-(Dibuja aquí)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Escribe tu regla de nombres.
+
+_________________________
+
+Explica por qué tu kit ahorra tiempo.
 
 _________________________
 
@@ -116,7 +123,7 @@ _________________________
 **Lista de verificación.** Marca con ✓ cuando sea cierto para ti.
 
 - [ ] Elijo la herramienta según la **tarea**.
-- [ ] Uso **plantillas** y atajos con sentido.
+- [ ] Reconozco **plantillas** y atajos útiles.
 - [ ] Aplico reglas de **nombres** y carpetas.
 - [ ] Puedo diseñar un **kit** personal.
 - [ ] Sé explicar por qué ahorra tiempo.

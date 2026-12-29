@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Los sistemas multimedia nos permiten comunicar ideas con imágenes, sonidos y palabras. Debemos elegir un modo que ayude a todos y respete la privacidad.
+**Qué aprenderás:** Los **sistemas multimedia** usan equipos y programas para comunicar imágenes, sonidos y texto. Debemos elegir una forma de comunicar que ayude a las personas y respete su privacidad.
 
 **Haz esto:**
 
@@ -31,7 +31,7 @@
 
 ## Parte 2 – Incluye distintas necesidades (unos 5 minutos)
 
-Un video puede tener texto escrito que explique lo que se dice. Un aviso impreso puede ayudar cuando una persona no tiene internet.
+Un video puede tener **subtítulos**, palabras escritas que muestran lo que se dice. Un aviso impreso puede ayudar cuando una persona no tiene internet.
 
 **Escenario de la vida real:** La biblioteca anuncia una actividad para todos.
 
@@ -43,13 +43,13 @@ Un video puede tener texto escrito que explique lo que se dice. Un aviso impreso
 
 **Haz esto:**
 
-1. Relaciona cada dificultad con una ayuda: subtítulos, aviso impreso, texto grande.
+1. Copia una ayuda por fila: subtítulos, aviso impreso o texto grande.
 
 ---
 
 ## Parte 3 – Respeta a las personas (unos 5 minutos)
 
-Un micrófono o cámara puede captar información de otras personas. Pide permiso antes de grabar y comparte solo aquello que se autorizó.
+Un micrófono o cámara puede captar información de otras personas. Pide permiso antes de grabar y explica quién verá o escuchará la grabación. No la grabes ni compartas sin el permiso necesario.
 
 **Escenario de la vida real:** El club quiere grabar un mensaje de bienvenida con una persona invitada.
 
@@ -57,7 +57,7 @@ Un micrófono o cámara puede captar información de otras personas. Pide permis
 
 1. Encierra qué debe hacer el encargado: preguntar primero · grabar sin preguntar.
 
-2. Escribe una pregunta breve para pedir permiso.
+2. Escribe o completa una pregunta: «¿Podemos grabar y mostrar tu saludo al club?».
 
    _________________________
 
@@ -71,7 +71,7 @@ El equipo lo usan varias personas. Guardar el trabajo con un nombre claro y deja
 
 1. Encierra dos buenas acciones: guardar el archivo · subir el volumen al máximo · avisar si hay una falla.
 
-2. Explica cómo ayudarías a alguien a encontrar su archivo.
+2. Escribe una forma de ayudar a encontrar el archivo. Pista: buscar por su nombre con permiso.
 
    _________________________
 
@@ -83,7 +83,7 @@ Un sistema multimedia es útil cuando el mensaje se entiende, se protege la info
 
 **Haz esto:**
 
-1. Dibuja un aviso con texto grande y una imagen. Dibuja una señal que recuerde pedir permiso antes de grabar.
+1. Dibuja un aviso de bienvenida a la biblioteca con la palabra «Bienvenidos» grande y un libro. Dibuja una mano levantada para recordar pedir permiso antes de grabar.
 
    ```
    +-------------------------------------+

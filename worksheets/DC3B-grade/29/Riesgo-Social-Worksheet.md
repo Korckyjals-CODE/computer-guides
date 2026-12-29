@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** El **riesgo** digital puede afectar los trabajos, la privacidad o la seguridad de las personas. Podemos actuar con cuidado y pedir ayuda cuando no conocemos una situación.
+**Qué aprenderás:** El **riesgo** digital es la posibilidad de un problema y el daño que podría causar. Puede afectar los trabajos, la privacidad o la seguridad de las personas. Podemos actuar con cuidado y pedir ayuda cuando no conocemos una situación.
 
 **Haz esto:**
 
@@ -41,7 +41,7 @@ En un trabajo de grupo, perder un archivo puede afectar a todos. También puede 
 
 **Haz esto:**
 
-1. Relaciona cada situación con una acción: pedir permiso, guardar copia, avisar al docente.
+1. Copia una acción por fila: pedir permiso, guardar copia o avisar al docente.
 
 ---
 
@@ -55,7 +55,7 @@ Un mensaje que pide información privada o llega de forma inesperada puede repre
 
 1. Encierra qué conviene hacer: avisar a un adulto · entregar datos sin preguntar.
 
-2. Escribe o explica una frase para pedir ayuda.
+2. Escribe o completa: «Me piden mi contraseña. ¿Me ayuda?».
 
    _________________________
 
@@ -69,7 +69,7 @@ Cuando un archivo no aparece, no sabemos de inmediato qué ocurrió. Conviene in
 
 1. Encierra qué decir: “Ya sé quién lo borró” sin pruebas · “No encuentro el archivo; ¿podemos revisarlo?”.
 
-2. Explica qué ayuda ofrece esa frase.
+2. Escribe una razón breve. Pista: describe lo que ocurrió sin culpar.
 
    _________________________
 
@@ -81,7 +81,7 @@ Un grupo puede acordar qué hacer cuando observa un riesgo: detenerse, avisar y 
 
 **Haz esto:**
 
-1. Dibuja tres pasos: observo un problema, aviso al docente y revisamos con ayuda. Une con flechas.
+1. Dibuja tres cuadros: problema, aviso al docente y revisión con ayuda. Puedes copiar estas palabras. Une con flechas.
 
    ```
    +-------------------------------------+

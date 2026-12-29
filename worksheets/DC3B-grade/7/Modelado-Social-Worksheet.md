@@ -21,13 +21,13 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Un dibujo puede mostrar una idea a un grupo. Podemos hacer un modelo sencillo de cómo compartir un equipo.
+**Qué aprenderás:** Un modelo representa una situación o una idea de forma sencilla. Un dibujo de turnos ayuda a explicar cómo compartir una computadora.
 
 **Haz esto:**
 
 1. Encierra lo útil: Mostrar con un dibujo · Gritar.
 
-2. Dibuja o escribe una regla para compartir.
+2. Dibuja o escribe una regla para compartir una computadora.
 
    ```
    +-------------------------------------------+
@@ -39,7 +39,7 @@
 
 ## Parte 2 – Elige información (unos 5 minutos)
 
-Un cartel para turnos necesita indicar quién usa el equipo primero y quién después. No necesita mostrar contraseñas.
+Un cartel de turnos puede usar A y B en vez de nombres reales para indicar quién va primero y quién después. No necesita mostrar contraseñas.
 
 **Haz esto:**
 
@@ -61,7 +61,7 @@ Un compañero puede proponer otra manera de organizar turnos. Escucha y revisa s
 
 1. Encierra una respuesta amable: Preguntar · Burlarse.
 
-2. Dibuja o escribe una forma de ayudar.
+2. Dibuja o escribe una pregunta amable para escuchar la idea de otro compañero.
 
    ```
    +-------------------------------------------+
@@ -73,13 +73,13 @@ Un compañero puede proponer otra manera de organizar turnos. Escucha y revisa s
 
 ## Parte 4 – Protege información (unos 5 minutos)
 
-No todo lo que sabemos debe aparecer en un cartel. Los datos privados se mantienen en un lugar seguro.
+No todo lo que sabemos debe aparecer en un cartel. Las contraseñas se mantienen en privado. Usa símbolos o turnos sin nombres ni otros datos innecesarios.
 
 **Haz esto:**
 
 1. Encierra lo que puede ir en un cartel: Contraseña · Turno de uso.
 
-2. Comenta o piensa: ¿A quién pedirías permiso si tienes dudas?
+2. Escribe a qué adulto de confianza consultarías si tienes dudas.
 
    _________________________
 
@@ -91,7 +91,7 @@ Un modelo de turnos puede usar dos dibujos y flechas. Mira si ambos compañeros 
 
 **Haz esto:**
 
-1. Dibuja dos personas compartiendo un equipo y flechas para los turnos.
+1. Dibuja dos personas ficticias (A y B) compartiendo un equipo y flechas para los turnos. Marca quién va primero y quién va después.
 
    ```
    +-------------------------------------------+
@@ -111,7 +111,7 @@ Marca ✓ cuando cada afirmación sea verdadera para ti.
 
 - [ ] Puedo usar un dibujo para explicar.
 - [ ] Puedo elegir información útil.
-- [ ] Puedo escuchar a otros.
+- [ ] Puedo elegir escuchar y preguntar con respeto.
 - [ ] Puedo proteger datos privados.
 - [ ] Puedo revisar un modelo.
 

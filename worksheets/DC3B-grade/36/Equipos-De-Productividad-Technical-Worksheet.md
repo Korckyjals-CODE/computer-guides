@@ -31,7 +31,7 @@
 
 ## Parte 2 – Distingue estados (unos 5 minutos)
 
-En este tablero, Pendiente significa no iniciado; En proceso significa que se está realizando; Terminado significa que se verificó el resultado.
+En este tablero, **pendiente** significa que no se ha iniciado; **en proceso** significa que se está haciendo; **terminado** significa que se verificó el resultado.
 
 | Ejemplo | Estado |
 | --- | --- |
@@ -41,7 +41,7 @@ En este tablero, Pendiente significa no iniciado; En proceso significa que se es
 
 **Haz esto:**
 
-1. Escribe Pendiente, En proceso o Terminado.
+1. Escribe P = pendiente, E = en proceso o T = terminado.
 
 ---
 
@@ -51,7 +51,7 @@ Un equipo ficticio tiene seis tareas. Tres ya están verificadas como terminadas
 
 **Haz esto:**
 
-1. ¿Cuántas tareas quedan sin terminar?
+1. ¿Cuántas tareas quedan sin terminar? Resta 6 − 3.
 
    _________________________
 
@@ -79,7 +79,7 @@ El tablero ayuda a registrar tarea, responsable, fecha y estado. Solo edita lo q
 
 **Haz esto:**
 
-1. Dibuja dos filas con esos cuatro datos para un equipo ficticio.
+1. Dibuja dos filas con tarea, responsable, fecha y estado. Usa estas tareas: revisar cartel (terminada) y ordenar lista (pendiente). Inventa un rol y una fecha, no nombres reales.
 
    ```
    +-------------------------------------+

@@ -49,7 +49,7 @@ Cuando dos personas quieren usar la misma tableta, hay opciones. Elegir por turn
 
    | Situación | Elección |
    | --- | --- |
-   | Dos quieren jugar | Arrebatar · Hacer turnos |
+   | Dos quieren usar el mismo equipo | Arrebatar · Hacer turnos |
    | Una persona necesita ayuda | Ignorar · Ofrecer apoyo |
    | No es mi archivo | Pedir permiso · Borrarlo |
 

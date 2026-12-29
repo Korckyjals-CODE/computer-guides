@@ -43,7 +43,7 @@ En un juego de grupo, acordar turnos permite que todos tengan oportunidad de col
 
 **Haz esto:**
 
-1. Relaciona cada necesidad con una ayuda: más tiempo, ejemplo sencillo, piezas grandes.
+1. Copia una ayuda por fila: más tiempo, ejemplo sencillo o piezas grandes.
 
 ---
 
@@ -57,7 +57,7 @@ Preguntar antes de ayudar permite a la otra persona decidir. Si una regla es dif
 
 1. Encierra qué hacer: preguntar si necesita ayuda · mover sus piezas sin avisar.
 
-2. Escribe una frase amable para ofrecer ayuda.
+2. Escribe o completa: «¿Quieres que te ayude?».
 
    _________________________
 
@@ -71,7 +71,7 @@ Si una regla deja a alguien sin oportunidad de jugar, se puede hablar con el gru
 
 1. Encierra una regla justa: cada persona tiene un turno · solo participa la primera persona.
 
-2. ¿Por qué es importante explicar el cambio antes de comenzar?
+2. Completa con una razón: «Es importante porque todos necesitan…».
 
    _________________________
 
@@ -83,7 +83,7 @@ Un juego cooperativo puede ofrecer distintas formas de participar, por ejemplo l
 
 **Haz esto:**
 
-1. Dibuja un equipo de tres personas que cumplen tareas distintas en un juego de tarjetas.
+1. Dibuja tres personas jugando con tarjetas: una lee, otra ordena y otra explica el resultado.
 
    ```
    +-------------------------------------+
@@ -93,7 +93,7 @@ Un juego cooperativo puede ofrecer distintas formas de participar, por ejemplo l
    +-------------------------------------+
    ```
 
-2. Escribe una regla que permita a las tres personas participar.
+2. Escribe una regla breve para los turnos. Puedes usar «Cada persona…».
 
    _________________________
 

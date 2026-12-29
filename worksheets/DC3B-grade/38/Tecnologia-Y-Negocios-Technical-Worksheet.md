@@ -31,7 +31,7 @@
 
 ## Parte 2 – Reconoce herramientas (unos 5 minutos)
 
-Una tabla digital guarda cantidades; un calendario indica fechas; un comprobante registra un pedido.
+Una **tabla digital** guarda cantidades; un **calendario** indica fechas; un **comprobante** registra un pedido.
 
 | Necesidad | Herramienta |
 | --- | --- |
@@ -41,7 +41,7 @@ Una tabla digital guarda cantidades; un calendario indica fechas; un comprobante
 
 **Haz esto:**
 
-1. Relaciona con Tabla, Calendario o Comprobante.
+1. Escribe T = tabla, C = calendario o R = comprobante.
 
 ---
 
@@ -51,7 +51,7 @@ En una tienda ficticia se anotaron 9 cuadernos. Se entregaron 4. No se realiza u
 
 **Haz esto:**
 
-1. ¿Cuántos cuadernos quedan?
+1. ¿Cuántos cuadernos quedan? Resta 9 − 4.
 
    _________________________
 
@@ -73,21 +73,20 @@ Un registro digital ayuda a comparar lo pedido y lo entregado. Si falta un produ
 
 ---
 
-## Parte 5 – Dibuja una tabla de negocio (unos 5 minutos)
+## Parte 5 – Completa una tabla de negocio (unos 5 minutos)
 
 Un registro puede mostrar el producto, cantidad inicial, cantidad entregada y cantidad restante.
 
 **Haz esto:**
 
-1. Dibuja una fila con 6 carpetas iniciales y 2 entregadas. Añade las que quedan.
+1. Completa la última casilla del registro. Resta 6 − 2.
 
-   ```
-   +-------------------------------------+
-   |                                     |
-   |                                     |
-   |                                     |
-   +-------------------------------------+
-   ```
+   | Dato | Valor |
+   | --- | --- |
+   | Producto | Carpetas |
+   | Inicio | 6 |
+   | Entregadas | 2 |
+   | Restantes | _____ |
 
 2. Marca la cantidad restante.
 
@@ -101,7 +100,7 @@ Marca ✓ cuando cada afirmación sea verdadera para ti.
 - [ ] Elijo herramientas.
 - [ ] Calculo productos restantes.
 - [ ] Compruebo pedidos.
-- [ ] Dibujo un registro.
+- [ ] Completo un registro.
 
 Cuando todas las casillas tengan ✓, repasaste las ideas principales de esta hoja de trabajo.
 

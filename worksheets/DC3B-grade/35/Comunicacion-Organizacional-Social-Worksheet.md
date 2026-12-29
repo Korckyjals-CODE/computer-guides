@@ -41,7 +41,7 @@ Un mensaje puede pedir una tarea, confirmar que se recibió o solicitar ayuda.
 
 **Haz esto:**
 
-1. Escribe Tarea, Confirmación o Ayuda.
+1. Escribe T = tarea, C = confirmación o A = ayuda.
 
 ---
 
@@ -61,7 +61,7 @@ En un grupo ficticio, una persona no entendió la tarea. El equipo puede explica
 
 ## Parte 4 – Comparte cambios confirmados (unos 5 minutos)
 
-Si cambia el horario, conviene verificar el cambio y avisar a quienes lo necesitan.
+Si cambia el horario, confirma con el docente y avisa solo al grupo autorizado. No reenvíes mensajes o fotos privadas sin permiso del autor y de las personas afectadas.
 
 **Haz esto:**
 
@@ -79,7 +79,7 @@ Un acuerdo sencillo puede recordar que escuchamos, cuidamos datos privados y con
 
 **Haz esto:**
 
-1. Dibuja un cartel con tres reglas para un grupo de biblioteca.
+1. Dibuja un cartel para el grupo de biblioteca: escuchar, proteger datos y confirmar avisos. Usa palabras cortas o símbolos.
 
    ```
    +-------------------------------------+

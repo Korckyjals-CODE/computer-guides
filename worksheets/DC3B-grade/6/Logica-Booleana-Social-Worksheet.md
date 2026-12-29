@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Las reglas de convivencia pueden unir condiciones. Por ejemplo, para usar un equipo debe estar libre Y debemos tener permiso.
+**Qué aprenderás:** La lógica booleana usa condiciones verdaderas o falsas. Y exige las dos condiciones; O permite una, la otra o ambas. Una regla puede usarlas para tomar decisiones. Por ejemplo, para usar un equipo debe estar libre Y debemos tener permiso.
 
 **Haz esto:**
 
@@ -33,7 +33,7 @@
 
 ## Parte 2 – Dos alternativas (unos 5 minutos)
 
-O permite una opción u otra. Si puedes entregar un dibujo digital O una hoja de papel, ambas opciones pueden servir.
+En este ejemplo se acepta un dibujo digital O uno en papel. Basta con una forma autorizada de entrega; si ambas están disponibles, también cumples la condición.
 
 **Haz esto:**
 
@@ -49,7 +49,7 @@ Una regla debe ser clara. Es útil decir si se necesitan las dos condiciones o b
 
 **Haz esto:**
 
-1. Reescribe esta regla: “Trae lápiz o bolígrafo.” Explica si hace falta llevar los dos.
+1. Reescribe esta regla usando O: «Trae lápiz o bolígrafo». Explica si basta uno o hacen falta los dos.
 
    _________________________
 
@@ -59,7 +59,7 @@ Una regla debe ser clara. Es útil decir si se necesitan las dos condiciones o b
 
 ## Parte 4 – Pide revisión (unos 5 minutos)
 
-Una regla puede usar un dato incorrecto. Si el sistema indica que no tienes permiso y crees que sí, pide una revisión sin tomar el equipo sin autorización.
+Un sistema puede usar un dato incorrecto. Si indica que no tienes permiso y crees que sí, pide revisión a un adulto autorizado. No uses el equipo hasta que confirme.
 
 **Haz esto:**
 
@@ -75,7 +75,7 @@ Un acuerdo claro tiene condiciones, acciones y una forma de pedir apoyo si surge
 
 **Haz esto:**
 
-1. Dibuja una regla para compartir un equipo que use Y o O. Añade una acción de ayuda cuando la condición no se cumple.
+1. Dibuja o escribe una regla para compartir una computadora usando Y u O, sin quitar el requisito de permiso. Añade una acción de apoyo si la condición no se cumple.
 
    ```
    +-------------------------------------------+

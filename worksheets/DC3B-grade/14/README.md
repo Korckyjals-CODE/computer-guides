@@ -10,28 +10,28 @@
 
 ## Archivos
 
-### Hoja 1 – Técnica
+### Técnica
 
-- **Ciclo-De-Vida-De-Los-Datos-Technical-Worksheet.html** — Abrir en el navegador e **imprimir**.
-- **Ciclo-De-Vida-De-Los-Datos-Technical-Worksheet.md** — Texto fuente para editar si hace falta.
-- **Ciclo-De-Vida-De-Los-Datos-Technical-Worksheet.pdf** — PDF listo para imprimir.
+- `Ciclo-De-Vida-De-Los-Datos-Technical-Worksheet.html` — Vista en navegador e impresión.
+- `Ciclo-De-Vida-De-Los-Datos-Technical-Worksheet.md` — Fuente editable del contenido.
+- `Ciclo-De-Vida-De-Los-Datos-Technical-Worksheet.pdf` — PDF tamaño carta listo para imprimir.
 
-### Hoja 2 – Social
+### Social
 
-- **Ciclo-De-Vida-De-Los-Datos-Social-Worksheet.html** — Abrir en el navegador e **imprimir**.
-- **Ciclo-De-Vida-De-Los-Datos-Social-Worksheet.md** — Texto fuente para editar si hace falta.
+- `Ciclo-De-Vida-De-Los-Datos-Social-Worksheet.html` — Vista en navegador e impresión.
+- `Ciclo-De-Vida-De-Los-Datos-Social-Worksheet.md` — Fuente editable del contenido.
 
 ## Objetivos de aprendizaje
 
-### Hoja técnica
+### Técnica
 
 - Reconozco la etapa de creación.
 - Sé para qué se guardan datos.
-- Distingo usar y compartir.
+- Sé que compartir requiere autorización.
 - Sé que hay que revisar antes de eliminar.
 - Puedo ordenar etapas.
 
-### Hoja social
+### Social
 
 - Pido solo datos necesarios.
 - Sé que hay datos privados.

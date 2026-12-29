@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** La **industria** utiliza personas, máquinas y materiales para fabricar productos. Un proceso tiene pasos ordenados; una revisión ayuda a saber si el producto cumple los requisitos.
+**Qué aprenderás:** En la **industria** participan personas, máquinas y materiales para fabricar productos. Un proceso tiene pasos ordenados; una revisión ayuda a saber si el producto cumple los requisitos.
 
 **Haz esto:**
 
@@ -49,7 +49,7 @@ Una fábrica puede recibir materiales, montar un producto y revisar si quedó bi
 
 ## Parte 3 – Reconoce funciones (unos 5 minutos)
 
-Un sensor detecta si hay un objeto. Una máquina puede realizar una tarea repetida. Una persona revisa resultados y mantiene el proceso en condiciones adecuadas.
+Un **sensor** detecta si hay un objeto. Una máquina puede realizar una tarea repetida. Una persona revisa resultados y mantiene el proceso en condiciones adecuadas.
 
 | Acción | Función |
 | --- | --- |
@@ -71,7 +71,7 @@ Contar productos que cumplen los requisitos ayuda a conocer el resultado. Los qu
 
 **Haz esto:**
 
-1. De 10 cajas, 8 están correctas. ¿Cuántas necesitan revisión?
+1. Se revisaron 10 cajas. 8 están correctas y las demás necesitan revisión. Calcula 10 − 8. ¿Cuántas necesitan revisión?
 
    _________________________
 
@@ -85,7 +85,7 @@ Un dibujo de un proceso muestra la secuencia de etapas y el lugar donde se revis
 
 **Haz esto:**
 
-1. Dibuja tres estaciones: recibir papel, armar cajas y revisar. Agrega flechas entre ellas.
+1. Dibuja tres cuadros: «Recibir papel», «Armar cajas» y «Revisar». Puedes incluir dibujos o copiar los nombres. Une con flechas.
 
    ```
    +-------------------------------------+

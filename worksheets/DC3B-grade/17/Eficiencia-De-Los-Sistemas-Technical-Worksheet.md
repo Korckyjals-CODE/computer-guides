@@ -1,12 +1,12 @@
 # Eficiencia de los sistemas: Hoja de trabajo técnica
 
-**DC3B · Hoja de trabajo · Unos 25 minutos**  
+**DC3B · Hoja de trabajo · Unos 25 minutos**<br>
 *Trabaja con bolígrafo y papel. Puedes usar colores si quieres. No necesitas computadora ni internet.*
 
 ---
 
-**Nombre:** _________________________  
-**Grado o grupo:** _________________________  
+**Nombre:** _________________________<br>
+**Grado o grupo:** _________________________<br>
 **Fecha:** _________________________
 
 ---
@@ -35,9 +35,9 @@
 
 ## Parte 2 – Medir la eficiencia (unos 5 minutos)
 
-Medidas comunes: **rendimiento** (trabajo por tiempo), **latencia** (retraso) y **utilización** (cuánta capacidad se usa).
+Medidas comunes: **rendimiento** (cuántas tareas se completan en un tiempo), **latencia** (cuánto se espera) y **utilización** (qué parte de la capacidad se usa).
 
-**Escenario de la vida real:** Un servidor atiende 100 solicitudes por segundo con 2 segundos de espera.
+**Escenario de la vida real:** Un servidor (equipo que ofrece un servicio) completa 100 solicitudes por segundo. Cada respuesta tarda en promedio 2 segundos.
 
 **Comenta con un compañero o reflexiona por escrito:** ¿Cuál es el rendimiento y cuál la latencia?
 
@@ -55,9 +55,9 @@ _________________________________________
 
 ## Parte 3 – Encontrar ineficiencias (unos 5 minutos)
 
-La ineficiencia se esconde en **cuellos de botella**, recursos **inactivos**, trabajo **duplicado** y **sobrecarga**. Las herramientas de monitoreo los muestran.
+Un **cuello de botella** es un paso lento que limita el resto. Los recursos **inactivos** no se usan; el trabajo **duplicado** se hace dos veces sin necesidad; la **sobrecarga** ocurre cuando hay más trabajo del que se puede atender.
 
-**Escenario de la vida real:** Una red es lenta porque un solo enlace lleva todo el tráfico.
+**Escenario de la vida real:** Una red escolar es lenta. El equipo de soporte comprueba que una conexión saturada limita el resto.
 
 **Pensamiento crítico:** ¿Cuál es el problema probable?
 
@@ -77,7 +77,7 @@ _________________________________________
 
 ## Parte 4 – Compromisos (unos 5 minutos)
 
-Un sistema más rápido puede costar más energía o dinero. La eficiencia implica **compromisos**: velocidad, costo, fiabilidad y calidad.
+Un sistema más rápido puede costar más energía o dinero. Un **compromiso** consiste en ganar algo y aceptar una desventaja: por ejemplo, más velocidad a cambio de más consumo de energía.
 
 **Escenario de la vida real:** Un servidor más rápido gasta mucha más electricidad.
 
@@ -99,10 +99,13 @@ _________________________________________
 
 Un diagrama puede mostrar dónde se usan los recursos.
 
-**Haz esto:** Dibuja un sistema con entrada, proceso, salida y un cuello de botella.
+**Haz esto:** Dibuja un sistema de impresión: enviar un archivo, imprimir y recoger la hoja. Marca la impresora lenta como cuello de botella.
 
 ```
-(Dibuja aquí)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Escribe una mejora para el cuello de botella.

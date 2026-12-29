@@ -41,13 +41,13 @@ Una persona puede necesitar texto legible, ayuda para reservar o una opción sin
 
 **Haz esto:**
 
-1. Relaciona con Texto grande, Ayuda o Reserva presencial.
+1. Escribe T = texto grande, A = ayuda o P = reserva presencial (en persona).
 
 ---
 
 ## Parte 3 – Respeta las confirmaciones (unos 5 minutos)
 
-Dos usuarios reciben confirmaciones de reserva para el mismo material y horario. Los avisos no prueban que uno haya cometido un error; el personal debe revisar.
+Dos usuarios reciben confirmaciones para el mismo ejemplar de un libro y el mismo horario. Los avisos no prueban que uno haya cometido un error. El personal debe revisar el mismo registro oficial: no puede confirmar reservas del mismo ejemplar en horarios que se cruzan.
 
 **Haz esto:**
 
@@ -79,7 +79,7 @@ Un aviso de préstamo explica disponibilidad, forma de reservar y canal de ayuda
 
 **Haz esto:**
 
-1. Dibuja un aviso con esos tres datos para la biblioteca ficticia.
+1. Dibuja un aviso: “Libros disponibles: 5”. Incluye una señal para pedir reserva al personal y otra para pedir ayuda.
 
    ```
    +-------------------------------------+

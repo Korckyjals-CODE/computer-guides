@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Las opciones pueden tener ventajas y desventajas. Un **criterio** es algo que usamos para decidir, como el tiempo, la ayuda o la seguridad.
+**Qué aprenderás:** Las opciones pueden tener ventajas y desventajas. Un **criterio** es algo que usamos para decidir, como el tiempo, la ayuda o la seguridad. Al compartir equipos, una opción rápida puede ofrecer menos ayuda.
 
 **Haz esto:**
 
@@ -39,7 +39,7 @@ Una regla rápida puede olvidar a alguien que necesita apoyo. Preguntar permite 
 
 **Haz esto:**
 
-1. Un compañero no alcanza un estante. Encierra una ayuda: esperar sin ayudar · ofrecer un lugar accesible.
+1. Un compañero no alcanza un estante. Encierra una ayuda: ignorar su dificultad · preguntar y ofrecer un lugar accesible.
 
 2. Dibuja cómo ayudar sin quitarle su turno.
 
@@ -53,7 +53,7 @@ Una regla rápida puede olvidar a alguien que necesita apoyo. Preguntar permite 
 
 ## Parte 3 – Compara soluciones (unos 5 minutos)
 
-Dos formas de entregar materiales tienen ventajas diferentes.
+Dos formas de entregar materiales de informática tienen ventajas diferentes; ambas entregan los mismos materiales.
 
 | Opción | Tiempo | Ayuda |
 | --- | --- | --- |
@@ -70,7 +70,7 @@ Dos formas de entregar materiales tienen ventajas diferentes.
 
 ## Parte 4 – Respeta la privacidad (unos 5 minutos)
 
-No es necesario contar datos personales de una persona para decidir si una regla tiene ayuda. Podemos usar casos inventados.
+No es necesario contar datos personales de una persona para decidir si una regla permite ofrecer apoyo. Podemos usar casos inventados.
 
 **Haz esto:**
 

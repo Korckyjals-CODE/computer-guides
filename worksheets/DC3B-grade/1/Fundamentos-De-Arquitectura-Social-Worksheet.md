@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Las partes de la computadora necesitan cuidado. Diferentes personas pueden usar teclados, pantallas o sonidos de manera distinta. Podemos ayudar y compartir con respeto.
+**Qué aprenderás:** La arquitectura de una computadora organiza sus partes. Cada parte necesita cuidado. Diferentes personas pueden usar teclados, pantallas o sonidos de manera distinta. Podemos ayudar y compartir con respeto.
 
 **Haz esto:**
 
@@ -47,15 +47,15 @@ El agua y golpes pueden dañar el equipo. Usa las teclas suavemente y mantén l�
 
    | Parte | Acción |
    | --- | --- |
-   | Pantalla | Tocarla con fuerza · Cuidarla |
+   | Pantalla | Presionar con fuerza · Evitar golpes |
    | Teclado | Pulsar suave · Derramar agua |
-   | Cable | Tirar fuerte · Pedir ayuda |
+   | Cable | Pedir ayuda si está dañado · Tirar fuerte |
 
 ---
 
 ## Parte 3 – Diferentes maneras de usar (unos 5 minutos)
 
-Una persona puede necesitar escuchar instrucciones o ver letras más grandes. Ayuda sin quitarle el turno.
+Una persona puede necesitar escuchar instrucciones o ver letras más grandes. Pregunta si necesita ayuda y respeta su turno.
 
 **Haz esto:**
 
@@ -63,9 +63,9 @@ Una persona puede necesitar escuchar instrucciones o ver letras más grandes. Ay
 
    | Necesidad | Ayuda |
    | --- | --- |
-   | No ve letra pequeña | Letra grande · Letra más pequeña |
+   | Le cuesta leer letras pequeñas | Letra grande · Letra más pequeña |
    | No oye un sonido | Gritar · Mostrar texto |
-   | Necesita tiempo | Dejar su turno · Quitarlo |
+   | Necesita tiempo | Quitarle el turno · Dar tiempo |
 
 ---
 
@@ -77,7 +77,7 @@ Si una parte no funciona, explica qué ocurrió. No abras el equipo ni toques ca
 
 1. Encierra qué decir: «Todo está mal» · «No veo imagen en la pantalla».
 
-2. Comenta o piensa: ¿por qué conviene pedir ayuda?
+2. Escribe por qué conviene pedir ayuda a un adulto de confianza.
 
    _________________________
 
@@ -89,7 +89,7 @@ Un aviso con dibujos recuerda cómo cuidar las partes y dejar que otras personas
 
 **Haz esto:**
 
-1. Dibuja una pantalla limpia y dos personas esperando turnos. Marca dónde colocarías una bebida lejos del equipo.
+1. Dibuja un aviso para cuidar el equipo: una pantalla sin golpes, una bebida en un lugar permitido lejos del equipo y dos personas respetando sus turnos.
 
    ```
    +-------------------------------------------+
@@ -110,7 +110,7 @@ Marca ✓ cuando cada afirmación sea verdadera para ti.
 - [ ] Puedo usar una parte con cuidado.
 - [ ] Puedo reconocer necesidades de otras personas.
 - [ ] Puedo pedir ayuda si algo falla.
-- [ ] Puedo cuidar archivos.
+- [ ] Puedo describir una falla sin adivinar su causa.
 - [ ] Puedo compartir un equipo.
 
 Cuando todas las casillas tengan ✓, repasaste las ideas principales de esta hoja de trabajo.

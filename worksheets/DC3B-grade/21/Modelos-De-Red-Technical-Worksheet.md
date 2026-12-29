@@ -39,11 +39,11 @@
 
 ## Parte 2 – Red local y redes conectadas (unos 5 minutos)
 
-Una red local une equipos de un lugar. Un enrutador conecta redes diferentes. Internet une muchas redes.
+Una **red local** une equipos de un lugar. Un **enrutador** conecta redes diferentes. Puede representarse con un cuadro y la letra R. Internet une muchas redes.
 
 **Haz esto:**
 
-1. Clasifica los ejemplos.
+1. Escribe Local o Redes conectadas en cada fila.
 
    | Ejemplo | Local o redes conectadas |
    | --- | --- |
@@ -66,7 +66,7 @@ En un modelo, los círculos pueden ser equipos. Las líneas muestran conexiones.
 
 **Haz esto:**
 
-1. Dibuja círculos A, B y C. Une A con B, B con C y A con C.
+1. Dibuja tres círculos: A a la izquierda, B abajo y C a la derecha. Une A con B, B con C y A con C.
 
    ```
    +-------------------------------------------+
@@ -84,7 +84,7 @@ Si falla una conexión, se puede usar otro camino que siga conectado, cuando exi
 
 **Haz esto:**
 
-1. En tu triángulo, tacha A–C. ¿Puedes ir de A a C por B? Sí · No.
+1. En tu triángulo, tacha A–C. Encierra: ¿puedes ir de A a C por B? Sí · No.
 
 2. Escribe o dibuja los pasos del otro camino.
 
@@ -102,7 +102,7 @@ Un enrutador puede unir dos redes locales. Dibuja los equipos y muestra por dón
 
 **Haz esto:**
 
-1. Dibuja dos grupos de dos equipos y un enrutador entre los grupos. Conecta los grupos con líneas.
+1. Dibuja dos grupos de dos círculos (equipos) y un cuadro R (enrutador) entre los grupos. Une los equipos de cada grupo y conecta ambos grupos al cuadro R.
 
    ```
    +-------------------------------------------+
@@ -112,7 +112,7 @@ Un enrutador puede unir dos redes locales. Dibuja los equipos y muestra por dón
    +-------------------------------------------+
    ```
 
-2. Traza una flecha de un equipo del primer grupo a otro del segundo.
+2. Marca con flechas el camino de un equipo del primer grupo al cuadro R y luego a un equipo del segundo grupo.
 
 ---
 

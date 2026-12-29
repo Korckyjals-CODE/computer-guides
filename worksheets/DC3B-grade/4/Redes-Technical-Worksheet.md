@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Una **red** permite que varios equipos intercambien datos por cables o señales. Un equipo puede enviar y otro recibir.
+**Qué aprenderás:** Una **red** permite que varios equipos intercambien datos por cables o señales. Un equipo puede enviar datos y otro recibirlos. Por ejemplo, una computadora puede enviar un archivo a un servidor, que guarda o entrega datos.
 
 **Haz esto:**
 
@@ -41,15 +41,19 @@ El origen es el punto donde sale un mensaje. El destino es el punto donde debe l
 
    _________________________
 
+   _________________________
+
 ---
 
 ## Parte 3 – Conexiones (unos 5 minutos)
 
-Un router ayuda a enviar datos hacia otras redes. Un enlace es la conexión entre dos puntos.
+Un router es un equipo que dirige datos entre redes. En el esquema, R representa el router. Un enlace es la conexión entre dos puntos.
 
 **Haz esto:**
 
-1. Completa el recorrido A → R → B. ¿Qué letra representa el router y cuántos enlaces hay?
+1. Observa el recorrido A → R → B. Escribe la letra del router y cuántos enlaces indican las flechas.
+
+   _________________________
 
    _________________________
 
@@ -61,7 +65,7 @@ Si una conexión falla, otra ruta disponible puede ayudar, según cómo se confi
 
 **Haz esto:**
 
-1. Hay dos rutas A–C–B y A–D–B. Si C falla, escribe la ruta alternativa.
+1. Hay dos rutas disponibles y configuradas: A–C–B y A–D–B. Si C falla y la otra ruta funciona, escribe la ruta alternativa.
 
    _________________________
 
@@ -73,7 +77,7 @@ Una representación muestra equipos y conexiones. Etiqueta dónde sale un mensaj
 
 **Haz esto:**
 
-1. Dibuja dos computadoras conectadas a un router y un servidor. Usa flechas para mostrar el camino de un mensaje.
+1. Dibuja dos computadoras A y B conectadas a un router R. El router también está conectado a un servidor S. Traza flechas para un mensaje desde A hasta S; marca origen y destino.
 
    ```
    +-------------------------------------------+

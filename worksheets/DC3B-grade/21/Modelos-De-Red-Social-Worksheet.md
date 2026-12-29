@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Una red ayuda a compartir recursos, como una impresora. Un buen uso permite que varias personas participen de forma segura.
+**Qué aprenderás:** Una **red** conecta equipos. Así pueden compartir recursos, como una impresora. Un buen uso permite que varias personas participen de forma segura.
 
 **Haz esto:**
 
@@ -39,7 +39,7 @@
 
 ## Parte 2 – Respeta los turnos (unos 5 minutos)
 
-Si varias personas quieren imprimir, pueden hacer fila. Una regla clara ayuda a esperar con calma.
+Si varias personas quieren imprimir, pueden hacer fila. En este ejemplo, el primer trabajo que llega se atiende primero. Una regla clara ayuda a esperar con calma.
 
 **Haz esto:**
 
@@ -59,15 +59,13 @@ Un archivo privado no se puede abrir sin autorización, aunque tu equipo esté c
 
 1. Encierra la acción segura: pedir acceso a un adulto autorizado · usar la contraseña ajena.
 
-2. Explica con una palabra por qué la contraseña es privada.
-
-   _________________________
+2. Encierra por qué debes cuidar la contraseña: protege el acceso · se puede prestar a cualquiera.
 
 ---
 
 ## Parte 4 – Cuando una conexión falla (unos 5 minutos)
 
-Una página remota puede no abrirse aunque otros recursos locales sigan funcionando. Puedes pedir apoyo y continuar con una actividad sin internet.
+Una página de internet puede no abrirse aunque la impresora conectada del aula siga funcionando. Puedes pedir apoyo y continuar con una actividad sin internet.
 
 **Haz esto:**
 
@@ -99,7 +97,7 @@ Una buena regla permite compartir, protege los datos y explica a quién pedir ay
    +-------------------------------------------+
    ```
 
-2. Escribe una regla breve y respetuosa para usar la red.
+2. Escribe una regla breve para la impresora. Puedes usar estas palabras: turno, permiso, ayuda.
 
    _________________________
 

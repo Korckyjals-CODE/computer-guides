@@ -41,13 +41,13 @@ Un negocio puede ofrecer un objeto o una tarea útil. Antes conviene conocer qu�
 
 **Haz esto:**
 
-1. Relaciona cada necesidad con una idea: reparación de mochilas, etiquetas o separadores de libros.
+1. Escribe R = reparación, E = etiquetas o S = separadores.
 
 ---
 
 ## Parte 3 – Cuenta ingresos imaginarios (unos 5 minutos)
 
-En este ejercicio, un negocio ficticio obtiene monedas de papel por cada producto que entrega. Si entrega tres productos a dos monedas cada uno, puede sumar 2 + 2 + 2.
+En este ejercicio, un negocio ficticio obtiene **ingresos**: las monedas de papel que recibe por cada producto entregado. Si entrega tres productos a dos monedas cada uno, puede sumar 2 + 2 + 2.
 
 | Producto | Monedas de papel por unidad |
 | --- | --- |
@@ -55,11 +55,11 @@ En este ejercicio, un negocio ficticio obtiene monedas de papel por cada product
 
 **Haz esto:**
 
-1. Calcula cuántas monedas de papel recibe por 3 separadores.
+1. Suma 2 + 2 + 2. ¿Cuántas monedas recibe por 3 separadores?
 
    _________________________
 
-2. Calcula cuánto recibe por 4 separadores al mismo precio.
+2. Suma 2 + 2 + 2 + 2 para 4 separadores.
 
    _________________________
 
@@ -73,7 +73,7 @@ Para hacer un producto hacen falta recursos. Si se reciben ocho monedas de papel
 
 1. Encierra la cantidad que queda si se reciben diez monedas de papel y se usan seis: 6 · 4.
 
-2. Explica qué representa lo que queda.
+2. Escribe qué representan las monedas que quedan después de pagar materiales.
 
    _________________________
 
@@ -85,7 +85,7 @@ Una idea de negocio puede mostrar la necesidad, el producto y los recursos. Una 
 
 **Haz esto:**
 
-1. Dibuja una persona que necesita marcar una página, un separador de libros y los materiales para hacerlo.
+1. Dibuja un libro abierto, un separador que marca la página y una pieza de cartón para hacerlo.
 
    ```
    +-------------------------------------+

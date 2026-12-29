@@ -31,7 +31,7 @@
 
 ## Parte 2 – Envío y recepción (unos 5 minutos)
 
-Un servidor envía datos por una red. El dispositivo receptor los recibe y muestra el video. Un pequeño almacenamiento temporal puede ayudar cuando los datos llegan de forma irregular.
+Un **servidor** es un equipo que ofrece datos por una red. Cuando se solicita un video, envía sus datos. La red transporta los datos. El dispositivo receptor los recibe y muestra el video. Un pequeño almacenamiento temporal puede ayudar cuando los datos llegan de forma irregular.
 
 | Elemento | Función |
 | --- | --- |
@@ -55,9 +55,7 @@ Un reproductor necesita recibir datos suficientes para mostrar la siguiente part
 
 1. Encierra cuándo puede detenerse: datos llegan muy despacio · datos llegan a tiempo.
 
-2. Escribe qué puede hacer el reproductor: esperar datos o borrar todo.
-
-   _________________________
+2. Encierra qué puede hacer el reproductor: esperar datos · borrar todo.
 
 ---
 
@@ -69,7 +67,7 @@ Una copia descargada, guardada antes de perder la conexión, puede reproducirse 
 
 1. Encierra la opción que puede servir sin internet: archivo ya guardado · transmisión que necesita red.
 
-2. Nombra un lugar donde podrías guardar el archivo.
+2. Nombra un lugar autorizado donde podrías guardar una copia descargada, por ejemplo una carpeta del equipo.
 
    _________________________
 
@@ -81,7 +79,7 @@ Las flechas muestran cómo llegan los datos: servidor → red → dispositivo. S
 
 **Haz esto:**
 
-1. Dibuja tres cajas para servidor, red y dispositivo. Añade flechas y marca dónde podría haber una interrupción.
+1. Dibuja tres cuadros y copia «Servidor», «Red» y «Dispositivo». Une con flechas y marca X sobre una conexión que podría fallar.
 
    ```
    +-------------------------------------+

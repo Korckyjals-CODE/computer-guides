@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** El **sistema operativo** ayuda a la computadora a trabajar con sus partes y programas. Podemos usarlo para abrir aplicaciones y buscar archivos.
+**Qué aprenderás:** El **sistema operativo** es el programa que coordina partes, archivos, cuentas y aplicaciones. Podemos usarlo para abrir aplicaciones y buscar archivos.
 
 **Haz esto:**
 
@@ -43,11 +43,11 @@ Las carpetas guardan archivos organizados. Podemos seleccionar una carpeta y des
 
 **Haz esto:**
 
-1. Completa Qué usas.
+1. Encierra qué usas en cada tarea.
 
    | Tarea | Elección |
    | --- | --- |
-   | Ver dibujos guardados | Carpeta · Altavoz |
+   | Buscar dibujos guardados | Carpeta · Altavoz |
    | Abrir una historia | Archivo de la historia · Cable |
    | Escribir palabras | Aplicación de escritura · Mesa |
 
@@ -71,13 +71,13 @@ El sistema operativo organiza acciones y permisos. Una aplicación permite dibuj
 
 ## Parte 4 – Respeta permisos (unos 5 minutos)
 
-A veces el sistema indica que no puedes abrir una carpeta. Pide ayuda a una persona autorizada, no cambies la contraseña ni borres datos.
+Si el sistema indica que no puedes abrir una carpeta, es posible que no tengas permiso. Pide ayuda a un adulto autorizado; no intentes entrar con una cuenta ajena ni borrar datos.
 
 **Haz esto:**
 
 1. Encierra la acción segura: Adivinar contraseña · Pedir apoyo.
 
-2. Comenta o piensa: ¿por qué es importante usar tu propia cuenta?
+2. Escribe por qué es importante usar tu cuenta autorizada.
 
    _________________________
 
@@ -89,7 +89,7 @@ Podemos dibujar un camino desde la persona hasta el sistema operativo, el progra
 
 **Haz esto:**
 
-1. Dibuja cuatro pasos con flechas: persona, sistema, programa y dibujo guardado.
+1. Dibuja cuatro cajas: persona, sistema operativo, aplicación de dibujo y archivo guardado. Únelas con flechas para mostrar cómo la persona abre la aplicación y guarda su dibujo.
 
    ```
    +-------------------------------------------+
@@ -107,9 +107,9 @@ Podemos dibujar un camino desde la persona hasta el sistema operativo, el progra
 
 Marca ✓ cuando cada afirmación sea verdadera para ti.
 
-- [ ] Puedo explicar cómo ayuda el sistema operativo.
+- [ ] Puedo reconocer una función del sistema operativo.
 - [ ] Puedo reconocer una aplicación.
-- [ ] Puedo guardar un archivo.
+- [ ] Puedo ordenar los pasos para guardar un archivo.
 - [ ] Puedo reconocer un permiso.
 - [ ] Puedo mostrar una tarea paso a paso.
 

@@ -31,7 +31,7 @@
 
 ## Parte 2 – Escucha una necesidad (unos 5 minutos)
 
-Preguntar qué necesita una persona ayuda a ofrecer un producto adecuado. No todas las personas necesitan lo mismo.
+Preguntar qué necesita una persona ayuda a ofrecer un producto adecuado. Antes de pedir opinión, pregunta si quiere participar. Explica para qué y quién verá la respuesta. Recoge solo lo necesario. No todas las personas necesitan lo mismo.
 
 | Necesidad | Opción |
 | --- | --- |
@@ -41,7 +41,7 @@ Preguntar qué necesita una persona ayuda a ofrecer un producto adecuado. No tod
 
 **Haz esto:**
 
-1. Relaciona cada necesidad con una opción: etiqueta grande, separador de libro, instrucciones claras.
+1. Escribe A = etiqueta grande, B = separador de libro o C = instrucciones claras.
 
 ---
 
@@ -49,11 +49,11 @@ Preguntar qué necesita una persona ayuda a ofrecer un producto adecuado. No tod
 
 Un negocio debe decir qué puede hacer un producto y qué no. Si no conoce una respuesta, conviene comprobar antes de prometer algo.
 
-**Escenario de la vida real:** Un cliente pregunta si un separador de libros también sirve para proteger todo el cuaderno.
+**Escenario de la vida real:** Un cliente pregunta si un separador de libros protege todo el cuaderno. El separador solo sirve para marcar la página.
 
 **Haz esto:**
 
-1. Encierra una respuesta honesta: “Voy a comprobarlo” · “Seguro que funciona para todo”.
+1. Encierra una respuesta honesta: “Sirve para marcar páginas, no para proteger todo el cuaderno” · “Seguro que funciona para todo”.
 
 2. Explica por qué es importante decir la verdad.
 
@@ -85,7 +85,7 @@ Una idea de negocio debe ayudar a las personas con respeto, explicar su oferta y
 
 **Haz esto:**
 
-1. Dibuja una persona preguntando por un producto, otra explicando cómo usarlo y un material que se pueda aprovechar.
+1. Dibuja el separador de libros, un aviso que diga “Marca tu página” y una hoja de cartón que aún sirve. Puedes dibujar los tres elementos sin personas.
 
    ```
    +-------------------------------------+

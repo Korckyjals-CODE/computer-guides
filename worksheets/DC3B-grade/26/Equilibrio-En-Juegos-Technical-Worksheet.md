@@ -25,13 +25,13 @@
 
 **Haz esto:**
 
-1. Encierra una regla clara: cada persona mueve dos espacios · cada persona mueve lo que quiera.
+1. Encierra la regla que fija cuántos espacios se avanzan: cada persona mueve dos espacios · cada persona mueve lo que quiera.
 
 ---
 
 ## Parte 2 – Compara tres caminos (unos 5 minutos)
 
-Para comparar caminos, contamos la distancia y cuántos pasos se permiten por turno. Si las condiciones son iguales, un camino más corto necesita menos turnos.
+Para comparar caminos, contamos la distancia y cuántos pasos se permiten por turno. Si las condiciones son iguales, un camino más corto necesita menos turnos. Cuenta grupos de dos espacios: 2 espacios en un turno, 4 en dos, 6 en tres.
 
 | Camino | Espacios | Turnos |
 | --- | --- | --- |
@@ -53,9 +53,9 @@ Podemos ajustar el camino o el número de pasos para que el reto sea razonable. 
 
 **Haz esto:**
 
-1. Encierra un cambio que ayude: permitir cuatro pasos por turno · hacer el camino aún más largo.
+1. Encierra un cambio que ayude: permitir cuatro espacios por turno · hacer el camino aún más largo.
 
-2. ¿Cuántos turnos necesita ahora un camino de ocho espacios si avanzas cuatro por turno?
+2. ¿Cuántos turnos necesita ahora un camino de ocho espacios si avanzas cuatro espacios por turno?
 
    _________________________
 
@@ -81,7 +81,7 @@ Una ruta dibujada permite contar espacios y verificar si cabe en el tiempo dispo
 
 **Haz esto:**
 
-1. Dibuja dos caminos de seis espacios cada uno, con salida y llegada. Escribe una regla: dos pasos por turno.
+1. Dibuja dos filas de seis casillas. La salida está antes de la primera casilla y la llegada en la sexta. Copia «2 espacios por turno».
 
    ```
    +-------------------------------------+
@@ -91,7 +91,7 @@ Una ruta dibujada permite contar espacios y verificar si cabe en el tiempo dispo
    +-------------------------------------+
    ```
 
-2. Escribe cuántos turnos necesita cada camino.
+2. Marca grupos de dos casillas y escribe cuántos turnos necesita cada camino.
 
    _________________________
 

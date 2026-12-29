@@ -25,7 +25,7 @@
 
 **Haz esto:**
 
-1. Encierra una señal de que un mensaje llegó: El receptor lo ve · La mesa es azul.
+1. Encierra una señal de que un mensaje llegó: El equipo que recibe lo muestra · La mesa es azul.
 
 2. Dibuja dos equipos conectados.
 
@@ -43,19 +43,19 @@ Un equipo envió un dibujo. El otro puede mostrarlo o indicar que aún no llegó
 
 **Haz esto:**
 
-1. Escribe Llegó o No llegó.
+1. Encierra Llegó o No llegó en cada fila.
 
    | Resultado | Estado |
    | --- | --- |
-   | Aparece el dibujo en el otro equipo | _____ |
-   | No aparece después de la prueba | _____ |
-   | Aparece el dibujo correcto | _____ |
+   | Aparece el dibujo en el otro equipo | Llegó · No llegó |
+   | No aparece después de la prueba | Llegó · No llegó |
+   | Aparece el dibujo correcto | No llegó · Llegó |
 
 ---
 
 ## Parte 3 – Cuenta los resultados (unos 5 minutos)
 
-En una prueba de cinco mensajes, cuatro llegaron y uno no llegó. Podemos contar cada resultado para entender lo que pasó. No demuestra que todas las pruebas futuras serán iguales.
+En una prueba inventada de cinco mensajes, observa los resultados: ✓ ✓ X ✓ ✓. ✓ significa Llegó; X significa No llegó. Cuenta cada tipo para entender qué pasó. No demuestra que todas las pruebas futuras serán iguales.
 
 **Haz esto:**
 
@@ -77,7 +77,7 @@ Si falla una conexión, una vía de respaldo puede permitir que el dato llegue p
 
 1. Encierra un respaldo: Otra conexión autorizada · Quitar una pieza del equipo.
 
-2. Comenta o piensa: ¿cómo puedes avisar que el mensaje no llegó?
+2. Escribe un aviso breve. Puedes comenzar: «El mensaje…».
 
    _________________________
 
@@ -89,7 +89,7 @@ Un dibujo puede mostrar la conexión principal y otra posible conexión. Podemos
 
 **Haz esto:**
 
-1. Dibuja dos equipos unidos por un camino. Agrega otro camino y una flor que llega al otro equipo.
+1. Dibuja dos pantallas y dos caminos entre ellas. Dibuja una flor en cada pantalla, como mensaje enviado y recibido. Tacha un camino y marca con una flecha el que sigue abierto.
 
    ```
    +-------------------------------------------+
@@ -99,7 +99,7 @@ Un dibujo puede mostrar la conexión principal y otra posible conexión. Podemos
    +-------------------------------------------+
    ```
 
-2. Escribe o dibuja una señal que confirme que llegó.
+2. Escribe «Llegó» o dibuja ✓ junto a la pantalla que recibió la flor.
 
    _________________________
 

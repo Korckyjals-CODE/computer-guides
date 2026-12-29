@@ -41,13 +41,13 @@ Un problema digital puede afectar al dueño de un archivo, a un equipo de trabaj
 
 **Haz esto:**
 
-1. Sugiere una ayuda para cada situación.
+1. Copia una ayuda por fila: Copia autorizada, Pedir apoyo para abrirlo o Avisar sin dar datos.
 
 ---
 
 ## Parte 3 – Cuida la información (unos 5 minutos)
 
-Una persona no debe entregar sus contraseñas ni datos privados por una solicitud dudosa. Pedir ayuda a un adulto responsable protege a la persona y a su grupo.
+No entregues contraseñas ni datos privados por una solicitud dudosa. No abras enlaces o archivos inesperados. Pedir ayuda a un adulto responsable protege a la persona y a su grupo.
 
 **Escenario de la vida real:** Un amigo recibe un mensaje inesperado que solicita su contraseña.
 
@@ -55,7 +55,7 @@ Una persona no debe entregar sus contraseñas ni datos privados por una solicitu
 
 1. Encierra qué hacer: avisar a un adulto · enviar la contraseña.
 
-2. Escribe una frase breve para pedir ayuda.
+2. Escribe o completa: «Llegó un mensaje que pide mi clave. ¿Me ayuda?».
 
    _________________________
 
@@ -69,7 +69,7 @@ Si no sabemos qué ocurrió, debemos describir lo que vemos y permitir una revis
 
 1. Encierra una frase cuidadosa: “Seguro fue alguien del grupo” · “El archivo no aparece; pidamos ayuda”.
 
-2. Explica qué daño puede causar una acusación sin pruebas.
+2. Completa: «Una acusación sin pruebas puede…».
 
    _________________________
 
@@ -91,7 +91,7 @@ Cuando alguien tiene un problema, una respuesta respetuosa ofrece ayuda, informa
    +-------------------------------------+
    ```
 
-2. Escribe una regla para cuidar la privacidad y el respeto.
+2. Escribe una regla breve. Pista: no divulgar datos privados ni acusar sin comprobar.
 
    _________________________
 

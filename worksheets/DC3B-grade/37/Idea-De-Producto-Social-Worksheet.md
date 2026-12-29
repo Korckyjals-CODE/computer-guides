@@ -25,7 +25,7 @@
 
 **Haz esto:**
 
-1. Encierra una decisión justa: ignorarlos · escuchar a los usuarios.
+1. Encierra una decisión justa: ignorar a los usuarios · escuchar a los usuarios.
 
 ---
 
@@ -41,7 +41,7 @@ Las herramientas pueden usar letras claras, botones grandes o copias en papel cu
 
 **Haz esto:**
 
-1. Relaciona con Letra grande, Botón grande o Copia en papel.
+1. Escribe L = letra grande, B = botón grande o P = copia en papel.
 
 ---
 
@@ -61,7 +61,7 @@ Una herramienta debe explicar qué hace sin prometer algo que no se ha comprobad
 
 ## Parte 4 – Pide opinión (unos 5 minutos)
 
-Podemos preguntar a una persona qué parte de una idea le parece útil y cuál necesita mejorar.
+Podemos preguntar qué parte de una idea es útil. Primero pide permiso, explica para qué y quién verá la opinión. Recoge solo lo necesario.
 
 **Haz esto:**
 
@@ -79,7 +79,7 @@ Un aviso claro muestra qué ofrece el producto, cómo acceder y cómo pedir ayud
 
 **Haz esto:**
 
-1. Dibuja un aviso para una herramienta ficticia de materiales con tres datos.
+1. Dibuja un aviso para “Lista de materiales”: sirve para buscar materiales, se consulta en la escuela y hay ayuda del docente. Usa palabras cortas o símbolos.
 
    ```
    +-------------------------------------+

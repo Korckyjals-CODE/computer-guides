@@ -41,7 +41,7 @@ Un aviso de equipo indica la tarea, la persona responsable y el momento de reali
 
 **Haz esto:**
 
-1. Relaciona cada dato con Tarea, Responsable o Momento.
+1. Escribe T = tarea, R = responsable (quien la hace) o M = momento.
 
 ---
 
@@ -51,7 +51,7 @@ Confirmar significa avisar que recibimos un mensaje. En un equipo imaginario de 
 
 **Haz esto:**
 
-1. ¿Cuántas personas todavía no han confirmado?
+1. ¿Cuántas todavía no han confirmado? Resta 6 − 4.
 
    _________________________
 
@@ -79,7 +79,7 @@ Un tablero puede mostrar quién hace una tarea, cuándo debe hacerla y si recibi
 
 **Haz esto:**
 
-1. Dibuja un tablero con tarea, responsable, fecha y casilla de confirmación.
+1. Dibuja un tablero con estos datos: ordenar materiales, equipo de biblioteca, viernes. Añade una casilla que diga “Recibido”.
 
    ```
    +-------------------------------------+
@@ -89,7 +89,7 @@ Un tablero puede mostrar quién hace una tarea, cuándo debe hacerla y si recibi
    +-------------------------------------+
    ```
 
-2. Marca la casilla de confirmación.
+2. Marca la casilla “Recibido” para indicar que llegó el aviso.
 
 ---
 

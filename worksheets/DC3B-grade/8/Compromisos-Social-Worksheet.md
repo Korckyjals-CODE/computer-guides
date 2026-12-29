@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Un **compromiso** puede ser un acuerdo donde ambos ceden algo para poder participar. Escuchar ayuda a elegir una solución justa.
+**Qué aprenderás:** Un **compromiso** puede ser un acuerdo para que ambos participen, sin renunciar a apoyos o derechos necesarios. Escuchar ayuda a elegir una solución justa.
 
 **Haz esto:**
 
@@ -39,7 +39,7 @@
 
 ## Parte 2 – Escucha las necesidades (unos 5 minutos)
 
-Un amigo necesita más tiempo y otro quiere usar el equipo. Podemos acordar un tiempo y dar apoyo.
+Un amigo necesita más tiempo y otro quiere usar el equipo. Podemos acordar turnos y dar apoyo según la necesidad, sin quitarle el turno a quien requiere más tiempo.
 
 **Haz esto:**
 
@@ -47,9 +47,9 @@ Un amigo necesita más tiempo y otro quiere usar el equipo. Podemos acordar un t
 
    | Situación | Respuesta |
    | --- | --- |
-   | Un amigo necesita apoyo | Ayudar · Burlarse |
-   | Dos quieren jugar | Arrebatar · Turnarse |
-   | Una instrucción no se entiende | Explicar · Gritar |
+   | Un amigo necesita apoyo | Preguntar cómo ayudar · Burlarse |
+   | Dos quieren usar la tableta | Arrebatar · Turnarse |
+   | Una instrucción no se entiende | Gritar · Explicar con calma |
 
 ---
 
@@ -61,7 +61,7 @@ Un acuerdo puede dar una ventaja y tener una dificultad. Turnarse permite partic
 
 1. Encierra la ventaja: Todos participan · Solo uno participa.
 
-2. Encierra la dificultad: Esperar un poco · Nadie juega.
+2. Encierra una dificultad de un acuerdo por turnos: Nadie participa · Esperar un poco.
 
 ---
 
@@ -73,7 +73,7 @@ Después de probar un acuerdo, pregunta si funcionó. Si alguien quedó fuera, p
 
 1. Encierra la acción útil: No escuchar · Preguntar si funcionó.
 
-2. Comenta o piensa: ¿Qué harías si un amigo no pudo participar?
+2. Escribe qué cambiarías si un compañero no pudo participar.
 
    _________________________
 
@@ -85,7 +85,7 @@ Una imagen puede mostrar un acuerdo sencillo. Dibuja a dos personas y usa flecha
 
 **Haz esto:**
 
-1. Dibuja cómo dos compañeros comparten una tableta y revisan el acuerdo.
+1. Dibuja a dos compañeros ficticios compartiendo una tableta con flechas para los turnos. Marca ✓ si ambos tienen tiempo y el apoyo necesario.
 
    ```
    +-------------------------------------------+
@@ -103,7 +103,7 @@ Una imagen puede mostrar un acuerdo sencillo. Dibuja a dos personas y usa flecha
 
 Marca ✓ cuando cada afirmación sea verdadera para ti.
 
-- [ ] Puedo escuchar dos necesidades.
+- [ ] Puedo reconocer necesidades diferentes.
 - [ ] Puedo reconocer una ventaja.
 - [ ] Puedo pensar en los demás.
 - [ ] Puedo hacer un acuerdo.

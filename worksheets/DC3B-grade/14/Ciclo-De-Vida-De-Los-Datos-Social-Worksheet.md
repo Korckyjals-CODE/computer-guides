@@ -1,12 +1,12 @@
 # Ciclo de Vida de los Datos: Hoja de trabajo social
 
-**DC3B · Hoja de trabajo · Unos 25 minutos**  
+**DC3B · Hoja de trabajo · Unos 25 minutos**<br>
 *Trabaja con bolígrafo y papel. Puedes usar colores si quieres. No necesitas computadora ni internet.*
 
 ---
 
-**Nombre:** _________________________  
-**Grado o grupo:** _________________________  
+**Nombre:** _________________________<br>
+**Grado o grupo:** _________________________<br>
 **Fecha:** _________________________
 
 ---
@@ -25,7 +25,7 @@
 
 **Haz esto:**
 
-1. Nombra un dato que no compartirías con desconocidos.
+1. Nombra un tipo de dato que no compartirías con desconocidos, sin escribir el dato real.
 
 _________________________
 
@@ -55,7 +55,7 @@ _________________________
 
 ## Parte 3 – Compartir con cuidado (unos 5 minutos)
 
-Compartir información debe tener un **propósito** **autorizado**. Los datos privados no se publican por diversión.
+Compartir información debe tener un **propósito** (para qué se usa) y **autorización** (permiso). La **privacidad** protege la información personal. Los datos privados no se publican por diversión.
 
 **Escenario de la vida real:** El equipo prepara una cartelera con resultados de un juego sin nombres personales.
 
@@ -99,13 +99,16 @@ _________________________
 
 Los datos personales requieren cuidado durante toda su vida. Se conservan cuando hay una razón y se eliminan de forma segura cuando ya no hacen falta.
 
-**Haz esto:** Dibuja tres símbolos: preguntar, cuidar y revisar.
+**Haz esto:** Dibuja tres símbolos: un signo de pregunta (pedir permiso), un candado (cuidar) y una lupa (revisar).
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
-Señala una regla para cada símbolo.
+Escribe una regla corta junto a cada símbolo, dentro del dibujo.
 
 _________________________
 

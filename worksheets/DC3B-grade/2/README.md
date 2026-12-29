@@ -1,4 +1,4 @@
-# Cpu y memoria – DC3B, semana 2
+# CPU y memoria – DC3B, semana 2
 
 **Uso:** cuando se trabaje el tema, en dos sesiones independientes. **Formato:** fuera de línea, lápiz y papel; aproximadamente 25 minutos por hoja. **Orientación:** actividades autocontenidas, instrucciones para trabajo autónomo; no requieren un proyecto digital. Imprimir en Carta, sin encabezados ni pies del navegador.
 
@@ -8,11 +8,11 @@
 - Puedo reconocer al procesador.
 - Puedo identificar datos en uso.
 - Puedo distinguir un archivo guardado.
-- Puedo seguir pasos.
+- Puedo simular una instrucción de suma.
 - Puedo revisar un resultado.
 
 ### Social
-- Puedo guardar mi trabajo.
+- Puedo escoger guardar y revisar mi trabajo.
 - Puedo reconocer un problema sin adivinar.
 - Puedo pedir ayuda para guardar.
 - Puedo proteger archivos de otros.

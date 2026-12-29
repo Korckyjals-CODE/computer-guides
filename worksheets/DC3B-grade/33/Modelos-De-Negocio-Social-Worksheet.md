@@ -31,7 +31,7 @@
 
 ## Parte 2 – Comprende distintas ofertas (unos 5 minutos)
 
-Para esta actividad, Producto es un objeto entregado; Servicio es una tarea hecha para alguien; Uso temporal es acceso por un tiempo. Una pantalla o aviso digital debe explicar claramente cuál es la oferta.
+Un **producto** es un objeto que se entrega; un **servicio** es una tarea hecha para alguien; el **uso temporal** es usar algo por un tiempo. Una pantalla o aviso digital debe explicar claramente cuál es la oferta.
 
 | Oferta ficticia | Tipo |
 | --- | --- |
@@ -41,7 +41,7 @@ Para esta actividad, Producto es un objeto entregado; Servicio es una tarea hech
 
 **Haz esto:**
 
-1. Relaciona cada oferta con Producto, Servicio o Uso temporal.
+1. Escribe P = producto, S = servicio o U = uso temporal.
 
 ---
 
@@ -61,7 +61,7 @@ La persona necesita saber qué se ofrece y cuáles son las condiciones antes de 
 
 ## Parte 4 – Protege la privacidad (unos 5 minutos)
 
-No es necesario compartir contraseñas para saber qué ofrece un negocio. Si alguien pide información privada, pregunta a un adulto responsable.
+No es necesario compartir contraseñas para saber qué ofrece un negocio. Nunca compartas contraseñas. Si un mensaje inesperado pide datos o pagos, no abras enlaces ni pagues; pide ayuda a un adulto responsable.
 
 **Haz esto:**
 
