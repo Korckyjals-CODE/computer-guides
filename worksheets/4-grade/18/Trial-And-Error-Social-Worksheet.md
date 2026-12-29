@@ -56,7 +56,7 @@ Helpful feedback says what happened and suggests a next step. Avoid labels about
 
 **Do this:**
 
-1. Rewrite “Your poster is terrible” as one respectful, useful comment.
+1. The event date on a poster is too small to read from a desk. Rewrite “Your poster is terrible” as one respectful comment about this problem.
 
    _________________________\
    _________________________
@@ -90,7 +90,7 @@ A class wants to redesign an event poster. A safe test could compare copies and 
 
 **Do this:**
 
-1. Draw two versions of a small event poster (A and B).
+1. Draw two versions of an invented book fair poster (A and B) with the same date. Change only the date’s size.
 
    ```
    +-------------------------------------------+
@@ -100,7 +100,7 @@ A class wants to redesign an event poster. A safe test could compare copies and 
    +-------------------------------------------+
    ```
 
-2. Discuss with a partner or reflect on your own: What question would you ask readers, and how would you use their answers?
+2. Discuss with a partner or reflect on your own: What question about the date would you ask readers, and how would you use their answers?
 
    _________________________\
    _________________________
@@ -114,7 +114,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can learn from a mistake.
 - [ ] I protect original files while testing.
 - [ ] I can give respectful feedback.
-- [ ] I can include teammates in trials.
+- [ ] I can choose a useful response to a test result.
 - [ ] I can plan a safe retry.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

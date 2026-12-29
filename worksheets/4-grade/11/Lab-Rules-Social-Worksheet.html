@@ -52,6 +52,27 @@
     }
 
   @media print { .closing-block { break-inside: avoid; page-break-inside: avoid; } }
+@media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}
+ .intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}
+ li{margin:3px 0}.fill-line{min-height:23px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:40%}
+ td:has(.fill-line) .fill-line{min-height:23px}
+ .sketch-box{min-height:220px}
+ .checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}
+ .footer{margin-top:9px}
+ .closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}th,td{padding:4px;overflow-wrap:anywhere}}
 </style>
 </head>
 <body>
@@ -87,7 +108,7 @@
 
   <div class="part">
     <h2>Part 2 – Fair turns and shared seats <span class="time">(about 5 minutes)</span></h2>
-    <p>Stations and headphones are shared tools. Taking more than your turn, swapping seats without asking, or hogging a working mouse hurts classmates.</p>
+    <p>Computer stations (desks with computers) and headphones are shared tools. Taking more than your turn, swapping seats without asking, or hogging a working mouse hurts classmates.</p>
     <div class="scenario-box">
       <strong>Real-life scenario:</strong> Only one mouse works well at a table. One student keeps it the whole period. Two partners cannot finish their research slides.
     </div>
@@ -105,7 +126,7 @@
     </table>
   </div>
 
-  <div class="part">
+  <div class="part page-start">
     <h2>Part 3 – Help without taking over <span class="time">(about 5 minutes)</span></h2>
     <p>Helping is part of community. Show a partner where a menu is. Do not grab the mouse and finish their work for them. Ask, “Want a hint?” before you jump in.</p>
     <div class="scenario-box">
@@ -126,9 +147,9 @@
 
   <div class="part">
     <h2>Part 4 – When rules are broken <span class="time">(about 5 minutes)</span></h2>
-    <p>Mistakes happen. Own them, fix what you can, and tell an adult when needed. Covering up a spill or a crack can put the next class at risk.</p>
+    <p>Mistakes happen. Admit them and tell an adult. Do not touch wet or damaged equipment. Covering up a spill or a crack can put the next class at risk.</p>
     <div class="scenario-box">
-      <strong>Real-life scenario:</strong> Omar bumps a bottle near a keyboard. A little water reaches the desk edge. He wipes with his sleeve and hopes no one notices.
+      <strong>Real-life scenario:</strong> Omar bumps a bottle near a keyboard. A little water reaches the desk edge. He wants to wipe it with his sleeve and hopes no one notices.
     </div>
     <p><strong>Discuss with a partner or reflect in writing:</strong> What should Omar do next to protect people and equipment?</p>
     <p><span class="fill-line"></span></p>
@@ -143,7 +164,7 @@
     </table>
   </div>
 
-  <div class="closing-block">
+  <div class="closing-block page-start">
 <div class="part">
     <h2>Part 5 – Lab community poster <span class="time">(about 5 minutes)</span></h2>
     <p>A poster lets everyone see and remember the shared lab rules.</p>

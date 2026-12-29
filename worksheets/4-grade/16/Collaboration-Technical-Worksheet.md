@@ -1,12 +1,12 @@
 # Collaboration: Technical Worksheet
 
-**Grade 4 · Worksheet · About 25 minutes**  
+**Grade 4 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -35,7 +35,7 @@
 
 ## Part 2 – Tools for teams (about 5 minutes)
 
-Teams use tools such as **shared documents**, **chat**, and **shared folders**. Each tool helps with a different job.
+Teams use **shared documents** to edit one text, **chat** to send short questions, and **shared folders** to store team files in one place. Give access only to approved teammates.
 
 **Real-life scenario:** Four students make one presentation, but each has a different file.
 
@@ -55,7 +55,7 @@ _________________________________________
 
 ## Part 3 – One version (about 5 minutes)
 
-A team needs **one main version**. Too many copies cause confusion and lost work.
+A **version** is a saved state of the file. Agree on one main file. Separate copies may cause confusion. To merge means to combine approved changes into the main file without losing work.
 
 **Real-life scenario:** Two members edit different copies of the same report.
 
@@ -69,15 +69,15 @@ _________________________________________
 
 | Sentence | Word |
 |---|---|
-| Keep one ... file | _____ |
+| Keep one agreed ... file | _____ |
 | We ... the changes | _____ |
-| The ... copy is in the shared folder | _____ |
+| A saved state of work is a ... | _____ |
 
 ---
 
 ## Part 4 – Roles (about 5 minutes)
 
-Each member has a **role**: leader, writer, designer, checker. Roles avoid doing the same job twice.
+Each member has a **role** (a job): leader plans, writer makes text, designer makes images, and checker reviews. Roles avoid doing the same job twice.
 
 **Real-life scenario:** Everyone writes the same slide and nobody makes the images.
 
@@ -99,13 +99,13 @@ _________________________________________
 
 A **team plan** lists the goal, the tools, and each person’s role so the group does not get confused.
 
-**Do this:** Sketch a team plan for a poster.
+**Do this:** Sketch a plan for a digital school poster by four fictional teammates. Include the goal and a tool for sharing.
 
 ```
-(Draw here)
+
 ```
 
-Write the roles of each member.
+Write four roles beside the four teammates in your sketch.
 
 _________________________
 

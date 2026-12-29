@@ -1,12 +1,12 @@
 # Shortcuts: Social Worksheet
 
-**Grade 4 · Worksheet · About 25 minutes**  
+**Grade 4 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -35,7 +35,7 @@
 
 ## Part 2 – Shared docs and consent (about 5 minutes)
 
-On a shared document, Ctrl+V can overwrite someone’s writing if you select their text first. Always **ask** or leave a comment before big changes.
+In many Windows apps, **Ctrl+V** pastes copied content and can replace selected text. Ask before replacing a teammate’s writing. A comment can suggest a change without replacing the text.
 
 **Real-life scenario:** Priya selects a whole teammate paragraph and pastes her own notes on top. The teammate’s work disappears from the view.
 
@@ -55,7 +55,7 @@ _________________________________________
 
 ## Part 3 – Teaching shortcuts without showing off (about 5 minutes)
 
-Knowing shortcuts is great. Boasting “You’re slow with the mouse!” is not. Offer to teach one shortcut at a time.
+Knowing shortcuts is great. Boasting “You’re slow with the mouse!” is not. Offer to teach one shortcut at a time. In many apps **Ctrl+Z** undoes the most recent change.
 
 **Real-life scenario:** Chris finishes fast with shortcuts and laughs at classmates still using menus. One classmate stops asking for help.
 
@@ -75,7 +75,7 @@ _________________________________________
 
 ## Part 4 – Accidents and honesty (about 5 minutes)
 
-If you Undo too far or Cut something by mistake, say so quickly. Honesty helps the team restore work.
+Undo reverses a recent change; Cut removes selected content for pasting. If either causes a mistake, tell the team quickly. Honesty helps the team restore work.
 
 **Real-life scenario:** Sam cuts a chart from a shared slide by accident and stays quiet. The team searches for ten minutes.
 
@@ -89,7 +89,7 @@ _________________________________________
 |---|---|
 | Tell the group right away | Yes · No |
 | Hope nobody notices | Yes · No |
-| Try Undo / Version history with a teacher if needed | Yes · No |
+| Ask the teacher to help undo the change or check earlier saved versions | Yes · No |
 
 ---
 
@@ -100,7 +100,7 @@ A team agreement shows how shortcuts can help without changing someone else’s 
 **Do this:** Design a mini poster: “Shortcut rules for our shared docs” with two rules.
 
 ```
-(Draw here)
+
 ```
 
 **Write who** must follow the rules.

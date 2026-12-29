@@ -14,7 +14,7 @@
 ### Social
 - I can choose a useful video.
 - I can identify different viewer needs.
-- I can consider permission.
+- I can say when to ask permission.
 - I can recognize misleading edits.
 - I can design a responsible video plan.
 

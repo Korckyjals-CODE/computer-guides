@@ -33,7 +33,7 @@
 
 ## Part 2 – Match skills to tasks (about 5 minutes)
 
-A file organization skill helps find documents. Drawing skills help communicate a visual idea. Debugging means finding and correcting problems in instructions.
+**File organization** means arranging files so you can find them. **Visual design** means arranging words and pictures to explain an idea. **Debugging** means finding and correcting problems in instructions.
 
 **Do this:**
 
@@ -54,6 +54,8 @@ A **practice goal** describes what to improve and how to check it. A learner wan
 **Do this:**
 
 1. Write one practice task and a way to check success.
+
+   _________________________
 
    _________________________
 
@@ -81,7 +83,7 @@ In a fictional typing exercise, a learner types 20 words on each day. On day one
 
 ## Part 5 – Skill plan (about 5 minutes)
 
-Choose a technology skill: organizing files, making clear drawings or checking instructions. A good plan includes a task, a success criterion and a way to improve.
+Choose a technology skill: organizing files, making clear drawings or checking instructions. A good plan includes a task, a **success criterion** (what counts as success) and a way to improve.
 
 **Do this:**
 

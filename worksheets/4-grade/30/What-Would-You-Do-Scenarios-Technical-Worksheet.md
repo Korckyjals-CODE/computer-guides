@@ -21,59 +21,65 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **security scenario** describes a possible problem with devices or data. Identify the risk, select a safeguard and explain why it helps.
+**What you will learn:** A **security scenario** is a situation where a device or information may be at risk. A **risk** is a possible problem. A **safeguard** is a step that reduces a risk, such as locking a device to keep other people out.
 
 **Do this:**
 
-1. A tablet is left unlocked. Name one risk and a way to reduce it.
+1. A tablet is left unlocked. Write one possible problem and one safeguard to prevent it.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 2 – Risk and recovery (about 5 minutes)
 
-A screen lock reduces unwanted access. A backup is a separate copy used for recovery. An update from trusted settings can fix software flaws.
+A **screen lock** keeps other people out when you step away. A **backup** is another copy of a file that can help restore it if lost. An official **update** from trusted device settings can fix problems in software, with adult help.
 
 **Do this:**
 
-1. For each situation, choose the best safeguard.
+1. Circle one safeguard in each row.
 
 | Situation | Circle one |
 | --- | --- |
 | File missing | Restore from an existing backup / Screen lock |
-| Unattended session | Backup / Screen lock |
+| Classroom computer left open while a student steps away | Backup / Screen lock |
 | Known software flaw | Official update / Backup |
 
 ---
 
 ## Part 3 – Unexpected messages (about 5 minutes)
 
-A deceptive message may try to rush you into clicking. Verify any unexpected request through a known official address or trusted adult instead of following the message link.
+A fake message may rush you into clicking or ask for a password. These are warning signs. A **pop-up** is a small window that appears on a screen. Do not follow an unexpected link or send your password. Ask a trusted adult to help check the real app or website.
 
 **Do this:**
 
 1. A pop-up says “Urgent! Your account will close. Enter your password now.” Identify two warning signs.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 2. Write two safe steps to take.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 4 – Shared device scenario (about 5 minutes)
 
-On a shared device, use your assigned account and sign out when done. If a previous session is open, ask a teacher rather than opening its files.
+On a shared device, use your own assigned account. **Sign out** when you finish so another person cannot use your account. If someone else’s account is still open, ask a teacher rather than opening their files.
 
 **Do this:**
 
-1. Choose the safer response.
+1. Circle one safer response in each row.
 
 | Situation | Circle one |
 | --- | --- |
-| Another person's session open | Read their files / Ask teacher |
+| Another person’s account is still open | Read their files / Ask teacher |
 | You finish working | Sign out / Leave session open |
 | A saved password offered | Use another account / Use assigned sign-in |
 
@@ -85,7 +91,7 @@ Imagine a school project file is missing and a strange message asks you to downl
 
 **Do this:**
 
-1. Draw a flowchart with safe steps: avoid unknown download, tell a trusted adult and recover from the approved backup. Add a reason for each step.
+1. Draw three boxes with arrows: do not open the strange download; ask a trusted adult; restore the file from the approved backup with adult help. Write a short reason inside each box.
 
    ```
    +-------------------------------------------+
@@ -97,7 +103,9 @@ Imagine a school project file is missing and a strange message asks you to downl
 
 2. Explain why an unknown download is unnecessary.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -107,10 +115,12 @@ Put a ✓ in the box when the statement is true for you.
 
 - [ ] I assess possible harm.
 - [ ] I apply safeguards.
-- [ ] I check unexpected requests.
+- [ ] I can spot warning signs and choose a safe way to respond.
 - [ ] I plan recovery.
 - [ ] I justify a safe response.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on What Would You Do? Scenarios (Technical). Central topic: What Would You Do? Scenarios. Main technology area: Security scenario decisions.*

@@ -35,7 +35,7 @@
 
 ## Part 2 – Find a missing case (about 5 minutes)
 
-A rule for a quiz says “If score is above 5, show Pass; otherwise show Try again.” The expected rule is Pass for scores of 5 or more, and Try again for lower scores. A value exactly at a limit is an **edge case**.
+A rule for a quiz scored from 0 to 10 says “If score is above 5, show Pass; otherwise show Try again.” The expected rule is Pass for scores of 5 or more, and Try again for lower scores. A value exactly at a limit is an **edge case**.
 
 **Do this:**
 
@@ -55,7 +55,7 @@ Change only what caused the problem so that you can see the effect. The quiz sho
 
 **Do this:**
 
-1. Choose a correction: If score is less than 5, show Pass · If score is 5 or more, show Pass.
+1. Choose a correction: If score is less than 5, show Pass · If score is 5 or more, show Pass. In both choices, otherwise show Try again.
 
 2. Write what you would display for 4.
 
@@ -75,9 +75,10 @@ Testing should include old successful cases and the case that failed. A change s
    | --- | --- |
    | 0 | _____ |
    | 5 | _____ |
+   | 6 | _____ |
    | 10 | _____ |
 
-2. Discuss or reflect: Why test 10 again?
+2. Discuss or reflect: Why test 6 again?
 
    _________________________
 
@@ -85,11 +86,11 @@ Testing should include old successful cases and the case that failed. A change s
 
 ## Part 5 – Document an improvement (about 5 minutes)
 
-Record the old rule, the example that failed, the new rule and the result. This helps another person understand your change.
+Record the old rule, the example that failed, the new rule and the predicted result. This helps another person understand your change.
 
 **Do this:**
 
-1. Draw a four-box diagram showing old rule, failed input, new rule and new result.
+1. Draw a four-box diagram showing old rule, failed input, new rule and expected new result.
 
    ```
    +-------------------------------------------+
@@ -99,7 +100,7 @@ Record the old rule, the example that failed, the new rule and the result. This 
    +-------------------------------------------+
    ```
 
-2. Write one more test value and expected result.
+2. Write one more whole-number score from 0 to 10 not yet tested and its expected result.
 
    _________________________
 
@@ -110,7 +111,7 @@ Record the old rule, the example that failed, the new rule and the result. This 
 Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can find a rule that fails.
-- [ ] I can describe an edge case.
+- [ ] I can identify an edge case.
 - [ ] I can change one rule at a time.
 - [ ] I can test an improvement.
 - [ ] I can explain what stayed the same.

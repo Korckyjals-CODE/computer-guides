@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>What Would You Do? Scenarios: Social Worksheet – 4</title><style>:root{--theme:#a05d21;--tint:#f2e9e2}
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>What Would You Do? Scenarios: Social Worksheet – 4</title><style>
+:root {--theme:#a05d21;--tint:#f2e9e2}
 * {box-sizing:border-box}
 body {font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;max-width:700px;margin:0 auto;padding:1rem 1.5rem;color:#1a1a1a;line-height:1.5;background:#fff}
 h1 {font-size:1.5rem;color:var(--theme);border-bottom:3px solid var(--theme);padding-bottom:.25rem;margin:0 0 .4rem}
@@ -8,39 +9,61 @@ h2 {font-size:1.1rem;color:var(--theme);margin:1rem 0 .45rem}
 .time {font-size:.85rem;font-weight:normal;color:#666}
 .intro-box {background:var(--tint);border-left:4px solid var(--theme);padding:.55rem .85rem;margin:.7rem 0}
 .intro-box ul {margin:.25rem 0 0 1.1rem;padding:0}
-.part {page-break-inside:avoid;break-inside:avoid}
+.part {break-inside:avoid;page-break-inside:avoid}
 p {margin:.35rem 0 .6rem}
 ol {margin:.3rem 0 .6rem;padding-left:1.5rem}
 ol li {margin:.35rem 0 .55rem}
-table {width:100%;border-collapse:collapse;margin:.55rem 0;font-size:.95rem;page-break-inside:avoid;break-inside:avoid}
-th,td {border:1px solid #bbb;padding:.4rem .55rem;text-align:left;vertical-align:top}
+table {width:100%;border-collapse:collapse;table-layout:fixed;margin:.55rem 0;font-size:.95rem;break-inside:avoid;page-break-inside:avoid}
+th,td {border:1px solid #888;padding:.4rem .5rem;text-align:left;vertical-align:top;overflow-wrap:anywhere}
 th {background:var(--tint)}
-td:has(.fill-line) {min-width:6rem}
-.fill-line {display:block;border-bottom:1px solid #999;min-height:1.65em;margin:.25rem 0}
-.sketch-box {border:2px solid #999;min-height:225px;margin:.5rem 0;background:#fafafa}
-.mini-sketch {min-height:78px;}
-.scenario-box {border-left:3px solid var(--theme);background:#f5f5f5;padding:.45rem .8rem;margin:.55rem 0}
-.student-info {display:grid;grid-template-columns:auto 1fr;gap:.15rem 1rem;align-items:baseline;margin:.65rem 0;padding:.5rem .8rem;background:#f5f5f5;border-radius:4px;font-size:.95rem}
+.choice-table th:first-child {width:46%}
+.option {display:block;margin:0 0 .2rem}
+.pixel-grid {width:fit-content;table-layout:fixed}
+.pixel-grid :is(td,th) {width:2rem;height:2rem;padding:0;box-sizing:border-box;text-align:center}
+.pixel-grid :is(td,th):first-child {width:3.1rem}
+.pixel-grid.code-grid :is(td,th):last-child {width:5.2rem}
+.pixel-grid .fill-line {margin:0 .15rem;min-height:1.4em}
+.pixel-grid td:first-child,.pixel-grid th {text-align:center}
+.fill-line {display:block;border-bottom:1px solid #777;min-height:1.65em;margin:.18rem 0}
+table .fill-line {min-height:1.5em;margin:.05rem 0}
+.sketch-box,.panel {border:2px solid #777;background:#fafafa}
+.sketch-box {min-height:155px;margin:.5rem 0}
+.mini-sketch {min-height:115px}
+.large-sketch {min-height:190px}
+.diagram-sketch {min-height:265px}
+.panels {display:grid;gap:.45rem;margin:.45rem 0;break-inside:avoid}
+.panels-2 {grid-template-columns:repeat(2,minmax(0,1fr))}
+.panels-3 {grid-template-columns:repeat(3,minmax(0,1fr))}
+.panels-4 {grid-template-columns:repeat(4,minmax(0,1fr))}
+.panels-5 {grid-template-columns:repeat(5,minmax(0,1fr))}
+.panel {min-height:140px}
+.student-info {display:grid;grid-template-columns:auto minmax(0,1fr);gap:.15rem 1rem;align-items:baseline;margin:.65rem 0;padding:.5rem .8rem;background:#f5f5f5;border-radius:4px;font-size:.95rem}
 .student-info .fill-line {margin:0;min-height:1.3em}
 .checklist {list-style:none;padding-left:0;margin:.35rem 0}
-.checklist li {margin:.35rem 0}
-.footer {margin-top:.9rem;font-size:.8rem;color:#666;page-break-before:avoid;break-before:avoid}
+.checklist li {display:flex;align-items:flex-start;gap:.45rem;margin:.35rem 0}
+.box {display:inline-block;width:1em;height:1em;min-width:1em;border:1.5px solid #333;margin-top:.22em}
+.footer {margin-top:.9rem;font-size:.8rem;color:#555;break-before:avoid;page-break-before:avoid}
 .sheet {margin:0 auto}
-.picto-row {display:flex;gap:.6rem;margin:.5rem 0;align-items:stretch;break-inside:avoid}
-.choice {flex:1;min-width:0;border:2px solid #aaa;border-radius:6px;text-align:center;padding:.4rem .25rem;background:white}
-.choice svg {width:72px;height:72px;stroke:var(--theme);fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
-.choice .label {display:block;font-weight:600;font-size:1rem}
-.big-circle {display:inline-block;width:1.2em;height:1.2em;border:2px solid var(--theme);border-radius:50%;vertical-align:middle}
-.adapted .sketch-box {min-height:230px}
-.adapted h2 {margin:.7rem 0 .4rem}
+@media screen and (max-width:450px) {.panels-3,.panels-4,.panels-5{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @page {size:letter;margin:.5in}
-@media print {body{padding:.5rem} .sheet:first-child{line-height:1.38} .sheet:first-child h2{margin:.65rem 0 .35rem} .sheet:first-child .subtitle{margin-bottom:.4rem} .sheet:first-child .student-info{padding:.35rem .6rem;margin:.4rem 0} .sheet:first-child .intro-box{padding:.4rem .65rem;margin:.45rem 0} .sheet:first-child p{margin:.25rem 0 .45rem} .sheet:first-child ol{margin:.2rem 0 .35rem} .sheet:first-child ol li{margin:.2rem 0 .35rem} .sheet:first-child .fill-line{min-height:1.35em;margin:.12rem 0} .sheet:first-child th,.sheet:first-child td{padding:.28rem .45rem} .sheet:first-child table{margin:.35rem 0} .sheet:not(:last-child){break-after:page;page-break-after:always} h2{break-after:avoid;page-break-after:avoid} .intro-box,table,.part,.scenario-box,.sketch-box,.checklist-wrapper,.picto-row{break-inside:avoid;page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
-.medium-sketch{min-height:136px}.medium-sketch{min-height:136px}.medium-sketch{min-height:136px}.medium-sketch{min-height:136px}.medium-sketch{min-height:136px}.medium-sketch{min-height:136px}.medium-sketch{min-height:136px}</style></head><body>
-<div class="sheet"><h1>What Would You Do? Scenarios: Social Worksheet</h1><p class="subtitle"><strong>Grade 4 · Worksheet · About 25 minutes</strong><br>Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.</p><div class="student-info"><strong>Name:</strong><span class="fill-line"></span><strong>Grade/Section:</strong><span class="fill-line"></span><strong>Date:</strong><span class="fill-line"></span></div><div class="intro-box"><strong>How to use this worksheet</strong><ul><li>Do the parts <strong>in order</strong> from top to bottom.</li><li>Each part has a <strong>time</strong> so you know how long to spend.</li><li>Read every instruction before you write. You can do this on your own.</li></ul></div><section class="part"><h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2><p><strong>What you will learn:</strong> In a <strong>digital scenario</strong>, choices can affect other people as well as yourself. Consider permission, privacy, honesty and safety before acting.</p><p><strong>Do this:</strong></p><ol><li>A friend asks you to share someone else&#x27;s photo. Explain what you should consider first.<span class="fill-line"></span></li></ol></section>
-<section class="part"><h2>Part 2 – Consent and privacy <span class="time">(about 5 minutes)</span></h2><p>Before sharing a picture, ask the person shown for permission, and seek adult guidance where needed. Do not share passwords or verification codes.</p><p><strong>Do this:</strong></p><ol><li>Choose the safer response.<table><thead><tr><th scope="col">Situation</th><th scope="col">Circle one</th></tr></thead><tbody><tr><td>Friend says “Post my picture,” but another person is shown</td><td>Ask both people / Post immediately</td></tr><tr><td>Unknown message asks for a code</td><td>Send it / Keep it private</td></tr><tr><td>Group assignment needs a file</td><td>Use approved sharing / Share account login</td></tr></tbody></table></li></ol></section>
-</div>
-<div class="sheet"><section class="part"><h2>Part 3 – Pressure and fairness <span class="time">(about 5 minutes)</span></h2><p>A friend may pressure someone to use their account. Sharing account details makes it difficult to tell who made changes and can expose private information.</p><p><strong>Do this:</strong></p><ol><li>Write one kind way to refuse a request for your login.<span class="fill-line"></span></li><li>Offer one safer alternative.<span class="fill-line"></span></li></ol></section>
-<section class="part"><h2>Part 4 – Support without blame <span class="time">(about 5 minutes)</span></h2><p>If a learner clicks an unexpected link, they may feel worried. Encourage them to tell a trusted adult quickly. Do not blame them or share the story for laughs.</p><p><strong>Do this:</strong></p><ol><li>Circle the better response: Make fun of them · Listen and offer to help report.</li><li>Write why prompt reporting may help.<span class="fill-line"></span></li></ol></section>
-</div>
-<div class="sheet"><section class="part"><h2>Part 5 – Make a decision guide <span class="time">(about 5 minutes)</span></h2><p>When facing a difficult online situation, pause, check if it involves personal details, and seek trusted adult guidance when uncertain.</p><p><strong>Do this:</strong></p><ol><li>Draw a decision guide with two possible situations and their safer responses. Explain how each response protects others.<div class="sketch-box"></div></li><li>Write one kind phrase to use when helping a friend.<span class="fill-line"></span></li></ol></section>
-<section class="part checklist-wrapper"><h2>Part 6 – Check what you learned <span class="time">(about 2 minutes)</span></h2><p>Put a ✓ in the box when the statement is true for you.</p><ul class="checklist"><li>□ I consider effects of choices.</li><li>□ I respect privacy.</li><li>□ I respond to pressure.</li><li>□ I help others respectfully.</li><li>□ I compare safe actions.</li></ul><p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p><p class="footer">Worksheet on What Would You Do? Scenarios (Social). Central topic: What Would You Do? Scenarios. Main technology area: Responsible digital decisions.</p></section></div></body></html>
+@media print {
+body {padding:.35rem .5rem;line-height:1.38} h2{margin:.6rem 0 .35rem}
+.subtitle{margin-bottom:.4rem} .student-info{padding:.35rem .6rem;margin:.4rem 0}
+.intro-box{padding:.4rem .65rem;margin:.45rem 0} p{margin:.25rem 0 .45rem}
+ol{margin:.2rem 0 .35rem} ol li{margin:.2rem 0 .35rem}
+th,td{padding:.26rem .4rem} .pixel-grid :is(td,th){padding:0} table{margin:.35rem 0}
+.fill-line{min-height:1.65em;margin:.12rem 0} table .fill-line{min-height:1.5em;margin:.05rem 0}
+.sheet:first-child{line-height:1.30}
+.sheet:first-child .intro-box{padding:.25rem .6rem;margin:.3rem 0}
+.sheet:first-child .student-info{padding:.25rem .6rem;margin:.3rem 0}
+.sheet:first-child .fill-line{min-height:1.5em;margin:.08rem 0}
+.sheet:first-child .student-info .fill-line{min-height:1.2em;margin:0}
+.sheet:not(:last-child){break-after:page;page-break-after:always}
+h2{break-after:avoid;page-break-after:avoid}
+.intro-box,table,.part,.sketch-box,.panels,.checklist-wrapper{break-inside:avoid;page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style></head><body>
+<div class="sheet"><h1>What Would You Do? Scenarios: Social Worksheet</h1><p class="subtitle"><strong>Grade 4 · Worksheet · About 25 minutes</strong><br>Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.</p><div class="student-info"><strong>Name:</strong><span class="fill-line"></span><strong>Grade/Section:</strong><span class="fill-line"></span><strong>Date:</strong><span class="fill-line"></span></div><div class="intro-box"><strong>How to use this worksheet</strong><ul><li>Do the parts <strong>in order</strong> from top to bottom.</li><li>Each part has a <strong>time</strong> so you know how long to spend.</li><li>Read every instruction before you write. You can do this on your own.</li></ul></div><section class="part"><h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2><p><strong>What you will learn:</strong> A <strong>digital scenario</strong> is a situation involving a device or online message. Your choices may affect other people. Ask before sharing another person’s photo, respect their answer and ask a trusted adult for guidance.</p><p><strong>Do this:</strong></p><ol><li>A friend asks you to share someone else&#x27;s photo. Explain what you should consider first.<span class="fill-line"></span><span class="fill-line"></span></li></ol></section><section class="part"><h2>Part 2 – Consent and privacy <span class="time">(about 5 minutes)</span></h2><p>Before sharing a photo, ask everyone shown. If anyone says no, do not share it. Ask a trusted adult for help. A <strong>verification code</strong> is a temporary secret code used to sign in. Never send it or a password to another person.</p><p><strong>Do this:</strong></p><ol><li>Circle one safer response in each row.<table class="choice-table"><thead><tr><th scope="col">Situation</th><th scope="col">Circle one</th></tr></thead><tbody><tr><td>Friend says “Post my picture,” but another person is shown</td><td><span class="option">Ask both people</span><span class="option">Post immediately</span></td></tr><tr><td>Unknown message asks for a code</td><td><span class="option">Send it</span><span class="option">Keep it private</span></td></tr><tr><td>Group assignment needs a file</td><td><span class="option">Use approved sharing</span><span class="option">Share account login</span></td></tr></tbody></table></li></ol></section></div>
+<div class="sheet"><section class="part"><h2>Part 3 – Pressure and fairness <span class="time">(about 5 minutes)</span></h2><p>A friend might ask to use your account. If you share your login (sign-in details), they could change your work and see private information. Use your own accounts and approved sharing instead.</p><p><strong>Do this:</strong></p><ol><li>Write one kind way to refuse a request for your login.<span class="fill-line"></span></li><li>Offer one safer alternative.<span class="fill-line"></span></li></ol></section><section class="part"><h2>Part 4 – Support without blame <span class="time">(about 5 minutes)</span></h2><p>If a learner clicks an unexpected link, they may feel worried. Tell a trusted adult quickly so the adult can check whether information or a device is at risk. Do not blame the learner or pass the story around.</p><p><strong>Do this:</strong></p><ol><li>Circle the better response: Make fun of them · Listen and offer to help report.</li><li>Write why prompt reporting may help.<span class="fill-line"></span><span class="fill-line"></span></li></ol></section></div>
+<div class="sheet"><section class="part"><h2>Part 5 – Make a decision guide <span class="time">(about 5 minutes)</span></h2><p>When facing a difficult online situation, pause, check if it involves personal details, and seek trusted adult guidance when uncertain.</p><p><strong>Do this:</strong></p><ol><li>Make a two-part guide in the boxes. Situation 1: someone asks for a password. Situation 2: someone wants to share a photo without asking. Write or draw a safer response and a short reason for each. Do not use real names or details.<div class="panels panels-2"><div class="panel"></div><div class="panel"></div></div></li><li>Write one kind phrase to use when helping a friend.<span class="fill-line"></span></li></ol></section><section class="part checklist-wrapper"><h2>Part 6 – Check what you learned <span class="time">(about 2 minutes)</span></h2><p>Put a ✓ in the box when the statement is true for you.</p><ul class="checklist"><li><span class="box" aria-hidden="true"></span>I consider effects of choices.</li><li><span class="box" aria-hidden="true"></span>I respect privacy.</li><li><span class="box" aria-hidden="true"></span>I respond to pressure.</li><li><span class="box" aria-hidden="true"></span>I help others respectfully.</li><li><span class="box" aria-hidden="true"></span>I compare safe actions.</li></ul><p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p><p class="footer">Worksheet on What Would You Do? Scenarios (Social). Central topic: What Would You Do? Scenarios. Main technology area: Responsible digital decisions.</p></section></div>
+</body></html>

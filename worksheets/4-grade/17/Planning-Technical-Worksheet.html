@@ -39,7 +39,28 @@
       .part, .scenario-box, .sketch-box, .checklist-wrapper { page-break-inside: avoid; break-inside: avoid; }
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}
+ .intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}
+ li{margin:3px 0}.fill-line{min-height:23px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:40%}
+ td:has(.fill-line) .fill-line{min-height:23px}
+ .sketch-box{min-height:220px}
+ .checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}
+ .footer{margin-top:9px}
+ .closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}th,td{padding:4px;overflow-wrap:anywhere}}
+</style>
 </head>
 <body>
 
@@ -87,10 +108,10 @@
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Calendars and reminders <span class="time">(about 5 minutes)</span></h2>
-<p>A <strong>calendar</strong> shows days, weeks, and months. A <strong>reminder</strong> tells you when something is due. Phones and computers have both.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> Ana forgets a science project because she did not write the date.</div>
+<p>A <strong>calendar</strong> shows days, weeks, and months. A <strong>reminder</strong> alerts you at a chosen time, such as before a due date. Phones and computers have both.</p>
+<div class="scenario-box"><strong>Real-life scenario:</strong> Ana forgets a science project because she did not mark the due date.</div>
 <p><strong>Critical thinking:</strong> How could a calendar help?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Word bank:</strong> <em>calendar</em> · <em>reminder</em> · <em>deadline</em></p>
@@ -112,14 +133,14 @@
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong></p>
 <ol>
-<li><strong>Write</strong> two small steps for a report.<br><span class="fill-line"></span></li>
+<li><strong>Write</strong> two small steps for a report.<br>First step: <span class="fill-line"></span><br>Second step: <span class="fill-line"></span></li>
 <li><strong>Circle</strong> the better plan: Small steps with dates · One big step</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – Plan a project <span class="time">(about 5 minutes)</span></h2>
 <p>A <strong>plan chart</strong> puts steps in order with dates.</p>
-<p><strong>Do this:</strong> Draw a chart with 3 steps and a date for each.</p>
+<p><strong>Do this:</strong> Draw a plan chart for a class digital poster due April 30. Include three ordered steps and a date for each, no later than April 30.</p>
 <div class="sketch-box"></div>
 <p>Write the goal of your plan.</p>
 <p><span class="fill-line"></span></p>

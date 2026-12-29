@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **step challenge** requires following instructions in order, such as moving a token in a digital game. Today use paper. Clear rules and accessible clues help people participate fairly.
+**What you will learn:** A **step challenge** requires following instructions in order, such as moving a token in a digital game. Today use paper. Clear rules and **accessible clues** (clues people can read or understand in different ways) help people participate fairly.
 
 **Do this:**
 
@@ -33,7 +33,7 @@
 
 ## Part 2 – Clear constraints (about 5 minutes)
 
-A route puzzle has positions 1 to 6. R means one step right, L means one step left. Moves cannot leave the row. A start and goal should be marked.
+A route puzzle has positions 1 to 6. R means one step right, L means one step left. Moves cannot leave the row. A start and goal should be marked. A **constraint** is a limit, such as using no more than four moves.
 
 **Do this:**
 
@@ -63,7 +63,7 @@ People may find arrows, large labels or words useful. Accessible design gives eq
 
 ## Part 4 – Feedback and revision (about 5 minutes)
 
-A fictional learner says the starting box is unclear. Another says the arrows are too small. Their feedback can guide improvements.
+A fictional learner says the starting box is unclear. Another says the arrows are too small. Their **feedback** (comments about the design) can guide improvements.
 
 **Do this:**
 
@@ -79,11 +79,11 @@ A fictional learner says the starting box is unclear. Another says the arrows ar
 
 ## Part 5 – Make a fair route challenge (about 5 minutes)
 
-Draw a six-box row with a clearly marked start and goal. Add a rule for R and L and a move limit that permits a solution. Use large arrows or word labels and a space for answers.
+Two fictional learners are testing a six-box route. One reads letters and the other prefers arrows. Start at 2 and finish at 5 in no more than four moves. Three right moves reach box 5. Use large arrows and letter or word labels.
 
 **Do this:**
 
-1. Draw the finished puzzle and include a kind instruction to check the steps.
+1. Draw the six-box route and mark Start, Goal and the three steps. Show the same steps in arrows and letters. Add a kind instruction to check each step.
 
    ```
    +-------------------------------------------+

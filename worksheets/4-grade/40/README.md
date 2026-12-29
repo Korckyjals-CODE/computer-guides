@@ -5,9 +5,9 @@
 ## Learning objectives
 
 ### Technical
-- I explain a step-by-step algorithm.
+- I follow a step-by-step algorithm.
 - I trace a route with constraints.
-- I compare valid sequences.
+- I compare sequences against rules.
 - I detect an invalid step.
 - I design a solvable route challenge.
 

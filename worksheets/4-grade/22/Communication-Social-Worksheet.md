@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Communication is useful when people understand each other. A digital channel may make information available quickly, but users can have different needs and connections.
+**What you will learn:** Communication is useful when people understand each other. A communication **channel** is the way a message reaches people, such as text, spoken words or a printed notice. Different people may need different channels.
 
 **Do this:**
 
@@ -39,7 +39,7 @@ Written messages can be read again; voice messages can help when reading is diff
 
 **Do this:**
 
-1. Choose a useful channel for each situation.
+1. Write Written message, Voice message or Printed notice in each row.
 
    | Situation | Channel |
    | --- | --- |
@@ -51,15 +51,17 @@ Written messages can be read again; voice messages can help when reading is diff
 
 ## Part 3 – Make it clear (about 5 minutes)
 
-Short sentences, a clear date and a specific action reduce confusion. Captions can help people who cannot hear a recording.
+Short sentences, a clear date, place and action help people understand. **Captions** are words on screen that tell what is said or what important sounds occur in a video.
 
 **Do this:**
 
-1. Circle the clearer notice: Meeting tomorrow sometime · Meet Tuesday at 9 in the classroom.
+1. Circle the clearer notice: Meeting tomorrow sometime · Meet Tuesday at 9 a.m. in Room 4.
 
-2. Add one useful detail to the message about a class activity.
+2. Write one useful detail to add to the Tuesday meeting notice, such as what to bring or why you are meeting.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -71,7 +73,7 @@ Ask whether the other person understood. Do not assume that no answer means they
 
 1. Circle a respectful question: Did you get the instructions? · Why are you ignoring me?
 
-2. Discuss or reflect: how can you help someone who cannot open a message?
+2. Write one way to help someone who cannot open an online message.
 
    _________________________
 
@@ -83,7 +85,7 @@ A useful notice includes purpose, time, action and a way to ask a question. It s
 
 **Do this:**
 
-1. Draw a classroom notice with a title, time, instruction and a way to ask for clarification.
+1. Make a notice for a made-up class activity in the box. Include a title, day and time, place, what to do and whom to ask if confused.
 
    ```
    +-------------------------------------------+
@@ -110,6 +112,8 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can plan respectful communication.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 ---
 

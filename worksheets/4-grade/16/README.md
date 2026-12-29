@@ -36,5 +36,5 @@
 - **listen** to teammates.
 - Do my **fair part**.
 - Stay **calm** in disagreements.
-- Value every **idea**.
+- Invite quiet classmates to share ideas.
 - Make a team promise.

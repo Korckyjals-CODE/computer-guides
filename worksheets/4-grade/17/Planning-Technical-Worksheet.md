@@ -1,12 +1,12 @@
 # Planning: Technical Worksheet
 
-**Grade 4 · Worksheet · About 25 minutes**  
+**Grade 4 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -55,9 +55,9 @@ _________________________________________
 
 ## Part 3 – Calendars and reminders (about 5 minutes)
 
-A **calendar** shows days, weeks, and months. A **reminder** tells you when something is due. Phones and computers have both.
+A **calendar** shows days, weeks, and months. A **reminder** alerts you at a chosen time, such as before a due date. Phones and computers have both.
 
-**Real-life scenario:** Ana forgets a science project because she did not write the date.
+**Real-life scenario:** Ana forgets a science project because she did not mark the due date.
 
 **Critical thinking:** How could a calendar help?
 
@@ -89,7 +89,9 @@ _________________________________________
 
 1. **Write** two small steps for a report.
 
-   _________________________
+   First step: _________________________
+
+   Second step: _________________________
 
 2. **Circle** the better plan: Small steps with dates · One big step
 
@@ -99,10 +101,10 @@ _________________________________________
 
 A **plan chart** puts steps in order with dates.
 
-**Do this:** Draw a chart with 3 steps and a date for each.
+**Do this:** Draw a plan chart for a class digital poster due April 30. Include three ordered steps and a date for each, no later than April 30.
 
 ```
-(Draw here)
+
 ```
 
 Write the goal of your plan.

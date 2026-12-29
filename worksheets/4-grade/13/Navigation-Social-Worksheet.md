@@ -1,12 +1,12 @@
 # Navigation: Social Worksheet
 
-**Grade 4 · Worksheet · About 25 minutes**  
+**Grade 4 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -35,7 +35,7 @@
 
 ## Part 2 – Staying safe while navigating (about 5 minutes)
 
-Some links lead to unsafe pages. A safe navigator checks the address, avoids pop-ups, and asks an adult when unsure.
+Some links lead to unsafe pages. A pop-up is a small window that appears. Open only a page the teacher directed you to, and ask an adult before opening unknown links or pop-ups.
 
 **Real-life scenario:** Sara gets a link that says “Free games.” She shows her teacher first.
 
@@ -43,19 +43,19 @@ Some links lead to unsafe pages. A safe navigator checks the address, avoids pop
 
 _________________________________________
 
-**Do this:** Circle **Safe** or **Careful**.
+**Do this:** Circle **Open** or **Ask first**.
 
 | Situation | Action |
 |---|---|
-| Class website from your teacher | Safe · Careful |
-| Unknown link in a chat | Safe · Careful |
-| Ad that says “Click now!” | Safe · Careful |
+| Class page your teacher told you to open | Open · Ask first |
+| Unknown link in a chat | Open · Ask first |
+| Ad that says “Click now!” | Open · Ask first |
 
 ---
 
 ## Part 3 – Helping others find their way (about 5 minutes)
 
-People learn at different speeds. Good navigators explain steps clearly and patiently.
+People learn at different speeds. Good helpers give clear steps (one action at a time), show respect (do not laugh at mistakes), and have patience (give time or repeat an instruction).
 
 **Real-life scenario:** Ben shows a classmate how to find a shared folder. He says each step slowly.
 
@@ -65,13 +65,13 @@ _________________________________________
 
 **Word bank:** *Patience* · *Clear steps* · *Respect*
 
-**Do this:** Fill in what a good helper does.
+**Do this:** Use each word once to name the helper habit.
 
 | Situation | Helper action |
 |---|---|
-| Friend cannot find a file | _____ |
-| Friend feels embarrassed | _____ |
-| Friend asks again | _____ |
+| Explain the path one step at a time | _____ |
+| Do not laugh at a friend’s mistake | _____ |
+| Give a friend time and repeat a step | _____ |
 
 ---
 
@@ -81,13 +81,13 @@ Schools and websites have rules about where we can go. Following them keeps ever
 
 **Real-life scenario:** The school blocks a game website during class. Some students are upset.
 
-**Discuss with a partner or reflect in writing:** Why might a school block some sites?
+**Discuss with a partner or reflect in writing:** Why might a school block a game during a lesson?
 
 _________________________________________
 
 **Do this:**
 
-1. **Write** one reason online rules are fair.
+1. **Write** one reason a class rule can help students learn.
 
    _________________________
 
@@ -102,7 +102,7 @@ Clear navigation helps people find information independently, even if they are n
 **Do this:** Draw a poster with two tips for safe and respectful navigating.
 
 ```
-(Draw here)
+
 ```
 
 Write one tip you will follow.
@@ -116,7 +116,7 @@ _________________________
 **Checklist.** Put a ✓ in the box when it is true for you.
 
 - [ ] I know to **ask** before opening unknown links.
-- [ ] I can explain steps **patiently**.
+- [ ] I can recognize clear, patient steps.
 - [ ] I know why schools have **online rules**.
 - [ ] I can name two safe browsing habits.
 - [ ] I can help a classmate.

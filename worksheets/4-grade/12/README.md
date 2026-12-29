@@ -26,7 +26,7 @@
 ### Technical worksheet
 
 - Define a **keyboard shortcut** and **modifier** keys.
-- Match common shortcuts (copy, paste, undo, save).
+- Match common shortcuts (copy, paste, cut, undo, save).
 - **Select** text before edit shortcuts.
 - Explain when Undo helps.
 - Create a personal cheat card.

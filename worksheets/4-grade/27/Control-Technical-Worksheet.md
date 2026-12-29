@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **control system** is a set of parts that manages an action. A controller uses a rule to decide what the output does. A control input may come from a person, a timer or a sensor.
+**What you will learn:** A **control system** uses parts to manage an action. An **input** gives information, such as a button press or a sensor reading. The **controller** follows a rule and chooses an **output**, an action such as turning on a lamp.
 
 **Do this:**
 
@@ -35,11 +35,11 @@
 
 ## Part 2 – Identify the parts (about 5 minutes)
 
-In a fictional automatic plant-light model, a light sensor measures light, a controller checks a rule and a lamp provides light. The sensor is an input, the controller makes a decision and the lamp is an output.
+In a pretend plant-light model, a **sensor** measures brightness and sends a reading (input) to the controller. The controller follows a rule. The lamp is the output device; it turns on or off.
 
 **Do this:**
 
-1. Match each part to input, controller or output.
+1. Write Input device, Controller or Output device in each row.
 
 | Part | Role |
 | --- | --- |
@@ -51,7 +51,7 @@ In a fictional automatic plant-light model, a light sensor measures light, a con
 
 ## Part 3 – Apply a control rule (about 5 minutes)
 
-The fictional model uses a brightness scale from 0 to 10. If the sensor reports below 5, turn the lamp on. If it reports 5 or more, turn the lamp off.
+The pretend sensor reports brightness from 0 (dark) to 10 (bright). If its reading is below 5, the controller turns the lamp on. If it is 5 or more, it turns the lamp off. Treat each row as a separate test reading.
 
 **Do this:**
 
@@ -68,25 +68,27 @@ The fictional model uses a brightness scale from 0 to 10. If the sensor reports 
 
 ## Part 4 – Use feedback (about 5 minutes)
 
-**Feedback** is information about the result that returns to a controller or person. A sensor can measure the result again after an action so that the controller can use the new reading. In this simplified model, changing room lighting can change the reading.
+**Feedback** is information about a result that returns to the controller or person. After the lamp changes, the sensor can measure brightness again. The new reading can help the controller decide what to do next. This is a simplified model, not a complete lamp design.
 
 **Do this:**
 
 1. Circle useful feedback: Color of the control box · A new brightness reading.
 
-2. Think: why might it be useful to measure again after the lamp changes state?
+2. Write why the controller might need a new reading after the lamp turns on or off.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 5 – Plan a control test (about 5 minutes)
 
-A test starts with a known input, applies the rule and compares the observed output with the expected output. A boundary test checks a value near the place where the rule changes.
+A test starts with a known input, applies the rule and compares what actually happens with what should happen. A **boundary test** uses values just below and at the point where a rule changes (here, 5).
 
 **Do this:**
 
-1. Draw the sensor, controller and lamp with arrows. Add a feedback arrow for a new reading. Show expected lamp states at readings 4 and 5.
+1. Draw Sensor → Controller → Lamp using three boxes. Draw a line from the lamp back to the sensor to show a new brightness measurement. Write the expected lamp state for each separate test reading on the lines.
 
    ```
    +-------------------------------------------+
@@ -96,9 +98,15 @@ A test starts with a known input, applies the rule and compares the observed out
    +-------------------------------------------+
    ```
 
-2. Write one sign that the controller is not following its rule.
+   Reading 4: ________________________________________________________
 
-   _________________________
+   Reading 5: ________________________________________________________
+
+2. Write one result for reading 4 or 5 that would show the controller did not follow its rule.
+
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -113,5 +121,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can plan a simple test.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Control (Technical). Central topic: Control. Main technology area: Control systems, inputs and feedback.*

@@ -33,7 +33,7 @@
 
 ## Part 2 – Trace a route (about 5 minutes)
 
-A token uses the same row 1–8. The rule says stop if a move would leave the row. Trace moves one at a time.
+A token uses the same row 1–8. The rule says stop before a move that would leave the row. Do not make any later moves. For example, from 2, L takes you to 1; another L would leave the row, so write “Stopped at 1”. Trace moves one at a time.
 
 **Do this:**
 
@@ -113,9 +113,9 @@ Create a paper row with eight positions and a start and finish. Choose a valid r
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I explain a step-by-step algorithm.
+- [ ] I follow a step-by-step algorithm.
 - [ ] I trace a route with constraints.
-- [ ] I compare valid sequences.
+- [ ] I compare sequences against rules.
 - [ ] I detect an invalid step.
 - [ ] I design a solvable route challenge.
 

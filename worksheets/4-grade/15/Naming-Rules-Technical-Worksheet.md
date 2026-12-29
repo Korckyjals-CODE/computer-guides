@@ -1,12 +1,12 @@
 # Naming Rules: Technical Worksheet
 
-**Grade 4 · Worksheet · About 25 minutes**  
+**Grade 4 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -35,7 +35,7 @@
 
 ## Part 2 – Common naming rules (about 5 minutes)
 
-Typical rules: use **clear words**, avoid **spaces and symbols** like / ? * : and use **dashes or underscores**. Keep names short.
+Our class uses **clear words** and **dashes or underscores** instead of spaces. Windows allows spaces, but not symbols such as / ? * : in a file name. Keep names short.
 
 **Real-life scenario:** A student saves “Project: Final?.docx”. The computer refuses the name.
 
@@ -43,7 +43,7 @@ Typical rules: use **clear words**, avoid **spaces and symbols** like / ? * : an
 
 _________________________________________
 
-**Do this:** Circle **Allowed** or **Not allowed**.
+**Do this:** Circle **Allowed** or **Not allowed** by the class rule above.
 
 | Name | Allowed? |
 |---|---|
@@ -56,15 +56,15 @@ _________________________________________
 
 ## Part 3 – Order with numbers (about 5 minutes)
 
-Numbers at the start sort files in order. Use **01, 02, 03** so 10 does not come before 2.
+Some apps sort names character by character, so 10 may come before 2. For up to 99 files, use two digits at the start, such as **01, 02, 03**.
 
-**Real-life scenario:** Files named 1, 2, 10 appear in the order 1, 10, 2.
+**Real-life scenario:** In an app that sorts character by character, files named 1, 2, 10 appear in the order 1, 10, 2.
 
 **Critical thinking:** How would 01, 02, 10 fix it?
 
 _________________________________________
 
-**Word bank:** *01* · *02* · *10*
+**Word bank:** *01* · *02* · *03*
 
 **Do this:** Write the right number for each step.
 
@@ -78,7 +78,7 @@ _________________________________________
 
 ## Part 4 – Dates and versions (about 5 minutes)
 
-Many rules add a **date** like 2026-11-30 and a **version** like v2. The most recent file is then easy to spot.
+Many rules add a **date** like 2026-11-30 and a **version** like v2. If the same date format and rising version numbers are used consistently, the most recent version is easier to spot.
 
 **Real-life scenario:** Ana has Essay-final, Essay-final2 and Essay-really-final.
 
@@ -100,10 +100,10 @@ _________________________________________
 
 Naming rules help a computer and its users identify files consistently. A simple pattern makes a collection easier to sort.
 
-**Do this:** Draw a poster with three naming rules.
+**Do this:** Draw a poster with three naming rules. Show a sample filename that follows your rules.
 
 ```
-(Draw here)
+
 ```
 
 Write which rule helps you most.

@@ -5,7 +5,7 @@
 ## Learning objectives
 
 ### Technical
-- I can distinguish input and output.
+- I can recognize input and information elements.
 - I can name common UI elements.
 - I can match controls to actions.
 - I can explain feedback.

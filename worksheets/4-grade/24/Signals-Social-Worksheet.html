@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Signals: Social Worksheet – 4</title><style>:root{--theme:#a05d21;--tint:#f2e9e2}
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Signals: Social Worksheet – 4</title><style>
+:root {--theme:#a05d21;--tint:#f2e9e2}
 * {box-sizing:border-box}
 body {font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;max-width:700px;margin:0 auto;padding:1rem 1.5rem;color:#1a1a1a;line-height:1.5;background:#fff}
 h1 {font-size:1.5rem;color:var(--theme);border-bottom:3px solid var(--theme);padding-bottom:.25rem;margin:0 0 .4rem}
@@ -8,39 +9,61 @@ h2 {font-size:1.1rem;color:var(--theme);margin:1rem 0 .45rem}
 .time {font-size:.85rem;font-weight:normal;color:#666}
 .intro-box {background:var(--tint);border-left:4px solid var(--theme);padding:.55rem .85rem;margin:.7rem 0}
 .intro-box ul {margin:.25rem 0 0 1.1rem;padding:0}
-.part {page-break-inside:avoid;break-inside:avoid}
+.part {break-inside:avoid;page-break-inside:avoid}
 p {margin:.35rem 0 .6rem}
 ol {margin:.3rem 0 .6rem;padding-left:1.5rem}
 ol li {margin:.35rem 0 .55rem}
-table {width:100%;border-collapse:collapse;margin:.55rem 0;font-size:.95rem;page-break-inside:avoid;break-inside:avoid}
-th,td {border:1px solid #bbb;padding:.4rem .55rem;text-align:left;vertical-align:top}
+table {width:100%;border-collapse:collapse;table-layout:fixed;margin:.55rem 0;font-size:.95rem;break-inside:avoid;page-break-inside:avoid}
+th,td {border:1px solid #888;padding:.4rem .5rem;text-align:left;vertical-align:top;overflow-wrap:anywhere}
 th {background:var(--tint)}
-td:has(.fill-line) {min-width:6rem}
-.fill-line {display:block;border-bottom:1px solid #999;min-height:1.65em;margin:.25rem 0}
-.sketch-box {border:2px solid #999;min-height:225px;margin:.5rem 0;background:#fafafa}
-.mini-sketch {min-height:78px;}
-.scenario-box {border-left:3px solid var(--theme);background:#f5f5f5;padding:.45rem .8rem;margin:.55rem 0}
-.student-info {display:grid;grid-template-columns:auto 1fr;gap:.15rem 1rem;align-items:baseline;margin:.65rem 0;padding:.5rem .8rem;background:#f5f5f5;border-radius:4px;font-size:.95rem}
+.choice-table th:first-child {width:46%}
+.option {display:block;margin:0 0 .2rem}
+.pixel-grid {width:fit-content;table-layout:fixed}
+.pixel-grid :is(td,th) {width:2rem;height:2rem;padding:0;box-sizing:border-box;text-align:center}
+.pixel-grid :is(td,th):first-child {width:3.1rem}
+.pixel-grid.code-grid :is(td,th):last-child {width:5.2rem}
+.pixel-grid .fill-line {margin:0 .15rem;min-height:1.4em}
+.pixel-grid td:first-child,.pixel-grid th {text-align:center}
+.fill-line {display:block;border-bottom:1px solid #777;min-height:1.65em;margin:.18rem 0}
+table .fill-line {min-height:1.5em;margin:.05rem 0}
+.sketch-box,.panel {border:2px solid #777;background:#fafafa}
+.sketch-box {min-height:155px;margin:.5rem 0}
+.mini-sketch {min-height:115px}
+.large-sketch {min-height:190px}
+.diagram-sketch {min-height:265px}
+.panels {display:grid;gap:.45rem;margin:.45rem 0;break-inside:avoid}
+.panels-2 {grid-template-columns:repeat(2,minmax(0,1fr))}
+.panels-3 {grid-template-columns:repeat(3,minmax(0,1fr))}
+.panels-4 {grid-template-columns:repeat(4,minmax(0,1fr))}
+.panels-5 {grid-template-columns:repeat(5,minmax(0,1fr))}
+.panel {min-height:140px}
+.student-info {display:grid;grid-template-columns:auto minmax(0,1fr);gap:.15rem 1rem;align-items:baseline;margin:.65rem 0;padding:.5rem .8rem;background:#f5f5f5;border-radius:4px;font-size:.95rem}
 .student-info .fill-line {margin:0;min-height:1.3em}
 .checklist {list-style:none;padding-left:0;margin:.35rem 0}
-.checklist li {margin:.35rem 0}
-.footer {margin-top:.9rem;font-size:.8rem;color:#666;page-break-before:avoid;break-before:avoid}
+.checklist li {display:flex;align-items:flex-start;gap:.45rem;margin:.35rem 0}
+.box {display:inline-block;width:1em;height:1em;min-width:1em;border:1.5px solid #333;margin-top:.22em}
+.footer {margin-top:.9rem;font-size:.8rem;color:#555;break-before:avoid;page-break-before:avoid}
 .sheet {margin:0 auto}
-.picto-row {display:flex;gap:.6rem;margin:.5rem 0;align-items:stretch;break-inside:avoid}
-.choice {flex:1;min-width:0;border:2px solid #aaa;border-radius:6px;text-align:center;padding:.4rem .25rem;background:white}
-.choice svg {width:72px;height:72px;stroke:var(--theme);fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
-.choice .label {display:block;font-weight:600;font-size:1rem}
-.big-circle {display:inline-block;width:1.2em;height:1.2em;border:2px solid var(--theme);border-radius:50%;vertical-align:middle}
-.adapted .sketch-box {min-height:230px}
-.adapted h2 {margin:.7rem 0 .4rem}
+@media screen and (max-width:450px) {.panels-3,.panels-4,.panels-5{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @page {size:letter;margin:.5in}
-@media print {body{padding:.5rem} .sheet:first-child{line-height:1.38} .sheet:first-child h2{margin:.65rem 0 .35rem} .sheet:first-child .subtitle{margin-bottom:.4rem} .sheet:first-child .student-info{padding:.35rem .6rem;margin:.4rem 0} .sheet:first-child .intro-box{padding:.4rem .65rem;margin:.45rem 0} .sheet:first-child p{margin:.25rem 0 .45rem} .sheet:first-child ol{margin:.2rem 0 .35rem} .sheet:first-child ol li{margin:.2rem 0 .35rem} .sheet:first-child .fill-line{min-height:1.35em;margin:.12rem 0} .sheet:first-child th,.sheet:first-child td{padding:.28rem .45rem} .sheet:first-child table{margin:.35rem 0} .sheet:not(:last-child){break-after:page;page-break-after:always} h2{break-after:avoid;page-break-after:avoid} .intro-box,table,.part,.scenario-box,.sketch-box,.checklist-wrapper,.picto-row{break-inside:avoid;page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
-.medium-sketch{min-height:136px}</style></head><body>
-<div class="sheet"><h1>Signals: Social Worksheet</h1><p class="subtitle"><strong>Grade 4 · Worksheet · About 25 minutes</strong><br>Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.</p><div class="student-info"><strong>Name:</strong><span class="fill-line"></span><strong>Grade/Section:</strong><span class="fill-line"></span><strong>Date:</strong><span class="fill-line"></span></div><div class="intro-box"><strong>How to use this worksheet</strong><ul><li>Do the parts <strong>in order</strong> from top to bottom.</li><li>Each part has a <strong>time</strong> so you know how long to spend.</li><li>Read every instruction before you write. You can do this on your own.</li></ul></div><section class="part"><h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2><p><strong>What you will learn:</strong> Signals can alert people or share information. Their meaning must be clear to the audience. People may not all see, hear or interpret a signal in the same way.</p><p><strong>Do this:</strong></p><ol><li>Circle the main goal: People understand a warning · Everyone sees the same color.</li><li>Name one school signal that people use.<span class="fill-line"></span></li></ol></section>
-<section class="part"><h2>Part 2 – Choose signals for people <span class="time">(about 5 minutes)</span></h2><p>A sound can help someone who is not looking at a screen. A written notice or visual symbol can help someone who cannot hear. Some people need more than one channel.</p><p><strong>Do this:</strong></p><ol><li>Suggest an additional signal.<table><thead><tr><th scope="col">Situation</th><th scope="col">Additional signal</th></tr></thead><tbody><tr><td>Spoken notice not heard</td><td><span class="fill-line"></span></td></tr><tr><td>Flashing light not seen</td><td><span class="fill-line"></span></td></tr><tr><td>Color meaning unclear</td><td><span class="fill-line"></span></td></tr></tbody></table></li></ol></section>
-</div>
-<div class="sheet"><section class="part"><h2>Part 3 – Agree on meaning <span class="time">(about 5 minutes)</span></h2><p>A signal and its meaning are different. A pattern becomes useful when the audience knows what it means. A symbol may be interpreted differently in different places.</p><p><strong>Do this:</strong></p><ol><li>In a fictional game, a circle means Stop and a triangle means Continue. Fill the meaning.<table><thead><tr><th scope="col">Signal</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td>Triangle</td><td><span class="fill-line"></span></td></tr><tr><td>Circle</td><td><span class="fill-line"></span></td></tr></tbody></table></li><li>Explain why the rule needs to be shared.<span class="fill-line"></span></li></ol></section>
-<section class="part"><h2>Part 4 – Check before deciding <span class="time">(about 5 minutes)</span></h2><p>A missed signal does not prove someone ignored it. A signal might be too faint, blocked or misunderstood. Ask respectfully if a person received the message.</p><p><strong>Do this:</strong></p><ol><li>Circle the helpful response: Blame them for ignoring you · Ask if they received the notice.</li><li>Think: why should a warning have more than one accessible form?<span class="fill-line"></span></li></ol></section>
-</div>
-<div class="sheet"><section class="part"><h2>Part 5 – Create an inclusive sign <span class="time">(about 5 minutes)</span></h2><p>An accessible notice uses clear symbols, plain words and an alternative channel. It should communicate a useful action without exposing private information.</p><p><strong>Do this:</strong></p><ol><li>Draw a fictional classroom notice that says Quiet reading time. Include a symbol and a written message, and show one alternative for someone who cannot see it.<div class="sketch-box"></div></li><li>Write one way to check that the audience understands.<span class="fill-line"></span></li></ol></section>
-<section class="part checklist-wrapper"><h2>Part 6 – Check what you learned <span class="time">(about 2 minutes)</span></h2><p>Put a ✓ in the box when the statement is true for you.</p><ul class="checklist"><li>□ I can identify useful signals.</li><li>□ I can consider different audiences.</li><li>□ I can distinguish signals from meanings.</li><li>□ I can avoid mistaken interpretations.</li><li>□ I can design an accessible notice.</li></ul><p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p><p class="footer">Worksheet on Signals (Social). Central topic: Signals. Main technology area: Signals, meaning and accessibility.</p></section></div></body></html>
+@media print {
+body {padding:.35rem .5rem;line-height:1.38} h2{margin:.6rem 0 .35rem}
+.subtitle{margin-bottom:.4rem} .student-info{padding:.35rem .6rem;margin:.4rem 0}
+.intro-box{padding:.4rem .65rem;margin:.45rem 0} p{margin:.25rem 0 .45rem}
+ol{margin:.2rem 0 .35rem} ol li{margin:.2rem 0 .35rem}
+th,td{padding:.26rem .4rem} .pixel-grid :is(td,th){padding:0} table{margin:.35rem 0}
+.fill-line{min-height:1.65em;margin:.12rem 0} table .fill-line{min-height:1.5em;margin:.05rem 0}
+.sheet:first-child{line-height:1.30}
+.sheet:first-child .intro-box{padding:.25rem .6rem;margin:.3rem 0}
+.sheet:first-child .student-info{padding:.25rem .6rem;margin:.3rem 0}
+.sheet:first-child .fill-line{min-height:1.5em;margin:.08rem 0}
+.sheet:first-child .student-info .fill-line{min-height:1.2em;margin:0}
+.sheet:not(:last-child){break-after:page;page-break-after:always}
+h2{break-after:avoid;page-break-after:avoid}
+.intro-box,table,.part,.sketch-box,.panels,.checklist-wrapper{break-inside:avoid;page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style></head><body>
+<div class="sheet"><h1>Signals: Social Worksheet</h1><p class="subtitle"><strong>Grade 4 · Worksheet · About 25 minutes</strong><br>Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.</p><div class="student-info"><strong>Name:</strong><span class="fill-line"></span><strong>Grade/Section:</strong><span class="fill-line"></span><strong>Date:</strong><span class="fill-line"></span></div><div class="intro-box"><strong>How to use this worksheet</strong><ul><li>Do the parts <strong>in order</strong> from top to bottom.</li><li>Each part has a <strong>time</strong> so you know how long to spend.</li><li>Read every instruction before you write. You can do this on your own.</li></ul></div><section class="part"><h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2><p><strong>What you will learn:</strong> A <strong>signal</strong> is a sound, light, pattern or gesture that carries a message. People must understand its meaning. Not everyone can see, hear or understand the same signal.</p><p><strong>Do this:</strong></p><ol><li>Circle the main goal: People understand a warning · Everyone sees the same color.</li><li>Name one school signal that people use.<span class="fill-line"></span></li></ol></section><section class="part"><h2>Part 2 – Choose signals for people <span class="time">(about 5 minutes)</span></h2><p>A sound can help someone who is not looking at a screen. A written notice or visual symbol can help someone who cannot hear. Some people need more than one way (channel) to get a message. A shape or label can explain a color.</p><p><strong>Do this:</strong></p><ol><li>Write one additional signal for each row.<table class="answer-table"><thead><tr><th scope="col">Situation</th><th scope="col">Additional signal</th></tr></thead><tbody><tr><td>Spoken notice not heard</td><td><span class="fill-line"></span></td></tr><tr><td>Flashing light not seen</td><td><span class="fill-line"></span></td></tr><tr><td>Color meaning unclear</td><td><span class="fill-line"></span></td></tr></tbody></table></li></ol></section></div>
+<div class="sheet"><section class="part"><h2>Part 3 – Agree on meaning <span class="time">(about 5 minutes)</span></h2><p>A signal and its meaning are different. A pattern becomes useful when the audience knows what it means. A symbol may be interpreted differently in different places.</p><p><strong>Do this:</strong></p><ol><li>In a fictional game, a circle means Stop and a triangle means Continue. Write Stop or Continue in each row.<table class="answer-table"><thead><tr><th scope="col">Signal</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td>Triangle</td><td><span class="fill-line"></span></td></tr><tr><td>Circle</td><td><span class="fill-line"></span></td></tr></tbody></table></li><li>Explain why the rule needs to be shared.<span class="fill-line"></span><span class="fill-line"></span></li></ol></section><section class="part"><h2>Part 4 – Check before deciding <span class="time">(about 5 minutes)</span></h2><p>A missed signal does not prove someone ignored it. It may be too quiet, blocked or hard to understand. Ask respectfully whether the person got the message.</p><p><strong>Do this:</strong></p><ol><li>Circle the helpful response: Blame them for ignoring you · Ask if they received the notice.</li><li>Write why a warning should use more than one form, such as sound and a written notice.<span class="fill-line"></span><span class="fill-line"></span></li></ol></section></div>
+<div class="sheet"><section class="part"><h2>Part 5 – Create an inclusive sign <span class="time">(about 5 minutes)</span></h2><p>An <strong>accessible</strong> notice helps different people understand. Use clear symbols, plain words and another way to get the message. Use no real names or private information.</p><p><strong>Do this:</strong></p><ol><li>Draw a classroom notice that says “Quiet reading time.” Add a symbol and show a second way to give the same message to someone who cannot see the sign (for example, a spoken reminder).<div class="sketch-box large-sketch"></div></li><li>Write one way to check that the audience understands.<span class="fill-line"></span><span class="fill-line"></span></li></ol></section><section class="part checklist-wrapper"><h2>Part 6 – Check what you learned <span class="time">(about 2 minutes)</span></h2><p>Put a ✓ in the box when the statement is true for you.</p><ul class="checklist"><li><span class="box" aria-hidden="true"></span>I can identify useful signals.</li><li><span class="box" aria-hidden="true"></span>I can consider different audiences.</li><li><span class="box" aria-hidden="true"></span>I can distinguish signals from meanings.</li><li><span class="box" aria-hidden="true"></span>I can avoid mistaken interpretations.</li><li><span class="box" aria-hidden="true"></span>I can design an accessible notice.</li></ul><p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p><p class="footer">Worksheet on Signals (Social). Central topic: Signals. Main technology area: Signals, meaning and accessibility.</p></section></div>
+</body></html>

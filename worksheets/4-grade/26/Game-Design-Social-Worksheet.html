@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Game Design: Social Worksheet – 4</title><style>:root{--theme:#a05d21;--tint:#f2e9e2}
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Game Design: Social Worksheet – 4</title><style>
+:root {--theme:#a05d21;--tint:#f2e9e2}
 * {box-sizing:border-box}
 body {font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;max-width:700px;margin:0 auto;padding:1rem 1.5rem;color:#1a1a1a;line-height:1.5;background:#fff}
 h1 {font-size:1.5rem;color:var(--theme);border-bottom:3px solid var(--theme);padding-bottom:.25rem;margin:0 0 .4rem}
@@ -8,39 +9,61 @@ h2 {font-size:1.1rem;color:var(--theme);margin:1rem 0 .45rem}
 .time {font-size:.85rem;font-weight:normal;color:#666}
 .intro-box {background:var(--tint);border-left:4px solid var(--theme);padding:.55rem .85rem;margin:.7rem 0}
 .intro-box ul {margin:.25rem 0 0 1.1rem;padding:0}
-.part {page-break-inside:avoid;break-inside:avoid}
+.part {break-inside:avoid;page-break-inside:avoid}
 p {margin:.35rem 0 .6rem}
 ol {margin:.3rem 0 .6rem;padding-left:1.5rem}
 ol li {margin:.35rem 0 .55rem}
-table {width:100%;border-collapse:collapse;margin:.55rem 0;font-size:.95rem;page-break-inside:avoid;break-inside:avoid}
-th,td {border:1px solid #bbb;padding:.4rem .55rem;text-align:left;vertical-align:top}
+table {width:100%;border-collapse:collapse;table-layout:fixed;margin:.55rem 0;font-size:.95rem;break-inside:avoid;page-break-inside:avoid}
+th,td {border:1px solid #888;padding:.4rem .5rem;text-align:left;vertical-align:top;overflow-wrap:anywhere}
 th {background:var(--tint)}
-td:has(.fill-line) {min-width:6rem}
-.fill-line {display:block;border-bottom:1px solid #999;min-height:1.65em;margin:.25rem 0}
-.sketch-box {border:2px solid #999;min-height:225px;margin:.5rem 0;background:#fafafa}
-.mini-sketch {min-height:78px;}
-.scenario-box {border-left:3px solid var(--theme);background:#f5f5f5;padding:.45rem .8rem;margin:.55rem 0}
-.student-info {display:grid;grid-template-columns:auto 1fr;gap:.15rem 1rem;align-items:baseline;margin:.65rem 0;padding:.5rem .8rem;background:#f5f5f5;border-radius:4px;font-size:.95rem}
+.choice-table th:first-child {width:46%}
+.option {display:block;margin:0 0 .2rem}
+.pixel-grid {width:fit-content;table-layout:fixed}
+.pixel-grid :is(td,th) {width:2rem;height:2rem;padding:0;box-sizing:border-box;text-align:center}
+.pixel-grid :is(td,th):first-child {width:3.1rem}
+.pixel-grid.code-grid :is(td,th):last-child {width:5.2rem}
+.pixel-grid .fill-line {margin:0 .15rem;min-height:1.4em}
+.pixel-grid td:first-child,.pixel-grid th {text-align:center}
+.fill-line {display:block;border-bottom:1px solid #777;min-height:1.65em;margin:.18rem 0}
+table .fill-line {min-height:1.5em;margin:.05rem 0}
+.sketch-box,.panel {border:2px solid #777;background:#fafafa}
+.sketch-box {min-height:155px;margin:.5rem 0}
+.mini-sketch {min-height:115px}
+.large-sketch {min-height:190px}
+.diagram-sketch {min-height:265px}
+.panels {display:grid;gap:.45rem;margin:.45rem 0;break-inside:avoid}
+.panels-2 {grid-template-columns:repeat(2,minmax(0,1fr))}
+.panels-3 {grid-template-columns:repeat(3,minmax(0,1fr))}
+.panels-4 {grid-template-columns:repeat(4,minmax(0,1fr))}
+.panels-5 {grid-template-columns:repeat(5,minmax(0,1fr))}
+.panel {min-height:140px}
+.student-info {display:grid;grid-template-columns:auto minmax(0,1fr);gap:.15rem 1rem;align-items:baseline;margin:.65rem 0;padding:.5rem .8rem;background:#f5f5f5;border-radius:4px;font-size:.95rem}
 .student-info .fill-line {margin:0;min-height:1.3em}
 .checklist {list-style:none;padding-left:0;margin:.35rem 0}
-.checklist li {margin:.35rem 0}
-.footer {margin-top:.9rem;font-size:.8rem;color:#666;page-break-before:avoid;break-before:avoid}
+.checklist li {display:flex;align-items:flex-start;gap:.45rem;margin:.35rem 0}
+.box {display:inline-block;width:1em;height:1em;min-width:1em;border:1.5px solid #333;margin-top:.22em}
+.footer {margin-top:.9rem;font-size:.8rem;color:#555;break-before:avoid;page-break-before:avoid}
 .sheet {margin:0 auto}
-.picto-row {display:flex;gap:.6rem;margin:.5rem 0;align-items:stretch;break-inside:avoid}
-.choice {flex:1;min-width:0;border:2px solid #aaa;border-radius:6px;text-align:center;padding:.4rem .25rem;background:white}
-.choice svg {width:72px;height:72px;stroke:var(--theme);fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
-.choice .label {display:block;font-weight:600;font-size:1rem}
-.big-circle {display:inline-block;width:1.2em;height:1.2em;border:2px solid var(--theme);border-radius:50%;vertical-align:middle}
-.adapted .sketch-box {min-height:230px}
-.adapted h2 {margin:.7rem 0 .4rem}
+@media screen and (max-width:450px) {.panels-3,.panels-4,.panels-5{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @page {size:letter;margin:.5in}
-@media print {body{padding:.5rem} .sheet:first-child{line-height:1.38} .sheet:first-child h2{margin:.65rem 0 .35rem} .sheet:first-child .subtitle{margin-bottom:.4rem} .sheet:first-child .student-info{padding:.35rem .6rem;margin:.4rem 0} .sheet:first-child .intro-box{padding:.4rem .65rem;margin:.45rem 0} .sheet:first-child p{margin:.25rem 0 .45rem} .sheet:first-child ol{margin:.2rem 0 .35rem} .sheet:first-child ol li{margin:.2rem 0 .35rem} .sheet:first-child .fill-line{min-height:1.35em;margin:.12rem 0} .sheet:first-child th,.sheet:first-child td{padding:.28rem .45rem} .sheet:first-child table{margin:.35rem 0} .sheet:not(:last-child){break-after:page;page-break-after:always} h2{break-after:avoid;page-break-after:avoid} .intro-box,table,.part,.scenario-box,.sketch-box,.checklist-wrapper,.picto-row{break-inside:avoid;page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
-.medium-sketch{min-height:136px}.medium-sketch{min-height:136px}.medium-sketch{min-height:136px}</style></head><body>
-<div class="sheet"><h1>Game Design: Social Worksheet</h1><p class="subtitle"><strong>Grade 4 · Worksheet · About 25 minutes</strong><br>Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.</p><div class="student-info"><strong>Name:</strong><span class="fill-line"></span><strong>Grade/Section:</strong><span class="fill-line"></span><strong>Date:</strong><span class="fill-line"></span></div><div class="intro-box"><strong>How to use this worksheet</strong><ul><li>Do the parts <strong>in order</strong> from top to bottom.</li><li>Each part has a <strong>time</strong> so you know how long to spend.</li><li>Read every instruction before you write. You can do this on your own.</li></ul></div><section class="part"><h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2><p><strong>What you will learn:</strong> <strong>Game design</strong> influences how players feel and participate. A good designer considers different players, clear rules, accessible controls and respectful feedback. A game should be enjoyable without exposing private information.</p><p><strong>Do this:</strong></p><ol><li>Circle the better design goal: Make every player feel unwelcome · Help players understand how to take part.</li><li>Name one thing that can make a game fun.<span class="fill-line"></span></li></ol></section>
-<section class="part"><h2>Part 2 – Consider player needs <span class="time">(about 5 minutes)</span></h2><p>Some players may need larger symbols, more time, fewer controls or written instructions. Designers should explain rules clearly and provide suitable alternatives.</p><p><strong>Do this:</strong></p><ol><li>Suggest one useful design response.<table><thead><tr><th scope="col">Player need</th><th scope="col">Response</th></tr></thead><tbody><tr><td>Small symbols are hard to see</td><td><span class="fill-line"></span></td></tr><tr><td>Needs more time to select an action</td><td><span class="fill-line"></span></td></tr><tr><td>Cannot hear feedback</td><td><span class="fill-line"></span></td></tr></tbody></table></li></ol></section>
-</div>
-<div class="sheet"><section class="part"><h2>Part 3 – Keep play fair <span class="time">(about 5 minutes)</span></h2><p>A challenge can be difficult without being unfair. A rule shared in advance helps players know what to expect. A hidden rule that favors one person is unfair.</p><p><strong>Do this:</strong></p><ol><li>Circle the fair challenge: A hidden advantage for a friend · A challenge with the same clear rule.</li><li>Think: how can a designer test whether the instructions are clear to players?<span class="fill-line"></span></li></ol></section>
-<section class="part"><h2>Part 4 – Respect privacy and choices <span class="time">(about 5 minutes)</span></h2><p>A game does not need a player&#x27;s home address simply to move a piece or collect a score. Use only information needed for the game and approved by the responsible adult.</p><p><strong>Do this:</strong></p><ol><li>Circle information needed for an imaginary path game: Position of a game piece · Player&#x27;s private password.</li><li>Write one piece of private information a game should not request unnecessarily.<span class="fill-line"></span></li></ol></section>
-</div>
-<div class="sheet"><section class="part"><h2>Part 5 – Design an inclusive game <span class="time">(about 5 minutes)</span></h2><p>A game plan can include its goal, rules, accessible feedback and an adjustment for a player who needs help. Good play should encourage respect rather than blame mistakes.</p><p><strong>Do this:</strong></p><ol><li>Draw a plan for a fictional garden game. Include shared rules, clear text or symbols, and an adjustment for a player who needs larger pieces.<div class="sketch-box"></div></li><li>Write one way to check whether the game helps everyone participate.<span class="fill-line"></span></li></ol></section>
-<section class="part checklist-wrapper"><h2>Part 6 – Check what you learned <span class="time">(about 2 minutes)</span></h2><p>Put a ✓ in the box when the statement is true for you.</p><ul class="checklist"><li>□ I can identify player needs.</li><li>□ I can explain fair rules.</li><li>□ I can consider accessible feedback.</li><li>□ I can avoid private data.</li><li>□ I can plan a responsible game.</li></ul><p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p><p class="footer">Worksheet on Game Design (Social). Central topic: Game Design. Main technology area: Game design for fair and inclusive play.</p></section></div></body></html>
+@media print {
+body {padding:.35rem .5rem;line-height:1.38} h2{margin:.6rem 0 .35rem}
+.subtitle{margin-bottom:.4rem} .student-info{padding:.35rem .6rem;margin:.4rem 0}
+.intro-box{padding:.4rem .65rem;margin:.45rem 0} p{margin:.25rem 0 .45rem}
+ol{margin:.2rem 0 .35rem} ol li{margin:.2rem 0 .35rem}
+th,td{padding:.26rem .4rem} .pixel-grid :is(td,th){padding:0} table{margin:.35rem 0}
+.fill-line{min-height:1.65em;margin:.12rem 0} table .fill-line{min-height:1.5em;margin:.05rem 0}
+.sheet:first-child{line-height:1.30}
+.sheet:first-child .intro-box{padding:.25rem .6rem;margin:.3rem 0}
+.sheet:first-child .student-info{padding:.25rem .6rem;margin:.3rem 0}
+.sheet:first-child .fill-line{min-height:1.5em;margin:.08rem 0}
+.sheet:first-child .student-info .fill-line{min-height:1.2em;margin:0}
+.sheet:not(:last-child){break-after:page;page-break-after:always}
+h2{break-after:avoid;page-break-after:avoid}
+.intro-box,table,.part,.sketch-box,.panels,.checklist-wrapper{break-inside:avoid;page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style></head><body>
+<div class="sheet"><h1>Game Design: Social Worksheet</h1><p class="subtitle"><strong>Grade 4 · Worksheet · About 25 minutes</strong><br>Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.</p><div class="student-info"><strong>Name:</strong><span class="fill-line"></span><strong>Grade/Section:</strong><span class="fill-line"></span><strong>Date:</strong><span class="fill-line"></span></div><div class="intro-box"><strong>How to use this worksheet</strong><ul><li>Do the parts <strong>in order</strong> from top to bottom.</li><li>Each part has a <strong>time</strong> so you know how long to spend.</li><li>Read every instruction before you write. You can do this on your own.</li></ul></div><section class="part"><h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2><p><strong>What you will learn:</strong> <strong>Game design</strong> means planning how a game works. Good design helps different players take part. Rules should be clear, controls easy to use, and feedback (a message about what happened) helpful. Keep players’ private information safe.</p><p><strong>Do this:</strong></p><ol><li>Circle the better design goal: Make every player feel unwelcome · Help players understand how to take part.</li><li>Name one thing that can make a game fun.<span class="fill-line"></span></li></ol></section><section class="part"><h2>Part 2 – Consider player needs <span class="time">(about 5 minutes)</span></h2><p>Some players need larger symbols, more time or fewer buttons. A written word or clear symbol can show a result when a player cannot hear a sound. Explain the rules and ask what helps a player.</p><p><strong>Do this:</strong></p><ol><li>Write one helpful design change for each player need.<table class="answer-table"><thead><tr><th scope="col">Player need</th><th scope="col">Response</th></tr></thead><tbody><tr><td>Small symbols are hard to see</td><td><span class="fill-line"></span></td></tr><tr><td>Needs more time to select an action</td><td><span class="fill-line"></span></td></tr><tr><td>Cannot hear feedback</td><td><span class="fill-line"></span></td></tr></tbody></table></li></ol></section></div>
+<div class="sheet"><section class="part"><h2>Part 3 – Keep play fair <span class="time">(about 5 minutes)</span></h2><p>A game can be hard and still fair. Share rules before play. A hidden rule that gives one friend extra points is unfair. To check instructions, a tester can read them and explain the next move.</p><p><strong>Do this:</strong></p><ol><li>Circle the fair challenge: A hidden advantage for a friend · A challenge with the same clear rule.</li><li>Write one question a designer could ask a tester to check if they understand the rules.<span class="fill-line"></span><span class="fill-line"></span></li></ol></section><section class="part"><h2>Part 4 – Respect privacy and choices <span class="time">(about 5 minutes)</span></h2><p>A game does not need a player’s home address to move a piece or keep score. Keep passwords and private details to yourself. Use only information needed for the game.</p><p><strong>Do this:</strong></p><ol><li>Circle information needed for an imaginary path game: Position of a game piece · Player&#x27;s private password.</li><li>Write one TYPE of private information a simple path game does not need. Do not write any actual private details.<span class="fill-line"></span></li></ol></section></div>
+<div class="sheet"><section class="part"><h2>Part 5 – Design an inclusive game <span class="time">(about 5 minutes)</span></h2><p>A game plan includes a goal, shared rules and feedback players can see or hear. It can include a change that helps more people play. Good play should encourage respect.</p><p><strong>Do this:</strong></p><ol><li>Draw a plan for a garden path game. Use a star as the goal, one square for each turn, a leaf square that earns a point, a symbol or word showing the new score, and large pieces. Write a short rule that everyone follows.<div class="sketch-box large-sketch"></div></li><li>Write one way a tester could check whether the larger pieces and feedback help players.<span class="fill-line"></span><span class="fill-line"></span></li></ol></section><section class="part checklist-wrapper"><h2>Part 6 – Check what you learned <span class="time">(about 2 minutes)</span></h2><p>Put a ✓ in the box when the statement is true for you.</p><ul class="checklist"><li><span class="box" aria-hidden="true"></span>I can identify player needs.</li><li><span class="box" aria-hidden="true"></span>I can explain fair rules.</li><li><span class="box" aria-hidden="true"></span>I can consider accessible feedback.</li><li><span class="box" aria-hidden="true"></span>I can avoid private data.</li><li><span class="box" aria-hidden="true"></span>I can plan a responsible game.</li></ul><p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p><p class="footer">Worksheet on Game Design (Social). Central topic: Game Design. Main technology area: Game design for fair and inclusive play.</p></section></div>
+</body></html>

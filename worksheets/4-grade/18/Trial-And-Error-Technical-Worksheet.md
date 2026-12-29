@@ -25,7 +25,7 @@
 
 **Do this:**
 
-1. Name a problem where you could try more than one solution.
+1. Name a problem where you could try more than one solution. Write what success would look like.
 
    _________________________\
    _________________________
@@ -36,7 +36,7 @@
 
 ## Part 2 – Make one trial (about 5 minutes)
 
-A trial is one attempt. Choose a goal and change one thing at a time. Example: a paper bridge must hold three coins. Change its fold, but use the same paper and coins.
+A **trial** is one attempt. A **variable** is something that can change, such as the fold or the length. Choose a goal and change one variable at a time. Example: a paper bridge must hold three coins. Change its fold, but use the same paper and coins.
 
 **Do this:**
 
@@ -45,18 +45,18 @@ A trial is one attempt. Choose a goal and change one thing at a time. Example: a
    | Trial | Variable |
    | --- | --- |
    | Flat vs folded paper, same coins | Fold · Coin count |
-   | Same paper, two lengths | Color · Length |
+   | Same paper type, two bridge lengths, same coins | Color · Length |
    | Same path, two commands | Command · Robot name |
 
 ---
 
 ## Part 3 – Learn from error (about 5 minutes)
 
-An error is information that something did not work as expected. If a paper bridge held only two coins, note what happened. Do not call an attempt successful until it meets the goal.
+An **error** means something did not work as expected; its result gives information for the next trial. If a paper bridge held only two coins, note what happened. Do not call an attempt successful until it meets the goal.
 
 **Do this:**
 
-1. Record pass or try again (goal: hold 3 coins).
+1. Record pass or try again (goal: hold at least 3 coins).
 
    | Trial | Result | Pass or try again |
    | --- | --- | --- |
@@ -73,7 +73,7 @@ An error is information that something did not work as expected. If a paper brid
 
 ## Part 4 – Change one thing (about 5 minutes)
 
-If you change everything at once, you cannot tell which change helped. Keep the conditions the same and compare two attempts. This is useful when debugging a program.
+If you change everything at once, you cannot tell which change helped. Keep the conditions the same and compare two attempts. This is useful when debugging (finding and fixing errors in a program).
 
 **Do this:**
 
@@ -92,7 +92,7 @@ A good test plan includes the goal, the trial, the observed result and the next 
 
 **Do this:**
 
-1. Draw a short path for a paper robot with a wrong turn. Draw a second path with your correction.
+1. Draw two copies of a simple L-shaped path, Start to Finish. On the first, show the robot turning before the corner. On the second, show the correction: turn at the corner and reach Finish.
 
    ```
    +-------------------------------------------+

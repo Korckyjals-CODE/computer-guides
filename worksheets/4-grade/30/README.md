@@ -7,7 +7,7 @@
 ### Technical
 - I assess possible harm.
 - I apply safeguards.
-- I check unexpected requests.
+- I can spot warning signs and choose a safe way to respond.
 - I plan recovery.
 - I justify a safe response.
 

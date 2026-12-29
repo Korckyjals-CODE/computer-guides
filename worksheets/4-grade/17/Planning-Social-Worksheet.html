@@ -39,7 +39,28 @@
       .part, .scenario-box, .sketch-box, .checklist-wrapper { page-break-inside: avoid; break-inside: avoid; }
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}
+ .intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}
+ li{margin:3px 0}.fill-line{min-height:23px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:40%}
+ td:has(.fill-line) .fill-line{min-height:23px}
+ .sketch-box{min-height:220px}
+ .checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}
+ .footer{margin-top:9px}
+ .closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}th,td{padding:4px;overflow-wrap:anywhere}}
+</style>
 </head>
 <body>
 
@@ -73,7 +94,7 @@
 </div>
 <div class="part">
 <h2>Part 2 – Plan together <span class="time">(about 5 minutes)</span></h2>
-<p>When we plan as a group, everyone shares ideas. Quiet students also have good ideas.</p>
+<p>An inclusive plan gives everyone a way to share ideas, by speaking or writing. Quiet students also have good ideas.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> A group plans a class party. One student never speaks.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> How can the group include everyone?</p>
 <p><span class="fill-line"></span></p>
@@ -87,10 +108,10 @@
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Fair jobs <span class="time">(about 5 minutes)</span></h2>
 <p>A fair plan gives each person a <strong>job</strong> that fits them and shares the work.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> In a team, Diego gets all the hard tasks.</div>
+<div class="scenario-box"><strong>Real-life scenario:</strong> In a team, Diego gets all the hard tasks without agreeing and cannot finish them alone.</div>
 <p><strong>Critical thinking:</strong> Is this fair? What should change?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Word bank:</strong> <em>fair</em> · <em>share</em> · <em>respect</em></p>
@@ -107,7 +128,7 @@
 <div class="part">
 <h2>Part 4 – When plans change <span class="time">(about 5 minutes)</span></h2>
 <p>Plans can <strong>change</strong>. We stay calm, talk, and make a new plan together.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> It rains on the day of the school trip.</div>
+<div class="scenario-box"><strong>Real-life scenario:</strong> The class plans a digital poster outdoors, but it rains on the day they planned to take photos.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> What can the class do?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong></p>
@@ -116,10 +137,10 @@
 <li><strong>Circle</strong> the helpful reaction: Make a new plan · Blame someone</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – Plan for everyone <span class="time">(about 5 minutes)</span></h2>
 <p>A good plan makes sure all feel included.</p>
-<p><strong>Do this:</strong> Draw a poster for a plan where everyone helps.</p>
+<p><strong>Do this:</strong> Draw a plan poster for four fictional classmates making a digital poster. Show four fair jobs and one way to include someone who prefers writing ideas.</p>
 <div class="sketch-box"></div>
 <p>Write one rule for good group planning.</p>
 <p><span class="fill-line"></span></p>

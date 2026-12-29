@@ -14,7 +14,7 @@
 ### Social
 - I recognize that skills develop.
 - I value different strengths.
-- I ask for useful feedback.
+- I choose useful feedback.
 - I support safer practice.
 - I plan inclusive learning.
 

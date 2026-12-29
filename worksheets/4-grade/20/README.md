@@ -5,10 +5,10 @@
 ## Learning objectives
 
 ### Technical
-- I can define a problem and goal.
+- I can identify a clear goal.
 - I can break a task into steps.
 - I can order dependent steps.
-- I can test and fix a solution.
+- I can trace a solution and plan for an unknown case.
 - I can create a clear algorithm.
 
 ### Social
@@ -16,7 +16,7 @@
 - I can write fair steps.
 - I can build in a way to ask for help.
 - I can avoid collecting unnecessary personal data.
-- I can improve a plan with feedback.
+- I can plan a question to collect feedback.
 
 ## Files
 

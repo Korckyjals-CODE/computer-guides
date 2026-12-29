@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Digital **protection** includes choices about information, trust and safety. Your choices can affect those around you.
+**What you will learn:** Digital **protection** means keeping your information, devices and other people safe. A message can be copied or sent to others. Choose carefully what you share.
 
 **Do this:**
 
@@ -31,13 +31,15 @@
 
 2. Why should people choose carefully what information they share?
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 2 – Who can you trust? (about 5 minutes)
 
-People online may not be who they claim to be. Even familiar people may accidentally share information. Use personal details only for legitimate reasons with appropriate adult guidance.
+A person online may say they are someone else. Even familiar people might accidentally send your information to others. Keep passwords private. Share other personal details only when needed, with trusted adult guidance.
 
 **Do this:**
 
@@ -45,13 +47,15 @@ People online may not be who they claim to be. Even familiar people may accident
 
 2. Explain why sharing a school name may be risky.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 3 – When friends ask for a password (about 5 minutes)
 
-Sharing a password can let another person use your account or expose the password accidentally. Saying no does not mean you are a bad friend.
+A **password** is a secret word or code for your account (your space in an app). If another person knows it, they could use your account or send the password to someone else. Saying no is okay even to friends.
 
 **Do this:**
 
@@ -67,7 +71,7 @@ Sharing a password can let another person use your account or expose the passwor
 
 ## Part 4 – Protecting others (about 5 minutes)
 
-Listen when a friend asks for help. Avoid spreading rumors or clicking suspicious messages. Tell a trusted adult when needed.
+Listen when a friend asks for help. A **rumor** is a story that may not be true. Do not spread it. A prize message may be made up to get you to click. Show worrying messages privately to a trusted adult.
 
 **Do this:**
 
@@ -83,19 +87,19 @@ Listen when a friend asks for help. Avoid spreading rumors or clicking suspiciou
 
 ## Part 5 – Your choices matter (about 5 minutes)
 
-You need not share private information to be a good friend. Safe choices can set an example.
+You do not need to share a password to be a good friend. Suggest a way to play together with separate accounts. When a friend sees you protect your account, they may do the same.
 
 **Do this:**
 
-1. Write two respectful ways to refuse a request for a password, including a safe alternative such as playing with separate accounts.
+1. Write two short, kind replies to a pretend friend asking for a password. In each reply, say no and offer a safe way to play together.
 
-   ```
-   +-------------------------------------------+
-   |                                           |
-   |                                           |
-   |                                           |
-   +-------------------------------------------+
-   ```
+   Reply 1: ________________________________________________________
+
+   ________________________________________________________
+
+   Reply 2: ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -107,8 +111,10 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I understand why sharing passwords is risky.
 - [ ] I say no kindly.
 - [ ] I help others stay safe.
-- [ ] I explain how safe choices influence others.
+- [ ] I can suggest a safe alternative to sharing a password.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Protection (Social). Central topic: Protection. Main technology area: Protection and digital citizenship.*

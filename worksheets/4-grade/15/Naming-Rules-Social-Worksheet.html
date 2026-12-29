@@ -39,7 +39,28 @@
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
       @page { size: letter; margin: 0.5in; }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}
+ .intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}
+ li{margin:3px 0}.fill-line{min-height:23px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:40%}
+ td:has(.fill-line) .fill-line{min-height:23px}
+ .sketch-box{min-height:220px}
+ .checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}
+ .footer{margin-top:9px}
+ .closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}th,td{padding:4px;overflow-wrap:anywhere}}
+</style>
 </head>
 <body>
 
@@ -88,20 +109,20 @@
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Fairness <span class="time">(about 5 minutes)</span></h2>
-<p>Rules should be <strong>fair</strong>. They should work for everyone, including people who are new.</p>
+<p>Rules should be <strong>fair</strong> (work for all), clear (easy to understand), and flexible (can change when needs change).</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> A rule says all names must be in a language one student cannot read.</div>
-<p><strong>Critical thinking:</strong> Is this fair? Why or why not?</p>
-<p><span class="fill-line"></span></p>
+<p><strong>Critical thinking:</strong> Is this fair? Suggest one change that helps the student.</p>
+<p><span class="fill-line"></span><span class="fill-line"></span></p>
 <p><strong>Word bank:</strong> Fair · Clear · Flexible</p>
 <p><strong>Do this:</strong> Fill in the best word.</p>
 <table>
 <thead><tr><th>Sentence</th><th>Word</th></tr></thead>
 <tbody>
-<tr><td>Rules should be ...</td><td><span class="fill-line"></span></td></tr>
-<tr><td>They should be ...</td><td><span class="fill-line"></span></td></tr>
-<tr><td>They should be ... when needs change</td><td><span class="fill-line"></span></td></tr>
+<tr><td>Rules that work for everyone are ...</td><td><span class="fill-line"></span></td></tr>
+<tr><td>Rules that are easy to understand are ...</td><td><span class="fill-line"></span></td></tr>
+<tr><td>Rules that can change when needs change are ...</td><td><span class="fill-line"></span></td></tr>
 </tbody>
 </table>
 </div>
@@ -117,12 +138,12 @@
 <li><strong>Circle</strong> the best reminder: Gentle and helpful · Loud and angry</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – Team agreement <span class="time">(about 5 minutes)</span></h2>
 <p>Shared naming rules help a team coordinate its work, but should be clear to everyone.</p>
-<p><strong>Do this:</strong> Draw a team handshake or poster for naming rules.</p>
+<p><strong>Do this:</strong> A sample rule is Topic-Number, such as Nature-02. Make up a different naming rule for a fictional team. Draw a poster with a filename that follows your rule and one way to help a new member understand it.</p>
 <div class="sketch-box"></div>
-<p>Write what your team promises.</p>
+<p>Write the fictional team’s promise.</p>
 <p><span class="fill-line"></span></p>
 </div>
 <div class="part checklist-wrapper">

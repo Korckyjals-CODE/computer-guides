@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Signals can alert people or share information. Their meaning must be clear to the audience. People may not all see, hear or interpret a signal in the same way.
+**What you will learn:** A **signal** is a sound, light, pattern or gesture that carries a message. People must understand its meaning. Not everyone can see, hear or understand the same signal.
 
 **Do this:**
 
@@ -35,11 +35,11 @@
 
 ## Part 2 – Choose signals for people (about 5 minutes)
 
-A sound can help someone who is not looking at a screen. A written notice or visual symbol can help someone who cannot hear. Some people need more than one channel.
+A sound can help someone who is not looking at a screen. A written notice or visual symbol can help someone who cannot hear. Some people need more than one way (channel) to get a message. A shape or label can explain a color.
 
 **Do this:**
 
-1. Suggest an additional signal.
+1. Write one additional signal for each row.
 
 | Situation | Additional signal |
 | --- | --- |
@@ -55,7 +55,7 @@ A signal and its meaning are different. A pattern becomes useful when the audien
 
 **Do this:**
 
-1. In a fictional game, a circle means Stop and a triangle means Continue. Fill the meaning.
+1. In a fictional game, a circle means Stop and a triangle means Continue. Write Stop or Continue in each row.
 
 | Signal | Meaning |
 | --- | --- |
@@ -64,31 +64,35 @@ A signal and its meaning are different. A pattern becomes useful when the audien
 
 2. Explain why the rule needs to be shared.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 4 – Check before deciding (about 5 minutes)
 
-A missed signal does not prove someone ignored it. A signal might be too faint, blocked or misunderstood. Ask respectfully if a person received the message.
+A missed signal does not prove someone ignored it. It may be too quiet, blocked or hard to understand. Ask respectfully whether the person got the message.
 
 **Do this:**
 
 1. Circle the helpful response: Blame them for ignoring you · Ask if they received the notice.
 
-2. Think: why should a warning have more than one accessible form?
+2. Write why a warning should use more than one form, such as sound and a written notice.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 5 – Create an inclusive sign (about 5 minutes)
 
-An accessible notice uses clear symbols, plain words and an alternative channel. It should communicate a useful action without exposing private information.
+An **accessible** notice helps different people understand. Use clear symbols, plain words and another way to get the message. Use no real names or private information.
 
 **Do this:**
 
-1. Draw a fictional classroom notice that says Quiet reading time. Include a symbol and a written message, and show one alternative for someone who cannot see it.
+1. Draw a classroom notice that says “Quiet reading time.” Add a symbol and show a second way to give the same message to someone who cannot see the sign (for example, a spoken reminder).
 
    ```
    +-------------------------------------------+
@@ -100,7 +104,9 @@ An accessible notice uses clear symbols, plain words and an alternative channel.
 
 2. Write one way to check that the audience understands.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -115,5 +121,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can design an accessible notice.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Signals (Social). Central topic: Signals. Main technology area: Signals, meaning and accessibility.*

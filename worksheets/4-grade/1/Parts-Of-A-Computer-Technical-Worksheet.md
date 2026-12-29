@@ -35,11 +35,11 @@
 
 ## Part 2 – Find the parts (about 5 minutes)
 
-The **processor** (CPU) follows instructions. Memory holds information currently being used. Storage keeps files after the power is off.
+The **processor** (CPU) follows instructions. Working memory (RAM) holds information currently being used. Storage keeps saved files after the power is off.
 
 **Do this:**
 
-1. Match the parts with their jobs.
+1. Circle the job of each part.
 
    | Part | Job |
    | --- | --- |
@@ -51,7 +51,7 @@ The **processor** (CPU) follows instructions. Memory holds information currently
 
 ## Part 3 – Outside and inside (about 5 minutes)
 
-A screen, keyboard and mouse can be outside the case. A processor and memory are inside, or built into a small device.
+In a typical desktop computer, the screen, keyboard and mouse are outside the case. The processor and memory are inside the case.
 
 **Do this:**
 
@@ -81,7 +81,7 @@ When you open a picture, the computer finds its file in storage, puts data into 
    | Find stored file | _____ |
    | Process instructions | _____ |
 
-2. Discuss or reflect: what if the screen does not display the picture?
+2. If no picture appears, write one observation to report. Do not open the computer case.
 
    _________________________
 
@@ -93,7 +93,7 @@ A simple block diagram represents parts by boxes connected with arrows. It is a 
 
 **Do this:**
 
-1. Draw boxes for keyboard, CPU, memory and screen. Connect keyboard to CPU to screen, with an arrow between memory and CPU.
+1. Draw boxes for keyboard, CPU, memory and screen. Draw arrows from keyboard to CPU and CPU to screen. Draw arrows in both directions between memory and CPU.
 
    ```
    +-------------------------------------------+
@@ -103,7 +103,9 @@ A simple block diagram represents parts by boxes connected with arrows. It is a 
    +-------------------------------------------+
    ```
 
-2. Write why the screen alone cannot follow a program.
+2. Write the different jobs of the CPU and the screen.
+
+   _________________________
 
    _________________________
 

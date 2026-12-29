@@ -21,23 +21,25 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** In a **digital scenario**, choices can affect other people as well as yourself. Consider permission, privacy, honesty and safety before acting.
+**What you will learn:** A **digital scenario** is a situation involving a device or online message. Your choices may affect other people. Ask before sharing another person’s photo, respect their answer and ask a trusted adult for guidance.
 
 **Do this:**
 
 1. A friend asks you to share someone else's photo. Explain what you should consider first.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 2 – Consent and privacy (about 5 minutes)
 
-Before sharing a picture, ask the person shown for permission, and seek adult guidance where needed. Do not share passwords or verification codes.
+Before sharing a photo, ask everyone shown. If anyone says no, do not share it. Ask a trusted adult for help. A **verification code** is a temporary secret code used to sign in. Never send it or a password to another person.
 
 **Do this:**
 
-1. Choose the safer response.
+1. Circle one safer response in each row.
 
 | Situation | Circle one |
 | --- | --- |
@@ -49,7 +51,7 @@ Before sharing a picture, ask the person shown for permission, and seek adult gu
 
 ## Part 3 – Pressure and fairness (about 5 minutes)
 
-A friend may pressure someone to use their account. Sharing account details makes it difficult to tell who made changes and can expose private information.
+A friend might ask to use your account. If you share your login (sign-in details), they could change your work and see private information. Use your own accounts and approved sharing instead.
 
 **Do this:**
 
@@ -65,7 +67,7 @@ A friend may pressure someone to use their account. Sharing account details make
 
 ## Part 4 – Support without blame (about 5 minutes)
 
-If a learner clicks an unexpected link, they may feel worried. Encourage them to tell a trusted adult quickly. Do not blame them or share the story for laughs.
+If a learner clicks an unexpected link, they may feel worried. Tell a trusted adult quickly so the adult can check whether information or a device is at risk. Do not blame the learner or pass the story around.
 
 **Do this:**
 
@@ -73,7 +75,9 @@ If a learner clicks an unexpected link, they may feel worried. Encourage them to
 
 2. Write why prompt reporting may help.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -83,7 +87,7 @@ When facing a difficult online situation, pause, check if it involves personal d
 
 **Do this:**
 
-1. Draw a decision guide with two possible situations and their safer responses. Explain how each response protects others.
+1. Make a two-part guide in the boxes. Situation 1: someone asks for a password. Situation 2: someone wants to share a photo without asking. Write or draw a safer response and a short reason for each. Do not use real names or details.
 
    ```
    +-------------------------------------------+
@@ -110,5 +114,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I compare safe actions.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on What Would You Do? Scenarios (Social). Central topic: What Would You Do? Scenarios. Main technology area: Responsible digital decisions.*

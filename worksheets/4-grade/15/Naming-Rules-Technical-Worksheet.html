@@ -39,7 +39,28 @@
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
       @page { size: letter; margin: 0.5in; }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}
+ .intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}
+ li{margin:3px 0}.fill-line{min-height:23px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:40%}
+ td:has(.fill-line) .fill-line{min-height:23px}
+ .sketch-box{min-height:220px}
+ .checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}
+ .footer{margin-top:9px}
+ .closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}th,td{padding:4px;overflow-wrap:anywhere}}
+</style>
 </head>
 <body>
 
@@ -73,11 +94,11 @@
 </div>
 <div class="part">
 <h2>Part 2 – Common naming rules <span class="time">(about 5 minutes)</span></h2>
-<p>Typical rules: use <strong>clear words</strong>, avoid <strong>spaces and symbols</strong> like / ? * : and use <strong>dashes or underscores</strong>. Keep names short.</p>
+<p>Our class uses <strong>clear words</strong> and <strong>dashes or underscores</strong> instead of spaces. Windows allows spaces, but not symbols such as / ? * : in a file name. Keep names short.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> A student saves “Project: Final?.docx”. The computer refuses the name.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> Which symbols caused the problem?</p>
 <p><span class="fill-line"></span></p>
-<p><strong>Do this:</strong> Circle <strong>Allowed</strong> or <strong>Not allowed</strong>.</p>
+<p><strong>Do this:</strong> Circle <strong>Allowed</strong> or <strong>Not allowed</strong> by the class rule above.</p>
 <table>
 <thead><tr><th>Name</th><th>Allowed?</th></tr></thead>
 <tbody>
@@ -88,13 +109,13 @@
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Order with numbers <span class="time">(about 5 minutes)</span></h2>
-<p>Numbers at the start sort files in order. Use <strong>01, 02, 03</strong> so 10 does not come before 2.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> Files named 1, 2, 10 appear in the order 1, 10, 2.</div>
+<p>Some apps sort names character by character, so 10 may come before 2. For up to 99 files, use two digits at the start, such as <strong>01, 02, 03</strong>.</p>
+<div class="scenario-box"><strong>Real-life scenario:</strong> In an app that sorts character by character, files named 1, 2, 10 appear in the order 1, 10, 2.</div>
 <p><strong>Critical thinking:</strong> How would 01, 02, 10 fix it?</p>
 <p><span class="fill-line"></span></p>
-<p><strong>Word bank:</strong> <em>01</em> · <em>02</em> · <em>10</em></p>
+<p><strong>Word bank:</strong> <em>01</em> · <em>02</em> · <em>03</em></p>
 <p><strong>Do this:</strong> Write the right number for each step.</p>
 <table>
 <thead><tr><th>Step</th><th>Number</th></tr></thead>
@@ -107,7 +128,7 @@
 </div>
 <div class="part">
 <h2>Part 4 – Dates and versions <span class="time">(about 5 minutes)</span></h2>
-<p>Many rules add a <strong>date</strong> like 2026-11-30 and a <strong>version</strong> like v2. The most recent file is then easy to spot.</p>
+<p>Many rules add a <strong>date</strong> like 2026-11-30 and a <strong>version</strong> like v2. If the same date format and rising version numbers are used consistently, the most recent version is easier to spot.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> Ana has Essay-final, Essay-final2 and Essay-really-final.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> Which naming rule could help?</p>
 <p><span class="fill-line"></span></p>
@@ -117,10 +138,10 @@
 <li><strong>Circle</strong> the clearer name: Essay-v2 · Essay-really-final</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – Rule poster <span class="time">(about 5 minutes)</span></h2>
 <p>Naming rules help a computer and its users identify files consistently. A simple pattern makes a collection easier to sort.</p>
-<p><strong>Do this:</strong> Draw a poster with three naming rules.</p>
+<p><strong>Do this:</strong> Draw a poster with three naming rules. Show a sample filename that follows your rules.</p>
 <div class="sketch-box"></div>
 <p>Write which rule helps you most.</p>
 <p><span class="fill-line"></span></p>

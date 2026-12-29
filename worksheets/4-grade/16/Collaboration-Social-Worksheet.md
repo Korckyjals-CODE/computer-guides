@@ -1,12 +1,12 @@
 # Collaboration: Social Worksheet
 
-**Grade 4 · Worksheet · About 25 minutes**  
+**Grade 4 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -35,7 +35,7 @@
 
 ## Part 2 – Listening (about 5 minutes)
 
-Teammates **listen** to each other. Every idea has value.
+Teammates **listen** to each other. Listen to every idea before deciding which one fits the goal.
 
 **Real-life scenario:** One student always talks and the others stay silent.
 
@@ -56,9 +56,9 @@ _________________________________________
 
 ## Part 3 – Sharing the work (about 5 minutes)
 
-The work is divided **fairly**. Everyone does a part.
+Work is divided **fairly**. Share the tasks so each person contributes, with help or more time when needed.
 
-**Real-life scenario:** One student does all the work.
+**Real-life scenario:** In a shared digital poster, one student does all the work and the others have no jobs.
 
 **Critical thinking:** Why is it unfair?
 
@@ -71,8 +71,8 @@ _________________________________________
 | Sentence | Word |
 |---|---|
 | Each member does a ... | _____ |
-| The work is ... equally | _____ |
-| It is ... to all | _____ |
+| We ... the work fairly | _____ |
+| A plan that works for everyone is ... | _____ |
 
 ---
 
@@ -100,10 +100,10 @@ _________________________________________
 
 A **team promise** is a short agreement about listening, sharing work, and being kind during conflict.
 
-**Do this:** Draw a team promise poster.
+**Do this:** Draw a team promise poster for a shared digital project. Include listening and fair jobs.
 
 ```
-(Draw here)
+
 ```
 
 Write one promise.
@@ -119,7 +119,7 @@ _________________________
 - [ ] I **listen** to teammates.
 - [ ] I do my **fair part**.
 - [ ] I stay **calm** in disagreements.
-- [ ] I value every **idea**.
+- [ ] I can invite quiet classmates to share ideas.
 - [ ] I can make a team promise.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

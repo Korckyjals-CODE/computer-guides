@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Storage** keeps saved files after the power is off. A file is stored information, such as a picture or story. Folders help organize files.
+**What you will learn:** **Storage** keeps saved files after the power is off. Working memory (RAM) holds data being used; unsaved changes in RAM may be lost when power goes off. A file is stored information, such as a picture or story. Folders help organize files.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Files and folders (about 5 minutes)
 
-A folder groups files. Names should help a person find the right file. A file extension may help show its type, such as .png for an image.
+A folder groups files. Names should help a person find the right file. A file extension is the ending of a filename. In these examples, .docx is a document, .png an image and .mp3 a sound file.
 
 **Do this:**
 
@@ -51,11 +51,11 @@ A folder groups files. Names should help a person find the right file. A file ex
 
 ## Part 3 – Storage size (about 5 minutes)
 
-Storage capacity measures how much information fits. In a simple example, each image uses 2 MB. A device has 10 MB free.
+Storage capacity measures how much information fits. MB (megabyte) is a unit of storage size. In this example, each image uses 2 MB and a device has 10 MB free. Subtract 2 MB for each saved image.
 
 **Do this:**
 
-1. Calculate free space after saving images.
+1. Calculate free space after saving the total number of images in each row. Start with 10 MB in each row.
 
    | Images saved | Space remaining (MB) |
    | --- | --- |
@@ -73,7 +73,7 @@ Saving keeps a file. Give it a clear name, select a folder and reopen it to chec
 
 1. Circle the useful action: Close without saving · Save and check the file.
 
-2. Discuss or reflect: why is finding the file again important?
+2. Write one reason to reopen a saved file.
 
    _________________________
 
@@ -85,7 +85,7 @@ A good folder structure groups related files and avoids unclear names. Decide wh
 
 **Do this:**
 
-1. Draw a folder tree for School with Stories, Images and Music. Place one example filename under each folder.
+1. Draw a box labeled School with three branches to boxes labeled Stories, Images and Music. Place one example filename under each folder.
 
    ```
    +-------------------------------------------+
@@ -105,7 +105,7 @@ A good folder structure groups related files and avoids unclear names. Decide wh
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can distinguish storage and memory.
+- [ ] I can identify stored files and unsaved changes.
 - [ ] I can identify files and folders.
 - [ ] I can compare storage amounts.
 - [ ] I can explain saving and checking.

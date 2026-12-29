@@ -40,6 +40,6 @@
 
 - I can give respectful feedback.
 
-- I can include teammates in trials.
+- I can choose a useful response to a test result.
 
 - I can plan a safe retry.

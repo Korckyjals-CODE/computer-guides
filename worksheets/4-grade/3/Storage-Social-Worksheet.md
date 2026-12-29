@@ -27,7 +27,7 @@
 
 1. Circle a responsible action: Delete a classmate's folder · Ask before changing shared files.
 
-2. Name a file that belongs to you.
+2. Name a type of file someone might keep for their own work. Do not use a real filename.
 
    _________________________
 
@@ -51,7 +51,7 @@ A meaningful file name helps others find shared work when they are authorized. F
 
 ## Part 3 – Share safely (about 5 minutes)
 
-A saved file can be copied and shared, but ask before sharing someone else's data. Keep private files in suitable storage and do not open unknown devices without permission.
+A saved file can be copied and shared, but ask before sharing someone else's data. Keep private files in storage only authorized people can open. If you find an unknown USB drive, do not plug it in; tell an adult.
 
 **Do this:**
 
@@ -71,7 +71,7 @@ A backup is an extra authorized copy kept to help restore a file if the original
 
 1. Circle the better backup plan: Make an approved copy and test it · Assume saving once can never fail.
 
-2. Discuss or reflect: why should a backup of private work also be protected?
+2. Write one reason a backup of private work also needs access protection.
 
    _________________________
 
@@ -83,7 +83,7 @@ A shared folder works better with clear names, agreed permissions and a plan for
 
 **Do this:**
 
-1. Draw a folder plan for a fictional club with shared posters and private drafts. Mark where permission is needed.
+1. Draw two labeled folders for a fictional club: Shared posters and Private drafts. Mark which people may open each folder; use role names, not real names.
 
    ```
    +-------------------------------------------+

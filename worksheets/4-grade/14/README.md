@@ -26,10 +26,10 @@
 ### Technical worksheet
 
 - What **file organization** is.
-- Make **subfolders**.
+- Draw a folder tree with **subfolders**.
 - Write **clear names**.
-- **find** files fast.
-- Clean up old files.
+- Use a path to **find** a file.
+- Keep files tidy safely.
 
 ### Social worksheet
 

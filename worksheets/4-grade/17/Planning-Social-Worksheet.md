@@ -1,12 +1,12 @@
 # Planning: Social Worksheet
 
-**Grade 4 · Worksheet · About 25 minutes**  
+**Grade 4 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -35,7 +35,7 @@
 
 ## Part 2 – Plan together (about 5 minutes)
 
-When we plan as a group, everyone shares ideas. Quiet students also have good ideas.
+An inclusive plan gives everyone a way to share ideas, by speaking or writing. Quiet students also have good ideas.
 
 **Real-life scenario:** A group plans a class party. One student never speaks.
 
@@ -57,7 +57,7 @@ _________________________________________
 
 A fair plan gives each person a **job** that fits them and shares the work.
 
-**Real-life scenario:** In a team, Diego gets all the hard tasks.
+**Real-life scenario:** In a team, Diego gets all the hard tasks without agreeing and cannot finish them alone.
 
 **Critical thinking:** Is this fair? What should change?
 
@@ -79,7 +79,7 @@ _________________________________________
 
 Plans can **change**. We stay calm, talk, and make a new plan together.
 
-**Real-life scenario:** It rains on the day of the school trip.
+**Real-life scenario:** The class plans a digital poster outdoors, but it rains on the day they planned to take photos.
 
 **Discuss with a partner or reflect in writing:** What can the class do?
 
@@ -99,10 +99,10 @@ _________________________________________
 
 A good plan makes sure all feel included.
 
-**Do this:** Draw a poster for a plan where everyone helps.
+**Do this:** Draw a plan poster for four fictional classmates making a digital poster. Show four fair jobs and one way to include someone who prefers writing ideas.
 
 ```
-(Draw here)
+
 ```
 
 Write one rule for good group planning.

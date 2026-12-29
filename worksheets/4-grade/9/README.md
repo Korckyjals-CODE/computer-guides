@@ -9,7 +9,7 @@
 - I can identify an input.
 - I can describe a rule.
 - I can predict an output.
-- I can test and improve a rule.
+- I can choose a test and a safe response.
 
 ### Social
 - I can describe a benefit of automation.

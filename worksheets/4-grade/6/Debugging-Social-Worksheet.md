@@ -33,7 +33,7 @@
 
 ## Part 2 – Evidence first (about 5 minutes)
 
-A file is missing. The evidence may be that it was not in the expected folder. We do not yet know who caused the problem.
+A file named Poster.png is not in the Pictures folder where it should be. Evidence is what we observe. A possible explanation is a guess to check, such as a different folder. We do not yet know the cause.
 
 **Do this:**
 
@@ -61,11 +61,13 @@ A file is missing. The evidence may be that it was not in the expected folder. W
 
 ## Part 4 – Test a change (about 5 minutes)
 
-If a group changes a naming rule, testing with a sample file shows whether the new rule is easier to use.
+A group makes a naming rule: every poster file must start with Poster and end with .png. Testing sample names shows whether the rule works.
 
 **Do this:**
 
-1. Propose one sample filename and a check to see if it follows a fictional clear naming rule.
+1. Write a sample filename. Check whether it starts with Poster and ends with .png. Write Pass or Fix.
+
+   _________________________
 
    _________________________
 
@@ -75,7 +77,7 @@ If a group changes a naming rule, testing with a sample file shows whether the n
 
 ## Part 5 – Support a fix (about 5 minutes)
 
-Good troubleshooting with friends includes a clear observation, a respectful suggestion and a final check.
+Troubleshooting means finding a problem and trying a fix. With friends, give a clear observation, a respectful suggestion and a final check.
 
 **Do this:**
 
@@ -98,7 +100,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can treat mistakes as learning.
 - [ ] I can distinguish evidence and blame.
 - [ ] I can give specific feedback.
-- [ ] I can test a changed process.
+- [ ] I can test whether a filename follows a rule.
 - [ ] I can help someone revise a plan.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

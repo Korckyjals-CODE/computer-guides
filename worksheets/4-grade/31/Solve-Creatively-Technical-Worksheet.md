@@ -65,8 +65,8 @@ A **criterion** is a feature used to judge an idea. Here the goal is finding ite
 
 | Design | Words or pictures? | Separate spaces? |
 | --- | --- | --- |
-| Colored bin with no label | _____ | _____ |
-| One box with picture label | _____ | _____ |
+| One undivided bin with color only | _____ | _____ |
+| One undivided box with a picture label | _____ | _____ |
 | Divided box, words and pictures | _____ | _____ |
 
 2. Choose a design and explain why it meets both criteria.
@@ -97,7 +97,7 @@ A reading corner needs a simple system so a new learner can find and return book
 
 **Do this:**
 
-1. Draw a design with two helpful features. Label them. Write how to test it with five fictional book examples.
+1. Draw a design with two helpful features. Label them. Below your drawing, write how you would test it with five pretend books. For example, check how many books you can locate in ten seconds.
 
    ```
    +-------------------------------------------+
@@ -106,6 +106,8 @@ A reading corner needs a simple system so a new learner can find and return book
    |                                           |
    +-------------------------------------------+
    ```
+
+   _________________________
 
 2. Explain how the test could guide a revision.
 

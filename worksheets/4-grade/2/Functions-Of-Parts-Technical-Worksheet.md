@@ -35,11 +35,11 @@
 
 ## Part 2 – Match component functions (about 5 minutes)
 
-Internal parts and external devices have different tasks. They cooperate to complete a program.
+The CPU follows instructions. Storage keeps saved files. A monitor shows results, and a keyboard enters letters. The parts work together.
 
 **Do this:**
 
-1. Write the part for each job.
+1. Write CPU, storage, monitor or keyboard for each job.
 
    | Job | Part |
    | --- | --- |
@@ -60,7 +60,7 @@ RAM holds information needed right now. When power is off, RAM normally loses it
 
    | Item | RAM or storage? |
    | --- | --- |
-   | An unsaved document being edited | _____ |
+   | Current unsaved changes being edited | _____ |
    | A saved photo | _____ |
    | Current drawing data used by a running program | _____ |
 
@@ -68,7 +68,7 @@ RAM holds information needed right now. When power is off, RAM normally loses it
 
 ## Part 4 – Follow an action (about 5 minutes)
 
-When using a word processor, the keyboard sends keystrokes, the program handles them, and the display shows the words. If you save, storage keeps the file.
+In this writing app, the keyboard sends keystrokes, the CPU processes them for the program, and the display shows letters. When you save, storage keeps the file.
 
 **Do this:**
 
@@ -81,7 +81,7 @@ When using a word processor, the keyboard sends keystrokes, the program handles 
    | Save file | _____ |
    | Process letters | _____ |
 
-2. Discuss or reflect: which job would still be unfinished if you typed but did not save?
+2. If you type but do not save, which part has not kept the new file?
 
    _________________________
 
@@ -103,7 +103,7 @@ A diagram can label parts with verbs such as enter, process, display and save.
    +-------------------------------------------+
    ```
 
-2. Write which part performs each action in your picture.
+2. Write which part keeps the file after you save.
 
    _________________________
 
@@ -117,7 +117,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can explain input and output.
 - [ ] I can distinguish current and saved data.
 - [ ] I can trace a simple action.
-- [ ] I can compare parts.
+- [ ] I can show four component functions in a diagram.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

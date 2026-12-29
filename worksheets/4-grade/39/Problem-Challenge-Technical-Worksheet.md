@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **problem challenge** asks for a solution within clear rules or limits. Computers can follow rules to solve smaller steps. A criterion tells what a successful result must meet.
+**What you will learn:** A **problem challenge** asks for a solution within clear rules or limits. Computers can follow rules to solve smaller steps. A **criterion** tells what a successful result must meet.
 
 **Do this:**
 
@@ -33,7 +33,7 @@
 
 ## Part 2 – Compare options (about 5 minutes)
 
-A row has five positions: 1, 2, 3, 4, 5. Start at 1 and finish at 5. R moves one position right, L moves one left. A route should stay within the row and use the fewest moves.
+A row has five positions: 1, 2, 3, 4, 5. Start at 1 and finish at 5. R moves one position right, L moves one left. A route should stay within the row and use the fewest moves. For example, from 1, R then R takes you to 2 and then 3 (two moves).
 
 **Do this:**
 

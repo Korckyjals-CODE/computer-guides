@@ -52,6 +52,27 @@
     }
 
   @media print { .closing-block { break-inside: avoid; page-break-inside: avoid; } }
+@media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}
+ .intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}
+ li{margin:3px 0}.fill-line{min-height:23px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:40%}
+ td:has(.fill-line) .fill-line{min-height:23px}
+ .sketch-box{min-height:220px}
+ .checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}
+ .footer{margin-top:9px}
+ .closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}th,td{padding:4px;overflow-wrap:anywhere}}
 </style>
 </head>
 <body>
@@ -81,7 +102,7 @@
 <p><strong>Do this:</strong></p>
 <ol>
 <li><strong>Name one action</strong> you do often on a computer (copy, paste, undo, save…).<br><span class="fill-line"></span></li>
-<li><strong>Circle</strong> what a shortcut uses: Key combinations · Only the mouse forever · Food wrappers</li>
+<li><strong>Circle</strong> what a shortcut uses: Key combinations · Only menus · Only the mouse</li>
 </ol>
 </div>
 <div class="part">
@@ -99,9 +120,9 @@
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Common school shortcuts <span class="time">(about 5 minutes)</span></h2>
-<p>Useful starters: <strong>Ctrl+C</strong> copy, <strong>Ctrl+V</strong> paste, <strong>Ctrl+X</strong> cut, <strong>Ctrl+Z</strong> undo, <strong>Ctrl+S</strong> save. (On Mac, Cmd often replaces Ctrl.)</p>
+<p>In many Windows apps: <strong>Ctrl+C</strong> copies selected content; <strong>Ctrl+V</strong> pastes it; <strong>Ctrl+X</strong> cuts (removes and keeps it for pasting); <strong>Ctrl+Z</strong> undoes a recent change; <strong>Ctrl+S</strong> saves. On Mac, Cmd often replaces Ctrl.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> Luis deletes a paragraph by mistake. He presses Ctrl+Z and the paragraph returns.</div>
 <p><strong>Critical thinking:</strong> When would Undo be safer than retyping everything?</p>
 <p><span class="fill-line"></span></p>
@@ -111,7 +132,7 @@
 <thead><tr><th>Shortcut idea</th><th>Action (from word bank)</th></tr></thead>
 <tbody>
 <tr><td>Ctrl+C</td><td><span class="fill-line"></span></td></tr>
-<tr><td>Ctrl+V</td><td><span class="fill-line"></span></td></tr>
+<tr><td>Ctrl+V</td><td><span class="fill-line"></span></td></tr><tr><td>Ctrl+X</td><td><span class="fill-line"></span></td></tr>
 <tr><td>Ctrl+Z</td><td><span class="fill-line"></span></td></tr>
 <tr><td>Ctrl+S</td><td><span class="fill-line"></span></td></tr>
 </tbody>
@@ -119,17 +140,17 @@
 </div>
 <div class="part">
 <h2>Part 4 – Select, then shortcut <span class="time">(about 5 minutes)</span></h2>
-<p>Many shortcuts need a <strong>selection</strong> first. Click-drag or Shift+arrow to highlight text, then copy or cut. Shortcuts on empty selection may do nothing useful.</p>
+<p>Many shortcuts need a <strong>selection</strong> first. Drag across text while holding the left mouse button, or hold Shift and press an arrow key, to highlight text. Then copy or cut. Shortcuts on empty selection may do nothing useful.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> Noor presses Ctrl+C with nothing highlighted. Nothing useful copies. She selects a sentence, then Ctrl+C works.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> What should you check before pressing Copy?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong></p>
 <ol>
-<li><strong>Write the two-step order:</strong> (1) ________ (2) press the shortcut.<br><span class="fill-line"></span></li>
+<li><strong>Write the first step:</strong> What must you do before pressing Ctrl+C?<br><span class="fill-line"></span></li>
 <li><strong>Circle</strong> the better habit: Select text first · Mash Ctrl+C hoping something happens</li>
 </ol>
 </div>
-<div class="closing-block">
+<div class="closing-block page-start">
 <div class="part">
 <h2>Part 5 – Shortcut cheat card <span class="time">(about 5 minutes)</span></h2>
     <p>A shortcut card connects a key combination with its action so you can choose safely.</p>
@@ -144,7 +165,7 @@
 <ul class="checklist">
 <li>□ I know a <strong>shortcut</strong> is a key combination for a quick job.</li>
 <li>□ I know <strong>modifier keys</strong> work with other keys.</li>
-<li>□ I can match common shortcuts (copy, paste, undo, save).</li>
+<li>□ I can match common shortcuts (copy, paste, cut, undo, save).</li>
 <li>□ I <strong>select</strong> text before many edit shortcuts.</li>
 <li>□ I can make a small cheat card.</li>
 </ul>

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Collaboration** means working with other people on a shared goal. Digital collaboration may use approved shared files, comments and role-based access. A paper plan can model these steps.
+**What you will learn:** **Collaboration** means working with other people on a shared goal. Digital collaboration may use approved shared files, comments and different **permissions** (what people are allowed to do) for different **roles** (jobs). A paper plan can model these steps.
 
 **Do this:**
 
@@ -33,7 +33,7 @@
 
 ## Part 2 – Shared files and access (about 5 minutes)
 
-A shared file can have different permissions. View allows reading, edit allows changing, and no access restricts access. Use only the permission needed.
+A shared file can have different permissions. View allows reading, Edit allows changing, and No access means the person cannot open the file. Use only the permission needed.
 
 **Do this:**
 
@@ -41,7 +41,7 @@ A shared file can have different permissions. View allows reading, edit allows c
 
 | Role | Circle one |
 | --- | --- |
-| Teacher reviewing a draft | View / Edit |
+| Teacher who only needs to read a draft | View / Edit |
 | Teammate revising text | View / Edit |
 | Unknown outsider | No access / Edit |
 
@@ -83,11 +83,11 @@ Two teammates edit the same sentence differently. The team should compare both c
 
 ## Part 5 – Collaborative workflow (about 5 minutes)
 
-A fictional group creates a class guide. One member drafts it, another adds pictures, and a reviewer provides feedback before the group marks it final.
+A fictional group creates a class guide. One member drafts it, another adds pictures, and a reviewer gives comments to improve the guide before the group marks it final.
 
 **Do this:**
 
-1. Draw a workflow with roles, a version label, feedback and one review step before finalizing.
+1. Draw a **workflow** (order of tasks) with roles, a version label, comments from the reviewer and one review step before marking the guide final.
 
    ```
    +-------------------------------------------+
@@ -107,8 +107,8 @@ A fictional group creates a class guide. One member drafts it, another adds pict
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I explain collaboration.
-- [ ] I identify shared files and roles.
+- [ ] I identify a benefit of planning roles.
+- [ ] I match access permissions to roles.
 - [ ] I understand version labels.
 - [ ] I resolve conflicting changes respectfully.
 - [ ] I plan collaborative workflow.

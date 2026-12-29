@@ -5,7 +5,7 @@
 ## Learning objectives
 
 ### Technical
-- I can distinguish a rule from a permission.
+- I can identify an action blocked by a permission.
 - I can identify read and edit access.
 - I can describe a backup.
 - I can explain safe access changes.
@@ -16,7 +16,7 @@
 - I can identify unfair access.
 - I can respect consent.
 - I can suggest a fair consequence.
-- I can revise a digital agreement.
+- I can create a digital agreement with reasons.
 
 ## Files
 

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Payments** should be understood and authorized before money is spent. Digital purchases sometimes include additional fees or repeated charges. All examples here are imaginary.
+**What you will learn:** **Payments** are money paid for something. A trusted adult must approve a real purchase before money is spent. Digital purchases sometimes include extra **fees** (extra costs) or repeated charges. All examples here are imaginary.
 
 **Do this:**
 
@@ -52,7 +52,7 @@ A fictional app costs $6 once. Another costs $2 each month. For three months, th
 
 ## Part 3 – Protect payment details (about 5 minutes)
 
-Do not send card details, passwords or verification codes in chats. Ask a trusted adult before real purchases, and use only the intended official checkout with permission.
+Do not send card details, passwords or verification codes in chats. Ask a trusted adult before real purchases, and use only the official **checkout** (payment screen) with permission.
 
 **Do this:**
 

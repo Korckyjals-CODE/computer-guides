@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Algorithms can help organize decisions. People choose their rules, so people must also check the results.
+**What you will learn:** An algorithm is a list of steps for a task. Algorithms can help organize decisions. People choose their rules, so people must also check the results.
 
 **Do this:**
 
@@ -45,11 +45,15 @@ A library queue uses first arrival, first service. A clear rule helps people kno
 
 ## Part 3 – Compare procedures (about 5 minutes)
 
-Two rules may aim at different goals: first arrival prioritizes waiting time; shortest tasks first may finish more tasks quickly.
+Two rules may aim at different goals. First arrival serves whoever arrived first. Shortest tasks first serves the student whose task takes least time. A, B and C arrived in that order; their tasks take 10, 2 and 5 minutes. All three are waiting before service starts. Finish each task before serving the next student.
 
 **Do this:**
 
-1. Compare the two rules for three students waiting for a shared computer. Write a benefit of each.
+1. Write the order for each rule. Write one benefit of each rule.
+
+   _________________________
+
+   _________________________
 
    _________________________
 
@@ -59,7 +63,7 @@ Two rules may aim at different goals: first arrival prioritizes waiting time; sh
 
 ## Part 4 – Check fairness (about 5 minutes)
 
-A rule may not account for accessibility or a student with a special need. Fairness sometimes requires a justified exception.
+A rule may not account for different access needs. Imagine two computers, but only one has a large-text setting needed by a student. An agreed exception can reserve that computer while others use another.
 
 **Do this:**
 
@@ -77,7 +81,7 @@ A clear group procedure can combine a normal rule, a reasonable exception and a 
 
 **Do this:**
 
-1. Draw a decision map for assigning turns fairly. Include the rule, one transparent exception and a check of the outcome.
+1. Draw boxes and arrows for assigning turns: normal arrival rule, reserved accessible computer when needed, and a final check that all can participate.
 
    ```
    +-------------------------------------------+

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **skill** develops through learning, practice and feedback. A person may be good at one task and still be learning another.
+**What you will learn:** A **skill** develops through learning, practice and **feedback** (comments that help you improve). A person may be good at one task and still be learning another.
 
 **Do this:**
 
@@ -47,7 +47,7 @@ A learner may draw clear diagrams while another checks instructions carefully. B
 
 ## Part 3 – Helpful feedback (about 5 minutes)
 
-Describe what improved and what could improve next. Avoid judging people by one mistake.
+Helpful feedback can describe what improved and what could improve next. Avoid judging people by one mistake.
 
 **Do this:**
 
@@ -105,7 +105,7 @@ Put a ✓ in the box when the statement is true for you.
 
 - [ ] I recognize that skills develop.
 - [ ] I value different strengths.
-- [ ] I ask for useful feedback.
+- [ ] I choose useful feedback.
 - [ ] I support safer practice.
 - [ ] I plan inclusive learning.
 

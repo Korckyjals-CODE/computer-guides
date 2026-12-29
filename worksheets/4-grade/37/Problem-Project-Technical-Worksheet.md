@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **problem project** begins with a difficulty and aims to solve it. A goal describes the desired result. A criterion is a feature used to decide whether a solution meets the goal. Today you will design a paper supply locator.
+**What you will learn:** A **problem project** begins with a difficulty and aims to solve it. A **goal** describes the desired result. A **criterion** is a feature used to decide whether a solution meets the goal. Today you will design a paper supply locator.
 
 **Do this:**
 
@@ -41,9 +41,9 @@ A fictional team considers colored bins only, labels with pictures, and a random
 
 | Idea | Pictures or words? | Shows item location? |
 | --- | --- | --- |
-| Colored bins only | _____ | _____ |
-| Picture labels on shelves | _____ | _____ |
-| Random item list with no locations | _____ | _____ |
+| Bins marked only by color (no words, pictures or location list) | _____ | _____ |
+| Picture labels on the shelves where items belong | _____ | _____ |
+| List of item names with no shelf locations | _____ | _____ |
 
 2. Choose the idea meeting both criteria.
 
@@ -53,7 +53,7 @@ A fictional team considers colored bins only, labels with pictures, and a random
 
 ## Part 3 – Plan the design (about 5 minutes)
 
-A locator can use item pictures and shelf numbers. A clear design should show a location for each item.
+A **locator** is a guide to where things are. It can use item pictures and shelf numbers. A clear design should show a location for each item.
 
 **Do this:**
 
@@ -100,7 +100,7 @@ Create a paper supply locator with three labels and three locations. Include cle
    +-------------------------------------------+
    ```
 
-2. Write a test criterion for the finished design.
+2. Write a test criterion for the finished design, such as finding all three items within ten seconds.
 
    _________________________
 

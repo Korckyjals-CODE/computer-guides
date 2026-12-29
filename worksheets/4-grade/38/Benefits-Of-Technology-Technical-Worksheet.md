@@ -1,4 +1,4 @@
-# Benefits Of Technology: Technical Worksheet
+# Benefits of Technology: Technical Worksheet
 
 **Grade 4 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
@@ -33,7 +33,7 @@
 
 ## Part 2 – Kinds of benefits (about 5 minutes)
 
-A video call may help people communicate at a distance. A file search can help locate a document. A screen reader may help a person access text through speech.
+A video call may help people communicate at a distance. A file search can help locate a document. A **screen reader** is a tool that can read text aloud to a person who needs it.
 
 **Do this:**
 
@@ -49,7 +49,7 @@ A video call may help people communicate at a distance. A file search can help l
 
 ## Part 3 – Compare evidence (about 5 minutes)
 
-In a fictional task, a learner finds 4 of 6 library books in ten minutes before a search guide is added and 6 of 6 in ten minutes after it is added. This is a small trial.
+In a fictional task, a learner finds 4 of 6 library books in ten minutes before a search guide is added and 6 of 6 in ten minutes after it is added. This is a small trial with one learner. It does not tell us how every learner would do or whether other changes helped.
 
 **Do this:**
 
@@ -113,4 +113,4 @@ Put a ✓ in the box when the statement is true for you.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
-*Worksheet on Benefits Of Technology (Technical). Central topic: Benefits Of Technology. Main technology area: Technology benefits and evidence.*
+*Worksheet on Benefits of Technology (Technical). Central topic: Benefits of Technology. Main technology area: Technology benefits and evidence.*

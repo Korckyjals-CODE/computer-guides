@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **communication system** may include people, rules, tools and messages. It should help the intended audience understand information without exposing private details.
+**What you will learn:** A **communication system** may include people, rules, tools and messages. A **channel** is a way to send messages, such as a class noticeboard. It should help the **audience** (people who should receive the message) understand information without exposing private details.
 
 **Do this:**
 
@@ -47,7 +47,7 @@ Some people may not hear audio, see small text or read unfamiliar words easily. 
 
 ## Part 3 – Protect privacy (about 5 minutes)
 
-Information should be shared with the intended audience for a legitimate purpose. Private details should not be included in a public announcement.
+Information should be shared with the intended audience for a legitimate purpose. Private details should not be included in a public announcement. Before forwarding a private message, get permission from its sender and anyone whose private details are included. If they do not agree, do not forward it. Ask a trusted adult if unsure.
 
 **Do this:**
 
@@ -56,7 +56,7 @@ Information should be shared with the intended audience for a legitimate purpose
 | Situation | Circle one |
 | --- | --- |
 | Announce a room change | Share room and time / Share private student details |
-| Friend asks to forward a private message | Forward silently / Ask permission and adult guidance |
+| Friend asks to forward a private message | Forward silently / Get permission first |
 | A teacher gives approved class instructions | Use approved channel / Post passwords |
 
 ---
@@ -79,7 +79,7 @@ Two group members disagree about a message's wording. They can explain what they
 
 ## Part 5 – Plan a fair system (about 5 minutes)
 
-A fictional group needs to announce a library activity to all learners. Some may miss the spoken announcement. Use an approved channel and appropriate backup format.
+A fictional group needs to announce a library activity to all learners. Some may miss the spoken announcement. Use a school-approved channel and another format for people who miss the spoken message.
 
 **Do this:**
 

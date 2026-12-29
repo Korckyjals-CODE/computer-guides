@@ -6,14 +6,14 @@
 
 ### Technical
 - I can find a rule that fails.
-- I can describe an edge case.
+- I can identify an edge case.
 - I can change one rule at a time.
 - I can test an improvement.
 - I can explain what stayed the same.
 
 ### Social
 - I can identify a rule's purpose.
-- I can listen to feedback.
+- I can identify whose needs a rule might miss.
 - I can suggest a fair change.
 - I can test a rule on examples.
 - I can explain an improvement.

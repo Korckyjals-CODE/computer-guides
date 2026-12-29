@@ -1,12 +1,12 @@
 # Shortcuts: Technical Worksheet
 
-**Grade 4 · Worksheet · About 25 minutes**  
+**Grade 4 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -29,7 +29,7 @@
 
    _________________________
 
-2. **Circle** what a shortcut uses: Key combinations · Only the mouse forever · Food wrappers
+2. **Circle** what a shortcut uses: Key combinations · Only menus · Only the mouse
 
 ---
 
@@ -54,7 +54,7 @@ _________________________________________
 
 ## Part 3 – Common school shortcuts (about 5 minutes)
 
-Useful starters: **Ctrl+C** copy, **Ctrl+V** paste, **Ctrl+X** cut, **Ctrl+Z** undo, **Ctrl+S** save. (On Mac, Cmd often replaces Ctrl.)
+In many Windows apps: **Ctrl+C** copies selected content; **Ctrl+V** pastes it; **Ctrl+X** cuts (removes and keeps it for pasting); **Ctrl+Z** undoes a recent change; **Ctrl+S** saves. On Mac, Cmd often replaces Ctrl.
 
 **Real-life scenario:** Luis deletes a paragraph by mistake. He presses Ctrl+Z and the paragraph returns.
 
@@ -70,6 +70,7 @@ _________________________________________
 |---|---|
 | Ctrl+C | _____ |
 | Ctrl+V | _____ |
+| Ctrl+X | _____ |
 | Ctrl+Z | _____ |
 | Ctrl+S | _____ |
 
@@ -77,7 +78,7 @@ _________________________________________
 
 ## Part 4 – Select, then shortcut (about 5 minutes)
 
-Many shortcuts need a **selection** first. Click-drag or Shift+arrow to highlight text, then copy or cut. Shortcuts on empty selection may do nothing useful.
+Many shortcuts need a **selection** first. Drag across text while holding the left mouse button, or hold Shift and press an arrow key, to highlight text. Then copy or cut. Shortcuts on empty selection may do nothing useful.
 
 **Real-life scenario:** Noor presses Ctrl+C with nothing highlighted. Nothing useful copies. She selects a sentence, then Ctrl+C works.
 
@@ -87,7 +88,7 @@ _________________________________________
 
 **Do this:**
 
-1. **Write the two-step order:** (1) ________ (2) press the shortcut.
+1. **Write the first step:** What must you do before pressing Ctrl+C?
 
    _________________________
 
@@ -102,7 +103,7 @@ A shortcut card connects a key combination with its action so you can choose saf
 **Do this:** Draw a small cheat card with at least three shortcuts and what they do.
 
 ```
-(Draw here)
+
 ```
 
 **Star** the shortcut you want to practice most and write why.
@@ -117,7 +118,7 @@ _________________________
 
 - [ ] I know a **shortcut** is a key combination for a quick job.
 - [ ] I know **modifier keys** work with other keys.
-- [ ] I can match common shortcuts (copy, paste, undo, save).
+- [ ] I can match common shortcuts (copy, paste, cut, undo, save).
 - [ ] I **select** text before many edit shortcuts.
 - [ ] I can make a small cheat card.
 

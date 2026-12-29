@@ -8,7 +8,7 @@
 - I can describe a game goal.
 - I can choose actions and rules.
 - I can create a paper prototype.
-- I can define useful feedback.
+- I can choose feedback that tells a player what happened.
 - I can design a test.
 
 ### Social

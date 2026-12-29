@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **signal** is a changing physical quantity or pattern that carries information. Sound waves can carry a spoken message. Electrical signals and wireless signals can carry information between devices.
+**What you will learn:** A **signal** is a change or pattern that carries information. A ringing bell can tell us someone is at the door. Electrical signals in wires and wireless signals through the air can carry information between devices.
 
 **Do this:**
 
@@ -35,11 +35,11 @@
 
 ## Part 2 – Source, path and receiver (about 5 minutes)
 
-A source produces or sends a signal, a path carries it, and a receiver detects or interprets it. For example, a doorbell makes sound that travels through the air to a person's ears.
+A **source** sends the signal, a **path** carries it, and a **receiver** detects it. For example, a doorbell makes sound that travels through the air to a person's ears.
 
 **Do this:**
 
-1. Identify each role.
+1. Write Source, Path or Receiver in each row.
 
 | Item | Role |
 | --- | --- |
@@ -51,7 +51,7 @@ A source produces or sends a signal, a path carries it, and a receiver detects o
 
 ## Part 3 – Read a signal code (about 5 minutes)
 
-A code gives meaning to patterns. In a fictional notice system, one flash means Wait, two flashes mean Ready, and three flashes mean Help. This is a made-up rule for the exercise.
+A **code** gives meaning to patterns. In a fictional notice system, one flash means Wait, two flashes mean Ready, and three flashes mean Help. This is a made-up rule for the exercise.
 
 **Do this:**
 
@@ -71,13 +71,13 @@ A code gives meaning to patterns. In a fictional notice system, one flash means 
 
 ## Part 4 – Notice interference (about 5 minutes)
 
-Noise or interference can make a signal harder to receive. Loud background sound may cover a quiet announcement. We may need to repeat the message or use another channel.
+Noise or **interference** makes a signal harder to receive. Background noise may cover a quiet announcement. Bright sunlight may make a small light hard to see. We may need to repeat the signal, make it clearer or use another channel.
 
 **Do this:**
 
 1. Circle a likely interference: Quiet room · Loud background noise during a message.
 
-2. Think: what could make a visual warning easier to notice?
+2. Write one way to make a small warning light easier to notice in bright sunlight.
 
    _________________________
 
@@ -89,7 +89,7 @@ A diagram can show the source, the path, the receiver and the information. The r
 
 **Do this:**
 
-1. Draw a fictional warning sign system with a light source, a path, a receiver and a clear code. Add a second way to provide the same message.
+1. Use the made-up code in Part 3. Draw a flashing light as Source, an arrow through the air as Path, and a person as Receiver. Show three flashes (Help) and a second way to tell the person Help.
 
    ```
    +-------------------------------------------+
@@ -99,9 +99,11 @@ A diagram can show the source, the path, the receiver and the information. The r
    +-------------------------------------------+
    ```
 
-2. Write one way to test whether a person understands the signal.
+2. Write how you could check whether someone knows what three flashes mean.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -116,5 +118,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can model a signal system.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Signals (Technical). Central topic: Signals. Main technology area: Signals and the transmission of information.*

@@ -25,7 +25,7 @@
 
 **Do this:**
 
-1. Explain one rule useful for a group working on a digital poster.
+1. For example, take turns editing a shared poster. Write one useful digital rule and its reason.
 
    _________________________
 
@@ -37,7 +37,7 @@ If every group receives 15 minutes on the same device, they have equal scheduled
 
 **Do this:**
 
-1. A group of four shares 16 minutes equally. Calculate minutes per student.
+1. Four students share 16 minutes equally. Divide 16 by 4. Write minutes per student and circle the unequal plan: 4 minutes each · 10 minutes for one and 2 each for three.
 
    _________________________
 
@@ -49,7 +49,7 @@ Access to a picture is not permission to post it. Consent means a person freely 
 
 **Do this:**
 
-1. A person agrees that a photo may appear in class but not online. Write the permitted use and one use to avoid.
+1. A person and a trusted adult agree that a photo may appear in class but not online. Write the permitted use and one use to avoid.
 
    _________________________
 
@@ -59,11 +59,11 @@ Access to a picture is not permission to post it. Consent means a person freely 
 
 ## Part 4 – Handle rule violations (about 5 minutes)
 
-A response should stop harm and restore a safe situation. Embarrassing the person can make the problem worse.
+A response should stop harm and restore a safe situation. Stop editing, tell the responsible adult and check whether an approved earlier version exists. Do not embarrass the person.
 
 **Do this:**
 
-1. Suggest a fair response if someone changes a shared file without asking. Include how to restore work.
+1. A shared file was changed without permission. Write one respectful response and how to recover work if an earlier version exists.
 
    _________________________
 
@@ -77,15 +77,19 @@ Rules work better when students understand the reasons. A clear rule states acti
 
 **Do this:**
 
-1. Draw or write an agreement with three rules: access, respect and getting help. Include a reason for each.
+1. Write an agreement with three rules: taking turns, respecting others’ work and getting help. Give a short reason for each.
 
-   ```
-   +-------------------------------------------+
-   |                                           |
-   |                                           |
-   |                                           |
-   +-------------------------------------------+
-   ```
+   _________________________
+
+   _________________________
+
+   _________________________
+
+   _________________________
+
+   _________________________
+
+   _________________________
 
 ---
 
@@ -97,7 +101,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can identify unfair access.
 - [ ] I can respect consent.
 - [ ] I can suggest a fair consequence.
-- [ ] I can revise a digital agreement.
+- [ ] I can create a digital agreement with reasons.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

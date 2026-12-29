@@ -7,7 +7,7 @@
 ### Technical
 - I explain digital protection.
 - I choose stronger password habits.
-- I recognize limits of protected connections.
+- I can explain why a protected connection alone does not prove a site is safe.
 - I protect private information.
 - I describe updates and backups.
 
@@ -16,7 +16,7 @@
 - I understand why sharing passwords is risky.
 - I say no kindly.
 - I help others stay safe.
-- I explain how safe choices influence others.
+- I can suggest a safe alternative to sharing a password.
 
 ## Files
 

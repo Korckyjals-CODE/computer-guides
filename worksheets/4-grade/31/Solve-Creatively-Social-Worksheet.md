@@ -63,11 +63,13 @@ A group proposes different classroom signs. A sign should be readable, helpful a
 
 ## Part 4 – Listen to feedback (about 5 minutes)
 
-A learner says the font on a sign is too small. Feedback is useful for refining the design, not a reason to blame someone.
+A learner says the letters on a sign are too small. **Feedback** means a comment that helps improve the design, not a reason to blame someone.
 
 **Do this:**
 
 1. Write a respectful response and a change you could make.
+
+   _________________________
 
    _________________________
 
@@ -79,7 +81,7 @@ A learner says the font on a sign is too small. Feedback is useful for refining 
 
 ## Part 5 – Inclusive solution (about 5 minutes)
 
-A classroom needs a system to help learners find materials even if they cannot rely on color alone.
+An **inclusive design** helps people with different needs use the same system. A classroom needs a way to help learners find materials even if they cannot rely on color alone.
 
 **Do this:**
 

@@ -27,7 +27,7 @@
 
 1. Circle the useful support: Larger text for a person who needs it · Remove the screen.
 
-2. Name a part someone uses to listen.
+2. A speaker or headphones play sound. Name one of these parts.
 
    _________________________
 
@@ -51,7 +51,7 @@ Keyboard keys and cables can be damaged by force. Keep hands clean, keep drinks 
 
 ## Part 3 – Different needs (about 5 minutes)
 
-A person who cannot see small text may need bigger letters. A person who cannot hear sound may need captions, so words appear on the screen.
+A person who cannot see small text may need bigger letters. A person who cannot hear sound may need captions, which show spoken words on the screen. Headphones at a safe volume may help reduce sound that distracts others.
 
 **Do this:**
 
@@ -73,7 +73,7 @@ Do not open a computer case to fix a broken part. Describe what you see and tell
 
 1. Circle the helpful report: “The pointer does not move” · “Everything is bad.”
 
-2. Discuss or reflect: why does a clear description help someone fix a problem?
+2. Write one reason a clear description helps someone find a problem.
 
    _________________________
 
@@ -81,7 +81,7 @@ Do not open a computer case to fix a broken part. Describe what you see and tell
 
 ## Part 5 – Make an equipment guide (about 5 minutes)
 
-A care guide can show how to use a part and what to do when it fails, without putting anyone at risk.
+A care guide shows safe handling. Tap keys gently, keep drinks away from screens, and keep headphone volume comfortable. Report damage to an adult.
 
 **Do this:**
 
@@ -95,7 +95,7 @@ A care guide can show how to use a part and what to do when it fails, without pu
    +-------------------------------------------+
    ```
 
-2. Write one tip that helps all users.
+2. Write one tip for reporting a damaged part.
 
    _________________________
 

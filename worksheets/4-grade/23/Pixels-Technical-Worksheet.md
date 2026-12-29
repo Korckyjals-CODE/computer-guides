@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **pixel** is one picture element in a raster (grid-based) digital image. Each pixel stores a color or brightness value. Many pixels together represent a picture.
+**What you will learn:** A **pixel** is one tiny cell in a **raster image**, a digital picture made from a grid of cells. Each pixel has a color or brightness value. Many pixels together form a picture. A grid that is 2 cells wide and 3 cells high has 2 × 3 cells.
 
 **Do this:**
 
@@ -29,13 +29,15 @@
 
 2. Write how many cells a 2 by 3 grid has.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 2 – Locate pixels (about 5 minutes)
 
-Rows go across; columns go down. Coordinates identify a pixel. Use lettered columns A–D and numbered rows 1–3.
+Rows go across; columns go down. A **coordinate** names one pixel. A1 means column A, row 1 (where they meet). Use columns A–D and rows 1–3.
 
 **Do this:**
 
@@ -55,7 +57,7 @@ Rows go across; columns go down. Coordinates identify a pixel. Use lettered colu
 
 ## Part 3 – Count and encode (about 5 minutes)
 
-Pixel count = width in pixels × height in pixels. A 4 by 3 image has 12 pixels. Use 0 for white and 1 for dark in a simple black-and-white pattern.
+Pixel count = width in pixels × height in pixels. A 4 by 3 image has 12 pixels. Use 0 for white and 1 for dark in a simple black-and-white **code**. For example, 100 has one dark cell followed by two white cells.
 
 **Do this:**
 
@@ -67,51 +69,57 @@ Pixel count = width in pixels × height in pixels. A 4 by 3 image has 12 pixels.
    | 8 | 2 | _____ |
    | 3 | 3 | _____ |
 
-2. Explain how many dark cells are in the row 1011.
+2. Write the number of dark cells in the row 1011. Explain how you counted them.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 4 – Trace a pattern (about 5 minutes)
 
-A row code can reconstruct a picture if both people know the order and the meaning of each code. Read left to right, top to bottom.
+A row code tells which cells to shade. Read left to right and top to bottom. For each digit, shade the cell if it is 1 and leave it white if it is 0.
 
 **Do this:**
 
-1. Draw a 3 by 3 grid. Shade cells with code 1 in rows 010, 111, 010.
+1. Use the 3 by 3 grid. Shade the cells that match 1 in rows 010, 111, 010.
 
-   ```
-   +-------------------------------------------+
-   |                                           |
-   +-------------------------------------------+
-   ```
+   | Row code | A | B | C |
+   | --- | --- | --- | --- |
+   | 010 | _____ | _____ | _____ |
+   | 111 | _____ | _____ | _____ |
+   | 010 | _____ | _____ | _____ |
 
-2. Name the shape and count the dark cells.
+2. Write what shape you see (for example, a symbol) and count the dark cells.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 5 – Create and test (about 5 minutes)
 
-A pixel design needs a grid, codes and a check. An incorrect code changes the result.
+A pixel design uses a grid and row codes. A row of five cells needs five digits. To check your code, compare each digit with the cell in the same place.
 
 **Do this:**
 
-1. Draw a 5 by 5 grid and create an original symbol. Write a code for each row using 0 and 1 below the drawing.
+1. Shade a simple symbol in the 5 by 5 grid. Write a five-digit code for each row in the Code column.
 
-   ```
-   +-------------------------------------------+
-   |                                           |
-   |                                           |
-   |                                           |
-   +-------------------------------------------+
-   ```
+   | Row | A | B | C | D | E | Code |
+   | --- | --- | --- | --- | --- | --- | --- |
+   | 1 | _____ | _____ | _____ | _____ | _____ | _____ |
+   | 2 | _____ | _____ | _____ | _____ | _____ | _____ |
+   | 3 | _____ | _____ | _____ | _____ | _____ | _____ |
+   | 4 | _____ | _____ | _____ | _____ | _____ | _____ |
+   | 5 | _____ | _____ | _____ | _____ | _____ | _____ |
 
-2. Check that each row has five digits.
+2. Check that each row has five digits and that they match your shading. Write Yes if they match; otherwise correct the code and check again.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -126,6 +134,8 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can trace and check a pixel pattern.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 ---
 

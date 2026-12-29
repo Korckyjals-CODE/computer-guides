@@ -1,12 +1,12 @@
 # Naming Rules: Social Worksheet
 
-**Grade 4 · Worksheet · About 25 minutes**  
+**Grade 4 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -56,11 +56,13 @@ _________________________________________
 
 ## Part 3 – Fairness (about 5 minutes)
 
-Rules should be **fair**. They should work for everyone, including people who are new.
+Rules should be **fair** (work for all), clear (easy to understand), and flexible (can change when needs change).
 
 **Real-life scenario:** A rule says all names must be in a language one student cannot read.
 
-**Critical thinking:** Is this fair? Why or why not?
+**Critical thinking:** Is this fair? Suggest one change that helps the student.
+
+_________________________________________
 
 _________________________________________
 
@@ -70,9 +72,9 @@ _________________________________________
 
 | Sentence | Word |
 |---|---|
-| Rules should be ... | _____ |
-| They should be ... | _____ |
-| They should be ... when needs change | _____ |
+| Rules that work for everyone are ... | _____ |
+| Rules that are easy to understand are ... | _____ |
+| Rules that can change when needs change are ... | _____ |
 
 ---
 
@@ -100,13 +102,13 @@ _________________________________________
 
 Shared naming rules help a team coordinate its work, but should be clear to everyone.
 
-**Do this:** Draw a team handshake or poster for naming rules.
+**Do this:** A sample rule is Topic-Number, such as Nature-02. Make up a different naming rule for a fictional team. Draw a poster with a filename that follows your rule and one way to help a new member understand it.
 
 ```
-(Draw here)
+
 ```
 
-Write what your team promises.
+Write the fictional team’s promise.
 
 _________________________
 

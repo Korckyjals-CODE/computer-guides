@@ -5,7 +5,7 @@
 ## Learning objectives
 
 ### Technical
-- I explain payment and confirmation.
+- I identify information on a checkout.
 - I calculate transaction totals.
 - I distinguish payment statuses.
 - I check recorded amounts.

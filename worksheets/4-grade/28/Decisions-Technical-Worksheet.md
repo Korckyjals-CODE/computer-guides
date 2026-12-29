@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A computer **decision** selects an output based on input information. A fixed decision rule does not learn by itself. An AI model may learn patterns from examples to make predictions.
+**What you will learn:** A computer **decision** chooses an output (result) based on input (information it receives). A fixed rule does not learn by itself. Some AI tools learn patterns from examples to make guesses. A picture tool can take a picture as input and give a name as output.
 
 **Do this:**
 
@@ -33,11 +33,11 @@
 
 ## Part 2 – Trace a decision (about 5 minutes)
 
-A pretend plant-watering reminder checks soil moisture. If moisture is below 30 units, display water needed. Otherwise display no reminder.
+A pretend plant reminder checks **moisture** (how wet soil is) as a number. If the number is below 30, display Water needed. If it is 30 or higher, display No reminder.
 
 **Do this:**
 
-1. Complete the outputs.
+1. Write Water needed or No reminder in each row.
 
 | Moisture | Output |
 | --- | --- |
@@ -49,11 +49,11 @@ A pretend plant-watering reminder checks soil moisture. If moisture is below 30 
 
 ## Part 3 – Two conditions (about 5 minutes)
 
-A library reminder shows return now only when a book is borrowed AND its due date has passed. Otherwise it shows no reminder.
+A library reminder shows Return now only if a book is borrowed AND the due date (the day it should be returned) has passed. AND means both answers must be Yes. Otherwise it shows No reminder.
 
 **Do this:**
 
-1. Trace the rule.
+1. Write Return now or No reminder in each row.
 
 | Borrowed? | Due date passed? | Output |
 | --- | --- | --- |
@@ -66,27 +66,31 @@ A library reminder shows return now only when a book is borrowed AND its due dat
 
 ## Part 4 – Limits (about 5 minutes)
 
-A light sensor can report darkness even if the lamp is working, for example if the sensor is covered. A rule using the reading may choose a misleading output.
+A light **sensor** measures brightness. It can report darkness even in a bright room if something blocks light from reaching it. A tool can use a wrong reading and give a wrong result. Check the reading against the room with adult help.
 
 **Do this:**
 
 1. A sensor reports dark. The room is bright. Explain one possible reason.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 2. Write how someone could check the reading before acting.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 5 – Design and test (about 5 minutes)
 
-A classroom practice tool can display a hint when a learner has tried twice and both answers were incorrect.
+A classroom practice tool uses a fixed rule: after exactly two tries, show a hint only if both answers were wrong. If there are not exactly two tries, or if either answer was right, show No hint.
 
 **Do this:**
 
-1. Draw a decision flow using two yes/no conditions and appropriate outputs. Mark where each condition leads.
+1. Draw a decision flow using boxes and arrows. First ask “Exactly two tries?” If No, output No hint. If Yes, ask “Both wrong?” Show Hint if Yes, and No hint if No. Label every arrow Yes or No.
 
    ```
    +-------------------------------------------+
@@ -96,9 +100,11 @@ A classroom practice tool can display a hint when a learner has tried twice and 
    +-------------------------------------------+
    ```
 
-2. Give one test input that should produce a hint and one that should not.
+2. Write two pretend tests: number of tries and whether answers were wrong, one with expected Hint and one with No hint.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -113,5 +119,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I design and test a rule.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Decisions (Technical). Central topic: Decisions. Main technology area: Decisions and decision rules.*

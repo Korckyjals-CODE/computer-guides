@@ -63,7 +63,7 @@ Two groups suggest different signs. One uses words alone; the other includes a p
 
 ## Part 4 – Use feedback (about 5 minutes)
 
-A fictional visitor says the arrow is confusing and the letters are hard to read. Feedback can guide an improvement.
+A fictional visitor says the arrow is confusing and the letters are hard to read. **Feedback** is a comment that can guide an improvement.
 
 **Do this:**
 
@@ -79,7 +79,7 @@ A fictional visitor says the arrow is confusing and the letters are hard to read
 
 ## Part 5 – Finish the inclusive project (about 5 minutes)
 
-Make a library direction sign that includes large words, a large book picture and a clear arrow. Consider viewers with different needs.
+Imagine the library is down the hall to the right. Make a library direction sign that includes large words, a large book picture and a clear arrow. Consider viewers with different needs.
 
 **Do this:**
 

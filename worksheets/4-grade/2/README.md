@@ -9,7 +9,7 @@
 - I can explain input and output.
 - I can distinguish current and saved data.
 - I can trace a simple action.
-- I can compare parts.
+- I can show four component functions in a diagram.
 
 ### Social
 - I can choose a part for a person's need.
