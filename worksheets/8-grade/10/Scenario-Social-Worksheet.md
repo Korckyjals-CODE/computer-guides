@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A scenario helps designers think about a person's context and needs. Include normal cases and cases where the system may fail or exclude someone.
+**What you will learn:** A scenario is a fictional description of a user, goal, situation and result. It helps designers consider context and needs. Include normal cases and cases where the system may fail or exclude someone.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Describe access barriers (about 5 minutes)
 
-A user with slow internet may not receive confirmation immediately. A user with low vision may struggle to read tiny text.
+A user with slow internet may not receive confirmation immediately; show a pending status and check the existing request before retrying to avoid duplicates. A user with low vision may struggle with tiny text; offer readable labels. An error should provide a clear next step.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ A user with slow internet may not receive confirmation immediately. A user with 
 
 ## Part 3 – Protect private details (about 5 minutes)
 
-A realistic scenario does not require real names or sensitive data. Use fictional data for tests and collect only relevant evidence.
+A realistic paper scenario does not require real names or sensitive data. Use fictional data for tests and collect only relevant evidence.
 
 **Do this:**
 
@@ -73,7 +73,7 @@ A booking rule may block two overlapping requests but also confuse users who nee
 
    _________________________
 
-2. Discuss or reflect: Who should help if the displayed availability is wrong?
+2. Who should review a report that the displayed availability is wrong?
 
    _________________________
 
@@ -85,7 +85,7 @@ Include a goal, user context, expected result and safeguard. Explain that one fi
 
 **Do this:**
 
-1. Draw a scenario map for a booking user with an access barrier and a help path.
+1. Draw a fictional booking scenario map: user goal, access barrier, accessible alternative, expected outcome and help/review route. Include a privacy safeguard.
 
    ```
    +-------------------------------------------+
@@ -95,7 +95,9 @@ Include a goal, user context, expected result and safeguard. Explain that one fi
    +-------------------------------------------+
    ```
 
-2. Write a further scenario you would test.
+2. Write a further scenario you would test and explain why your first scenario does not cover it.
+
+   _________________________
 
    _________________________
 

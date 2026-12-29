@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Human-centered design** considers the needs of people who use a product, not only those of its creators. **Design thinking** can help reveal where rules, interfaces and information create barriers for some players.
+**What you will learn:** **Human-centered design** considers the needs of people who use a product, not only those of its creators. **Design thinking** is a process of understanding users, defining problems, designing ideas, testing and revising. Games may have barriers when controls are hard to use, text is difficult to read or players need more time.
 
 **Do this:**
 
@@ -33,21 +33,23 @@
 
 ## Part 2 – Listen without assuming (about 5 minutes)
 
-A test player repeatedly selects the wrong tile. This is an observation, not proof of why the mistake occurred. A confusing label, low contrast or unclear instructions could be possible explanations.
+A fictional test player trying to select the star tile repeatedly selects the nearby circle tile. This is an observation, not proof of why the mistake occurred. A confusing label, low contrast or unclear instructions could be possible explanations.
 
 **Do this:**
 
 1. Write the observation in your own words, then give two possible explanations that do not blame the player.
 
-   _________________________
+   Observation: _________________________
 
-   _________________________
+   Possible explanation 1: _________________________
+
+   Possible explanation 2: _________________________
 
 ---
 
 ## Part 3 – Collect feedback respectfully (about 5 minutes)
 
-Designers can ask permission before gathering test feedback, collect only information needed to improve the design and avoid publishing private records. An open question can reveal problems a yes/no question may miss.
+Designers should obtain permission before gathering test feedback, explain its purpose and intended audience, and collect only needed information. Do not publish private records or identifiable feedback without permission. A learner may decline to answer. An open question can reveal problems a yes/no question may miss.
 
 **Do this:**
 
@@ -55,7 +57,7 @@ Designers can ask permission before gathering test feedback, collect only inform
 
    _________________________
 
-2. Name one personal detail that is unnecessary for this design test.
+2. Name one type of personal information unnecessary for this design test. Do not write actual personal information.
 
    _________________________
 
@@ -81,7 +83,7 @@ A fair design review separates evidence, interpretation, proposed improvement an
 
 **Do this:**
 
-1. Draw a four-column review for an original shape-matching design. Include one hypothetical observed barrier, a possible explanation, a change and a follow-up test. Add one way to invite respectful feedback from different users.
+1. Complete a four-stage review of the test player’s tile-selection problem from Part 2: observation, possible cause, proposed change and follow-up test. Add a neutral feedback question for different users.
 
    ```
    +-------------------------------------------+
@@ -90,6 +92,8 @@ A fair design review separates evidence, interpretation, proposed improvement an
    |                                           |
    +-------------------------------------------+
    ```
+
+   Neutral feedback question: _________________________
 
 ---
 

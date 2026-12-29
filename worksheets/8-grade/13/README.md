@@ -10,31 +10,31 @@
 
 ## Files
 
-### Worksheet 1 – Technical
+### Technical
 
-- **Usability-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Usability-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
-- **Usability-Technical-Worksheet.pdf** — Print-ready PDF (exported from the HTML).
+- `Usability-Technical-Worksheet.html` — Browser view and print.
+- `Usability-Technical-Worksheet.md` — Editable content source.
+- `Usability-Technical-Worksheet.pdf` — Letter-size print-ready PDF.
 
-### Worksheet 2 – Social
+### Social
 
-- **Usability-Social-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Usability-Social-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+- `Usability-Social-Worksheet.html` — Browser view and print.
+- `Usability-Social-Worksheet.md` — Editable content source.
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- Five **usability goals**.
-- Explain a **usability test**.
-- Measure time and success.
-- Suggest a fix.
-- Compare two designs.
+- I can identify **usability goals** from examples.
+- I can explain a **usability test**.
+- I can calculate a success rate.
+- I can suggest a fix.
+- I can compare two designs.
 
-### Social worksheet
+### Social
 
-- Usability affects **everyone**.
-- Name groups often left out.
-- Explain testing with **varied users**.
-- Give **kind feedback**.
-- Suggest an inclusive change.
+- I know usability affects **everyone**.
+- I can name groups often left out.
+- I can explain testing with **varied users**.
+- I can give **kind feedback**.
+- I can suggest an inclusive change.

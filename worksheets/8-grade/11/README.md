@@ -11,23 +11,30 @@
 ## Files
 
 ### Technical
-- **System-Issues-Technical-Worksheet.html** / **.md**
+
+- `System-Issues-Technical-Worksheet.html` — Browser view and print.
+- `System-Issues-Technical-Worksheet.md` — Editable content source.
+- `System-Issues-Technical-Worksheet.pdf` — Letter-size print-ready PDF.
 
 ### Social
-- **System-Issues-Social-Worksheet.html** / **.md**
+
+- `System-Issues-Social-Worksheet.html` — Browser view and print.
+- `System-Issues-Social-Worksheet.md` — Editable content source.
 
 ## Learning objectives
 
 ### Technical
-- Explain what a **system issue** is and classify hardware, software, network, and configuration cases.
-- Use symptoms, evidence, and **isolation** questions.
-- Decide when to restart, document, or escalate.
-- Sketch a basic diagnosis flow.
+
+- I can describe a **system issue** and its symptom.
+- I can classify issues as **hardware, software, network, or configuration**.
+- I can ask **isolation** questions and use symptoms with evidence.
+- I know when to **restart**, when to **document**, and when to ask for help.
+- I can sketch a basic diagnosis flow.
 
 ### Social
-- Recognize **uneven** human impact during outages.
-- Prefer **learning** responses over blame without evidence.
-- Draft clear, honest communication during failures.
-- Design a group response board that includes people.
 
-- **System-Issues-Technical-Worksheet.pdf** — Printable PDF.
+- I can explain how a system issue can hit people **unevenly**.
+- I can tell **blame** reactions from **learning** reactions.
+- I can draft a **clear notice** during an outage.
+- I value honest reporting without inventing rumors.
+- I can propose a response board that includes people, not only tech.

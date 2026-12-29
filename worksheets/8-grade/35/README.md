@@ -8,7 +8,7 @@
 - I can describe information flow between system components.
 - I can identify input, processing and output.
 - I can apply a simple routing rule.
-- I can check conservation of records in a flow model.
+- I can check whether all received records are counted once.
 - I can diagram a workflow with validation and appropriate access.
 
 ### Social

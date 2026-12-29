@@ -75,7 +75,7 @@ Different causes can produce the same symptom. Compare possible explanations usi
 
 **Do this:**
 
-1. For a file that fails to open while other files work, classify evidence.
+1. For one file in an online library that fails to open while other online library files work, write a safe check for each possible cause. Do not delete or modify originals.
 
    | Possible cause | Useful check |
    | --- | --- |
@@ -114,9 +114,9 @@ Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can distinguish symptoms from causes.
 - [ ] I can ask useful why questions.
-- [ ] I can test competing explanations.
+- [ ] I can propose checks for competing explanations.
 - [ ] I avoid claiming a cause without evidence.
-- [ ] I can verify a lasting improvement.
+- [ ] I can plan how to verify a lasting improvement.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

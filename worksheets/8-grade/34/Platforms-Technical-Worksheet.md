@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **platform** provides a shared environment where related services and users interact. A learning platform may connect a course service, assignment service and feedback service. Shared identifiers help the components refer to the same record.
+**What you will learn:** A **platform** provides a shared environment where related services and users interact. A learning platform may connect a course service, assignment service and feedback service. Shared **identifiers** (codes that identify records) help the components refer to the same record.
 
 **Do this:**
 
@@ -37,7 +37,7 @@
 
 ## Part 2 – Match component functions (about 5 minutes)
 
-In a fictional platform, Course lists learning resources, Assignment receives work and Feedback stores teacher comments. A component has a defined purpose even if all three appear through the same interface.
+In a fictional platform, Course lists learning resources, Assignment receives work and Feedback stores teacher comments. A component has a defined purpose even if all three appear through the same **interface** (the screen and controls people use).
 
 **Do this:**
 

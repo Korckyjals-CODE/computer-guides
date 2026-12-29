@@ -35,7 +35,7 @@
 
 ## Part 2 – Define requirements (about 5 minutes)
 
-A room booking user needs available times and confirmation. A clear design needs both functional requirements (actions) and usability requirements (how easy actions are).
+A functional requirement describes what the system must do. A usability requirement describes how effectively and easily a person can do it. A fictional room booking service needs to offer available times and confirmation.
 
 **Do this:**
 
@@ -51,14 +51,16 @@ A room booking user needs available times and confirmation. A clear design needs
 
 ## Part 3 – Sketch a prototype (about 5 minutes)
 
-A prototype is a draft representation used to explore a design. Low-fidelity paper sketches are quick to change.
+A prototype is a draft representation used to explore a design. A simple paper sketch is quick to change. Imagine a booking page for Monday with 09:00 available and 10:00 occupied.
 
 **Do this:**
 
-1. Draw a small booking screen with date, times, review and confirm.
+1. Draw a booking screen using the given Monday slots, a clear selected time, review, and Confirm. Mark the occupied slot unavailable.
 
    ```
    +-------------------------------------------+
+   |                                           |
+   |                                           |
    |                                           |
    +-------------------------------------------+
    ```
@@ -75,13 +77,13 @@ A task test asks a user to do something and records the result. For booking, a s
 
 **Do this:**
 
-1. Write a test instruction and expected result.
+1. For the Part 3 page, write a paper test instruction to select the free slot and the expected booking result.
 
    _________________________
 
    _________________________
 
-2. Discuss or reflect: Why should a prototype be tested before building the whole system?
+2. Explain why a paper prototype should be tested before building the whole system.
 
    _________________________
 
@@ -103,7 +105,7 @@ Imagine users cannot find the Confirm button. Improve the layout, then test the 
    +-------------------------------------------+
    ```
 
-2. Write one measure of improvement.
+2. Write one measurable improvement criterion for a repeat fictional test (same task and comparable users).
 
    _________________________
 
@@ -114,7 +116,7 @@ Imagine users cannot find the Confirm button. Improve the layout, then test the 
 Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can define user goals.
-- [ ] I can distinguish requirements from aesthetics.
+- [ ] I can distinguish functional and usability requirements.
 - [ ] I can sketch a prototype.
 - [ ] I can define a task test.
 - [ ] I can revise a design.

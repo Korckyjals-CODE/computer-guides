@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A representation simplifies information into symbols or categories. Choices about categories affect what users can understand, and may omit important details. Responsible designers document the meaning and limits.
+**What you will learn:** A data representation expresses information using symbols or categories. Choices about categories affect what users can understand, and may omit important details. Responsible designers document the meaning and limits.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Compare categories (about 5 minutes)
 
-A survey of travel to school might offer walk, bus, car and other. If the choices omit other, some people could be unable to answer honestly.
+A fictional survey asks for the main way a person travels to school, choosing one option: walk, bus, car or other. If the choices omit other, some people could be unable to answer honestly.
 
 **Do this:**
 
@@ -80,11 +80,11 @@ A symbol may need a text label as well. Color alone can be hard to distinguish; 
 
 ## Part 5 – Design a clear representation (about 5 minutes)
 
-A useful legend includes meanings, units or categories, an unknown option if needed, and an accessible way to read the symbols.
+A useful legend explains each symbol. Neutral categories describe things rather than judging people. Add an Unknown option for information that is missing and make labels readable without relying only on color.
 
 **Do this:**
 
-1. Draw a three-category visual legend for fictional classroom materials. Include text labels and one unknown option.
+1. Draw a visual legend for three known categories of fictional classroom materials (Paper, Plastic, Metal) plus Unknown. Use different shapes and text labels.
 
    ```
    +-------------------------------------------+
@@ -94,7 +94,9 @@ A useful legend includes meanings, units or categories, an unknown option if nee
    +-------------------------------------------+
    ```
 
-2. Write one test to see whether other people understand it.
+2. Write a fictional paper test: show a sample symbol and ask what category it represents. Include the expected answer.
+
+   _________________________
 
    _________________________
 
@@ -107,7 +109,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can explain why categories need context.
 - [ ] I can identify information lost through a code.
 - [ ] I can consider accessible representation.
-- [ ] I can avoid harmful labels.
+- [ ] I can use neutral, inclusive labels.
 - [ ] I can recommend clear data documentation.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

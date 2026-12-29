@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Process analysis** maps steps and uses evidence to find delays or errors. A bottleneck is a step that limits the rate of the whole process.
+**What you will learn:** **Process analysis** maps steps and uses evidence to find delays or errors. A **bottleneck** is a step that limits the rate of the whole process.
 
 **Do this:**
 
@@ -41,7 +41,7 @@ A **baseline** is a measurement before changing a process. Compare the same type
 
 **Do this:**
 
-1. Complete the total time for two fictional trials.
+1. Complete the total sequential time for two fictional one-book trials; all times are minutes.
 
    | Trial | Collect | Check | Shelve | Total |
    | --- | --- | --- | --- | --- |
@@ -72,11 +72,11 @@ A slow step may reflect unclear labels, queues or unnecessary repeated checks. O
 
 ## Part 4 – Improve and compare (about 5 minutes)
 
-A change should reduce time without increasing errors. In 10 trials, the original check took 40 total minutes with 1 error; improved check 25 minutes with 1 error.
+A change should reduce time without increasing errors. In two sets of 10 comparable paper trials, the original check took 40 total minutes with one error; improved check took 25 total minutes with one error.
 
 **Do this:**
 
-1. Compute time saved per trial.
+1. Compute time saved per trial: subtract improved total minutes from original total, then divide by 10.
 
    _________________________
 
@@ -88,7 +88,7 @@ A change should reduce time without increasing errors. In 10 trials, the origina
 
 ## Part 5 – Propose a model (about 5 minutes)
 
-A process map shows what changes and what remains. Use a measurable criterion.
+A process map shows what changes and what remains. Keep unreadable labels for authorized staff review rather than guessing. Use a measurable criterion.
 
 **Do this:**
 
@@ -118,7 +118,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can identify a bottleneck.
 - [ ] I can compare measured times.
 - [ ] I can propose a targeted improvement.
-- [ ] I can test for unintended effects.
+- [ ] I can propose checks for unintended effects.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

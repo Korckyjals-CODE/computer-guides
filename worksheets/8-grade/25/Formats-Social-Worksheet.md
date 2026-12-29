@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **video format** affects how an audience can open and view a recording. Even if a video opens, its visual quality, size and framing may determine whether viewers receive the intended message.
+**What you will learn:** A **video format** specifies how video information is organized or encoded; it affects whether a player can open and view a recording. Even if a video opens, its visual quality, size and framing may determine whether viewers receive the intended message.
 
 **Do this:**
 
@@ -33,7 +33,7 @@
 
 ## Part 2 – Choose by constraints (about 5 minutes)
 
-The table describes three versions of a fictional silent animation and an older school player. All versions are the same length; the smaller copies use fewer bits. Readability and support are observed for these versions, not guarantees of any format.
+The table describes three versions of a fictional silent animation and an older school player. All three versions have the same duration and MB measures file size in megabytes. The smaller copies use fewer bits. Readability and support are observed for these versions, not guarantees of any format.
 
 **Do this:**
 
@@ -45,7 +45,7 @@ The table describes three versions of a fictional silent animation and an older 
    | B | 7 MB | Yes | Yes |
    | C | 5 MB | No | Yes |
 
-2. Choose a suitable version for a viewer who has this player and limited storage. Give a reason.
+2. Choose a suitable version for a viewer using this player who has no more than 10 MB storage available for the file. Give a reason.
 
    _________________________
 
@@ -53,7 +53,7 @@ The table describes three versions of a fictional silent animation and an older 
 
 ## Part 3 – Preserve what viewers need (about 5 minutes)
 
-A video can have a wide or tall frame shape. Cropping a wide scene to a tall frame can hide important objects or its labels. Smaller is not automatically clearer or more accessible.
+A video’s **aspect ratio** is its frame width compared with its height. **Cropping** removes part of a picture; cropping a wide scene to a tall frame can hide important objects or labels. Reposition or resize content to fit instead of cutting it off. Smaller is not automatically clearer or more accessible.
 
 **Do this:**
 
@@ -67,7 +67,7 @@ A video can have a wide or tall frame shape. Cropping a wide scene to a tall fra
 
 ## Part 4 – Support different viewers (about 5 minutes)
 
-Captions can present speech as text; a written description can explain important visual actions. If the media relies only on a video file, viewers who cannot use it may still miss the content.
+**Captions** can present speech and important sounds as text; a written description can explain important visual actions. If the media relies only on a video file, viewers who cannot use it may still miss the content.
 
 **Do this:**
 
@@ -81,11 +81,11 @@ Captions can present speech as text; a written description can explain important
 
 ## Part 5 – Decide and explain (about 5 minutes)
 
-A distribution plan should describe who will receive the media and what alternatives are available, check rights or consent, and preserve an original version so it can be reused without losing detail.
+A distribution plan should describe who will receive the media and what alternatives are available, obtain any required creator/owner permission and permission from people shown or recorded for the intended audience (do not distribute if permission is missing), and preserve an original version so it can be reused without losing detail.
 
 **Do this:**
 
-1. Draw a plan for one original silent video lesson: supported viewing copy, low-data alternative, full text description, and review before distribution. Label one compatibility and one privacy check.
+1. Draw a plan for the Part 2 silent animation: choose a supported viewing copy within 10 MB, offer a lower-data text description preserving its main actions and labels, and review before distribution. Label one compatibility and one privacy check.
 
    ```
    +-------------------------------------------+

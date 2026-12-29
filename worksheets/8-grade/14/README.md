@@ -10,31 +10,31 @@
 
 ## Files
 
-### Worksheet 1 – Technical
+### Technical
 
-- **File-Systems-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **File-Systems-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
-- **File-Systems-Technical-Worksheet.pdf** — Print-ready PDF (exported from the HTML).
+- `File-Systems-Technical-Worksheet.html` — Browser view and print.
+- `File-Systems-Technical-Worksheet.md` — Editable content source.
+- `File-Systems-Technical-Worksheet.pdf` — Letter-size print-ready PDF.
 
-### Worksheet 2 – Social
+### Social
 
-- **File-Systems-Social-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **File-Systems-Social-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+- `File-Systems-Social-Worksheet.html` — Browser view and print.
+- `File-Systems-Social-Worksheet.md` — Editable content source.
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- What a **file system** is.
-- Name **three** file systems.
-- The **4 GB** FAT32 limit.
-- **formatting** erases data.
-- Back up before formatting.
+- I know what a **file system** is.
+- I can name **three** file systems.
+- I know the FAT32 single-file limit is just under **4 GiB**.
+- I know **formatting** can make existing files inaccessible.
+- I can identify a safe pre-formatting step.
 
-### Social worksheet
+### Social
 
-- Respect **permissions**.
-- Respect **ownership**.
-- Follow **drive etiquette**.
-- Keep shared spaces **tidy**.
-- Report access mistakes.
+- I respect **permissions**.
+- I respect **ownership**.
+- I follow **drive etiquette**.
+- I keep shared spaces **tidy**.
+- I can choose to report access mistakes.

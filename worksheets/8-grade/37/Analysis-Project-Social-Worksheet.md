@@ -49,7 +49,7 @@ Desk A receives requests on paper or online. Desk B records only online requests
 
 ## Part 3 – Compare appropriate rates (about 5 minutes)
 
-A **completion rate** in this example is completed recorded requests divided by all recorded requests, multiplied by 100. Desk A records 20 requests and completes 16. Desk B records 10 requests and completes 9.
+A **completion rate** in this example is completed recorded requests divided by all recorded requests, multiplied by 100. The **denominator** is the total recorded requests used for comparison. Desk A records 20 requests and completes 16. Desk B records 10 requests and completes 9.
 
 **Do this:**
 
@@ -88,15 +88,19 @@ A useful comparison uses consistent definitions, comparable collection methods a
 
 **Do this:**
 
-1. Sketch a plan to compare the two fictional desks. Include the question, consistent recording method, completion rate, access indicator, privacy rule and one limitation to report.
+1. Create a short analysis report for the two desks. Include your calculated rates, one supported comparison and one limitation. Add one recommendation for consistent recording, an access measure and a privacy rule.
 
-   ```
-   +-------------------------------------------+
-   |                                           |
-   |                                           |
-   |                                           |
-   +-------------------------------------------+
-   ```
+   Rates for A and B: _________________________
+
+   Supported comparison: _________________________
+
+   Limitation: _________________________
+
+   Consistent recording: _________________________
+
+   Access measure: _________________________
+
+   Privacy rule: _________________________
 
 ---
 
@@ -108,7 +112,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can distinguish counts from evidence of quality.
 - [ ] I can compare using appropriate denominators.
 - [ ] I can recommend responsible data sharing.
-- [ ] I can design a fair analysis plan.
+- [ ] I can report a fair comparison and recommend better evidence.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

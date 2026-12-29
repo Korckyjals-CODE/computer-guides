@@ -47,7 +47,7 @@ A fictional library sends a notice at 9:00: Room A is available Tuesday. At 10:0
 
 ## Part 3 – Limit unnecessary information (about 5 minutes)
 
-A school sharing a room-change announcement needs the location, date and time. It usually does not need private feedback or home information. The audience should receive information appropriate to its purpose.
+A school sharing a room-change announcement needs the location, date and time. Do not forward private material without the affected person’s permission and an approved reason and channel. It usually does not need private feedback or home information. The audience should receive information appropriate to its purpose.
 
 **Do this:**
 

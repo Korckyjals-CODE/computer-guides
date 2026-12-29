@@ -52,15 +52,15 @@ Use this fictional mapping: A=1, B=2, C=3, D=4. Each number represents one lette
 
 ## Part 3 – Represent sequences (about 5 minutes)
 
-Codes need clear boundaries. If A=1 and B=11, a sequence 11 without boundaries could mean B or two As. Delimiters or fixed-length codes can avoid ambiguity.
+Codes need clear boundaries. If A=1 and B=11, a sequence 11 without boundaries could mean B or two As. A delimiter, such as a space separating codes, or codes of equal length can avoid ambiguity.
 
 **Do this:**
 
-1. Explain the two meanings of 11 with the second code.
+1. For the A=1, B=11 example, show the two possible readings of 11 without a separator.
 
    _________________________
 
-2. Write the second code for A followed by B using a space separator.
+2. Using A=1 and B=11, encode A followed by B with a space separator.
 
    _________________________
 
@@ -74,7 +74,7 @@ A decoder should know which symbols are valid. If the first fictional code has o
 
 1. Circle a valid input using the first code: 1 4 3 · 1 5 2.
 
-2. Discuss or reflect: why is reporting an unknown code safer than guessing its meaning?
+2. Explain why reporting an unknown code is safer than guessing its meaning.
 
    _________________________
 
@@ -86,7 +86,7 @@ A good code maps each symbol uniquely and defines what to do about invalid input
 
 **Do this:**
 
-1. Draw a fixed-length coding table for four fictional menu actions using 00, 01, 10, 11. Write an encoded two-action sequence.
+1. Draw a fixed-length coding table assigning 00, 01, 10 and 11 to Open, Save, Help and Close. Under your table, write an encoded sequence of two different actions.
 
    ```
    +-------------------------------------------+
@@ -95,6 +95,8 @@ A good code maps each symbol uniquely and defines what to do about invalid input
    |                                           |
    +-------------------------------------------+
    ```
+
+   _________________________
 
 2. Write a decoding test and its expected result.
 

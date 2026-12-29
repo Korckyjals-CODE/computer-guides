@@ -49,7 +49,7 @@ In a fictional trial, staff record 12 help requests through a desk and 18 throug
 
 ## Part 3 – Compare outcomes fairly (about 5 minutes)
 
-A **completion percentage** compares completed recorded requests with all recorded requests in the same channel. Completion percentage = completed ÷ received × 100. In another trial, the desk completes 18 of 20 requests and the form completes 21 of 30 requests.
+A **completion percentage** compares completed recorded requests with all recorded requests in the same channel. Completion percentage = completed ÷ received × 100. The **denominator** is the number received. In another trial, the desk completes 18 of 20 requests and the form completes 21 of 30 requests.
 
 **Do this:**
 

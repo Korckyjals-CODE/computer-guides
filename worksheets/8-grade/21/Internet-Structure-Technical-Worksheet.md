@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** The Internet is a **network of networks**. Endpoints create and receive data. Routers forward packets (small units of data) between networks.
+**What you will learn:** The Internet is a **network of networks**. **Endpoints** are devices that send or receive data. **Routers** forward **packets** (small units of data) between networks. For the diagram, A and B are endpoints and an R label indicates a router.
 
 **Do this:**
 
@@ -29,7 +29,7 @@
 
    _________________________
 
-2. Write the path from A to B using arrows.
+2. Write the return path from B to A using arrows, assuming every link works in both directions.
 
    _________________________
 
@@ -37,7 +37,7 @@
 
 ## Part 2 – Trace a path (about 5 minutes)
 
-Each router forwards packets toward their destination using available routing information. Different paths can exist between networks.
+Each router forwards packets toward their destination using available routing information. Different paths can exist between networks. In this simplified graph each drawn link works in both directions. A graph represents devices as points and links as connections.
 
 **Do this:**
 
@@ -55,11 +55,11 @@ Each router forwards packets toward their destination using available routing in
 
 ## Part 3 – Count links (about 5 minutes)
 
-A hop here means crossing one link in the drawn model. A route A→R1→R2→B crosses three links.
+A **hop** here means crossing one link in the drawn model. A route A→R1→R2→B crosses three links.
 
 **Do this:**
 
-1. Count links in each route.
+1. Count links in each route. For route 3 only, assume that the graph includes an extra R2—R3 link.
 
    | Route | Link count |
    | --- | --- |
@@ -67,7 +67,7 @@ A hop here means crossing one link in the drawn model. A route A→R1→R2→B c
    | A→R1→R3→B | _____ |
    | A→R1→R2→R3→B | _____ |
 
-2. For the last route only, assume an additional R2—R3 link. Which routes have equal length?
+2. Which two routes have equal link counts?
 
    _________________________
 
@@ -75,7 +75,7 @@ A hop here means crossing one link in the drawn model. A route A→R1→R2→B c
 
 ## Part 4 – Handle a failure (about 5 minutes)
 
-If a link fails and an alternate route exists, routing may adapt. A redundant path improves the possibility of delivery, but cannot guarantee it.
+If a link fails and an alternate route exists, routing may adapt. A **redundant path** is another available path that may help packets reach the destination if a link fails, but cannot guarantee delivery.
 
 **Do this:**
 
@@ -95,7 +95,7 @@ A request and response may follow different paths. A simplified diagram can show
 
 **Do this:**
 
-1. Sketch a browser network, two intermediate routers and a website network. Mark two possible paths and a failed link.
+1. Draw endpoint A (browser) in one network and endpoint B (web server) in another. Include two alternative router paths, A→R1→B and A→R2→B, in this simplified model. Mark A—R1 as failed and show the working request path.
 
    ```
    +-------------------------------------------+
@@ -105,7 +105,7 @@ A request and response may follow different paths. A simplified diagram can show
    +-------------------------------------------+
    ```
 
-2. Describe the response path chosen in your model.
+2. Describe a possible response path from B to A that avoids the failed link.
 
    _________________________
 

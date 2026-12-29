@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Root-cause thinking helps teams understand why a recurring problem happens rather than blaming people. Social and technical causes may interact; listen, collect evidence and choose a fair improvement.
+**What you will learn:** A **root cause** is an underlying condition that produces a recurring problem. Root-cause thinking helps teams understand why a recurring problem happens rather than blaming people. Social and technical causes may interact; listen, collect evidence and choose a fair improvement.
 
 **Do this:**
 
@@ -40,7 +40,7 @@ A missed deadline may have several causes: unclear roles, missing access, confus
 
 **Do this:**
 
-1. Separate observed facts from assumptions.
+1. Assume the count and unavailable button were verified by an authorized reviewer. Separate observed facts from assumptions.
 
    | Statement | Fact or assumption |
    | --- | --- |
@@ -116,7 +116,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can ask respectful questions.
 - [ ] I can identify possible barriers.
 - [ ] I can recommend an evidence-based improvement.
-- [ ] I can check who benefits from the change.
+- [ ] I can propose a way to check who benefits from the change.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

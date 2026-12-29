@@ -37,7 +37,7 @@ An app may request location for a map, but location may be unnecessary for a cal
 
 **Do this:**
 
-1. Choose which permission seems relevant: map asks location, calculator asks contacts. Explain the other request's concern.
+1. A navigation map asks for location while finding directions; a simple calculator asks for contacts. Choose the more relevant request and explain why the other is unnecessary.
 
    _________________________
 
@@ -47,11 +47,13 @@ An app may request location for a map, but location may be unnecessary for a cal
 
 ## Part 3 – Consent (about 5 minutes)
 
-Meaningful **consent** is informed, specific and freely given. It should not be hidden behind confusing instructions.
+Meaningful **consent** means freely giving permission after learning the specific purpose, audience and timing. A person may refuse without pressure. Follow school rules and ask a trusted adult before sharing another person’s photo.
 
 **Do this:**
 
-1. Write a short understandable request for permission to use a fictional person's photo in a class display.
+1. Write a short request to use a fictional person's photo on a classroom display for one week. Include the audience, duration and way to decline.
+
+   _________________________
 
    _________________________
 
@@ -61,7 +63,7 @@ Meaningful **consent** is informed, specific and freely given. It should not be 
 
 ## Part 4 – Unwanted exposure (about 5 minutes)
 
-If personal material is shared without agreement, request removal, report the issue privately and seek help. Do not spread it further.
+If personal material is shared without agreement, ask for help from a trusted adult and request removal or report it privately when safe. Removal does not guarantee all copies disappear. Do not spread it further.
 
 **Do this:**
 
@@ -79,7 +81,7 @@ Privacy decisions sometimes trade convenience for reduced exposure. Consider ben
 
 **Do this:**
 
-1. Create a comparison chart for location always on versus only while needed. State a choice and why.
+1. Draw a comparison chart for a fictional map app: location always on versus only while directions are needed. Give a benefit and risk for each, then state a choice and reason.
 
    ```
    +-------------------------------------------+

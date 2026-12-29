@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Security layers** can help protect shared resources. They also influence how people access them, recover from problems and understand rules. Good design considers both protection and the needs of authorized users.
+**What you will learn:** **Security layers** are complementary protections, such as approved sign-in, permissions for editing and backups. They can protect shared resources even when another layer fails. Signing in or confirming permission may take extra time. Security layers also influence how people access shared resources, recover from problems and understand the rules. Good design considers both protection and the needs of authorized users.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Balance access (about 5 minutes)
 
-A fictional club wants to protect a shared document. Only approved editors can change it, while other members can read it. A rule that blocks everyone from reading would protect access more tightly, but could prevent the club from using its resource.
+A fictional club wants to protect a shared document. Only approved editors can change it, while other authorized club members can read it. A rule that blocks everyone from reading would protect access more tightly, but could prevent the club from using its resource.
 
 **Do this:**
 
@@ -49,7 +49,7 @@ A fictional club wants to protect a shared document. Only approved editors can c
 
 ## Part 3 – Provide a recovery route (about 5 minutes)
 
-Account security may prevent a person from signing in after they lose access to an approved second factor. A verified support process can help authorized people recover access without sharing secrets in public.
+A **second factor** is another sign-in check after a password, such as a code on an approved device. An authorized user may lose access to that method. A recovery process should verify identity through approved support without asking them to share their password or code in a message. A verified support process can help authorized people recover access without sharing secrets in public.
 
 **Do this:**
 
@@ -63,7 +63,7 @@ Account security may prevent a person from signing in after they lose access to 
 
 ## Part 4 – Monitor proportionally (about 5 minutes)
 
-Reviewing security events can help identify a possible problem, but collecting unrelated private information can affect people's privacy. Controls should serve a stated goal and limit who can see the records.
+Reviewing **security logs** (records of events such as time and outcome of an editing attempt) can help identify a possible problem, but collecting unrelated private information can affect people's privacy. Controls should serve a stated goal and limit who can see the records.
 
 **Do this:**
 
@@ -81,7 +81,7 @@ A security policy should protect the intended information, explain roles, offer 
 
 **Do this:**
 
-1. Draw a four-section policy for a fictional club folder: access permissions, signs of problems, recovery help and privacy limits. Add one criterion for reviewing whether authorized users can still obtain needed information.
+1. Write a four-part policy for the Part 2 club folder: authorized members can read, only approved editors can change; approved event reporting; verified recovery help; limited access to necessary logs. Add one criterion for reviewing whether authorized users can still obtain needed information.
 
    ```
    +-------------------------------------------+

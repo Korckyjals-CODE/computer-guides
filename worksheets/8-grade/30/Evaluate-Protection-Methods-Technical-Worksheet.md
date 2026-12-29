@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** To **evaluate protection methods**, compare the problem each addresses, how it is expected to reduce risk and evidence from tests. A control can reduce likelihood, impact or both. A useful evaluation also considers cost, usability and remaining risk.
+**What you will learn:** To **evaluate protection methods**, compare the problem each protective measure addresses, how it is expected to reduce risk and evidence from tests. A control can reduce likelihood, impact or both. A useful evaluation also considers cost, usability and remaining risk.
 
 **Do this:**
 
@@ -47,7 +47,7 @@ A permission check can help prevent unauthorized edits; a notification may help 
    | Notify authorized staff of an unusual change | _____ |
    | Check editor permission before applying a change | _____ |
 
-2. Name one useful test for the backup's recovery purpose.
+2. Plan one safe test of the backup’s recovery purpose using only fictional data in an isolated copy, not a real school file.
 
    _________________________
 
@@ -55,7 +55,7 @@ A permission check can help prevent unauthorized edits; a notification may help 
 
 ## Part 3 – Calculate remaining risk (about 5 minutes)
 
-**Residual risk** is the risk remaining after controls are considered. In this illustrative scoring model, use estimated **likelihood** (chance of an event) and **impact** (severity of its consequence) ratings from 1 to 5, where higher means greater, then multiply them. File loss without a backup is rated likelihood 3 and impact 5; a verified backup reduces impact to 2 but leaves likelihood 3.
+**Residual risk** is the risk remaining after controls are considered. In this illustrative scoring model, use estimated **likelihood** (chance of an event) and **impact** (severity of its consequence) ratings from 1 to 5, where higher means greater, then multiply them. Example: likelihood 2 × impact 3 = priority score 6. These estimated scores are not measured probabilities. File loss without a backup is rated likelihood 3 and impact 5; a verified backup reduces impact to 2 but leaves likelihood 3.
 
 **Do this:**
 
@@ -74,7 +74,7 @@ A permission check can help prevent unauthorized edits; a notification may help 
 
 ## Part 4 – Compare test evidence (about 5 minutes)
 
-Two fictional permission-check methods were tested on 10 requests that should be denied and 10 requests that should be allowed. Correct responses mean unauthorized requests were blocked and legitimate requests accepted. More than one metric matters.
+Two fictional permission-check methods were tested on 10 requests that should be denied and 10 requests that should be allowed. Correct responses mean unauthorized requests were blocked and legitimate requests accepted. Wrong allows = 10 − correct denies; wrong denies = 10 − correct allows. More than one metric matters.
 
 **Do this:**
 
@@ -85,7 +85,7 @@ Two fictional permission-check methods were tested on 10 requests that should be
    | A | 10 | 8 | _____ | _____ |
    | B | 9 | 10 | _____ | _____ |
 
-2. Explain why choosing a method solely from the total correct count could overlook important tradeoffs.
+2. Explain why the method with more total correct responses may still produce a security risk. Compare wrong allows (unauthorized access) with wrong denies (legitimate access blocked).
 
    _________________________
 
@@ -97,7 +97,7 @@ A protection-method evaluation should name the asset, risk, intended control fun
 
 **Do this:**
 
-1. Draw a test plan for two methods of protecting a classroom document. Include comparable test requests, appropriate permission behavior, a recovery check for accidental loss and at least one usability criterion. Mark one limitation of the planned test.
+1. Design a paper test plan for Methods A and B from Part 4 on fictional copies of a classroom document. Include the same one authorized edit and one unauthorized edit request, expected allow/deny behavior, an approved backup-recovery check on a fictional copy, a usability criterion and one limitation. No actual accounts or production files are needed.
 
    ```
    +-------------------------------------------+

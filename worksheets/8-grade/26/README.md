@@ -5,7 +5,7 @@
 ## Learning objectives
 
 ### Technical
-- I can identify the main design-thinking stages.
+- I can explain why user needs should guide design.
 - I can turn observations into a problem statement.
 - I can compare potential solutions.
 - I can define a measurable prototype test.

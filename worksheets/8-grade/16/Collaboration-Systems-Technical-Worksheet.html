@@ -39,7 +39,22 @@
       .part, .scenario-box, .sketch-box, .checklist-wrapper { page-break-inside: avoid; break-inside: avoid; }
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:22px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:42%}td:has(.fill-line) .fill-line{min-height:22px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}table{font-size:13px;table-layout:auto}th,td{padding:3px;overflow-wrap:normal;word-break:normal}th{min-width:42px}td:has(.fill-line){min-width:40px}}
+</style>
 </head>
 <body>
 
@@ -64,7 +79,7 @@
 
 <div class="part">
 <h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2>
-<p><strong>What you will learn:</strong> <strong>Collaboration systems</strong> are software platforms where people share documents, messages, calendars, and tasks. They store data in a <strong>central place</strong> and track <strong>changes</strong>.</p>
+<p><strong>What you will learn:</strong> <strong>Collaboration systems</strong> are software platforms where people share documents, messages, calendars, and tasks. Many store shared data in a central service and track <strong>changes</strong>.</p>
 <p><strong>Do this:</strong></p>
 <ol>
 <li><strong>Write</strong> one collaboration system you have used.<br><span class="fill-line"></span></li>
@@ -73,9 +88,9 @@
 </div>
 <div class="part">
 <h2>Part 2 – Features <span class="time">(about 5 minutes)</span></h2>
-<p>Typical features: <strong>shared storage</strong>, <strong>real-time editing</strong>, <strong>version history</strong>, <strong>comments</strong>, and <strong>permissions</strong>.</p>
+<p>Typical features: <strong>shared storage</strong> (approved common file location), <strong>real-time editing</strong> (editing together), <strong>version history</strong> (saved earlier states), <strong>comments</strong> (notes), and <strong>permissions</strong> (access rights).</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> A team edits one document at the same time and one person undoes another's change.</div>
-<p><strong>Discuss with a partner or reflect in writing:</strong> Which feature can recover the older text?</p>
+<p><strong>Discuss with a partner or reflect in writing:</strong> Which feature could help recover older text if that version was recorded?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong> Choose the feature.</p>
 <table>
@@ -87,10 +102,10 @@
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Cloud and sync <span class="time">(about 5 minutes)</span></h2>
-<p>Cloud systems keep data on <strong>servers</strong>; devices <strong>sync</strong> copies. Without internet, changes may sync later.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> A student edits offline and later two versions conflict.</div>
+<p>Cloud systems store data on remote <strong>servers</strong> (computers providing a service); <strong>sync</strong> means exchanging changes to keep copies consistent. If offline editing is supported, changes may sync later.</p>
+<div class="scenario-box"><strong>Real-life scenario:</strong> A student and teammate edit the same paragraph in separate offline copies. When they reconnect the system cannot automatically combine changes, creating a <strong>conflict</strong>.</div>
 <p><strong>Critical thinking:</strong> Why did the conflict appear?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Word bank:</strong> <em>server</em> · <em>sync</em> · <em>conflict</em></p>
@@ -106,17 +121,17 @@
 </div>
 <div class="part">
 <h2>Part 4 – Security <span class="time">(about 5 minutes)</span></h2>
-<p>Systems protect data with <strong>accounts</strong>, <strong>passwords</strong>, and <strong>permissions</strong>. Least privilege means giving only the access needed.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> A system gives every student administrator rights.</div>
+<p>Systems protect data with <strong>accounts</strong>, <strong>passwords</strong>, and <strong>permissions</strong>. <strong>Least privilege</strong> means giving only the access needed, such as view-only (read without editing) for instructions. An <strong>administrator</strong> can manage settings and permissions.</p>
+<div class="scenario-box"><strong>Real-life scenario:</strong> A fictional system gives every student administrator rights even though students only need to read the assignment instructions.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> What is the risk?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong></p>
 <ol>
-<li><strong>Write</strong> the safer setting.<br><span class="fill-line"></span></li>
+<li><strong>Write</strong> the minimum access needed to read instructions.<br><span class="fill-line"></span></li>
 <li><strong>Circle</strong> the safer choice: Least privilege · Admin for all</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – System diagram <span class="time">(about 5 minutes)</span></h2>
 <p>A <strong>system diagram</strong> shows users, devices, servers, and how data moves in a collaboration system.</p>
 <p><strong>Do this:</strong> Draw users, devices, server, and data flow in a collaboration system.</p>
@@ -131,7 +146,7 @@
 <li>□ I know key <strong>features</strong>.</li>
 <li>□ I understand <strong>sync</strong> and conflicts.</li>
 <li>□ I know <strong>permissions</strong>.</li>
-<li>□ I apply <strong>least privilege</strong>.</li>
+<li>□ I can choose an access level using <strong>least privilege</strong>.</li>
 <li>□ I can diagram a system.</li>
 </ul>
 <p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p>

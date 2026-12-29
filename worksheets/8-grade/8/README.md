@@ -6,7 +6,7 @@
 
 ### Technical
 - I can define user goals.
-- I can distinguish requirements from aesthetics.
+- I can distinguish functional and usability requirements.
 - I can sketch a prototype.
 - I can define a task test.
 - I can revise a design.
@@ -16,7 +16,7 @@
 - I can consider barriers.
 - I can ask respectful questions.
 - I can choose accessible features.
-- I can revise based on feedback.
+- I can plan an accessibility test and interpret its limits.
 
 ## Files
 

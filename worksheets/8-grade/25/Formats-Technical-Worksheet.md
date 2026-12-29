@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A video **container** organizes streams and related information into a file. A video **codec** defines a method for encoding and decoding video frames. Container and codec are different; a file name extension does not prove that a player can decode its contents.
+**What you will learn:** A video **container** organizes streams of image or sound data and related information, such as duration, into a file. A video **codec** defines a method for encoding and decoding video frames. Container and codec are different; a file name **extension** (such as .mp4) does not prove that a player can decode its contents.
 
 **Do this:**
 
@@ -57,7 +57,7 @@ MP4 and WebM are examples of containers. H.264, VP9 and AV1 are examples of vide
 
 ## Part 3 – Estimate a file size (about 5 minutes)
 
-For a video-only clip at a constant bitrate, data in kilobits = bitrate (kb/s) × seconds; divide by 8 to get kilobytes (kB). Ignore file overhead. A 10-second clip at 800 kb/s requires 1000 kB.
+For a video-only clip at a constant **bitrate** (encoded data per second), data in kilobits = bitrate (kb/s) × seconds; divide by 8 to get kilobytes (kB). Ignore file overhead. A 10-second clip at 800 kb/s requires 1000 kB.
 
 **Do this:**
 
@@ -94,7 +94,7 @@ Compatibility should be verified with the actual player and the intended video f
 
 **Do this:**
 
-1. Draw a workflow from an original silent video to a supported H.264/MP4 viewing copy. Include a compatibility check, encoding stage if needed, and tests for duration, readable labels and visual clarity.
+1. Draw a workflow from candidate C (MP4 with AV1, 20 seconds, visible labels) to a supported H.264/MP4 viewing copy. Preserve the original and choose an encoding step that changes the unsupported codec. Include a compatibility check, encoding stage if needed, and tests for duration, readable labels and visual clarity.
 
    ```
    +-------------------------------------------+

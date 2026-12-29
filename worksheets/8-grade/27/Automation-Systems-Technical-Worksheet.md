@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** An **automation system** performs a task according to rules with less repeated human action. A timed system follows a schedule; a sensor-based system measures a condition and may change its output according to new readings.
+**What you will learn:** An **automation system** performs tasks according to rules with less repeated human action. A **sensor** measures a condition, such as temperature. A timed system follows a schedule; a sensor-based system measures a condition and may change its output according to new readings.
 
 **Do this:**
 
@@ -33,7 +33,7 @@
 
 ## Part 2 – Identify a control path (about 5 minutes)
 
-The input of a fictional greenhouse display is temperature. The controller compares the reading with a rule and the output is a message. The next measurement lets the controller reconsider the message.
+The input of a fictional greenhouse display is temperature. The **controller** applies a decision rule to the reading. The **output** is a message shown on the display. The next measurement lets the controller reconsider the message.
 
 **Do this:**
 
@@ -74,7 +74,7 @@ A **threshold** is a value that marks when a decision changes. In a fictional di
 
 ## Part 4 – Separate switching thresholds (about 5 minutes)
 
-A **deadband** is a range where the last state does not change. In this paper model, readings are whole numbers. Show Warm when a reading is at least 30; switch to Normal when it is at most 28; keep the previous message at 29. Start with Normal.
+A **deadband** is a range in which the last state does not change. Separate switching thresholds can prevent rapid switching when the temperature fluctuates near a boundary. In this paper model, readings are whole numbers. Show Warm when a reading is at least 30; switch to Normal when it is at most 28; keep the previous message at 29. Start with Normal.
 
 **Do this:**
 
@@ -95,11 +95,11 @@ A **deadband** is a range where the last state does not change. In this paper mo
 
 ## Part 5 – Design a test (about 5 minutes)
 
-A sensor-based rule can be tested with normal values, boundary values and unavailable input. If a reading is missing, show Sensor unavailable without overwriting the last valid Warm or Normal state; when a reading returns, apply the rule using that retained state.
+A sensor-based rule can be tested with ordinary values, boundary values and missing readings. If a reading is missing, show Sensor unavailable without overwriting the last valid Warm or Normal state; when a reading returns, apply the rule using that retained state.
 
 **Do this:**
 
-1. Draw a flowchart for the Part 4 display model. Label the three reading cases and an additional Sensor unavailable message for missing input, leaving the last valid state unchanged. Add one normal-value test and one unavailable-input test with their expected output.
+1. Draw a flowchart for the Part 4 display model. Label the three reading cases and an additional Sensor unavailable message for missing input, leaving the last valid state unchanged. Test a valid reading of 29 after Warm, then a missing reading. Write each displayed output and the retained Warm/Normal state.
 
    ```
    +-------------------------------------------+
@@ -108,6 +108,10 @@ A sensor-based rule can be tested with normal values, boundary values and unavai
    |                                           |
    +-------------------------------------------+
    ```
+
+   Reading 29 (previous Warm): _________________________
+
+   Missing reading: _________________________
 
 ---
 
@@ -119,7 +123,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can identify input, rule and output stages.
 - [ ] I can trace threshold-based decisions.
 - [ ] I can explain why separate thresholds reduce frequent switching.
-- [ ] I can diagram and test an automation rule.
+- [ ] I can diagram an automation rule and predict test outcomes.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

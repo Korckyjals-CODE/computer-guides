@@ -1,12 +1,12 @@
 # Usability: Social Worksheet
 
-**Grade 8 · Worksheet · About 25 minutes**  
+**Grade 8 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,11 +21,11 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Usability is about real people. Products that are hard to use can exclude children, older adults, people with disabilities, or people who speak other languages. **Inclusive usability** gives more people equal chances.
+**What you will learn:** **Usability** is how easily and successfully people use a product. Products that are hard to use can exclude children, older adults, people with disabilities, or people who speak other languages. **Inclusive usability** gives more people equal chances.
 
 **Do this:**
 
-1. **Write** one person who might find a product hard to use.
+1. **Describe** a fictional user need that could make a product hard to use.
 
    _________________________
 
@@ -56,7 +56,7 @@ _________________________________________
 
 ## Part 3 – Testing with different users (about 5 minutes)
 
-Testing with a variety of users, including different ages and abilities, finds more problems.
+Testing with a variety of consenting users, including different ages and abilities, can reveal more barriers. A **screen reader** reads on-screen text and control labels aloud.
 
 **Real-life scenario:** A library tests its website with teens, older adults, and a blind user.
 
@@ -64,15 +64,15 @@ Testing with a variety of users, including different ages and abilities, finds m
 
 _________________________________________
 
-**Word bank:** *Different ages* · *Abilities* · *Languages*
+**Word bank:** *Users needing larger text* · *Screen reader users* · *Learners using a second language*
 
-**Do this:** Fill in a group to include.
+**Do this:** Match each specific need to a user group from the word bank. Use each once.
 
 | Need | Group to include |
 |---|---|
 | Check large text | _____ |
 | Check screen reader | _____ |
-| Check simple language | _____ |
+| Check instructions for second-language learners | _____ |
 
 ---
 
@@ -100,10 +100,13 @@ _________________________________________
 
 Including users with different abilities helps reveal barriers that a designer might overlook.
 
-**Do this:** Draw a user and a design change that helps them.
+**Do this:** Sketch a fictional app screen and a change that helps a user with one specific access need. Label the barrier and change.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write who benefits from your change.

@@ -9,7 +9,7 @@
 - I can distinguish size from rate.
 - I can calculate ideal transfer time.
 - I can compare observed and ideal times.
-- I can design a transfer test.
+- I can plan a fair transfer test and its measurements.
 
 ### Social
 - I can compare transfer needs.

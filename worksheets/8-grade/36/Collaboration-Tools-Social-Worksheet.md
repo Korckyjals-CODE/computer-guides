@@ -51,7 +51,7 @@ A fictional team creates a poster. One member drafts ideas on paper, another typ
 
 ## Part 3 – Respect shared work (about 5 minutes)
 
-An editor has permission to change a particular shared document, but should follow the team's agreements. Large changes without discussion can remove useful work. Version history may help recover earlier content when the tool supports it.
+An editor has permission to change a particular shared document, but should follow the team's agreements. Large changes without discussion can remove useful work. **Version history** (a record of earlier saved states) may help recover earlier content when the tool supports it.
 
 **Do this:**
 
@@ -65,7 +65,7 @@ An editor has permission to change a particular shared document, but should foll
 
 ## Part 4 – Protect private information (about 5 minutes)
 
-A private team workspace can restrict access to assigned members. Publishing a screenshot may expose comments or personal information to people outside that workspace. Teams should use approved channels and share only what is necessary.
+A private team workspace can restrict access to assigned members. Publishing a screenshot may expose comments or personal information to people outside that workspace. Teams should use approved channels and share only what is necessary. Obtain permission from affected people before sharing private comments or images; do not forward them without it.
 
 **Do this:**
 

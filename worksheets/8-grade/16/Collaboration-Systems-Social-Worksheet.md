@@ -1,12 +1,12 @@
 # Collaboration Systems: Social Worksheet
 
-**Grade 8 · Worksheet · About 25 minutes**  
+**Grade 8 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Collaboration systems change **how people work**: faster teamwork, but also new risks such as overload, privacy, and unequal access.
+**What you will learn:** **Collaboration systems** are digital tools for shared work. They change **how people work**: faster teamwork, but also new risks such as overload, privacy, and unequal access.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Benefits and risks (about 5 minutes)
 
-Systems let teams work across places and times. They can also create **notification overload** and blur work and rest time.
+Systems let teams work across places and times. They can also create **notification overload** (too many alerts to manage) and blur work and rest time.
 
 **Real-life scenario:** A student gets 80 messages a day and misses the important one.
 
@@ -47,7 +47,7 @@ _________________________________________
 
 | Effect | Type |
 |---|---|
-| Work from home | Benefit · Risk |
+| Work together from different approved locations | Benefit · Risk |
 | Too many alerts | Benefit · Risk |
 | Quick feedback | Benefit · Risk |
 | Public data by accident | Benefit · Risk |
@@ -56,7 +56,7 @@ _________________________________________
 
 ## Part 3 – Digital divide (about 5 minutes)
 
-Not everyone has internet or devices. Teams must offer **fair access**.
+The **digital divide** means unequal access to devices, connectivity or skills. Not everyone has internet or devices. Teams must offer **fair access**.
 
 **Real-life scenario:** A group meets only online but one member has no internet.
 
@@ -80,7 +80,7 @@ _________________________________________
 
 Respect others' time and privacy: clear subject, short messages, no private data.
 
-**Real-life scenario:** A student posts a classmate's photo without permission.
+**Real-life scenario:** A fictional student posts a classmate’s photo without permission.
 
 **Discuss with a partner or reflect in writing:** What should he do?
 
@@ -92,7 +92,7 @@ _________________________________________
 
    _________________________
 
-2. **Circle** the better action: Ask permission · Post anyway
+2. **Circle** the better action: Ask the responsible adult and obtain consent · Post anyway
 
 ---
 
@@ -100,10 +100,13 @@ _________________________________________
 
 An **impact map** lists benefits and risks of a collaboration system so the team can choose safer habits.
 
-**Do this:** Draw benefits and risks of a collaboration system.
+**Do this:** Draw an impact map for a fictional online project team, with two benefits, two risks and a way to reduce one risk.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write one rule to reduce a risk.
@@ -119,7 +122,7 @@ _________________________
 - [ ] I see **benefits and risks**.
 - [ ] I care about **fair access**.
 - [ ] I respect **privacy**.
-- [ ] I manage **notifications**.
+- [ ] I can suggest a way to manage **notifications**.
 - [ ] I can map impacts.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

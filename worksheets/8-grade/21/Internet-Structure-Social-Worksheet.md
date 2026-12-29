@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Internet access depends on connected networks, equipment and service providers. A service can appear unavailable for many reasons. A **digital divide** describes differences in access or effective use.
+**What you will learn:** The **Internet** connects many networks. Access depends on working equipment, local connections and **service providers** (organizations that supply network access). Cost, device availability and signal coverage can also limit access. A service can appear unavailable for many reasons. A **digital divide** describes differences in access or effective use.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Analyze an outage fairly (about 5 minutes)
 
-A remote route may fail even when classroom Wi-Fi works. A single user's report is evidence of a problem, not proof of its cause.
+A **route** is a path through connected networks. A remote site may be offline or the link to its network may fail even when local classroom Wi-Fi works. A single user's report is evidence of a problem, not proof of its cause.
 
 **Do this:**
 
@@ -53,15 +53,17 @@ A remote route may fail even when classroom Wi-Fi works. A single user's report 
 
 ## Part 3 – Compare access data (about 5 minutes)
 
-Compare consistent measures. In group A, 18 of 20 fictional devices can access a service; B has 9 of 15. Access percentage = connected ÷ total × 100.
+Compare the same service at the same time. In group A, 18 of 20 fictional devices can access it; in group B, 9 of 15 can. Access percentage = devices able to reach service ÷ total devices tested × 100. A difference in **percentage points** is the subtraction of two percentages (e.g., 80% − 50% = 30 percentage points).
 
 **Do this:**
 
 1. Calculate both percentages and their difference in percentage points.
 
-   _________________________
+   Group A: _________________________
 
-   _________________________
+   Group B: _________________________
+
+   Difference (percentage points): _________________________
 
 2. Name one factor that may need investigation.
 
@@ -71,25 +73,27 @@ Compare consistent measures. In group A, 18 of 20 fictional devices can access a
 
 ## Part 4 – Privacy in monitoring (about 5 minutes)
 
-A network study can use aggregate connectivity counts, service and elapsed time. It need not publish names, passwords or individual browsing histories.
+A network study can use **aggregate counts** (group totals), the tested service and elapsed time. Sharing group totals rather than individual browsing histories reduces unnecessary disclosure. It need not publish names, passwords or individual browsing histories.
 
 **Do this:**
 
-1. Choose two useful fields for a fictional availability report and one private field to exclude.
+1. Name two useful fields for a fictional availability report and one type of private data to exclude. Do not write real personal details.
 
-   _________________________
+   Useful field 1: _________________________
 
-   _________________________
+   Useful field 2: _________________________
+
+   Private data type: _________________________
 
 ---
 
 ## Part 5 – Design for continuity (about 5 minutes)
 
-Resilient access allows useful work during outages and provides a way to report problems or ask for help.
+**Resilient access** supports useful work during outages and provides a way to report problems or ask for help.
 
 **Do this:**
 
-1. Draw a plan showing a local file option, a remote service, and a staffed help path during an outage.
+1. Draw a lesson access plan: normally use a remote study site; if it cannot be reached, use an approved local copy or paper alternative and report the unavailable site to authorized staff. Label the route for help.
 
    ```
    +-------------------------------------------+

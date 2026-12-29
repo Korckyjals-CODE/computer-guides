@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** An **AI system** may combine input data, a trained model, processing rules and an interface that presents predictions. The model produces an output based on patterns in data; a human review process can help correct uncertain or mistaken decisions.
+**What you will learn:** An **artificial intelligence (AI) system** may combine input data, a trained model, processing rules and an **interface** (the part people interact with) that presents predictions. A **classifier** assigns an input to a category. A **trained model** uses patterns learned from examples. The model produces an output based on patterns in data; a human review process can help correct uncertain or mistaken decisions.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Trace a system (about 5 minutes)
 
-Imagine a classifier that reads printed geometric symbols and predicts Circle or Not circle. It produces a model score from 0 to 1 for Circle. A processing rule assigns scores below 0.55 to Not circle and scores at or above 0.55 to Circle. These illustrative scores are not necessarily calibrated probabilities.
+Imagine a classifier that reads printed geometric symbols and predicts Circle or Not circle. It produces a model score from 0 to 1 for Circle. A processing rule assigns scores below 0.55 to Not circle and scores at or above 0.55 to Circle. These illustrative **model scores** indicate the model’s output for Circle, not necessarily the actual probability of being a circle. The boundary value 0.55 is the decision **threshold**.
 
 **Do this:**
 
@@ -55,7 +55,7 @@ Imagine a classifier that reads printed geometric symbols and predicts Circle or
 
 ## Part 3 – Examine errors (about 5 minutes)
 
-A **false positive** means the system predicts Circle for a card that is not a circle. A **false negative** means the system predicts Not circle for an actual circle. These definitions depend on which category is designated positive.
+For this model, Circle is the positive category. A **false positive** means it predicts Circle for a card that is not a circle. A **false negative** means the system predicts Not circle for an actual circle. These definitions depend on which category is designated positive.
 
 **Do this:**
 
@@ -72,7 +72,7 @@ A **false positive** means the system predicts Circle for a card that is not a c
 
 ## Part 4 – Measure accuracy (about 5 minutes)
 
-**Accuracy** is correct predictions divided by all examples. Suppose a test includes 20 cards with known labels. System A correctly predicts 16; System B correctly predicts 18. A higher overall accuracy alone does not show which categories receive more errors.
+**Accuracy** = correct predictions ÷ all examples. Multiply by 100 to express it as a percentage. Example: 3 correct out of 4 gives 75%. Suppose a test includes 20 cards with known labels. System A correctly predicts 16; System B correctly predicts 18. A higher overall accuracy alone does not show which categories receive more errors.
 
 **Do this:**
 
@@ -83,7 +83,7 @@ A **false positive** means the system predicts Circle for a card that is not a c
    | A | 16 | _____ |
    | B | 18 | _____ |
 
-2. Name one extra category-specific result needed before deciding which system makes fewer missed circles.
+2. Name the category-specific error count needed to know which system misses fewer actual circles. Assume both were tested on the same 20 cards.
 
    _________________________
 
@@ -95,7 +95,7 @@ A workflow can include a separate review rule. For example, route scores from 0.
 
 **Do this:**
 
-1. Draw the workflow from model score to review or automatic category, then to checked output. Mark the expected paths for 0.53 and 0.75. Explain why keeping the model score and the reviewed category separate can help investigate errors.
+1. Draw the workflow from model score to review or automatic category, then to an output labeled as automatic prediction or human-reviewed category. Mark the expected paths for 0.53 and 0.75. Explain why keeping the model score and reviewed category separate helps investigate errors. Use only the fictional card scores.
 
    ```
    +-------------------------------------------+
@@ -104,6 +104,8 @@ A workflow can include a separate review rule. For example, route scores from 0.
    |                                           |
    +-------------------------------------------+
    ```
+
+   Why record separately: _________________________
 
 ---
 

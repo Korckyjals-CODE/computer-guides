@@ -71,7 +71,7 @@ A **version** is a recorded state of a file. In this model, Version 1 is the ori
 
 ## Part 4 – Calculate task completion (about 5 minutes)
 
-A task board in a fictional team records To do, In progress and Done. In this model, completion percentage = Done tasks ÷ all tasks × 100. A task must satisfy its completion criteria before being marked Done.
+A task board in a fictional team records To do, In progress and Done. In this model, **Completion percentage** = Done tasks ÷ all tasks × 100. A task must satisfy its **completion criteria** (rules for deciding that it is finished) before being marked Done.
 
 **Do this:**
 

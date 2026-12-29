@@ -1,12 +1,12 @@
 # System Issues: Technical Worksheet
 
-**Grade 8 · Worksheet · About 25 minutes**  
+**Grade 8 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **system issue** is when hardware, software, network, or configuration stops a service from working as expected. You will classify issue types, describe symptoms with evidence, run basic **isolation** questions, and decide when to restart versus document and escalate.
+**What you will learn:** A **system issue** is when a hardware, software, network, or configuration problem prevents a service from working as expected. You will classify issue types, describe symptoms with evidence, ask basic **isolation** questions (to narrow which part may be failing), and decide when to restart versus document and escalate.
 
 **Do this:**
 
@@ -37,7 +37,7 @@
 
 ## Part 2 – Types of system issues (about 5 minutes)
 
-Classifying helps you choose the first tests: **hardware** (physical parts), **software** (apps/OS), **network** (connectivity and online services), or **configuration** (settings, accounts, permissions). Wrong categories waste time.
+Classifying helps you choose the first tests: **hardware** (physical parts), **software** (apps/OS), **network** (connections between devices), or **configuration** (settings, accounts, permissions). Wrong categories waste time.
 
 **Real-life scenario:** Nobody in the lab can open the online classroom, but local files and offline videos still work. Monitors and projectors are fine.
 
@@ -45,14 +45,14 @@ Classifying helps you choose the first tests: **hardware** (physical parts), **s
 
 _________________________________________
 
-**Do this:** Label each case **Hardware**, **Software**, **Network**, or **Configuration**.
+**Do this:** Choose the most direct category for each confirmed cause: **Hardware**, **Software**, **Network**, or **Configuration**.
 
 | Situation | Type |
 |-----------|------|
-| Ethernet cable is cut behind the desk | _____ |
-| An app crashes whenever one specific file opens | _____ |
+| All cables are intact; a network link is down | _____ |
+| IT confirms a bug in an app | _____ |
 | The account has no permission to print | _____ |
-| Fan fails and the device shuts down from heat | _____ |
+| A cooling fan is confirmed faulty | _____ |
 
 ---
 
@@ -62,21 +62,23 @@ Strong diagnosis records: **what fails**, **since when**, **how many devices or 
 
 **Real-life scenario:** Only computer 7 cannot print. Computers 6 and 8 work. Yesterday someone moved desk 7 and the cable looked loose afterward.
 
-**Critical thinking:** What first test would you run, and what evidence would you look for?
+**Critical thinking:** What first safe visual or software check could narrow the issue, and what evidence would you look for? Do not touch electrical parts.
 
-_________________________________________
+_________________________
+
+_________________________
 
 **Do this:** Write three isolation questions for the report “Wi-Fi keeps dropping.”
 
-1. _________________________
-2. _________________________
-3. _________________________
+Question 1: _________________________
+Question 2: _________________________
+Question 3: _________________________
 
 ---
 
 ## Part 4 – Restart, document, and escalate (about 5 minutes)
 
-**Restarting** may clear temporary states, but it is not analysis if the issue returns. **Documenting** (symptom, tests, result) helps support staff. **Escalating** means requesting help when risk or complexity is beyond safe self-repair.
+**Restarting** may clear temporary states. Save work first when possible and get teacher permission for shared devices. Repeated issues need investigation. **Documenting** (symptom, tests, result) helps support staff. **Escalating** means requesting help when risk or complexity is beyond safe self-repair.
 
 **Real-life scenario:** A student restarts three times a machine that smells like burning and keeps forcing power on. The odor signals a possible electrical fault that needs an adult or IT—not more retries.
 
@@ -84,13 +86,17 @@ _________________________________________
 
 | Situation | Best action |
 |-----------|-------------|
-| An app froze once; no smell or heat | _____ |
+| An app froze once; work is saved and teacher approves restart | _____ |
 | The same error returns each morning with a visible code | _____ |
 | Sparks at the outlet | _____ |
 
-**Write a short incident note** (symptom / test done / next step).
+**Write a short incident note** for a fictional repeated login error. Include the symptom, one safe check and its imagined result, and next step.
 
-_________________________________________
+_________________________
+
+_________________________
+
+_________________________
 
 ---
 
@@ -103,10 +109,13 @@ A diagnosis map connects symptoms, categories and safe tests with the decision t
 1. **Draw a flow**: Observe symptom → Classify type → Isolation questions → Safe test → Resolved? → Document or escalate.
 
 ```
-(Your sketch)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
-2. **Mark the step** people most often skip in your setting, and explain why it matters.
+2. **Mark one step** that helps avoid unsupported guesses, and explain why it matters.
 
    _________________________
 
@@ -116,7 +125,7 @@ A diagnosis map connects symptoms, categories and safe tests with the decision t
 
 **Checklist.** Put a ✓ in the box when it is true for you.
 
-- [ ] I can explain what a **system issue** is and give an example.
+- [ ] I can describe a **system issue** and its symptom.
 - [ ] I can classify issues as **hardware, software, network, or configuration**.
 - [ ] I can ask **isolation** questions and use symptoms with evidence.
 - [ ] I know when to **restart**, when to **document**, and when to ask for help.

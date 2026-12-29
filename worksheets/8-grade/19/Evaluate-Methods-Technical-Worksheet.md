@@ -35,7 +35,7 @@
 
 ## Part 2 – Set up a fair test (about 5 minutes)
 
-Compare two search methods on the same ordered list. Each should return the position of the first matching name, or “Not found” if the name is absent. Record time and correctness. Keep test conditions identical where possible.
+Compare two search methods on the same ordered list. Each should return the position of the first matching name (number positions starting at 1), or “Not found” if the name is absent. Record time and correctness. Keep test conditions identical where possible.
 
 **Do this:**
 
@@ -49,7 +49,7 @@ Compare two search methods on the same ordered list. Each should return the posi
 
 ## Part 3 – Compare evidence (about 5 minutes)
 
-Method A finds 18 of 20 targets correctly in 10 seconds. Method B finds 20 of 20 in 14 seconds. Divide errors by trials and multiply by 100 to get an error percentage.
+For the same 20 target-search trials, Method A gives 18 correct results in 10 total seconds. Method B gives 20 correct results in 14 total seconds. Divide errors by trials and multiply by 100 to get an error percentage.
 
 **Do this:**
 
@@ -68,12 +68,12 @@ A trial on small lists may not predict performance on large lists. A method may 
 
 **Do this:**
 
-1. Write two further test cases.
+1. Write two further test inputs (use short fictional lists and a target) and their expected results. Number positions starting at 1.
 
-   | Test | Expected result |
-   | --- | --- |
-   | Missing target | _____ |
-   | Duplicate name | _____ |
+   | Test | List and target | Expected result |
+   | --- | --- | --- |
+   | Missing target | _____ | _____ |
+   | Duplicate name | _____ | _____ |
 
 2. Discuss or reflect: Why should a missing target be tested?
 

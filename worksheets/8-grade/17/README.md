@@ -10,31 +10,31 @@
 
 ## Files
 
-### Worksheet 1 – Technical
+### Technical
 
-- **Process-Design-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Process-Design-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
-- **Process-Design-Technical-Worksheet.pdf** — Print-ready PDF (exported from the HTML).
+- `Process-Design-Technical-Worksheet.html` — Browser view and print.
+- `Process-Design-Technical-Worksheet.md` — Editable content source.
+- `Process-Design-Technical-Worksheet.pdf` — Letter-size print-ready PDF.
 
-### Worksheet 2 – Social
+### Social
 
-- **Process-Design-Social-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Process-Design-Social-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+- `Process-Design-Social-Worksheet.html` — Browser view and print.
+- `Process-Design-Social-Worksheet.md` — Editable content source.
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- Explain **process design**
-- Read a **process map**
-- Assign **owners** and rules
-- Why to **test** a process
-- Draw a process map
+- I can explain **process design**.
+- I can read a **process map**.
+- I can assign **owners** and rules.
+- I know why to **test** a process.
+- I can draw a process map.
 
-### Social worksheet
+### Social
 
-- Think about all **users** in a process
-- Why **access** matters
-- Protect **privacy**
-- Design **fair** rules
-- Ask for **feedback**
+- I think about all **users** in a process.
+- I know why **access** matters.
+- I protect **privacy**.
+- I design **fair** rules.
+- I can ask for **feedback**.

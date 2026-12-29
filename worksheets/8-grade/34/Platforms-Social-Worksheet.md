@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **platform** connects people and services using shared rules and interfaces. Those rules affect who can participate, what information is visible and how interactions are organized. A convenient feature can have disadvantages if it excludes some users.
+**What you will learn:** A **platform** connects people and services using shared rules and **interfaces** (screens and controls people use). Those rules affect who can participate, what information is visible and how interactions are organized. A convenient feature can have disadvantages if it excludes some users.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ A fictional class compares two platforms. A offers low-data text lessons and pri
 
 ## Part 3 – Interpret activity data carefully (about 5 minutes)
 
-A platform may record clicks, completion and time stamps. These actions can indicate interaction but cannot alone prove understanding. Missing activity might reflect offline work, a technical problem or unfinished work.
+A platform may record clicks, completion and **time stamps** (recorded times of events). These actions can indicate interaction but cannot alone prove understanding. Missing activity might reflect offline work, a technical problem or unfinished work.
 
 **Do this:**
 
@@ -85,7 +85,7 @@ A trial can evaluate whether learners find materials, submit work and receive he
 
 **Do this:**
 
-1. Draw a platform evaluation chart with learning goal, accessibility, privacy, feedback and support. Mark one observation that could justify improving or replacing a feature.
+1. Draw an evaluation chart for platforms A and B from Part 2. Include learning goal, accessibility, privacy, feedback and support. Mark unknown details as “Need to check”. Mark one observation that could justify improving or replacing a feature.
 
    ```
    +-------------------------------------------+

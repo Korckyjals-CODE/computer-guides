@@ -1,4 +1,4 @@
-# Impact Of Technology: Technical Worksheet
+# Impact of Technology: Technical Worksheet
 
 **Grade 8 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
@@ -55,7 +55,7 @@ A fictional school introduces a submission system to reduce misplaced work. Its 
 
 ## Part 3 – Compare resource use (about 5 minutes)
 
-A fictional school needs ten working tablets. Replacing all ten requires 10 new devices. In an alternative model, eight older tablets can be repaired and two new devices purchased. Assume repaired tablets are suitable and both plans provide ten working devices.
+A fictional school needs ten working tablets. Replacing all ten requires 10 new devices. In an alternative model, eight older tablets can be repaired and two new devices purchased. Assume repaired tablets are suitable and both plans provide ten working devices. Other environmental factors include repair materials, energy use and electronic waste.
 
 **Do this:**
 
@@ -122,4 +122,4 @@ When all boxes are checked, you have reviewed the main ideas from this worksheet
 
 ---
 
-*Worksheet on Impact Of Technology (Technical). Central topic: Impact Of Technology. Main technology area: Impact of technology, system effects and evaluation.*
+*Worksheet on Impact of Technology (Technical). Central topic: Impact of Technology. Main technology area: Impact of technology, system effects and evaluation.*

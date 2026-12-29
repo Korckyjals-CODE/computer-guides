@@ -1,12 +1,12 @@
 # Process Design: Social Worksheet
 
-**Grade 8 · Worksheet · About 25 minutes**  
+**Grade 8 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Processes affect **people**. Good design listens to users, avoids unfair barriers, and protects **privacy**. A process should work for everyone it serves.
+**What you will learn:** A **process** is a sequence of steps to achieve a result. It affects **people**. Good design listens to users, avoids unfair barriers, and protects **privacy**. A process should work for everyone it serves.
 
 **Do this:**
 
@@ -37,13 +37,13 @@
 
 Many people use or are affected by a process: **users**, **workers**, and **community**. Designers must think about all of them.
 
-**Real-life scenario:** A new school pickup process helps staff but confuses families.
+**Real-life scenario:** A fictional school pickup process helps staff but confuses families, and a queue blocks nearby residents’ driveways.
 
-**Discuss with a partner or reflect in writing:** Who is not considered?
+**Discuss with a partner or reflect in writing:** Which groups’ needs are not met in this example?
 
 _________________________________________
 
-**Do this:** Circle the best choice in each row.
+**Do this:** For the stated pickup scenario, circle the best choice in each row.
 
 | Item | Choice |
 |---|---|
@@ -79,7 +79,7 @@ _________________________________________
 
 Processes often collect **personal data**. Collect only what is needed and keep it safe. Rules must be **fair** to everyone.
 
-**Real-life scenario:** A form asks for unneeded private information.
+**Real-life scenario:** A fictional book-loan form needs a booking ID and time but also asks for home address.
 
 **Discuss with a partner or reflect in writing:** What would you change?
 
@@ -99,10 +99,13 @@ _________________________________________
 
 Feedback from users shows how to improve a process.
 
-**Do this:** Draw a feedback box or survey for a process.
+**Do this:** Sketch a feedback form for the fictional book-loan process. Include an accessible help route, one question about a barrier, and no personal data.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write one question you would ask users.

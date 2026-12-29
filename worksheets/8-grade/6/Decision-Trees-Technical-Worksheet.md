@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **decision tree** represents a sequence of questions. Internal nodes test conditions; leaves are final outputs.
+**What you will learn:** A **decision tree** represents a sequence of questions. An internal node is a question testing a condition; a branch shows an answer and a leaf is a final output.
 
 **Do this:**
 
@@ -38,6 +38,8 @@ A fictional file tree asks “is image?” If Yes, output Pictures. Else asks �
 **Do this:**
 
 1. Trace photo (image), song (audio) and text file. Write each result.
+
+   _________________________
 
    _________________________
 
@@ -61,11 +63,11 @@ A complete tree should provide an output for every valid input. A branch without
 
 ## Part 4 – Question order (about 5 minutes)
 
-The order of tests matters when categories overlap. A file could be tagged both image and schoolwork, so rules need priorities.
+The order of tests matters when categories overlap. Imagine a tree stops at the first Yes: schoolwork → School folder; image → Pictures folder; neither → Other. A file may have both tags.
 
 **Do this:**
 
-1. Compare asking “schoolwork?” before “image?” versus the reverse for an image tagged schoolwork. State the priority of each order.
+1. Compare asking “schoolwork?” before “image?” versus the reverse for an image tagged schoolwork. Write the destination for each order and which category has priority.
 
    _________________________
 
@@ -79,7 +81,7 @@ A decision tree should use clear yes/no questions, complete paths and defined ou
 
 **Do this:**
 
-1. Draw a tree with two tests for a fictional collection: Is it a book? If not, is it a drawing? Use Book, Drawing and Other as leaves. Trace one test for each leaf.
+1. Draw a tree with two tests for a fictional collection: Is it a book? If not, is it a drawing? Use Book, Drawing and Other as leaves. Label Yes/No branches. Under the tree, trace one item to each leaf.
 
    ```
    +-------------------------------------------+
@@ -88,6 +90,12 @@ A decision tree should use clear yes/no questions, complete paths and defined ou
    |                                           |
    +-------------------------------------------+
    ```
+
+   _________________________
+
+   _________________________
+
+   _________________________
 
 ---
 

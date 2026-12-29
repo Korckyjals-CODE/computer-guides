@@ -29,15 +29,19 @@
 
    _________________________
 
+   _________________________
+
+   _________________________
+
 ---
 
 ## Part 2 – Divide responsibilities (about 5 minutes)
 
-A simple study planner could contain input, validation, scheduling and display modules. Each has a separate responsibility.
+A module is a program part with a specific job. A planner has input (collect time requests), validation (check required values), scheduling (assign valid time slots) and display (show the resulting plan).
 
 **Do this:**
 
-1. Match module to output.
+1. Write what each module returns, using the explanation.
 
    | Module | Output |
    | --- | --- |
@@ -53,7 +57,7 @@ An interface states what a module receives and returns. Clear interfaces let a m
 
 **Do this:**
 
-1. Describe the input and output of a module that converts minutes to hours. Use a test of 120 minutes.
+1. A converter returns hours by dividing minutes by 60. Write the input and expected output for the test 120 minutes.
 
    _________________________
 
@@ -63,7 +67,7 @@ An interface states what a module receives and returns. Clear interfaces let a m
 
 ## Part 4 – Dependencies (about 5 minutes)
 
-Some tasks require results from other tasks. Scheduling depends on validated time information, but formatting a title might not.
+A dependency means one task needs another task’s output. Read input before validating it; schedule only after validation; display the schedule after scheduling and title formatting. Formatting the title can happen independently.
 
 **Do this:**
 
@@ -81,7 +85,7 @@ A good decomposition avoids unnecessary overlap and defines how parts connect.
 
 **Do this:**
 
-1. Draw a modular plan for a fictional room reservation system. Show input, validity check, conflict check and result display. Label information passed between modules.
+1. Draw a modular plan for a fictional room reservation system: input date/time, validity check (required fields), conflict check (same room/time already booked), result display. Label the passed values; include an invalid-request path and unavailable-slot message.
 
    ```
    +-------------------------------------------+

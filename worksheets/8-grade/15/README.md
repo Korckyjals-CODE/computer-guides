@@ -10,31 +10,31 @@
 
 ## Files
 
-### Worksheet 1 – Technical
+### Technical
 
-- **Metadata-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Metadata-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
-- **Metadata-Technical-Worksheet.pdf** — Print-ready PDF (exported from the HTML).
+- `Metadata-Technical-Worksheet.html` — Browser view and print.
+- `Metadata-Technical-Worksheet.md` — Editable content source.
+- `Metadata-Technical-Worksheet.pdf` — Letter-size print-ready PDF.
 
-### Worksheet 2 – Social
+### Social
 
-- **Metadata-Social-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Metadata-Social-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+- `Metadata-Social-Worksheet.html` — Browser view and print.
+- `Metadata-Social-Worksheet.md` — Editable content source.
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- **metadata** is data about data.
-- Name **three types** of metadata.
-- How apps **use** metadata.
-- Find **Properties**.
-- Add useful metadata.
+- I know **metadata** is data about data.
+- I can distinguish descriptive and technical metadata.
+- I know how apps **use** metadata.
+- I know where to look for **Properties**.
+- I can propose useful metadata.
 
-### Social worksheet
+### Social
 
-- Metadata can show **location**.
-- Ask for **consent**.
-- Check **settings** before sharing.
-- **credit** authors.
-- Write helpful captions.
+- I know metadata can show **location**.
+- I ask for **consent**.
+- I check **settings** before sharing.
+- I **credit** authors.
+- I can write helpful captions.

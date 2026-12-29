@@ -35,7 +35,7 @@
 
 ## Part 2 – Compare queue rules (about 5 minutes)
 
-Imagine a school print queue. A first-in-first-out rule prints requests in arrival order. A priority rule may print an urgent office document first.
+Imagine a school print queue. Normal A arrives first, Normal B second and Urgent C third; all are waiting before printing starts. First-in-first-out prints in arrival order; urgent-first prints an approved urgent job first and the rest in arrival order.
 
 **Do this:**
 
@@ -70,7 +70,7 @@ A queue display can show position and status without exposing private document c
 
 1. Circle the safer display: Request number and status · Full private document text.
 
-2. Discuss or reflect: What information does a waiting person need?
+2. What information does a waiting person need, without exposing another person’s document?
 
    _________________________
 
@@ -82,7 +82,7 @@ A responsible access rule identifies priorities, explains them and offers a way 
 
 **Do this:**
 
-1. Draw a queue with three fictional requests and a documented priority exception.
+1. Draw a queue with three fictional waiting requests. Label one approved urgent exception and the resulting service order. Add where a person can report an error.
 
    ```
    +-------------------------------------------+
@@ -92,7 +92,7 @@ A responsible access rule identifies priorities, explains them and offers a way 
    +-------------------------------------------+
    ```
 
-2. Write one measure to check fairness after use.
+2. Write one measure to check fairness after use, such as the waiting time of normal jobs.
 
    _________________________
 

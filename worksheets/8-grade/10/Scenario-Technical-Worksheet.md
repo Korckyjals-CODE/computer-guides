@@ -35,7 +35,7 @@
 
 ## Part 2 – Identify input and outcome (about 5 minutes)
 
-Imagine a booking service. A user submits date and time; the service checks availability and confirms only an available slot.
+Imagine a booking service. A user submits required date, room, start and end time; the service rejects missing or invalid fields, then checks availability. It confirms only a valid, free slot, otherwise offers another time.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ Imagine a booking service. A user submits date and time; the service checks avai
 
 ## Part 3 – Test boundaries (about 5 minutes)
 
-A booking from 10:00 to 11:00 does not overlap a new booking starting at 11:00. A request starting at 10:30 does overlap. Same-room bookings must not overlap.
+Assume all bookings are for the same room on the same date, with valid start/end times. A booking from 10:00 to 11:00 does not overlap a new booking starting at 11:00. A request starting at 10:30 does overlap. Same-room bookings must not overlap.
 
 **Do this:**
 
@@ -71,13 +71,15 @@ A test record includes the scenario, expected result and actual result. If actua
 
 **Do this:**
 
-1. Write one test with expected and actual result where a program fails.
+1. In a fictional test, a valid request for an occupied slot is incorrectly confirmed. Write the input scenario, expected outcome and observed outcome.
 
    _________________________
 
    _________________________
 
-2. Discuss or reflect: Why should error reports not include private credentials?
+   _________________________
+
+2. Explain why reports should omit private credentials.
 
    _________________________
 
@@ -89,7 +91,7 @@ Show a user request, condition, outcome and a path for an invalid input. Use fic
 
 **Do this:**
 
-1. Draw a test diagram for a reservation request with available, occupied and invalid outcomes.
+1. Draw a test diagram: validate the request first; invalid → explain the missing or invalid field. Valid → check availability; free → confirm, occupied → offer another time. Label branches.
 
    ```
    +-------------------------------------------+
@@ -99,7 +101,7 @@ Show a user request, condition, outcome and a path for an invalid input. Use fic
    +-------------------------------------------+
    ```
 
-2. Write an extra test that checks a boundary.
+2. Write an extra boundary test, including the expected outcome.
 
    _________________________
 

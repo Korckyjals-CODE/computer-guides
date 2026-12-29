@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Automation** can reduce repeated work and help people respond consistently. A rule-based system still needs meaningful inputs and a way for people to question results when a general rule does not fit an individual situation.
+**What you will learn:** **Automation** performs tasks using rules with less repeated human action. It can reduce repeated work and help people respond consistently. A rule-based system still needs meaningful inputs and a way for people to question results when a general rule does not fit an individual situation.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Compare rule effects (about 5 minutes)
 
-A fictional library display suggests a quiet-study location if a seat is available. Its count treats a booked seat as occupied, but some people need additional accessible space. The display cannot judge every need from the seat count alone.
+A fictional library display suggests a quiet-study location if a seat is available. Its count treats a booked seat as occupied, but knowing that a seat is free does not show whether there is a wheelchair-accessible space nearby. The display cannot judge every need from the seat count alone.
 
 **Do this:**
 
@@ -53,7 +53,7 @@ An automated result may be wrong if input data is outdated or unavailable. A rev
 
 **Do this:**
 
-1. A display says the reading room is full, while staff confirm empty seats are available. Write two steps for reporting and confirming the correction respectfully.
+1. A display says the reading room is full, while staff confirm empty seats are available. Write two steps for getting authorized staff to investigate and correct the conflicting display. Explain why the corrected count should be confirmed before relying on it.
 
    _________________________
 
@@ -63,7 +63,7 @@ An automated result may be wrong if input data is outdated or unavailable. A rev
 
 ## Part 4 – Keep data proportional (about 5 minutes)
 
-A system should collect information needed for the stated task. For a count of available study spaces, a total seat count may be enough; detailed unrelated records about individuals are unnecessary.
+A system should collect information needed for the stated task. For a public availability display, counts of ordinary and accessible spaces are useful; detailed unrelated records about individuals are unnecessary.
 
 **Do this:**
 
@@ -87,7 +87,7 @@ A responsible policy defines the goal, necessary inputs, accessible feedback and
 
 **Do this:**
 
-1. Draw a four-stage plan for the library display: information source, decision rule, public message and staff review. Add one safeguard for accessibility and one rule that limits unnecessary data collection.
+1. Draw a four-stage plan for the Part 2 library display: seat/bookings count (including accessible spaces), a rule for availability, a public message with a text label and a staff review when counts disagree. Add one safeguard for accessibility and one rule that limits unnecessary data collection.
 
    ```
    +-------------------------------------------+

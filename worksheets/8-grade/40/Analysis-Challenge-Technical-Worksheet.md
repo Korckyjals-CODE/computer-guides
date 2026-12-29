@@ -25,7 +25,7 @@
 
 **Do this:**
 
-1. Write one question the request log can answer and one question that needs additional data.
+1. Identify what one record represents. Write one question the log can answer and one that needs additional data.
 
    _________________________
 

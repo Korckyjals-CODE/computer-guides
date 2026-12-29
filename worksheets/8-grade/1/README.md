@@ -9,7 +9,7 @@
 - I can identify context and units.
 - I can summarize data correctly.
 - I can identify missing values.
-- I can explain a processing chain.
+- I can present data in a labeled chart.
 
 ### Social
 - I can distinguish a data record from a claim.

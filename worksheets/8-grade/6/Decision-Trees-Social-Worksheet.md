@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Decision trees can help users understand policies, but their questions reflect design choices. An inappropriate criterion can create an unfair result.
+**What you will learn:** A decision tree shows questions, answer branches and final outcomes. It can help users understand policies, but their questions reflect design choices. An inappropriate criterion can create an unfair result.
 
 **Do this:**
 
@@ -33,7 +33,7 @@
 
 ## Part 2 – Question order (about 5 minutes)
 
-A fictional club first asks whether someone can attend in person, then whether they need remote access. People who cannot attend in person may be redirected before remote support is considered.
+A fictional club asks “Can you attend in person?” If No, it rejects the request and ends. Only if Yes does it ask whether the person needs remote access. This can exclude people who could participate remotely.
 
 **Do this:**
 
@@ -52,6 +52,8 @@ Questions should relate to the goal. A person's favorite color is irrelevant for
 **Do this:**
 
 1. Propose two relevant questions for selecting an accessible worksheet format and one irrelevant question to avoid.
+
+   _________________________
 
    _________________________
 
@@ -79,7 +81,7 @@ An accountable decision tree uses relevant criteria, complete paths, understanda
 
 **Do this:**
 
-1. Draw a decision tree for distributing fictional learning resources in print or digital form. Include access needs, a help route and review.
+1. Draw a tree for fictional learning resources: can the student access digital materials? If no, offer print; if yes, offer digital or print as preferred. If neither format works, offer an authorized support and review route.
 
    ```
    +-------------------------------------------+

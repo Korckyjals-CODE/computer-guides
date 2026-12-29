@@ -1,12 +1,12 @@
 # File Systems: Technical Worksheet
 
-**Grade 8 · Worksheet · About 25 minutes**  
+**Grade 8 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **file system** is how an operating system names, stores, and finds files on a drive. Examples: **NTFS**, **FAT32**, **exFAT**, **ext4**, and **APFS**. It tracks **names**, **locations**, **sizes**, and **permissions**.
+**What you will learn:** A **file system** is how an operating system names, stores, and finds files on a drive. Examples: **NTFS**, **FAT32**, **exFAT**, **ext4**, and **APFS**. It tracks **names**, **locations**, **sizes**, and, in some systems, **permissions**.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – What a file system does (about 5 minutes)
 
-It splits a drive into small blocks, keeps a table of where each file's blocks are, and records details like size and date.
+In a simplified model, the drive has numbered storage blocks. The file system records which blocks belong to each file and details such as size and date. Actual implementations differ.
 
 **Real-life scenario:** When you open Report.docx, the file system finds its blocks and delivers them.
 
@@ -55,11 +55,11 @@ _________________________________________
 
 ## Part 3 – Common file systems (about 5 minutes)
 
-Different file systems fit different needs. **FAT32** works widely but has a file-size limit of just under 4 GiB (about 4.29 billion bytes). **NTFS** adds permissions. **exFAT** is good for large files on USB drives.
+Different file systems fit different needs. **FAT32** works widely but has a file-size limit of just under 4 GiB (about 4.29 billion bytes). **NTFS** supports detailed permissions and is common on Windows. **exFAT** is good for large files on USB drives.
 
-**Real-life scenario:** A 6 GB video will not copy to a FAT32 USB.
+**Real-life scenario:** A single 6 GB video cannot fit on a FAT32 USB because of that file-size limit.
 
-**Critical thinking:** Which file system could fix this?
+**Critical thinking:** Which file system from the list is suitable for a large file on compatible USB devices?
 
 _________________________________________
 
@@ -77,11 +77,11 @@ _________________________________________
 
 ## Part 4 – Formatting and fragmentation (about 5 minutes)
 
-**Formatting** prepares a drive with a file system and erases data. **Fragmentation** means a file's pieces are scattered, which can slow old hard drives.
+**Formatting** prepares a drive with a file system and may erase access to existing files. It is not a secure erasure method. Only authorized staff should format a school drive after a verified backup. **Fragmentation** means a file's pieces are scattered, which can slow old hard drives.
 
 **Real-life scenario:** A student formats a USB without copying the files first.
 
-**Discuss with a partner or reflect in writing:** What was lost and why?
+**Discuss with a partner or reflect in writing:** What may no longer be accessible and why?
 
 _________________________________________
 
@@ -91,7 +91,7 @@ _________________________________________
 
    _________________________
 
-2. **Circle** the safer habit: Back up first · Format right away
+2. **Circle** the safer habit: Ask authorized staff and verify backup first · Format right away
 
 ---
 
@@ -99,10 +99,13 @@ _________________________________________
 
 A file system organizes files, folders and their locations so a computer can store and retrieve them.
 
-**Do this:** Draw a drive split into blocks with a table pointing to a file.
+**Do this:** Draw a simplified drive with six numbered blocks. File Report uses blocks 2 and 5. Mark those blocks and draw a table entry showing the filename and its block numbers.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write what the table stores.
@@ -117,9 +120,9 @@ _________________________
 
 - [ ] I know what a **file system** is.
 - [ ] I can name **three** file systems.
-- [ ] I know the **4 GB** FAT32 limit.
-- [ ] I know **formatting** erases data.
-- [ ] I back up before formatting.
+- [ ] I know the FAT32 single-file limit is just under **4 GiB**.
+- [ ] I know **formatting** can make existing files inaccessible.
+- [ ] I can identify a safe pre-formatting step.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

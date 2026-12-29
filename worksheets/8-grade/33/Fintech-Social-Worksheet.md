@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Fintech** is technology that helps provide financial functions such as payment processing or transaction summaries. A useful service explains fees, protects information and supports people who may use technology differently. It should not claim that technology eliminates all risk.
+**What you will learn:** **Fintech** is technology that helps provide financial functions such as payment processing or summaries of **transactions** (exchanges of tokens or money). A useful service explains fees, protects information and supports people who may use technology differently. It should not claim that technology eliminates all risk.
 
 **Do this:**
 
@@ -96,7 +96,7 @@ A good evaluation asks what useful function the tool provides, whether charges a
 
 **Do this:**
 
-1. Draw a comparison chart for two fictional token services. Include function, total cost, accessibility, privacy and support. Write one recommendation condition and a reason to reconsider if the service does not meet its stated purpose.
+1. Draw a comparison chart for services A and B from Part 2. Use the totals you calculated; mark unknown details as “Need to check” rather than inventing facts. Include function, total cost, accessibility, privacy and support. Write one recommendation condition and a reason to reconsider if the service does not meet its stated purpose.
 
    ```
    +-------------------------------------------+

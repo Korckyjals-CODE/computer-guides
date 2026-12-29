@@ -9,7 +9,7 @@
 - I can choose a format based on content.
 - I can distinguish media containers and encoding.
 - I can estimate file sizes and rates.
-- I can compare formats with a test.
+- I can plan compatibility and quality tests for formats.
 
 ### Social
 - I can compare media formats for users.

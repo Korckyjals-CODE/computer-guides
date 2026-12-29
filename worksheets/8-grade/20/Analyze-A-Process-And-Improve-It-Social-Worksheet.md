@@ -37,7 +37,7 @@
 
 ## Part 2 – Identify stakeholders (about 5 minutes)
 
-A change affects staff and people using a service. Ask for feedback using fictional or anonymous examples.
+**Stakeholders** are groups affected by a change, including staff and users. Plan feedback questions without personal information; test on fictional examples.
 
 **Do this:**
 
@@ -55,7 +55,7 @@ A faster digital process may exclude users who need assistance. An alternative p
 
 **Do this:**
 
-1. A new system removes all human help. Propose an option that keeps the speed benefit but provides help.
+1. A fictional self-service library return system reduces routine waiting but removes human help. Propose an option that keeps the speed benefit but provides help.
 
    _________________________
 
@@ -81,7 +81,7 @@ Compare equivalent cases with the same criteria. Error percentage = errors ÷ to
 
 ## Part 5 – Design a balanced pilot (about 5 minutes)
 
-An improvement proposal should track speed, errors and accessibility. Avoid collecting private data not needed for testing.
+A **pilot** is a small trial before a wider change. It should track speed, errors and accessibility. Avoid collecting private data not needed for testing.
 
 **Do this:**
 
@@ -101,6 +101,8 @@ An improvement proposal should track speed, errors and accessibility. Avoid coll
 
    _________________________
 
+   _________________________
+
 ---
 
 ## Part 6 – Check what you learned (about 2 minutes)
@@ -108,7 +110,7 @@ An improvement proposal should track speed, errors and accessibility. Avoid coll
 Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can distinguish speed from quality.
-- [ ] I can consult affected users.
+- [ ] I can identify affected users and their concerns.
 - [ ] I can consider accessibility and privacy.
 - [ ] I can compare outcomes fairly.
 - [ ] I can suggest a responsible pilot.
