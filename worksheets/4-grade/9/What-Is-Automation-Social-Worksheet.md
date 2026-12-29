@@ -35,11 +35,11 @@
 
 ## Part 2 – Consider benefits (about 5 minutes)
 
-A school uses an automatic bell to signal the end of class. The bell saves a teacher from watching the clock, but students who cannot hear it may need another signal.
+A school uses an automatic bell to signal the end of class. The bell saves a teacher from watching the clock, but students who cannot hear it may need another signal. A door that opens automatically can help someone carrying books, but it may close too soon for someone moving slowly.
 
 **Do this:**
 
-1. Write one benefit and one concern.
+1. Write one benefit and one concern for each tool.
 
    | Tool | Benefit | Concern |
    | --- | --- | --- |
@@ -50,13 +50,13 @@ A school uses an automatic bell to signal the end of class. The bell saves a tea
 
 ## Part 3 – Notice a person left out (about 5 minutes)
 
-A system is **accessible** when people with different needs can use it. A visual signal along with a bell may help people who cannot hear the bell.
+A system is **accessible** when people with different needs can use it safely. A visual signal along with a bell may help people who cannot hear the bell.
 
 **Do this:**
 
 1. Circle the better design: Only a louder bell · A bell and a visual signal.
 
-2. Write one way an automatic door could be easier for a person who moves slowly.
+2. A door could stay open longer. Write how that change helps a person who moves slowly.
 
    _________________________
 
@@ -94,7 +94,7 @@ A good recommendation describes who benefits, a possible risk and a way to check
    +-------------------------------------------+
    ```
 
-2. Discuss or reflect: What would show that the new bell system helps more people?
+2. Imagine 18 of 20 students notice the bell alone, and 20 of 20 notice the bell with a visual signal. Write how many more notice the new system.
 
    _________________________
 

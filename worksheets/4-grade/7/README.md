@@ -5,11 +5,11 @@
 ## Learning objectives
 
 ### Technical
-- I can define a class.
+- I can identify a rule for grouping shapes.
 - I can classify using criteria.
 - I can handle more than one feature.
 - I can test a classification.
-- I can explain an error.
+- I can draw and test a simple decision tree.
 
 ### Social
 - I can distinguish useful and unfair classes.

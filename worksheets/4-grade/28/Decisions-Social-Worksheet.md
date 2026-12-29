@@ -21,19 +21,21 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Computer **decisions** are outputs based on data and rules or learned patterns. A result need not tell us the full story. People should review important choices.
+**What you will learn:** Computer **decisions** are results based on information and a rule or patterns learned from examples. A tool can suggest an action, but it may not know the whole situation. A person should review important choices and make the final decision.
 
 **Do this:**
 
 1. Explain why an automatic suggestion is not the same as a person's final decision.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 2 – Consider context (about 5 minutes)
 
-A fictional practice tool recommends more exercises after two incorrect responses. A learner may have misunderstood an instruction rather than the topic.
+A pretend practice tool suggests extra exercises after two wrong answers. It may miss the reason: a learner could misunderstand a direction instead of the subject.
 
 **Do this:**
 
@@ -41,35 +43,37 @@ A fictional practice tool recommends more exercises after two incorrect response
 
 2. Write another reason for a wrong response.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 3 – Test a rule fairly (about 5 minutes)
 
-A reading practice tool uses only completion speed to recommend a level. Speed may not reflect understanding.
+A reading tool suggests a level using only how fast a learner finishes. Speed alone does not show understanding. Explaining a story or answering questions about it can give better evidence.
 
 **Do this:**
 
-1. Decide whether each check provides evidence of understanding.
+1. Write Yes or No: does each check show evidence of understanding?
 
 | Check | Yes or no |
 | --- | --- |
 | Correctly explain the story | _____ |
 | Only time taken | _____ |
-| Answer questions about the story | _____ |
+| Correctly answer questions about the story | _____ |
 
 ---
 
 ## Part 4 – Protect information (about 5 minutes)
 
-A tool should use relevant information. A practice recommendation needs exercise results, not a home address or a photo of a learner.
+Use only information needed for a task. A practice suggestion needs exercise results, not a home address or photo. A test can use invented learner names and pretend answers, not actual student records.
 
 **Do this:**
 
 1. Circle the most relevant information: Exercise answers · Home address.
 
-2. Write a way to use made-up examples in a tool test.
+2. Write one kind of made-up information you could use to test the practice tool. Do not write real names or details.
 
    _________________________
 
@@ -81,7 +85,7 @@ A fictional classroom tool suggests extra practice when answers are incorrect. T
 
 **Do this:**
 
-1. Draw a flowchart: tool suggests practice, teacher reviews evidence, then accepts or changes suggestion. Include one reason to change it.
+1. Draw three boxes with arrows: the tool suggests practice; the teacher checks what caused the wrong answers; then the teacher accepts the suggestion or changes it. Write one possible reason to change it.
 
    ```
    +-------------------------------------------+
@@ -91,9 +95,11 @@ A fictional classroom tool suggests extra practice when answers are incorrect. T
    +-------------------------------------------+
    ```
 
-2. Describe one way the learner could explain a different reason for the result.
+2. Write one thing the learner could say to explain why their answers were wrong.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -108,5 +114,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I plan a responsible decision process.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Decisions (Social). Central topic: Decisions. Main technology area: Decisions and human oversight.*

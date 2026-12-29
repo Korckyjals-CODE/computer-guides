@@ -5,7 +5,7 @@
 ## Learning objectives
 
 ### Technical
-- I can define an algorithm.
+- I can recognize a task with algorithm steps.
 - I can identify order constraints.
 - I can test an example.
 - I can locate repeated actions.

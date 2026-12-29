@@ -9,13 +9,13 @@
 - I can match services to purposes.
 - I can trace a request and response.
 - I can compare live and delayed services.
-- I can choose and explain a service.
+- I can choose a service for each task and plan for a lost connection.
 
 ### Social
 - I can match services to people's needs.
 - I can consider audience and timing.
 - I can protect private data.
-- I can evaluate a source.
+- I can name steps for checking a source.
 - I can choose a responsible communication plan.
 
 ## Files

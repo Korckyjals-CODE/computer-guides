@@ -1,12 +1,12 @@
 # File Organization: Social Worksheet
 
-**Grade 4 · Worksheet · About 25 minutes**  
+**Grade 4 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -35,7 +35,7 @@
 
 ## Part 2 – Shared folders (about 5 minutes)
 
-In a group project, a shared folder holds everyone's work. Clear names show who did what.
+In a group project, a shared folder holds everyone's work. Clear names with approved team labels show which file belongs to each task. Do not put personal details in files shared publicly.
 
 **Real-life scenario:** Four students save in different places. The teacher cannot find the project.
 
@@ -49,14 +49,14 @@ _________________________________________
 |---|---|
 | Agree on folder names | Helpful · Not helpful |
 | Save work anywhere | Helpful · Not helpful |
-| Put your name in the file name | Helpful · Not helpful |
+| Use an agreed team or school-approved file label | Helpful · Not helpful |
 | Rename others' files without asking | Helpful · Not helpful |
 
 ---
 
 ## Part 3 – Respecting others' files (about 5 minutes)
 
-Do not move, rename, or delete files that belong to others without asking.
+Ask for permission (approval) before moving, renaming or deleting other people’s files. Respect means caring for their work and choices.
 
 **Real-life scenario:** Leo renames Ana's file. Ana cannot find it.
 
@@ -80,7 +80,7 @@ _________________________________________
 
 We can help classmates learn to organize. Kind words and examples work best.
 
-**Real-life scenario:** Zoe shows a friend how to make a Math folder.
+**Real-life scenario:** Zoe shows a friend how to make a Math folder: open the approved class folder, choose New folder, and type Math.
 
 **Discuss with a partner or reflect in writing:** How can you teach kindly?
 
@@ -100,10 +100,10 @@ _________________________________________
 
 A shared filing system helps everyone find the materials they need without changing another person's work.
 
-**Do this:** Draw a shared folder for a team of three with each person's file.
+**Do this:** Draw a shared folder for a made-up team of three. Add three files with labels A, B and C plus their topics.
 
 ```
-(Draw here)
+
 ```
 
 Write one rule your team would follow.

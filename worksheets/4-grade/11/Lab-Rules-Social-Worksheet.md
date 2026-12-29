@@ -1,12 +1,12 @@
 # Lab Rules: Social Worksheet
 
-**Grade 4 · Worksheet · About 25 minutes**  
+**Grade 4 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -35,7 +35,7 @@
 
 ## Part 2 – Fair turns and shared seats (about 5 minutes)
 
-Stations and headphones are shared tools. Taking more than your turn, swapping seats without asking, or hogging a working mouse hurts classmates.
+Computer stations (desks with computers) and headphones are shared tools. Taking more than your turn, swapping seats without asking, or hogging a working mouse hurts classmates.
 
 **Real-life scenario:** Only one mouse works well at a table. One student keeps it the whole period. Two partners cannot finish their research slides.
 
@@ -76,9 +76,9 @@ _________________________________________
 
 ## Part 4 – When rules are broken (about 5 minutes)
 
-Mistakes happen. Own them, fix what you can, and tell an adult when needed. Covering up a spill or a crack can put the next class at risk.
+Mistakes happen. Admit them and tell an adult. Do not touch wet or damaged equipment. Covering up a spill or a crack can put the next class at risk.
 
-**Real-life scenario:** Omar bumps a bottle near a keyboard. A little water reaches the desk edge. He wipes with his sleeve and hopes no one notices.
+**Real-life scenario:** Omar bumps a bottle near a keyboard. A little water reaches the desk edge. He wants to wipe it with his sleeve and hopes no one notices.
 
 **Discuss with a partner or reflect in writing:** What should Omar do next to protect people and equipment?
 
@@ -105,7 +105,7 @@ A poster lets everyone see and remember the shared lab rules.
 ```
 +------------------------------------------+
 |                                          |
-|              (Draw here)                 |
+|                                          |
 |                                          |
 +------------------------------------------+
 ```

@@ -1,12 +1,12 @@
 # File Organization: Technical Worksheet
 
-**Grade 4 · Worksheet · About 25 minutes**  
+**Grade 4 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -37,7 +37,7 @@
 
 Folders can hold folders. For example, a folder **School** can have subfolders **Math** and **Science**.
 
-**Real-life scenario:** Rita keeps School > Math > Homework.
+**Real-life scenario:** Rita keeps her file at School > Math > Homework.docx.
 
 **Discuss with a partner or reflect in writing:** Why use subfolders?
 
@@ -55,13 +55,17 @@ _________________________________________
 
 ## Part 3 – Good names (about 5 minutes)
 
-A good name is **short** and **clear**. It can include the topic and the date, like Plants_2026-11.
+A good name is **short** and **clear**. It may include the topic, date and a version number if more than one copy has the same date, like Plants-2026-11-v2.
 
-**Real-life scenario:** Files named “doc1”, “new”, and “final” are hard to tell apart.
+**Real-life scenario:** Three files have confusing names: “doc1” is a plant report, “new” is a fractions exercise, and “final” is a painting.
 
 **Critical thinking:** How would you rename them?
 
-_________________________________________
+doc1: _________________________
+
+new: _________________________
+
+final: _________________________
 
 **Word bank:** *Clear* · *Short* · *Date*
 
@@ -71,19 +75,23 @@ _________________________________________
 |---|---|
 | Tells what the file is | _____ |
 | Not too long | _____ |
-| Helps tell versions apart | _____ |
+| Shows when the file was made or updated | _____ |
 
 ---
 
 ## Part 4 – Find fast (about 5 minutes)
 
-Keep a simple system: few main folders, clear names, and regular cleaning of old files.
+Keep a simple system: few main folders, clear names, and checking old files before removing them. Ask permission before deleting shared files.
 
 **Real-life scenario:** Sam has 200 files on the desktop and cannot find his project.
 
-**Discuss with a partner or reflect in writing:** What three steps would you take?
+**Discuss with a partner or reflect in writing:** Name three steps to organize the files without deleting work.
 
-_________________________________________
+First: _________________________
+
+Next: _________________________
+
+Last: _________________________
 
 **Do this:**
 
@@ -99,13 +107,13 @@ _________________________________________
 
 Organizing files by purpose makes them easier to find and keeps unrelated work apart.
 
-**Do this:** Draw a folder tree with one main folder and three subfolders.
+**Do this:** Draw a folder tree with one main folder and three named subfolders. Draw a file in one subfolder.
 
 ```
-(Draw here)
+
 ```
 
-Write names for each folder.
+Write the path to the file you drew.
 
 _________________________
 
@@ -116,10 +124,10 @@ _________________________
 **Checklist.** Put a ✓ in the box when it is true for you.
 
 - [ ] I know what **file organization** is.
-- [ ] I can make **subfolders**.
+- [ ] I can draw a folder tree with **subfolders**.
 - [ ] I write **clear names**.
-- [ ] I can **find** files fast.
-- [ ] I clean up old files.
+- [ ] I can use a path to **find** a file.
+- [ ] I know how to keep files tidy safely.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

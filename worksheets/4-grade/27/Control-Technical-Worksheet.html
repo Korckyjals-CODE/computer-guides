@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Control: Technical Worksheet – 4</title><style>:root{--theme:#a05d21;--tint:#f2e9e2}
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Control: Technical Worksheet – 4</title><style>
+:root {--theme:#a05d21;--tint:#f2e9e2}
 * {box-sizing:border-box}
 body {font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;max-width:700px;margin:0 auto;padding:1rem 1.5rem;color:#1a1a1a;line-height:1.5;background:#fff}
 h1 {font-size:1.5rem;color:var(--theme);border-bottom:3px solid var(--theme);padding-bottom:.25rem;margin:0 0 .4rem}
@@ -8,39 +9,61 @@ h2 {font-size:1.1rem;color:var(--theme);margin:1rem 0 .45rem}
 .time {font-size:.85rem;font-weight:normal;color:#666}
 .intro-box {background:var(--tint);border-left:4px solid var(--theme);padding:.55rem .85rem;margin:.7rem 0}
 .intro-box ul {margin:.25rem 0 0 1.1rem;padding:0}
-.part {page-break-inside:avoid;break-inside:avoid}
+.part {break-inside:avoid;page-break-inside:avoid}
 p {margin:.35rem 0 .6rem}
 ol {margin:.3rem 0 .6rem;padding-left:1.5rem}
 ol li {margin:.35rem 0 .55rem}
-table {width:100%;border-collapse:collapse;margin:.55rem 0;font-size:.95rem;page-break-inside:avoid;break-inside:avoid}
-th,td {border:1px solid #bbb;padding:.4rem .55rem;text-align:left;vertical-align:top}
+table {width:100%;border-collapse:collapse;table-layout:fixed;margin:.55rem 0;font-size:.95rem;break-inside:avoid;page-break-inside:avoid}
+th,td {border:1px solid #888;padding:.4rem .5rem;text-align:left;vertical-align:top;overflow-wrap:anywhere}
 th {background:var(--tint)}
-td:has(.fill-line) {min-width:6rem}
-.fill-line {display:block;border-bottom:1px solid #999;min-height:1.65em;margin:.25rem 0}
-.sketch-box {border:2px solid #999;min-height:225px;margin:.5rem 0;background:#fafafa}
-.mini-sketch {min-height:78px;}
-.scenario-box {border-left:3px solid var(--theme);background:#f5f5f5;padding:.45rem .8rem;margin:.55rem 0}
-.student-info {display:grid;grid-template-columns:auto 1fr;gap:.15rem 1rem;align-items:baseline;margin:.65rem 0;padding:.5rem .8rem;background:#f5f5f5;border-radius:4px;font-size:.95rem}
+.choice-table th:first-child {width:46%}
+.option {display:block;margin:0 0 .2rem}
+.pixel-grid {width:fit-content;table-layout:fixed}
+.pixel-grid :is(td,th) {width:2rem;height:2rem;padding:0;box-sizing:border-box;text-align:center}
+.pixel-grid :is(td,th):first-child {width:3.1rem}
+.pixel-grid.code-grid :is(td,th):last-child {width:5.2rem}
+.pixel-grid .fill-line {margin:0 .15rem;min-height:1.4em}
+.pixel-grid td:first-child,.pixel-grid th {text-align:center}
+.fill-line {display:block;border-bottom:1px solid #777;min-height:1.65em;margin:.18rem 0}
+table .fill-line {min-height:1.5em;margin:.05rem 0}
+.sketch-box,.panel {border:2px solid #777;background:#fafafa}
+.sketch-box {min-height:155px;margin:.5rem 0}
+.mini-sketch {min-height:115px}
+.large-sketch {min-height:190px}
+.diagram-sketch {min-height:205px}
+.panels {display:grid;gap:.45rem;margin:.45rem 0;break-inside:avoid}
+.panels-2 {grid-template-columns:repeat(2,minmax(0,1fr))}
+.panels-3 {grid-template-columns:repeat(3,minmax(0,1fr))}
+.panels-4 {grid-template-columns:repeat(4,minmax(0,1fr))}
+.panels-5 {grid-template-columns:repeat(5,minmax(0,1fr))}
+.panel {min-height:140px}
+.student-info {display:grid;grid-template-columns:auto minmax(0,1fr);gap:.15rem 1rem;align-items:baseline;margin:.65rem 0;padding:.5rem .8rem;background:#f5f5f5;border-radius:4px;font-size:.95rem}
 .student-info .fill-line {margin:0;min-height:1.3em}
 .checklist {list-style:none;padding-left:0;margin:.35rem 0}
-.checklist li {margin:.35rem 0}
-.footer {margin-top:.9rem;font-size:.8rem;color:#666;page-break-before:avoid;break-before:avoid}
+.checklist li {display:flex;align-items:flex-start;gap:.45rem;margin:.35rem 0}
+.box {display:inline-block;width:1em;height:1em;min-width:1em;border:1.5px solid #333;margin-top:.22em}
+.footer {margin-top:.9rem;font-size:.8rem;color:#555;break-before:avoid;page-break-before:avoid}
 .sheet {margin:0 auto}
-.picto-row {display:flex;gap:.6rem;margin:.5rem 0;align-items:stretch;break-inside:avoid}
-.choice {flex:1;min-width:0;border:2px solid #aaa;border-radius:6px;text-align:center;padding:.4rem .25rem;background:white}
-.choice svg {width:72px;height:72px;stroke:var(--theme);fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
-.choice .label {display:block;font-weight:600;font-size:1rem}
-.big-circle {display:inline-block;width:1.2em;height:1.2em;border:2px solid var(--theme);border-radius:50%;vertical-align:middle}
-.adapted .sketch-box {min-height:230px}
-.adapted h2 {margin:.7rem 0 .4rem}
+@media screen and (max-width:450px) {.panels-3,.panels-4,.panels-5{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @page {size:letter;margin:.5in}
-@media print {body{padding:.5rem} .sheet:first-child{line-height:1.38} .sheet:first-child h2{margin:.65rem 0 .35rem} .sheet:first-child .subtitle{margin-bottom:.4rem} .sheet:first-child .student-info{padding:.35rem .6rem;margin:.4rem 0} .sheet:first-child .intro-box{padding:.4rem .65rem;margin:.45rem 0} .sheet:first-child p{margin:.25rem 0 .45rem} .sheet:first-child ol{margin:.2rem 0 .35rem} .sheet:first-child ol li{margin:.2rem 0 .35rem} .sheet:first-child .fill-line{min-height:1.35em;margin:.12rem 0} .sheet:first-child th,.sheet:first-child td{padding:.28rem .45rem} .sheet:first-child table{margin:.35rem 0} .sheet:not(:last-child){break-after:page;page-break-after:always} h2{break-after:avoid;page-break-after:avoid} .intro-box,table,.part,.scenario-box,.sketch-box,.checklist-wrapper,.picto-row{break-inside:avoid;page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
-.medium-sketch{min-height:136px}.medium-sketch{min-height:136px}.medium-sketch{min-height:136px}.medium-sketch{min-height:136px}</style></head><body>
-<div class="sheet"><h1>Control: Technical Worksheet</h1><p class="subtitle"><strong>Grade 4 · Worksheet · About 25 minutes</strong><br>Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.</p><div class="student-info"><strong>Name:</strong><span class="fill-line"></span><strong>Grade/Section:</strong><span class="fill-line"></span><strong>Date:</strong><span class="fill-line"></span></div><div class="intro-box"><strong>How to use this worksheet</strong><ul><li>Do the parts <strong>in order</strong> from top to bottom.</li><li>Each part has a <strong>time</strong> so you know how long to spend.</li><li>Read every instruction before you write. You can do this on your own.</li></ul></div><section class="part"><h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2><p><strong>What you will learn:</strong> A <strong>control system</strong> is a set of parts that manages an action. A controller uses a rule to decide what the output does. A control input may come from a person, a timer or a sensor.</p><p><strong>Do this:</strong></p><ol><li>Circle an example of a control input: A button press · A blank page.</li><li>Name one device with a control.<span class="fill-line"></span></li></ol></section>
-<section class="part"><h2>Part 2 – Identify the parts <span class="time">(about 5 minutes)</span></h2><p>In a fictional automatic plant-light model, a light sensor measures light, a controller checks a rule and a lamp provides light. The sensor is an input, the controller makes a decision and the lamp is an output.</p><p><strong>Do this:</strong></p><ol><li>Match each part to input, controller or output.<table><thead><tr><th scope="col">Part</th><th scope="col">Role</th></tr></thead><tbody><tr><td>Light sensor</td><td><span class="fill-line"></span></td></tr><tr><td>Rule-checking controller</td><td><span class="fill-line"></span></td></tr><tr><td>Lamp</td><td><span class="fill-line"></span></td></tr></tbody></table></li></ol></section>
-</div>
-<div class="sheet"><section class="part"><h2>Part 3 – Apply a control rule <span class="time">(about 5 minutes)</span></h2><p>The fictional model uses a brightness scale from 0 to 10. If the sensor reports below 5, turn the lamp on. If it reports 5 or more, turn the lamp off.</p><p><strong>Do this:</strong></p><ol><li>Write the lamp state for each reading.<table><thead><tr><th scope="col">Brightness reading</th><th scope="col">Lamp state</th></tr></thead><tbody><tr><td>3</td><td><span class="fill-line"></span></td></tr><tr><td>5</td><td><span class="fill-line"></span></td></tr><tr><td>8</td><td><span class="fill-line"></span></td></tr><tr><td>1</td><td><span class="fill-line"></span></td></tr></tbody></table></li></ol></section>
-<section class="part"><h2>Part 4 – Use feedback <span class="time">(about 5 minutes)</span></h2><p><strong>Feedback</strong> is information about the result that returns to a controller or person. A sensor can measure the result again after an action so that the controller can use the new reading. In this simplified model, changing room lighting can change the reading.</p><p><strong>Do this:</strong></p><ol><li>Circle useful feedback: Color of the control box · A new brightness reading.</li><li>Think: why might it be useful to measure again after the lamp changes state?<span class="fill-line"></span></li></ol></section>
-</div>
-<div class="sheet"><section class="part"><h2>Part 5 – Plan a control test <span class="time">(about 5 minutes)</span></h2><p>A test starts with a known input, applies the rule and compares the observed output with the expected output. A boundary test checks a value near the place where the rule changes.</p><p><strong>Do this:</strong></p><ol><li>Draw the sensor, controller and lamp with arrows. Add a feedback arrow for a new reading. Show expected lamp states at readings 4 and 5.<div class="sketch-box"></div></li><li>Write one sign that the controller is not following its rule.<span class="fill-line"></span></li></ol></section>
-<section class="part checklist-wrapper"><h2>Part 6 – Check what you learned <span class="time">(about 2 minutes)</span></h2><p>Put a ✓ in the box when the statement is true for you.</p><ul class="checklist"><li>□ I can describe a control system.</li><li>□ I can identify an input and output.</li><li>□ I can apply a control rule.</li><li>□ I can explain feedback.</li><li>□ I can plan a simple test.</li></ul><p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p><p class="footer">Worksheet on Control (Technical). Central topic: Control. Main technology area: Control systems, inputs and feedback.</p></section></div></body></html>
+@media print {
+body {padding:.35rem .5rem;line-height:1.38} h2{margin:.6rem 0 .35rem}
+.subtitle{margin-bottom:.4rem} .student-info{padding:.35rem .6rem;margin:.4rem 0}
+.intro-box{padding:.4rem .65rem;margin:.45rem 0} p{margin:.25rem 0 .45rem}
+ol{margin:.2rem 0 .35rem} ol li{margin:.2rem 0 .35rem}
+th,td{padding:.26rem .4rem} .pixel-grid :is(td,th){padding:0} table{margin:.35rem 0}
+.fill-line{min-height:1.65em;margin:.12rem 0} table .fill-line{min-height:1.5em;margin:.05rem 0}
+.sheet:first-child{line-height:1.30}
+.sheet:first-child .intro-box{padding:.25rem .6rem;margin:.3rem 0}
+.sheet:first-child .student-info{padding:.25rem .6rem;margin:.3rem 0}
+.sheet:first-child .fill-line{min-height:1.5em;margin:.08rem 0}
+.sheet:first-child .student-info .fill-line{min-height:1.2em;margin:0}
+.sheet:not(:last-child){break-after:page;page-break-after:always}
+h2{break-after:avoid;page-break-after:avoid}
+.intro-box,table,.part,.sketch-box,.panels,.checklist-wrapper{break-inside:avoid;page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style></head><body>
+<div class="sheet"><h1>Control: Technical Worksheet</h1><p class="subtitle"><strong>Grade 4 · Worksheet · About 25 minutes</strong><br>Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.</p><div class="student-info"><strong>Name:</strong><span class="fill-line"></span><strong>Grade/Section:</strong><span class="fill-line"></span><strong>Date:</strong><span class="fill-line"></span></div><div class="intro-box"><strong>How to use this worksheet</strong><ul><li>Do the parts <strong>in order</strong> from top to bottom.</li><li>Each part has a <strong>time</strong> so you know how long to spend.</li><li>Read every instruction before you write. You can do this on your own.</li></ul></div><section class="part"><h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2><p><strong>What you will learn:</strong> A <strong>control system</strong> uses parts to manage an action. An <strong>input</strong> gives information, such as a button press or a sensor reading. The <strong>controller</strong> follows a rule and chooses an <strong>output</strong>, an action such as turning on a lamp.</p><p><strong>Do this:</strong></p><ol><li>Circle an example of a control input: A button press · A blank page.</li><li>Name one device with a control.<span class="fill-line"></span></li></ol></section><section class="part"><h2>Part 2 – Identify the parts <span class="time">(about 5 minutes)</span></h2><p>In a pretend plant-light model, a <strong>sensor</strong> measures brightness and sends a reading (input) to the controller. The controller follows a rule. The lamp is the output device; it turns on or off.</p><p><strong>Do this:</strong></p><ol><li>Write Input device, Controller or Output device in each row.<table class="answer-table"><thead><tr><th scope="col">Part</th><th scope="col">Role</th></tr></thead><tbody><tr><td>Light sensor</td><td><span class="fill-line"></span></td></tr><tr><td>Rule-checking controller</td><td><span class="fill-line"></span></td></tr><tr><td>Lamp</td><td><span class="fill-line"></span></td></tr></tbody></table></li></ol></section></div>
+<div class="sheet"><section class="part"><h2>Part 3 – Apply a control rule <span class="time">(about 5 minutes)</span></h2><p>The pretend sensor reports brightness from 0 (dark) to 10 (bright). If its reading is below 5, the controller turns the lamp on. If it is 5 or more, it turns the lamp off. Treat each row as a separate test reading.</p><p><strong>Do this:</strong></p><ol><li>Write the lamp state for each reading.<table class="answer-table"><thead><tr><th scope="col">Brightness reading</th><th scope="col">Lamp state</th></tr></thead><tbody><tr><td>3</td><td><span class="fill-line"></span></td></tr><tr><td>5</td><td><span class="fill-line"></span></td></tr><tr><td>8</td><td><span class="fill-line"></span></td></tr><tr><td>1</td><td><span class="fill-line"></span></td></tr></tbody></table></li></ol></section><section class="part"><h2>Part 4 – Use feedback <span class="time">(about 5 minutes)</span></h2><p><strong>Feedback</strong> is information about a result that returns to the controller or person. After the lamp changes, the sensor can measure brightness again. The new reading can help the controller decide what to do next. This is a simplified model, not a complete lamp design.</p><p><strong>Do this:</strong></p><ol><li>Circle useful feedback: Color of the control box · A new brightness reading.</li><li>Write why the controller might need a new reading after the lamp turns on or off.<span class="fill-line"></span><span class="fill-line"></span></li></ol></section></div>
+<div class="sheet"><section class="part"><h2>Part 5 – Plan a control test <span class="time">(about 5 minutes)</span></h2><p>A test starts with a known input, applies the rule and compares what actually happens with what should happen. A <strong>boundary test</strong> uses values just below and at the point where a rule changes (here, 5).</p><p><strong>Do this:</strong></p><ol><li>Draw Sensor → Controller → Lamp using three boxes. Draw a line from the lamp back to the sensor to show a new brightness measurement. Write the expected lamp state for each separate test reading on the lines.<div class="sketch-box diagram-sketch"></div><span>Reading 4:</span><span class="fill-line"></span><span>Reading 5:</span><span class="fill-line"></span></li><li>Write one result for reading 4 or 5 that would show the controller did not follow its rule.<span class="fill-line"></span><span class="fill-line"></span></li></ol></section><section class="part checklist-wrapper"><h2>Part 6 – Check what you learned <span class="time">(about 2 minutes)</span></h2><p>Put a ✓ in the box when the statement is true for you.</p><ul class="checklist"><li><span class="box" aria-hidden="true"></span>I can describe a control system.</li><li><span class="box" aria-hidden="true"></span>I can identify an input and output.</li><li><span class="box" aria-hidden="true"></span>I can apply a control rule.</li><li><span class="box" aria-hidden="true"></span>I can explain feedback.</li><li><span class="box" aria-hidden="true"></span>I can plan a simple test.</li></ul><p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p><p class="footer">Worksheet on Control (Technical). Central topic: Control. Main technology area: Control systems, inputs and feedback.</p></section></div>
+</body></html>

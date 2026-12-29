@@ -21,11 +21,11 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Classification** assigns an item to a class using criteria. A computer may classify files, messages or objects based on features.
+**What you will learn:** **Classification** assigns an item to a group (class) using criteria, which are rules or features. A computer may classify files, messages or objects based on features.
 
 **Do this:**
 
-1. Circle a criterion: Has three sides · Looks nice.
+1. Circle the rule for a triangle group: Has three straight sides · Looks nice.
 
 2. Name an item that could be classified.
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Use one criterion (about 5 minutes)
 
-A rule classifies shapes by number of sides: triangles have 3 and rectangles have 4. A circle has no straight sides.
+In this exercise, classify only triangles, rectangles and circles. Triangles have 3 straight sides; rectangles have 4 straight sides and 4 right angles; a circle has no straight sides.
 
 **Do this:**
 
@@ -73,7 +73,7 @@ Check examples that test the exact boundary. A square image has equal height and
 
 1. Circle the test that checks the boundary: 20 × 5 · 10 × 10.
 
-2. Discuss or reflect: Why should the rule define what happens when widths are equal?
+2. Why should the rule define what happens when width and height are equal?
 
    _________________________
 
@@ -81,7 +81,7 @@ Check examples that test the exact boundary. A square image has equal height and
 
 ## Part 5 – Draw a classifier (about 5 minutes)
 
-A decision tree uses questions and branches. For a file type rule, ask whether it is an image or not.
+A decision tree uses questions and branches. For a file type rule, ask “Is this an image?” A Yes answer goes to Images and No goes to Other. For example, a photo is an image, a sound recording is not.
 
 **Do this:**
 
@@ -95,7 +95,9 @@ A decision tree uses questions and branches. For a file type rule, ask whether i
    +-------------------------------------------+
    ```
 
-2. Write one test for each branch.
+2. Write one example file for each branch.
+
+   _________________________
 
    _________________________
 
@@ -105,11 +107,11 @@ A decision tree uses questions and branches. For a file type rule, ask whether i
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can define a class.
+- [ ] I can identify a rule for grouping shapes.
 - [ ] I can classify using criteria.
 - [ ] I can handle more than one feature.
 - [ ] I can test a classification.
-- [ ] I can explain an error.
+- [ ] I can draw and test a simple decision tree.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

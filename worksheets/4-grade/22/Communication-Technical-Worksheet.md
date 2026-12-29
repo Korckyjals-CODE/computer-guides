@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Communication** moves information from a sender to a receiver through a channel. A channel is the path or medium that carries the message. Computers can use cables or wireless signals.
+**What you will learn:** **Communication** moves information from a **sender** (who sends) to a **receiver** (who gets it). A **channel** carries the message, for example a cable or a wireless link between devices.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Identify the parts (about 5 minutes)
 
-The sender creates information, the message contains it, and the receiver gets it. A channel carries the message, such as a wireless connection.
+A sender sends a message, even if someone else made it. The message contains information. A receiver gets it through the channel.
 
 **Do this:**
 
@@ -46,17 +46,17 @@ The sender creates information, the message contains it, and the receiver gets i
    | Tablet that shares a drawing | _____ |
    | Drawing | _____ |
    | Wireless link | _____ |
-   | Computer that opens the drawing | _____ |
+   | Computer that receives and opens the drawing | _____ |
 
 ---
 
 ## Part 3 – Follow the path (about 5 minutes)
 
-A device represents a message as signals. The signals travel through a channel. The receiving device interprets them and displays or plays the message.
+A sending device prepares a message as signals that can travel through a cable or wireless link. The signals travel. The receiving device uses them to show a picture, text or sound.
 
 **Do this:**
 
-1. Order the four steps.
+1. Number the four steps from 1 (first) to 4 (last).
 
    | Step | Number |
    | --- | --- |
@@ -69,15 +69,17 @@ A device represents a message as signals. The signals travel through a channel. 
 
 ## Part 4 – Check understanding (about 5 minutes)
 
-Feedback tells a sender whether a message arrived or was understood. Noise is something that interferes with a signal. A missing reply does not always mean the message failed.
+**Feedback** is information that comes back to the sender, such as “I got the picture.” Noise or interference can make a signal hard to receive. If a message does not arrive, check whether the devices have a working connection. A missing reply does not prove failure.
 
 **Do this:**
 
 1. Circle an example of feedback: I received the picture · A blank table.
 
-2. Discuss or reflect: what could you check if the picture did not arrive?
+2. Write one thing to check if the picture did not arrive.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -87,7 +89,7 @@ A model with boxes and arrows helps explain the parts of communication. A return
 
 **Do this:**
 
-1. Draw sender, message, channel and receiver for a computer sending a picture. Add a return arrow for feedback.
+1. Draw two computers, Sender and Receiver. Put a picture on both screens. Draw a line labeled Channel with an arrow for the message. Draw a return arrow labeled Feedback.
 
    ```
    +-------------------------------------------+
@@ -97,9 +99,11 @@ A model with boxes and arrows helps explain the parts of communication. A return
    +-------------------------------------------+
    ```
 
-2. Name one thing that could interfere with the channel.
+2. If the channel uses Wi-Fi, write one reason the message might not arrive (for example, the signal could be too weak or the connection could be lost).
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -110,10 +114,12 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can identify sender and receiver.
 - [ ] I can recognize a communication channel.
 - [ ] I can order message transfer.
-- [ ] I can notice transmission errors.
+- [ ] I can name a check when a message does not arrive.
 - [ ] I can explain feedback.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 ---
 

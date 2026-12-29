@@ -39,7 +39,28 @@
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
       @page { size: letter; margin: 0.5in; }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}
+ .intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}
+ li{margin:3px 0}.fill-line{min-height:23px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:40%}
+ td:has(.fill-line) .fill-line{min-height:23px}
+ .sketch-box{min-height:220px}
+ .checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}
+ .footer{margin-top:9px}
+ .closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}th,td{padding:4px;overflow-wrap:anywhere}}
+</style>
 </head>
 <body>
 
@@ -74,7 +95,7 @@
 <div class="part">
 <h2>Part 2 – Folders and subfolders <span class="time">(about 5 minutes)</span></h2>
 <p>Folders can hold folders. For example, a folder <strong>School</strong> can have subfolders <strong>Math</strong> and <strong>Science</strong>.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> Rita keeps School > Math > Homework.</div>
+<div class="scenario-box"><strong>Real-life scenario:</strong> Rita keeps her file at School &gt; Math &gt; Homework.docx.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> Why use subfolders?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong> Match each file to its folder. Circle the best folder.</p>
@@ -87,12 +108,11 @@
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Good names <span class="time">(about 5 minutes)</span></h2>
-<p>A good name is <strong>short</strong> and <strong>clear</strong>. It can include the topic and the date, like Plants_2026-11.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> Files named “doc1”, “new”, and “final” are hard to tell apart.</div>
-<p><strong>Critical thinking:</strong> How would you rename them?</p>
-<p><span class="fill-line"></span></p>
+<p>A good name is <strong>short</strong> and <strong>clear</strong>. It may include the topic, date and a version number if more than one copy has the same date, like Plants-2026-11-v2.</p>
+<div class="scenario-box"><strong>Real-life scenario:</strong> Three files have confusing names: “doc1” is a plant report, “new” is a fractions exercise, and “final” is a painting.</div>
+<p><strong>Critical thinking:</strong> How would you rename them?</p><p>doc1: <span class="fill-line"></span><br>new: <span class="fill-line"></span><br>final: <span class="fill-line"></span></p>
 <p><strong>Word bank:</strong> <em>Clear</em> · <em>Short</em> · <em>Date</em></p>
 <p><strong>Do this:</strong> Write the word that matches.</p>
 <table>
@@ -100,28 +120,27 @@
 <tbody>
 <tr><td>Tells what the file is</td><td><span class="fill-line"></span></td></tr>
 <tr><td>Not too long</td><td><span class="fill-line"></span></td></tr>
-<tr><td>Helps tell versions apart</td><td><span class="fill-line"></span></td></tr>
+<tr><td>Shows when the file was made or updated</td><td><span class="fill-line"></span></td></tr>
 </tbody>
 </table>
 </div>
 <div class="part">
 <h2>Part 4 – Find fast <span class="time">(about 5 minutes)</span></h2>
-<p>Keep a simple system: few main folders, clear names, and regular cleaning of old files.</p>
+<p>Keep a simple system: few main folders, clear names, and checking old files before removing them. Ask permission before deleting shared files.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> Sam has 200 files on the desktop and cannot find his project.</div>
-<p><strong>Discuss with a partner or reflect in writing:</strong> What three steps would you take?</p>
-<p><span class="fill-line"></span></p>
+<p><strong>Discuss with a partner or reflect in writing:</strong> Name three steps to organize the files without deleting work.</p><p>First: <span class="fill-line"></span><br>Next: <span class="fill-line"></span><br>Last: <span class="fill-line"></span></p>
 <p><strong>Do this:</strong></p>
 <ol>
 <li><strong>Write</strong> one rule for keeping files tidy.<br><span class="fill-line"></span></li>
 <li><strong>Circle</strong> the better way: Folders by subject · Everything on the desktop</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – My folder tree <span class="time">(about 5 minutes)</span></h2>
 <p>Organizing files by purpose makes them easier to find and keeps unrelated work apart.</p>
-<p><strong>Do this:</strong> Draw a folder tree with one main folder and three subfolders.</p>
+<p><strong>Do this:</strong> Draw a folder tree with one main folder and three named subfolders. Draw a file in one subfolder.</p>
 <div class="sketch-box"></div>
-<p>Write names for each folder.</p>
+<p>Write the path to the file you drew.</p>
 <p><span class="fill-line"></span></p>
 </div>
 <div class="part checklist-wrapper">
@@ -129,10 +148,10 @@
 <p><strong>Checklist.</strong> Put a ✓ in the box when it is true for you.</p>
 <ul class="checklist">
 <li>□ I know what <strong>file organization</strong> is.</li>
-<li>□ I can make <strong>subfolders</strong>.</li>
+<li>□ I can draw a folder tree with <strong>subfolders</strong>.</li>
 <li>□ I write <strong>clear names</strong>.</li>
-<li>□ I can <strong>find</strong> files fast.</li>
-<li>□ I clean up old files.</li>
+<li>□ I can use a path to <strong>find</strong> a file.</li>
+<li>□ I know how to keep files tidy safely.</li>
 </ul>
 <p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p>
 

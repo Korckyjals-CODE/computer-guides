@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **step-by-step solution** is an algorithm: a list of clear actions in order to reach a goal. Start by stating what success means.
+**What you will learn:** An **algorithm** is a step-by-step solution: a list of clear actions in order to reach a goal. Start by stating what success means.
 
 **Do this:**
 
@@ -75,11 +75,13 @@ A **trace** follows sample inputs through a plan. Checking a small example can r
 
 **Do this:**
 
-1. Trace these labels through the rule: B, A, missing, A. Write the final groups.
+1. Trace these labels through the rule: B, A, missing, A. Write how many books go to shelf A, shelf B and the review tray.
 
-   _________________________
+   Shelf A: _________________________
 
-   _________________________
+   Shelf B: _________________________
+
+   Review tray: _________________________
 
 2. Which input needs a separate step? Why?
 
@@ -93,7 +95,7 @@ Use a start, clear steps, a decision and a success check. A paper plan is enough
 
 **Do this:**
 
-1. Draw a step-by-step diagram that sorts classroom pencils into usable and broken groups. Include a check and arrows.
+1. Draw a step-by-step diagram to sort each pencil. Start by checking each pencil. If it is broken, place it in the broken group. If it is intact and writes, place it in the usable group. If it is intact but does not write, or you are not sure, set it aside for review. Add arrows and a check that all pencils are counted, including the review group.
 
    ```
    +-------------------------------------------+
@@ -103,7 +105,7 @@ Use a start, clear steps, a decision and a success check. A paper plan is enough
    +-------------------------------------------+
    ```
 
-2. Write what to do with an unknown case.
+2. Write a safe next step for a pencil you cannot classify, such as one that needs testing.
 
    _________________________
 
@@ -113,10 +115,10 @@ Use a start, clear steps, a decision and a success check. A paper plan is enough
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can define a problem and goal.
+- [ ] I can identify a clear goal.
 - [ ] I can break a task into steps.
 - [ ] I can order dependent steps.
-- [ ] I can test and fix a solution.
+- [ ] I can trace a solution and plan for an unknown case.
 - [ ] I can create a clear algorithm.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

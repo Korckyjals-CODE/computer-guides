@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **social system** combines people, rules and actions to achieve a purpose. School systems work better when people understand roles and have fair access.
+**What you will learn:** A **social system** combines people, rules and actions to achieve a purpose. School systems work better when people know their **roles** (jobs) and have a fair chance to use resources. For example, a library needs someone to lend books and rules for returning them.
 
 **Do this:**
 
@@ -65,7 +65,7 @@ A shared device list can show who is next. A system should allow equal opportuni
 
 ## Part 4 – Communication (about 5 minutes)
 
-If a schedule changes and only some people hear, others may go to the wrong place. Clear communication through approved channels helps.
+If a schedule changes and only some people hear, others may go to the wrong place. Clear communication through approved **channels** (ways to share news, such as a noticeboard or a teacher’s announcement) helps.
 
 **Do this:**
 
@@ -85,7 +85,7 @@ A fictional school has a slow system for lending play equipment. Some learners g
 
 **Do this:**
 
-1. Draw a revised checkout plan showing roles, turn order and a way to request help. Use fictional roles instead of names.
+1. Draw a revised lending plan showing roles, turn order and a way to request help. Use fictional roles instead of names.
 
    ```
    +-------------------------------------------+

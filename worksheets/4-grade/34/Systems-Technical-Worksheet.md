@@ -85,7 +85,7 @@ An observed problem does not prove its cause. If a printer does not print, it ma
 
 ## Part 5 – Make a system better (about 5 minutes)
 
-A library checkout system is slow because learners cannot find books. Clear shelf labels and a search list could help.
+A library lending system is slow because learners cannot find books. A learner asks for a book (input), the librarian looks it up and checks its shelf (process), and the book is handed to the learner (output). Clear shelf labels and a search list could help.
 
 **Do this:**
 

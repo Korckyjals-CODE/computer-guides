@@ -1,12 +1,12 @@
 # Lab Rules: Technical Worksheet
 
-**Grade 4 · Worksheet · About 25 minutes**  
+**Grade 4 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -45,24 +45,28 @@ Lab rules are not random. They reduce spills, broken cables, lost work, and wast
 
 _________________________________________
 
-**Do this:** Label each rule **People**, **Equipment**, or **Login/Logout**.
+_________________________________________
+
+**Do this:** Label each rule by its main focus: **People** (safe movement), **Equipment** (prevent device damage), or **Login/Logout** (protect accounts).
 
 | Lab rule | Type |
 |----------|------|
 | Walk—do not run—to your assigned seat | _____ |
 | Do not unplug cables without permission | _____ |
 | Log out and shut down as instructed | _____ |
-| Keep food and drinks outside the lab | _____ |
+| Keep drinks away from keyboards to prevent spills | _____ |
 
 ---
 
 ## Part 3 – Enter and exit procedures (about 5 minutes)
 
-A **procedure** is a set of steps in order. Entering: bag zone → seat → wait for the start signal. Exiting: save → log out → push in chair → leave equipment ready.
+A **procedure** is a set of steps in order. Entering: bag zone → seat → wait for the start signal. Exiting: save → log out as instructed → push in chair and clear desk → check headphones and mouse are in place.
 
-**Real-life scenario:** The bell rings. Kai jumps up and leaves without logging out. The next class can see Kai’s open files and cannot start their own accounts.
+**Real-life scenario:** The bell rings. Kai jumps up and leaves without logging out. The next class could see Kai’s open files and must close his session before signing in.
 
 **Critical thinking:** Which exit step did Kai skip, and why does that matter?
+
+_________________________________________
 
 _________________________________________
 
@@ -94,7 +98,7 @@ _________________________________________
 | Ask before connecting a personal USB drive | _____ |
 | Change cable setups without permission | _____ |
 | Tell the teacher a key is stuck | _____ |
-| Open a game site during a research task | _____ |
+| Open an unapproved game site during a research task | _____ |
 
 ---
 
@@ -109,7 +113,7 @@ A flow map shows which steps come first and which steps protect equipment.
 ```
 +------------------------------------------+
 |                                          |
-|              (Draw here)                 |
+|                                          |
 |                                          |
 +------------------------------------------+
 ```

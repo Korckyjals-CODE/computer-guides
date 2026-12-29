@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Control systems** can help lights, devices and other equipment behave predictably. A useful control should be understandable, provide feedback and allow a responsible person to intervene when needed.
+**What you will learn:** A **control system** helps a device do what we expect. A light switch is a simple example. **Feedback** tells a person what happened, such as an On or Off light. A responsible adult may need to stop or change an action.
 
 **Do this:**
 
@@ -35,11 +35,11 @@
 
 ## Part 2 – Consider the user (about 5 minutes)
 
-Some users need large buttons, clear labels or different ways to receive feedback. A control should let the person understand which action will happen.
+Some users need larger buttons or clearer labels. A light or text can show a result to someone who cannot hear a sound. Give enough time to choose a button.
 
 **Do this:**
 
-1. Suggest a helpful control change.
+1. Write one helpful control change for each row.
 
 | Need | Change |
 | --- | --- |
@@ -51,7 +51,7 @@ Some users need large buttons, clear labels or different ways to receive feedbac
 
 ## Part 3 – Check observations (about 5 minutes)
 
-Imagine a fictional lamp should turn on when a switch is turned on. The lamp stays off. The observation is that the lamp did not turn on; the cause is not yet known.
+Imagine a fictional lamp should turn on when a switch is turned on. The lamp stays off. An **observation** is what you see happen. The lamp did not turn on; we do not know why yet.
 
 **Do this:**
 
@@ -65,25 +65,27 @@ Imagine a fictional lamp should turn on when a switch is turned on. The lamp sta
 
 ## Part 4 – Allow safe intervention (about 5 minutes)
 
-An automatic control may not always suit the situation. An approved manual control can let a responsible person stop or change an action when needed. Users should follow the agreed safety rules.
+An automatic control acts using a rule. A manual control lets a person switch it on or off. A responsible adult may use an approved control to stop or change the action. Follow safety rules; do not change settings without permission.
 
 **Do this:**
 
 1. Circle the responsible response: Change a device's hidden settings without permission · Ask the responsible person to check the control.
 
-2. Think: why should a control show if a device is on or off?
+2. Write why a control should show if a device is on or off.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 5 – Design an understandable control (about 5 minutes)
 
-A helpful control system shows its purpose, action, feedback and whom to ask for help. A plan can include accessible labels and an approved manual option.
+A helpful control panel has clear buttons and feedback. An **indicator** is a sign, light or word that shows whether a device is on or off. Use large labels and show where to ask for help.
 
 **Do this:**
 
-1. Draw a control panel for a fictional desk lamp. Include clear on/off choices, an indicator, one accessibility feature and a way to request help.
+1. Draw a control panel for a fictional desk lamp. Include On and Off buttons, an indicator, one way to make the controls easier to use, and a way to request help.
 
    ```
    +-------------------------------------------+
@@ -93,9 +95,11 @@ A helpful control system shows its purpose, action, feedback and whom to ask for
    +-------------------------------------------+
    ```
 
-2. Write one check to confirm that people understand the controls.
+2. Write a question you could ask a tester to see if they know how to turn the lamp off.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -110,5 +114,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can plan a helpful control system.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Control (Social). Central topic: Control. Main technology area: Responsible control and predictable behavior.*

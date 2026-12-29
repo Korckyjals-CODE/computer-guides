@@ -21,21 +21,23 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A pixel image can be clear or blurry depending on detail and display. A simple picture may be useful even when it does not contain many pixels.
+**What you will learn:** A **pixel** is one tiny colored cell in a grid-based picture. A picture made with pixels may look clear or blurry depending on its detail and how it is shown. A simple sign can be useful even with few pixels.
 
 **Do this:**
 
-1. Choose the clearer sign for a classroom door: large readable symbol · tiny unclear image.
+1. Circle the clearer sign for a classroom door: large readable symbol · tiny unclear image.
 
 2. Explain one reason clarity matters.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 2 – Design for readers (about 5 minutes)
 
-Different people may need larger images, text labels or contrast. Color alone may not communicate a meaning to everyone.
+People may need larger pictures, words or strong contrast (light and dark are easy to tell apart). Some people cannot tell certain colors apart. Use different shapes and words as well as colors.
 
 **Do this:**
 
@@ -49,35 +51,41 @@ Different people may need larger images, text labels or contrast. Color alone ma
 
 2. Explain why this can help someone who cannot distinguish colors.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 3 – Recognize changes (about 5 minutes)
 
-Editing pixels can change what a photo appears to show. An edited image is not proof of what happened at an event.
+**Editing** means changing a picture. Adding or removing pixels can change what a photo seems to show. A changed photo should not be presented as proof that the original scene happened that way.
 
 **Do this:**
 
-1. A fictional photo has a person added by editing. What should the creator tell viewers?
+1. A pretend photo of an empty room has a person added by editing. Write what the creator should tell viewers.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 2. Explain why an edited picture should not be represented as unaltered evidence.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 4 – Protect information (about 5 minutes)
 
-Zooming or cropping an image can reveal or remove some details, but it does not necessarily make the original safe to share. Check the whole file and intended audience.
+Zooming makes part of a picture look bigger. Cropping cuts out edges. That does not necessarily make the original safe to share. Check the file for private details, who will see it and whether people in it agree.
 
 **Do this:**
 
-1. Choose a safe action: check permission and private details · share a friend's image without asking.
+1. Circle a safe action: check permission and private details · share a friend's image without asking.
 
-2. Name one private detail that could appear in a picture.
+2. Write one TYPE of private detail that could appear in a picture. Do not write any actual names, addresses or other private details.
 
    _________________________
 
@@ -85,11 +93,11 @@ Zooming or cropping an image can reveal or remove some details, but it does not 
 
 ## Part 5 – Propose accessible images (about 5 minutes)
 
-A useful image uses large clear shapes, labels and appropriate audience. Make a fictional design, not a photo of real people.
+A useful notice has clear shapes, labels and a purpose. Make a pretend design, not a photo of real people. To test clarity, check whether the shape and words still show the meaning in black and white.
 
 **Do this:**
 
-1. Draw a two-symbol notice for an imaginary classroom library. Use both distinct shapes and words.
+1. Draw two signs for an imaginary classroom library: Read here and Return books. Use a different shape or symbol and words for each.
 
    ```
    +-------------------------------------------+
@@ -118,6 +126,8 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can recommend an accessible picture.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 ---
 

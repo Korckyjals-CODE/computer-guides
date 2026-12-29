@@ -21,25 +21,27 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** The Internet carries data between devices. A **service** uses that connection for a purpose: the web delivers pages, email delivers messages, and video calls exchange live media.
+**What you will learn:** The Internet carries data between devices. A **service** uses that connection for a purpose: the web delivers pages, email delivers written messages, and video calls let people see and hear each other live.
 
 **Do this:**
 
-1. Choose a service for reading a new web page: web · email.
+1. Circle a service for reading a new web page: web · email.
 
 2. Explain what makes it the right choice.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 2 – Compare services (about 5 minutes)
 
-Different services meet different goals. Email can be read later, while a live call needs both people present at the same time.
+**File sharing** gives chosen people access to a saved file. Email can be read later, while a live call needs both people present at the same time.
 
 **Do this:**
 
-1. Choose web, email, file sharing or video call.
+1. Write Web, Email, File sharing or Video call in each row.
 
    | Task | Service |
    | --- | --- |
@@ -50,17 +52,19 @@ Different services meet different goals. Email can be read later, while a live c
 
 2. Explain which service needs both people present for the live conversation.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 3 – Request and response (about 5 minutes)
 
-A **client** is a device or program requesting a service. A server provides a response. A browser can request a web page from a web server.
+A **client** is a program or device that asks for a service. A **server** provides the service. For example, a web browser (client) sends a **request** for a page. The web server sends the page data back in a **response**.
 
 **Do this:**
 
-1. Draw a client, a server and two arrows. Label request and response.
+1. Draw two boxes, Browser (client) and Web server. Draw an arrow to the server labeled Request and an arrow back labeled Response.
 
    ```
    +-------------------------------------------+
@@ -76,15 +80,17 @@ A **client** is a device or program requesting a service. A server provides a re
 
 ## Part 4 – Connection issues (about 5 minutes)
 
-A service may fail temporarily when connectivity is lost. Saved information can remain available offline; a new online request may wait.
+If an Internet link stops working, an online service may not reply. A file saved on your own device can still open without the Internet (offline). A new web request needs a working connection.
 
 **Do this:**
 
-1. Choose a useful step if a new page will not load: check the connection · delete all your files.
+1. Circle a useful step if a new page will not load: check the connection · delete all your files.
 
-2. Explain why a saved document can still be read.
+2. Explain why a document already saved on your device can still be read offline.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -104,7 +110,7 @@ Compare what the user needs, what information travels, and whether a live connec
    +-------------------------------------------+
    ```
 
-2. Name a plan if Internet connectivity is lost.
+2. Write one backup plan if the Internet stops working.
 
    _________________________
 
@@ -118,9 +124,11 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can match services to purposes.
 - [ ] I can trace a request and response.
 - [ ] I can compare live and delayed services.
-- [ ] I can choose and explain a service.
+- [ ] I can choose a service for each task and plan for a lost connection.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 ---
 

@@ -39,7 +39,28 @@
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
       @page { size: letter; margin: 0.5in; }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}
+ .intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}
+ li{margin:3px 0}.fill-line{min-height:23px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:40%}
+ td:has(.fill-line) .fill-line{min-height:23px}
+ .sketch-box{min-height:220px}
+ .checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}
+ .footer{margin-top:9px}
+ .closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}th,td{padding:4px;overflow-wrap:anywhere}}
+</style>
 </head>
 <body>
 
@@ -64,7 +85,7 @@
 
 <div class="part">
 <h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2>
-<p><strong>What you will learn:</strong> <strong>Navigation</strong> means moving around a computer or website to find what you need. You use <strong>menus</strong>, <strong>folders</strong>, <strong>links</strong>, the <strong>back button</strong>, and <strong>tabs</strong> to get where you want to go.</p>
+<p><strong>What you will learn:</strong> <strong>Navigation</strong> means moving around a computer or website to find what you need. You use <strong>menus</strong>, <strong>folders</strong>, <strong>links</strong>, the <strong>back button</strong> (returns to the previous page), and <strong>tabs</strong> to get where you want to go.</p>
 <p><strong>Do this:</strong></p>
 <ol>
 <li><strong>Name</strong> one place on a computer you often navigate to (for example, a folder or a website).<br><span class="fill-line"></span></li>
@@ -73,7 +94,7 @@
 </div>
 <div class="part">
 <h2>Part 2 – Menus, links, and buttons <span class="time">(about 5 minutes)</span></h2>
-<p>A <strong>menu</strong> lists choices. A <strong>link</strong> takes you to another page. A <strong>button</strong> performs an action. Knowing the difference helps you navigate faster.</p>
+<p>A <strong>menu</strong> lists choices. A <strong>link</strong> opens a page or another location. A <strong>button</strong> performs an action. Knowing the difference helps you navigate faster.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> Eva wants her science notes. She clicks Documents, then the Science folder.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> Why is it useful to know what each element does?</p>
 <p><span class="fill-line"></span></p>
@@ -81,19 +102,19 @@
 <table>
 <thead><tr><th>Description</th><th>Element</th></tr></thead>
 <tbody>
-<tr><td>File, Edit, View at the top</td><td>Menu · Link · Button</td></tr>
+<tr><td>A File menu at the top</td><td>Menu · Link · Button</td></tr>
 <tr><td>Underlined text that opens a new page</td><td>Menu · Link · Button</td></tr>
-<tr><td>A Save icon</td><td>Menu · Link · Button</td></tr>
+<tr><td>A button with a Save icon</td><td>Menu · Link · Button</td></tr>
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Paths and folders <span class="time">(about 5 minutes)</span></h2>
 <p>A <strong>path</strong> shows where a file lives, like Documents > School > Science. Folders inside folders form a tree.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> Leo says: “My file is in Documents > School > Math > Homework.”</div>
+<div class="scenario-box"><strong>Real-life scenario:</strong> Leo says: “My file is Documents &gt; School &gt; Math &gt; Homework.docx.”</div>
 <p><strong>Critical thinking:</strong> How does a path help someone else find your file?</p>
 <p><span class="fill-line"></span></p>
-<p><strong>Word bank:</strong> <em>Folder</em> · <em>Path</em> · <em>Back</em> · <em>Address bar</em></p>
+<p><strong>Word bank:</strong> <em>Folder</em> · <em>Path</em> · <em>Back</em></p>
 <p><strong>Do this:</strong> Write the term that matches.</p>
 <table>
 <thead><tr><th>Description</th><th>Term</th></tr></thead>
@@ -106,22 +127,22 @@
 </div>
 <div class="part">
 <h2>Part 4 – Getting unlost <span class="time">(about 5 minutes)</span></h2>
-<p>If you get lost, use <strong>Back</strong>, <strong>Home</strong>, or search. Browser <strong>tabs</strong> let you keep several pages open, but too many tabs cause confusion.</p>
+<p>If you get lost, use <strong>Back</strong> (previous page), <strong>Home</strong> (your starting page), or search for the page name. Browser <strong>tabs</strong> let you keep several pages open, but too many tabs cause confusion.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> Mia has 14 tabs open and cannot find her homework page.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> What could Mia do to feel less lost?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong></p>
 <ol>
-<li><strong>List</strong> two ways to find your way back.<br><span class="fill-line"></span></li>
+<li><strong>List</strong> two ways to find your way back.<br>First way: <span class="fill-line"></span><br>Second way: <span class="fill-line"></span></li>
 <li><strong>Circle</strong> the habit that helps navigation: Name files clearly · Leave everything on the desktop</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – Navigation map <span class="time">(about 5 minutes)</span></h2>
 <p>Navigation tools help you move between places and return to where you started.</p>
 <p><strong>Do this:</strong> Draw a simple map of folders: Documents with two subfolders and a file inside.</p>
 <div class="sketch-box"></div>
-<p>Write the path to your favorite school file.</p>
+<p>Write a made-up path to the file in your diagram.</p>
 <p><span class="fill-line"></span></p>
 </div>
 <div class="part checklist-wrapper">

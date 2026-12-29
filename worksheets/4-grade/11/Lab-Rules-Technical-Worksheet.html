@@ -52,6 +52,27 @@
     }
 
   @media print { .closing-block { break-inside: avoid; page-break-inside: avoid; } }
+@media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}
+ .intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}
+ li{margin:3px 0}.fill-line{min-height:23px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:40%}
+ td:has(.fill-line) .fill-line{min-height:23px}
+ .sketch-box{min-height:220px}
+ .checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}
+ .footer{margin-top:9px}
+ .closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}th,td{padding:4px;overflow-wrap:anywhere}}
 </style>
 </head>
 <body>
@@ -92,27 +113,27 @@
       <strong>Real-life scenario:</strong> Class A rushes in, bags swing over keyboards, and drinks sit on desks. Class B enters quietly, bags stay in a marked zone, and drinks stay outside. Class B starts work five minutes sooner.
     </div>
     <p><strong>Discuss with a partner or reflect in writing:</strong> Which class followed stronger lab rules? How can you tell?</p>
-    <p><span class="fill-line"></span></p>
-    <p><strong>Do this:</strong> Label each rule <strong>People</strong>, <strong>Equipment</strong>, or <strong>Login/Logout</strong>.</p>
+    <p><span class="fill-line"></span><span class="fill-line"></span></p>
+    <p><strong>Do this:</strong> Label each rule by its main focus: <strong>People</strong> (safe movement), <strong>Equipment</strong> (prevent device damage), or <strong>Login/Logout</strong> (protect accounts).</p>
     <table>
       <thead><tr><th>Lab rule</th><th>Type</th></tr></thead>
       <tbody>
         <tr><td>Walk—do not run—to your assigned seat</td><td><span class="fill-line"></span></td></tr>
         <tr><td>Do not unplug cables without permission</td><td><span class="fill-line"></span></td></tr>
         <tr><td>Log out and shut down as instructed</td><td><span class="fill-line"></span></td></tr>
-        <tr><td>Keep food and drinks outside the lab</td><td><span class="fill-line"></span></td></tr>
+        <tr><td>Keep drinks away from keyboards to prevent spills</td><td><span class="fill-line"></span></td></tr>
       </tbody>
     </table>
   </div>
 
-  <div class="part">
+  <div class="part page-start">
     <h2>Part 3 – Enter and exit procedures <span class="time">(about 5 minutes)</span></h2>
-    <p>A <strong>procedure</strong> is a set of steps in order. Entering: bag zone → seat → wait for the start signal. Exiting: save → log out → push in chair → leave equipment ready.</p>
+    <p>A <strong>procedure</strong> is a set of steps in order. Entering: bag zone → seat → wait for the start signal. Exiting: save → log out as instructed → push in chair and clear desk → check headphones and mouse are in place.</p>
     <div class="scenario-box">
-      <strong>Real-life scenario:</strong> The bell rings. Kai jumps up and leaves without logging out. The next class can see Kai’s open files and cannot start their own accounts.
+      <strong>Real-life scenario:</strong> The bell rings. Kai jumps up and leaves without logging out. The next class could see Kai’s open files and must close his session before signing in.
     </div>
     <p><strong>Critical thinking:</strong> Which exit step did Kai skip, and why does that matter?</p>
-    <p><span class="fill-line"></span></p>
+    <p><span class="fill-line"></span><span class="fill-line"></span></p>
     <p><strong>Do this:</strong> Number these exit steps 1, 2, 3, and 4.</p>
     <table>
       <thead><tr><th>Step</th><th>Order (1–4)</th></tr></thead>
@@ -140,12 +161,12 @@
         <tr><td>Ask before connecting a personal USB drive</td><td><span class="fill-line"></span></td></tr>
         <tr><td>Change cable setups without permission</td><td><span class="fill-line"></span></td></tr>
         <tr><td>Tell the teacher a key is stuck</td><td><span class="fill-line"></span></td></tr>
-        <tr><td>Open a game site during a research task</td><td><span class="fill-line"></span></td></tr>
+        <tr><td>Open an unapproved game site during a research task</td><td><span class="fill-line"></span></td></tr>
       </tbody>
     </table>
   </div>
 
-  <div class="closing-block">
+  <div class="closing-block page-start">
 <div class="part">
     <h2>Part 5 – Map the lab flow <span class="time">(about 5 minutes)</span></h2>
     <p>A flow map shows which steps come first and which steps protect equipment.</p>

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Classification can organize tasks, but labels affect how people are treated. Use **relevant criteria** and avoid assumptions about someone's identity or abilities.
+**What you will learn:** Classification means putting things into groups using a rule or criterion. Labels about people can affect how they are treated. Use **relevant criteria** and avoid assumptions about someone's identity or abilities.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ A class library can group books by topic or reading level. The goal is finding a
 
 ## Part 3 – Check assumptions (about 5 minutes)
 
-An item may be misclassified because the available information is incomplete. Mark unclear cases for checking instead of making up evidence.
+An item may be misclassified because the available information is incomplete. Mark unclear cases “Needs checking” until you have enough information. Do not guess about people.
 
 **Do this:**
 
@@ -65,13 +65,13 @@ An item may be misclassified because the available information is incomplete. Ma
 
 ## Part 4 – Protect records (about 5 minutes)
 
-A public list of private student records can cause harm. Classify shared resources, not sensitive personal information, unless appropriate permission and safeguards exist.
+Private student records should be handled only by authorized staff for a school purpose. Public shared resources can be classified without revealing private records.
 
 **Do this:**
 
 1. Circle suitable public information: Private medical note · Library book category.
 
-2. Discuss or reflect: Who should see a private record?
+2. Write who should be allowed to see a private school record.
 
    _________________________
 
@@ -83,7 +83,7 @@ A good classification system can be checked and corrected. Ask whether people ca
 
 **Do this:**
 
-1. Draw a category chart for class resources with a box for “Needs checking.”
+1. Draw three labeled boxes for class books, art supplies and “Needs checking.” Place one fictional example in each.
 
    ```
    +-------------------------------------------+
@@ -93,7 +93,9 @@ A good classification system can be checked and corrected. Ask whether people ca
    +-------------------------------------------+
    ```
 
-2. Write one way to test the system with a friend.
+2. Choose one of your items and write which box it belongs in and why.
+
+   _________________________
 
    _________________________
 

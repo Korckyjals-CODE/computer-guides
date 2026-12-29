@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **video** is a sequence of images presented over time. A video file can also include audio (sound). Devices can capture, store and display video. Not all videos contain sound.
+**What you will learn:** A **video** is a set of images shown in order over time. A video file can also include audio (sound). Devices can capture, store and display video. Not all videos contain sound.
 
 **Do this:**
 
@@ -35,11 +35,11 @@
 
 ## Part 2 – Identify the parts (about 5 minutes)
 
-A camera captures images. A storage device keeps the video file. A screen displays pictures. A speaker can play audio if the video has it.
+A **camera** captures images. **Storage** keeps the video file. A **screen** shows pictures. A **speaker** plays audio if the video has sound.
 
 **Do this:**
 
-1. Match the job to camera, storage, screen or speaker.
+1. Write Camera, Storage, Screen or Speaker in each row.
 
 | Job | Part |
 | --- | --- |
@@ -52,7 +52,7 @@ A camera captures images. A storage device keeps the video file. A screen displa
 
 ## Part 3 – Count a short video (about 5 minutes)
 
-Each still image in a video is a frame. Frame rate in frames per second (fps) tells how many frames are shown each second. In a simplified constant-rate model, frame count equals frame rate × time in seconds.
+Each image in a video is a **frame**. **Frame rate** tells how many frames are shown per second (fps). If the rate stays the same, total frames = rate × seconds. Example: 2 seconds at 3 fps has 2 × 3 = 6 frames.
 
 **Do this:**
 
@@ -68,25 +68,27 @@ Each still image in a video is a frame. Frame rate in frames per second (fps) te
 
 ## Part 4 – Store and play (about 5 minutes)
 
-A saved video file contains data representing its pictures and any audio. Opening a compatible file in a video player allows the device to show the pictures in sequence.
+A saved video file contains information for its pictures and any sound. A **video player** reads a file it knows how to open and shows the pictures in order. A player may show an error or fail to play an unknown file type.
 
 **Do this:**
 
 1. Circle the useful tool: Spreadsheet calculator · Video player.
 
-2. Think: what could happen if the player cannot recognize the file?
+2. Write what might happen if the player cannot read the file type.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 5 – Draw a video system (about 5 minutes)
 
-A video system may have a camera, processing and storage, and playback. A simple diagram can show the direction of information.
+A video system can capture images using a camera, process them (prepare the video data), store the file and play it back on a screen. A speaker plays any audio. A diagram can show the direction of the information.
 
 **Do this:**
 
-1. Draw boxes for capture, process and store, and playback. Add arrows showing the path from camera to screen and optional speaker.
+1. Draw three boxes: Camera (capture), Process and store, and Screen (playback). Add arrows from the camera to the screen through the middle box. Add a speaker if there is sound.
 
    ```
    +-------------------------------------------+
@@ -96,9 +98,11 @@ A video system may have a camera, processing and storage, and playback. A simple
    +-------------------------------------------+
    ```
 
-2. Write one check to confirm that a saved video plays correctly.
+2. Write one check for a saved video that is meant to have sound, such as whether the pictures move or the sound is heard.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -113,5 +117,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can model a video system.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Video Idea (Technical). Central topic: Video Idea. Main technology area: Video components and basic concepts.*

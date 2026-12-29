@@ -5,8 +5,8 @@
 ## Learning objectives
 
 ### Technical
-- I explain collaboration.
-- I identify shared files and roles.
+- I identify a benefit of planning roles.
+- I match access permissions to roles.
 - I understand version labels.
 - I resolve conflicting changes respectfully.
 - I plan collaborative workflow.

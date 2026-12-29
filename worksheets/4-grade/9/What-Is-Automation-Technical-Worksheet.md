@@ -35,7 +35,7 @@
 
 ## Part 2 – Input, process, output (about 5 minutes)
 
-An **input** is information the machine receives. A **process** applies a rule. An **output** is the action. A night light measures light, checks if the room is dark and turns on.
+An **input** is information the machine receives. A **process** applies a rule. An **output** is the action. A night light senses light, checks whether the room is dark, and turns on if it is. An automatic tap senses nearby hands, checks whether hands are near, and turns water on if they are.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ An **input** is information the machine receives. A **process** applies a rule. 
 
 ## Part 3 – Write an automatic rule (about 5 minutes)
 
-A rule often uses IF and THEN. A fan may use this rule: if the temperature is 28 degrees or higher, turn on; otherwise, stay off.
+A rule often uses IF and THEN. Temperatures in this example are in degrees Celsius (C). A fan may use this rule: if the temperature is 28 degrees C or higher, turn on; otherwise, stay off.
 
 **Do this:**
 
@@ -59,9 +59,9 @@ A rule often uses IF and THEN. A fan may use this rule: if the temperature is 28
 
    | Temperature | Fan state |
    | --- | --- |
-   | 26 degrees | _____ |
-   | 28 degrees | _____ |
-   | 30 degrees | _____ |
+   | 26 degrees C | _____ |
+   | 28 degrees C | _____ |
+   | 30 degrees C | _____ |
 
 ---
 
@@ -71,9 +71,9 @@ A **test** checks whether an actual result matches the expected result. A value 
 
 **Do this:**
 
-1. The sensor reports 26 degrees but the room feels hot. Circle the best first step: Check the temperature reading · Change every rule.
+1. The sensor reports 26 degrees C but the room feels hot. Circle the best first step: Ask an adult to check the temperature reading · Change every rule.
 
-2. Discuss or think on your own: Why should we test the rule at 28 degrees?
+2. Why should we test the rule at 28 degrees C?
 
    _________________________
 
@@ -81,11 +81,11 @@ A **test** checks whether an actual result matches the expected result. A value 
 
 ## Part 5 – Design an automatic system (about 5 minutes)
 
-An automatic system needs a clear input and output. Choose an example such as a garden watering system. A soil sensor can report Dry or Wet.
+An automatic system needs a clear input and output. A garden soil sensor reports Dry or Wet. In this model, Dry means water on, Wet means water off.
 
 **Do this:**
 
-1. Draw three boxes labelled Input, Rule, Output. Show a suitable watering rule and the action when soil is wet.
+1. Draw three boxes labelled Input, Rule, Output. Show the Wet input, the watering rule and the resulting action.
 
    ```
    +-------------------------------------------+
@@ -95,7 +95,7 @@ An automatic system needs a clear input and output. Choose an example such as a 
    +-------------------------------------------+
    ```
 
-2. Write one safe way to stop the system if it fails.
+2. If the system fails, write one safe action a trusted adult could take.
 
    _________________________
 
@@ -109,7 +109,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can identify an input.
 - [ ] I can describe a rule.
 - [ ] I can predict an output.
-- [ ] I can test and improve a rule.
+- [ ] I can choose a test and a safe response.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

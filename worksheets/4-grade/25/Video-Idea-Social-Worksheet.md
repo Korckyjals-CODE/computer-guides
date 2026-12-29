@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Videos let us learn from demonstrations, share experiences and communicate ideas. A good video also respects people, considers accessibility and presents information fairly.
+**What you will learn:** A **video** shows moving images and sometimes sound. It can teach a skill or tell a story. A good video respects people, helps different viewers understand and shows events fairly.
 
 **Do this:**
 
@@ -35,11 +35,11 @@
 
 ## Part 2 – Choose an accessible version (about 5 minutes)
 
-Captions are written words that can describe spoken words and important sounds. A written description can explain visual information to someone who cannot see it. A shorter file may also help when a connection is slow.
+**Captions** show spoken words and important sounds as text. A spoken description can explain images to someone who cannot see them. A smaller video file or a short written guide can help someone with a slow connection.
 
 **Do this:**
 
-1. Choose an appropriate support.
+1. Write one useful support for each viewer need.
 
 | Viewer need | Support |
 | --- | --- |
@@ -49,15 +49,15 @@ Captions are written words that can describe spoken words and important sounds. 
 
 ---
 
-## Part 3 – Ask before recording (about 5 minutes)
+## Part 3 – Ask before recording (about 4 minutes)
 
-A video can reveal faces, voices, belongings or private places. Ask permission before recording or sharing people. Only include details needed for the purpose.
+A video can reveal faces, voices or private places. Ask before recording a person and again before sharing it. If they say no, do not record or share. Ask a trusted adult for guidance. Include only needed details.
 
 **Do this:**
 
 1. Circle the fair choice: Post a private recording without asking · Ask permission and limit private details.
 
-2. Write one part of a classroom that may contain private information.
+2. Write one TYPE of private information a video could show (no real names or details).
 
    _________________________
 
@@ -65,25 +65,27 @@ A video can reveal faces, voices, belongings or private places. Ask permission b
 
 ## Part 4 – Check the meaning (about 5 minutes)
 
-A short clip can leave out events before or after it. An edit may affect how viewers understand what happened. A fair viewer checks the context rather than guessing.
+A **clip** is a short piece of a video. It can leave out events before or after it. This may change what viewers think happened. Check the full story (context) instead of guessing.
 
 **Do this:**
 
 1. Circle the careful choice: Look for the surrounding context · Assume every short clip tells the full story.
 
-2. Think: why might an edited clip be misunderstood?
+2. Write why a clip that shows only a fallen object, but not what happened before, could be misunderstood.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
-## Part 5 – Plan a clear video (about 5 minutes)
+## Part 5 – Plan a clear video (about 6 minutes)
 
 A useful plan includes purpose, audience, permission, and the information viewers need. Think of an alternative for anyone who cannot watch the video.
 
 **Do this:**
 
-1. Draw a plan for a fictional video showing how a paper bridge is made. Include a title, three steps, permission if needed, and a written alternative.
+1. Plan a made-up video of a paper bridge: place two pretend supports, place paper across them, then show the bridge. Draw three steps in the boxes. Use the lines to write a title, a short written guide with the three steps, and whether anyone must give permission before filming.
 
    ```
    +-------------------------------------------+
@@ -92,10 +94,20 @@ A useful plan includes purpose, audience, permission, and the information viewer
    |                                           |
    +-------------------------------------------+
    ```
+
+   Title: ________________________________________________________
+
+   Written guide: ________________________________________________________
+
+   ________________________________________________________
+
+   Permission: ________________________________________________________
 
 2. Write one way to check whether the audience understood the instructions.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -105,10 +117,12 @@ Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can choose a useful video.
 - [ ] I can identify different viewer needs.
-- [ ] I can consider permission.
+- [ ] I can say when to ask permission.
 - [ ] I can recognize misleading edits.
 - [ ] I can design a responsible video plan.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Video Idea (Social). Central topic: Video Idea. Main technology area: Video purpose, access and consent.*

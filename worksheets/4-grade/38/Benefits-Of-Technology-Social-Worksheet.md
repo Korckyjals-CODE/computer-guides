@@ -1,4 +1,4 @@
-# Benefits Of Technology: Social Worksheet
+# Benefits of Technology: Social Worksheet
 
 **Grade 4 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
@@ -67,9 +67,7 @@ A school sends a notice only through an app. One family cannot access it. An app
 
 **Do this:**
 
-1. Choose the more inclusive response: Provide an approved alternative / Assume everyone has access.
-
-   _________________________
+1. Circle the more inclusive response: Provide an approved alternative / Assume everyone has access.
 
 2. Explain one way the alternative can help.
 
@@ -79,11 +77,11 @@ A school sends a notice only through an app. One family cannot access it. An app
 
 ## Part 5 – Wise and kind use (about 5 minutes)
 
-A technology tool may be helpful but must still respect privacy and consent. A fictional class wants a learning activity available to learners with and without a device.
+A technology tool may be helpful but should not reveal private information. **Consent** means permission. Get permission from the person shown in a photo or the person who made the work before sharing it. If they do not agree, do not share it. A fictional class wants a learning activity available to learners with and without a device.
 
 **Do this:**
 
-1. Draw a plan showing a digital option, an equivalent paper option and a fair way to share resources. Use fictional roles.
+1. Draw a plan showing a digital option, an equivalent paper option and a fair way to share resources. Use fictional roles, not real names or photos.
 
    ```
    +-------------------------------------------+
@@ -111,4 +109,4 @@ Put a ✓ in the box when the statement is true for you.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
-*Worksheet on Benefits Of Technology (Social). Central topic: Benefits Of Technology. Main technology area: Benefits of technology and fair access.*
+*Worksheet on Benefits of Technology (Social). Central topic: Benefits of Technology. Main technology area: Benefits of technology and fair access.*

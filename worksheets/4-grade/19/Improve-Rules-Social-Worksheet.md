@@ -35,7 +35,7 @@
 
 ## Part 2 – Find an unintended effect (about 5 minutes)
 
-Imagine a computer-use rule: everyone must finish in five minutes. Some students need accessible text or a little more time. The goal is fair access, not identical speed.
+Imagine a computer-use rule: everyone must finish in five minutes. Some students need larger, easier-to-read text or a little more time. The goal is fair access, not identical speed.
 
 **Do this:**
 
@@ -84,7 +84,7 @@ Tell people the reason for the change, not just the new rule. Good feedback focu
 
 **Do this:**
 
-1. Draw a before-and-after rule poster with a short reason underneath.
+1. Draw a before-and-after poster for the five-minute computer-use rule from Part 2. Include your revised rule and a short reason.
 
    ```
    +-------------------------------------------+
@@ -105,7 +105,7 @@ Tell people the reason for the change, not just the new rule. Good feedback focu
 Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can identify a rule's purpose.
-- [ ] I can listen to feedback.
+- [ ] I can identify whose needs a rule might miss.
 - [ ] I can suggest a fair change.
 - [ ] I can test a rule on examples.
 - [ ] I can explain an improvement.

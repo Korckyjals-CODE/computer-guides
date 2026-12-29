@@ -25,7 +25,7 @@
 
 **Do this:**
 
-1. Give an example of an action a system might prevent.
+1. A read-only account can prevent changing a file. Write one action such an account blocks.
 
    _________________________
 
@@ -52,7 +52,7 @@ A system can enforce a permission but cannot know whether a change is appropriat
 
 **Do this:**
 
-1. Choose a response when you have edit access to a shared drawing but the author has not agreed to a change. Explain.
+1. You can edit a shared drawing, but the author has not agreed to a change. Write what you should do before editing and why.
 
    _________________________
 
@@ -66,7 +66,9 @@ A **backup** is a separate copy that may help recover lost work. It does not rep
 
 **Do this:**
 
-1. A file has 8 pages, then 3 are accidentally erased. Explain why a backup made before the mistake is useful.
+1. A file has 8 pages. Three are accidentally erased. A backup made before the mistake has all 8 pages. Write how many pages remain in the changed file and how the backup can help.
+
+   _________________________
 
    _________________________
 
@@ -76,11 +78,11 @@ A **backup** is a separate copy that may help recover lost work. It does not rep
 
 ## Part 5 – Permission check (about 5 minutes)
 
-A system can follow steps: identify account, compare permission, allow or block. A rule should be clear enough to apply consistently.
+A system can follow steps: identify account, check whether the requested action is permitted, then allow or block it. A rule should be clear enough to apply consistently.
 
 **Do this:**
 
-1. Draw the decision path for a read-only user trying to edit a document.
+1. Draw three boxes with arrows: identify account, check permission, block or allow edit. Show the result for a read-only user.
 
    ```
    +-------------------------------------------+
@@ -96,7 +98,7 @@ A system can follow steps: identify account, compare permission, allow or block.
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can distinguish a rule from a permission.
+- [ ] I can identify an action blocked by a permission.
 - [ ] I can identify read and edit access.
 - [ ] I can describe a backup.
 - [ ] I can explain safe access changes.

@@ -21,11 +21,11 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** UI elements influence how people choose and understand actions. Accessible interfaces have clear labels, adequate contrast and useful feedback.
+**What you will learn:** User interface (UI) elements are parts people read or use, such as labels and buttons. They influence choices. Accessible interfaces help people with different needs use them. Contrast means a clear difference between text and its background. Feedback tells people what happened.
 
 **Do this:**
 
-1. Circle a useful button: “Save drawing” · “Go!” with no context.
+1. Circle the clearer button for saving a drawing: “Save drawing” · “Go!” with no context.
 
 2. Name one accessibility need.
 
@@ -51,13 +51,13 @@ A narrow tiny button can be hard to select. Text and icons together can clarify 
 
 ## Part 3 – Respect choice (about 5 minutes)
 
-A check box should not trick a person into sharing information. Labels should tell what is being agreed to.
+A checkbox should not trick a person into sharing information. Consent means freely agreeing to a specific use. Labels must say what is being agreed to.
 
 **Do this:**
 
 1. Circle a clear consent label: Share my drawing with class · Yes, something.
 
-2. Write a clear label for a choice about sharing a file.
+2. Write a clear label for an optional choice that shares a fictional class file with the class.
 
    _________________________
 
@@ -69,11 +69,11 @@ A mistake is easier to fix when the interface explains it kindly. Avoid messages
 
 **Do this:**
 
-1. Rewrite “Wrong!” as a helpful message for a missing date.
+1. Rewrite “Wrong!” as a helpful message for a missing date, telling the person what to enter.
 
    _________________________
 
-2. Discuss or reflect: Why is explaining an error better than blaming someone?
+2. Write one reason explaining an error helps the user.
 
    _________________________
 
@@ -85,7 +85,7 @@ An accessible form uses readable labels, safe choices and useful feedback. Sketc
 
 **Do this:**
 
-1. Draw a form with labeled inputs, one consent checkbox and a clear help message.
+1. Draw a pretend club sign-up form: Club choice, Meeting date, an optional checkbox “Share my drawing with the club” (unchecked), and a help message. Leave all fields blank.
 
    ```
    +-------------------------------------------+
@@ -95,7 +95,7 @@ An accessible form uses readable labels, safe choices and useful feedback. Sketc
    +-------------------------------------------+
    ```
 
-2. Write one accessibility check you would perform.
+2. Look at your drawing. Write one way to check that its labels are easy to read.
 
    _________________________
 

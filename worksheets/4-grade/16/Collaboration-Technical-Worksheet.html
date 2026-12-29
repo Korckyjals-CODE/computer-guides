@@ -39,7 +39,28 @@
       .part, .scenario-box, .sketch-box, .checklist-wrapper { page-break-inside: avoid; break-inside: avoid; }
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}
+ .intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}
+ li{margin:3px 0}.fill-line{min-height:23px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:40%}
+ td:has(.fill-line) .fill-line{min-height:23px}
+ .sketch-box{min-height:220px}
+ .checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}
+ .footer{margin-top:9px}
+ .closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}th,td{padding:4px;overflow-wrap:anywhere}}
+</style>
 </head>
 <body>
 
@@ -73,7 +94,7 @@
 </div>
 <div class="part">
 <h2>Part 2 – Tools for teams <span class="time">(about 5 minutes)</span></h2>
-<p>Teams use tools such as <strong>shared documents</strong>, <strong>chat</strong>, and <strong>shared folders</strong>. Each tool helps with a different job.</p>
+<p>Teams use <strong>shared documents</strong> to edit one text, <strong>chat</strong> to send short questions, and <strong>shared folders</strong> to store team files in one place. Give access only to approved teammates.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> Four students make one presentation, but each has a different file.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> What problem will they have?</p>
 <p><span class="fill-line"></span></p>
@@ -87,9 +108,9 @@
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – One version <span class="time">(about 5 minutes)</span></h2>
-<p>A team needs <strong>one main version</strong>. Too many copies cause confusion and lost work.</p>
+<p>A <strong>version</strong> is a saved state of the file. Agree on one main file. Separate copies may cause confusion. To merge means to combine approved changes into the main file without losing work.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> Two members edit different copies of the same report.</div>
 <p><strong>Critical thinking:</strong> How can they fix it?</p>
 <p><span class="fill-line"></span></p>
@@ -98,15 +119,15 @@
 <table>
 <thead><tr><th>Sentence</th><th>Word</th></tr></thead>
 <tbody>
-<tr><td>Keep one ... file</td><td><span class="fill-line"></span></td></tr>
+<tr><td>Keep one agreed ... file</td><td><span class="fill-line"></span></td></tr>
 <tr><td>We ... the changes</td><td><span class="fill-line"></span></td></tr>
-<tr><td>The ... copy is in the shared folder</td><td><span class="fill-line"></span></td></tr>
+<tr><td>A saved state of work is a ...</td><td><span class="fill-line"></span></td></tr>
 </tbody>
 </table>
 </div>
 <div class="part">
 <h2>Part 4 – Roles <span class="time">(about 5 minutes)</span></h2>
-<p>Each member has a <strong>role</strong>: leader, writer, designer, checker. Roles avoid doing the same job twice.</p>
+<p>Each member has a <strong>role</strong> (a job): leader plans, writer makes text, designer makes images, and checker reviews. Roles avoid doing the same job twice.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> Everyone writes the same slide and nobody makes the images.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> How could roles help?</p>
 <p><span class="fill-line"></span></p>
@@ -116,12 +137,12 @@
 <li><strong>Circle</strong> the best plan: Assign roles · Everyone does everything</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – Team plan <span class="time">(about 5 minutes)</span></h2>
 <p>A <strong>team plan</strong> lists the goal, the tools, and each person’s role so the group does not get confused.</p>
-<p><strong>Do this:</strong> Sketch a team plan for a poster.</p>
+<p><strong>Do this:</strong> Sketch a plan for a digital school poster by four fictional teammates. Include the goal and a tool for sharing.</p>
 <div class="sketch-box"></div>
-<p>Write the roles of each member.</p>
+<p>Write four roles beside the four teammates in your sketch.</p>
 <p><span class="fill-line"></span></p>
 </div>
 <div class="part checklist-wrapper">

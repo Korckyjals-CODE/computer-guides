@@ -34,7 +34,7 @@
 ### Social worksheet
 
 - To **ask** before opening unknown links.
-- Explain steps **patiently**.
+- Recognize clear, patient steps.
 - Why schools have **online rules**.
 - Name two safe browsing habits.
 - Help a classmate.

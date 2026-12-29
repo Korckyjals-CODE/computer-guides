@@ -15,7 +15,7 @@
 - I can treat mistakes as learning.
 - I can distinguish evidence and blame.
 - I can give specific feedback.
-- I can test a changed process.
+- I can test whether a filename follows a rule.
 - I can help someone revise a plan.
 
 ## Files

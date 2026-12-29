@@ -39,7 +39,28 @@
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
       @page { size: letter; margin: 0.5in; }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}
+ .intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}
+ li{margin:3px 0}.fill-line{min-height:23px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:40%}
+ td:has(.fill-line) .fill-line{min-height:23px}
+ .sketch-box{min-height:220px}
+ .checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}
+ .footer{margin-top:9px}
+ .closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}th,td{padding:4px;overflow-wrap:anywhere}}
+</style>
 </head>
 <body>
 
@@ -73,34 +94,34 @@
 </div>
 <div class="part">
 <h2>Part 2 – Staying safe while navigating <span class="time">(about 5 minutes)</span></h2>
-<p>Some links lead to unsafe pages. A safe navigator checks the address, avoids pop-ups, and asks an adult when unsure.</p>
+<p>Some links lead to unsafe pages. A pop-up is a small window that appears. Open only a page the teacher directed you to, and ask an adult before opening unknown links or pop-ups.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> Sara gets a link that says “Free games.” She shows her teacher first.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> Why should you ask before opening unknown links?</p>
 <p><span class="fill-line"></span></p>
-<p><strong>Do this:</strong> Circle <strong>Safe</strong> or <strong>Careful</strong>.</p>
+<p><strong>Do this:</strong> Circle <strong>Open</strong> or <strong>Ask first</strong>.</p>
 <table>
 <thead><tr><th>Situation</th><th>Action</th></tr></thead>
 <tbody>
-<tr><td>Class website from your teacher</td><td>Safe · Careful</td></tr>
-<tr><td>Unknown link in a chat</td><td>Safe · Careful</td></tr>
-<tr><td>Ad that says “Click now!”</td><td>Safe · Careful</td></tr>
+<tr><td>Class page your teacher told you to open</td><td>Open · Ask first</td></tr>
+<tr><td>Unknown link in a chat</td><td>Open · Ask first</td></tr>
+<tr><td>Ad that says “Click now!”</td><td>Open · Ask first</td></tr>
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Helping others find their way <span class="time">(about 5 minutes)</span></h2>
-<p>People learn at different speeds. Good navigators explain steps clearly and patiently.</p>
+<p>People learn at different speeds. Good helpers give clear steps (one action at a time), show respect (do not laugh at mistakes), and have patience (give time or repeat an instruction).</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> Ben shows a classmate how to find a shared folder. He says each step slowly.</div>
 <p><strong>Critical thinking:</strong> What makes an explanation easy to follow?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Word bank:</strong> <em>Patience</em> · <em>Clear steps</em> · <em>Respect</em></p>
-<p><strong>Do this:</strong> Fill in what a good helper does.</p>
+<p><strong>Do this:</strong> Use each word once to name the helper habit.</p>
 <table>
 <thead><tr><th>Situation</th><th>Helper action</th></tr></thead>
 <tbody>
-<tr><td>Friend cannot find a file</td><td><span class="fill-line"></span></td></tr>
-<tr><td>Friend feels embarrassed</td><td><span class="fill-line"></span></td></tr>
-<tr><td>Friend asks again</td><td><span class="fill-line"></span></td></tr>
+<tr><td>Explain the path one step at a time</td><td><span class="fill-line"></span></td></tr>
+<tr><td>Do not laugh at a friend’s mistake</td><td><span class="fill-line"></span></td></tr>
+<tr><td>Give a friend time and repeat a step</td><td><span class="fill-line"></span></td></tr>
 </tbody>
 </table>
 </div>
@@ -108,15 +129,15 @@
 <h2>Part 4 – Digital rules <span class="time">(about 5 minutes)</span></h2>
 <p>Schools and websites have rules about where we can go. Following them keeps everyone safe.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> The school blocks a game website during class. Some students are upset.</div>
-<p><strong>Discuss with a partner or reflect in writing:</strong> Why might a school block some sites?</p>
+<p><strong>Discuss with a partner or reflect in writing:</strong> Why might a school block a game during a lesson?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong></p>
 <ol>
-<li><strong>Write</strong> one reason online rules are fair.<br><span class="fill-line"></span></li>
+<li><strong>Write</strong> one reason a class rule can help students learn.<br><span class="fill-line"></span></li>
 <li><strong>Circle</strong> the responsible choice: Follow site rules · Hide your browsing</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – Our class navigation guide <span class="time">(about 5 minutes)</span></h2>
 <p>Clear navigation helps people find information independently, even if they are new to a website.</p>
 <p><strong>Do this:</strong> Draw a poster with two tips for safe and respectful navigating.</p>
@@ -129,7 +150,7 @@
 <p><strong>Checklist.</strong> Put a ✓ in the box when it is true for you.</p>
 <ul class="checklist">
 <li>□ I know to <strong>ask</strong> before opening unknown links.</li>
-<li>□ I can explain steps <strong>patiently</strong>.</li>
+<li>□ I can recognize clear, patient steps.</li>
 <li>□ I know why schools have <strong>online rules</strong>.</li>
 <li>□ I can name two safe browsing habits.</li>
 <li>□ I can help a classmate.</li>

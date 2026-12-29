@@ -35,7 +35,7 @@
 
 ## Part 2 – Order algorithm steps (about 5 minutes)
 
-A character needs a library book. First find the title, then find its shelf, then check the book. Put the instructions in order.
+A character needs a library book. First find the title in the catalog, then find its shelf, then check the title on the book. Put the instructions in order.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ A character needs a library book. First find the title, then find its shelf, the
 
 ## Part 3 – Add a condition (about 5 minutes)
 
-A condition tells the algorithm what to do in different situations. If the book is available, take it; otherwise choose another book.
+A condition is a question with different actions depending on the answer. If the book is available, borrow it with permission; otherwise choose another available book.
 
 **Do this:**
 
@@ -62,7 +62,7 @@ A condition tells the algorithm what to do in different situations. If the book 
    | Book available | _____ |
    | Book unavailable | _____ |
 
-2. Discuss or think: Why is a second path useful?
+2. Why is a second path useful?
 
    _________________________
 
@@ -84,11 +84,11 @@ An algorithm should work in more than one situation. Test the normal case and a 
 
 ## Part 5 – Draw an algorithm story (about 5 minutes)
 
-Use a decision box and two arrows to tell how the character finds a book or chooses an alternative.
+A decision box contains a Yes/No question. Use one box and two arrows to show how the character chooses a book.
 
 **Do this:**
 
-1. Draw start, search, availability question, two outcomes and a final check.
+1. Draw Start, Search catalog, and the question “Book available?” Draw Yes to Select requested book and No to Select another available book. Join both paths at Check chosen title, then Borrow with permission, then End.
 
    ```
    +-------------------------------------------+
@@ -98,7 +98,7 @@ Use a decision box and two arrows to tell how the character finds a book or choo
    +-------------------------------------------+
    ```
 
-2. Write one improvement if the character cannot find the shelf.
+2. If the character cannot find the shelf, write one step to ask for help.
 
    _________________________
 

@@ -52,6 +52,27 @@
     }
 
   @media print { .closing-block { break-inside: avoid; page-break-inside: avoid; } }
+@media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}
+ .intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}
+ li{margin:3px 0}.fill-line{min-height:23px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:40%}
+ td:has(.fill-line) .fill-line{min-height:23px}
+ .sketch-box{min-height:220px}
+ .checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}
+ .footer{margin-top:9px}
+ .closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}th,td{padding:4px;overflow-wrap:anywhere}}
 </style>
 </head>
 <body>
@@ -86,7 +107,7 @@
 </div>
 <div class="part">
 <h2>Part 2 – Shared docs and consent <span class="time">(about 5 minutes)</span></h2>
-<p>On a shared document, Ctrl+V can overwrite someone’s writing if you select their text first. Always <strong>ask</strong> or leave a comment before big changes.</p>
+<p>In many Windows apps, <strong>Ctrl+V</strong> pastes copied content and can replace selected text. Ask before replacing a teammate’s writing. A comment can suggest a change without replacing the text.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> Priya selects a whole teammate paragraph and pastes her own notes on top. The teammate’s work disappears from the view.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> What should Priya do instead?</p>
 <p><span class="fill-line"></span></p>
@@ -100,9 +121,9 @@
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Teaching shortcuts without showing off <span class="time">(about 5 minutes)</span></h2>
-<p>Knowing shortcuts is great. Boasting “You’re slow with the mouse!” is not. Offer to teach one shortcut at a time.</p>
+<p>Knowing shortcuts is great. Boasting “You’re slow with the mouse!” is not. Offer to teach one shortcut at a time. In many apps <strong>Ctrl+Z</strong> undoes the most recent change.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> Chris finishes fast with shortcuts and laughs at classmates still using menus. One classmate stops asking for help.</div>
 <p><strong>Critical thinking:</strong> How can Chris share skill without making others feel small?</p>
 <p><span class="fill-line"></span></p>
@@ -114,7 +135,7 @@
 </div>
 <div class="part">
 <h2>Part 4 – Accidents and honesty <span class="time">(about 5 minutes)</span></h2>
-<p>If you Undo too far or Cut something by mistake, say so quickly. Honesty helps the team restore work.</p>
+<p>Undo reverses a recent change; Cut removes selected content for pasting. If either causes a mistake, tell the team quickly. Honesty helps the team restore work.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> Sam cuts a chart from a shared slide by accident and stays quiet. The team searches for ten minutes.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> Why does speaking up early save time?</p>
 <p><span class="fill-line"></span></p>
@@ -124,11 +145,11 @@
 <tbody>
 <tr><td>Tell the group right away</td><td>Yes · No</td></tr>
 <tr><td>Hope nobody notices</td><td>Yes · No</td></tr>
-<tr><td>Try Undo / Version history with a teacher if needed</td><td>Yes · No</td></tr>
+<tr><td>Ask the teacher to help undo the change or check earlier saved versions</td><td>Yes · No</td></tr>
 </tbody>
 </table>
 </div>
-<div class="closing-block">
+<div class="closing-block page-start">
 <div class="part">
 <h2>Part 5 – Team agreement poster <span class="time">(about 5 minutes)</span></h2>
     <p>A team agreement shows how shortcuts can help without changing someone else’s work.</p>

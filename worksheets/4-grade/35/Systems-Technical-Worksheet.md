@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **communication system** combines tools and people to send and receive information. A sender creates a message, a channel carries it, and a receiver receives it.
+**What you will learn:** A **communication system** combines tools and people to send and receive information. A **sender** creates a message, a **channel** carries it, and a **receiver** is the person who gets it.
 
 **Do this:**
 
@@ -53,7 +53,7 @@ A fictional classroom announcement goes from the teacher's device through an app
 
 ## Part 3 – Choose formats (about 5 minutes)
 
-A message can be text, pictures or spoken sound. A written transcript can help when audio cannot be heard. A clear label can help explain a picture.
+A message can be text, pictures or spoken sound. A written **transcript** (the words of a recording written down) can help when audio cannot be heard. A clear label can help explain a picture.
 
 **Do this:**
 
@@ -69,7 +69,7 @@ A message can be text, pictures or spoken sound. A written transcript can help w
 
 ## Part 4 – Check a communication problem (about 5 minutes)
 
-A delayed message may be caused by a connection problem or service delay, but a single observation does not prove the cause. Use approved settings or ask a teacher; do not open equipment or unknown links.
+A delayed message may be caused by a connection problem or service delay, but a single observation does not prove the cause. Check whether the correct class message area is open and whether a connection symbol shows that the device is online. Ask a teacher if unsure; do not open equipment or unknown links.
 
 **Do this:**
 
@@ -85,7 +85,7 @@ A delayed message may be caused by a connection problem or service delay, but a 
 
 ## Part 5 – Design a system (about 5 minutes)
 
-A fictional school club must tell members about a room change. It needs a clear message, approved channel and way to confirm people received the update. A delivery record shows receipt, not understanding.
+A fictional school club must tell members about a room change. It needs a clear message, approved channel and way to confirm people received the update. A **delivery record** shows that a message reached a device, not that a person read or understood it.
 
 **Do this:**
 
@@ -111,7 +111,7 @@ Put a ✓ in the box when the statement is true for you.
 
 - [ ] I identify system components.
 - [ ] I trace message flow.
-- [ ] I explain format and accessibility.
+- [ ] I choose formats that meet different needs.
 - [ ] I investigate message problems safely.
 - [ ] I plan a communication system.
 

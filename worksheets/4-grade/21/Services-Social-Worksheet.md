@@ -21,51 +21,54 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Internet services have different purposes. A thoughtful choice considers who receives information, when they need it and what should stay private.
+**What you will learn:** An Internet **service** helps people do a task online. Email sends written messages that can be read later. A live video call lets people talk at the same time. Choose a service based on the task and who needs the information.
 
 **Do this:**
 
-1. Which service fits a non-urgent written question to a teacher: email · live video call?
-
-   _________________________
+1. Circle the service for a written question that the teacher can answer later: email · live video call.
 
 2. Explain why.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 2 – Choose the audience (about 5 minutes)
 
-A public page may be visible to many people; a private message is meant for a limited audience. Privacy settings do not replace careful sharing.
+An **audience** is the group of people who will receive a message. A public page may be seen by many people. A private message goes to a smaller group. Check what you share because even a private message can be copied.
 
 **Do this:**
 
-1. Classify each as appropriate for a public school announcement or a private message: club meeting time, an individual learning question.
+1. For each example, write Public or Private. A public school announcement is already approved for everyone to see.
 
-   _________________________
-
-   _________________________
+   | Example | Public or Private |
+   | --- | --- |
+   | Approved club meeting time for the whole school | _____ |
+   | A student’s personal question for the teacher | _____ |
 
 ---
 
 ## Part 3 – Check what you share (about 5 minutes)
 
-Before sending a file, check recipients, content and permission. A practice file should contain fictional information rather than private records.
+Before sending a file, check the recipient (who gets it), what the file contains and whether you are allowed to share it. Use made-up information in practice documents, not real student records.
 
 **Do this:**
 
-1. Choose two checks before sending a class document: correct recipient · permission to share · ignore the contents.
+1. Circle TWO checks before sending a class document: correct recipient · permission to share · ignore the contents.
 
 2. Write why one check is useful.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 4 – Evaluate a source (about 5 minutes)
 
-A website may have accurate or inaccurate information. Check the author or organization, purpose and another reliable source.
+A website may have facts or mistakes. Check who wrote it, why it was made, and whether a trustworthy source, such as a school book, agrees.
 
 **Do this:**
 
@@ -83,7 +86,7 @@ A clear plan describes audience, appropriate service, safe content and a backup 
 
 **Do this:**
 
-1. Draw a plan for sharing a made-up school club poster with a teacher, checking the recipient before sending.
+1. Draw a plan to send a made-up club poster to a teacher. Label the service, teacher as recipient, and a check before sending. If the connection fails, show a paper copy or another safe backup plan.
 
    ```
    +-------------------------------------------+
@@ -95,7 +98,9 @@ A clear plan describes audience, appropriate service, safe content and a backup 
 
 2. Name one reason not to post it publicly without permission.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -106,10 +111,12 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can match services to people's needs.
 - [ ] I can consider audience and timing.
 - [ ] I can protect private data.
-- [ ] I can evaluate a source.
+- [ ] I can name steps for checking a source.
 - [ ] I can choose a responsible communication plan.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 ---
 

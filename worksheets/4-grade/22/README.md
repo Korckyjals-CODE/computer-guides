@@ -8,7 +8,7 @@
 - I can identify sender and receiver.
 - I can recognize a communication channel.
 - I can order message transfer.
-- I can notice transmission errors.
+- I can name a check when a message does not arrive.
 - I can explain feedback.
 
 ### Social

@@ -35,11 +35,11 @@
 
 ## Part 2 – Match elements to purposes (about 5 minutes)
 
-A checkbox can represent a yes/no choice, a dropdown can choose one from many, and a text field can accept typed words.
+A checkbox can represent a yes/no choice, a dropdown is a list that opens so a user selects one option, and a text field accepts typed words.
 
 **Do this:**
 
-1. Match the purpose.
+1. Write Text field, Dropdown or Checkbox for each purpose.
 
    | Purpose | Element |
    | --- | --- |
@@ -51,7 +51,7 @@ A checkbox can represent a yes/no choice, a dropdown can choose one from many, a
 
 ## Part 3 – Use feedback (about 5 minutes)
 
-A UI should show what happened. After Save, a message might say “Saved.” If something failed, the message should explain the next step.
+Feedback is a message or signal showing what happened. A UI should give clear feedback. After Save, a message might say “Saved.” If something failed, the message should explain the next step.
 
 **Do this:**
 
@@ -60,8 +60,8 @@ A UI should show what happened. After Save, a message might say “Saved.” If 
    | Situation | Feedback |
    | --- | --- |
    | Save succeeds | Saved · Nothing |
-   | Required field blank | Try again without clue · Enter a name |
-   | No connection | No connection · Random icon |
+   | Required name field blank | Try again without clue · Enter a name |
+   | No connection | No connection. Check your connection or try later. · Random icon |
 
 ---
 
@@ -73,7 +73,7 @@ A familiar button should have the same purpose across screens. A changing label 
 
 1. Circle the clearer behavior: Save always saves · Save sometimes deletes.
 
-2. Discuss or reflect: Why should a destructive action be clearly labeled?
+2. Why should a button that deletes a file clearly say Delete?
 
    _________________________
 
@@ -81,11 +81,11 @@ A familiar button should have the same purpose across screens. A changing label 
 
 ## Part 5 – Sketch a form (about 5 minutes)
 
-A simple form can include a label, text field, dropdown, checkbox and submit button. Make the feedback visible.
+A simple form can include a label, text field, dropdown, checkbox and Submit button, which sends the request. Make the feedback visible.
 
 **Do this:**
 
-1. Draw a fictional library request form with the elements above and a success message.
+1. Draw a pretend library request form: Book title text field, Book type dropdown (Story or Science), a checkbox for pickup notice, Submit button and “Request sent” message. Do not fill in real data.
 
    ```
    +-------------------------------------------+
@@ -95,7 +95,7 @@ A simple form can include a label, text field, dropdown, checkbox and submit but
    +-------------------------------------------+
    ```
 
-2. Label one element for each action.
+2. Write what the Submit button does.
 
    _________________________
 
@@ -105,7 +105,7 @@ A simple form can include a label, text field, dropdown, checkbox and submit but
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can distinguish input and output.
+- [ ] I can recognize input and information elements.
 - [ ] I can name common UI elements.
 - [ ] I can match controls to actions.
 - [ ] I can explain feedback.

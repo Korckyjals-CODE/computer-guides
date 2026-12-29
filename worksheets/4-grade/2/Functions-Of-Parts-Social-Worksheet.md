@@ -27,7 +27,7 @@
 
 1. Circle an inclusive choice: Offer suitable input options · Require the same control for everyone.
 
-2. Name an output device that can help listeners.
+2. Speakers and headphones play sound. Name an output device that can help listeners.
 
    _________________________
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Match needs to functions (about 5 minutes)
 
-A larger display or bigger text can help someone who struggles to see. Captions provide words for sound; a keyboard can help input long text.
+A larger display or bigger text can help someone who finds small text hard to read. Captions show spoken words in a video. A keyboard can help enter long text.
 
 **Do this:**
 
@@ -45,7 +45,7 @@ A larger display or bigger text can help someone who struggles to see. Captions 
    | --- | --- |
    | Read small letters | _____ |
    | Write many sentences | _____ |
-   | Understand a video's sound | _____ |
+   | Read the spoken words in a video | _____ |
 
 ---
 
@@ -73,7 +73,7 @@ If one function stops working, say exactly what you observe and tell someone res
 
 1. Circle the more helpful report: “Nothing is good” · “The keyboard types no letters.”
 
-2. Discuss or reflect: how can a precise report help other users?
+2. Write one reason a precise report may help the next user.
 
    _________________________
 
@@ -81,7 +81,7 @@ If one function stops working, say exactly what you observe and tell someone res
 
 ## Part 5 – Design an inclusive setup (about 5 minutes)
 
-A useful workspace includes suitable controls, visible information, tidy cables and space for different users.
+A useful workspace includes suitable input controls, visible output, tidy cables and space for different users. For example, larger text can help a reader.
 
 **Do this:**
 

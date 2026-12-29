@@ -35,7 +35,7 @@
 
 ## Part 2 – Make rules fair (about 5 minutes)
 
-A sequence of rules can give all users equal opportunity. A queue is a line in which users normally take turns in arrival order.
+A sequence of rules can give all users equal opportunity. A **queue** is a line in which users normally take turns in arrival order.
 
 **Do this:**
 
@@ -67,7 +67,7 @@ A fair process can include help for a user who needs a different way to particip
 
 ## Part 4 – Collect only what is needed (about 5 minutes)
 
-A borrowing checklist can track a tool and when it is returned. **Privacy** means avoiding unnecessary personal information.
+A borrowing checklist can track a tool and whether it is returned. **Privacy** includes protecting personal information and collecting only what is needed.
 
 **Do this:**
 
@@ -85,7 +85,7 @@ A clear solution can be tested with fictional cases and improved after feedback.
 
 **Do this:**
 
-1. Draw a simple plan for sharing three classroom tools, including a turn, safe return, and an exception.
+1. Draw a three-step plan for a class borrowing station: wait for a turn, borrow, and return the tool. Add an exception showing how a teacher can help when a tool cannot be reached.
 
    ```
    +-------------------------------------------+
@@ -109,7 +109,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can write fair steps.
 - [ ] I can build in a way to ask for help.
 - [ ] I can avoid collecting unnecessary personal data.
-- [ ] I can improve a plan with feedback.
+- [ ] I can plan a question to collect feedback.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

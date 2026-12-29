@@ -47,7 +47,7 @@ A group can divide tasks based on interests while giving everyone a chance to le
 
 ## Part 3 – Sharing and privacy (about 5 minutes)
 
-Use approved files and channels for group work. Share only what the group needs, not account passwords or private information about others.
+Use school-approved files and ways to share them for group work. Share only what the group needs, not account passwords or private information about others. Get permission from everyone shown before sharing someone’s photo. Ask a trusted adult if unsure.
 
 **Do this:**
 
@@ -56,14 +56,14 @@ Use approved files and channels for group work. Share only what the group needs,
 | Situation | Circle one |
 | --- | --- |
 | Group needs a draft | Use approved share / Share password |
-| Friend's private photo appears | Forward it / Ask before sharing |
+| Friend's private photo appears | Forward it / Get permission from the person in the photo |
 | Another person's edit seems wrong | Discuss respectfully / Delete silently |
 
 ---
 
 ## Part 4 – Useful feedback (about 5 minutes)
 
-A teammate says the directions are hard to follow. Helpful feedback can explain the issue, give a suggestion and invite a response.
+A teammate says the directions are hard to follow. Helpful **feedback** means comments that explain the issue, give a suggestion and invite a response.
 
 **Do this:**
 

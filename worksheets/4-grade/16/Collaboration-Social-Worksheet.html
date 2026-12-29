@@ -39,7 +39,28 @@
       .part, .scenario-box, .sketch-box, .checklist-wrapper { page-break-inside: avoid; break-inside: avoid; }
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}
+ .intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}
+ li{margin:3px 0}.fill-line{min-height:23px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:40%}
+ td:has(.fill-line) .fill-line{min-height:23px}
+ .sketch-box{min-height:220px}
+ .checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}
+ .footer{margin-top:9px}
+ .closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}th,td{padding:4px;overflow-wrap:anywhere}}
+</style>
 </head>
 <body>
 
@@ -73,7 +94,7 @@
 </div>
 <div class="part">
 <h2>Part 2 – Listening <span class="time">(about 5 minutes)</span></h2>
-<p>Teammates <strong>listen</strong> to each other. Every idea has value.</p>
+<p>Teammates <strong>listen</strong> to each other. Listen to every idea before deciding which one fits the goal.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> One student always talks and the others stay silent.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> How can the team improve?</p>
 <p><span class="fill-line"></span></p>
@@ -88,10 +109,10 @@
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Sharing the work <span class="time">(about 5 minutes)</span></h2>
-<p>The work is divided <strong>fairly</strong>. Everyone does a part.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> One student does all the work.</div>
+<p>Work is divided <strong>fairly</strong>. Share the tasks so each person contributes, with help or more time when needed.</p>
+<div class="scenario-box"><strong>Real-life scenario:</strong> In a shared digital poster, one student does all the work and the others have no jobs.</div>
 <p><strong>Critical thinking:</strong> Why is it unfair?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Word bank:</strong> <em>fair</em> · <em>share</em> · <em>part</em></p>
@@ -100,8 +121,8 @@
 <thead><tr><th>Sentence</th><th>Word</th></tr></thead>
 <tbody>
 <tr><td>Each member does a ...</td><td><span class="fill-line"></span></td></tr>
-<tr><td>The work is ... equally</td><td><span class="fill-line"></span></td></tr>
-<tr><td>It is ... to all</td><td><span class="fill-line"></span></td></tr>
+<tr><td>We ... the work fairly</td><td><span class="fill-line"></span></td></tr>
+<tr><td>A plan that works for everyone is ...</td><td><span class="fill-line"></span></td></tr>
 </tbody>
 </table>
 </div>
@@ -117,10 +138,10 @@
 <li><strong>Circle</strong> the best choice: Vote or combine · Shout</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – Team promise <span class="time">(about 5 minutes)</span></h2>
 <p>A <strong>team promise</strong> is a short agreement about listening, sharing work, and being kind during conflict.</p>
-<p><strong>Do this:</strong> Draw a team promise poster.</p>
+<p><strong>Do this:</strong> Draw a team promise poster for a shared digital project. Include listening and fair jobs.</p>
 <div class="sketch-box"></div>
 <p>Write one promise.</p>
 <p><span class="fill-line"></span></p>
@@ -132,7 +153,7 @@
 <li>□ I <strong>listen</strong> to teammates.</li>
 <li>□ I do my <strong>fair part</strong>.</li>
 <li>□ I stay <strong>calm</strong> in disagreements.</li>
-<li>□ I value every <strong>idea</strong>.</li>
+<li>□ I can invite quiet classmates to share ideas.</li>
 <li>□ I can make a team promise.</li>
 </ul>
 <p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p>

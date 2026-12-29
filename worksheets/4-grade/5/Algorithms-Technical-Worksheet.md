@@ -25,7 +25,7 @@
 
 **Do this:**
 
-1. Name a task that can be described in steps.
+1. An algorithm has an end and clear steps. Name one task with such steps.
 
    _________________________
 
@@ -33,11 +33,15 @@
 
 ## Part 2 – Order actions (about 5 minutes)
 
-Some steps depend on earlier steps. Open a folder before creating a document inside it, then give the document a name.
+In this pretend app, open a folder, create a document inside it, give it a name, then save it.
 
 **Do this:**
 
-1. Order these actions: label document, open folder, create document, save document. Use the numbers 1 to 4.
+1. Write these actions in order: Name document, open folder, create document, save document.
+
+   _________________________
+
+   _________________________
 
    _________________________
 
@@ -47,7 +51,7 @@ Some steps depend on earlier steps. Open a folder before creating a document ins
 
 ## Part 3 – Test with an example (about 5 minutes)
 
-An algorithm for counting circles checks each shape and increases a count for every circle, starting at zero.
+An algorithm for counting circles starts at zero. Check each shape. Add 1 if it is a circle; otherwise keep the count.
 
 **Do this:**
 
@@ -73,11 +77,11 @@ A repeat instruction shortens a description without necessarily changing how man
 
 ## Part 5 – Draw a procedure (about 5 minutes)
 
-A simple algorithm has a clear start, actions and end. A flowchart uses connected boxes to show order.
+A simple algorithm has a clear start, actions and end. A flowchart uses boxes and arrows to show order. A question box has a Yes and a No arrow.
 
 **Do this:**
 
-1. Draw a flowchart to count circles in a row of shapes: start at zero, check every shape, report final count.
+1. Use the row in Part 3. Draw a simple flowchart with boxes and arrows: Start at zero; check each shape, adding 1 for a circle; report the count; End.
 
    ```
    +-------------------------------------------+
@@ -93,7 +97,7 @@ A simple algorithm has a clear start, actions and end. A flowchart uses connecte
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can define an algorithm.
+- [ ] I can recognize a task with algorithm steps.
 - [ ] I can identify order constraints.
 - [ ] I can test an example.
 - [ ] I can locate repeated actions.

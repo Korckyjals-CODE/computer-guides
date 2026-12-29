@@ -7,7 +7,7 @@
 ### Technical
 - I identify system components.
 - I trace message flow.
-- I explain format and accessibility.
+- I choose formats that meet different needs.
 - I investigate message problems safely.
 - I plan a communication system.
 

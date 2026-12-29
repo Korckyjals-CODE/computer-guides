@@ -21,57 +21,71 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Protection** means keeping your devices and information safe. It includes passwords, lock screens, protected connections and safe habits.
+**What you will learn:** **Protection** means keeping your devices and information safe. Strong passwords and screen locks help keep others out of your work. A protected connection helps keep information private while it travels.
 
 **Do this:**
 
 1. Name two ways a computer or tablet can be used.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 2. Why should devices and information be protected?
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 2 – Passwords and lock screens (about 5 minutes)
 
-A **strong password** is long, unique and hard to guess. Several unrelated words can be stronger than a short password with predictable changes. A **lock screen** helps prevent unauthorized access when you step away.
+A **strong password** is long, different for every account and hard to guess. Several words chosen at random can be stronger than a short password with easy guesses. A **screen lock** helps keep other people out if you step away. Sign out when you finish on a shared device.
 
 **Do this:**
 
-1. Circle a better approach: A common word with a number · Four or more privately chosen unrelated words · A birthday.
+1. Circle a better approach: A common word with a number · Several privately chosen random words · A birthday.
 
 2. Write one rule about locking your device. Never write any real or example passwords.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 3 – Protected connections (about 5 minutes)
 
-HTTPS helps protect information in transit. A **lock icon**, if shown, is not proof a site is trustworthy. Check the expected address or ask a trusted adult before entering information.
+A website address may start with **HTTPS**. This helps keep information private while it travels between your device and the website. A lock symbol, if shown, does not prove the website is safe. A pop-up is a small window that appears on a screen. A fake warning may try to make you click or share a secret. Do not click. Ask a trusted adult to check the expected address.
 
 **Do this:**
 
 1. A pop-up says “Your device is infected! Click here to fix it now!” Why might someone fake this warning?
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 2. Write the safer response.
 
    _________________________
 
+3. Explain why you should not trust the warning just because a lock symbol appears next to the website address.
+
+   ________________________________________________________
+
+   ________________________________________________________
+
 ---
 
 ## Part 4 – What to protect (about 5 minutes)
 
-Personal information may need to be shared for legitimate purposes with trusted adult guidance. Passwords stay private and are entered only in the intended sign-in process.
+Some personal details are needed for a real school or home task, but share them only with trusted adult guidance and for a clear reason. Never send passwords in messages. Enter them only in the real app or website’s sign-in.
 
 **Do this:**
 
-1. Classify each item: A = share only for a legitimate reason with adult guidance. B = keep private, use only in intended sign-in.
+1. Classify each item: A = share only when needed with trusted adult guidance. B = keep secret; use only in the real sign-in.
 
 | Information | A or B |
 | --- | --- |
@@ -85,11 +99,11 @@ Personal information may need to be shared for legitimate purposes with trusted 
 
 ## Part 5 – Protection habits (about 5 minutes)
 
-Official **updates** from trusted device settings, with adult guidance, often fix security problems. Do not install updates from unexpected pop-ups. A **backup** is a copy of files in another approved place. Avoid unexpected links or downloads; ask an adult if unsure.
+An official **update** (a change that improves a program) may fix security problems. Use trusted device settings with adult help, not surprise pop-ups. A **backup** is another approved copy of a file that can help recover it if the original is lost. Ask an adult before opening unexpected links or downloads.
 
 **Do this:**
 
-1. Draw or list three protection habits. Show how one helps prevent problems and one helps recover from loss.
+1. Draw or write three protection habits in the box. Include an official update to prevent a problem and a backup to recover a lost file. Write a short reason for each.
 
    ```
    +-------------------------------------------+
@@ -107,10 +121,12 @@ Put a ✓ in the box when the statement is true for you.
 
 - [ ] I explain digital protection.
 - [ ] I choose stronger password habits.
-- [ ] I recognize limits of protected connections.
+- [ ] I can explain why a protected connection alone does not prove a site is safe.
 - [ ] I protect private information.
 - [ ] I describe updates and backups.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Protection (Technical). Central topic: Protection. Main technology area: Protection and security basics.*

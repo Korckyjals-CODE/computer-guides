@@ -5,7 +5,7 @@
 ## Learning objectives
 
 ### Technical
-- I can distinguish storage and memory.
+- I can identify stored files and unsaved changes.
 - I can identify files and folders.
 - I can compare storage amounts.
 - I can explain saving and checking.
