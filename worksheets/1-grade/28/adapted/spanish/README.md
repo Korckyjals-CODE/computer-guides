@@ -8,3 +8,19 @@ Versión adaptada en español para lectores iniciales. Mantiene las ideas de las
 - `La-Idea-De-La-IA-Tecnica-Worksheet.pdf`
 - `La-Idea-De-La-IA-Social-Worksheet.html`
 - `La-Idea-De-La-IA-Social-Worksheet.pdf`
+
+## Objetivos verificados
+
+Técnica:
+- Reconozco ejemplos.
+- Veo formas.
+- Agrupo un botón.
+- Corrijo un grupo.
+- Dibujo ejemplos.
+
+Social:
+- Veo la IA como herramienta.
+- Reviso un dibujo.
+- Cuido mis datos.
+- Pido ayuda.
+- Dibujo una revisión.

@@ -15,7 +15,7 @@
 - I know pictures can tell ideas.
 - I can choose a useful picture.
 - I respect other people's drawings.
-- I can ask before sharing a photo.
+- I can choose a safe picture to share.
 - I can draw a kind picture.
 
 ## Files

@@ -13,7 +13,7 @@
 
 ### Social
 - I know the Internet connects people.
-- I can share a kind message.
+- I can choose a kind message.
 - I can keep private information private.
 - I know when to ask for help.
 - I can draw a safe choice.

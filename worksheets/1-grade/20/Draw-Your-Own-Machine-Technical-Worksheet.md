@@ -1,12 +1,10 @@
 # Draw Your Own Machine: Technical Worksheet
 
-**Grade 1 · Worksheet · About 25 minutes**\
+**Grade 1 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
----
-
-**Name:** _________________________\
-**Grade/Section:** _________________________\
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,99 +19,88 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **machine** helps do a job. A fan moves air; a pencil sharpener sharpens a pencil.
+**What you will learn:** A **machine** helps do a job. A fan moves air.
 
-**Do this:**
+**Do this:** Circle a machine.
 
-1. Circle the machine: fan · cloud.
-
-2. Draw a machine you know.
-
-   ```
-   +-------------------------------------------+
-   |                                           |
-   +-------------------------------------------+
-   ```
+- Cloud
+- Fan
 
 ---
 
 ## Part 2 – Choose a job (about 5 minutes)
 
-A machine can help us move, clean or sort things. Pick one job before drawing it.
+A toy sorter helps put toys in a box.
 
-**Do this:**
+**Do this:** Circle where the toy should go.
 
-1. Circle a job for a toy-cleaning machine: put toys in a box · eat lunch.
+- Box
+- Floor
 
-2. Draw one toy for it to pick up.
+Draw a toy in a box.
 
-   ```
-   +-------------------------------------------+
-   |                                           |
-   +-------------------------------------------+
-   ```
-
----
-
-## Part 3 – Parts that help (about 5 minutes)
-
-A **part** helps a machine do its job. Wheels help it roll; a handle helps us hold it.
-
-**Do this:**
-
-1. Circle the part that helps it roll: handle · wheel.
-
-2. Draw a box-shaped machine with two wheels.
-
-   ```
-   +-------------------------------------------+
-   |                                           |
-   +-------------------------------------------+
-   ```
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
 
 ---
 
-## Part 4 – What goes in and out (about 5 minutes)
+## Part 3 – Choose parts (about 5 minutes)
 
-A machine can take something in, do a job and send it out. A pencil sharpener takes a dull pencil and gives a sharp one.
+Wheels help machines roll. A handle helps us hold them.
 
-**Do this:**
+**Do this:** Circle what helps a machine roll.
 
-1. Circle what goes into a sharpener: dull pencil · sharp pencil.
+- Handle
+- Wheel
 
-2. Draw a dirty toy going into a cleaning machine and a clean toy coming out.
+Draw two wheels.
 
-   ```
-   +-------------------------------------------+
-   |                                           |
-   +-------------------------------------------+
-   ```
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
 
 ---
 
-## Part 5 – Draw your invention (about 5 minutes)
+## Part 4 – In and out (about 5 minutes)
 
-Your drawing can show the machine's job and useful parts. Check that its parts match its job.
+A machine gets a toy and puts it in a box.
 
-**Do this:**
+**Do this:** Circle what comes out.
 
-1. Draw a new machine that helps tidy a classroom. Add two parts and arrows to show what goes in and comes out.
+- Toy in box
+- Loose toy
 
-   ```
-   +-------------------------------------------+
-   |                                           |
-   |                                           |
-   |                                           |
-   +-------------------------------------------+
-   ```
+Draw a loose toy and a toy in a box.
 
-2. Tell yourself what job it does. Write or draw one way to check it.
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
 
-   ```
-   +-------------------------------------------+
-   |                                           |
-   +-------------------------------------------+
-   ```
+---
+
+## Part 5 – Draw a machine (about 5 minutes)
+
+Check that your machine has useful parts for its job.
+
+**Do this:** Draw a toy sorter with wheels and a box. Draw a toy going in and a toy in a box going out. Tick each card when you see that part in your drawing.
+
+- Wheel
+- Box
+
+
+```
++--------------------------------------+
+|                                      |
+|                                      |
++--------------------------------------+
+```
 
 ---
 
@@ -121,14 +108,14 @@ Your drawing can show the machine's job and useful parts. Check that its parts m
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I know a machine has a job.
-- [ ] I can choose a part.
-- [ ] I can show what goes in and comes out.
-- [ ] I can check a machine idea.
-- [ ] I can draw my own machine.
+- [ ] I know machines have jobs.
+- [ ] I know where a toy sorter puts toys.
+- [ ] I choose a part.
+- [ ] I know what goes in and out.
+- [ ] I draw and check a machine.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
 ---
 
-*Worksheet on Draw Your Own Machine (Technical). Central topic: Draw Your Own Machine. Main technology area: Machines and design.*
+*Worksheet on Draw Your Own Machine (Technical). Central topic: Draw Your Own Machine. Main technology area: Design a machine.*

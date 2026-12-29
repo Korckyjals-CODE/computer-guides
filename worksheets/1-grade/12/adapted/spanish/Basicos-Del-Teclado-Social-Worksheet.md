@@ -1,104 +1,121 @@
 # Básicos del teclado: Hoja social (adaptada)
 
-**Grado 1 · Hoja adaptada · Unos 25 minutos**
+**Grado 1 · Hoja adaptada · Unos 25 minutos**<br>
+*Usa lápiz y papel. Puedes colorear. No necesitas computadora ni internet.*
 
-Usa lápiz y papel. Puedes colorear. No necesitas computadora ni internet.
+**Nombre:** _________________________<br>
+**Grado / Sección:** _________________________<br>
+**Fecha:** _________________________
 
-**Nombre:**
-_________________________
-**Grado / Sección:**
-_________________________
-**Fecha:**
-_________________________
+---
 
-**Cómo usar esta hoja**
+## Cómo usar esta hoja
 
-- Haz las partes **en orden** , de arriba a abajo.
-- Cada parte tiene un **tiempo** .
-- Mira los dibujos. Encierra en un círculo. Dibuja. Puedes hacerlo solo o sola.
+- Haz las partes en orden, de arriba a abajo.
+- Cada parte tiene un tiempo.
+- Mira los dibujos. Encierra o dibuja. Puedes hacerlo solo o sola.
+
+---
 
 ## Parte 1 – Qué vas a aprender (unos 3 minutos)
 
-**Qué vas a aprender:** Los teclados de la escuela son de **todos** . Cuidar es compartir y ser amable.
+**Qué vas a aprender:** La clase comparte el teclado.
 
-De toda la clase.
+**Haz esto:** Encierra quién puede usarlo.
 
-Haz esto: Encierra de quién es el teclado de la escuela.
+- Compañeros
+- Solo yo
 
-Solo mío
+---
 
-De toda la clase
+## Parte 2 – Turnos (unos 5 minutos)
 
-## Parte 2 – Turnos en el teclado (unos 5 minutos)
+Jo escribe. Pide el turno. No jales.
 
-Espera tu turno. No jales el teclado.
+**Haz esto:** Encierra cómo pedir.
 
-**Historia:** Diego escribe. Ava jala el teclado. Los dos se enojan.
+- Jalar
+- Pedir
 
-Haz esto: Encierra la forma **amable** .
-
-Pedir turno
-
-Jalar — ¡No!
-
-| Acción | ¿Amable? |
-| --- | --- |
-| Preguntar: “¿Me toca después?” | Sí · No |
-| Jalar el teclado | Sí · No |
-| Esperar en silencio | Sí · No |
-
-## Parte 3 – Deja el teclado listo (unos 5 minutos)
-
-Sin migas. Sin jugo. Deja el teclado **listo** para el siguiente niño.
-
-**Historia:** Noah deja migas. Sofía no puede escribir bien.
-
-Haz esto: Encierra lo **bueno** .
-
-Limpio / listo
-
-Sucio — ¡No!
-
-## Parte 4 – Dile a un adulto (unos 5 minutos)
-
-Si una tecla está rota, mojada o rara, dile a la **maestra** .
-
-**Historia:** Emma ve agua cerca del teclado. ¿Debe callarse?
-
-Haz esto: Encierra la mejor idea.
-
-Decir a un adulto
-
-Guardar el secreto
-
-## Parte 5 – Cartel de la clase (unos 5 minutos)
-
-Un cartel recuerda que podemos turnarnos y ayudar con respeto.
-
-Haz esto: Dibuja un cartel: “Cuidamos el teclado”.
+Dibuja un amigo que espera.
 
 ```
-(Dibuja aquí)
++--------------------------------------+
+|                                      |
++--------------------------------------+
 ```
 
-Encierra una regla para tu cartel:
+---
 
-Turnos
+## Parte 3 – Deja listo (unos 5 minutos)
 
-Dejar listo
+La comida y bebidas van lejos.
 
-Decir a un adulto
+**Haz esto:** Encierra el teclado listo.
+
+- Libre
+- Migas
+
+Dibuja la bebida lejos.
+
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
+
+---
+
+## Parte 4 – Pide ayuda (unos 5 minutos)
+
+Una tecla está rota. Avisa.
+
+**Haz esto:** Encierra qué hacer.
+
+- Callarse
+- Avisar
+
+Dibuja una maestra que ayuda.
+
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
+
+---
+
+## Parte 5 – Dibuja una regla (unos 5 minutos)
+
+Un cartel ayuda a recordar.
+
+**Haz esto:** Encierra una regla. Dibuja dos amigos con un teclado que la cumplan.
+
+- Turnos
+- Teclas libres
+
+
+```
++--------------------------------------+
+|                                      |
+|                                      |
++--------------------------------------+
+```
+
+---
 
 ## Parte 6 – Revisa lo que aprendiste (unos 2 minutos)
 
-**Lista.** Marca ✓ si es verdad para ti.
+Marca ✓ si puedes hacerlo.
 
-- □ Sé que el teclado es de **toda la clase** .
-- □ Sé pedir y esperar el **turno** .
-- □ Sé dejar el teclado **listo** .
-- □ Sé **decir a un adulto** si algo está mal.
-- □ Puedo hacer un cartel corto.
+- [ ] Compartimos el teclado.
+- [ ] Pido mi turno.
+- [ ] Dejo las teclas libres.
+- [ ] Aviso a la maestra.
+- [ ] Dibujo una regla.
 
 Cuando todas las casillas tengan ✓, revisaste las ideas importantes.
 
-Hoja de Básicos del teclado (Social, adaptada). Tema central: Básicos del teclado. Área: Compartir el teclado con amabilidad.
+---
+
+*Hoja de Básicos del teclado (Social, adaptada). Tema central: Básicos del teclado. Área tecnológica: Compartir el teclado.*

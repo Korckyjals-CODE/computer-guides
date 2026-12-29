@@ -8,3 +8,19 @@ Versión adaptada en español para lectores iniciales. Mantiene las ideas de las
 - `Video-Tecnica-Worksheet.pdf`
 - `Video-Social-Worksheet.html`
 - `Video-Social-Worksheet.pdf`
+
+## Objetivos verificados
+
+Técnica:
+- Veo movimiento.
+- Dibujo un orden.
+- Veo qué va primero.
+- Elijo iniciar.
+- Dibujo un plan.
+
+Social:
+- Elijo un video útil.
+- Veo un cambio.
+- Pido permiso.
+- Pido ayuda.
+- Dibujo un plan.

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Messages help us speak when we are not together. We can send friendly words or pictures. We choose safe, kind messages.
+**What you will learn:** A **message** tells another person something. It can be a word or a picture. Pick kind words.
 
 **Do this:**
 
@@ -39,11 +39,11 @@
 
 ## Part 2 – Words matter (about 5 minutes)
 
-A message can make someone feel happy or sad. Think of the person who will read it.
+Kind words can help someone feel good. Mean words can hurt. Choose kind words even when a friend makes a mistake.
 
 **Do this:**
 
-1. Circle the kind words.
+1. Circle one kind choice in each row.
 
    | Situation | Message |
    | --- | --- |
@@ -55,7 +55,7 @@ A message can make someone feel happy or sad. Think of the person who will read 
 
 ## Part 3 – Ask first (about 5 minutes)
 
-Before sharing a photo of a friend, ask permission. An adult can help you decide if a message is safe.
+A photo can show a friend. Ask the friend first: “May I share it?” If the friend says no, do not share it. Ask a trusted adult for help.
 
 **Do this:**
 
@@ -73,15 +73,13 @@ Before sharing a photo of a friend, ask permission. An adult can help you decide
 
 ## Part 4 – Get help (about 5 minutes)
 
-If a message makes you feel worried, do not reply. Show a trusted adult. We do not share passwords or home addresses in messages.
+If a message scares you, do not answer. Show your teacher or another grown-up you trust. A password is a secret word. Do not send it or your home address.
 
 **Do this:**
 
 1. Circle the safe action: Ask a trusted adult · Send your password.
 
-2. Think about it: what could you say to ask for help?
-
-   _________________________
+2. Circle the words to ask for help: Please help me. · I will hide it.
 
 ---
 
@@ -110,12 +108,14 @@ A greeting picture can be kind without showing anything private. Use a picture a
 Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can choose a kind greeting.
-- [ ] I can ask before sending.
+- [ ] I can choose to ask before sharing a photo.
 - [ ] I can keep private details safe.
 - [ ] I can ask for help.
 - [ ] I can make a kind picture.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 ---
 

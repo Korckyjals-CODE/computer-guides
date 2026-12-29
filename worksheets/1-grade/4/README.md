@@ -5,32 +5,34 @@
 ## Learning objectives
 
 ### Technical
-- I can explain a safe setup.
+- I choose a safe desk.
 - I know how to move a mouse.
-- I can use the keyboard gently.
-- I know when to stop.
-- I can draw a tidy computer station.
+- I choose gentle keys.
+- I ask for help with cables.
+- I draw a tidy desk.
 
 ### Social
-- I can wait for my turn.
-- I can ask permission.
-- I can listen to instructions.
-- I can help kindly.
-- I can share fairly.
+- I choose a fair rule.
+- I take turns.
+- I ask before using.
+- I help kindly.
+- I draw fair sharing.
 
 ## Files
 
-HTML: browser printing; MD: editable source text; technical PDF: print-ready Letter format.
+HTML: browser printing; MD: editable source text; PDF: print-ready Letter format.
 
+- `Class-Rules-Social-Worksheet.html`
+- `Class-Rules-Social-Worksheet.md`
 - `Class-Rules-Technical-Worksheet.html`
 - `Class-Rules-Technical-Worksheet.md`
 - `Class-Rules-Technical-Worksheet.pdf`
-- `Class-Rules-Social-Worksheet.html`
-- `Class-Rules-Social-Worksheet.md`
-- `adapted/spanish/Reglas-De-Clase-Tecnica-Worksheet.html`
-- `adapted/spanish/Reglas-De-Clase-Tecnica-Worksheet.pdf`
 - `adapted/spanish/Reglas-De-Clase-Social-Worksheet.html`
 - `adapted/spanish/Reglas-De-Clase-Social-Worksheet.pdf`
+- `adapted/spanish/Reglas-De-Clase-Tecnica-Worksheet.html`
+- `adapted/spanish/Reglas-De-Clase-Tecnica-Worksheet.pdf`
 - `adapted/spanish/README.md`
+
+## Adapted Spanish siblings
 
 The Spanish adaptation uses larger pictograms, short instructions and less writing for beginning readers; it teaches the same ideas.

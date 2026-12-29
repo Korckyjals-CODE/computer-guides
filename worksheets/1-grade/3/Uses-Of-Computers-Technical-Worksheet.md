@@ -1,4 +1,4 @@
-# Uses Of Computers: Technical Worksheet
+# Uses Of Computers – Technical Worksheet
 
 **Grade 1 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
@@ -21,77 +21,68 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Computers can help us write, draw, count, listen and talk. An app is a program made for a task.
+**What you will learn:** A computer helps us write, draw and count. An **app** is a program for a task.
 
 **Do this:**
 
-1. Circle a computer task: Draw a picture · Water a real plant by hand.
-
-2. Draw something you can make on a computer.
-
-   ```
-   +-------------------------------------------+
-   |                                           |
-   +-------------------------------------------+
-   ```
+1. Circle a computer task: Draw on a screen · Water a plant by hand.
 
 ---
 
-## Part 2 – Match task and tool (about 5 minutes)
+## Part 2 – Choose an app (about 5 minutes)
 
-A drawing app makes pictures, a writing app makes words and a calculator helps with numbers.
+A drawing app makes pictures. A writing app makes words. A calculator works with numbers.
 
 **Do this:**
 
-1. Circle a tool for each task.
+1. Circle one app for each job.
 
-   | Task | Tool |
+   | Job | Circle one |
    | --- | --- |
    | Make a picture | Drawing app · Calculator |
    | Add 2 and 1 | Writing app · Calculator |
-   | Type CAT | Writing app · Drawing brush |
+   | Type CAT | Writing app · Drawing app |
 
 ---
 
-## Part 3 – Tell it what to do (about 5 minutes)
+## Part 3 – Give a command (about 5 minutes)
 
-Clicking, touching or pressing a key can tell a computer what to do. A drawing tool may react when you select a color.
+A tap or click can tell the computer what to do.
 
 **Do this:**
 
-1. Circle the action that chooses a color: Close your eyes · Tap a color button.
+1. Circle how to choose a color: Close your eyes · Tap a color button.
 
-2. Draw a simple round button.
+2. Draw a round color button.
 
    ```
    +-------------------------------------------+
+   |                                           |
    |                                           |
    +-------------------------------------------+
    ```
 
 ---
 
-## Part 4 – Look at the result (about 5 minutes)
+## Part 4 – Check the result (about 5 minutes)
 
-A computer can show a result after a command. If you type a word, look to check that the right letters appear.
+In a writing app, check the letters you type.
 
 **Do this:**
 
-1. Circle the result you need if you type SUN: SUN · BUS.
+1. Circle the word that should show if you type SUN: SUN · BUS.
 
-2. Discuss or think: what can you do if the wrong word appears?
-
-   _________________________
+2. If you see BUS, circle what helps: Check and fix the letters · Hide the screen.
 
 ---
 
-## Part 5 – Draw a useful task (about 5 minutes)
+## Part 5 – Draw a task (about 5 minutes)
 
-Choose an app to work on a picture or a word. Give a command and check what you see.
+A drawing app can show a picture and color buttons.
 
 **Do this:**
 
-1. Draw a screen with a picture, a color choice and a hand choosing a color.
+1. Draw a screen with a picture, two color buttons and a hand choosing a color.
 
    ```
    +-------------------------------------------+
@@ -100,8 +91,6 @@ Choose an app to work on a picture or a word. Give a command and check what you 
    |                                           |
    +-------------------------------------------+
    ```
-
-2. Circle what helps you check your work: Hide the screen · Look at the screen.
 
 ---
 
@@ -109,11 +98,11 @@ Choose an app to work on a picture or a word. Give a command and check what you 
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can name ways to use a computer.
-- [ ] I can choose an app for a task.
-- [ ] I can enter a command.
-- [ ] I can check a result.
-- [ ] I can draw a useful computer task.
+- [ ] I recognize computer tasks.
+- [ ] I choose an app for a task.
+- [ ] I choose a command.
+- [ ] I check a result.
+- [ ] I draw a screen for a task.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

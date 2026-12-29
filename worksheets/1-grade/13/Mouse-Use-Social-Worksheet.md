@@ -1,12 +1,10 @@
 # Mouse Use: Social Worksheet
 
-**Grade 1 · Worksheet · About 25 minutes**  
+**Grade 1 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
----
-
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,109 +19,103 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** People use the mouse to share work, play, and learn together. We take turns and take care of the mouse so everyone can use it.
+**What you will learn:** One mouse can help many friends learn.
 
-**Do this:**
+**Do this:** Circle the fair choice.
 
-1. **Name** one thing a friend can do with a mouse.
-
-   _________________________
-
-2. **Circle** the fair way to share a mouse: Take turns · Grab it
+- Share
+- Only me
 
 ---
 
-## Part 2 – Taking turns (about 5 minutes)
+## Part 2 – Turns (about 5 minutes)
 
-At school, one computer may have only one mouse. Friends take turns so everyone can try.
+Ana uses the mouse first. Leo gets the next turn.
 
-**Real-life scenario:** Ana and Leo want the mouse. They decide: first Ana, then Leo.
+**Do this:** Circle what Leo can do.
 
-**Discuss with a partner or reflect in writing:** Why is taking turns fair?
+- Pull
+- Wait
 
-_________________________________________
-
-**Do this:** Circle **Fair** or **Not fair**.
-
-| What happens | Fair? |
-|---|---|
-| We take turns | Fair · Not fair |
-| One child never shares | Fair · Not fair |
-| We count to 20 and swap | Fair · Not fair |
-| We pull the mouse away | Fair · Not fair |
-
----
-
-## Part 3 – Taking care (about 5 minutes)
-
-A mouse can break if it falls or if we hit it. We care for it with clean hands and gentle clicks.
-
-**Real-life scenario:** Sam drops the mouse on the floor. It stops working.
-
-**Critical thinking:** How can we help our mouse last a long time?
-
-_________________________________________
-
-**Word bank:** Gently · Clean hands · Table
-
-**Do this:** Fill in the best word.
-
-| Situation | Good choice |
-|---|---|
-| Before using the mouse, we have ... | _____ |
-| We click ... | _____ |
-| The mouse rests on the ... | _____ |
-
----
-
-## Part 4 – Helping a friend (about 5 minutes)
-
-Sometimes a friend finds the mouse hard. We can help with kind words and patience.
-
-**Real-life scenario:** Zoe cannot find the pointer. Her friend says, “Look here, I will show you.”
-
-**Discuss with a partner or reflect in writing:** What kind words can you say to help?
-
-_________________________________________
-
-**Do this:**
-
-1. **Write** one kind sentence for a friend.
-
-   _________________________
-
-2. **Circle** the kind helper: Shows with patience · Takes the mouse away
-
----
-
-## Part 5 – Friends and the mouse (about 5 minutes)
-
-A shared mouse belongs to everyone in the group. Waiting for a turn gives each friend time to learn.
-
-**Do this:** Draw two friends at one computer sharing a mouse.
+Draw two friends, one waiting.
 
 ```
-(Draw here)
++--------------------------------------+
+|                                      |
++--------------------------------------+
 ```
 
-Write one thing you can do to be kind at the computer.
+---
 
-_________________________
+## Part 3 – Care (about 5 minutes)
+
+Keep the mouse on a table. Do not drop it.
+
+**Do this:** Circle the safe mouse.
+
+- On table
+- Drop
+
+Draw a mouse on the table.
+
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
+
+---
+
+## Part 4 – Help (about 5 minutes)
+
+A friend cannot find the pointer. Ask if they want help.
+
+**Do this:** Circle what helps.
+
+- Ask kindly
+- Take it away
+
+Draw a friend helping without grabbing.
+
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
+
+---
+
+## Part 5 – Draw a rule (about 5 minutes)
+
+Friends can learn with fair turns.
+
+**Do this:** Circle one kind rule. Draw two friends showing that rule at a computer.
+
+- Wait turn
+- Ask kindly
+
+
+```
++--------------------------------------+
+|                                      |
+|                                      |
++--------------------------------------+
+```
 
 ---
 
 ## Part 6 – Check what you learned (about 2 minutes)
 
-**Checklist.** Put a ✓ in the box when it is true for you.
+Put a ✓ in the box when the statement is true for you.
 
-- [ ] I know friends take **turns** with a mouse.
-- [ ] I know to be **gentle** with a mouse.
-- [ ] I can **help** a friend kindly.
-- [ ] I know being fair makes everyone happy.
-- [ ] I can say one rule for sharing a computer.
+- [ ] I share a mouse.
+- [ ] I take turns.
+- [ ] I keep it safe.
+- [ ] I help kindly.
+- [ ] I can draw a rule.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
 ---
 
-*Worksheet on Mouse Use (Social). Central topic: Using a mouse. Main technology area: Computers (input devices).*
+*Worksheet on Mouse Use (Social). Central topic: Mouse Use. Main technology area: Sharing a mouse.*

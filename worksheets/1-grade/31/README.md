@@ -15,7 +15,7 @@
 - I welcome different ideas.
 - I can add to an idea.
 - I share materials fairly.
-- I give kind feedback.
+- I choose kind feedback.
 - I draw a creative design that helps someone.
 
 ## Files

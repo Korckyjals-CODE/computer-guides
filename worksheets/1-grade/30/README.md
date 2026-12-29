@@ -6,7 +6,7 @@
 
 ### Technical
 - I recognize safer device use.
-- I keep cables safe.
+- I can choose a safe place for a cable.
 - I ask before clicking.
 - I keep passwords private.
 - I draw a safe device space.

@@ -8,3 +8,19 @@ Versión adaptada en español para lectores iniciales. Mantiene las ideas de las
 - `Sonido-Tecnica-Worksheet.pdf`
 - `Sonido-Social-Worksheet.html`
 - `Sonido-Social-Worksheet.pdf`
+
+## Objetivos verificados
+
+Técnica:
+- Reconozco un sonido.
+- Elijo la fuente.
+- Veo fuerte y suave.
+- Reconozco un sonido grave.
+- Dibujo el camino.
+
+Social:
+- Elijo un saludo.
+- Elijo sonido bajito.
+- Cuido mis oídos.
+- Elijo una señal visual.
+- Dibujo un cartel.

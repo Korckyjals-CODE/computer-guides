@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Videos can help us learn, tell a story or see a place. A useful video should be kind and safe for the viewer.
+**What you will learn:** A **video** shows pictures that move or change. It can help us learn or tell a story. Pick kind and safe videos.
 
 **Do this:**
 
@@ -43,7 +43,7 @@ A video can show how things change. A video about a plant growing can help someo
 
 **Do this:**
 
-1. Circle one helpful idea.
+1. Circle one helpful video in each row.
 
 | Need | Video idea |
 | --- | --- |
@@ -55,7 +55,7 @@ A video can show how things change. A video about a plant growing can help someo
 
 ## Part 3 – Ask before filming (about 5 minutes)
 
-People may not want to appear in a video. Ask permission before filming another person, and ask a trusted adult before sharing a video.
+Ask a friend before making a video of them. If they say no, do not film them. Ask a trusted adult for help before sharing a video.
 
 **Do this:**
 
@@ -79,9 +79,7 @@ Some videos may be upsetting or show private things. Stop watching and ask a tru
 
 1. Circle the safe action: Ask an adult for help · Send your password.
 
-2. Think: what can you do when a video makes you feel worried?
-
-   _________________________
+2. Circle what to do if a video scares you: Stop watching · Play it again.
 
 ---
 
@@ -91,7 +89,7 @@ We can plan a video that shows a useful idea without showing private details. We
 
 **Do this:**
 
-1. Draw a three-picture plan for a video of a flower growing. Do not include any private information.
+1. Draw a plant in three boxes: a seed, a small plant, then a flower. This is a made-up video plan.
 
    ```
    +-------------------------------------------+
@@ -116,5 +114,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can plan a kind video.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Video (Social). Central topic: Video. Main technology area: Helpful and safe video viewing.*

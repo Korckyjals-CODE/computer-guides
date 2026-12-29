@@ -25,7 +25,7 @@
 
 **Do this:**
 
-1. A rule says draw a circle, then a square. Draw the two shapes in order.
+1. Draw a circle, then a square.
 
    ```
    +-------------------------------------------+
@@ -37,34 +37,34 @@
 
 ## Part 2 – Find the pattern (about 5 minutes)
 
-A **pattern** repeats in an order. Example: star, moon, star, moon. In these rows, circles and squares alternate. A row can start with either shape.
+A **pattern** repeats in an order. Example: star, moon, star, moon. In these rows, a circle comes after a square and a square after a circle.
 
 **Do this:**
 
-1. Complete the pattern.
+1. Draw the missing shape in each row.
 
 | Shape 1 | Shape 2 | Shape 3 | Shape 4 |
 | --- | --- | --- | --- |
-| Circle | Square | Circle | _____ |
-| Square | Circle | Square | _____ |
+| ○ Circle | □ Square | ○ Circle | _____ |
+| □ Square | ○ Circle | □ Square | _____ |
 
 ---
 
 ## Part 3 – Follow directions (about 5 minutes)
 
-Arrows can be instructions. An arrow pointing right means move one step right. A token starts in box A on a row of three boxes A, B, C.
+An arrow → means move one box right. A counter starts in box A. Row: [A] [B] [C].
 
 **Do this:**
 
 1. After one move right, circle the box: A · B · C.
 
-2. After another move right, circle the box: A · B · C.
+2. From your new box, move right again. Circle: A · B · C.
 
 ---
 
-## Part 4 – Find the missing step (about 5 minutes)
+## Part 4 – Order the steps (about 5 minutes)
 
-An instruction sequence must be in order. To change a book drawing, first draw a cover, then add a title, then check it.
+A **sequence** is steps in order. First draw a book cover. Then add a title. Last check it.
 
 **Do this:**
 
@@ -84,7 +84,7 @@ A clear challenge has a rule and an answer someone can check.
 
 **Do this:**
 
-1. Draw a row of five positions. Fill the first four with a repeating pattern of your choice and leave the fifth empty. Draw or write the rule below it, so another learner could solve it.
+1. Draw five boxes. Pick two shapes. Draw them in turns in the first four boxes. Leave box 5 empty. Draw the two shapes below as the rule.
 
    ```
    +-------------------------------------------+
@@ -103,7 +103,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I follow a challenge rule.
 - [ ] I complete a shape pattern.
 - [ ] I follow an arrow instruction.
-- [ ] I find a missing step.
+- [ ] I put steps in order.
 - [ ] I draw a new challenge.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

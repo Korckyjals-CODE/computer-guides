@@ -1,122 +1,121 @@
 # Cuidado de la computadora: Hoja social (adaptada)
 
-**Grado 1 · Hoja adaptada · Unos 25 minutos**
+**Grado 1 · Hoja adaptada · Unos 25 minutos**<br>
+*Usa lápiz y papel. Puedes colorear. No necesitas computadora ni internet.*
 
-Usa lápiz y papel. Puedes colorear. No necesitas computadora ni internet.
+**Nombre:** _________________________<br>
+**Grado / Sección:** _________________________<br>
+**Fecha:** _________________________
 
-**Nombre:**
-_________________________
-**Grado / Sección:**
-_________________________
-**Fecha:**
-_________________________
+---
 
-**Cómo usar esta hoja**
+## Cómo usar esta hoja
 
-- Haz las partes **en orden** , de arriba a abajo.
-- Cada parte tiene un **tiempo** .
-- Mira los dibujos. Encierra en un círculo. Dibuja. Puedes hacerlo solo o sola.
+- Haz las partes en orden, de arriba a abajo.
+- Cada parte tiene un tiempo.
+- Mira los dibujos. Encierra o dibuja. Puedes hacerlo solo o sola.
+
+---
 
 ## Parte 1 – Qué vas a aprender (unos 3 minutos)
 
-**Qué vas a aprender:** Las computadoras de la escuela son de **todos** . Cuidar es ser amable con la máquina y con los compañeros.
+**Qué vas a aprender:** Una computadora es para la clase.
 
-Es de la clase.
+**Haz esto:** Encierra quién puede usarla.
 
-Haz esto: Encierra de quién es la computadora de la escuela.
+- Solo uno
+- Compañeros
 
-Solo mía
+---
 
-De toda la clase
+## Parte 2 – Deja lista (unos 5 minutos)
 
-De un amigo
+Deja la mesa libre. Pide ayuda si hay un derrame.
 
-## Parte 2 – Compartimos la computadora (unos 5 minutos)
+**Haz esto:** Encierra el teclado listo.
 
-Cuando terminas, deja la computadora **lista** para el siguiente niño.
+- Libre
+- Migas
 
-**Historia:** Omar deja jugo pegajoso en las teclas. Mia se sienta. Sus dedos se pegan.
-
-Haz esto: Encierra lo que Omar debe hacer.
-
-Dejarla limpia y lista
-
-Dejar migas y jugo
-
-Haz esto: Encierra **Sí** o **No** .
-
-| Al terminar | ¿Amable? |
-| --- | --- |
-| Empujar la silla y dejar lista | Sí · No |
-| Dejar migas en el teclado | Sí · No |
-| Decir si una tecla está pegajosa | Sí · No |
-
-## Parte 3 – Dile a un adulto (unos 5 minutos)
-
-Si algo está roto, mojado o raro, dile a la **maestra** o a un adulto. Pedir ayuda es cuidar.
-
-**Historia:** Sofía ve una grieta en la tableta. Ella no la rompió. ¿Debe quedarse callada?
-
-Haz esto: Encierra la mejor idea.
-
-Decir a un adulto
-
-Guardar el secreto
-
-Haz esto: Encierra **Decir** o **Secreto** .
-
-| Qué ves | Mejor idea |
-| --- | --- |
-| Un cable casi roto | Decir · Secreto |
-| Agua cerca de la computadora | Decir · Secreto |
-| La pantalla no prende | Decir · Secreto |
-
-## Parte 4 – Reglas de la clase (unos 5 minutos)
-
-Una **regla** corta ayuda a cuidar las computadoras de todos.
-
-**Historia:** Dos niños jalan el mismo mouse. El cable se estira. Los dos se enojan.
-
-Haz esto: Encierra una regla justa.
-
-Turnos: primero uno, luego otro
-
-Jalar fuerte los dos
-
-Haz esto: Escribe 1, 2 y 3. El 1 es primero.
-
-El siguiente niño usa la computadora con cuidado.
-
-Los niños acuerdan quién va primero.
-
-El primero termina y la deja lista.
-
-## Parte 5 – Un cartel de cuidado (unos 5 minutos)
-
-Un cartel recuerda a todos cómo compartir y cuidar la computadora.
-
-Haz esto: Dibuja un **cartel** de cuidado para la clase.
+Dibuja una mesa libre junto al equipo.
 
 ```
-(Dibuja tu cartel aquí)
++--------------------------------------+
+|                                      |
++--------------------------------------+
 ```
 
-Encierra a quién ayuda tu cartel:
+---
 
-Solo a mí
+## Parte 3 – Avisa (unos 5 minutos)
 
-A toda la clase
+Kim ve una grieta en la pantalla. No la toques. Avisa a la maestra.
+
+**Haz esto:** Encierra lo que hace Kim.
+
+- Callarse
+- Avisar
+
+Dibuja un adulto a quien avisar.
+
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
+
+---
+
+## Parte 4 – Turnos (unos 5 minutos)
+
+Primero uno, luego otro. No jales el ratón.
+
+**Haz esto:** Encierra lo justo.
+
+- Esperar turno
+- Jalar ratón
+
+Dibuja dos amigos y una flecha entre ellos.
+
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
+
+---
+
+## Parte 5 – Cartel (unos 5 minutos)
+
+Un cartel recuerda cómo cuidar.
+
+**Haz esto:** Encierra una regla. Dibuja un cartel que la muestre.
+
+- Turnos
+- Avisar
+
+
+```
++--------------------------------------+
+|                                      |
+|                                      |
++--------------------------------------+
+```
+
+---
 
 ## Parte 6 – Revisa lo que aprendiste (unos 2 minutos)
 
-**Lista.** Marca ✓ si es verdad para ti.
+Marca ✓ si puedes hacerlo.
 
-- □ Sé que las computadoras son de **toda la clase** .
-- □ Puedo dejarla **lista** para el siguiente niño.
-- □ Sé **decir a un adulto** si algo está mal.
-- □ Puedo pensar una **regla justa** .
-- □ Puedo hacer un cartel corto de cuidado.
+- [ ] Compartimos.
+- [ ] Dejo listo el equipo.
+- [ ] Aviso a un adulto.
+- [ ] Espero mi turno.
+- [ ] Dibujo una regla.
 
 Cuando todas las casillas tengan ✓, revisaste las ideas importantes.
 
-Hoja de Cuidado de la computadora (Social, adaptada). Tema central: Cuidado de la computadora. Área: Computadoras y cómo las compartimos.
+---
+
+*Hoja de Cuidado de la computadora (Social, adaptada). Tema central: Cuidado de la computadora. Área tecnológica: Cuidar en grupo.*

@@ -7,7 +7,7 @@
 ### Technical
 - I match a job to a task.
 - I recognize useful tools.
-- I match a tool to a task.
+- I draw how a tool helps find books.
 - I recognize simple work steps.
 - I draw a work tool.
 

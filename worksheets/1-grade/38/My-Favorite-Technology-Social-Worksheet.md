@@ -77,7 +77,7 @@ You can enjoy screen activities and also rest, move or play away from screens.
 
 ## Part 4 – Ask first (about 5 minutes)
 
-A device might belong to another person. Ask before using it. If you are unsure about a screen message, ask a trusted adult.
+A **device** (like a tablet) might belong to another person. Ask before using it. If you are unsure about a screen message, ask a trusted adult.
 
 **Do this:**
 
@@ -89,11 +89,11 @@ A device might belong to another person. Ask before using it. If you are unsure 
 
 ## Part 5 – Technology that helps (about 5 minutes)
 
-A tool you like might also help someone else. Choose a tool you have seen and a helpful activity.
+A tool you like might also help someone else. Choose a tool you have seen. You do not need to own it.
 
 **Do this:**
 
-1. Draw yourself or an imaginary learner using a favorite tool kindly, with space for another learner to take a turn.
+1. Draw two learners using a favorite tool in turns. Show who uses it first and who waits.
 
    ```
    +-------------------------------------------+

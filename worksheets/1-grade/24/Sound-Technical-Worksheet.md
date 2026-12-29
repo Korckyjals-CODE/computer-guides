@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **sound** is something we can hear. When an object vibrates, it moves back and forth quickly. This can make a sound.
+**What you will learn:** A **sound** is something we can hear. A drum skin moves back and forth fast when you tap it. This makes a sound.
 
 **Do this:**
 
@@ -39,11 +39,11 @@
 
 ## Part 2 – Find the source (about 5 minutes)
 
-The source is the thing making the sound. A bird can chirp. A clock can tick. A bell can ring.
+The **source** is the thing that makes the sound. A bird can chirp. A clock can tick. A bell can ring.
 
 **Do this:**
 
-1. Circle the sound source.
+1. Circle one sound source in each row.
 
 | Sound | Source |
 | --- | --- |
@@ -55,7 +55,7 @@ The source is the thing making the sound. A bird can chirp. A clock can tick. A 
 
 ## Part 3 – Loud and quiet (about 5 minutes)
 
-Some sounds are loud. Some sounds are quiet. A soft whisper is usually quieter than a shout.
+A whisper is a quiet sound. A shout is loud. On paper, small sound marks can show a quiet sound and big marks can show a loud one.
 
 **Do this:**
 
@@ -73,19 +73,19 @@ Some sounds are loud. Some sounds are quiet. A soft whisper is usually quieter t
 
 ## Part 4 – High and low (about 5 minutes)
 
-A sound can have a high or low pitch. A tiny bird may make a high chirp. A big drum may make a low, deep sound. Pitch is not the same as loudness.
+Some sounds are high, like a bird chirp. Some are low, like a deep drum boom. High does not mean loud. A bird can chirp quietly.
 
 **Do this:**
 
 1. Circle the example of a low sound: Deep drum sound · High bird chirp.
 
-2. Think: can a high sound also be quiet? Circle Yes or No.
+2. A bird chirps softly. Circle: A high sound can be quiet · A high sound must be loud.
 
 ---
 
 ## Part 5 – Draw a sound path (about 5 minutes)
 
-Sound travels from a source to our ears. A picture can show this with curved lines or an arrow.
+Sound can travel through the air from a source to our ears. Draw an arrow to show its trip.
 
 **Do this:**
 
@@ -114,5 +114,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can draw a sound source.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Sound (Technical). Central topic: Sound. Main technology area: Sound and its sources.*

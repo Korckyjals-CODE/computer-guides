@@ -39,7 +39,7 @@
 
 ## Part 2 – Choose shapes (about 5 minutes)
 
-A sign can use familiar shapes. A rectangle can make a book. An arrow can point toward a shelf.
+A sign uses pictures to show where things go. A rectangle can make a book. An arrow can point toward a shelf.
 
 **Do this:**
 
@@ -56,7 +56,7 @@ A sign can use familiar shapes. A rectangle can make a book. An arrow can point 
 
 ## Part 3 – Project steps (about 5 minutes)
 
-First choose an idea. Next draw it. Last check that the picture makes sense.
+First think of an idea. Next draw it. Last check it.
 
 **Do this:**
 
@@ -95,7 +95,7 @@ Make a sign that tells people where to return books. Use a book picture and an a
 
 **Do this:**
 
-1. Draw your finished sign on paper in this box. Include a book and an arrow.
+1. Draw your sign with a book and an arrow. Circle the book and arrow to check that both are there.
 
    ```
    +-------------------------------------------+
@@ -114,7 +114,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I recognize a creative project.
 - [ ] I use shapes in a plan.
 - [ ] I order project steps.
-- [ ] I check my drawing.
+- [ ] I check a sign.
 - [ ] I finish a creative sign.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

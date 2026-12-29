@@ -5,14 +5,14 @@
 ## Learning objectives
 
 ### Technical
-- I recognize money and price labels.
+- I recognize a price label.
 - I match coins to a price.
 - I add simple amounts.
 - I read a sample receipt.
 - I draw a pretend shop tool.
 
 ### Social
-- I know money is limited.
+- I choose what I can buy with $3.
 - I tell needs from wants in a situation.
 - I ask before buying.
 - I choose fairly.

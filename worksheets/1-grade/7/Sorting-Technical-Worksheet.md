@@ -1,4 +1,4 @@
-# Sorting: Technical Worksheet
+# Sorting – Technical Worksheet
 
 **Grade 1 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
@@ -21,77 +21,68 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** To **sort** is to put things in groups that follow a rule. A computer can sort pictures by shape or size.
+**What you will learn:** To **sort** is to put things into groups using a rule. A computer can sort too.
 
 **Do this:**
 
-1. Circle two things that are the same shape: Circle · Square · Circle.
-
-2. Draw a shape you know.
-
-   ```
-   +-------------------------------------------+
-   |                                           |
-   +-------------------------------------------+
-   ```
+1. Circle the two same shapes: Circle · Square · Circle.
 
 ---
 
 ## Part 2 – Sort by shape (about 5 minutes)
 
-Look at the shape, not its color. Put circles with circles and squares with squares.
+Put circles with circles and squares with squares.
 
 **Do this:**
 
-1. Write Circle or Square for each item.
+1. Circle the shape for each thing.
 
-   | Item | Group |
+   | Item | Circle one |
    | --- | --- |
-   | A round clock | _____ |
-   | A square tile | _____ |
-   | A round coin | _____ |
+   | Round coin | Circle · Square |
+   | Square tile | Circle · Square |
+   | Round clock | Square · Circle |
 
 ---
 
 ## Part 3 – Sort by size (about 5 minutes)
 
-A size rule can use big and small. A big circle and a big square both go in the big group.
+Big shapes may go together. Small shapes may go together.
 
 **Do this:**
 
-1. Circle the big item: A tiny button · A large plate.
+1. Circle the big thing: Tiny button · Large plate.
 
 2. Draw a big circle and a small square.
 
    ```
    +-------------------------------------------+
    |                                           |
+   |                                           |
    +-------------------------------------------+
    ```
 
 ---
 
-## Part 4 – Check the group (about 5 minutes)
+## Part 4 – Check a group (about 5 minutes)
 
-Look at each thing in a group. If the rule is “only circles,” a square does not belong.
+The rule says only circles.
 
 **Do this:**
 
-1. Circle the one that does not belong: Circle · Square · Circle.
+1. Circle the shape that does not belong: Circle · Square · Circle.
 
-2. Discuss or think: What could you do with the square?
-
-   _________________________
+2. Circle the right group for the square: Squares · Circles.
 
 ---
 
 ## Part 5 – Show a sorting rule (about 5 minutes)
 
-Two boxes can hold things that match different rules. A computer also follows a rule to sort.
+Two boxes can hold two groups.
 
 **Do this:**
 
-1. Draw two boxes. Put three circles in one and three squares in the other.
+1. Draw two boxes. Put three circles in one and three squares in the other. Check each box.
 
    ```
    +-------------------------------------------+
@@ -100,8 +91,6 @@ Two boxes can hold things that match different rules. A computer also follows a 
    |                                           |
    +-------------------------------------------+
    ```
-
-2. Circle the rule: Sort by shape · Sort by sound.
 
 ---
 
@@ -109,11 +98,11 @@ Two boxes can hold things that match different rules. A computer also follows a 
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can notice shapes.
-- [ ] I can sort by shape.
-- [ ] I can sort by size.
-- [ ] I can check a group.
-- [ ] I can show a sorting rule.
+- [ ] I recognize shapes.
+- [ ] I sort by shape.
+- [ ] I sort by size.
+- [ ] I check a group.
+- [ ] I draw sorted groups.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

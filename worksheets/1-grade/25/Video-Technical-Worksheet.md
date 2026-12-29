@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **video** shows pictures that can change over time. A still picture stays the same. A video may show a bird flying or a door opening.
+**What you will learn:** A **video** shows many pictures one after another. They can show movement. One still picture does not move.
 
 **Do this:**
 
@@ -43,7 +43,7 @@ A video shows many pictures one after another. Each picture can be a little diff
 
 **Do this:**
 
-1. Draw a balloon in three places: low, in the middle and high up. Number the pictures 1, 2 and 3 from low to high.
+1. Draw a balloon in three boxes: low, in the middle, then high. Write 1, 2 and 3 inside the bottom of the boxes.
 
    ```
    +-------------------------------------------+
@@ -60,7 +60,7 @@ A video can tell a story as pictures change. If we watch a closed box slowly ope
 
 **Do this:**
 
-1. Number the labels for the three pictures in order.
+1. Write 1 for first, 2 for next, and 3 for last.
 
 | Picture label | Number |
 | --- | --- |
@@ -72,17 +72,17 @@ A video can tell a story as pictures change. If we watch a closed box slowly ope
 
 ## Part 4 – Choose a button (about 5 minutes)
 
-A play button starts a video. Pause stops the moving pictures for a little while. The pictures can move again when you press Play.
+**Play** (triangle) starts a video. **Pause** (two bars) stops it for a moment. Play can start it again.
 
 **Do this:**
 
-1. Circle the useful button.
+1. Circle one useful button in each row.
 
 | Goal | Button |
 | --- | --- |
-| Start a video | Pause · Play |
-| Stop for a moment | Play · Pause |
-| Start moving again | Play · Pause |
+| Start a video | Pause (two bars) · Play (triangle) |
+| Stop for a moment | Play (triangle) · Pause (two bars) |
+| Start moving again | Play (triangle) · Pause (two bars) |
 
 ---
 
@@ -92,7 +92,7 @@ A row of drawings can plan a video. Each drawing shows a change. No computer is 
 
 **Do this:**
 
-1. Draw three pictures of a ball moving from left to right. Put numbers under them.
+1. Draw a ball in three boxes: left, middle, right. Write 1, 2 and 3 inside the bottom of the boxes.
 
    ```
    +-------------------------------------------+
@@ -117,5 +117,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can draw a short video idea.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Video (Technical). Central topic: Video. Main technology area: Video and picture sequences.*

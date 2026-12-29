@@ -1,12 +1,10 @@
 # Mouse Use: Technical Worksheet
 
-**Grade 1 · Worksheet · About 25 minutes**  
+**Grade 1 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
----
-
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,109 +19,103 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **mouse** is a tool you hold in your hand. When you move it, a small arrow called the **pointer** moves on the screen. The buttons on the mouse help you choose things.
+**What you will learn:** Move a mouse. The pointer on the screen moves.
 
-**Do this:**
+**Do this:** Circle the mouse.
 
-1. **Name** one place where you have seen a computer mouse.
-
-   _________________________
-
-2. **Circle** the tool that moves the pointer: Mouse · Banana
+- Keyboard
+- Mouse
 
 ---
 
-## Part 2 – What a mouse has (about 5 minutes)
+## Part 2 – Mouse parts (about 5 minutes)
 
-The mouse has a left **button**, a right button, and a little **wheel**. The left button is the one we use most.
+A mouse can have two buttons and a wheel.
 
-**Real-life scenario:** Lia moves her mouse to the right. The arrow on the screen also goes to the right.
+**Do this:** Circle the picture of the wheel.
 
-**Discuss with a partner or reflect in writing:** What happens to the arrow when you move the mouse to the left?
+- Mouse wheel
+- Long key
 
-_________________________________________
+Draw a mouse and add two buttons.
 
-**Do this:** Circle **Yes** or **No**.
-
-| Mouse part | Is it on a mouse? |
-|---|---|
-| Button | Yes · No |
-| Wheel | Yes · No |
-| Banana | Yes · No |
-| Wheels of a toy car | Yes · No |
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
 
 ---
 
-## Part 3 – Pointer and move (about 5 minutes)
+## Part 3 – Pointer (about 5 minutes)
 
-The **pointer** is the little arrow. We move the mouse slowly and gently to guide the pointer.
+The small arrow on the screen is the **pointer**. Move gently to guide it.
 
-**Real-life scenario:** Tom pushes the mouse very fast. The pointer jumps and he cannot find it.
+**Do this:** Circle the pointer.
 
-**Critical thinking:** Why is it better to move the mouse slowly?
+- Pointer
+- Mouse
 
-_________________________________________
+Draw a computer screen and a pointer inside.
 
-**Word bank:** *Pointer* · *Button* · *Mouse*
-
-**Do this:** Fill in the word that matches.
-
-| Clue | Word |
-|---|---|
-| The arrow on the screen | _____ |
-| The tool you hold in your hand | _____ |
-| The part you press | _____ |
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
 
 ---
 
 ## Part 4 – Click (about 5 minutes)
 
-A **click** means pressing a button on the mouse one time. Two quick clicks are a **double click**.
+One press is a click. Two quick clicks can open a file on the desktop.
 
-**Real-life scenario:** Mia double-clicks a picture file on her desktop. The picture opens.
+**Do this:** Circle two clicks.
 
-**Discuss with a partner or reflect in writing:** What do you click when you want to choose something?
+- 1 click
+- 2 clicks
 
-_________________________________________
+Draw two dots for two clicks.
 
-**Do this:**
-
-1. **Write** the number of clicks for a double click.
-
-   _________________________
-
-2. **Circle** the better way to hold a mouse: Gentle hand · Tight fist
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
 
 ---
 
-## Part 5 – My mouse drawing (about 5 minutes)
+## Part 5 – Draw a mouse (about 5 minutes)
 
-The pointer follows the movement of a mouse. Its buttons let you select items on the screen.
+Buttons help you choose. The pointer shows where.
 
-**Do this:** Draw a mouse with its two buttons and the pointer on a screen.
+**Do this:** Draw a mouse with two buttons and a screen with a pointer. Circle the pointer in the cards.
+
+- Mouse
+- Pointer
+
 
 ```
-(Draw here)
++--------------------------------------+
+|                                      |
+|                                      |
++--------------------------------------+
 ```
-
-Write one rule for using a mouse well.
-
-_________________________
 
 ---
 
 ## Part 6 – Check what you learned (about 2 minutes)
 
-**Checklist.** Put a ✓ in the box when it is true for you.
+Put a ✓ in the box when the statement is true for you.
 
-- [ ] I know what a **mouse** is.
-- [ ] I know the **pointer** is the arrow on the screen.
-- [ ] I know the mouse has **buttons**.
-- [ ] I know a **click** is pressing a button.
-- [ ] I can hold the mouse gently.
+- [ ] I find a mouse.
+- [ ] I see its parts.
+- [ ] I find the pointer.
+- [ ] I know clicks.
+- [ ] I can draw a mouse.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
 ---
 
-*Worksheet on Mouse Use (Technical). Central topic: Using a mouse. Main technology area: Computers (input devices).*
+*Worksheet on Mouse Use (Technical). Central topic: Mouse Use. Main technology area: Mouse and pointer.*

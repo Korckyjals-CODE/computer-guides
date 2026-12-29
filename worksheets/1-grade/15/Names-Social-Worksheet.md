@@ -1,12 +1,10 @@
 # Names: Social Worksheet
 
-**Grade 1 · Worksheet · About 25 minutes**  
+**Grade 1 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
----
-
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,109 +19,103 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Names are important to people. Using each person's **name** with kindness shows respect and helps us work together.
+**What you will learn:** We use a person's name kindly. We do not make fun of names.
 
-**Do this:**
+**Do this:** Circle a kind greeting.
 
-1. **Write** the name of one classmate you like to work with.
-
-   _________________________
-
-2. **Circle** the kind way to call a friend: Use the name · Shout hey
+- Hello, Ana
+- Shout
 
 ---
 
-## Part 2 – Names of people (about 5 minutes)
+## Part 2 – Welcome a friend (about 5 minutes)
 
-Every person has a **name**. When we say a name correctly, the person feels respected.
+A new child joins the class. Ask their name kindly.
 
-**Real-life scenario:** A new student joins the class. Nobody asks for her name.
+**Do this:** Circle what helps.
 
-**Discuss with a partner or reflect in writing:** How can the class welcome her?
+- Ignore
+- Ask their name
 
-_________________________________________
-
-**Do this:** Circle **Kind** or **Not kind**.
-
-| What we do | Kind? |
-|---|---|
-| Ask her name | Kind · Not kind |
-| Call her “you” | Kind · Not kind |
-| Say her name correctly | Kind · Not kind |
-| Make fun of her name | Kind · Not kind |
-
----
-
-## Part 3 – Names on shared work (about 5 minutes)
-
-When friends share work, they write their **names** on it. Then everyone knows who made it.
-
-**Real-life scenario:** Two drawings have no names. Both friends say they made the same one.
-
-**Critical thinking:** How could names fix this?
-
-_________________________________________
-
-**Word bank:** *Name* · *Friend* · *Drawing*
-
-**Do this:** Fill in the best word.
-
-| Sentence | Word |
-|---|---|
-| I write my ... on my work | _____ |
-| Each ... makes a drawing | _____ |
-| We put the name on the ... | _____ |
-
----
-
-## Part 4 – Kind names (about 5 minutes)
-
-Some words hurt. We use **kind names** and do not give mean nicknames.
-
-**Real-life scenario:** A child is called a mean nickname at the lab.
-
-**Discuss with a partner or reflect in writing:** What can you say to help?
-
-_________________________________________
-
-**Do this:**
-
-1. **Write** one kind thing to say.
-
-   _________________________
-
-2. **Circle** the kind choice: Use real names · Mean nicknames
-
----
-
-## Part 5 – Name tag (about 5 minutes)
-
-Names help friends find their own work and avoid opening or changing someone else's work.
-
-**Do this:** Draw a name tag with your name and a small drawing.
+Draw a friend saying hello.
 
 ```
-(Draw here)
++--------------------------------------+
+|                                      |
++--------------------------------------+
 ```
 
-Write why names are important.
+---
 
-_________________________
+## Part 3 – Name on work (about 5 minutes)
+
+In class, a name or agreed label helps show who made a drawing. Follow class rules.
+
+**Do this:** Circle the drawing with a label.
+
+- No label
+- Name label
+
+Draw a label beside a picture.
+
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
+
+---
+
+## Part 4 – Kind names online (about 5 minutes)
+
+Use a clear, kind label for a shared file. Do not use mean nicknames.
+
+**Do this:** Circle the kind name for Ana's cat drawing.
+
+- Cat drawing
+- Bad artist
+
+Copy the kind word Cat.
+
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
+
+---
+
+## Part 5 – Draw a label (about 5 minutes)
+
+A label shows who made the work. Ana and Leo are pretend names for this task.
+
+**Do this:** Circle ANA or LEO. Draw a picture and give it a label with that name.
+
+- ANA
+- LEO
+
+
+```
++--------------------------------------+
+|                                      |
+|                                      |
++--------------------------------------+
+```
 
 ---
 
 ## Part 6 – Check what you learned (about 2 minutes)
 
-**Checklist.** Put a ✓ in the box when it is true for you.
+Put a ✓ in the box when the statement is true for you.
 
-- [ ] I know people have **names**.
-- [ ] I can say a name **kindly**.
-- [ ] I put my **name** on my work.
-- [ ] I do not use **mean names**.
-- [ ] I can welcome a new friend.
+- [ ] I use kind names.
+- [ ] I welcome a friend.
+- [ ] I know who made work.
+- [ ] I respect names.
+- [ ] I draw a credit label.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
 ---
 
-*Worksheet on Names (Social). Central topic: Names for things and for files. Main technology area: Computers (files and names).*
+*Worksheet on Names (Social). Central topic: Names. Main technology area: Respectful names on digital work.*

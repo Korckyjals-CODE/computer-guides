@@ -8,3 +8,19 @@ Versión adaptada en español para lectores iniciales. Las dos hojas mantienen l
 - `Dibujos-E-Imagenes-Tecnica-Worksheet.pdf`
 - `Dibujos-E-Imagenes-Social-Worksheet.html`
 - `Dibujos-E-Imagenes-Social-Worksheet.pdf`
+
+## Objetivos verificados
+
+Técnica:
+- Reconozco una imagen.
+- Elijo una forma.
+- Dibujo líneas.
+- Veo la sombra.
+- Dibujo detalles.
+
+Social:
+- Elijo un dibujo amable.
+- Elijo una señal.
+- Pregunto primero.
+- Elijo un dibujo seguro.
+- Dibujo ayuda.

@@ -39,11 +39,11 @@
 
 ## Part 2 – Everyone can learn (about 5 minutes)
 
-People can learn to do many jobs. A girl or boy can learn to use computers, draw designs or teach.
+People can learn to do many jobs. Girls and boys can learn to use computers and do many jobs.
 
 **Do this:**
 
-1. Circle the fair idea: Only boys can use computers · Everyone can learn computer skills.
+1. Circle the fair idea: Only boys can learn · Girls and boys can learn.
 
 2. Draw two children learning to use a computer.
 
@@ -58,7 +58,7 @@ People can learn to do many jobs. A girl or boy can learn to use computers, draw
 
 ## Part 3 – Respect workers (about 5 minutes)
 
-People who clean, teach, cook or repair things make life easier for others.
+People clean, teach, cook and fix things. We can thank them.
 
 **Do this:**
 
@@ -103,7 +103,7 @@ People can use many different tools and skills to help others.
    +-------------------------------------------+
    ```
 
-2. Write or draw a kind thank-you message.
+2. Add a heart or the words Thank you.
 
    ```
    +-------------------------------------------+

@@ -8,3 +8,19 @@ Versión adaptada en español para lectores iniciales. Las dos hojas mantienen l
 - `La-Idea-De-Internet-Tecnica-Worksheet.pdf`
 - `La-Idea-De-Internet-Social-Worksheet.html`
 - `La-Idea-De-Internet-Social-Worksheet.pdf`
+
+## Objetivos verificados
+
+Técnica:
+- Reconozco un equipo.
+- Veo un enlace.
+- Dibujo un mensaje.
+- Elijo un camino.
+- Dibujo una red.
+
+Social:
+- Elijo un saludo.
+- Elijo una lección.
+- Cuido mis datos.
+- Pido ayuda.
+- Dibujo un mensaje.

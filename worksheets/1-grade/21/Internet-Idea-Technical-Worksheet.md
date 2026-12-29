@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** The **Internet** connects many computer networks. It helps computers send messages to other computers.
+**What you will learn:** The **Internet** links many groups of computers. This lets one computer send a message to another, even far away.
 
 **Do this:**
 
@@ -39,7 +39,7 @@
 
 ## Part 2 – Two devices (about 5 minutes)
 
-A computer or tablet can send a message to another connected device. They do not need to be in the same room.
+A tablet is a small computer with a screen you touch. Two computers can send a message when a link joins them. They can be far apart.
 
 **Do this:**
 
@@ -57,7 +57,7 @@ A computer or tablet can send a message to another connected device. They do not
 
 ## Part 3 – Send a message (about 5 minutes)
 
-A message can be words or a picture. One device sends; another receives.
+A message can be words or a picture. The **sender** sends it. The **receiver** gets it. An arrow points from the sender to the receiver.
 
 **Do this:**
 
@@ -75,13 +75,13 @@ A message can be words or a picture. One device sends; another receives.
 
 ## Part 4 – A connection helps (about 5 minutes)
 
-A connection is a path for a message. If there is no working path, a new message cannot get through right away.
+A **connection** is a path for a message. If there is no working path, a new message cannot get through right away.
 
 **Do this:**
 
-1. Circle what helps a message travel: a working connection · a broken connection.
+1. Circle what helps a message travel: an unbroken path · a path with a gap.
 
-2. Draw a path between two tablets.
+2. Draw two tablets. Join them with one unbroken line.
 
    ```
    +-------------------------------------------+
@@ -93,11 +93,11 @@ A connection is a path for a message. If there is no working path, a new message
 
 ## Part 5 – Draw the Internet idea (about 5 minutes)
 
-Many connected networks make a large system. Draw a simple model with lines showing paths, not a real map.
+Many groups of linked computers form the Internet. On paper, lines can show links. This is a pretend picture, not a map of real wires.
 
 **Do this:**
 
-1. Draw three computers in different places, with lines connecting them. Add a message arrow between two computers.
+1. Draw three screens. Join them with lines. Put an arrow on one line to show a message.
 
    ```
    +-------------------------------------------+
@@ -122,6 +122,8 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can draw the Internet idea.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 ---
 

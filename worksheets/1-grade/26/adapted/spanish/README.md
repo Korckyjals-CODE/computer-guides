@@ -8,3 +8,19 @@ Versión adaptada en español para lectores iniciales. Mantiene las ideas de las
 - `Juegos-Tecnica-Worksheet.pdf`
 - `Juegos-Social-Worksheet.html`
 - `Juegos-Social-Worksheet.pdf`
+
+## Objetivos verificados
+
+Técnica:
+- Reconozco la meta.
+- Sigo la regla.
+- Marco un avance.
+- Veo el final.
+- Dibujo un juego.
+
+Social:
+- Tomo turnos.
+- Sigo reglas.
+- Elijo trato amable.
+- Elijo una ayuda.
+- Dibujo un saludo.

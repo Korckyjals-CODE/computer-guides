@@ -12,10 +12,10 @@
 - I make my own clear challenge.
 
 ### Social
-- I follow fair puzzle rules.
+- I choose kind words when a puzzle is hard.
 - I let others think.
 - I give useful clues.
-- I respect different valid answers and methods.
+- I respect two correct ways to answer.
 - I draw a friendly puzzle.
 
 ## Files

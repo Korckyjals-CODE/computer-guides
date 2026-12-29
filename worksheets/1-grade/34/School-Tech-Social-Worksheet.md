@@ -58,7 +58,7 @@ Two friends reach for the same tablet. One can use it first, then the other. Whi
 
 ## Part 3 – My work, your screen (about 5 minutes)
 
-A classmate's work is private unless they and the teacher agree to share it. Ask before looking at or touching a classmate's device.
+A classmate's work is **private**. Ask your classmate and teacher before looking at it. Ask before touching their device.
 
 **Do this:**
 
@@ -92,7 +92,7 @@ Carry tablets with two hands, walk and put devices where the teacher says. Ask i
 
 **Do this:**
 
-1. Draw two learners taking turns, with the tablet resting safely on a desk. Add one kind speech bubble.
+1. Draw two learners taking turns, with the tablet resting safely on a desk. Add a heart or the words Your turn.
 
    ```
    +-------------------------------------------+
@@ -111,7 +111,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I wait for a fair turn.
 - [ ] I respect others' screens.
 - [ ] I use kind words.
-- [ ] I follow classroom rules.
+- [ ] I ask a teacher before helping.
 - [ ] I draw safe and fair sharing.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

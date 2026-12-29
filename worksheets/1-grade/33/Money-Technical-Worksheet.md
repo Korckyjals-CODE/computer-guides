@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Money** is used to pay for things. A price tells how much something costs. A screen can show prices. Use only pretend purchases on paper today.
+**What you will learn:** **Money** is used to pay for things. A **price** tells how much something costs. A screen can show prices. Use only pretend purchases on paper today.
 
 **Do this:**
 
@@ -39,7 +39,7 @@
 
 ## Part 2 – Match coins (about 5 minutes)
 
-Imagine each coin is worth $1. Two coins make $2. A price label shows the amount to pay.
+Each pretend coin is worth $1. $1 + $1 = $2. A price label shows the amount to pay.
 
 **Do this:**
 
@@ -55,7 +55,7 @@ Imagine each coin is worth $1. Two coins make $2. A price label shows the amount
 
 ## Part 3 – Add prices (about 5 minutes)
 
-A pretend shop screen shows prices. Adding them gives the total cost.
+Add the prices to find the **total**. Example: $1 + $1 = $2.
 
 **Do this:**
 
@@ -109,7 +109,7 @@ A shop can use a screen to show items and prices. It helps people check the tota
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I recognize money and price labels.
+- [ ] I recognize a price label.
 - [ ] I match coins to a price.
 - [ ] I add simple amounts.
 - [ ] I read a sample receipt.

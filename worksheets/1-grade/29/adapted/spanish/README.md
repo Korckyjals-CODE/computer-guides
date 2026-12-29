@@ -8,3 +8,19 @@ Versión adaptada en español para lectores iniciales. Mantiene las ideas de las
 - `Seguridad-Tecnica-Worksheet.pdf`
 - `Seguridad-Social-Worksheet.html`
 - `Seguridad-Social-Worksheet.pdf`
+
+## Objetivos verificados
+
+Técnica:
+- Uso manos secas.
+- Dejo bebida lejos.
+- Pido ayuda.
+- Cuido mi clave.
+- Dibujo lugar seguro.
+
+Social:
+- Pido ayuda.
+- Cuido datos.
+- Elijo amabilidad.
+- Pido permiso.
+- Dibujo ayuda.

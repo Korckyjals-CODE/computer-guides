@@ -58,11 +58,11 @@ Two friends want to solve a picture puzzle. Taking turns helps both think and tr
 
 ## Part 3 – Give a hint (about 5 minutes)
 
-A hint helps someone think without doing all the work. If a friend is looking for a circle in a picture, you can say “Look for a round shape.”
+A **hint** helps someone think but does not give the whole answer. If a friend is looking for a circle in a picture, you can say “Look for a round shape.”
 
 **Do this:**
 
-1. Circle a helpful hint: “Look for a shape with corners.” · “I will draw it all for you.” Imagine the friend is looking for a square.
+1. A friend is looking for a square. Circle a helpful hint: “Look for four corners.” · “I will do it for you.”
 
 2. Circle a kind response: “You can try another idea.” · “You're bad at puzzles.”
 
@@ -93,7 +93,7 @@ A fair challenge has a clear rule and gives people time to think.
 
 **Do this:**
 
-1. Draw a pretend challenge card with three different shapes and a picture that asks the learner to find the circle. Include a friendly message or heart.
+1. Draw a circle, square and triangle. Draw a small clue showing a curved line. Leave the circle unmarked. Add a heart.
 
    ```
    +-------------------------------------------+
@@ -112,7 +112,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I try a challenge calmly.
 - [ ] I take turns.
 - [ ] I give kind hints.
-- [ ] I ask for help.
+- [ ] I choose a kind way to help.
 - [ ] I draw a fair challenge.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

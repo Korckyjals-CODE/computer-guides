@@ -21,50 +21,42 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **computer** can help us learn, draw and speak with people. We use it with care, just as we care for books and pencils.
+**What you will learn:** A **computer** can help us learn and draw. Use it kindly and with care.
 
 **Do this:**
 
-1. Circle something useful to do on a computer: Throw it · Draw a picture.
-
-2. Name or draw a person who uses a computer.
-
-   ```
-   +-------------------------------------------+
-   |                                           |
-   +-------------------------------------------+
-   ```
+1. Circle a helpful use: Draw a picture · Hide a friend's work.
 
 ---
 
-## Part 2 – Choose a helpful use (about 5 minutes)
+## Part 2 – Helpful uses (about 5 minutes)
 
-A computer can help people with different jobs. A teacher can show pictures, and a doctor can look at information with permission.
+A teacher can show lessons. An artist can draw.
 
 **Do this:**
 
-1. Circle the helpful choice.
+1. Circle a helpful use.
 
-   | Person | Use |
+   | Person | Circle one |
    | --- | --- |
-   | Teacher | Show a lesson · Break the screen |
-   | Artist | Hide a friend's drawing · Make a picture |
-   | Family | Make a call · Spill juice on it |
+   | Teacher | Hide the lesson · Show a lesson |
+   | Artist | Make a picture · Erase someone's work |
 
 ---
 
 ## Part 3 – Care for the computer (about 5 minutes)
 
-Water and food can harm electronic parts. Use clean hands and put drinks away from a computer.
+Water can harm a computer. Keep drinks far away.
 
 **Do this:**
 
-1. Circle the safer place: Cup beside keyboard · Cup on a separate table.
+1. Circle the safe place: Drink beside the keyboard · Drink on another table.
 
-2. Draw a clean hand ready to use a mouse.
+2. Draw a computer on a dry desk.
 
    ```
    +-------------------------------------------+
+   |                                           |
    |                                           |
    +-------------------------------------------+
    ```
@@ -73,25 +65,23 @@ Water and food can harm electronic parts. Use clean hands and put drinks away fr
 
 ## Part 4 – Share kindly (about 5 minutes)
 
-If someone is using the computer, ask before touching it. Wait for your turn and tell a trusted adult if you need help.
+Ask before touching a friend's computer. Wait for your turn. Ask an adult if you need help.
 
 **Do this:**
 
-1. Circle the kind words: “My turn now!” · “May I have a turn when you finish?”
+1. Circle kind words: “May I have a turn?” · “Give it to me!”
 
-2. Discuss or think on your own: What would you say if a friend needs help?
-
-   _________________________
+2. Circle a fair choice: Keep it all day · Take turns.
 
 ---
 
-## Part 5 – Make a care picture (about 5 minutes)
+## Part 5 – Take a break (about 5 minutes)
 
-Computer time is one part of our day. Short breaks give our eyes and bodies time to rest.
+A break away from a screen helps us rest and move.
 
 **Do this:**
 
-1. Draw a person using a computer kindly, with a drink far away and space for a short break.
+1. Draw yourself doing a screen-free activity. Show a computer resting on a desk nearby.
 
    ```
    +-------------------------------------------+
@@ -100,8 +90,6 @@ Computer time is one part of our day. Short breaks give our eyes and bodies time
    |                                           |
    +-------------------------------------------+
    ```
-
-2. Circle the good choice: Stretch and look away for a moment · Sit at the screen all day.
 
 ---
 
@@ -109,14 +97,14 @@ Computer time is one part of our day. Short breaks give our eyes and bodies time
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can name a helpful computer use.
-- [ ] I can care for equipment.
-- [ ] I can ask for permission.
-- [ ] I can share a computer kindly.
-- [ ] I can take a break.
+- [ ] I choose a helpful computer use.
+- [ ] I keep drinks away.
+- [ ] I ask permission.
+- [ ] I share fairly.
+- [ ] I plan a screen break.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
 ---
 
-*Worksheet on What Is A Computer? (Social). Central topic: What Is A Computer?. Main technology area: Safe and kind computer use.*
+*Worksheet on What Is A Computer? (Social). Central topic: What Is A Computer. Main technology area: Safe and kind computer use.*

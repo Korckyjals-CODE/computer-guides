@@ -5,32 +5,34 @@
 ## Learning objectives
 
 ### Technical
-- I can recognize drawing tools.
-- I can choose a shape.
-- I can use color.
-- I can change a drawing.
-- I can check my picture.
+- I recognize drawing tools.
+- I choose shapes.
+- I color or shade a shape.
+- I know Undo can fix a mark.
+- I draw and check a picture.
 
 ### Social
-- I can share drawing tools.
-- I can respect another picture.
-- I can ask before editing.
-- I can give kind feedback.
-- I can draw a helpful picture.
+- I use kind words.
+- I share drawing tools.
+- I ask before editing.
+- I give kind feedback.
+- I draw a fair way to share.
 
 ## Files
 
-HTML: browser printing; MD: editable source text; technical PDF: print-ready Letter format.
+HTML: browser printing; MD: editable source text; PDF: print-ready Letter format.
 
+- `Drawing-Social-Worksheet.html`
+- `Drawing-Social-Worksheet.md`
 - `Drawing-Technical-Worksheet.html`
 - `Drawing-Technical-Worksheet.md`
 - `Drawing-Technical-Worksheet.pdf`
-- `Drawing-Social-Worksheet.html`
-- `Drawing-Social-Worksheet.md`
-- `adapted/spanish/Dibujar-Tecnica-Worksheet.html`
-- `adapted/spanish/Dibujar-Tecnica-Worksheet.pdf`
 - `adapted/spanish/Dibujar-Social-Worksheet.html`
 - `adapted/spanish/Dibujar-Social-Worksheet.pdf`
+- `adapted/spanish/Dibujar-Tecnica-Worksheet.html`
+- `adapted/spanish/Dibujar-Tecnica-Worksheet.pdf`
 - `adapted/spanish/README.md`
+
+## Adapted Spanish siblings
 
 The Spanish adaptation uses larger pictograms, short instructions and less writing for beginning readers; it teaches the same ideas.

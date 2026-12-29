@@ -1,124 +1,121 @@
 # Cuidado de la computadora: Hoja técnica (adaptada)
 
-**Grado 1 · Hoja adaptada · Unos 25 minutos**
+**Grado 1 · Hoja adaptada · Unos 25 minutos**<br>
+*Usa lápiz y papel. Puedes colorear. No necesitas computadora ni internet.*
 
-Usa lápiz y papel. Puedes colorear. No necesitas computadora ni internet.
+**Nombre:** _________________________<br>
+**Grado / Sección:** _________________________<br>
+**Fecha:** _________________________
 
-**Nombre:**
-_________________________
-**Grado / Sección:**
-_________________________
-**Fecha:**
-_________________________
+---
 
-**Cómo usar esta hoja**
+## Cómo usar esta hoja
 
-- Haz las partes **en orden** , de arriba a abajo.
-- Cada parte tiene un **tiempo** .
-- Mira los dibujos. Encierra en un círculo. Dibuja. Puedes hacerlo solo o sola.
+- Haz las partes en orden, de arriba a abajo.
+- Cada parte tiene un tiempo.
+- Mira los dibujos. Encierra o dibuja. Puedes hacerlo solo o sola.
+
+---
 
 ## Parte 1 – Qué vas a aprender (unos 3 minutos)
 
-**Qué vas a aprender:** **Cuidar la computadora** es mantenerla limpia, seca y segura.
+**Qué vas a aprender:** **Cuidar** es tener la computadora limpia y segura.
 
-Mira: una computadora.
+**Haz esto:** Encierra el equipo que cuidamos.
 
-Haz esto: ¿Usaste una computadora o tableta en la escuela?
+- Computadora
+- Pelota
 
-Sí
-Encierra
-
-No
-Encierra
+---
 
 ## Parte 2 – Manos suaves (unos 5 minutos)
 
-Toca suave. No golpees. No uses el lápiz en la pantalla.
+Toca las teclas suave. No uses el lápiz.
 
-**Historia:** Maya toca suave. La pantalla se prende. Sam golpea fuerte. Queda una marca.
+**Haz esto:** Encierra la forma suave.
 
-Haz esto: Encierra la forma **suave** .
+- Lápiz en las teclas
+- Mano suave
 
-Toque suave
+Dibuja una tecla y un dedo que la toca.
 
-Golpe fuerte
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
 
-Haz esto: Encierra **Suave** o **No suave** .
+---
 
-| Acción | ¿Suave? |
-| --- | --- |
-| Teclas suaves | Suave · No suave |
-| Lápiz en la pantalla | Suave · No suave |
-| Cerrar despacio | Suave · No suave |
-| Cerrar con golpe | Suave · No suave |
+## Parte 3 – Sin bebidas (unos 5 minutos)
 
-## Parte 3 – Mantenla seca (unos 5 minutos)
+El agua puede dañarla. Deja las bebidas lejos.
 
-El agua y el jugo dañan la computadora. Pon la bebida lejos.
+**Haz esto:** Encierra el lugar seguro.
 
-**Historia:** Leo pone el jugo junto al teclado. El jugo se cae.
+- Lejos
+- Sobre las teclas
 
-Haz esto: Encierra el lugar **seguro** .
+Dibuja un vaso lejos del equipo.
 
-Lejos
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
 
-Encima — ¡No!
+---
 
-Haz esto: Encierra **Seguro** o **No seguro** .
+## Parte 4 – Lleva con cuidado (unos 5 minutos)
 
-| ¿Dónde está la bebida? | ¿Seguro? |
-| --- | --- |
-| En otra mesa, lejos | Seguro · No seguro |
-| Sobre el teclado | Seguro · No seguro |
-| En la mochila, lejos | Seguro · No seguro |
+Si un adulto te pide llevar la tableta, usa dos manos. Camina.
 
-## Parte 4 – Cargar con cuidado (unos 5 minutos)
+**Haz esto:** Encierra la forma segura.
 
-Usa **dos manos** . Camina despacio. No corras.
+- Una mano
+- Dos manos
 
-**Historia:** Ana lleva la tableta con dos manos. Ben corre con una mano.
+Dibuja dos manos con tableta.
 
-Haz esto: Encierra la forma **segura** .
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
 
-Dos manos + caminar
-
-Una mano + correr
-
-Haz esto: Colorea el círculo del consejo bueno.
-
-Dos manos.
-Una mano y correr.
+---
 
 ## Parte 5 – Dibuja un consejo (unos 5 minutos)
 
-Un dibujo nos ayuda a recordar cómo cuidar la computadora.
+Un dibujo ayuda a recordar.
 
-Haz esto: Dibuja una computadora o tableta **bien cuidada** .
+**Haz esto:** Dibuja dos manos con la tableta o una bebida lejos. Encierra tu consejo.
 
-Puedes mostrar: manos suaves, bebida lejos, o dos manos.
+- Dos manos
+- Bebida lejos
+
 
 ```
-(Dibuja aquí)
++--------------------------------------+
+|                                      |
+|                                      |
++--------------------------------------+
 ```
 
-Encierra tu consejo:
-
-Manos suaves
-
-Sin bebidas
-
-Dos manos
+---
 
 ## Parte 6 – Revisa lo que aprendiste (unos 2 minutos)
 
-**Lista.** Marca ✓ si es verdad para ti.
+Marca ✓ si puedes hacerlo.
 
-- □ Sé que **cuidar** la computadora la mantiene segura.
-- □ Sé tocar con manos **suaves** .
-- □ Sé poner las **bebidas** lejos.
-- □ Sé llevarla con **dos manos** .
-- □ Puedo dibujar o señalar un consejo.
+- [ ] Sé cuidarla.
+- [ ] Toco suave.
+- [ ] Alejo las bebidas.
+- [ ] La llevo con cuidado.
+- [ ] Dibujo un consejo.
 
 Cuando todas las casillas tengan ✓, revisaste las ideas importantes.
 
-Hoja de Cuidado de la computadora (Técnica, adaptada). Tema central: Cuidado de la computadora. Área: Computadoras y cuidado del equipo.
+---
+
+*Hoja de Cuidado de la computadora (Técnica, adaptada). Tema central: Cuidado de la computadora. Área tecnológica: Cuidar la computadora.*

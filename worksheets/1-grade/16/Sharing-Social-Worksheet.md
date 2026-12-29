@@ -1,12 +1,10 @@
 # Sharing: Social Worksheet
 
-**Grade 1 · Worksheet · About 25 minutes**  
+**Grade 1 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
----
-
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,109 +19,103 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Sharing** is a kind thing to do. When we share, friends feel happy and we work better together.
+**What you will learn:** Sharing gives friends a chance to learn together.
 
-**Do this:**
+**Do this:** Circle the kind way to use one computer.
 
-1. **Write** the name of a friend you share with.
-
-   _________________________
-
-2. **Circle** the kind way to use one toy: Share it · Keep it all
+- Share
+- Only me
 
 ---
 
-## Part 2 – Kind sharing (about 5 minutes)
+## Part 2 – Take a turn (about 5 minutes)
 
-When we share, others feel included. Sharing is **kind**.
+One friend has the keyboard. Ask to use it next.
 
-**Real-life scenario:** One child has many crayons. Another child has none.
+**Do this:** Circle the kind action.
 
-**Discuss with a partner or reflect in writing:** What can the first child do?
+- Ask
+- Pull
 
-_________________________________________
-
-**Do this:** Circle **Kind** or **Not kind**.
-
-| What we do | Kind? |
-|---|---|
-| Give a crayon | Kind · Not kind |
-| Hide the crayons | Kind · Not kind |
-| Say “Want to use mine?” | Kind · Not kind |
-| Say “They are all mine!” | Kind · Not kind |
-
----
-
-## Part 3 – Sharing ideas (about 5 minutes)
-
-We can share **ideas**, not only things. Each friend has a good idea to tell.
-
-**Real-life scenario:** Two friends build a story. One friend never talks.
-
-**Critical thinking:** How can the group include him?
-
-_________________________________________
-
-**Word bank:** *idea* · *listen* · *turn*
-
-**Do this:** Fill in the best word.
-
-| Sentence | Word |
-|---|---|
-| I share my ... | _____ |
-| Friends ... to each other | _____ |
-| It is everyone's ... | _____ |
-
----
-
-## Part 4 – Sharing feelings (about 5 minutes)
-
-It feels good when friends share. If someone does not share, we can ask kindly.
-
-**Real-life scenario:** A friend does not share the glue.
-
-**Discuss with a partner or reflect in writing:** What can you say kindly?
-
-_________________________________________
-
-**Do this:**
-
-1. **Write** one kind sentence.
-
-   _________________________
-
-2. **Circle** the kind choice: Please can I use it? · Give it to me!
-
----
-
-## Part 5 – Friends sharing (about 5 minutes)
-
-Friends share toys, crayons, and ideas. Sharing helps everyone feel happy and included.
-
-**Do this:** Draw two friends sharing something.
+Draw one friend who waits.
 
 ```
-(Draw here)
++--------------------------------------+
+|                                      |
++--------------------------------------+
 ```
 
-Write why sharing is nice.
+---
 
-_________________________
+## Part 3 – Share ideas (about 5 minutes)
+
+Two friends make a picture. Ask for both ideas.
+
+**Do this:** Circle what helps a friend tell an idea.
+
+- Shout
+- Listen
+
+Draw two friends talking and listening.
+
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
+
+---
+
+## Part 4 – Kind words (about 5 minutes)
+
+A friend is using the mouse. You can ask kindly.
+
+**Do this:** Circle the kind words.
+
+- Please, may I?
+- Give it now!
+
+Draw a friend asking kindly.
+
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
+
+---
+
+## Part 5 – Draw friends (about 5 minutes)
+
+A fair turn plan gives both friends time.
+
+**Do this:** Circle a rule. Draw two friends using that rule at a computer.
+
+- Take turns
+- Listen
+
+
+```
++--------------------------------------+
+|                                      |
+|                                      |
++--------------------------------------+
+```
 
 ---
 
 ## Part 6 – Check what you learned (about 2 minutes)
 
-**Checklist.** Put a ✓ in the box when it is true for you.
+Put a ✓ in the box when the statement is true for you.
 
-- [ ] I know sharing is **kind**.
-- [ ] I can share things and **ideas**.
-- [ ] I take **turns**.
-- [ ] I ask **kindly**.
-- [ ] I can draw friends sharing.
+- [ ] I share kindly.
+- [ ] I ask for a turn.
+- [ ] I listen to ideas.
+- [ ] I ask with kind words.
+- [ ] I draw a fair plan.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
 ---
 
-*Worksheet on Sharing (Social). Central topic: Sharing things and sharing work. Main technology area: Computers (sharing and working together).*
+*Worksheet on Sharing (Social). Central topic: Sharing. Main technology area: Sharing ideas and devices kindly.*

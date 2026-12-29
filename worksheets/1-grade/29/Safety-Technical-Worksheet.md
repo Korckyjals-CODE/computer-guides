@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Safety** means using computers in ways that help prevent harm. Keep devices dry. Ask a trusted adult before opening something unknown.
+**What you will learn:** **Safety** means using computers without harm. Keep them dry. Ask a trusted adult before opening a strange screen message.
 
 **Do this:**
 
@@ -39,7 +39,7 @@
 
 ## Part 2 – Protect a device (about 5 minutes)
 
-Water and computers do not mix. Carry a tablet with both hands.
+Water can damage a computer. A tablet can fall and break, so carry it with both hands.
 
 **Do this:**
 
@@ -64,7 +64,7 @@ A new window on a screen might be confusing. Do not press an unknown button. Ask
 
 1. Circle what to do when a screen says “Click for a gift!”: Press the button · Ask a trusted adult.
 
-2. Draw a hand pointing to the screen without pressing it.
+2. Draw a screen with a strange button. Draw a grown-up next to the screen to help.
 
    ```
    +-------------------------------------------+
@@ -76,7 +76,7 @@ A new window on a screen might be confusing. Do not press an unknown button. Ask
 
 ## Part 4 – Keep a password private (about 5 minutes)
 
-A **password** is like a key for an account. Never write your real password on this worksheet. Keep it private.
+A **password** is a secret word or code that protects your place in an app. Never write a real password on this sheet. Do not share it.
 
 **Do this:**
 
@@ -102,7 +102,7 @@ Keep water away, put the device on a steady desk, and ask for help if needed.
    +-------------------------------------------+
    ```
 
-2. Circle: I can stop and ask for help. Yes · Not yet.
+2. Circle a safe action if a drink spills near a computer: Step away and tell an adult · Touch the wet device.
 
 ---
 
@@ -117,5 +117,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can draw a safe computer space.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Safety (Technical). Central topic: Safety. Main technology area: Device and internet safety.*

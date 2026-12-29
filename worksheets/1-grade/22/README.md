@@ -9,11 +9,11 @@
 - I can find the sender.
 - I can find the receiver.
 - I can identify a picture message.
-- I can check a message.
+- I can put message steps in order.
 
 ### Social
 - I can choose a kind greeting.
-- I can ask before sending.
+- I can choose to ask before sharing a photo.
 - I can keep private details safe.
 - I can ask for help.
 - I can make a kind picture.

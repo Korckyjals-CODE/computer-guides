@@ -1,4 +1,4 @@
-# Sorting: Social Worksheet
+# Sorting – Social Worksheet
 
 **Grade 1 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
@@ -21,27 +21,23 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Sorting can help everyone find things. When we share computers and tools, we put things where others can find them.
+**What you will learn:** **Sorting** helps people find things. Put shared things in the right place.
 
 **Do this:**
 
-1. Circle the helpful choice: Put pencils in their cup · Hide them.
-
-2. Name something you share.
-
-   _________________________
+1. Circle the helpful choice: Hide pencils · Put pencils in their cup.
 
 ---
 
 ## Part 2 – Keep things together (about 5 minutes)
 
-Pictures, toys and pencils have places. A shared computer can have folders for pictures and stories.
+Books go on shelves. Pictures can go in a Pictures folder on a computer.
 
 **Do this:**
 
-1. Circle the place.
+1. Circle the helpful place.
 
-   | Item | Place |
+   | Thing | Circle one |
    | --- | --- |
    | Pencil | Cup · Floor |
    | Picture file | Trash · Pictures folder |
@@ -51,43 +47,42 @@ Pictures, toys and pencils have places. A shared computer can have folders for p
 
 ## Part 3 – Ask first (about 5 minutes)
 
-Someone may need a file where it is. Ask before moving another person's work.
+Ask before moving another child's file or drawing.
 
 **Do this:**
 
-1. Circle what helps: Move it without asking · Ask first.
+1. Circle the respectful action: Ask first · Move it without asking.
 
-2. Draw someone asking before moving a file.
+2. Draw a child asking.
 
    ```
    +-------------------------------------------+
+   |                                           |
    |                                           |
    +-------------------------------------------+
    ```
 
 ---
 
-## Part 4 – Help friends (about 5 minutes)
+## Part 4 – Help a friend (about 5 minutes)
 
-Labels help friends know which things belong where. A label can be a picture or a word.
+A picture or word can be a **label**. A label helps us find things.
 
 **Do this:**
 
-1. Circle a helpful label for a picture folder: Spoon · Picture.
+1. Circle a good label for a picture folder: Spoon · Picture.
 
-2. Discuss or think: What could you do if a friend cannot find a drawing?
-
-   _________________________
+2. Circle what helps if a friend cannot find a drawing: Help check the label · Hide it.
 
 ---
 
 ## Part 5 – Draw a tidy space (about 5 minutes)
 
-Sorting helps everyone work and saves time. Use labels so the next person finds the items.
+Labels tell us what goes in each box.
 
 **Do this:**
 
-1. Draw a tidy shelf with a box for pencils and a box for paper. Draw a label for each.
+1. Draw a box for pencils and a box for paper. Draw a label on each box.
 
    ```
    +-------------------------------------------+
@@ -96,8 +91,6 @@ Sorting helps everyone work and saves time. Use labels so the next person finds 
    |                                           |
    +-------------------------------------------+
    ```
-
-2. Circle how to check: A friend can find things · No one knows where things are.
 
 ---
 
@@ -105,14 +98,14 @@ Sorting helps everyone work and saves time. Use labels so the next person finds 
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can sort classroom items.
-- [ ] I can keep shared items tidy.
-- [ ] I can ask before moving work.
-- [ ] I can help a friend.
-- [ ] I can check that things are easy to find.
+- [ ] I recognize why sorting helps.
+- [ ] I put shared things away.
+- [ ] I ask before moving work.
+- [ ] I choose clear labels.
+- [ ] I draw a tidy space.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
 ---
 
-*Worksheet on Sorting (Social). Central topic: Sorting. Main technology area: Digital citizenship and organizing shared things.*
+*Worksheet on Sorting (Social). Central topic: Sorting. Main technology area: Sorting and caring for shared things.*

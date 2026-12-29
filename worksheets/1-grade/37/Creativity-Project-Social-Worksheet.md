@@ -45,7 +45,7 @@ Two friends have ideas for a sign. One wants a big picture, one wants words. The
 
 1. Circle the fair choice: Ignore one friend · Listen to both.
 
-2. Draw a book and a short label together.
+2. Draw a book. Copy the word Book beside it.
 
    ```
    +-------------------------------------------+
@@ -58,7 +58,7 @@ Two friends have ideas for a sign. One wants a big picture, one wants words. The
 
 ## Part 3 – Think about others (about 5 minutes)
 
-A clear picture helps someone who cannot read every word. A welcome sign can use a big smile and words.
+A big clear picture helps someone who is still learning to read. A welcome sign can use a big smile and words.
 
 **Do this:**
 
@@ -77,7 +77,7 @@ A clear picture helps someone who cannot read every word. A welcome sign can use
 
 ## Part 4 – Kind feedback (about 5 minutes)
 
-If a friend's picture is hard to see, use kind words and suggest a change.
+**Feedback** tells what could be better. If a friend's picture is too small, say why in a kind way.
 
 **Do this:**
 
@@ -112,7 +112,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I recognize helpful creative ideas.
 - [ ] I respect different ideas.
 - [ ] I choose clear pictures.
-- [ ] I use kind feedback.
+- [ ] I choose kind feedback.
 - [ ] I finish a friendly sign.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** The Internet can help people learn and talk. Being **kind** matters when we communicate.
+**What you will learn:** The **Internet** links computers. People can send words and pictures. Kind words help people feel good.
 
 **Do this:**
 
@@ -43,7 +43,7 @@ You can learn from a picture or video when a trusted adult helps you choose it.
 
 **Do this:**
 
-1. Circle a helpful choice: a lesson about animals · a scary surprise message.
+1. Circle a helpful choice: a lesson about animals · a message that says “Go away!”.
 
 2. Draw an animal you like learning about.
 
@@ -57,11 +57,11 @@ You can learn from a picture or video when a trusted adult helps you choose it.
 
 ## Part 3 – Keep information private (about 5 minutes)
 
-Your home address and passwords are **private**. Do not send them to someone who asks online.
+Your home address tells where you live. A password is a secret word. Both are **private**: do not send them in messages.
 
 **Do this:**
 
-1. Circle a safe drawing to send: a made-up flower · your home address.
+1. Circle a safe picture to share in class: a flower you made up · a picture of your home address.
 
 2. Draw a made-up flower.
 
@@ -75,11 +75,11 @@ Your home address and passwords are **private**. Do not send them to someone who
 
 ## Part 4 – Ask for help (about 5 minutes)
 
-If a message worries you or asks for something private, stop and tell a trusted adult.
+If a message scares you, stop. Show it to a grown-up who cares for you, like your teacher. Do not answer the message.
 
 **Do this:**
 
-1. Circle the safe choice: ask an adult · keep it a secret.
+1. A mean message pops up. Circle what to do: show your teacher · keep it a secret.
 
 2. Draw a trusted adult you can talk to.
 
@@ -93,11 +93,11 @@ If a message worries you or asks for something private, stop and tell a trusted 
 
 ## Part 5 – Draw a kind connection (about 5 minutes)
 
-We can share friendly pictures without sending private details. We can ask before showing someone else's picture.
+Share your own drawing if it is safe. Ask before sharing a picture someone else made. If they say no, do not share it.
 
 **Do this:**
 
-1. Draw two people using computers to send a kind drawing of a sun. Use an arrow to show the message.
+1. Draw two screens. Put a sun on each screen. Draw an arrow from one screen to the other.
 
    ```
    +-------------------------------------------+
@@ -116,12 +116,14 @@ We can share friendly pictures without sending private details. We can ask befor
 Put a ✓ in the box when the statement is true for you.
 
 - [ ] I know the Internet connects people.
-- [ ] I can share a kind message.
+- [ ] I can choose a kind message.
 - [ ] I can keep private information private.
 - [ ] I know when to ask for help.
 - [ ] I can draw a safe choice.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 ---
 

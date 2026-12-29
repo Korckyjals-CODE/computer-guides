@@ -43,7 +43,7 @@ A librarian helps people find books. A computer can show where a book belongs.
 
 **Do this:**
 
-1. Draw a book and a computer showing a book picture.
+1. Draw a screen with a book picture. This helps us find a book.
 
    ```
    +-------------------------------------------+
@@ -60,7 +60,7 @@ People do different tasks at work. A teacher teaches. A cook prepares food. A li
 
 **Do this:**
 
-1. Match each task to a job. Write A, B or C. A: Librarian. B: Teacher. C: Cook.
+1. Write the letter for each job. A: Librarian. B: Teacher. C: Cook.
 
 | Task | Letter |
 | --- | --- |
@@ -72,7 +72,7 @@ People do different tasks at work. A teacher teaches. A cook prepares food. A li
 
 ## Part 4 – Work steps (about 5 minutes)
 
-A worker can follow steps. A photographer might take a picture, check it, and save it.
+A **photographer** takes pictures. First take a picture. Next look at it. Last save it (keep it on the device).
 
 **Do this:**
 
@@ -102,7 +102,7 @@ A tool helps someone do a task.
    +-------------------------------------------+
    ```
 
-2. Write or draw what the tool helps them do.
+2. Draw what the tool helps them do in the small box.
 
    ```
    +-------------------------------------------+
@@ -118,7 +118,7 @@ Put a ✓ in the box when the statement is true for you.
 
 - [ ] I match a job to a task.
 - [ ] I recognize useful tools.
-- [ ] I match a tool to a task.
+- [ ] I draw how a tool helps find books.
 - [ ] I recognize simple work steps.
 - [ ] I draw a work tool.
 

@@ -5,32 +5,32 @@
 ## Learning objectives
 
 ### Technical
-- I can name ways to use a computer.
-- I can choose an app for a task.
-- I can enter a command.
-- I can check a result.
-- I can draw a useful computer task.
+- I recognize computer tasks.
+- I choose an app for a task.
+- I choose a command.
+- I check a result.
+- I draw a screen for a task.
 
 ### Social
-- I can name a way a computer helps.
-- I can ask before using a device.
-- I can choose a safe activity.
-- I can be kind when sharing.
-- I can take time away from a screen.
+- I choose a helpful use.
+- I choose kind words.
+- I ask permission.
+- I ask a trusted adult for help.
+- I plan screen-free time.
 
 ## Files
 
-HTML: browser printing; MD: editable source text; technical PDF: print-ready Letter format.
+HTML: browser printing; MD: editable source text; PDF: print-ready Letter format.
 
+- `Uses-Of-Computers-Social-Worksheet.html`
+- `Uses-Of-Computers-Social-Worksheet.md`
 - `Uses-Of-Computers-Technical-Worksheet.html`
 - `Uses-Of-Computers-Technical-Worksheet.md`
 - `Uses-Of-Computers-Technical-Worksheet.pdf`
-- `Uses-Of-Computers-Social-Worksheet.html`
-- `Uses-Of-Computers-Social-Worksheet.md`
-- `adapted/spanish/Usos-De-Las-Computadoras-Tecnica-Worksheet.html`
-- `adapted/spanish/Usos-De-Las-Computadoras-Tecnica-Worksheet.pdf`
 - `adapted/spanish/Usos-De-Las-Computadoras-Social-Worksheet.html`
 - `adapted/spanish/Usos-De-Las-Computadoras-Social-Worksheet.pdf`
+- `adapted/spanish/Usos-De-Las-Computadoras-Tecnica-Worksheet.html`
+- `adapted/spanish/Usos-De-Las-Computadoras-Tecnica-Worksheet.pdf`
 - `adapted/spanish/README.md`
 
 ## Adapted Spanish siblings

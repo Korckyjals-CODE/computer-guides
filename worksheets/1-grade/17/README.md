@@ -1,53 +1,27 @@
-# Time Use – Worksheets (Grade 1, Week 17)
+# Time Use – Grade 1, Week 17
 
-## For the teacher
-
-- **Use:** Use these worksheets **whenever** the topic of time use fits your curriculum. They are self-contained learning activities, not tied to a specific computer project.
-- **Format:** Students work **offline**, with **pen and paper** (and color pencils if you like). No computer or internet needed.
-- **Time:** About **25 minutes** per worksheet. Each part has a suggested time (roughly 3–6 minutes) so students can pace themselves.
-- **Guidance:** The text is written so that students can complete it **on their own**; no teacher guidance is required during the activity.
-- **Standalone value:** Each worksheet teaches on its own. No computer project is required; optional hands-on activities may complement them if you choose.
-
-## Files
-
-### Worksheet 1 – Technical
-
-- **Time-Use-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Time-Use-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
-- **Time-Use-Technical-Worksheet.pdf** — Print-ready PDF (exported from the HTML).
-
-### Worksheet 2 – Social
-
-- **Time-Use-Social-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Time-Use-Social-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+**Use:** Whenever the topic is taught, two independent worksheets. **Format:** Pen and paper, no computer or internet. **Time:** About 25 minutes each. **Guidance:** Short English with simple picture choices, drawing and minimal writing, self-contained. Each page prints on Letter with no browser headers or footers.
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
+- I know a clock.
+- I know a timer.
+- I compare short and long times.
+- I order steps.
+- I draw a day plan.
 
-- What **time** is
-- Tell a **clock** from a **timer**
-- **short** and **long** times
-- Say what I do **first**
-- Draw my day
+### Social
+- I use time kindly.
+- I wait for a turn.
+- I use a timer for turns.
+- I take time away from screens.
+- I draw a fair plan.
 
-### Social worksheet
+## Files
 
-- Being on time is **kind**
-- Wait for my **turn**
-- Turns should be **fair**
-- Need time for play and **rest**
-- Draw friends waiting kindly
-
-## Adapted Spanish siblings
-
-For Spanish-speaking early readers (same week topic, simpler language, more circling/drawing, inline SVG pictograms), see:
-
-**`adapted/spanish/`**
-
-- `Uso-Del-Tiempo-Tecnica-Worksheet.html` and `Uso-Del-Tiempo-Tecnica-Worksheet.pdf` — technical, adapted
-- `Uso-Del-Tiempo-Social-Worksheet.html` and `Uso-Del-Tiempo-Social-Worksheet.pdf` — social, adapted
-- `README.md` — teacher notes (who it is for and how it differs from the English standard)
-
-These do **not** replace the English worksheets above; they are a clear sibling set for print use with early Spanish readers.
-
+- `Time-Use-Social-Worksheet.html`
+- `Time-Use-Social-Worksheet.md`
+- `Time-Use-Technical-Worksheet.html`
+- `Time-Use-Technical-Worksheet.md`
+- `Time-Use-Technical-Worksheet.pdf`

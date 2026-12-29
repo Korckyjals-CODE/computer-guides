@@ -8,14 +8,14 @@
 - I follow a challenge rule.
 - I complete a shape pattern.
 - I follow an arrow instruction.
-- I find a missing step.
+- I put steps in order.
 - I draw a new challenge.
 
 ### Social
 - I try a challenge calmly.
 - I take turns.
 - I give kind hints.
-- I ask for help.
+- I choose a kind way to help.
 - I draw a fair challenge.
 
 ## Files

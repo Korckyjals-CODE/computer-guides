@@ -8,14 +8,14 @@
 - I recognize a creative project.
 - I use shapes in a plan.
 - I order project steps.
-- I check my drawing.
+- I check a sign.
 - I finish a creative sign.
 
 ### Social
 - I recognize helpful creative ideas.
 - I respect different ideas.
 - I choose clear pictures.
-- I use kind feedback.
+- I choose kind feedback.
 - I finish a friendly sign.
 
 ## Files

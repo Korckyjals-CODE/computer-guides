@@ -1,4 +1,4 @@
-# Storytelling: Social Worksheet
+# Storytelling – Social Worksheet
 
 **Grade 1 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
@@ -21,46 +21,42 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Stories help us share ideas. When sharing pictures or telling a story, listen to others and use kind words.
+**What you will learn:** A **story** helps us share ideas. Listen and use kind words.
 
 **Do this:**
 
-1. Circle what helps: Listen to a friend · Interrupt every time.
-
-2. Name someone who can tell a story.
-
-   _________________________
+1. Circle a helpful action: Listen · Interrupt.
 
 ---
 
 ## Part 2 – Take turns (about 5 minutes)
 
-One person tells the first part, another tells the next part. Taking turns helps everyone be heard.
+One child tells a part. Then another child tells the next part.
 
 **Do this:**
 
-1. Circle the kind action.
+1. Circle kind actions.
 
-   | Situation | Action |
+   | Situation | Circle one |
    | --- | --- |
-   | Friend is talking | Wait · Shout |
-   | Your turn begins | Tell a part · Grab a picture |
-   | Friend forgot a word | Laugh · Help kindly |
+   | Friend is talking | Shout · Wait |
+   | Your turn starts | Tell a part · Grab a picture |
 
 ---
 
-## Part 3 – Tell events fairly (about 5 minutes)
+## Part 3 – Tell what happened (about 5 minutes)
 
-Tell what happened in the right order. Do not change a story to blame a person. If unsure, ask.
+Tell what happened. Ask if you are unsure; do not guess who did something.
 
 **Do this:**
 
-1. Circle what to do if you are unsure: Ask what happened · Make it up.
+1. Circle what to do if unsure: Make it up · Ask what happened.
 
-2. Draw someone listening to a friend.
+2. Draw a child listening.
 
    ```
    +-------------------------------------------+
+   |                                           |
    |                                           |
    +-------------------------------------------+
    ```
@@ -69,25 +65,21 @@ Tell what happened in the right order. Do not change a story to blame a person. 
 
 ## Part 4 – Ask permission (about 5 minutes)
 
-A photo of a friend is their picture, too. Ask before showing or sharing it. A fictional drawing is a safe way to tell a story.
+Ask the person in a photo and a trusted adult before sharing it. A made-up drawing is a safer choice.
 
 **Do this:**
 
-1. Circle the safe choice: Share a private photo · Draw a fictional picture.
-
-2. Discuss or think: What can you say before sharing a friend's picture?
-
-   _________________________
+1. Circle a safe story picture: Private photo shared without asking · Made-up drawing.
 
 ---
 
 ## Part 5 – Draw a kind story (about 5 minutes)
 
-Tell a story of two friends helping each other. Show the beginning, what they did next and the end.
+A story has a start, a next event and an end.
 
 **Do this:**
 
-1. Draw three simple pictures with arrows to show the order.
+1. Draw three scenes: two friends meet, help each other and smile. Use arrows to show the order.
 
    ```
    +-------------------------------------------+
@@ -96,8 +88,6 @@ Tell a story of two friends helping each other. Show the beginning, what they di
    |                                           |
    +-------------------------------------------+
    ```
-
-2. Circle how to finish: Let a friend tell their part · Stop them from talking.
 
 ---
 
@@ -105,11 +95,11 @@ Tell a story of two friends helping each other. Show the beginning, what they di
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can listen to a story.
-- [ ] I can tell events in order.
-- [ ] I can take turns.
-- [ ] I can ask before sharing pictures.
-- [ ] I can draw a kind story.
+- [ ] I listen to stories.
+- [ ] I take turns.
+- [ ] I ask what happened.
+- [ ] I ask before sharing pictures.
+- [ ] I draw a kind story.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

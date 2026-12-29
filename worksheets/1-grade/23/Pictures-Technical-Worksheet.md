@@ -25,7 +25,7 @@
 
 **Do this:**
 
-1. Circle what can show a flower: picture · sound.
+1. Circle what can show the shape of a flower: picture · sound.
 
 2. Draw a flower.
 
@@ -39,11 +39,11 @@
 
 ## Part 2 – Choose a shape (about 5 minutes)
 
-A circle is round. A square has four equal sides. We can use shapes to make pictures.
+A **circle** is round. A **square** has four equal straight sides and four corners. We can use shapes to draw pictures.
 
 **Do this:**
 
-1. Circle the shape that looks like a ball: square · circle.
+1. Circle the shape you see on paper when you draw a ball: square · circle.
 
 2. Draw a circle and a square.
 
@@ -57,7 +57,7 @@ A circle is round. A square has four equal sides. We can use shapes to make pict
 
 ## Part 3 – Add details (about 5 minutes)
 
-Lines help us show details. A picture of a tree may have a trunk and branches.
+Lines can show small parts. A tree has a trunk and branches that grow out from it.
 
 **Do this:**
 
@@ -75,7 +75,7 @@ Lines help us show details. A picture of a tree may have a trunk and branches.
 
 ## Part 4 – Use colors and marks (about 5 minutes)
 
-Colors or shading can help us tell parts of a picture apart. A dark mark can also show a shape without color.
+Color can help us tell shapes apart. **Shading** means filling a shape with dark pencil marks.
 
 **Do this:**
 
@@ -93,7 +93,7 @@ Colors or shading can help us tell parts of a picture apart. A dark mark can als
 
 ## Part 5 – Create a picture (about 5 minutes)
 
-A clear picture uses details that help someone recognize what it shows. A house can have a door and windows.
+Small parts can help someone know what a picture shows. A house can have a door and windows.
 
 **Do this:**
 
@@ -122,6 +122,8 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can draw a clear picture.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 ---
 

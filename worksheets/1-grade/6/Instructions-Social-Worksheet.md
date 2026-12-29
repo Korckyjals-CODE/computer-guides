@@ -1,4 +1,4 @@
-# Instructions: Social Worksheet
+# Instructions – Social Worksheet
 
 **Grade 1 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
@@ -21,34 +21,35 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** An instruction works best when we listen and use kind words. A friend can help explain it.
+**What you will learn:** An **instruction** tells us what to do. In a digital game or on paper, listen and speak kindly.
 
 **Do this:**
 
-1. Circle the helpful action: Listen · Shout over a friend.
+1. Circle a helpful action: Listen · Shout over a friend.
 
 ---
 
 ## Part 2 – Ask clearly (about 5 minutes)
 
-If you do not understand what to do, ask for the instruction again.
+If you do not understand a step, ask again.
 
 **Do this:**
 
-1. Circle what to say: “Please say it again” · “Go away!”
+1. Circle what to say: “Go away!” · “Please say it again.”
 
 ---
 
 ## Part 3 – Use kind words (about 5 minutes)
 
-We can tell a friend what to do without being rude. A gentle voice helps.
+Give a clear action with kind words.
 
 **Do this:**
 
-1. Draw one person giving a kind instruction and one listening.
+1. Draw a friend saying or showing “Draw a circle.” Draw another child listening.
 
    ```
    +-------------------------------------------+
+   |                                           |
    |                                           |
    +-------------------------------------------+
    ```
@@ -57,21 +58,21 @@ We can tell a friend what to do without being rude. A gentle voice helps.
 
 ## Part 4 – Wait for a friend (about 5 minutes)
 
-Some friends need time to follow an instruction. Waiting gives them a chance.
+Some friends need more time. Give them a chance to finish.
 
 **Do this:**
 
-1. Circle the kind action: Take their paper · Wait.
+1. Circle the kind action: Wait · Take their paper.
 
 ---
 
 ## Part 5 – Help each other (about 5 minutes)
 
-We can repeat instructions slowly or show a picture. We do not need to take over a friend's work.
+Show a picture or say the steps slowly. Let your friend try.
 
 **Do this:**
 
-1. Draw a friend pointing to a paper instruction and another child doing the task.
+1. Draw two friends. One points to the paper instruction, and one draws the shape.
 
    ```
    +-------------------------------------------+
@@ -87,14 +88,14 @@ We can repeat instructions slowly or show a picture. We do not need to take over
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can listen to an instruction.
-- [ ] I can ask if I am unsure.
-- [ ] I can give a kind direction.
-- [ ] I can wait for a friend.
-- [ ] I can draw how to help.
+- [ ] I listen to instructions.
+- [ ] I ask if unsure.
+- [ ] I use kind instructions.
+- [ ] I wait for my friend.
+- [ ] I draw how to help.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
 ---
 
-*Worksheet on Instructions (Social). Central topic: Instructions. Main technology area: Listening and clear communication.*
+*Worksheet on Instructions (Social). Central topic: Instructions. Main technology area: Kind instructions and teamwork.*

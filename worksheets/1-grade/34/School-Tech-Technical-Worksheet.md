@@ -25,7 +25,7 @@
 
 **Do this:**
 
-1. Circle a school technology tool: Shoe · Computer.
+1. Circle a digital tool used at school: Shoe · Computer.
 
 2. Draw a computer.
 
@@ -39,7 +39,7 @@
 
 ## Part 2 – Tools at school (about 5 minutes)
 
-A mouse helps point and click. A screen shows pictures and words. Headphones help you listen quietly.
+A **mouse** helps point and click. A **screen** shows pictures and words. **Headphones** help you listen quietly.
 
 **Do this:**
 
@@ -55,11 +55,11 @@ A mouse helps point and click. A screen shows pictures and words. Headphones hel
 
 ## Part 3 – Learning with sound (about 5 minutes)
 
-Headphones can help keep the room quiet. Keep sound at a comfortable level. Ask a teacher if you need headphones.
+Headphones can help keep the room quiet. Keep sound low. Ask a teacher for help choosing a safe sound level.
 
 **Do this:**
 
-1. Circle a safe choice: Turn the sound up loudly · Ask a teacher for headphones.
+1. Circle a safe choice: Turn the sound very loud · Ask a teacher for help with sound.
 
 2. Draw headphones beside a tablet.
 

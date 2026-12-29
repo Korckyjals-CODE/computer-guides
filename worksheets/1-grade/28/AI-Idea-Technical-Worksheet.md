@@ -21,11 +21,11 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **AI** means artificial intelligence. Some computer tools use examples to find patterns, such as shapes.
+**What you will learn:** **AI** means artificial intelligence. Some AI tools learn from many examples, like pictures of circles and squares. They can guess groups for new pictures.
 
 **Do this:**
 
-1. Circle a tool that uses AI: App trained on examples to group photos by shape · Paper ruler.
+1. Circle a tool that uses AI: App that learned from pictures to group shapes · Paper ruler.
 
 2. Draw a circle.
 
@@ -39,7 +39,7 @@
 
 ## Part 2 – Find shapes (about 5 minutes)
 
-A tool can use pictures of circles and squares to sort new pictures.
+A tool can learn from pictures of circles and squares. It can then guess where to put a new picture. A round plate fits with circles.
 
 **Do this:**
 
@@ -58,7 +58,7 @@ A tool can use pictures of circles and squares to sort new pictures.
 
 ## Part 3 – Sort pictures (about 5 minutes)
 
-A photo tool groups pictures by shape. It places round things in group A and square things in group B.
+Pretend we are the tool. Put pictures that look like circles in group A. Put pictures that look like squares in group B. Real AI guesses after learning from examples.
 
 **Do this:**
 
@@ -81,7 +81,7 @@ A tool may put a picture in the wrong group. People can check its work.
 
 1. A round plate is placed with squares. Circle the correct group: Squares · Circles.
 
-2. Draw the plate in the right group.
+2. Draw two circles in one group and two squares in another. Add the plate to the circle group.
 
    ```
    +-------------------------------------------+
@@ -98,7 +98,7 @@ An AI tool may use examples to find a pattern.
 
 **Do this:**
 
-1. Draw a tool that sorts pictures of fruit into two groups: apples and bananas. Show one example for each group.
+1. Draw two groups of pictures: apples and bananas. Draw two apples in one box and two bananas in the other. These are examples for a pretend AI tool.
 
    ```
    +-------------------------------------------+
@@ -108,9 +108,7 @@ An AI tool may use examples to find a pattern.
    +-------------------------------------------+
    ```
 
-2. Who can check its work?
-
-   _________________________
+2. Circle who can check its guesses: A person · Nobody.
 
 ---
 
@@ -122,8 +120,10 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can recognize examples.
 - [ ] I can match pictures to groups.
 - [ ] I know AI can make mistakes.
-- [ ] I can draw an AI tool.
+- [ ] I can draw examples for an AI tool.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on AI Idea (Technical). Central topic: AI Idea. Main technology area: Artificial intelligence.*

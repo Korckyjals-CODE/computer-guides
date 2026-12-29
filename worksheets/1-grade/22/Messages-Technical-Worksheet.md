@@ -21,11 +21,11 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **message** tells someone something. It may use words, sounds or pictures. A sender makes the message. A receiver gets it.
+**What you will learn:** A **message** tells someone something. It may use words, sounds or pictures. A **sender** sends the message. A **receiver** gets it.
 
 **Do this:**
 
-1. Circle a message: A greeting · A closed empty box.
+1. Circle a message: A picture that says hello · A closed empty box.
 
 2. Draw a greeting.
 
@@ -39,7 +39,7 @@
 
 ## Part 2 – Who sends it? (about 5 minutes)
 
-A sender makes and sends a message. The receiver gets it. A computer can help move the message.
+The **sender** sends a message. The **receiver** gets it. Example: a child sends a picture to a teacher. The child is the sender.
 
 **Do this:**
 
@@ -49,7 +49,7 @@ A sender makes and sends a message. The receiver gets it. A computer can help mo
    | --- | --- |
    | A teacher sends a picture to a class | Teacher · Class |
    | A child sends a drawing to a parent | Parent · Child |
-   | A friend sends a hello | Friend · Door |
+   | A friend says hello to a child | Friend · Child |
 
 ---
 
@@ -77,7 +77,7 @@ First a person makes a message. Next it is sent. Finally the receiver can see it
 
 **Do this:**
 
-1. Number the beginning, middle and end.
+1. Write 1 for first, 2 for next, and 3 for last.
 
    | Step | Number |
    | --- | --- |
@@ -93,7 +93,7 @@ A picture and an arrow can show who sends a message and who gets it. The arrow s
 
 **Do this:**
 
-1. Draw one child sending a star to another child. Draw an arrow going from sender to receiver.
+1. Draw two children. Draw a star by the first child. Draw an arrow from the star to the other child.
 
    ```
    +-------------------------------------------+
@@ -115,9 +115,11 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can find the sender.
 - [ ] I can find the receiver.
 - [ ] I can identify a picture message.
-- [ ] I can check a message.
+- [ ] I can put message steps in order.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 ---
 
