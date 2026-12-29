@@ -89,7 +89,7 @@ Draw the teacher you ask.
 
 Showing the work on your screen is different from sending it online. Ask a teacher before sending.
 
-**Do this:** Draw a picture on your screen. Circle what to do before sending it online.
+**Do this:** Draw a computer screen with a picture inside. Circle what to do before sending it online.
 
 - Send without asking
 - Ask teacher
