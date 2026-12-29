@@ -35,7 +35,7 @@
 
 ## Part 2 – Clear and short (about 5 minutes)
 
-A good name has **two or three words**. It should say the topic. Very long names are hard to read.
+A good name is often short, but may need more words to describe the file clearly. It should say the topic. Very long names are hard to read.
 
 **Real-life scenario:** Lena names her file “my very very long homework about plants that I did on Monday afternoon”.
 
@@ -58,7 +58,7 @@ _________________________________________
 
 The best names tell the **topic** and sometimes the **date** or number. Example: Volcano-Report-1.
 
-**Real-life scenario:** Two files are called Report and Report-final. Which one is the volcano report?
+**Real-life scenario:** Two files are called Report and Report-final. The names do not tell us which is the volcano report.
 
 **Critical thinking:** How could the names say more?
 
@@ -68,7 +68,7 @@ _________________________________________
 
 **Do this:** Fill in what can go in a name.
 
-| Name part | Example |
+| Example | Name part |
 |---|---|
 | Volcano | _____ |
 | 2026-11-30 | _____ |
@@ -78,7 +78,7 @@ _________________________________________
 
 ## Part 4 – Fix the name (about 5 minutes)
 
-A name can be improved. Take away extra words, add the topic, and avoid spaces if you can. Use a dash.
+A name can be improved. Take away extra words, add the topic, and use a consistent style such as dashes between words. Spaces can also be allowed.
 
 **Real-life scenario:** A file named “new new new” holds a picture of a bridge.
 
@@ -106,7 +106,9 @@ Good names describe what something contains without unnecessary words. Consisten
 (Draw here)
 ```
 
-Write which name is your best.
+Write which name is clearest and why.
+
+_________________________
 
 _________________________
 

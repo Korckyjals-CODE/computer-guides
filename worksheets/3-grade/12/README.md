@@ -1,40 +1,29 @@
-# Typing Logic – Worksheets (Grade 3, Week 12)
+# Typing Logic – Grade 3, Week 12
 
-## For the teacher
-
-- **Use:** Use these worksheets **whenever** the topic of typing logic fits your curriculum. They are self-contained learning activities, not tied to a specific computer project.
-- **Format:** Students work **offline**, with **pen and paper** (and color pencils if you like). No computer or internet needed.
-- **Time:** About **25 minutes** per worksheet. Each part has a suggested time (roughly 3–6 minutes) so students can pace themselves.
-- **Guidance:** The text is written so that students can complete it **on their own**; no teacher guidance is required during the activity.
-- **Standalone value:** Each worksheet teaches on its own. No computer project is required; optional hands-on activities may complement them if you choose.
-
-## Files
-
-### Worksheet 1 – Technical
-
-- **Typing-Logic-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Typing-Logic-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
-- **Typing-Logic-Technical-Worksheet.pdf** — Print-ready PDF (exported from the HTML).
-
-### Worksheet 2 – Social
-
-- **Typing-Logic-Social-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Typing-Logic-Social-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+**Use:** Whenever the topic is taught, in two independent sessions. **Format:** Offline, pen and paper; about 25 minutes per worksheet. **Guidance:** Self-guided and self-contained, not tied to a computer project. Print on Letter paper without browser headers or footers.
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
+- I know **typing logic** means having a plan when I type.
+- I put **spaces** between words.
+- I can use **Shift** for a capital letter.
+- I fix mistakes **carefully**, one at a time.
+- I can plan a short sentence before typing.
 
-- Explain **typing logic** as a plan for clear text.
-- Use **spaces** between words correctly.
-- Use **Shift** for capitals.
-- Fix typos carefully, one at a time.
-- Plan a short sentence before typing.
+### Social
+- I know clear typing helps **readers**.
+- I can be a **patient** typing partner.
+- I give **kind** feedback on typos.
+- I check shared text before the class sees it.
+- I can make a short tip card.
 
-### Social worksheet
+## Files
 
-- Support a typing partner with **patience**.
-- Give **kind** feedback on typos.
-- Check shared text for readability.
-- Take responsibility for group writing quality.
-- Create a class tip card.
+HTML: browser printing; MD: editable source text; technical PDF: print-ready Letter format.
+
+- `Typing-Logic-Social-Worksheet.html`
+- `Typing-Logic-Social-Worksheet.md`
+- `Typing-Logic-Technical-Worksheet.html`
+- `Typing-Logic-Technical-Worksheet.md`
+- `Typing-Logic-Technical-Worksheet.pdf`

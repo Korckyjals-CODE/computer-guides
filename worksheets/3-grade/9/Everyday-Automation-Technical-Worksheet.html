@@ -1,282 +1,47 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Everyday Automation: Technical Worksheet – Grade 3</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      max-width: 700px;
-      margin: 0 auto;
-      padding: 1rem 1.5rem;
-      color: #1a1a1a;
-      line-height: 1.5;
-      background: #fff;
-    }
-    h1 {
-      font-size: 1.5rem;
-      color: #2d7a4a;
-      border-bottom: 3px solid #2d7a4a;
-      padding-bottom: 0.25rem;
-      margin-top: 0;
-    }
-    .subtitle {
-      font-size: 0.9rem;
-      color: #555;
-      margin-bottom: 1.5rem;
-    }
-    h2 {
-      font-size: 1.1rem;
-      color: #2d7a4a;
-      margin-top: 1.5rem;
-      margin-bottom: 0.5rem;
-    }
-    .time { font-size: 0.85rem; color: #666; margin-bottom: 0.5rem; }
-    .intro-box {
-      background: #e8f5e9;
-      border-left: 4px solid #2d7a4a;
-      padding: 0.75rem 1rem;
-      margin: 1rem 0;
-    }
-    .part {
-      page-break-inside: avoid;
-      break-inside: avoid;
-    }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 0.75rem 0;
-      font-size: 0.95rem;
-    }
-    th, td {
-      border: 1px solid #bbb;
-      padding: 0.4rem 0.6rem;
-      text-align: left;
-      vertical-align: top;
-    }
-    th { background: #e8f5e9; }
-    .fill-line {
-      border-bottom: 1px solid #999;
-      min-height: 1.4em;
-      display: block;
-    }
-    .scenario-box {
-      background: #f5f5f5;
-      border-left: 3px solid #2d7a4a;
-      padding: 0.5rem 1rem;
-      margin: 0.75rem 0;
-      font-size: 0.95rem;
-    }
-    .sketch-box {
-      border: 2px solid #999;
-      min-height: 120px;
-      margin: 0.5rem 0;
-      background: #fafafa;
-    }
-    .checklist { list-style: none; padding-left: 0; }
-    .checklist li { margin: 0.4rem 0; }
-    .student-info {
-      display: grid;
-      grid-template-columns: auto 1fr;
-      gap: 0.35rem 1.5rem;
-      align-items: baseline;
-      margin-bottom: 1.25rem;
-      padding: 0.75rem 1rem;
-      background: #f5f5f5;
-      border-radius: 4px;
-      font-size: 0.95rem;
-    }
-    .student-info span.fill-line { min-width: 120px; }
-    .footer {
-      margin-top: 2rem;
-      font-size: 0.8rem;
-      color: #666;
-      page-break-before: avoid;
-      break-before: avoid;
-    }
-    @page { size: letter; margin: 0.5in; }
-    @media print {
-      body { padding: 0.5rem; }
-      h2 { page-break-after: avoid; }
-      .intro-box {
-        -webkit-print-color-adjust: exact;
-        print-color-adjust: exact;
-        page-break-inside: avoid;
-        break-inside: avoid;
-      }
-      .part { page-break-inside: avoid; break-inside: avoid; }
-      .scenario-box { page-break-inside: avoid; break-inside: avoid; }
-      .sketch-box {
-        page-break-inside: avoid;
-        break-inside: avoid;
-        -webkit-print-color-adjust: exact;
-        print-color-adjust: exact;
-      }
-      table {
-        -webkit-print-color-adjust: exact;
-        print-color-adjust: exact;
-        page-break-inside: avoid;
-        break-inside: avoid;
-      }
-      .checklist-wrapper { page-break-inside: avoid; break-inside: avoid; }
-    }
-  </style>
-</head>
-<body>
-
-  <h1>Everyday Automation: Technical Worksheet</h1>
-  <p class="subtitle"><strong>Grade 3 · Worksheet · About 25 minutes</strong><br>
-  Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.</p>
-
-  <div class="student-info">
-    <strong>Name:</strong>
-    <span class="fill-line"></span>
-    <strong>Grade/Section:</strong>
-    <span class="fill-line"></span>
-    <strong>Date:</strong>
-    <span class="fill-line"></span>
-  </div>
-
-  <div class="intro-box">
-    <strong>How to use this worksheet</strong>
-    <ul style="margin: 0.25rem 0 0 1rem; padding: 0;">
-      <li>Do the parts <strong>in order</strong> from top to bottom.</li>
-      <li>Each part has a <strong>time</strong> so you know how long to spend.</li>
-      <li>Read every instruction before you write. You can do this on your own.</li>
-    </ul>
-  </div>
-
-  <div class="part">
-    <h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2>
-    <p><strong>What you will learn:</strong> <strong>Automation</strong> means a machine follows a set of <strong>steps</strong> after something starts it. A person does not do every step. In this worksheet you will learn what a <strong>trigger</strong> is, how the steps repeat, and how a simple automatic machine has a start, a job, and a stop.</p>
-    <p><strong>Do this:</strong></p>
-    <ol>
-      <li><strong>Have you used a machine that keeps working after you press one button?</strong> Circle: Yes or No</li>
-      <li><strong>Name one machine</strong> at home or at school that does a job by itself.<br>
-        <span class="fill-line"></span></li>
-    </ol>
-  </div>
-  <div class="part">
-    <h2>Part 2 – What starts the machine <span class="time">(about 5 minutes)</span></h2>
-    <p>A <strong>trigger</strong> is what starts the machine. It can be a button, a timer, or something the machine notices, like a person walking near a door. <strong>Steps</strong> are the actions the machine does in order. On a washing machine, the trigger is the start button. The steps are fill, wash, rinse, and spin. The machine stops when the last step is done.</p>
-    <div class="scenario-box">
-      <strong>Real-life scenario:</strong> You put a slice of bread in a toaster and push the lever down. The toaster heats the bread. Then it pops the bread up. You did not hold the bread over the heat.
-    </div>
-    <p><strong>Discuss with a partner or reflect in writing:</strong> What is the trigger on the toaster? What is one step the toaster does without you?</p>
-    <p><span class="fill-line"></span></p>
-    <p><strong>Do this:</strong> Use the word bank. Write one trigger and one step for each machine.</p>
-    <p><strong>Word bank:</strong> <em>Press start</em> · <em>Set the time</em> · <em>Walk near it</em> · <em>Washes dishes</em> · <em>Heats food</em> · <em>Slides open</em></p>
-    <table>
-      <thead>
-        <tr>
-          <th>Machine</th>
-          <th>Trigger (what starts it)</th>
-          <th>One step it does alone</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Dishwasher</td>
-          <td><span class="fill-line"></span></td>
-          <td><span class="fill-line"></span></td>
-        </tr>
-        <tr>
-          <td>Microwave</td>
-          <td><span class="fill-line"></span></td>
-          <td><span class="fill-line"></span></td>
-        </tr>
-        <tr>
-          <td>Automatic school door</td>
-          <td><span class="fill-line"></span></td>
-          <td><span class="fill-line"></span></td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-  <div class="part">
-    <h2>Part 3 – The same steps, again and again <span class="time">(about 5 minutes)</span></h2>
-    <p><strong>Repeat</strong> means the machine does the same steps the next time you trigger it. It does not forget the order and it does not get tired. A person sorting crayons may slow down. A machine that sorts blocks can do the same sort every time, as long as it is working.</p>
-    <div class="scenario-box">
-      <strong>Real-life scenario:</strong> A library has a machine that drops returned books into bins, one book after another. Each book follows the same path.
-    </div>
-    <p><strong>Discuss with a partner or reflect in writing:</strong> Why is repeating the same steps useful for a boring job? Name one job you would still want a person to do.</p>
-    <p><span class="fill-line"></span></p>
-    <p><strong>Do this:</strong></p>
-    <ol>
-      <li>A machine folds 8 shirts in 4 minutes. A person folds 8 shirts in 12 minutes. <strong>Circle</strong> who is faster for this job: The machine or The person</li>
-      <li>The machine stops in the middle of a load. <strong>Circle</strong> who should check it: The machine by itself or A person</li>
-    </ol>
-  </div>
-  <div class="part">
-    <h2>Part 4 – Start, job, and stop <span class="time">(about 5 minutes)</span></h2>
-    <p>A simple automatic machine has three ideas. The <strong>trigger</strong> starts it. The <strong>job</strong> is the work it does. The <strong>stop</strong> is how it knows the work is finished. A stop can be a beep, a door that closes, or a timer that reaches zero.</p>
-    <p><strong>Critical thinking:</strong> What could go wrong if a machine has a job but no stop? Write one sentence.</p>
-    <p><span class="fill-line"></span></p>
-    <p><strong>Do this:</strong> Write <strong>Trigger</strong>, <strong>Job</strong>, or <strong>Stop</strong> for each line.</p>
-    <table>
-      <thead>
-        <tr>
-          <th>What happens</th>
-          <th>Trigger, Job, or Stop?</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>You press Start on the dishwasher</td>
-          <td><span class="fill-line"></span></td>
-        </tr>
-        <tr>
-          <td>The dishwasher sprays water on the plates</td>
-          <td><span class="fill-line"></span></td>
-        </tr>
-        <tr>
-          <td>The dishwasher beeps when the cycle ends</td>
-          <td><span class="fill-line"></span></td>
-        </tr>
-        <tr>
-          <td>You walk near the school door</td>
-          <td><span class="fill-line"></span></td>
-        </tr>
-        <tr>
-          <td>The door slides open</td>
-          <td><span class="fill-line"></span></td>
-        </tr>
-        <tr>
-          <td>The door closes after a few seconds</td>
-          <td><span class="fill-line"></span></td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-  <div class="part">
-    <h2>Part 5 – Plan a classroom helper <span class="time">(about 5 minutes)</span></h2>
-    <p>You can describe an automatic machine even before anyone builds it. Say what starts it, what job it repeats, and how it stops.</p>
-    <p><strong>Do this:</strong></p>
-    <ol>
-      <li><strong>Draw a machine</strong> that could help in your classroom. In your drawing, label three parts: <strong>trigger</strong>, <strong>job</strong>, and <strong>stop</strong>.</li>
-    </ol>
-    <div class="sketch-box"></div>
-    <ol start="2">
-      <li><strong>Write one sentence.</strong> What repeated job does your machine do?<br>
-        <span class="fill-line"></span></li>
-    </ol>
-  </div>
-  <div class="part checklist-wrapper">
-    <h2>Part 6 – Check what you learned <span class="time">(about 2 minutes)</span></h2>
-    <p><strong>Checklist.</strong> Put a ✓ in the box when it is true for you.</p>
-    <ul class="checklist">
-      <li>□ I can explain <strong>automation</strong>: a machine follows steps after something starts it.</li>
-      <li>□ I can name a <strong>trigger</strong> and a <strong>step</strong> for a real machine.</li>
-      <li>□ I know that <strong>repeat</strong> means the machine can do the same steps again.</li>
-      <li>□ I can label <strong>trigger</strong>, <strong>job</strong>, and <strong>stop</strong>.</li>
-      <li>□ I can plan a simple classroom machine with those three parts.</li>
-    </ul>
-    <p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p>
-  </div>
-
-  <p class="footer">Worksheet on Everyday Automation (Technical). Central topic: Everyday automation. Main technology area: Automation and systems.</p>
-
-</body>
-</html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Everyday Automation: Technical Worksheet – 3</title><style>:root{--theme:#2d7a4a;--tint:#e3efe7}
+* {box-sizing:border-box}
+body {font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;max-width:700px;margin:0 auto;padding:1rem 1.5rem;color:#1a1a1a;line-height:1.5;background:#fff}
+h1 {font-size:1.5rem;color:var(--theme);border-bottom:3px solid var(--theme);padding-bottom:.25rem;margin:0 0 .4rem}
+.subtitle {font-size:.9rem;color:#555;margin:0 0 .75rem}
+h2 {font-size:1.1rem;color:var(--theme);margin:1rem 0 .45rem}
+.time {font-size:.85rem;font-weight:normal;color:#666}
+.intro-box {background:var(--tint);border-left:4px solid var(--theme);padding:.55rem .85rem;margin:.7rem 0}
+.intro-box ul {margin:.25rem 0 0 1.1rem;padding:0}
+.part {page-break-inside:avoid;break-inside:avoid}
+p {margin:.35rem 0 .6rem}
+ol {margin:.3rem 0 .6rem;padding-left:1.5rem}
+ol li {margin:.35rem 0 .55rem}
+table {width:100%;border-collapse:collapse;margin:.55rem 0;font-size:.95rem;page-break-inside:avoid;break-inside:avoid}
+th,td {border:1px solid #bbb;padding:.4rem .55rem;text-align:left;vertical-align:top}
+th {background:var(--tint)}
+td:has(.fill-line) {min-width:6rem}
+.fill-line {display:block;border-bottom:1px solid #999;min-height:1.65em;margin:.25rem 0}
+.sketch-box {border:2px solid #999;min-height:225px;margin:.5rem 0;background:#fafafa}
+.mini-sketch {min-height:78px;}
+.scenario-box {border-left:3px solid var(--theme);background:#f5f5f5;padding:.45rem .8rem;margin:.55rem 0}
+.student-info {display:grid;grid-template-columns:auto 1fr;gap:.15rem 1rem;align-items:baseline;margin:.65rem 0;padding:.5rem .8rem;background:#f5f5f5;border-radius:4px;font-size:.95rem}
+.student-info .fill-line {margin:0;min-height:1.3em}
+.checklist {list-style:none;padding-left:0;margin:.35rem 0}
+.checklist li {margin:.35rem 0}
+.footer {margin-top:.9rem;font-size:.8rem;color:#666;page-break-before:avoid;break-before:avoid}
+.sheet {margin:0 auto}
+.picto-row {display:flex;gap:.6rem;margin:.5rem 0;align-items:stretch;break-inside:avoid}
+.choice {flex:1;min-width:0;border:2px solid #aaa;border-radius:6px;text-align:center;padding:.4rem .25rem;background:white}
+.choice svg {width:72px;height:72px;stroke:var(--theme);fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.choice .label {display:block;font-weight:600;font-size:1rem}
+.big-circle {display:inline-block;width:1.2em;height:1.2em;border:2px solid var(--theme);border-radius:50%;vertical-align:middle}
+.adapted .sketch-box {min-height:230px}
+.adapted h2 {margin:.7rem 0 .4rem}
+@page {size:letter;margin:.5in}
+@media print {body{padding:.5rem} .sheet:first-child{line-height:1.38} .sheet:first-child h2{margin:.65rem 0 .35rem} .sheet:first-child .subtitle{margin-bottom:.4rem} .sheet:first-child .student-info{padding:.35rem .6rem;margin:.4rem 0} .sheet:first-child .intro-box{padding:.4rem .65rem;margin:.45rem 0} .sheet:first-child p{margin:.25rem 0 .45rem} .sheet:first-child ol{margin:.2rem 0 .35rem} .sheet:first-child ol li{margin:.2rem 0 .35rem} .sheet:first-child .fill-line{min-height:1.35em;margin:.12rem 0} .sheet:first-child th,.sheet:first-child td{padding:.28rem .45rem} .sheet:first-child table{margin:.35rem 0} .sheet:not(:last-child){break-after:page;page-break-after:always} h2{break-after:avoid;page-break-after:avoid} .intro-box,table,.part,.scenario-box,.sketch-box,.checklist-wrapper,.picto-row{break-inside:avoid;page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+@media screen and (max-width:480px){.part table{table-layout:fixed}.part table th,.part table td{min-width:0;overflow-wrap:anywhere;padding:.3rem}.part table td:has(.fill-line){min-width:0}}
+</style></head><body>
+<div class="sheet"><h1>Everyday Automation: Technical Worksheet</h1><p class="subtitle"><strong>Grade 3 · Worksheet · About 25 minutes</strong><br>Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.</p><div class="student-info"><strong>Name:</strong><span class="fill-line"></span><strong>Grade/Section:</strong><span class="fill-line"></span><strong>Date:</strong><span class="fill-line"></span></div><div class="intro-box"><strong>How to use this worksheet</strong><ul><li>Do the parts <strong>in order</strong> from top to bottom.</li><li>Each part has a <strong>time</strong> so you know how long to spend.</li><li>Read every instruction before you write. You can do this on your own.</li></ul></div><section class="part"><h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2><p><strong>What you will learn:</strong> <strong>Automation</strong> means a machine follows steps after something starts it, without a person doing every step. A washing machine runs a cycle after someone presses Start.</p><p><strong>Do this:</strong></p><ol><li>Write another example of a machine that runs steps after being started, or use the washing machine example and name a step it does.<span class="fill-line"></span><span class="fill-line"></span></li></ol></section>
+<section class="part"><h2>Part 2 – What starts a machine <span class="time">(about 5 minutes)</span></h2><p>A <strong>trigger</strong> is what starts an automatic action. It may be a button, timer, or sensor that detects movement. In these examples, a dishwasher washes dishes after Start is pressed, a microwave heats food after its timer is set and Start is pressed, and a door opens when a sensor detects someone approaching.</p><p><strong>Do this:</strong></p><ol><li>Complete the table with the trigger and one automatic step.<table><thead><tr><th scope="col">Machine</th><th scope="col">Trigger</th><th scope="col">Automatic step</th></tr></thead><tbody><tr><td>Dishwasher</td><td><span class="fill-line"></span></td><td><span class="fill-line"></span></td></tr><tr><td>Microwave</td><td><span class="fill-line"></span></td><td><span class="fill-line"></span></td></tr><tr><td>Automatic door</td><td><span class="fill-line"></span></td><td><span class="fill-line"></span></td></tr></tbody></table></li></ol></section>
+</div>
+<div class="sheet"><section class="part"><h2>Part 3 – Repeat a job <span class="time">(about 5 minutes)</span></h2><p>A machine may <strong>repeat</strong> its set steps after each trigger as long as it works correctly. If a machine stops unexpectedly, stop using it and ask a trusted adult for help. Do not try to repair it yourself. In a fictional test, a machine folds 8 shirts in 4 minutes; a person folds 8 shirts in 12 minutes.</p><p><strong>Do this:</strong></p><ol><li>Circle who was faster in this test: A person · The machine.</li><li>Write how many minutes faster it was.<span class="fill-line"></span></li><li>If the machine stops unexpectedly, write who should check it and one safe action for a learner.<span class="fill-line"></span><span class="fill-line"></span></li></ol></section>
+<section class="part"><h2>Part 4 – Start, job, and stop <span class="time">(about 5 minutes)</span></h2><p>The trigger starts a task, the <strong>job</strong> is what the machine does, and a <strong>stop condition</strong> tells it when to end the task. A beep may tell people that a cycle has ended; it does not necessarily cause the cycle to end. In this fictional door, a sensor triggers opening; it stays open while someone is in the way, then closes once the way is clear.</p><p><strong>Do this:</strong></p><ol><li>Label Trigger, Job or Stop condition for each event.<table><thead><tr><th scope="col">Event</th><th scope="col" style="width:35%">Label</th></tr></thead><tbody><tr><td>Sensor detects a person approaching</td><td><span class="fill-line"></span></td></tr><tr><td>Door opens</td><td><span class="fill-line"></span></td></tr><tr><td>Way is clear and the open time ends</td><td><span class="fill-line"></span></td></tr></tbody></table></li><li>Why is a safe stop condition important?<span class="fill-line"></span></li></ol></section>
+</div>
+<div class="sheet"><section class="part"><h2>Part 5 – Plan a classroom helper <span class="time">(about 5 minutes)</span></h2><p>An automatic helper needs a trigger, a job and a stop condition. Example: a timer reaches a planned time (trigger), plays one reminder sound (job), and stops when the sound ends (stop condition). Model it on paper with boxes and arrows, without building it.</p><p><strong>Do this:</strong></p><ol><li>Draw a paper model of a pretend automatic classroom reminder. Show its trigger, job and stop condition. Use a different reminder from the example.<div class="sketch-box"></div></li><li>Write the repeated job it performs.<span class="fill-line"></span></li></ol></section>
+<section class="part checklist-wrapper"><h2>Part 6 – Check what you learned <span class="time">(about 2 minutes)</span></h2><p>Put a ✓ in the box when the statement is true for you.</p><ul class="checklist"><li>□ I can explain automation and a trigger.</li><li>□ I can identify automatic steps.</li><li>□ I can compare repeated jobs.</li><li>□ I can explain a safe stop condition.</li><li>□ I can plan an automatic helper.</li></ul><p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p><p class="footer">Worksheet on Everyday Automation (Technical). Central topic: Everyday Automation. Main technology area: Automation and systems.</p></section></div></body></html>

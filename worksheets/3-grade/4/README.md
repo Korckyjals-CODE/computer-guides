@@ -5,10 +5,10 @@
 ## Learning objectives
 
 ### Technical
-- I can describe autosave and manual saving.
-- I can explain unique filenames.
+- I can put manual saving steps in a safe order.
+- I can choose different names for versions.
 - I can check before deleting.
-- I can recover from a simple mistake.
+- I can explain how to seek help recovering a file.
 - I can plan a careful file routine.
 
 ### Social

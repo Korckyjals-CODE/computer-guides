@@ -35,7 +35,7 @@
 
 ## Part 2 – Names that help everyone (about 5 minutes)
 
-If a class folder has clear names, a substitute teacher can find anything. This saves time.
+If a class folder has clear names, a substitute teacher can find work more easily. This saves time.
 
 **Real-life scenario:** The teacher is away. The substitute cannot find the homework files.
 
@@ -48,7 +48,7 @@ _________________________________________
 | Choice | Result |
 |---|---|
 | Clear names | Helps · Does not help |
-| Secret codes | Helps · Does not help |
+| Unexplained codes | Helps · Does not help |
 | Topic in the name | Helps · Does not help |
 | Names like “thing” | Helps · Does not help |
 
@@ -56,7 +56,7 @@ _________________________________________
 
 ## Part 3 – Being kind in names (about 5 minutes)
 
-Names on shared files should be **respectful**. No jokes about others or mean words.
+Names on shared files should be **respectful**. Use the topic instead of jokes, insults or private details such as a home address.
 
 **Real-life scenario:** A file called “Sam is silly” is in the class folder.
 
@@ -106,7 +106,7 @@ Respectful, clear names help other people find work without revealing private in
 (Draw here)
 ```
 
-Write your favorite tip.
+Write one example of a clear, respectful file name.
 
 _________________________
 

@@ -37,9 +37,11 @@ Each person may have interests or skills they want to develop. Ask what they wou
 
 **Do this:**
 
-1. Circle a fair approach: Choose roles by stereotypes · Ask interests and rotate learning opportunities.
+1. Circle a fair approach: Choose roles by guessing what people can do from their gender · Ask interests and take turns.
 
 2. Explain why rotating roles may help learners.
+
+   _________________________
 
    _________________________
 
@@ -47,7 +49,7 @@ Each person may have interests or skills they want to develop. Ask what they wou
 
 ## Part 3 – Communicate clearly (about 5 minutes)
 
-A team member can tell others what they completed, what needs work and what support is needed. A handoff happens when one member passes work to another. Clear communication helps the next role begin.
+A team member can tell others what they completed, what needs work and what support is needed. A **handoff** happens when one member passes work to another. Clear communication helps the next role begin.
 
 **Do this:**
 
@@ -77,15 +79,17 @@ A task may be unfinished for many reasons. Ask what happened and consider how to
 
    _________________________
 
+   _________________________
+
 ---
 
 ## Part 5 – Supportive team plan (about 5 minutes)
 
-A fictional group builds a paper classroom menu. The group wants clear roles, fair turns and a chance for everyone to practice.
+A fictional group makes a paper class announcement. The writer has finished the text, the illustrator is missing a picture and the checker needs both.
 
 **Do this:**
 
-1. Draw a plan with three roles and one task for each. Add a way to share updates and rotate responsibilities.
+1. Draw a three-role plan showing how the writer shares the text, how the illustrator gets help, and how the checker reports what is missing. Show how they could swap roles next time.
 
    ```
    +-------------------------------------------+
@@ -95,7 +99,7 @@ A fictional group builds a paper classroom menu. The group wants clear roles, fa
    +-------------------------------------------+
    ```
 
-2. Write one respectful feedback rule.
+2. **Feedback** is a helpful report about work. Write one rule for giving it respectfully.
 
    _________________________
 

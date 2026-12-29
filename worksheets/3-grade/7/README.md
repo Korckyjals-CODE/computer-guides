@@ -15,7 +15,7 @@
 - I can make helpful categories.
 - I can avoid unfair labels.
 - I can protect private data.
-- I can handle different needs.
+- I can choose clear, neutral category labels.
 - I can explain a category rule.
 
 ## Files

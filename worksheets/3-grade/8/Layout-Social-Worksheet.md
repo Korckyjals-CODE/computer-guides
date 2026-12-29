@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A good layout helps people read and find things. Designers think about readers, including people who need larger text or clearer pictures.
+**What you will learn:** A **layout** is how words and pictures are arranged on a page or screen. A good layout helps people read and find things. Designers think about readers, including people who need larger text or clearer pictures.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ A class poster should put the important information in a clear place. Readers sh
 
 ## Part 3 – Design for access (about 5 minutes)
 
-People may see or read information differently. Larger text, clear contrast and familiar pictures can help.
+People may see or read information differently. Larger text, clear **contrast** (a visible difference between dark and light) and familiar pictures can help.
 
 **Do this:**
 
@@ -83,11 +83,11 @@ Too many flashing decorations or crowded buttons can make important information 
 
 ## Part 5 – Design a class announcement (about 5 minutes)
 
-Imagine a poster for a fictional book fair. It needs a title, place, time and picture. Do not use private details.
+Imagine a fictional book fair at the school library from 10 a.m. to 11 a.m. Create a poster with title Book Fair, place Library, time 10–11 a.m., and a book picture. Do not use private details.
 
 **Do this:**
 
-1. Draw the poster layout with a large title and clearly separated information.
+1. Draw the poster layout using all four details with a large title and clearly separated information.
 
    ```
    +-------------------------------------------+

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **risk** is the possibility of a problem. Risky actions can expose accounts, damage devices or lead to data loss. A safeguard reduces the chance or impact of harm.
+**What you will learn:** A **risk** is a chance that something could go wrong. An **attachment** is a file sent in a message. An unknown attachment could contain a harmful program that changes files or lets someone see private information. A **safeguard** is something we do to reduce the chance of harm.
 
 **Do this:**
 
@@ -29,13 +29,15 @@
 
 2. Describe a possible harm from opening an unknown attachment.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 2 – Identify device risks (about 5 minutes)
 
-A screen lock helps limit access; a backup helps recover lost files; an official update can fix known software weaknesses.
+A **screen lock** stops people from opening a device without its secret code. A **backup** is an extra copy of work that can help if a file is lost. An **update** from a device’s real settings can fix problems in the programs it uses. Ask a trusted adult for help with updates.
 
 **Do this:**
 
@@ -45,13 +47,13 @@ A screen lock helps limit access; a backup helps recover lost files; an official
 | --- | --- |
 | File accidentally removed | _____ |
 | Unattended unlocked device | _____ |
-| Known software weakness | _____ |
+| A program has a known safety problem | _____ |
 
 ---
 
 ## Part 3 – Connection and trust (about 5 minutes)
 
-HTTPS helps protect information traveling between the browser and website. It does not prove the site is trustworthy. A lock icon may be shown by some browsers.
+Some website addresses begin with **https://**. This helps protect information as it travels between your device and the website. It does not prove the site or its owner can be trusted. Some browsers also show a lock symbol. Ask a trusted adult to check the expected address before entering information.
 
 **Do this:**
 
@@ -59,17 +61,19 @@ HTTPS helps protect information traveling between the browser and website. It do
 
 2. Write why the icon alone is not enough.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 4 – Risky requests (about 5 minutes)
 
-A surprising message asking for your password or a verification code is a warning sign. Do not follow its link. Ask a trusted adult or known official support through a known channel, not the sender.
+A password or **verification code** (a temporary secret code for signing in) should be kept private. An unexpected message asking for one is a warning sign. Do not open its link or send the code. Ask a trusted adult to help you use the real app or website instead.
 
 **Do this:**
 
-1. Choose the safer response.
+1. Circle one safer response in each row.
 
 | Situation | Circle one |
 | --- | --- |
@@ -81,11 +85,11 @@ A surprising message asking for your password or a verification code is a warnin
 
 ## Part 5 – Risk checklist (about 5 minutes)
 
-Before using a device or opening a message, consider what could go wrong and how to reduce the risk.
+A safety plan names a risky action and a different, safer action. Think about opening messages, locking a device or keeping a backup. Use examples from this sheet to make your own plan.
 
 **Do this:**
 
-1. Draw a two-column poster: three risky actions and a safer alternative for each. Use fictional examples only.
+1. Draw a two-column poster. On the left write or draw three risky actions; on the right write or draw a safer action for each one. Use invented examples only.
 
    ```
    +-------------------------------------------+
@@ -112,5 +116,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I plan safe responses.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Identify Risky Actions (Technical). Central topic: Identify Risky Actions. Main technology area: Digital risk identification.*

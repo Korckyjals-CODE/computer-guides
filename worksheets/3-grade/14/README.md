@@ -1,40 +1,29 @@
-# File Types – Worksheets (Grade 3, Week 14)
+# File Types – Grade 3, Week 14
 
-## For the teacher
-
-- **Use:** Use these worksheets **whenever** the topic of file types fits your curriculum. They are self-contained learning activities, not tied to a specific computer project.
-- **Format:** Students work **offline**, with **pen and paper** (and color pencils if you like). No computer or internet needed.
-- **Time:** About **25 minutes** per worksheet. Each part has a suggested time (roughly 3–6 minutes) so students can pace themselves.
-- **Guidance:** The text is written so that students can complete it **on their own**; no teacher guidance is required during the activity.
-- **Standalone value:** Each worksheet teaches on its own. No computer project is required; optional hands-on activities may complement them if you choose.
-
-## Files
-
-### Worksheet 1 – Technical
-
-- **File-Types-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **File-Types-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
-- **File-Types-Technical-Worksheet.pdf** — Print-ready PDF (exported from the HTML).
-
-### Worksheet 2 – Social
-
-- **File-Types-Social-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **File-Types-Social-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+**Use:** Whenever the topic is taught, in two independent sessions. **Format:** Offline, pen and paper; about 25 minutes per worksheet. **Guidance:** Self-guided and self-contained, not tied to a computer project. Print on Letter paper without browser headers or footers.
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
+- I know file **types**.
+- I know what an **extension** is.
+- I can name **.jpg**, **.mp3**, **.docx**.
+- I can choose a type for a job.
+- I do not change extensions by accident.
 
-- File **types**.
-- What an **extension** is.
-- Name **.jpg**, **.mp3**, **.docx**.
-- Choose a type for a job.
-- Do not change extensions by accident.
+### Social
+- I choose types others can **open**.
+- I ask an adult about **unexpected** files.
+- I know to ask permission before using others’ work.
+- I give **credit**.
+- I share files kindly.
 
-### Social worksheet
+## Files
 
-- Choose types others can **open**.
-- Open files only from **trusted** people.
-- **ask** an adult if unsure.
-- Give **credit**.
-- Share files kindly.
+HTML: browser printing; MD: editable source text; technical PDF: print-ready Letter format.
+
+- `File-Types-Social-Worksheet.html`
+- `File-Types-Social-Worksheet.md`
+- `File-Types-Technical-Worksheet.html`
+- `File-Types-Technical-Worksheet.md`
+- `File-Types-Technical-Worksheet.pdf`

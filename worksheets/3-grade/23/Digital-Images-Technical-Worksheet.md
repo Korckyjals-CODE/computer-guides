@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **digital image** is a picture stored as data. A common kind of image is made of tiny colored squares called pixels. A screen shows many pixels together.
+**What you will learn:** A **digital image** is a picture stored on a device. A common type of image is made of tiny colored squares called **pixels**. Many pixels together can form a picture on a screen.
 
 **Do this:**
 
@@ -39,7 +39,7 @@
 
 ## Part 2 – Read a grid (about 5 minutes)
 
-A grid has rows across and columns down. A coordinate can name a cell by row and column. For example, B means column B; 2 means row 2.
+A **grid** has rows going across and columns going down. A **cell** is one box in the grid. A **coordinate** names one cell. B2 means column B, row 2. Find that box where the column and row meet.
 
 | Row | A | B | C |
 | --- | --- | --- | --- |
@@ -53,23 +53,25 @@ A grid has rows across and columns down. A coordinate can name a cell by row and
 
 2. How many squares are shaded?
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 3 – Make an image (about 5 minutes)
 
-A pixel picture can use one value for light and one for dark. A pattern of values tells which cells to shade.
+A pixel picture can use blank squares for light and shaded squares for dark. Shading a pattern of cells makes a shape. For this task, use the provided grid.
 
 **Do this:**
 
-1. Draw a 3 by 3 grid. Shade the top row and the middle square of each of the next two rows to make a T shape.
+1. Shade the top row and the middle square of each of the next two rows of the 3 by 3 grid below. You will make a T shape.
 
-   ```
-   +-------------------------------------------+
-   |                                           |
-   +-------------------------------------------+
-   ```
+   | Row | A | B | C |
+   | --- | --- | --- | --- |
+   | 1 | _____ | _____ | _____ |
+   | 2 | _____ | _____ | _____ |
+   | 3 | _____ | _____ | _____ |
 
 2. Count the shaded cells.
 
@@ -83,11 +85,13 @@ An **edit** changes a picture. A copy lets you keep the original before trying a
 
 **Do this:**
 
-1. Choose the safer action: make a copy then change it · overwrite the only original without checking.
+1. Circle the safer action: Make a copy, then change the copy · Change the only saved picture without keeping a copy.
 
 2. Explain one reason to keep the original.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -97,17 +101,17 @@ Use a grid and two colors or light and dark shading. A small set of cells can ma
 
 **Do this:**
 
-1. Draw a 5 by 5 grid. Design a simple arrow, heart or other symbol by shading cells. Label rows and columns.
+1. Use the labeled 5 by 5 grid below. Shade cells to make a simple arrow, heart or other symbol.
 
-   ```
-   +-------------------------------------------+
-   |                                           |
-   |                                           |
-   |                                           |
-   +-------------------------------------------+
-   ```
+   | Row | A | B | C | D | E |
+   | --- | --- | --- | --- | --- | --- |
+   | 1 | _____ | _____ | _____ | _____ | _____ |
+   | 2 | _____ | _____ | _____ | _____ | _____ |
+   | 3 | _____ | _____ | _____ | _____ | _____ |
+   | 4 | _____ | _____ | _____ | _____ | _____ |
+   | 5 | _____ | _____ | _____ | _____ | _____ |
 
-2. Write how you could tell another person exactly which cells to shade.
+2. Write the coordinates of the shaded cells in row 1. If none are shaded in row 1, write None.
 
    _________________________
 

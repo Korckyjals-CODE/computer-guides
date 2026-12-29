@@ -51,7 +51,7 @@ A camera collects pictures. A microphone collects sound. A mouse selects things,
 
 ## Part 3 – Sensors (about 5 minutes)
 
-A sensor collects a measurement from the world, like light or motion. A touch sensor detects when a person touches the screen.
+A **sensor** detects a property or change, such as brightness or movement, and sends information to a device. A touch sensor detects when a person touches the screen.
 
 **Do this:**
 
@@ -67,7 +67,7 @@ A sensor collects a measurement from the world, like light or motion. A touch se
 
 ## Part 4 – Compare input controls (about 5 minutes)
 
-A touchpad and mouse can both move a pointer. A touchscreen sends input when touched and can also display results.
+A touchpad and mouse can both move a pointer. A physical keyboard has separate keys that may make typing a long text easier for some people. A touchscreen sends input when touched and can also display results.
 
 **Do this:**
 

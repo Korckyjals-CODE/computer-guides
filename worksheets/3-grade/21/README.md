@@ -13,10 +13,10 @@
 
 ### Social
 - I know the Internet has useful purposes.
-- I can check if information is trustworthy.
+- I can choose a trusted source and say what to check.
 - I communicate respectfully.
 - I can protect private information.
-- I can choose a balanced plan.
+- I can plan safe ways to find facts and send a message.
 
 ## Files
 

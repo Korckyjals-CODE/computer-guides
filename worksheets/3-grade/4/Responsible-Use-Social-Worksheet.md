@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Responsibility** means considering the effects of our digital actions on ourselves and others.
+**What you will learn:** **Responsible use** means considering the effects of digital actions on ourselves and others. On a shared computer, take turns, protect other people’s files and ask before changing their work.
 
 **Do this:**
 
@@ -33,7 +33,7 @@
 
 ## Part 2 – Ask about photos (about 5 minutes)
 
-People can recognize a person in a photo. Ask permission before sharing a picture of someone else.
+People can recognize a person in a photo. Ask the person and follow trusted adult or school guidance before sharing a picture of them. If they say no, do not share it.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ A message can be read many times. A joke may hurt a person who does not understa
 
 **Do this:**
 
-1. Rewrite “Your drawing is silly” as helpful feedback.
+1. A classmate’s drawing has very small labels. Rewrite “Your drawing is silly” as kind feedback about the labels.
 
    _________________________
 
@@ -61,7 +61,7 @@ A message can be read many times. A joke may hurt a person who does not understa
 
 ## Part 4 – Keep information private (about 5 minutes)
 
-A name, home address or password can reveal information about a person. A trusted adult can help decide what to share.
+A home address is private information. A **password** protects access to an account; never share it in a message, class activity or with a friend. Ask a trusted adult before sharing other personal details.
 
 **Do this:**
 
@@ -73,11 +73,11 @@ A name, home address or password can reveal information about a person. A truste
 
 ## Part 5 – Make a respectful agreement (about 5 minutes)
 
-A respectful class agreement explains how to use devices fairly and report problems without blaming a person.
+A respectful class agreement explains how to use devices fairly. If a message worries you, stop and show it to a trusted adult. Report what happened rather than blaming someone.
 
 **Do this:**
 
-1. Draw a three-rule digital kindness poster. Include a rule about sharing and a way to ask for help.
+1. Draw a three-rule digital kindness poster. Include one rule about permission, one about kind messages, and one about what to do with a troubling message.
 
    ```
    +-------------------------------------------+

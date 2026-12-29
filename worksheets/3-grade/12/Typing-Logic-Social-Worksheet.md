@@ -65,7 +65,7 @@ _________________________________________
 
 **Do this:**
 
-1. **Rewrite** a kind tip for a friend who forgot a capital at the start.
+1. **Write** a kind tip to help a friend who typed “we like art” add the first capital. Hold Shift with a letter key to type a capital.
 
    _________________________
 
@@ -79,7 +79,9 @@ Group slides and shared docs need clear typing so the whole team can use the wor
 
 **Real-life scenario:** A team poster says “Wecolme to our class”. Visitors laugh; the team feels embarrassed.
 
-**Discuss with a partner or reflect in writing:** Whose job is it to check spelling before sharing with the class?
+**Discuss with a partner or reflect in writing:** The team has a writer and a checker. What can each do before sharing the poster?
+
+_________________________________________
 
 _________________________________________
 

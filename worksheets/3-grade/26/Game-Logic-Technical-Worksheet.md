@@ -21,21 +21,23 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Game logic** is the set of rules a game uses to decide what happens. A **condition** asks whether something is true. A game can use an if–then rule: if the piece reaches the star, then the game is finished.
+**What you will learn:** **Game logic** is the set of rules a game uses to decide what happens. A **condition** is a check that can be true or false, like “Is the piece on the star?” An **if–then rule** says what to do when a condition is true: if the piece reaches the star, then stop the game.
 
 **Do this:**
 
 1. Circle a condition check: Is the piece on the star? · What color is the classroom wall?
 
-2. Write one simple if–then game rule.
+2. Write one simple rule for a made-up game. Start with If and use then to tell what happens.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 2 – Make a decision (about 5 minutes)
 
-A fictional collecting game has a rule: if a player picks up a leaf token, add 1 point; otherwise add 0. The rule checks what happened and decides whether to change the score.
+In a pretend collecting game, a **token** is an object to collect. Rule: If a player picks up a leaf token, add 1 point. If the player does anything else, add 0. The rule checks the action, then changes the score if needed.
 
 **Do this:**
 
@@ -51,7 +53,7 @@ A fictional collecting game has a rule: if a player picks up a leaf token, add 1
 
 ## Part 3 – Track the score (about 5 minutes)
 
-A game keeps values such as score and position. These values make up part of the **game state**. Start with 0 points. The actions are collect, move to an empty square, collect and collect. Use the rule in Part 2.
+A game remembers information that can change, such as the player’s score and position. That information is part of the **game state**. In the game from Part 2, start at 0 points and follow each action in order.
 
 **Do this:**
 
@@ -59,34 +61,36 @@ A game keeps values such as score and position. These values make up part of the
 
 | Action | Score after action |
 | --- | --- |
-| Collect | _____ |
+| Collect a leaf | _____ |
 | Empty square | _____ |
-| Collect | _____ |
-| Collect | _____ |
+| Collect a leaf | _____ |
+| Collect a leaf | _____ |
 
 ---
 
 ## Part 4 – Check the goal (about 5 minutes)
 
-The fictional game ends when the score reaches 3. The condition is Score = 3. A player who has only 2 points must continue.
+The made-up game ends when the score reaches 3. The goal check asks, “Is the score 3?” If yes, stop. If no, continue playing. A player with 2 points keeps playing.
 
 **Do this:**
 
 1. Circle which score means the game ends: 2 · 3.
 
-2. Think: why should a game check its goal after a score changes?
+2. Write why the game checks the score after adding a point.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 5 – Plan a logic rule (about 5 minutes)
 
-A simple diagram can show a condition and two possible results. If the player collects a leaf, add a point; if not, leave the score unchanged.
+A diagram is a drawing of steps and arrows. A question can lead to two different steps, Yes and No. After applying the point rule, check the goal: if the score is 3, stop; otherwise continue.
 
 **Do this:**
 
-1. Draw a decision diagram with the question Leaf collected? Add two arrows, Yes and No, to the correct results. Include a goal check for 3 points.
+1. Draw three boxes: Leaf collected?, Add 1 point, and Keep score. Add Yes and No arrows from the question. After either result, draw one box for the goal check. Show what happens at score 3 and below 3.
 
    ```
    +-------------------------------------------+
@@ -96,9 +100,11 @@ A simple diagram can show a condition and two possible results. If the player co
    +-------------------------------------------+
    ```
 
-2. Write one test action and its expected result.
+2. Choose a starting score of 0, 1 or 2. Write the starting score, one test action, the expected new score and whether the game stops.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -113,5 +119,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can design a simple logic rule.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Game Logic (Technical). Central topic: Game Logic. Main technology area: Game logic: conditions and changing values.*

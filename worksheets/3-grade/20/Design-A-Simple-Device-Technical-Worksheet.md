@@ -35,7 +35,7 @@
 
 ## Part 2 – Input and output (about 5 minutes)
 
-An **input** is what goes into a device; an **output** is what it produces. A button can start a device.
+An **input** is what goes into a device; an **output** is what it produces. An **action** is what the device does to change the input into the output. A fan turns its blades to move air.
 
 **Do this:**
 
@@ -46,7 +46,7 @@ An **input** is what goes into a device; an **output** is what it produces. A bu
    | Fan | Electricity | _____ |
    | Sharpener | Dull pencil | _____ |
 
-2. Draw arrows for one input and output.
+2. Choose the fan or sharpener. Draw it and label its input, action and output with arrows.
 
    ```
    +-------------------------------------------+
@@ -58,7 +58,7 @@ An **input** is what goes into a device; an **output** is what it produces. A bu
 
 ## Part 3 – Choose parts (about 5 minutes)
 
-A component is a part that performs a job. A container stores objects; a switch starts or stops a powered device.
+A **component** is a part that performs a job. A container stores objects; a switch starts or stops a powered device.
 
 **Do this:**
 
@@ -76,11 +76,11 @@ A **test** compares a result with the goal. A paper sorter should place sheets i
 
 **Do this:**
 
-1. A model sorts 8 of 10 sheets correctly. How many are in the wrong tray?
+1. A paper sorter puts all 10 sheets in trays. Eight go into the correct tray; the rest are in the wrong tray. How many are in the wrong tray?
 
    _________________________
 
-2. Write one change to reduce mistakes.
+2. The tray labels were hard to read. Write one change that could reduce this mistake.
 
    _________________________
 
@@ -102,7 +102,9 @@ A design drawing helps people understand how parts work together.
    +-------------------------------------------+
    ```
 
-2. Write a simple test with 5 paper pieces and a success rule.
+2. Write a paper test with five pretend paper pieces and a success rule, such as how many must reach the collection bin.
+
+   _________________________
 
    _________________________
 
@@ -116,7 +118,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can identify inputs, actions and outputs.
 - [ ] I can choose useful components.
 - [ ] I can plan a test.
-- [ ] I can improve a device drawing.
+- [ ] I can suggest an improvement when a test finds a problem.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **logic puzzle** uses information and rules to find a result. Computer instructions can use a **condition**, a rule checked before an action. Today all examples are on paper. If a number is greater than 5, label it High; otherwise label it Low.
+**What you will learn:** A **logic puzzle** uses information and rules to find a result. Computer instructions can use a **condition**, a rule checked before an action. **Input** means the starting information and **output** means the result. Today all examples are on paper. If a number is greater than 5, label it High; otherwise label it Low.
 
 **Do this:**
 
@@ -50,7 +50,7 @@ In this puzzle the condition is different: if a number is less than 4, add 2; ot
 
 ## Part 3 – Two conditions (about 5 minutes)
 
-A fictional game awards a bonus only if the score is at least 5 AND the star is collected. AND means both conditions must be true.
+A fictional game awards a bonus only if the score is at least 5 **AND** the star is collected. At least 5 means 5 or more. AND means both conditions must be true.
 
 **Do this:**
 
@@ -79,11 +79,13 @@ A learner claims score 7 and no star earns a bonus under the rule in Part 3. Che
 
    _________________________
 
+   _________________________
+
 ---
 
 ## Part 5 – Create a puzzle (about 5 minutes)
 
-Use this rule for a new paper puzzle: if an input number is greater than 6, label High; otherwise label Low. Choose four whole numbers from 1 to 10, including at least one from each group.
+Use this rule for a new paper puzzle: if an input number is greater than 6, label High; otherwise label Low. Choose four whole numbers from 1 to 10, including at least one number from 1 to 6 and one from 7 to 10.
 
 **Do this:**
 
@@ -97,7 +99,7 @@ Use this rule for a new paper puzzle: if an input number is greater than 6, labe
    +-------------------------------------------+
    ```
 
-2. Write the four expected labels in order, separately for checking.
+2. Write the four expected labels in order, separately for checking. Check your labels with the rule.
 
    _________________________
 
@@ -109,7 +111,7 @@ Use this rule for a new paper puzzle: if an input number is greater than 6, labe
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I explain rules and clues.
+- [ ] I follow a rule to classify an input.
 - [ ] I apply a condition.
 - [ ] I trace two conditions.
 - [ ] I check a proposed result.

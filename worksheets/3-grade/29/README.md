@@ -7,14 +7,14 @@
 ### Technical
 - I explain what passwords protect.
 - I identify weak password habits.
-- I use unique long passwords.
+- I can identify the benefit of different long passwords.
 - I know what a second check does.
 - I plan safe account recovery.
 
 ### Social
 - I know passwords are private.
 - I say no respectfully.
-- I avoid requests for codes.
+- I can keep verification codes private.
 - I help friends safely.
 - I make a safe password plan.
 

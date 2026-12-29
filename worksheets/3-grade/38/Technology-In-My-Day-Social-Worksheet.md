@@ -45,6 +45,8 @@ Two siblings share one tablet. Each has 15 minutes. When the timer rings, they s
 
    _________________________
 
+   _________________________
+
 ---
 
 ## Part 3 – Be present (about 5 minutes)
@@ -59,11 +61,13 @@ A person asks a learner about their day while the learner is playing a game. A p
 
    _________________________
 
+   _________________________
+
 ---
 
 ## Part 4 – Permission and privacy (about 5 minutes)
 
-Ask the owner before using another person's device. Ask the person shown and a trusted adult before recording or sharing someone's photo or voice.
+Ask the owner before using another person's device. A **login** means information used to enter an account; never share a password. Ask the person shown and a trusted adult before recording or sharing someone's photo or voice.
 
 **Do this:**
 
@@ -79,11 +83,11 @@ Ask the owner before using another person's device. Ask the person shown and a t
 
 ## Part 5 – Plan a healthy day (about 5 minutes)
 
-A fictional learner can use a tablet for practice, spend time with friends, take breaks and ask for help if concerned.
+A fictional learner has 30 minutes after class: 10 minutes for tablet practice, a 5-minute agreed break and 15 minutes to play with friends away from screens.
 
 **Do this:**
 
-1. Draw a day plan with a digital activity, a screen-free activity, an agreed break and a reminder to respect recording permission.
+1. Draw a plan with the three activities and their times. Add a reminder to ask permission before recording anyone.
 
    ```
    +-------------------------------------------+

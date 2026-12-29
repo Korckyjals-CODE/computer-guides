@@ -33,7 +33,7 @@
 
 ## Part 2 – Build on ideas (about 5 minutes)
 
-A group designs a poster for an event. One learner suggests bright colors, another adds stars, and another adds clear directions. Each idea can help the viewer.
+A group designs a poster for an event. One learner suggests a picture of a book; another adds the room number. Together they help a visitor find the book fair. A new idea should help the people who will use the design.
 
 **Do this:**
 
@@ -49,7 +49,7 @@ A group designs a poster for an event. One learner suggests bright colors, anoth
 
 ## Part 3 – Design to help (about 5 minutes)
 
-A learner cannot find a shared book. A sign with labels and pictures could help. A color code might also help, but the labels make it understandable without color.
+A learner cannot find a shared book. A sign with labels and pictures could help. A color code uses colors to group things. Words and pictures also work for someone who cannot tell the colors apart.
 
 **Do this:**
 
@@ -57,7 +57,11 @@ A learner cannot find a shared book. A sign with labels and pictures could help.
 
    _________________________
 
+   _________________________
+
 2. Write one question you would ask the learner.
+
+   _________________________
 
    _________________________
 
@@ -65,7 +69,7 @@ A learner cannot find a shared book. A sign with labels and pictures could help.
 
 ## Part 4 – Respect different ideas (about 5 minutes)
 
-Group members may disagree about a classroom display. One wants colorful pictures, another wants large text. Both can be useful.
+Group members may disagree about a classroom display. One wants colorful pictures, another wants large text. Both can be useful. **Feedback** means saying what works well and what could improve. For example: “I like the picture. Could we make the words bigger?”
 
 **Do this:**
 
@@ -81,11 +85,11 @@ Group members may disagree about a classroom display. One wants colorful picture
 
 ## Part 5 – Combine ideas (about 5 minutes)
 
-Three friends want a classroom sign to use pictures, words and arrows. A design can combine them so many people understand.
+Three friends design a pretend sign for the pencil shelf on the left. One wants a picture, one wants words, and one wants an arrow.
 
 **Do this:**
 
-1. Draw a sign that uses all three ideas and helps learners find supplies.
+1. Draw a sign with a pencil picture, the words Pencil Shelf, and an arrow pointing left.
 
    ```
    +-------------------------------------------+
@@ -95,7 +99,9 @@ Three friends want a classroom sign to use pictures, words and arrows. A design 
    +-------------------------------------------+
    ```
 
-2. Explain how combining ideas helps viewers.
+2. Check your sign: could a visitor find the pencil shelf without seeing colors? Explain how.
+
+   _________________________
 
    _________________________
 
@@ -109,7 +115,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I choose designs that help people.
 - [ ] I respect differences.
 - [ ] I find ways to combine designs.
-- [ ] I explain helpful feedback.
+- [ ] I give kind, helpful feedback.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

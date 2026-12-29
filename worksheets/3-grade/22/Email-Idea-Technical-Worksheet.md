@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Email** is a digital letter sent between email addresses. It can include words and a file attachment. An email service carries the message to the recipient's mailbox.
+**What you will learn:** **Email** is a digital letter sent between email addresses. An email address tells the service where to send the message. A **recipient** is the person receiving it, and a **mailbox** is where their email messages arrive. An **attachment** is a file sent with the message, such as a drawing.
 
 **Do this:**
 
@@ -29,17 +29,19 @@
 
 2. Name one useful reason to send an email.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 2 – Understand the fields (about 5 minutes)
 
-To holds the recipient's email address. Subject tells what the message is about. Body holds the actual message. An attachment is an added file.
+Email has fields (places to enter information). **To** holds the recipient’s address. **Subject** is the short title. **Body** is the message itself. **Attachment** is an extra file. In the examples below, teacher@example.invalid is a made-up address that cannot receive email; drawing.png is the name of a picture file.
 
 **Do this:**
 
-1. Match each example with To, Subject, Body or Attachment.
+1. Write To, Subject, Body or Attachment next to each example.
 
    | Example | Field |
    | --- | --- |
@@ -58,7 +60,7 @@ A subject is a short title, not a whole letter. The body can explain a question 
 
 1. Circle the clearer subject for a question about a worksheet: Hi · Worksheet question.
 
-2. Write a possible subject and one body sentence.
+2. Imagine a teacher gave you a worksheet but you do not know which question to start. Write a clear subject and one sentence for the body.
 
    | Field | Your text |
    | --- | --- |
@@ -69,7 +71,7 @@ A subject is a short title, not a whole letter. The body can explain a question 
 
 ## Part 4 – Order the process (about 5 minutes)
 
-A draft is a message before it is sent. Fill in the fields, check the address and content, then press Send. The service can store it until the recipient checks the mailbox.
+A **draft** is a message before it is sent. First write it and fill in the fields. Next check the recipient’s address and the message. Then choose Send. The email goes to the recipient’s mailbox, where the person can read it later.
 
 **Do this:**
 
@@ -78,7 +80,7 @@ A draft is a message before it is sent. Fill in the fields, check the address an
    | Step | Order |
    | --- | --- |
    | Send message | _____ |
-   | Compose draft | _____ |
+   | Write draft | _____ |
    | Recipient checks mailbox | _____ |
    | Review recipient and content | _____ |
 
@@ -86,11 +88,11 @@ A draft is a message before it is sent. Fill in the fields, check the address an
 
 ## Part 5 – Sketch an email (about 5 minutes)
 
-A useful email has a correct address, a short subject, a clear body and an attachment only when needed.
+A useful email has the right address, a short subject, a clear body and an attachment only when needed. For this pretend task, use the provided made-up address and make up a drawing file name. No real sending is needed.
 
 **Do this:**
 
-1. Draw an email window with four labeled fields. Use a fictional example about a class drawing and the reserved address class@example.invalid.
+1. Draw four labeled fields: To, Subject, Body and Attachment. Write a pretend email to class@example.invalid about a class drawing. Include a made-up drawing file name.
 
    ```
    +-------------------------------------------+
@@ -102,7 +104,9 @@ A useful email has a correct address, a short subject, a clear body and an attac
 
 2. Write one check to do before sending.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 

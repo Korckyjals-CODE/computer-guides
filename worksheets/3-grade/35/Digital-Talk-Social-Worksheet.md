@@ -29,11 +29,13 @@
 
    _________________________
 
+   _________________________
+
 ---
 
 ## Part 2 – Tone in text (about 5 minutes)
 
-A message such as “WHAT?” may seem angry even if the sender is only confused. A fuller, polite question can be clearer.
+**Tone** means how words sound to the reader: kind, angry or confused. A message such as “WHAT?” may seem angry even if the sender is only confused. A fuller, polite question can be clearer.
 
 **Do this:**
 
@@ -43,11 +45,13 @@ A message such as “WHAT?” may seem angry even if the sender is only confused
 
    _________________________
 
+   _________________________
+
 ---
 
 ## Part 3 – Respect privacy (about 5 minutes)
 
-Do not share someone else's private message or recording without permission and trusted adult guidance. Never share passwords in chats.
+Do not share someone else's private message or recording without permission and trusted adult guidance. A **login** is information used to enter an account; keep passwords private. Use only a **class channel** (message space) your teacher approves.
 
 **Do this:**
 
@@ -63,7 +67,7 @@ Do not share someone else's private message or recording without permission and 
 
 ## Part 4 – Check information (about 5 minutes)
 
-A message might contain incorrect or outdated information. Check an unexpected school announcement using a teacher's approved channel instead of forwarding it.
+A message might contain incorrect or outdated information. Check an unexpected school announcement with the teacher or in the official class message space instead of forwarding it.
 
 **Do this:**
 
@@ -75,15 +79,17 @@ A message might contain incorrect or outdated information. Check an unexpected s
 
    _________________________
 
+   _________________________
+
 ---
 
 ## Part 5 – Plan a helpful reply (about 5 minutes)
 
-A classmate says an instruction is confusing. A helpful message can acknowledge the concern, ask a clear question and offer appropriate help.
+A fictional classmate cannot find where to return a book. You know the rule: put returns in the blue basket near the classroom door.
 
 **Do this:**
 
-1. Draw or write a fictional conversation with three short messages: question, kind response, clarification. Use roles rather than real names.
+1. Write three pretend messages: the classmate's question, your kind reply using the rule, and a final message from the classmate showing what they understood. Use fictional roles, not real names.
 
    ```
    +-------------------------------------------+
@@ -94,6 +100,8 @@ A classmate says an instruction is confusing. A helpful message can acknowledge 
    ```
 
 2. Explain why the final message is clear.
+
+   _________________________
 
    _________________________
 

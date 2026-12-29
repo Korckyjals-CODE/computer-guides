@@ -14,7 +14,7 @@
 ### Social
 - I can report events in order.
 - I can distinguish fact and guess.
-- I can listen to a different view.
+- I can ask a respectful question without blaming anyone.
 - I can protect private details.
 - I can share a fair story.
 

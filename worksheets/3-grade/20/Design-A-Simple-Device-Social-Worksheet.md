@@ -21,13 +21,13 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A device should solve a **need**, not just look interesting. A good tool is useful and easy to use.
+**What you will learn:** A device should solve a **need**, not just look interesting. A good tool should be useful and easy to use. Our fictional example is a classroom device that collects and counts used paper.
 
 **Do this:**
 
-1. Choose the helpful idea for carrying school supplies: cart / flashing sign.
+1. Choose the useful device for collecting used paper: a collection bin / a flashlight.
 
-2. Write the need this solves.
+2. Write the need the paper collector solves.
 
    _________________________
 
@@ -67,7 +67,7 @@ A device used by a class needs simple rules so each person has a turn and it sta
 
 ## Part 4 – Respect privacy (about 5 minutes)
 
-A classroom helper does not need to collect names or take pictures to count paper scraps. **Privacy** means protecting personal information.
+A classroom paper-counting device does not need to collect names or take pictures of students. **Privacy** means protecting personal information.
 
 **Do this:**
 
@@ -95,7 +95,7 @@ A design plan should describe who it helps and how users can try it safely.
    +-------------------------------------------+
    ```
 
-2. Write a fair way to test it with fictional paper samples.
+2. Imagine two fictional users need to reach different heights. Write one way to check that both can safely place a pretend paper piece in the collector.
 
    _________________________
 

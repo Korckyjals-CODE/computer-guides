@@ -35,7 +35,7 @@
 
 ## Part 2 – Match tasks to inputs (about 5 minutes)
 
-Choose a device according to the kind of information. Use keys for text, a camera for pictures and a microphone for sound.
+Choose a device according to the kind of information. Use keyboard keys for text, a camera for pictures, a microphone for sound, and a mouse or touch screen to select icons.
 
 **Do this:**
 
@@ -74,9 +74,9 @@ A command should produce a visible or understandable result. If the selected ite
 
    | Input | Expected result |
    | --- | --- |
-   | Press letter M in text app | _____ |
+   | Press M in a text app with capital-letter entry on | _____ |
    | Tap play button on recording | _____ |
-   | Click a blue color button | _____ |
+   | Click blue in a drawing app color palette | _____ |
 
 2. Discuss or reflect: what can a user check if nothing changes?
 
@@ -90,7 +90,7 @@ A simple diagram shows an action, the computer's response and the result. Differ
 
 **Do this:**
 
-1. Draw a diagram for taking a photo: select camera button, process image, display picture.
+1. Draw a diagram for taking a photo: tap the shutter button, computer makes an image, screen displays picture.
 
    ```
    +-------------------------------------------+
@@ -111,10 +111,10 @@ A simple diagram shows an action, the computer's response and the result. Differ
 Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can explain an input action.
-- [ ] I can match an input to software.
+- [ ] I can match an input device to a task.
 - [ ] I can follow control commands.
 - [ ] I can trace a selected action.
-- [ ] I can compare controls.
+- [ ] I can name another way to give a command.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

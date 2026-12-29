@@ -61,8 +61,8 @@ A computer works with the input to make a result. Entering 4 + 2 in a calculator
    | Input | Working step | Output |
    | --- | --- | --- |
    | 3 + 5 | Add | _____ |
-   | A word typed | Put letters together | _____ |
-   | A photo requested | Find saved photo | _____ |
+   | CAT typed | Put letters together | _____ |
+   | Saved photo requested by name | Find saved photo | _____ |
 
 ---
 
@@ -86,7 +86,7 @@ A flowchart shows what happens in order using boxes and arrows. Think of taking 
 
 **Do this:**
 
-1. Draw an input box (tap camera), a computer box (make photo) and an output box (show photo). Connect them with arrows.
+1. Draw an input box (tap shutter button), a computer box (make photo) and an output box (show photo). Connect them with arrows.
 
    ```
    +-------------------------------------------+

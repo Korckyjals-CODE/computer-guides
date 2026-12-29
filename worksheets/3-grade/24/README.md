@@ -13,9 +13,9 @@
 
 ### Social
 - I can identify useful digital sound.
-- I can choose accessible audio alternatives.
+- I can choose a written alternative to sound.
 - I can ask permission.
-- I can respect ownership.
+- I can explain why giving credit matters.
 - I can plan a clear and safe recording.
 
 ## Files

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Input tools collect actions, pictures and sounds. Output tools show or play them. Using these tools responsibly means respecting the people whose information appears.
+**What you will learn:** **Input** tools collect actions, pictures and sounds. A microphone collects spoken sound. **Output** tools show or play results. Using these tools responsibly means respecting the people whose information appears.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Think before recording (about 5 minutes)
 
-A camera or microphone may collect information about a person. Ask before recording someone and respect their answer.
+A camera or microphone may collect information about a person. Ask the person before recording, respect their answer and follow school rules or a trusted adult’s guidance.
 
 **Do this:**
 
@@ -61,19 +61,19 @@ A loud speaker may disturb others. A public screen may show a private message. C
    | --- | --- |
    | Private message on projector | _____ |
    | Music in a quiet library | _____ |
-   | Name on a printed paper | _____ |
+   | Private home address printed for a public display | _____ |
 
 ---
 
 ## Part 4 – Useful input (about 5 minutes)
 
-Collect only the information needed for the task. A drawing app does not need a classmate's password to save a drawing.
+Collect only the information needed for the task. A password protects access to an account. A drawing app does not need a classmate’s password to save a drawing.
 
 **Do this:**
 
 1. Circle the needed input for saving a drawing: Friend's password · File name.
 
-2. Discuss or reflect: why should private information stay private?
+2. Explain in a sentence why a password should stay private.
 
    _________________________
 
@@ -81,7 +81,7 @@ Collect only the information needed for the task. A drawing app does not need a 
 
 ## Part 5 – Make a sharing guide (about 5 minutes)
 
-A safe sharing plan asks permission, chooses the intended audience and checks the output before sending.
+A safe sharing plan asks the person “May I share this picture?”, chooses the intended audience, and checks the picture before sending. Follow school rules and trusted adult guidance.
 
 **Do this:**
 
@@ -105,7 +105,7 @@ A safe sharing plan asks permission, chooses the intended audience and checks th
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can ask consent before recording.
+- [ ] I can ask permission before recording.
 - [ ] I can choose useful input.
 - [ ] I can protect private output.
 - [ ] I can keep shared sound at a suitable level.

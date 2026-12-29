@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Every file has a **type**. The type tells the computer what is inside: a picture, a document, a song, or a video. The type is shown at the end of the name, after a dot, called the **extension**.
+**What you will learn:** Every file has a **type**. The type tells the computer what is inside: a picture, a document, a song, or a video. Many file names end in an **extension**, the letters after a dot. This usually tells us the file type.
 
 **Do this:**
 
@@ -29,7 +29,7 @@
 
    _________________________
 
-2. **Circle** the extension for a picture: .jpg · .mp3
+2. **Circle** the extension for a picture: .jpg · .mp3. In this model, .jpg is a picture and .mp3 is a sound file.
 
 ---
 
@@ -57,7 +57,7 @@ _________________________________________
 
 The **extension** is the short ending of a file name, such as **.txt**. It helps the computer choose the right program to open it.
 
-**Real-life scenario:** Tom renames Homework.docx to Homework.mp3. It no longer opens in a word program.
+**Real-life scenario:** Tom renames Homework.docx to Homework.mp3. Changing the extension does not change a document into sound. The wrong extension may confuse the program used to open it.
 
 **Critical thinking:** Why is it risky to change the extension?
 
@@ -77,7 +77,7 @@ _________________________________________
 
 ## Part 4 – Choose the right type (about 5 minutes)
 
-Pick the type that fits the job. Photos use .jpg. Written work uses .docx or .txt.
+Pick the type that fits the job. Photos often use .jpg or .png. A simple plain-text note can use .txt; documents with formatting can use .docx.
 
 **Real-life scenario:** Mia wants to send a small drawing to a friend.
 
@@ -87,7 +87,7 @@ _________________________________________
 
 **Do this:**
 
-1. **Write** the file type you would use for a text note.
+1. **Write** the extension for a simple plain-text note.
 
    _________________________
 

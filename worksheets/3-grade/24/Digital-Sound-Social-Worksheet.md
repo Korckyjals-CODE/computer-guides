@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Digital sound allows devices to save, copy and share recordings. It can support learning and communication. A copied recording may reach more people than expected.
+**What you will learn:** **Digital sound** is sound kept on a device, such as a recording of a voice. It can help people learn or share a message. Copies of recordings can reach people you did not expect.
 
 **Do this:**
 
@@ -35,23 +35,23 @@
 
 ## Part 2 – Choose a fair format (about 5 minutes)
 
-Some people learn well by listening, while others need text or a picture. A transcript is a written version of spoken words. It can help someone access a recorded message.
+Some people cannot hear a recording or need to read it at their own speed. A **transcript** is the spoken words written down. It can share the same message without sound. A picture can also show what to do.
 
 **Do this:**
 
-1. Choose one useful alternative.
+1. Circle the useful alternative for each need.
 
 | Need | Alternative |
 | --- | --- |
-| Cannot hear the recording | _____ |
-| Needs to reread a spoken instruction | _____ |
-| Listening in a quiet place | _____ |
+| Cannot hear the recording | Written words · Louder sound only |
+| Needs to read an instruction again | Transcript · A sound that cannot be repeated |
+| Needs to keep the library quiet | Read the transcript · Play the recording loudly |
 
 ---
 
 ## Part 3 – Respect permission (about 5 minutes)
 
-A voice can help identify a person. Ask permission before recording someone and check permission again before sharing. Avoid unnecessary personal information in recordings.
+Someone’s voice can tell listeners who is speaking. Get **permission** (a yes) from the person before recording and ask again before sharing. Follow school rules and do not include private details such as home addresses. If they say no, stop.
 
 **Do this:**
 
@@ -65,25 +65,27 @@ A voice can help identify a person. Ask permission before recording someone and 
 
 ## Part 4 – Respect original work (about 5 minutes)
 
-People may create their own recordings. Do not copy someone else's recording and claim it is yours. Use material you are allowed to reuse, or make an original recording with permission.
+People can create their own recordings. Give **credit** by saying who made a recording. Do not claim someone else’s recording is yours. Use a recording only when you are allowed to, or make your own with permission.
 
 **Do this:**
 
 1. Circle a fair choice: Make your own approved voice message · Copy a friend's recording and claim credit.
 
-2. Think: why is giving credit important?
+2. Write why giving credit is important.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 5 – Make a recording plan (about 5 minutes)
 
-A good plan specifies the purpose, audience, permission, and an accessible alternative. You can plan without actually making a recording.
+To plan a recorded school notice, decide what it will say, who should hear it, who must agree to recording and sharing, and what written words will help people who cannot hear it. You will plan only, not record.
 
 **Do this:**
 
-1. Draw a plan for a fictional audio school notice. Include a topic, approved audience, permission, and a transcript.
+1. Draw a pretend notice card. Add a topic, who should hear it, who must say yes before you record and share, and one sentence for the transcript.
 
    ```
    +-------------------------------------------+
@@ -95,7 +97,9 @@ A good plan specifies the purpose, audience, permission, and an accessible alter
 
 2. Write one check to do before sharing.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -104,11 +108,13 @@ A good plan specifies the purpose, audience, permission, and an accessible alter
 Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can identify useful digital sound.
-- [ ] I can choose accessible audio alternatives.
+- [ ] I can choose a written alternative to sound.
 - [ ] I can ask permission.
-- [ ] I can respect ownership.
+- [ ] I can explain why giving credit matters.
 - [ ] I can plan a clear and safe recording.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Digital Sound (Social). Central topic: Digital Sound. Main technology area: Digital sound and considerate media use.*

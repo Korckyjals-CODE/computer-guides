@@ -12,7 +12,7 @@
 - I can identify a device with two roles.
 
 ### Social
-- I can ask consent before recording.
+- I can ask permission before recording.
 - I can choose useful input.
 - I can protect private output.
 - I can keep shared sound at a suitable level.

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **logic challenge** uses rules and information to find a result. Computers can follow sequences and conditions. Today all puzzles are solved on paper.
+**What you will learn:** A **logic challenge** uses rules and information to find a result. Computers can follow **sequences** (steps in order) and **conditions** (rules checked before an action). **Input** is the starting information; **output** is the result. Today all puzzles are solved on paper.
 
 **Do this:**
 
@@ -33,7 +33,7 @@
 
 ## Part 2 – Sequence challenge (about 5 minutes)
 
-A token moves along a row with positions numbered 1 through 8. R moves one position right; L moves one position left. Example: start 3, R R, finish 5.
+A token moves along a row with positions numbered 1 through 8. R moves one position right; L moves one position left. Example: start 3, R R, finish 5. Use the row below: 1 – 2 – 3 – 4 – 5 – 6 – 7 – 8.
 
 **Do this:**
 
@@ -49,7 +49,7 @@ A token moves along a row with positions numbered 1 through 8. R moves one posit
 
 ## Part 3 – Condition challenge (about 5 minutes)
 
-A **condition** is a rule checked before an action. In this puzzle, if a number is even (divisible by 2 with no remainder), add 2. Otherwise add 1.
+An **even number** makes pairs with none left over (2, 4, 6); an **odd number** has one left over (1, 3, 5). Rule: if even, add 2; otherwise add 1. Example: 2 gives 4.
 
 **Do this:**
 
@@ -66,7 +66,7 @@ A **condition** is a rule checked before an action. In this puzzle, if a number 
 
 ## Part 4 – Check a result (about 5 minutes)
 
-A learner applies the condition to input 7 and writes 9. Seven is odd because it cannot be divided by 2 into whole equal groups.
+A learner applies the condition to input 7 and writes 9. Seven is odd because it makes three pairs with one left over.
 
 **Do this:**
 
@@ -74,7 +74,9 @@ A learner applies the condition to input 7 and writes 9. Seven is odd because it
 
    _________________________
 
-2. Explain which branch of the rule applies.
+2. Explain which part of the rule applies and why.
+
+   _________________________
 
    _________________________
 
@@ -96,7 +98,7 @@ Create a paper puzzle with a condition. Use this rule: add 1 if even, otherwise 
    +-------------------------------------------+
    ```
 
-2. Write the expected outputs separately to check the puzzle.
+2. Write your three expected outputs in order, separately. Then use the rule to check them again.
 
    _________________________
 

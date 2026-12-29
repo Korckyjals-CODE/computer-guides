@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Digital buying** uses a website or app to choose items and place an order. A cart holds selected items before checkout. This worksheet uses pretend shops only.
+**What you will learn:** **Digital buying** uses a website or app to choose items and place an order. A **cart** holds selected items before **checkout** (the step for reviewing and paying for an order). This worksheet uses pretend shops only.
 
 **Do this:**
 
@@ -33,7 +33,7 @@
 
 ## Part 2 – Cart quantities (about 5 minutes)
 
-Quantity means how many items are selected. Multiply the price of one item by its quantity to find the line total.
+**Quantity** is how many items are selected. **Unit price** is the price of one item. Multiply the unit price by the quantity to find a **line total**. Example: 3 pens at $2 each cost $6.
 
 **Do this:**
 
@@ -53,7 +53,7 @@ Quantity means how many items are selected. Multiply the price of one item by it
 
 ## Part 3 – Extra costs (about 5 minutes)
 
-A **delivery fee** is an extra charge for receiving items. The order total includes item costs and any fee shown.
+The **subtotal** is the cost of all items added together. A **delivery fee** is an extra charge for receiving them. Add subtotal and delivery fee for the order total.
 
 **Do this:**
 
@@ -99,7 +99,9 @@ A clear review screen can help someone spot mistakes before a purchase. No real 
    +-------------------------------------------+
    ```
 
-2. Write one check a person could make before confirming.
+2. Use your drawing to check the cart. Write the total and one thing to check before confirming.
+
+   _________________________
 
    _________________________
 

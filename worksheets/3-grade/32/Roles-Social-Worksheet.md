@@ -33,13 +33,15 @@
 
 ## Part 2 – Respect roles (about 5 minutes)
 
-A designer's idea, a developer's work and a tester's observations can all improve the same product.
+A **designer** plans how something looks. A **developer** makes it. A **tester** checks if it works and gives **feedback** (a helpful report about what happened). Each person helps the team.
 
 **Do this:**
 
 1. Circle the respectful view: Only the developer matters · Each role can help the project.
 
 2. Explain one way a tester helps the team.
+
+   _________________________
 
    _________________________
 
@@ -63,7 +65,7 @@ People have different interests and may want to practice new skills. Ask what th
 
 ## Part 4 – Useful feedback (about 5 minutes)
 
-A tester finds that a button does not open. Helpful feedback describes what happened, rather than blaming the developer.
+A tester finds that a button does not open. Helpful feedback says what happened and suggests a change instead of blaming someone. For example: “The title is hard to read. Could we make it larger?”
 
 **Do this:**
 
@@ -73,15 +75,17 @@ A tester finds that a button does not open. Helpful feedback describes what happ
 
    _________________________
 
+   _________________________
+
 ---
 
 ## Part 5 – Support a team (about 5 minutes)
 
-A fictional group creates a classroom menu. The team wants to learn, share work and treat each other fairly.
+Three fictional teammates make a paper lunch menu with two dishes and prices. All three want to learn a new role.
 
 **Do this:**
 
-1. Draw a three-role team plan with one contribution per role. Show a way to share feedback and rotate roles later.
+1. Draw a team plan assigning a designer, developer and tester one task each. Show a way to pass a helpful report to the team and swap roles next time.
 
    ```
    +-------------------------------------------+
@@ -92,6 +96,8 @@ A fictional group creates a classroom menu. The team wants to learn, share work 
    ```
 
 2. Explain why rotating roles can help learners.
+
+   _________________________
 
    _________________________
 

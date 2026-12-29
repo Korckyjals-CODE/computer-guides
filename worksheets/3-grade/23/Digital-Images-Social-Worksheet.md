@@ -21,25 +21,27 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Digital images can teach ideas, record events or tell stories. A picture may be edited or invented; it is not always proof that an event happened.
+**What you will learn:** A **digital image** is a picture kept on a device. It can teach ideas, record events or tell stories. People can change a photo or draw an invented scene. A picture alone does not always prove an event happened. Check where it came from and ask a trusted adult if you are unsure.
 
 **Do this:**
 
-1. Circle the responsible response to an unusual picture: check its source · believe every picture immediately.
+1. A picture shows a cat with wings. Circle what to do before saying it is real: Check where the picture came from · Believe it immediately.
 
 2. Name one reason someone might make a drawing instead of taking a photo.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 2 – Choose an audience (about 5 minutes)
 
-A poster for a classroom may be meant for the class. A family photo is often private. Before sharing, consider who will see it.
+An **audience** is the group of people who will see something. A classroom poster made for students may be shown to the class. A family photo may be private, meant only for the family. Ask before showing a picture to more people.
 
 **Do this:**
 
-1. Classify a fictional class poster and a private family photo: class audience or private audience.
+1. Write Class or Private for each picture: A made-up poster about caring for books for class; a family photo that the family wants to keep at home.
 
    _________________________
 
@@ -49,13 +51,13 @@ A poster for a classroom may be meant for the class. A family photo is often pri
 
 ## Part 3 – Ask permission (about 5 minutes)
 
-A creator may decide how their picture can be used. A photo of a person can also affect their privacy.
+A **creator** is the person who makes a picture. Ask for **permission** (a yes) before using someone else’s drawing or sharing a photo that shows a person. If someone says no, do not use or share it. Choose a different picture you are allowed to use. Follow school rules.
 
 **Do this:**
 
 1. Choose a polite request: May I use your drawing? · I will copy it without asking.
 
-2. Write a respectful answer if permission is denied.
+2. Write a kind reply if the creator says you cannot use the drawing.
 
    _________________________
 
@@ -63,11 +65,11 @@ A creator may decide how their picture can be used. A photo of a person can also
 
 ## Part 4 – Check details (about 5 minutes)
 
-An image can contain private details in the background, such as a name tag or address. Even a useful photo may need to stay private.
+The **background** is the part of a picture behind the main subject. It may show private information, such as a name tag or a home address. A school picture can be useful but should not be shared if the people or private details have not been cleared for sharing.
 
 **Do this:**
 
-1. List two things to check before sharing a fictional school picture.
+1. Imagine a picture of a classroom poster has a real-looking name tag and home address behind it. Write two parts you should check or leave out before sharing.
 
    _________________________
 
@@ -103,8 +105,8 @@ A made-up picture with simple shapes can tell a message without showing real peo
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can distinguish real and invented images.
-- [ ] I can explain a picture's purpose.
+- [ ] I know a picture does not always prove an event happened.
+- [ ] I can choose who should see a picture.
 - [ ] I understand permission.
 - [ ] I can identify private details.
 - [ ] I can design a safe class image.

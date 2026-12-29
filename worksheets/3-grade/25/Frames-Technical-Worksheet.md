@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **frame** is one still image in a video. Moving images appear when several frames are shown in order, usually quickly. The number of frames shown each second is called frame rate.
+**What you will learn:** A **frame** is one still picture in a video. Pictures shown in order and very quickly can look like movement. **Frame rate** means how many pictures are shown each second.
 
 **Do this:**
 
@@ -43,7 +43,7 @@ Numbering frames helps keep the movement in order. In a fictional sequence, the 
 
 **Do this:**
 
-1. Put the labels in their intended order.
+1. Write 1, 2 or 3 next to each position. Use the order given above.
 
 | Image position | Order |
 | --- | --- |
@@ -55,11 +55,11 @@ Numbering frames helps keep the movement in order. In a fictional sequence, the 
 
 ## Part 3 – Count frames (about 5 minutes)
 
-Frame rate is often measured in frames per second (fps). In a simple example, showing 3 frames each second for 2 seconds shows 6 frames altogether.
+Frame rate is often written as frames per second (**fps**). If a video shows 3 frames every second for 2 seconds, it shows 3 + 3 = 6 frames. To count frames, add the rate once for each second.
 
 **Do this:**
 
-1. Calculate frames using rate × seconds.
+1. Write the number of frames. You can use repeated addition or multiplication.
 
 | Rate (fps) | Time (s) | Frames |
 | --- | --- | --- |
@@ -71,25 +71,27 @@ Frame rate is often measured in frames per second (fps). In a simple example, sh
 
 ## Part 4 – Compare sequences (about 5 minutes)
 
-More frames per second can make motion appear smoother when the pictures show suitable small changes. Two videos can have the same length but different frame counts.
+Imagine a ball moving across a screen in one second. Six frames can show more tiny changes than three frames of the same movement. A video can therefore look smoother, if those frames show small changes in order.
 
 **Do this:**
 
 1. Circle which has more frames in one second: 6 fps · 3 fps.
 
-2. Think: why might small changes between frames help show smooth movement?
+2. Write why small changes between pictures can make movement look smoother.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 5 – Make a storyboard (about 5 minutes)
 
-A storyboard plans pictures in sequence before making a video. Each box can represent a key frame and a new action.
+A **storyboard** is a picture plan for a video. Draw a few still pictures in order to show how an object or action changes.
 
 **Do this:**
 
-1. Draw four numbered frames showing a balloon rising. Keep its shape similar and change its position gradually.
+1. Draw four numbered frames showing an invented balloon rising. Draw the balloon a little higher in each frame and keep its shape about the same.
 
    ```
    +-------------------------------------------+
@@ -116,5 +118,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can make a storyboard.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Frames (Technical). Central topic: Frames. Main technology area: Frames and frame rate.*

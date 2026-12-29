@@ -52,7 +52,7 @@ A goal tells us what a solution must do. “Find the picture of a tree” is bet
 
 ## Part 3 – Order the steps (about 5 minutes)
 
-Steps must be in the right order. To open a saved file, first find its folder, then choose the file, then open it. A computer follows instructions in order.
+Steps must be in the right order. To open a saved file, first find its folder, then choose the file, then open it, and check that the opened picture matches the goal. A computer follows instructions in order.
 
 **Do this:**
 
@@ -62,7 +62,7 @@ Steps must be in the right order. To open a saved file, first find its folder, t
    | --- | --- |
    | Open the file | _____ |
    | Find its folder | _____ |
-   | Check the correct picture | _____ |
+   | Check the opened picture matches the goal | _____ |
    | Select the file | _____ |
 
 ---
@@ -75,7 +75,7 @@ Sometimes a step depends on what you find. An **if** instruction says what to do
 
 1. You need Tree.png and see Sun.png. Choose: Keep looking · Stop.
 
-2. Complete: If the next file is Tree.png, I will ______.
+2. Complete the sentence in the space below: If the next file is Tree.png, I will ...
 
    _________________________\
    _________________________
@@ -84,11 +84,11 @@ Sometimes a step depends on what you find. An **if** instruction says what to do
 
 ## Part 5 – Test an algorithm (about 5 minutes)
 
-Test a plan using a real or pretend example. If the result is wrong, find the step that needs a change. Imagine a paper robot moving through a room.
+Test a plan using a real or pretend example. If the result is wrong, find the step that needs a change. Imagine a paper robot. Its goal is to reach a tree. If an instruction sends it to a rock instead, change that step.
 
 **Do this:**
 
-1. Draw a start, two turns and a finish. Use arrows to show the robot's steps.
+1. Draw a start, two turns and a tree at the finish. Use arrows to show the robot's steps.
 
    ```
    +-------------------------------------------+
@@ -98,7 +98,7 @@ Test a plan using a real or pretend example. If the result is wrong, find the st
    +-------------------------------------------+
    ```
 
-2. Discuss with a partner or reflect on your own: How would you check whether the robot reached its goal?
+2. Trace your arrows with a pencil. Write how you checked the finish and one change you could make if an arrow pointed away from the finish.
 
    _________________________\
    _________________________

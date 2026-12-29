@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Risky actions** online may expose information or hurt others. People can pause and choose a safer action.
+**What you will learn:** A **risky action** is something that could cause a problem. Online, sharing a private photo or personal information may hurt others. Ask for **permission** (a yes) from the person in a photo before sharing it. Follow school rules. If they say no, do not share it. Pause when you are unsure.
 
 **Do this:**
 
@@ -29,21 +29,23 @@
 
 2. Explain who might be affected.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 2 – Data choices (about 5 minutes)
 
-Share information only for an appropriate purpose with trusted adult guidance. Keep passwords and verification codes private.
+Keep private information, such as home addresses, passwords and secret sign-in codes, to yourself. A **verification code** is a temporary secret code for an account. Ask a trusted adult if a message requests private details. For made-up school characters, use invented details.
 
 **Do this:**
 
-1. Choose a safer response.
+1. Circle one safer response in each row.
 
 | Situation | Circle one |
 | --- | --- |
-| Unknown player asks for address | Do not share / Answer them |
+| Unknown player asks for address | Do not share / Tell them your address |
 | Friend asks for your password | Give it / Keep it private |
 | Class activity uses a pretend character | Use fictional details / Use real private details |
 
@@ -51,7 +53,7 @@ Share information only for an appropriate purpose with trusted adult guidance. K
 
 ## Part 3 – Pressure to share (about 5 minutes)
 
-A message may try to rush someone into sharing information or posting a photo. You can say no, even to a friend.
+A message might say you have to share a photo right now. Rushing gives you less time to think who can see it and whether you have permission. You can stop, say no even to a friend, and ask a trusted adult.
 
 **Do this:**
 
@@ -59,23 +61,27 @@ A message may try to rush someone into sharing information or posting a photo. Y
 
    _________________________
 
-2. Why is taking time to decide useful?
+2. Write why taking time to decide is useful.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 4 – Kind response (about 5 minutes)
 
-When a friend receives harmful messages, listen and help them report to a trusted adult. Do not forward those messages to classmates.
+A harmful message can insult, threaten or scare someone. If a friend gets one, listen and help them show it privately to a trusted adult. Do not forward it to classmates or answer with another insult.
 
 **Do this:**
 
-1. Circle what helps: Share the message for laughs · Listen and ask for adult help.
+1. A friend receives a message making fun of their drawing. Circle what helps: Share the message for laughs · Listen and help them ask an adult.
 
 2. Write a supportive sentence.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -85,7 +91,7 @@ You can pause, protect private information, ask permission and seek help.
 
 **Do this:**
 
-1. Make a comic with three scenes: a friend pressures someone to share private details, the learner refuses, and a trusted adult helps. Use invented details only.
+1. Draw a three-scene comic: one child asks for private information and says to hurry; another child says no; a trusted adult helps. Use invented details only.
 
    ```
    +-------------------------------------------+
@@ -97,7 +103,9 @@ You can pause, protect private information, ask permission and seek help.
 
 2. Write a short caption for the safe choice.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -106,11 +114,13 @@ You can pause, protect private information, ask permission and seek help.
 Put a ✓ in the box when the statement is true for you.
 
 - [ ] I identify risky sharing.
-- [ ] I know why consent matters.
+- [ ] I can explain why permission matters.
 - [ ] I recognize harmful messages.
 - [ ] I respond to pressure safely.
 - [ ] I help friends seek support.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Identify Risky Actions (Social). Central topic: Identify Risky Actions. Main technology area: Risky actions and respect.*

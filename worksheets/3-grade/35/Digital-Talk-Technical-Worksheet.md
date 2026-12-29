@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Digital talk** means sharing messages through digital tools. A message can be text, a picture or spoken sound. A sender sends it, and a receiver gets it.
+**What you will learn:** **Digital talk** means sharing messages through digital tools. A message can be text, a picture or spoken sound. A **sender** sends it, and a **receiver** gets it.
 
 **Do this:**
 
@@ -33,7 +33,7 @@
 
 ## Part 2 – Sender and receiver (about 5 minutes)
 
-A digital message may move from a sender's device through a service to a receiver's device. A classroom message might be sent by a teacher to a learner.
+A **communication service** is a tool that carries messages from a sender's device to a receiver's device. A classroom message might be sent by a teacher to a learner.
 
 **Do this:**
 
@@ -65,7 +65,7 @@ Text can be read quietly. A voice message can share spoken words. A picture can 
 
 ## Part 4 – Message status (about 5 minutes)
 
-A fictional message tool uses sent for a message accepted by the service, delivered for one that reaches the receiver's device, and read when the tool reports that the receiver opened it. Read does not prove understanding.
+A fictional message tool uses **sent** for a message accepted by the service, **delivered** for one that reaches the receiver's device, and **read** when the tool reports that the receiver opened it. Read does not prove understanding.
 
 **Do this:**
 
@@ -81,6 +81,8 @@ A fictional message tool uses sent for a message accepted by the service, delive
 
    _________________________
 
+   _________________________
+
 ---
 
 ## Part 5 – Plan a digital message (about 5 minutes)
@@ -89,7 +91,7 @@ A fictional learner needs to ask where to return a classroom book. A clear messa
 
 **Do this:**
 
-1. Draw a pretend message screen with a sender, receiver role and short question. Use fictional roles, not real names.
+1. Draw a pretend message screen from Learner to Librarian. Ask where to return a book and add a polite closing.
 
    ```
    +-------------------------------------------+
@@ -99,7 +101,9 @@ A fictional learner needs to ask where to return a classroom book. A clear messa
    +-------------------------------------------+
    ```
 
-2. Write one way to check the answer was understood.
+2. The reply says “Blue basket near the door.” Write a message that checks you understood the reply.
+
+   _________________________
 
    _________________________
 

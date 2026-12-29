@@ -25,7 +25,7 @@
 
 **Do this:**
 
-1. **Write** the name of someone whose work you admire.
+1. **Write** one kind of work a fictional classmate might create.
 
    _________________________
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Giving credit (about 5 minutes)
 
-When we share group work, we write everyone's **name**. That gives credit.
+When sharing group work, give **credit** to everyone who helped. Follow school rules and use agreed names or roles, not unnecessary private details.
 
 **Real-life scenario:** A group poster only has one name on it.
 
@@ -47,7 +47,7 @@ _________________________________________
 
 | Action | Fair? |
 |---|---|
-| Write all names | Fair · Not fair |
+| List all agreed contributor names or roles | Fair · Not fair |
 | Write only my name | Fair · Not fair |
 | Say who did each part | Fair · Not fair |
 | Say “I did it all” | Fair · Not fair |
@@ -78,7 +78,7 @@ _________________________________________
 
 ## Part 4 – Feedback (about 5 minutes)
 
-When friends share work, we give **kind feedback**: one good thing and one idea.
+When friends share work, we give **kind feedback**. It can include one good thing or one helpful idea.
 
 **Real-life scenario:** A friend shows a drawing and is nervous.
 
@@ -96,11 +96,11 @@ _________________________________________
 
 ---
 
-## Part 5 – Credit card (about 5 minutes)
+## Part 5 – Author credit label (about 5 minutes)
 
-A **credit card** (a small name card) lists everyone who helped. Credit shows respect for each person’s work.
+An **author credit label** lists the people or roles that helped. Credit shows respect for each person’s work.
 
-**Do this:** Design a credit card with names of a team.
+**Do this:** Design an author credit label for a fictional team. Use invented names or roles.
 
 ```
 (Draw here)
@@ -120,7 +120,7 @@ _________________________
 - [ ] I **ask** before using work.
 - [ ] I do not **copy** and say it is mine.
 - [ ] I give **kind feedback**.
-- [ ] I can list team names.
+- [ ] I can give credit to all fictional team members.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

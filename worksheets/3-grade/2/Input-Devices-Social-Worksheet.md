@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Input devices can collect pictures, sound, words or actions. Respecting people means asking before recording and collecting only information useful for the task.
+**What you will learn:** **Input devices** collect pictures, sound, words or actions. A microphone collects speech. Respecting people means asking before recording and collecting only information useful for the task.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Choose controls for people (about 5 minutes)
 
-Different users may find different input devices easier. Some use a mouse, keyboard, touch screen or a microphone for speech.
+Different users may find different input devices easier. A keyboard enters words, a mouse or touch screen selects items, and a microphone collects speech. Choose a control that fits the task and the person.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ Different users may find different input devices easier. Some use a mouse, keybo
 
 ## Part 3 – Ask permission (about 5 minutes)
 
-A camera or microphone may collect personal information. Ask before recording another person, and do not record if they refuse.
+A camera or microphone may collect personal information. Ask each person before recording, follow school rules or adult guidance, and do not record if they refuse.
 
 **Do this:**
 
@@ -71,7 +71,7 @@ Do not type someone else's password into an app, or share private information. I
 
 **Do this:**
 
-1. Circle the input needed for a drawing title: File name · Home address.
+1. Circle the input needed to save a drawing under a name: File name · Home address.
 
 2. Discuss or reflect: why should a class recording have clear permission?
 
@@ -85,7 +85,7 @@ A useful guide names a device, purpose and safe rule. Some rules protect the peo
 
 **Do this:**
 
-1. Draw two input devices, add a helpful use and a safety symbol to each.
+1. Draw two input devices, label a helpful use and draw a safety symbol, such as a lock for privacy or a hand for stopping and asking.
 
    ```
    +-------------------------------------------+
@@ -107,7 +107,7 @@ Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can choose a respectful input.
 - [ ] I can ask before recording.
-- [ ] I can identify accessible controls.
+- [ ] I can choose controls that fit different needs.
 - [ ] I can protect private information.
 - [ ] I can explain a safe input choice.
 

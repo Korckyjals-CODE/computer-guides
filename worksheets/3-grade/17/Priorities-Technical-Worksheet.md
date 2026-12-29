@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **priority** is something that is more important and must be done **first**. We choose priorities when we have many things to do.
+**What you will learn:** A **priority** is a task we decide to do before other tasks because it matters or has a deadline. We choose priorities when we have many things to do.
 
 **Do this:**
 
@@ -37,7 +37,7 @@
 
 Some tasks are **urgent** (need to be done now). Some are **important** (matter a lot). Some can wait.
 
-**Real-life scenario:** You have homework due tomorrow, and a game to play.
+**Real-life scenario:** A student has 20 minutes before class. Homework is due at the start of class, the tablet needs charging now for the lesson, and a video can wait.
 
 **Discuss with a partner or reflect in writing:** Which task is a priority?
 
@@ -47,9 +47,9 @@ _________________________________________
 
 | Item | Choice |
 |---|---|
-| Homework due tomorrow | Do now · Can wait |
+| Homework due at the start of class | Do now · Can wait |
 | Watching a funny video | Do now · Can wait |
-| Charging the tablet for class | Do now · Can wait |
+| Charge the tablet now for class | Do now · Can wait |
 
 ---
 
@@ -57,9 +57,11 @@ _________________________________________
 
 A **priority list** puts the most important task at the top. A computer can store a list in a document or an app.
 
-**Real-life scenario:** Eva has three tasks: a project, cleaning her desk, and a game.
+**Real-life scenario:** Eva has a project due today, a desk to clear before class tomorrow, and a game with no deadline.
 
 **Critical thinking:** How would you order them?
+
+_________________________________________
 
 _________________________________________
 
@@ -99,13 +101,13 @@ _________________________________________
 
 A **chart** can show tasks as high, medium, or low priority.
 
-**Do this:** Draw a chart with three tasks and put 1, 2, 3 beside them.
+**Do this:** Draw a priority chart for three fictional computer-lab tasks: save a report due in 5 minutes, organize a folder by tomorrow, and choose a new wallpaper with no deadline. Number them 1–3.
 
 ```
 (Draw here)
 ```
 
-Write the task with number 1.
+Write why task 1 should come first.
 
 _________________________
 

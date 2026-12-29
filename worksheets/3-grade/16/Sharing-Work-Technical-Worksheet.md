@@ -47,15 +47,15 @@ _________________________________________
 
 | Need | Best way |
 |---|---|
-| Whole class sees the poster | Shared folder · Print · Send |
-| Give one copy to the teacher | Shared folder · Print · Send |
-| Send to one friend | Shared folder · Print · Send |
+| Class opens one approved online poster from the same folder | Shared folder · Print · Send |
+| Give the teacher a paper copy | Shared folder · Print · Send |
+| Send a copy through an approved message to one friend | Shared folder · Print · Send |
 
 ---
 
 ## Part 3 – Permissions (about 5 minutes)
 
-Some files can only be **viewed**. Others can be **edited**. The owner decides who can change the file.
+**Permissions** are rules about who can access a file. View means read or look, while edit means change. In this example, the owner chooses who may edit within school rules.
 
 **Real-life scenario:** Leo shares a story and a friend changes the ending by mistake.
 
@@ -79,7 +79,7 @@ _________________________________________
 
 When sharing, keep a **copy** of your original and use a **clear name** so no version is lost.
 
-**Real-life scenario:** Two friends edit “Story” and cannot tell whose is newest.
+**Real-life scenario:** Two friends edit copies of a story. One is version 1 and another is version 2, but both are named “Story”.
 
 **Discuss with a partner or reflect in writing:** How can names help?
 
@@ -91,7 +91,7 @@ _________________________________________
 
    _________________________
 
-2. **Circle** the clearer name: Story-Ana-v2 · Story2
+2. **Circle** the clearer name: Story-v2 · File
 
 ---
 
@@ -99,13 +99,15 @@ _________________________________________
 
 A **share plan** says the file name, who can edit, and how the group will save the work.
 
-**Do this:** Plan how your group will share a poster file.
+**Do this:** Draw a plan for sharing a fictional poster. Include who can view, who can edit, the approved shared location and a separate saved original.
 
 ```
 (Draw here)
 ```
 
-Write the file name and who can edit.
+Write a clear file name for the original and one for the edited copy.
+
+_________________________
 
 _________________________
 

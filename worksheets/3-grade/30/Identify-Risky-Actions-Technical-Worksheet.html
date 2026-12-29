@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Identify Risky Actions: Technical Worksheet – 3</title><style>:root{--theme:#6c3483;--tint:#ebe4ee}
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Identify Risky Actions: Technical Worksheet – 3</title><style>
+:root {--theme:#6c3483;--tint:#ebe4ee}
 * {box-sizing:border-box}
 body {font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;max-width:700px;margin:0 auto;padding:1rem 1.5rem;color:#1a1a1a;line-height:1.5;background:#fff}
 h1 {font-size:1.5rem;color:var(--theme);border-bottom:3px solid var(--theme);padding-bottom:.25rem;margin:0 0 .4rem}
@@ -8,39 +9,56 @@ h2 {font-size:1.1rem;color:var(--theme);margin:1rem 0 .45rem}
 .time {font-size:.85rem;font-weight:normal;color:#666}
 .intro-box {background:var(--tint);border-left:4px solid var(--theme);padding:.55rem .85rem;margin:.7rem 0}
 .intro-box ul {margin:.25rem 0 0 1.1rem;padding:0}
-.part {page-break-inside:avoid;break-inside:avoid}
+.part {break-inside:avoid;page-break-inside:avoid}
 p {margin:.35rem 0 .6rem}
 ol {margin:.3rem 0 .6rem;padding-left:1.5rem}
 ol li {margin:.35rem 0 .55rem}
-table {width:100%;border-collapse:collapse;margin:.55rem 0;font-size:.95rem;page-break-inside:avoid;break-inside:avoid}
-th,td {border:1px solid #bbb;padding:.4rem .55rem;text-align:left;vertical-align:top}
+table {width:100%;border-collapse:collapse;table-layout:fixed;margin:.55rem 0;font-size:.95rem;break-inside:avoid;page-break-inside:avoid}
+th,td {border:1px solid #888;padding:.4rem .5rem;text-align:left;vertical-align:top;overflow-wrap:anywhere}
 th {background:var(--tint)}
-td:has(.fill-line) {min-width:6rem}
-.fill-line {display:block;border-bottom:1px solid #999;min-height:1.65em;margin:.25rem 0}
-.sketch-box {border:2px solid #999;min-height:225px;margin:.5rem 0;background:#fafafa}
-.mini-sketch {min-height:78px;}
-.scenario-box {border-left:3px solid var(--theme);background:#f5f5f5;padding:.45rem .8rem;margin:.55rem 0}
-.student-info {display:grid;grid-template-columns:auto 1fr;gap:.15rem 1rem;align-items:baseline;margin:.65rem 0;padding:.5rem .8rem;background:#f5f5f5;border-radius:4px;font-size:.95rem}
+.choice-table th:first-child {width:46%}
+.option {display:block;margin:0 0 .2rem}
+.pixel-grid td {height:2.25em}
+.pixel-grid td:first-child,.pixel-grid th {text-align:center}
+.fill-line {display:block;border-bottom:1px solid #777;min-height:1.65em;margin:.18rem 0}
+table .fill-line {min-height:1.5em;margin:.05rem 0}
+.sketch-box,.panel {border:2px solid #777;background:#fafafa}
+.sketch-box {min-height:155px;margin:.5rem 0}
+.mini-sketch {min-height:76px}
+.large-sketch {min-height:185px}
+.panels {display:grid;gap:.45rem;margin:.45rem 0;break-inside:avoid}
+.panels-2 {grid-template-columns:repeat(2,minmax(0,1fr))}
+.panels-3 {grid-template-columns:repeat(3,minmax(0,1fr))}
+.panels-4 {grid-template-columns:repeat(4,minmax(0,1fr))}
+.panels-5 {grid-template-columns:repeat(5,minmax(0,1fr))}
+.panel {min-height:135px}
+.student-info {display:grid;grid-template-columns:auto minmax(0,1fr);gap:.15rem 1rem;align-items:baseline;margin:.65rem 0;padding:.5rem .8rem;background:#f5f5f5;border-radius:4px;font-size:.95rem}
 .student-info .fill-line {margin:0;min-height:1.3em}
 .checklist {list-style:none;padding-left:0;margin:.35rem 0}
-.checklist li {margin:.35rem 0}
-.footer {margin-top:.9rem;font-size:.8rem;color:#666;page-break-before:avoid;break-before:avoid}
+.checklist li {display:flex;align-items:flex-start;gap:.45rem;margin:.35rem 0}
+.box {display:inline-block;width:1em;height:1em;min-width:1em;border:1.5px solid #333;margin-top:.22em}
+.footer {margin-top:.9rem;font-size:.8rem;color:#555;break-before:avoid;page-break-before:avoid}
 .sheet {margin:0 auto}
-.picto-row {display:flex;gap:.6rem;margin:.5rem 0;align-items:stretch;break-inside:avoid}
-.choice {flex:1;min-width:0;border:2px solid #aaa;border-radius:6px;text-align:center;padding:.4rem .25rem;background:white}
-.choice svg {width:72px;height:72px;stroke:var(--theme);fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
-.choice .label {display:block;font-weight:600;font-size:1rem}
-.big-circle {display:inline-block;width:1.2em;height:1.2em;border:2px solid var(--theme);border-radius:50%;vertical-align:middle}
-.adapted .sketch-box {min-height:230px}
-.adapted h2 {margin:.7rem 0 .4rem}
+@media screen and (max-width:450px) {.panels-3,.panels-4,.panels-5{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @page {size:letter;margin:.5in}
-@media print {body{padding:.5rem} .sheet:first-child{line-height:1.38} .sheet:first-child h2{margin:.65rem 0 .35rem} .sheet:first-child .subtitle{margin-bottom:.4rem} .sheet:first-child .student-info{padding:.35rem .6rem;margin:.4rem 0} .sheet:first-child .intro-box{padding:.4rem .65rem;margin:.45rem 0} .sheet:first-child p{margin:.25rem 0 .45rem} .sheet:first-child ol{margin:.2rem 0 .35rem} .sheet:first-child ol li{margin:.2rem 0 .35rem} .sheet:first-child .fill-line{min-height:1.35em;margin:.12rem 0} .sheet:first-child th,.sheet:first-child td{padding:.28rem .45rem} .sheet:first-child table{margin:.35rem 0} .sheet:not(:last-child){break-after:page;page-break-after:always} h2{break-after:avoid;page-break-after:avoid} .intro-box,table,.part,.scenario-box,.sketch-box,.checklist-wrapper,.picto-row{break-inside:avoid;page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
-.medium-sketch{min-height:136px}.medium-sketch{min-height:136px}.medium-sketch{min-height:136px}.medium-sketch{min-height:136px}.medium-sketch{min-height:136px}.medium-sketch{min-height:136px}.medium-sketch{min-height:136px}</style></head><body>
-<div class="sheet"><h1>Identify Risky Actions: Technical Worksheet</h1><p class="subtitle"><strong>Grade 3 · Worksheet · About 25 minutes</strong><br>Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.</p><div class="student-info"><strong>Name:</strong><span class="fill-line"></span><strong>Grade/Section:</strong><span class="fill-line"></span><strong>Date:</strong><span class="fill-line"></span></div><div class="intro-box"><strong>How to use this worksheet</strong><ul><li>Do the parts <strong>in order</strong> from top to bottom.</li><li>Each part has a <strong>time</strong> so you know how long to spend.</li><li>Read every instruction before you write. You can do this on your own.</li></ul></div><section class="part"><h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2><p><strong>What you will learn:</strong> A <strong>risk</strong> is the possibility of a problem. Risky actions can expose accounts, damage devices or lead to data loss. A safeguard reduces the chance or impact of harm.</p><p><strong>Do this:</strong></p><ol><li>Circle the safer action: Open an unknown attachment · Ask a trusted adult about the attachment first.</li><li>Describe a possible harm from opening an unknown attachment.<span class="fill-line"></span></li></ol></section>
-<section class="part"><h2>Part 2 – Identify device risks <span class="time">(about 5 minutes)</span></h2><p>A screen lock helps limit access; a backup helps recover lost files; an official update can fix known software weaknesses.</p><p><strong>Do this:</strong></p><ol><li>Match a risk to a safeguard. A: Backup. B: Screen lock. C: Official update through trusted settings.<table><thead><tr><th scope="col">Risk</th><th scope="col">Letter</th></tr></thead><tbody><tr><td>File accidentally removed</td><td><span class="fill-line"></span></td></tr><tr><td>Unattended unlocked device</td><td><span class="fill-line"></span></td></tr><tr><td>Known software weakness</td><td><span class="fill-line"></span></td></tr></tbody></table></li></ol></section>
-</div>
-<div class="sheet"><section class="part"><h2>Part 3 – Connection and trust <span class="time">(about 5 minutes)</span></h2><p>HTTPS helps protect information traveling between the browser and website. It does not prove the site is trustworthy. A lock icon may be shown by some browsers.</p><p><strong>Do this:</strong></p><ol><li>Circle the useful check before entering information: Verify the expected address with a trusted adult · Trust every site with a lock icon.</li><li>Write why the icon alone is not enough.<span class="fill-line"></span></li></ol></section>
-<section class="part"><h2>Part 4 – Risky requests <span class="time">(about 5 minutes)</span></h2><p>A surprising message asking for your password or a verification code is a warning sign. Do not follow its link. Ask a trusted adult or known official support through a known channel, not the sender.</p><p><strong>Do this:</strong></p><ol><li>Choose the safer response.<table><thead><tr><th scope="col">Situation</th><th scope="col">Circle one</th></tr></thead><tbody><tr><td>Unknown sign-in link</td><td>Open it / Use the known official site with adult help</td></tr><tr><td>Unexpected code request</td><td>Keep code private / Send the code</td></tr><tr><td>Unexpected file</td><td>Download now / Ask a trusted adult before opening</td></tr></tbody></table></li></ol></section>
-</div>
-<div class="sheet"><section class="part"><h2>Part 5 – Risk checklist <span class="time">(about 5 minutes)</span></h2><p>Before using a device or opening a message, consider what could go wrong and how to reduce the risk.</p><p><strong>Do this:</strong></p><ol><li>Draw a two-column poster: three risky actions and a safer alternative for each. Use fictional examples only.<div class="sketch-box"></div></li><li>Which safeguard helps recover a file after loss?<span class="fill-line"></span></li></ol></section>
-<section class="part checklist-wrapper"><h2>Part 6 – Check what you learned <span class="time">(about 2 minutes)</span></h2><p>Put a ✓ in the box when the statement is true for you.</p><ul class="checklist"><li>□ I identify risky device actions.</li><li>□ I link risks to safeguards.</li><li>□ I distinguish protected connection from trust.</li><li>□ I recognize misleading requests.</li><li>□ I plan safe responses.</li></ul><p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p><p class="footer">Worksheet on Identify Risky Actions (Technical). Central topic: Identify Risky Actions. Main technology area: Digital risk identification.</p></section></div></body></html>
+@media print {
+body {padding:.35rem .5rem;line-height:1.38} h2{margin:.6rem 0 .35rem}
+.subtitle{margin-bottom:.4rem} .student-info{padding:.35rem .6rem;margin:.4rem 0}
+.intro-box{padding:.4rem .65rem;margin:.45rem 0} p{margin:.25rem 0 .45rem}
+ol{margin:.2rem 0 .35rem} ol li{margin:.2rem 0 .35rem}
+th,td{padding:.26rem .4rem} table{margin:.35rem 0}
+.fill-line{min-height:1.65em;margin:.12rem 0} table .fill-line{min-height:1.5em;margin:.05rem 0}
+.sheet:first-child{line-height:1.30}
+.sheet:first-child .intro-box{padding:.25rem .6rem;margin:.3rem 0}
+.sheet:first-child .student-info{padding:.25rem .6rem;margin:.3rem 0}
+.sheet:first-child .fill-line{min-height:1.5em;margin:.08rem 0}
+.sheet:first-child .student-info .fill-line{min-height:1.2em;margin:0}
+.sheet:not(:last-child){break-after:page;page-break-after:always}
+h2{break-after:avoid;page-break-after:avoid}
+.intro-box,table,.part,.sketch-box,.panels,.checklist-wrapper{break-inside:avoid;page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style></head><body>
+<div class="sheet"><h1>Identify Risky Actions: Technical Worksheet</h1><p class="subtitle"><strong>Grade 3 · Worksheet · About 25 minutes</strong><br>Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.</p><div class="student-info"><strong>Name:</strong><span class="fill-line"></span><strong>Grade/Section:</strong><span class="fill-line"></span><strong>Date:</strong><span class="fill-line"></span></div><div class="intro-box"><strong>How to use this worksheet</strong><ul><li>Do the parts <strong>in order</strong> from top to bottom.</li><li>Each part has a <strong>time</strong> so you know how long to spend.</li><li>Read every instruction before you write. You can do this on your own.</li></ul></div><section class="part"><h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2><p><strong>What you will learn:</strong> A <strong>risk</strong> is a chance that something could go wrong. An <strong>attachment</strong> is a file sent in a message. An unknown attachment could contain a harmful program that changes files or lets someone see private information. A <strong>safeguard</strong> is something we do to reduce the chance of harm.</p><p><strong>Do this:</strong></p><ol><li>Circle the safer action: Open an unknown attachment · Ask a trusted adult about the attachment first.</li><li>Describe a possible harm from opening an unknown attachment.<span class="fill-line"></span><span class="fill-line"></span></li></ol></section><section class="part"><h2>Part 2 – Identify device risks <span class="time">(about 5 minutes)</span></h2><p>A <strong>screen lock</strong> stops people from opening a device without its secret code. A <strong>backup</strong> is an extra copy of work that can help if a file is lost. An <strong>update</strong> from a device’s real settings can fix problems in the programs it uses. Ask a trusted adult for help with updates.</p><p><strong>Do this:</strong></p><ol><li>Match a risk to a safeguard. A: Backup. B: Screen lock. C: Official update through trusted settings.<table class="answer-table"><thead><tr><th scope="col">Risk</th><th scope="col">Letter</th></tr></thead><tbody><tr><td>File accidentally removed</td><td><span class="fill-line"></span></td></tr><tr><td>Unattended unlocked device</td><td><span class="fill-line"></span></td></tr><tr><td>A program has a known safety problem</td><td><span class="fill-line"></span></td></tr></tbody></table></li></ol></section></div>
+<div class="sheet"><section class="part"><h2>Part 3 – Connection and trust <span class="time">(about 5 minutes)</span></h2><p>Some website addresses begin with <strong>https://</strong>. This helps protect information as it travels between your device and the website. It does not prove the site or its owner can be trusted. Some browsers also show a lock symbol. Ask a trusted adult to check the expected address before entering information.</p><p><strong>Do this:</strong></p><ol><li>Circle the useful check before entering information: Verify the expected address with a trusted adult · Trust every site with a lock icon.</li><li>Write why the icon alone is not enough.<span class="fill-line"></span><span class="fill-line"></span></li></ol></section><section class="part"><h2>Part 4 – Risky requests <span class="time">(about 5 minutes)</span></h2><p>A password or <strong>verification code</strong> (a temporary secret code for signing in) should be kept private. An unexpected message asking for one is a warning sign. Do not open its link or send the code. Ask a trusted adult to help you use the real app or website instead.</p><p><strong>Do this:</strong></p><ol><li>Circle one safer response in each row.<table class="choice-table"><thead><tr><th scope="col">Situation</th><th scope="col">Circle one</th></tr></thead><tbody><tr><td>Unknown sign-in link</td><td><span class="option">Open it</span><span class="option">Use the known official site with adult help</span></td></tr><tr><td>Unexpected code request</td><td><span class="option">Keep code private</span><span class="option">Send the code</span></td></tr><tr><td>Unexpected file</td><td><span class="option">Download now</span><span class="option">Ask a trusted adult before opening</span></td></tr></tbody></table></li></ol></section></div>
+<div class="sheet"><section class="part"><h2>Part 5 – Risk checklist <span class="time">(about 5 minutes)</span></h2><p>A safety plan names a risky action and a different, safer action. Think about opening messages, locking a device or keeping a backup. Use examples from this sheet to make your own plan.</p><p><strong>Do this:</strong></p><ol><li>Draw a two-column poster. On the left write or draw three risky actions; on the right write or draw a safer action for each one. Use invented examples only.<div class="sketch-box large-sketch"></div></li><li>Which safeguard helps recover a file after loss?<span class="fill-line"></span></li></ol></section><section class="part checklist-wrapper"><h2>Part 6 – Check what you learned <span class="time">(about 2 minutes)</span></h2><p>Put a ✓ in the box when the statement is true for you.</p><ul class="checklist"><li><span class="box" aria-hidden="true"></span>I identify risky device actions.</li><li><span class="box" aria-hidden="true"></span>I link risks to safeguards.</li><li><span class="box" aria-hidden="true"></span>I distinguish protected connection from trust.</li><li><span class="box" aria-hidden="true"></span>I recognize misleading requests.</li><li><span class="box" aria-hidden="true"></span>I plan safe responses.</li></ul><p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p><p class="footer">Worksheet on Identify Risky Actions (Technical). Central topic: Identify Risky Actions. Main technology area: Digital risk identification.</p></section></div>
+</body></html>

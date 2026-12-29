@@ -14,7 +14,7 @@
 ### Social
 - I can choose a respectful input.
 - I can ask before recording.
-- I can identify accessible controls.
+- I can choose controls that fit different needs.
 - I can protect private information.
 - I can explain a safe input choice.
 

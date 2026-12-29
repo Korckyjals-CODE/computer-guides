@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Every input can affect a computer and sometimes other people's information. Use inputs for the intended task, with permission and respect.
+**What you will learn:** An **input** is an action or information a computer receives. A mouse click can select a picture; an input can also change another person's work. Use inputs for the intended task, with permission and respect.
 
 **Do this:**
 
@@ -44,8 +44,8 @@ An input action should have a reason. Clicking a lot of buttons without reading 
    | Goal | Input choice |
    | --- | --- |
    | Save a drawing | Click Save · Click random buttons |
-   | Record voice | Ask first · Record secretly |
-   | Type a story | Open another account · Type your own words |
+   | Record voice | Record secretly · Ask first |
+   | Type a story | Type your own words · Open another account |
 
 ---
 
@@ -85,11 +85,11 @@ Some people prefer a keyboard, large touch buttons or speech input. A good activ
 
 ## Part 5 – Make a safe-input guide (about 5 minutes)
 
-A useful guide names what to do and how to avoid errors or harm. Include a check before carrying out a destructive command.
+A useful guide names what to do and how to avoid errors or harm. A **delete** command can remove a file. Before changing or deleting shared work, check that it is the right file and ask the owner or teacher for permission.
 
 **Do this:**
 
-1. Draw a safe-input reminder with a keyboard, camera and a permission symbol.
+1. Draw a safe-input reminder with a keyboard, a camera, and a speech bubble showing how to ask permission.
 
    ```
    +-------------------------------------------+
@@ -110,7 +110,7 @@ A useful guide names what to do and how to avoid errors or harm. Include a check
 Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can give appropriate commands.
-- [ ] I can ask consent for recordings.
+- [ ] I can ask permission for recordings.
 - [ ] I can protect other users' work.
 - [ ] I can choose accessible controls.
 - [ ] I can explain responsible input.

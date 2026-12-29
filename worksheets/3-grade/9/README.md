@@ -25,16 +25,16 @@
 
 ### Technical worksheet
 
-- Explain **automation** as a machine that follows steps after a **trigger**, without a person doing every step.
-- Identify a trigger and one repeated step for everyday machines such as a dishwasher, microwave, or automatic door.
-- Describe **repeat**: the machine can run the same steps again.
-- Label **trigger**, **job**, and **stop**, and say why a machine needs a way to finish.
-- Plan a simple classroom helper by drawing those three parts.
+- I can explain automation and a trigger.
+- I can identify automatic steps.
+- I can compare repeated jobs.
+- I can explain a safe stop condition.
+- I can plan an automatic helper.
 
 ### Social worksheet
 
-- Notice that a machine can save time for some people and still leave work for others.
-- Choose safer behavior around machines that move, close, or get hot.
-- Write a **fair rule** for a shared classroom machine.
-- Put sharing actions in an order that does not let one person hold the machine.
-- Make a short sign that states a kind, clear rule for using a machine.
+- I can name who automation helps.
+- I can identify a job people still do.
+- I can choose safe actions near machines.
+- I can write a fair-turn rule.
+- I can make a helpful sign.

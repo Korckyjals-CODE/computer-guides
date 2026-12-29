@@ -15,7 +15,7 @@
 - I can explain why game rules need to be consistent.
 - I can recognize unexpected outcomes.
 - I can distinguish observations from guesses.
-- I can suggest accessible feedback.
+- I can suggest feedback more players can understand.
 - I can plan a fair rule.
 
 ## Files

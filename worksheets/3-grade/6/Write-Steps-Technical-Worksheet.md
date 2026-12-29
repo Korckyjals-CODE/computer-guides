@@ -43,17 +43,18 @@ Use a verb and a specific object. “Press the space key” names both what to d
 
 ## Part 3 – Order steps (about 5 minutes)
 
-Numbering helps people follow steps in the right order. A blank file must exist and be open before you can type its title.
+Numbering helps people follow steps in the right order. In this pretend app, create a blank file first, open it, type its title and choose Save to keep your work.
 
 **Do this:**
 
-1. Write the proper order: create file, type title, open file. Include one clarification about saving.
+1. Write the proper order: type title, choose Save, create blank file, open file.
 
    | Order | Step |
    | --- | --- |
    | 1 | _____ |
    | 2 | _____ |
    | 3 | _____ |
+   | 4 | _____ |
 
 ---
 
@@ -63,7 +64,7 @@ Testing means following instructions as written, then comparing the result with 
 
 **Do this:**
 
-1. Follow: draw a circle, draw a square below it. Make the result and check both instructions.
+1. Draw a circle, then draw a square below it. Check that the circle is above the square. Mark the drawing with a check if both steps are correct.
 
    ```
    +-------------------------------------------+
@@ -79,7 +80,13 @@ A useful procedure includes a clear beginning, short steps and a final check. Av
 
 **Do this:**
 
-1. Write a three-step procedure with a final check for making a simple paper design. Draw its expected result.
+1. Write three clear drawing steps for making a simple paper design on the lines. Draw the expected result in the box below. Mark a check next to each step after comparing it with the result.
+
+   _________________________
+
+   _________________________
+
+   _________________________
 
    ```
    +-------------------------------------------+
@@ -99,7 +106,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can specify the object.
 - [ ] I can put instructions in order.
 - [ ] I can test instructions.
-- [ ] I can rewrite an unclear procedure.
+- [ ] I can write and check a clear procedure.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
