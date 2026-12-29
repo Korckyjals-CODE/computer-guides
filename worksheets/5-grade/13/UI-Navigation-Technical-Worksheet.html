@@ -39,7 +39,22 @@
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
       @page { size: letter; margin: 0.5in; }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:23px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:40%}td:has(.fill-line) .fill-line{min-height:23px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}th,td{padding:4px;overflow-wrap:anywhere}}
+</style>
 </head>
 <body>
 
@@ -73,9 +88,9 @@
 </div>
 <div class="part">
 <h2>Part 2 – Parts of a UI <span class="time">(about 5 minutes)</span></h2>
-<p>Common UI elements are <strong>icons</strong> (small pictures), <strong>menus</strong> (lists of options), <strong>buttons</strong>, <strong>toolbars</strong>, and <strong>windows</strong>. They are designed to be recognizable.</p>
+<p>Common UI elements are <strong>icons</strong> (small pictures), <strong>menus</strong> (lists of options), <strong>buttons</strong> (perform actions), <strong>toolbars</strong> (rows of tools), and <strong>windows</strong> (areas showing an app or document). Some icons also have text labels.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> In a drawing app, Paula clicks the pencil icon on the toolbar to start drawing.</div>
-<p><strong>Discuss with a partner or reflect in writing:</strong> Why do icons use pictures instead of words?</p>
+<p><strong>Discuss with a partner or reflect in writing:</strong> How can a recognizable picture help you find a tool?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong> Circle the UI element.</p>
 <table>
@@ -87,13 +102,13 @@
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Navigation patterns <span class="time">(about 5 minutes)</span></h2>
 <p>Many apps share patterns: a <strong>menu bar</strong> at the top, <strong>tabs</strong> to switch sections, <strong>breadcrumbs</strong> that show where you are, and a <strong>search bar</strong>.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> On a school portal, Eli sees Home > Grades > Math in the breadcrumbs.</div>
 <p><strong>Critical thinking:</strong> How do breadcrumbs help you?</p>
 <p><span class="fill-line"></span></p>
-<p><strong>Word bank:</strong> <em>Tabs</em> · <em>Menu bar</em> · <em>Breadcrumbs</em> · <em>Search bar</em></p>
+<p><strong>Word bank:</strong> <em>Tabs</em> · <em>Breadcrumbs</em> · <em>Search bar</em></p>
 <p><strong>Do this:</strong> Choose the pattern that fits.</p>
 <table>
 <thead><tr><th>Need</th><th>Pattern</th></tr></thead>
@@ -106,20 +121,20 @@
 </div>
 <div class="part">
 <h2>Part 4 – Finding features <span class="time">(about 5 minutes)</span></h2>
-<p>If you do not see a feature, check the menu, right-click, or use the <strong>Help</strong> option. Exploring carefully helps you learn a new UI.</p>
+<p>If you do not see a feature, check its menu, open a <strong>context menu</strong> (options shown by right-clicking an item) when appropriate, or use the <strong>Help</strong> option. Ask before changing unfamiliar settings. Exploring carefully helps you learn a new UI.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> Zoe cannot find Print. She opens the File menu and sees it.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> What steps would you follow to find a feature?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong></p>
 <ol>
-<li><strong>List</strong> three places to look for a feature.<br><span class="fill-line"></span></li>
+<li><strong>List</strong> three places to look for a feature.<br>Place 1: <span class="fill-line"></span><br>Place 2: <span class="fill-line"></span><br>Place 3: <span class="fill-line"></span></li>
 <li><strong>Circle</strong> the best approach: Explore menus step by step · Click everything very fast</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – UI sketch <span class="time">(about 5 minutes)</span></h2>
 <p>A user interface gives people controls and feedback so they can move through an app without guessing.</p>
-<p><strong>Do this:</strong> Draw a simple app screen with a menu bar, a toolbar, and a button. Label each part.</p>
+<p><strong>Do this:</strong> Draw a fictional drawing app screen with a menu bar, toolbar (include a pencil tool), and Save button. Label each part.</p>
 <div class="sketch-box"></div>
 <p>Write one UI tip for a new user.</p>
 <p><span class="fill-line"></span></p>
@@ -130,7 +145,7 @@
 <ul class="checklist">
 <li>□ I can name UI parts (icon, menu, toolbar, window).</li>
 <li>□ I know common navigation patterns.</li>
-<li>□ I can use breadcrumbs and search.</li>
+<li>□ I can choose breadcrumbs or search for a need.</li>
 <li>□ I know where to look for hidden features.</li>
 <li>□ I can explore a new UI carefully.</li>
 </ul>

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** An operating system helps people use a device, organize work and manage accounts. Safe use respects permissions and helps protect shared equipment and information.
+**What you will learn:** An operating system (OS) helps people use a device, organize work and manage accounts. Safe use respects permissions and helps protect shared equipment and information.
 
 **Do this:**
 
@@ -43,7 +43,7 @@ User accounts separate some files and settings. They help protect information bu
 
    | Situation | Choice |
    | --- | --- |
-   | Leave shared computer | Lock or sign out · Leave account open |
+   | Finish using shared computer | Sign out if someone else uses it next · Leave account open |
    | Need protected file | Guess password · Ask authorized person |
    | Use own files | Save in approved folder · Delete other's folder |
 
@@ -51,7 +51,7 @@ User accounts separate some files and settings. They help protect information bu
 
 ## Part 3 – Accessibility (about 5 minutes)
 
-Operating systems often provide settings for text size, contrast, sound or input. An authorized user can choose adjustments that help them participate.
+Operating systems often provide settings for text size, contrast, captions or other visual alerts, and input. For example, keyboard navigation can help people use controls without a mouse. An authorized user can choose adjustments that help them participate.
 
 **Do this:**
 
@@ -71,9 +71,9 @@ Updates may fix errors and improve security. On a school system, installation an
 
 **Do this:**
 
-1. Circle a good response: Install any unknown pop-up · Report updates and follow approved procedure.
+1. Circle a good response to an unexpected update message: Install from any pop-up · Report it and follow the school’s approved procedure.
 
-2. Discuss or reflect: why should the same rules protect shared equipment and people's files?
+2. Write one reason to follow approved update procedures.
 
    _________________________
 

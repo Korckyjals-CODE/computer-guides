@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **system challenge** uses rules and connected parts to achieve a goal. People who use a system may have different needs; a responsible challenge includes clear criteria and respects privacy.
+**What you will learn:** A **system challenge** uses rules and connected parts to achieve a goal. People who use a system may have different needs; a responsible challenge includes clear **criteria** (rules for judging success) and respects privacy.
 
 **Do this:**
 
@@ -63,7 +63,7 @@ Clear labels and large pictures can help a learner understand. A challenge shoul
 
 ## Part 4 – Feedback and privacy (about 5 minutes)
 
-A fictional learner says the labels in a sorting challenge are too small. Another says the examples are confusing. Use feedback to improve without collecting private information.
+A fictional learner says the labels in a sorting challenge are too small. Another says the examples are confusing. Use **feedback** (comments to improve a design) without collecting private information.
 
 **Do this:**
 
@@ -79,7 +79,7 @@ A fictional learner says the labels in a sorting challenge are too small. Anothe
 
 ## Part 5 – Design a responsible system challenge (about 5 minutes)
 
-Make a paper shape sorting challenge using a stated rule, two clear shape pictures and answer areas. Use no personal data. Include a kind instruction and an accessible label or picture.
+Make a paper shape sorting challenge using a stated rule: for example, shapes with three straight sides are Triangle; all others are Other. Use two clear shape pictures and answer areas. Use no personal data. Include a kind instruction and an accessible label or picture.
 
 **Do this:**
 
@@ -93,7 +93,9 @@ Make a paper shape sorting challenge using a stated rule, two clear shape pictur
    +-------------------------------------------+
    ```
 
-2. Explain one way to make the challenge fair and one way to check the result.
+2. Explain one way to make the challenge fair. Then write the correct label for each of your two pictures on separate lines below the drawing.
+
+   _________________________
 
    _________________________
 
@@ -105,7 +107,7 @@ Make a paper shape sorting challenge using a stated rule, two clear shape pictur
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I identify people affected by a system.
+- [ ] I explain why fictional examples protect privacy.
 - [ ] I consider system criteria.
 - [ ] I explain fair and inclusive testing.
 - [ ] I respect feedback and privacy.

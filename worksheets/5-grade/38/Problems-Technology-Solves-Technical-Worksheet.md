@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Technology can solve problems by helping people complete tasks more effectively. A **problem** is a difficulty that needs attention. A goal describes what a solution should improve; a tool is useful only when it meets the need.
+**What you will learn:** Technology can solve problems by helping people complete tasks more effectively. A **problem** is a difficulty that needs attention. A **goal** describes what a solution should improve; a tool is useful only when it meets the need.
 
 **Do this:**
 
@@ -57,7 +57,7 @@ An **input** is information a system receives; a **process** works with it; an *
 
 | Stage | Type |
 | --- | --- |
-| Read typed title | _____ |
+| Typed title received | _____ |
 | Compare title with catalog | _____ |
 | Show shelf location | _____ |
 
@@ -65,7 +65,7 @@ An **input** is information a system receives; a **process** works with it; an *
 
 ## Part 4 – Evaluate a result (about 5 minutes)
 
-In a fictional trial, 8 of 12 learners find a book in one minute before a search guide is added; 10 of 12 succeed after the guide is added, within the same time limit.
+In a fictional trial, 8 of 12 learners find a book in one minute before a search guide is added; 10 of 12 succeed after the guide is added, within the same time limit. It is a small trial with 12 learners, so it may not represent every learner.
 
 **Do this:**
 
@@ -95,7 +95,7 @@ A classroom supply locator should help learners find items. Use fictional labels
    +-------------------------------------------+
    ```
 
-2. Write one success criterion and one way to test it.
+2. Write one **success criterion** (what counts as success) and one way to test it.
 
    _________________________
 

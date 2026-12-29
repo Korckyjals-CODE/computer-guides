@@ -43,7 +43,7 @@ A fixed turn system helps avoid favoritism, but sometimes a user needs assistanc
 
 **Do this:**
 
-1. Two groups request a shared tool at the same time. Propose a transparent tie rule.
+1. Two groups request a shared tool at the same time. Propose a tie rule everyone knows in advance, such as alternating priority between groups.
 
    _________________________
 
@@ -69,11 +69,11 @@ The rules should be stated before people use the process. An unexpected fault is
 
 ## Part 4 – Privacy by design (about 5 minutes)
 
-Collect the minimum information needed to solve the problem. A count can often replace personal details.
+**Privacy by design** means protecting personal information from the start, collecting only the information needed to solve the problem. A count can often replace personal details.
 
 **Do this:**
 
-1. For a fictional tool return log, choose fields: tool ID, returned yes/no, home address, phone number. Explain which two are needed.
+1. For a fictional log that tracks whether a tool is returned, choose exactly two fields: tool ID, returned yes/no, home address, phone number. Explain why the two chosen fields are needed. Do not write any real personal details.
 
    _________________________
 
@@ -81,7 +81,7 @@ Collect the minimum information needed to solve the problem. A count can often r
 
 ---
 
-## Part 5 – Plan public feedback (about 5 minutes)
+## Part 5 – Collect feedback without personal details (about 5 minutes)
 
 A process improves when we listen to users and check whether the goal is being met.
 
@@ -97,11 +97,11 @@ A process improves when we listen to users and check whether the goal is being m
    +-------------------------------------------+
    ```
 
-2. Write one measurable result and one feedback question.
+2. Write one measurable result (such as number of tools returned) and one question for users about fair access, without collecting personal details.
 
-   _________________________
+   Result: _________________________
 
-   _________________________
+   Question: _________________________
 
 ---
 
@@ -113,7 +113,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can consider different users.
 - [ ] I can suggest fair rules.
 - [ ] I can minimize personal data.
-- [ ] I can review outcomes and improve.
+- [ ] I can plan how to review outcomes and collect feedback.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

@@ -52,11 +52,11 @@
 
 ## Part 3 – Look for patterns (about 5 minutes)
 
-A pattern repeats. Recognizing patterns can save time. Files named Trip-01, Trip-02, Trip-03 use a number pattern; if a file is missing, the gap is a clue.
+A pattern repeats. Recognizing patterns can save time. Files named Trip-01, Trip-02, Trip-03 follow a number pattern; if a file is missing, the gap is a clue.
 
 **Do this:**
 
-1. Write the missing name: Trip-01, Trip-02, ______, Trip-04.
+1. Write the missing name in the pattern between Trip-02 and Trip-04.
 
    _________________________\
    _________________________
@@ -95,7 +95,7 @@ Different strategies fit different problems. Use decomposition for a big task, a
 
 **Do this:**
 
-1. Draw a simple plan to organize six files into two folders. Label the strategy you used.
+1. Draw a simple plan to organize six fictional files: Plant-01, Plant-02, Plant-03, Animal-01, Animal-02, Animal-03 into folders Plants and Animals. Label the strategy you used.
 
    ```
    +-------------------------------------------+
@@ -105,7 +105,7 @@ Different strategies fit different problems. Use decomposition for a big task, a
    +-------------------------------------------+
    ```
 
-2. Discuss with a partner or reflect on your own: How will you know the files are correctly organized?
+2. Discuss with a partner or reflect on your own: How will you check that all six files are in the matching folders?
 
    _________________________\
    _________________________
@@ -119,8 +119,8 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can identify a strategy.
 - [ ] I can divide a task into parts.
 - [ ] I can use patterns to find information.
-- [ ] I can plan backward from a goal.
-- [ ] I can choose and test a strategy.
+- [ ] I can put steps in order and explain why working backward helps.
+- [ ] I can plan a strategy and describe a success check.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

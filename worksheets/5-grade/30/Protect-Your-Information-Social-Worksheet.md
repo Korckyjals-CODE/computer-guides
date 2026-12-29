@@ -21,11 +21,11 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Information protection** includes choosing what information to share, with whom and why. Use only what is needed for a legitimate task and seek adult guidance when unsure.
+**What you will learn:** **Information protection** includes choosing what information to share, with whom and why. Keep passwords and sign-in codes secret. Share other private information, such as a home address or photo, only when needed through an approved process with adult guidance.
 
 **Do this:**
 
-1. Name two examples of private information without writing real details.
+1. Name two types of private information, not actual details.
 
    _________________________
 
@@ -49,11 +49,11 @@ A pretend group report needs a fictional title and findings, not private account
 
 ## Part 3 – Permission and purpose (about 5 minutes)
 
-Permission to view a file does not mean permission to publish it. Ask people shown in a photo before sharing it and follow school guidance.
+Permission to view a file does not mean permission to publish it. **Consent** is clear permission: obtain permission from each person shown in a photo, follow school guidance, and do not share if permission is missing.
 
 **Do this:**
 
-1. Circle the responsible response: Post a private group photo publicly · Ask for consent and approved sharing guidance.
+1. Circle the responsible response: Post a private group photo publicly · Obtain consent and follow approved sharing guidance.
 
 2. Explain why a private audience differs from a public one.
 
@@ -63,7 +63,7 @@ Permission to view a file does not mean permission to publish it. Ask people sho
 
 ## Part 4 – Unexpected requests (about 5 minutes)
 
-A message may ask for private information and claim urgency. Do not use its unknown link. Verify using a known official channel or trusted adult.
+A message may ask for private information and claim urgency. A **verification code** is a short secret code that helps prove identity during sign-in. Do not share it or use unexpected links. A display name (the name shown on a message) may be copied by someone else. Ask a trusted adult and check through a known official channel.
 
 **Do this:**
 
@@ -104,11 +104,13 @@ Imagine a group working on a fictional classroom project. They want to share onl
 Put a ✓ in the box when the statement is true for you.
 
 - [ ] I identify private information.
-- [ ] I choose a legitimate sharing purpose.
+- [ ] I can choose only information needed for a sharing task.
 - [ ] I respect consent.
 - [ ] I respond to unexpected requests.
 - [ ] I plan responsible sharing.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Protect Your Information (Social). Central topic: Protect Your Information. Main technology area: Information privacy and responsible sharing.*

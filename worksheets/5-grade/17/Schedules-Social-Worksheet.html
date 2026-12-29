@@ -39,7 +39,22 @@
       .part, .scenario-box, .sketch-box, .checklist-wrapper { page-break-inside: avoid; break-inside: avoid; }
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:23px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:40%}td:has(.fill-line) .fill-line{min-height:23px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}th,td{padding:4px;overflow-wrap:anywhere}}
+</style>
 </head>
 <body>
 
@@ -74,9 +89,8 @@
 <div class="part">
 <h2>Part 2 – Respecting others' time <span class="time">(about 5 minutes)</span></h2>
 <p>If one person is late, many people may wait. If we respect times, the group works well.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> The bus leaves at 7:00 and one student comes at 7:15.</div>
-<p><strong>Discuss with a partner or reflect in writing:</strong> How do other students feel?</p>
-<p><span class="fill-line"></span></p>
+<div class="scenario-box"><strong>Real-life scenario:</strong> A fictional bus group agrees to meet at 7:00. A student arrives at 7:15 without telling anyone.</div>
+<p><strong>Discuss with a partner or reflect in writing:</strong> How might this affect the group, and what could the student do if delayed?</p><p>Effect: <span class="fill-line"></span><br>What to do: <span class="fill-line"></span></p>
 <p><strong>Do this:</strong> Circle the best choice in each row.</p>
 <table>
 <thead><tr><th>Item</th><th>Choice</th></tr></thead>
@@ -87,20 +101,20 @@
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Balanced schedules <span class="time">(about 5 minutes)</span></h2>
-<p>A healthy schedule has time for <strong>school</strong>, <strong>family</strong>, <strong>sleep</strong>, and <strong>play</strong>. Too busy is not healthy.</p>
+<p>A healthy schedule has time for <strong>school</strong>, <strong>family</strong>, <strong>sleep</strong>, and <strong>play</strong>. A balanced schedule makes room for different activities and rest.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> Carlos has activities every hour and no time to rest.</div>
 <p><strong>Critical thinking:</strong> What would you change?</p>
 <p><span class="fill-line"></span></p>
-<p><strong>Word bank:</strong> <em>balance</em> · <em>rest</em> · <em>healthy</em></p>
+<p><strong>Word bank:</strong> <em>balanced</em> · <em>rest</em> · <em>healthy</em></p>
 <p><strong>Do this:</strong> Fill in the word that fits.</p>
 <table>
 <thead><tr><th>Sentence</th><th>Word</th></tr></thead>
 <tbody>
-<tr><td>A ... schedule has time for many things</td><td><span class="fill-line"></span></td></tr>
+<tr><td>A ... schedule includes time for different activities</td><td><span class="fill-line"></span></td></tr>
 <tr><td>Sleep and ... help our bodies</td><td><span class="fill-line"></span></td></tr>
-<tr><td>A ... life needs play and school</td><td><span class="fill-line"></span></td></tr>
+<tr><td>Rest, school and play can support a ... life</td><td><span class="fill-line"></span></td></tr>
 </tbody>
 </table>
 </div>
@@ -116,10 +130,10 @@
 <li><strong>Circle</strong> the fair choice: Choose another time · Leave him out</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – Fair schedule poster <span class="time">(about 5 minutes)</span></h2>
 <p>A fair schedule gives everyone a chance.</p>
-<p><strong>Do this:</strong> Draw a poster with three rules for fair schedules.</p>
+<p><strong>Do this:</strong> Draw a poster with three rules for fair schedules in a fictional digital-project team. Include rest time, a way to report delays, and flexible options.</p>
 <div class="sketch-box"></div>
 <p>Write the rule you think matters most.</p>
 <p><span class="fill-line"></span></p>

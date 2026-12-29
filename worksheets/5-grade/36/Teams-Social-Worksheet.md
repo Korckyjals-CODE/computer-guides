@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **team** works toward a shared goal. Team agreements can make responsibilities, communication, privacy and credit clear. Good coordination values every contribution.
+**What you will learn:** A **team** works toward a shared goal. Team agreements can make responsibilities, communication, privacy and **credit** (saying who contributed) clear. Good **coordination** means organizing work so every contribution matters.
 
 **Do this:**
 
@@ -47,7 +47,7 @@ A team may need different skills and support. Invite people to express interests
 
 ## Part 3 – Privacy and credit (about 5 minutes)
 
-Group work should acknowledge contributions of its members. Use approved sharing, acknowledge contributions and follow teacher rules about outside help. Do not share account details.
+Group work should give credit to its members. Use school-approved sharing and follow teacher rules about outside help. Do not share account details.
 
 **Do this:**
 
@@ -81,7 +81,7 @@ Different ideas can help a project. Compare options against the agreed goal, lis
 
 ## Part 5 – Team agreement (about 5 minutes)
 
-A fictional technology team wants to make a useful classroom guide. Agree on roles, progress updates, review criteria, privacy and how to resolve disagreement.
+A fictional technology team wants to make a useful classroom guide. Agree on roles, progress updates, **review criteria** (rules for checking quality), privacy and how to resolve disagreement.
 
 **Do this:**
 

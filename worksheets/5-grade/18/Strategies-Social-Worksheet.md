@@ -91,7 +91,7 @@ After using a strategy, check whether the goal was reached and whether everyone 
 
 **Do this:**
 
-1. Draw a role chart with four boxes for a team designing a poster; show how people can swap roles.
+1. Draw a four-box role chart for a fictional team making a digital poster. Use four roles: writer, designer, researcher, checker. Show how the writer and checker can swap after one round.
 
    ```
    +-------------------------------------------+
@@ -101,10 +101,11 @@ After using a strategy, check whether the goal was reached and whether everyone 
    +-------------------------------------------+
    ```
 
-2. Discuss with a partner or reflect on your own: Name one sign that your plan is fair.
+2. Discuss with a partner or reflect on your own: Name one sign that your plan is fair and one change you would make if a teammate had no chance to contribute.
 
-   _________________________\
-   _________________________
+   Sign: _________________________
+
+   Change: _________________________
 
 ---
 
@@ -116,7 +117,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can compare strategies.
 - [ ] I can protect private information.
 - [ ] I can plan shared work fairly.
-- [ ] I can review and improve a strategy.
+- [ ] I can describe a way to review and improve a strategy.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

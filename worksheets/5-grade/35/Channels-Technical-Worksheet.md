@@ -65,7 +65,7 @@ The best channel depends on audience, urgency, privacy and accessibility. Person
 
 ## Part 4 – Check delivery and meaning (about 5 minutes)
 
-A system may show that a message was delivered without proving someone has read or understood it. A clear question or acknowledgment can help check meaning.
+A system may show that a message was delivered without proving someone has read or understood it. An **acknowledgment** is a reply confirming receipt, not necessarily understanding. A clear question or a reply that repeats the instruction in the learner’s own words can help check understanding.
 
 **Do this:**
 
@@ -73,7 +73,7 @@ A system may show that a message was delivered without proving someone has read 
 
    _________________________
 
-2. Write a clear revised fictional message.
+2. Imagine the teacher meant the blue science folder. Write a clear revised fictional message.
 
    _________________________
 
@@ -105,7 +105,7 @@ A fictional teacher needs to announce an event, provide private feedback and ans
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I define communication channels.
+- [ ] I name channels that can carry a message.
 - [ ] I compare channel characteristics.
 - [ ] I choose channels for a purpose.
 - [ ] I distinguish sending from understanding.

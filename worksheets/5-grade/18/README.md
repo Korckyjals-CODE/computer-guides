@@ -28,9 +28,9 @@
 
 - I can use patterns to find information.
 
-- I can plan backward from a goal.
+- I can put steps in order and explain why working backward helps.
 
-- I can choose and test a strategy.
+- I can plan a strategy and describe a success check.
 
 ### Social
 
@@ -42,4 +42,4 @@
 
 - I can plan shared work fairly.
 
-- I can review and improve a strategy.
+- I can describe a way to review and improve a strategy.

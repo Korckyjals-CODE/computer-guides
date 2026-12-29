@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **team** is a group working toward a shared goal. A technology team can coordinate work by defining tasks, roles, progress and review criteria.
+**What you will learn:** A **team** is a group working toward a shared goal. A technology team can coordinate work by defining tasks, **roles** (jobs), progress and **review criteria** (rules for checking whether the result meets a goal).
 
 **Do this:**
 
@@ -53,7 +53,7 @@ A **dependency** means one task needs another task to be done first. A menu must
 
 ## Part 3 – Task boards (about 5 minutes)
 
-A **task board** can show To Do, In Progress and Done. A task marked Done should meet the team's agreed completion criterion. In this fictional project, done means the reviewer has checked the result.
+A **task board** can show To Do, In Progress and Done. A task marked Done should meet the team's agreed completion criterion. In this fictional project, Done means the reviewer has checked the result and confirmed it meets the agreed criterion.
 
 **Do this:**
 
@@ -89,7 +89,7 @@ A fictional team creates a library menu with categories and a help button. It ne
 
 **Do this:**
 
-1. Draw a task board with three columns and at least four tasks. Mark two dependencies and add a review criterion for one task.
+1. Draw a task board with three columns (To Do, In Progress, Done) and at least four tasks. Mark two dependencies with arrows or numbered labels, and write a review criterion for one task.
 
    ```
    +-------------------------------------------+
@@ -109,7 +109,7 @@ A fictional team creates a library menu with categories and a help button. It ne
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I define team goals and roles.
+- [ ] I state a clear team goal.
 - [ ] I break work into dependent tasks.
 - [ ] I read a simple task board.
 - [ ] I recognize blockers.

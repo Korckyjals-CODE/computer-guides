@@ -1,12 +1,12 @@
 # UI Navigation: Social Worksheet
 
-**Grade 5 · Worksheet · About 25 minutes**  
+**Grade 5 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Interfaces are made by people for people. A good UI should be understandable by users of different ages, languages, and abilities. Everyone deserves an interface they can use.
+**What you will learn:** A **user interface (UI)** is what someone sees and uses on a screen. A good UI should be understandable by users of different ages, languages, and abilities. Everyone deserves an interface they can use.
 
 **Do this:**
 
@@ -37,7 +37,7 @@
 
 Children, older adults, and people with disabilities may all use the same app. Designers think about all of them.
 
-**Real-life scenario:** A grandmother cannot read tiny text on a banking app. A larger font helps her.
+**Real-life scenario:** A user cannot read tiny text in a school notice app. A larger font helps her.
 
 **Discuss with a partner or reflect in writing:** What might be hard about an interface for someone new to technology?
 
@@ -56,9 +56,9 @@ _________________________________________
 
 ## Part 3 – Language and symbols (about 5 minutes)
 
-Icons and words can mean different things in different places. Labels, translations, and clear symbols help everyone.
+Icons and words can mean different things in different places. A **label** names a tool; a **translation** gives words in another language. A **clear symbol** uses shape or text, not only color, to identify something.
 
-**Real-life scenario:** A visitor from another country does not understand an icon. A text label solves it.
+**Real-life scenario:** A visitor from another country does not understand an icon. A text label in a language they understand can help.
 
 **Critical thinking:** Why add words to icons?
 
@@ -70,9 +70,9 @@ _________________________________________
 
 | Problem | Fix |
 |---|---|
-| Icon is confusing | _____ |
-| User speaks another language | _____ |
-| User cannot see colors well | _____ |
+| Add text that names an unclear icon | _____ |
+| Give words in the user’s language | _____ |
+| Use different shapes, not only colors | _____ |
 
 ---
 
@@ -98,12 +98,15 @@ _________________________________________
 
 ## Part 5 – Interface for all (about 5 minutes)
 
-Accessible navigation respects different ways people read, see, and move through a digital space.
+**Accessible navigation** (making it possible for more people to use a screen) respects different ways people read, see, and move through a digital space.
 
-**Do this:** Draw one change you would make so that everyone can use an app.
+**Do this:** Draw a before-and-after change to a made-up app that helps more users, such as larger labels.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write who benefits from your change.

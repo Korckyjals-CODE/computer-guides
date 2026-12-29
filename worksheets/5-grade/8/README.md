@@ -12,7 +12,7 @@
 - I can evaluate a design.
 
 ### Social
-- I can identify a reader's goal.
+- I can identify clear and fair options for a reader.
 - I can design for readable access.
 - I can avoid misleading design.
 - I can consider diverse users.

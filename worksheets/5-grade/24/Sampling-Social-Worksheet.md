@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Digital recordings use many samples, or measurements, of a sound signal. More measurements may preserve more information but also increase file size. Good recording choices depend on purpose, access, permission and storage.
+**What you will learn:** Digital recordings use many **samples**, or measurements, of a changing sound signal. Taking more measurements in the same time can preserve more sound detail, but may increase file size. Good recording choices depend on purpose, access, permission and storage.
 
 **Do this:**
 
@@ -35,11 +35,11 @@
 
 ## Part 2 – Compare the needs (about 5 minutes)
 
-A spoken reminder needs clear words. A sound investigation may need more detail. A written note may communicate the message without using any audio storage.
+A spoken reminder needs clear words. A sound investigation may need to preserve small changes in sound. A written note can share the same message without an audio file.
 
 **Do this:**
 
-1. Suggest a need or alternative.
+1. Write one important need or useful alternative for each row.
 
 | Use | Important need |
 | --- | --- |
@@ -51,7 +51,7 @@ A spoken reminder needs clear words. A sound investigation may need more detail.
 
 ## Part 3 – Compare a simple model (about 5 minutes)
 
-A fictional recorder A takes 4 samples per second, and recorder B takes 8. Both record for 5 seconds. Assume every sample uses the same amount of storage.
+A fictional recorder A takes 4 samples per second, and recorder B takes 8. Both record for 5 seconds. Assume every sample uses the same amount of storage and ignore all other file information. Example: 2 samples per second for 3 seconds gives 6 samples.
 
 **Do this:**
 
@@ -68,11 +68,11 @@ A fictional recorder A takes 4 samples per second, and recorder B takes 8. Both 
 
 ## Part 4 – Check the evidence (about 5 minutes)
 
-A higher rate alone does not make every recording clearer. Background noise, microphone quality and the user's needs also matter. A useful comparison checks recordings under similar conditions.
+A higher **sample rate** (samples per second) does not always make a recording clearer. Background noise, microphone quality and users’ needs also matter. A fair test uses the same message, microphone and room, while changing only the sample rate.
 
 **Do this:**
 
-1. Circle a stronger test: Record the same message under similar conditions · Compare completely different messages in noisy and quiet spaces.
+1. Circle a stronger test: Record the same message in the same room with the same microphone, changing only sample rate · Compare completely different messages in noisy and quiet spaces.
 
 2. Think: why is quality more than file size?
 
@@ -86,7 +86,7 @@ A recording plan can specify a purpose, reasonable quality, permission, storage 
 
 **Do this:**
 
-1. Draw a plan for a fictional spoken notice. Include the purpose, permission, a written alternative and a way to judge whether the audio is clear.
+1. Outline a plan for a fictional club notice. Include its purpose, permission from anyone recorded, a written alternative and a way to check whether the spoken words are clear.
 
    ```
    +-------------------------------------------+
@@ -113,5 +113,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can make an evidence-based choice.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Sampling (Social). Central topic: Sampling. Main technology area: Sampling choices and responsible sound records.*

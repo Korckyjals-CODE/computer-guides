@@ -5,7 +5,7 @@
 ## Learning objectives
 
 ### Technical
-- I can identify rows and columns.
+- I can identify headings and read values in rows and columns.
 - I can read a cell.
 - I can compare table values.
 - I can calculate a total.

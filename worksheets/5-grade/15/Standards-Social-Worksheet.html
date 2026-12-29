@@ -39,7 +39,22 @@
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
       @page { size: letter; margin: 0.5in; }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:23px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:40%}td:has(.fill-line) .fill-line{min-height:23px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}th,td{padding:4px;overflow-wrap:anywhere}}
+</style>
 </head>
 <body>
 
@@ -64,7 +79,7 @@
 
 <div class="part">
 <h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2>
-<p><strong>What you will learn:</strong> Standards help communities cooperate. When groups follow shared standards, people from different places can work together without confusion.</p>
+<p><strong>What you will learn:</strong> A <strong>standard</strong> is an agreed way to do something. Standards help communities cooperate. When groups follow shared standards, people from different places can work together without confusion.</p>
 <p><strong>Do this:</strong></p>
 <ol>
 <li><strong>Name</strong> one place where people follow a shared rule.<br><span class="fill-line"></span></li>
@@ -73,7 +88,7 @@
 </div>
 <div class="part">
 <h2>Part 2 – Standards in society <span class="time">(about 5 minutes)</span></h2>
-<p>Standards for <strong>electric plugs</strong>, <strong>traffic signs</strong>, and <strong>school uniforms</strong> help people know what to expect.</p>
+<p>Standards for <strong>electric plugs</strong>, <strong>traffic signs</strong>, and <strong>file formats</strong> help people know what to expect. Different countries may use different plug standards. Do not force a plug that does not fit.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> A traveler arrives in a country where plugs are different. Her charger does not fit.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> How do standards help travelers?</p>
 <p><span class="fill-line"></span></p>
@@ -88,9 +103,9 @@
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Who decides? <span class="time">(about 5 minutes)</span></h2>
-<p>Standards are often created by groups that include <strong>users</strong>, <strong>experts</strong>, and <strong>leaders</strong>. Everyone's voice matters.</p>
+<p>In a school’s fictional file-standard team, <strong>users</strong> (students and teachers) explain daily needs, <strong>experts</strong> (IT staff) explain technical limits, and <strong>leaders</strong> approve the final agreement. All should be heard.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> A school creates its file standard without asking students or teachers.</div>
 <p><strong>Critical thinking:</strong> What could go wrong?</p>
 <p><span class="fill-line"></span></p>
@@ -117,10 +132,10 @@
 <li><strong>Circle</strong> the supportive action: Give an example · Ignore mistakes quietly</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – Poster of standards <span class="time">(about 5 minutes)</span></h2>
-<p>A naming standard should balance consistency with clarity and the privacy of the people involved.</p>
-<p><strong>Do this:</strong> Draw three standards you see in daily life.</p>
+<p>A filename pattern uses the same parts in the same order, such as Subject-Topic (Science-Plants). PDF is a file format that keeps a document’s layout. Shared standards should be clear and protect privacy.</p>
+<p><strong>Do this:</strong> Draw a poster showing three standards: one shared filename pattern, one shared file format and one daily-life standard. Invent your own filename using the pattern, name a file format, and include a daily-life example.</p>
 <div class="sketch-box"></div>
 <p>Write why one of them matters.</p>
 <p><span class="fill-line"></span></p>

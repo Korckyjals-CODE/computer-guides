@@ -1,12 +1,12 @@
 # UI Navigation: Technical Worksheet
 
-**Grade 5 · Worksheet · About 25 minutes**  
+**Grade 5 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -35,11 +35,11 @@
 
 ## Part 2 – Parts of a UI (about 5 minutes)
 
-Common UI elements are **icons** (small pictures), **menus** (lists of options), **buttons**, **toolbars**, and **windows**. They are designed to be recognizable.
+Common UI elements are **icons** (small pictures), **menus** (lists of options), **buttons** (perform actions), **toolbars** (rows of tools), and **windows** (areas showing an app or document). Some icons also have text labels.
 
 **Real-life scenario:** In a drawing app, Paula clicks the pencil icon on the toolbar to start drawing.
 
-**Discuss with a partner or reflect in writing:** Why do icons use pictures instead of words?
+**Discuss with a partner or reflect in writing:** How can a recognizable picture help you find a tool?
 
 _________________________________________
 
@@ -63,7 +63,7 @@ Many apps share patterns: a **menu bar** at the top, **tabs** to switch sections
 
 _________________________________________
 
-**Word bank:** *Tabs* · *Menu bar* · *Breadcrumbs* · *Search bar*
+**Word bank:** *Tabs* · *Breadcrumbs* · *Search bar*
 
 **Do this:** Choose the pattern that fits.
 
@@ -77,7 +77,7 @@ _________________________________________
 
 ## Part 4 – Finding features (about 5 minutes)
 
-If you do not see a feature, check the menu, right-click, or use the **Help** option. Exploring carefully helps you learn a new UI.
+If you do not see a feature, check its menu, open a **context menu** (options shown by right-clicking an item) when appropriate, or use the **Help** option. Ask before changing unfamiliar settings. Exploring carefully helps you learn a new UI.
 
 **Real-life scenario:** Zoe cannot find Print. She opens the File menu and sees it.
 
@@ -89,7 +89,11 @@ _________________________________________
 
 1. **List** three places to look for a feature.
 
-   _________________________
+   Place 1: _________________________
+
+   Place 2: _________________________
+
+   Place 3: _________________________
 
 2. **Circle** the best approach: Explore menus step by step · Click everything very fast
 
@@ -99,10 +103,13 @@ _________________________________________
 
 A user interface gives people controls and feedback so they can move through an app without guessing.
 
-**Do this:** Draw a simple app screen with a menu bar, a toolbar, and a button. Label each part.
+**Do this:** Draw a fictional drawing app screen with a menu bar, toolbar (include a pencil tool), and Save button. Label each part.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write one UI tip for a new user.
@@ -117,7 +124,7 @@ _________________________
 
 - [ ] I can name UI parts (icon, menu, toolbar, window).
 - [ ] I know common navigation patterns.
-- [ ] I can use breadcrumbs and search.
+- [ ] I can choose breadcrumbs or search for a need.
 - [ ] I know where to look for hidden features.
 - [ ] I can explore a new UI carefully.
 

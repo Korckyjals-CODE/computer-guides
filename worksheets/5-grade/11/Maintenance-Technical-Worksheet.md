@@ -30,7 +30,7 @@ _________________________
 
 ## Part 2 – What maintenance includes (about 5 minutes)
 
-Maintenance can be **physical** (dust, cables, cases) or **digital** (updates, backups, clearing space). Both kinds keep a system reliable. Skipping either kind can cause slowdowns or sudden failures.
+Maintenance can be **physical** (equipment care) or **digital** (software and file care). An **update** installs a newer software version; a **backup** is an extra copy of important files. Both kinds keep a system reliable. Skipping either kind can cause slowdowns or sudden failures.
 
 **Real-life scenario:** A class laptop feels hot and shuts down during videos. The vents are packed with dust. Another laptop is slow because the storage is almost full. Both need maintenance—but different kinds.
 
@@ -43,24 +43,24 @@ _________________________
 
 | Maintenance task | Physical or Digital? |
 | --- | --- |
-| Wipe dust from vents with a soft brush | _________________________ |
-| Install a software update | _________________________ |
+| Have authorized staff safely clean dusty vents | _________________________ |
+| Have IT install an approved software update | _________________________ |
 | Copy important files to a backup drive | _________________________ |
-| Check that charger cables are not frayed | _________________________ |
+| Look for visible cable damage without touching damaged parts | _________________________ |
 
 ## Part 3 – Signs that maintenance is needed (about 5 minutes)
 
-Warning signs include unusual heat, strange noises, low-storage messages, slow apps, and error pop-ups. Noticing signs early is part of good maintenance.
+Warning signs include unusual heat, strange noises, low-storage messages, slow apps, and error pop-ups. Noticing signs early is part of good maintenance. Report heat or damaged cables, stop using the device, and tell an adult. IT staff decide on repairs, updates, or file removal after checking what is safe to change.
 
-**Real-life scenario:** For two weeks a classroom desktop shows “storage almost full.” Students keep downloading large videos. On presentation day, the computer will not save the slides.
+**Real-life scenario:** For two weeks a classroom desktop shows “storage almost full.” Students keep downloading large videos approved for class but do not report the storage warning. On presentation day, the computer will not save the slides.
 
 **Critical thinking:** What maintenance step could have prevented this? Write one sentence.
 
 _________________________
 
-**Do this:** Match each sign with a likely maintenance action from the word bank.
+**Do this:** Match each sign with an appropriate safe action. Write A, B, C or D.
 
-**Word bank:** *Clear unused files* · *Check vents / cooling* · *Update or reinstall the app* · *Inspect / replace cable*
+**Word bank:** A. Review storage with IT · B. Stop using device; report heat to an adult or IT · C. Report app crash to IT · D. Stop using charger; report damage
 
 | Sign | Likely action |
 | --- | --- |
@@ -73,15 +73,15 @@ _________________________
 
 A **schedule** turns care into a habit: some tasks weekly, some monthly. Waiting until something breaks is reactive; a schedule is planned maintenance.
 
-**Real-life scenario:** The school laptop cart has a posted checklist: Friday = plug in all devices; monthly = wipe screens and check cases; each term = ask IT about updates.
+**Real-life scenario:** The school laptop cart has a posted checklist: Daily = ask the teacher to check charge; monthly = approved staff wipe screens and check cases; each term = ask IT about updates.
 
 **Discuss with a partner or reflect in writing:** Why might a posted schedule help more than “clean it when it feels dirty”?
 
 _________________________
 
-**Do this:** Build a mini schedule for one shared device. Write three tasks and how often.
+**Do this:** Build a mini schedule for one shared device. Write three safe tasks, who is responsible, and how often.
 
-| Task | How often? |
+| Task and responsible person | How often? |
 | --- | --- |
 | _________________________ | _________________________ |
 | _________________________ | _________________________ |
@@ -96,10 +96,13 @@ A maintenance map connects warning signs to appropriate care and a regular sched
 1. **Sketch one device** and label three maintenance zones (e.g. screen, vents, software/updates, cables, storage).
 
 ```
-(Draw here / Dibuja aquí)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
-2. **Write one sentence** about which zone you would check first and why.
+2. **Write one sentence** about which zone you would report if it showed a warning sign, and why.
 _________________________
 _________________________
 
@@ -107,11 +110,11 @@ _________________________
 
 **Checklist.** Put a ✓ in the box when it is true for you.
 
-- □ I can explain what **maintenance** means for technology.
-- □ I can sort tasks as **physical** or **digital** .
-- □ I can connect warning **signs** to maintenance actions.
-- □ I can build a short maintenance **schedule** .
-- □ I can map maintenance zones on a device.
+- [ ] I can explain what **maintenance** means for technology.
+- [ ] I can sort tasks as **physical** or **digital** .
+- [ ] I can connect warning **signs** to maintenance actions.
+- [ ] I can build a short maintenance **schedule** .
+- [ ] I can map maintenance zones on a device.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

@@ -25,7 +25,9 @@
 
 **Do this:**
 
-1. A fictional learner cannot find classroom materials. Name one requirement a solution should meet.
+1. A fictional learner cannot find classroom materials. Who would benefit from a locator? Name one **requirement** (something the solution must do).
+
+   _________________________
 
    _________________________
 
@@ -33,7 +35,7 @@
 
 ## Part 2 – Benefits and constraints (about 5 minutes)
 
-A digital locator may help if a device is available. A paper map can work without electricity. Clear labels and locations are useful in both options.
+A digital locator may help if a device is available. A **constraint** is a limit, such as the need for electricity or a working device. A paper map can work without electricity. Clear labels and locations are useful in both options.
 
 **Do this:**
 
@@ -67,7 +69,7 @@ A test should use the same goal and similar conditions to compare two designs. I
 
 ## Part 4 – Respond to feedback (about 5 minutes)
 
-A fictional learner says a map's labels are too small and another says the location arrows are confusing. Use feedback to improve the design, not blame the users.
+A fictional learner says a map's labels are too small and another says the location arrows are confusing. Use **feedback** (comments from users) to improve the design, not blame the users.
 
 **Do this:**
 
@@ -97,7 +99,7 @@ Draw a fictional classroom material locator with two item names, their shelf loc
    +-------------------------------------------+
    ```
 
-2. Write one way to test fairness and one way to check the result.
+2. Write one way to test fairness and the correct shelf answer for the question on your card.
 
    _________________________
 

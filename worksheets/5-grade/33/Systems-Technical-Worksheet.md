@@ -21,11 +21,13 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **system** is a group of connected parts. A digital buying system may include a cart, checkout, payment service and order record. Each part contributes to a purchase. All examples use fictional data and no real transactions.
+**What you will learn:** A **system** is a group of connected parts. A digital buying system may include a **cart** (items selected), **checkout** (screen showing cost before payment), **payment service** (processes payments) and **order record** (stored result). An **input** is information received, such as the items and quantities; an **output** is information shown, such as a total. Each part contributes to a purchase. All examples use fictional data and no real transactions.
 
 **Do this:**
 
 1. Name one input and one output of a checkout screen.
+
+   _________________________
 
    _________________________
 
@@ -50,13 +52,13 @@ A fictional shop lists items in a cart. Checkout shows the total. The payment se
 
 ## Part 3 – Calculate full costs (about 5 minutes)
 
-Multiply unit price by quantity for the book and pen. The delivery fee appears once as its own row. Add all three line totals. There are no additional taxes or fees in this model.
+Multiply **unit price** (price for one item) by **quantity** (number of items) for the book and pen to get each **line total**. The **delivery fee** (extra delivery cost) appears once as its own row. Add all three line totals. There are no additional taxes or fees in this model.
 
 **Do this:**
 
 1. Complete the order.
 
-| Item | Price | Qty | Line total |
+| Item | Price | Quantity | Line total |
 | --- | --- | --- | --- |
 | Book | $4 | 2 | _____ |
 | Pen | $2 | 3 | _____ |
@@ -70,7 +72,7 @@ Multiply unit price by quantity for the book and pen. The delivery fee appears o
 
 ## Part 4 – Check the result (about 5 minutes)
 
-A payment record should match the confirmed amount. A fictional system receives different statuses and amounts. Only completed payments with the expected amount count as paid in this model.
+A payment record should match the confirmed amount. A fictional system receives different statuses and amounts. In this model, **completed** means confirmed; **pending** means waiting; **declined** means not approved. Only completed payments with the expected amount count as paid.
 
 **Do this:**
 
@@ -86,11 +88,11 @@ A payment record should match the confirmed amount. A fictional system receives 
 
 ## Part 5 – Design a system flow (about 5 minutes)
 
-A pretend shop needs clear checkout, payment status, order record and a receipt when payment is confirmed. It must not display payment credentials in a classroom exercise.
+A pretend shop needs clear checkout, payment status, order record and a receipt when payment is confirmed. It must not display card numbers, passwords or verification codes in a classroom exercise.
 
 **Do this:**
 
-1. Draw a flowchart showing the parts and direction of information. Include a branch for pending or declined status and a review step for amount mismatches.
+1. Draw a **flowchart** (boxes and arrows showing steps) showing the parts and direction of information. Include a **branch** (an arrow to a different next step) for pending or declined status and a review step for amount mismatches.
 
    ```
    +-------------------------------------------+

@@ -5,7 +5,7 @@
 ## Learning objectives
 
 ### Technical
-- I distinguish a job from a career.
+- I name a technology career and a responsibility.
 - I match careers to responsibilities.
 - I identify transferable skills.
 - I compare training goals.

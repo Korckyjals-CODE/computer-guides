@@ -33,7 +33,7 @@
 
 ## Part 2 – Audience and purpose (about 5 minutes)
 
-A group announcement may be useful for a schedule. Individual feedback should go only to the intended people through approved channels.
+The **audience** is the group or person who should receive a message. A group announcement may be useful for a schedule. Individual feedback should go only to the intended people through approved channels.
 
 **Do this:**
 
@@ -63,7 +63,7 @@ An unexpected urgent message may be misleading. Pause and verify through a trust
 
 ## Part 4 – Check before forwarding (about 5 minutes)
 
-A screenshot or forwarded message may lack context and may reveal private information. Ask permission where appropriate and verify information before sharing.
+A screenshot or forwarded message may lack context and may reveal private information. Verify information before sharing. Before forwarding a private message or screenshot, get permission from the sender and anyone whose private details are included. If they do not agree, do not forward it. Ask a trusted adult if unsure.
 
 **Do this:**
 

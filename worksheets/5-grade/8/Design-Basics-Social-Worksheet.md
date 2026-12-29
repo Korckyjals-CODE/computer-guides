@@ -35,11 +35,11 @@
 
 ## Part 2 – Consider user needs (about 5 minutes)
 
-A reader with low vision may need readable contrast. Another reader may need simple words. A person using a mouse may need large targets.
+Good contrast means text stands out from the background. Simple words help readers understand. A larger button gives a person more space to select it.
 
 **Do this:**
 
-1. Suggest a design improvement.
+1. Suggest one practical design improvement for each need.
 
    | Need | Improvement |
    | --- | --- |
@@ -57,7 +57,7 @@ Design can pressure people into unfair choices by hiding options or using confus
 
 1. Circle a fair choice: Hide the option to decline · Show both options clearly.
 
-2. Write one example of a confusing label and improve it.
+2. A button says “Go” with no context. It shares a file. Write a clear replacement label that describes sharing.
 
    _________________________
 
@@ -71,7 +71,7 @@ A person may struggle for reasons a designer did not imagine. Invite feedback wi
 
 1. Circle a useful test: Ask users to find the main action · Assume everyone understands.
 
-2. Discuss or reflect: How can feedback help a design improve?
+2. Write one way a designer could use feedback if readers cannot find a button.
 
    _________________________
 
@@ -83,7 +83,7 @@ Make a fictional event page easy to read and understand. Use clear options, a vi
 
 **Do this:**
 
-1. Draw a page with title, key details and equally clear Accept and Decline choices.
+1. Draw a fictional book fair invitation page with title, date, location, equally clear Accept and Decline choices, and a Help link. Use no real personal information.
 
    ```
    +-------------------------------------------+
@@ -93,7 +93,7 @@ Make a fictional event page easy to read and understand. Use clear options, a vi
    +-------------------------------------------+
    ```
 
-2. Write one way to test it with a reader.
+2. Imagine a reader sees your page. Write one question that would check whether they found both choices.
 
    _________________________
 
@@ -103,7 +103,7 @@ Make a fictional event page easy to read and understand. Use clear options, a vi
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can identify a reader's goal.
+- [ ] I can identify clear and fair options for a reader.
 - [ ] I can design for readable access.
 - [ ] I can avoid misleading design.
 - [ ] I can consider diverse users.

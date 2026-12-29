@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** An **algorithm** is an ordered set of steps for solving a problem. A good goal states the expected result and constraints.
+**What you will learn:** An **algorithm** is an ordered set of steps for solving a problem. A good goal states the expected result and **constraints** (limits such as time or space).
 
 **Do this:**
 
@@ -37,15 +37,19 @@
 
 ## Part 2 – Decompose the problem (about 5 minutes)
 
-Split a task into small actions. Dependencies determine what must happen first.
+Split a task into small actions. A **dependency** means one step needs another to be done first. For this station, first list expected items to choose the sorting groups, then sort returned items before comparing the groups with the list. Use that comparison to identify missing items.
 
 **Do this:**
 
 1. Arrange these actions: check for missing items, sort returned items, list expected items, compare actual with list.
 
-   _________________________
+   Step 1: _________________________
 
-   _________________________
+   Step 2: _________________________
+
+   Step 3: _________________________
+
+   Step 4: _________________________
 
 2. Explain why the expected list is needed before comparison.
 
@@ -55,7 +59,7 @@ Split a task into small actions. Dependencies determine what must happen first.
 
 ## Part 3 – Use a condition (about 5 minutes)
 
-A condition decides what action applies. The rule is: if stock is below 3, request more; otherwise keep stock.
+A **condition** decides what action applies. The rule is: if stock is below 3, request more; otherwise keep stock.
 
 **Do this:**
 
@@ -75,7 +79,7 @@ A condition decides what action applies. The rule is: if stock is below 3, reque
 
 ## Part 4 – Trace and fix (about 5 minutes)
 
-A sequence can fail if it ignores missing data. A dry run tests the plan on paper.
+A sequence can fail if it ignores missing data. A **dry run** tests the plan on paper with sample values. A count that is unknown may be high or low; ask an authorized person to verify it instead of guessing.
 
 **Do this:**
 
@@ -95,7 +99,7 @@ A solution needs clear steps, possible branches and a way to verify the result.
 
 **Do this:**
 
-1. Sketch a plan to check and refill a classroom paper station. Use a decision and include an unknown-count case.
+1. Sketch a plan for a classroom paper station. If the verified stock is below 3 stacks, request enough to reach 3. If stock is 3 or more, keep it. If the count is unknown, verify it before deciding. Use boxes and arrows.
 
    ```
    +-------------------------------------------+
@@ -105,7 +109,7 @@ A solution needs clear steps, possible branches and a way to verify the result.
    +-------------------------------------------+
    ```
 
-2. State a success check that can be measured.
+2. State a success check that can be measured after the requested refill arrives.
 
    _________________________
 
@@ -118,7 +122,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can define a real-life goal.
 - [ ] I can break a problem into actions.
 - [ ] I can use a condition.
-- [ ] I can test a sequence.
+- [ ] I can identify and handle missing data in a sequence.
 - [ ] I can revise a solution and measure success.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

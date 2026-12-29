@@ -21,11 +21,11 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **pattern** is a repeated relationship in data. AI tools may learn patterns from examples. A **feature** is a measurable property, such as size or shape.
+**What you will learn:** A **pattern** is a repeated relationship in data. Some artificial intelligence (AI) tools may learn patterns from examples. A **feature** is a measurable property, such as size or shape.
 
 **Do this:**
 
-1. Circle a feature that could help identify a paper rectangle: Number of sides · The owner's name.
+1. Circle a useful feature to help identify a paper rectangle: Number of sides · The owner’s name.
 
 2. Write one other useful feature.
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Find the pattern (about 5 minutes)
 
-A pretend classifier labels items triangle if they have three straight sides. It labels all other items other. This is a rule, not a trained AI model.
+A **classifier** gives items a category name, called a label. This pretend classifier labels shapes triangle if they have three straight sides and labels all others other. This is a fixed rule, not an AI tool that learns from examples.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ A pretend classifier labels items triangle if they have three straight sides. It
 
 ## Part 3 – Measure accuracy (about 5 minutes)
 
-**Accuracy** is the fraction of correct predictions out of all tests. To express it as a percentage, divide correct predictions by total predictions and multiply by 100. Here are results from a practice shape classifier tested on five new examples.
+**Accuracy** is the fraction of correct predictions out of all tests. For a percentage out of 100, divide correct predictions by total predictions and multiply by 100. For example, 2 correct out of 4 means (2 ÷ 4) × 100 = 50%. Here are results from a practice shape classifier tested on five new examples.
 
 **Do this:**
 
@@ -65,7 +65,7 @@ A pretend classifier labels items triangle if they have three straight sides. It
 | Circle | Circle | _____ |
 | Square | Square | _____ |
 
-2. Write correct predictions out of 5 and the accuracy as a percentage.
+2. Write the number correct out of 5, then calculate its percentage.
 
    _________________________
 
@@ -91,7 +91,7 @@ A tool is intended to distinguish pictures of triangles from squares regardless 
 
 **Do this:**
 
-1. Draw four new examples with different colors or sizes. Give the expected labels and explain how you would calculate accuracy if three of the four predictions were correct, and write the percentage.
+1. Draw two triangles and two squares in different sizes (colors optional). Write their correct labels. Then calculate the accuracy if a tool gets 3 of the 4 labels right.
 
    ```
    +-------------------------------------------+
@@ -100,6 +100,8 @@ A tool is intended to distinguish pictures of triangles from squares regardless 
    |                                           |
    +-------------------------------------------+
    ```
+
+   Accuracy: _________________________
 
 2. Why is testing only the original examples not enough?
 
@@ -118,5 +120,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I explain limits of a pattern.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Patterns (Technical). Central topic: Patterns. Main technology area: Patterns and example data.*

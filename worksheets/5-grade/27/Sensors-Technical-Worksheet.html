@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Sensors: Technical Worksheet – 5</title><style>:root{--theme:#217c85;--tint:#e2edef}
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Sensors: Technical Worksheet – 5</title><style>
+:root {--theme:#217c85;--tint:#e2edef}
 * {box-sizing:border-box}
 body {font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;max-width:700px;margin:0 auto;padding:1rem 1.5rem;color:#1a1a1a;line-height:1.5;background:#fff}
 h1 {font-size:1.5rem;color:var(--theme);border-bottom:3px solid var(--theme);padding-bottom:.25rem;margin:0 0 .4rem}
@@ -8,39 +9,64 @@ h2 {font-size:1.1rem;color:var(--theme);margin:1rem 0 .45rem}
 .time {font-size:.85rem;font-weight:normal;color:#666}
 .intro-box {background:var(--tint);border-left:4px solid var(--theme);padding:.55rem .85rem;margin:.7rem 0}
 .intro-box ul {margin:.25rem 0 0 1.1rem;padding:0}
-.part {page-break-inside:avoid;break-inside:avoid}
+.part {break-inside:avoid;page-break-inside:avoid}
 p {margin:.35rem 0 .6rem}
 ol {margin:.3rem 0 .6rem;padding-left:1.5rem}
 ol li {margin:.35rem 0 .55rem}
-table {width:100%;border-collapse:collapse;margin:.55rem 0;font-size:.95rem;page-break-inside:avoid;break-inside:avoid}
-th,td {border:1px solid #bbb;padding:.4rem .55rem;text-align:left;vertical-align:top}
+table {width:100%;border-collapse:collapse;table-layout:fixed;margin:.55rem 0;font-size:.95rem;break-inside:avoid;page-break-inside:avoid}
+th,td {border:1px solid #888;padding:.4rem .5rem;text-align:left;vertical-align:top;overflow-wrap:anywhere}
 th {background:var(--tint)}
-td:has(.fill-line) {min-width:6rem}
-.fill-line {display:block;border-bottom:1px solid #999;min-height:1.65em;margin:.25rem 0}
-.sketch-box {border:2px solid #999;min-height:225px;margin:.5rem 0;background:#fafafa}
-.mini-sketch {min-height:78px;}
-.scenario-box {border-left:3px solid var(--theme);background:#f5f5f5;padding:.45rem .8rem;margin:.55rem 0}
-.student-info {display:grid;grid-template-columns:auto 1fr;gap:.15rem 1rem;align-items:baseline;margin:.65rem 0;padding:.5rem .8rem;background:#f5f5f5;border-radius:4px;font-size:.95rem}
+.choice-table th:first-child {width:46%}
+.option {display:block;margin:0 0 .2rem}
+.pixel-grid {width:fit-content;table-layout:fixed}
+.pixel-grid :is(td,th) {width:2rem;height:2rem;padding:0;box-sizing:border-box;text-align:center}
+.pixel-grid :is(td,th):first-child {width:3.1rem}
+.pixel-grid.code-grid :is(td,th):last-child {width:5.2rem}
+.pixel-grid .fill-line {margin:0 .15rem;min-height:1.4em}
+.pixel-grid td:first-child,.pixel-grid th {text-align:center}
+.fill-line {display:block;border-bottom:1px solid #777;min-height:1.65em;margin:.18rem 0}
+table .fill-line {min-height:1.5em;margin:.05rem 0}
+.sketch-box,.panel {border:2px solid #777;background:#fafafa}
+.sketch-box {min-height:155px;margin:.5rem 0}
+.mini-sketch {min-height:105px}
+.large-sketch {min-height:190px}
+.diagram-sketch {min-height:210px}
+.sampling-grid td {height:2.8rem}
+.sampling-grid th {padding:.25rem;font-size:.84rem}
+.panels {display:grid;gap:.45rem;margin:.45rem 0;break-inside:avoid}
+.panels-2 {grid-template-columns:repeat(2,minmax(0,1fr))}
+.panels-3 {grid-template-columns:repeat(3,minmax(0,1fr))}
+.panels-4 {grid-template-columns:repeat(2,minmax(0,1fr))}
+.panels-4 .panel {min-height:85px}
+.panels-5 {grid-template-columns:repeat(5,minmax(0,1fr))}
+.panel {min-height:140px}
+.student-info {display:grid;grid-template-columns:auto minmax(0,1fr);gap:.15rem 1rem;align-items:baseline;margin:.65rem 0;padding:.5rem .8rem;background:#f5f5f5;border-radius:4px;font-size:.95rem}
 .student-info .fill-line {margin:0;min-height:1.3em}
 .checklist {list-style:none;padding-left:0;margin:.35rem 0}
-.checklist li {margin:.35rem 0}
-.footer {margin-top:.9rem;font-size:.8rem;color:#666;page-break-before:avoid;break-before:avoid}
+.checklist li {display:flex;align-items:flex-start;gap:.45rem;margin:.35rem 0}
+.box {display:inline-block;width:1em;height:1em;min-width:1em;border:1.5px solid #333;margin-top:.22em}
+.footer {margin-top:.9rem;font-size:.8rem;color:#555;break-before:avoid;page-break-before:avoid}
 .sheet {margin:0 auto}
-.picto-row {display:flex;gap:.6rem;margin:.5rem 0;align-items:stretch;break-inside:avoid}
-.choice {flex:1;min-width:0;border:2px solid #aaa;border-radius:6px;text-align:center;padding:.4rem .25rem;background:white}
-.choice svg {width:72px;height:72px;stroke:var(--theme);fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
-.choice .label {display:block;font-weight:600;font-size:1rem}
-.big-circle {display:inline-block;width:1.2em;height:1.2em;border:2px solid var(--theme);border-radius:50%;vertical-align:middle}
-.adapted .sketch-box {min-height:230px}
-.adapted h2 {margin:.7rem 0 .4rem}
+@media screen and (max-width:450px) {.panels-3,.panels-4,.panels-5{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @page {size:letter;margin:.5in}
-@media print {body{padding:.5rem} .sheet:first-child{line-height:1.38} .sheet:first-child h2{margin:.65rem 0 .35rem} .sheet:first-child .subtitle{margin-bottom:.4rem} .sheet:first-child .student-info{padding:.35rem .6rem;margin:.4rem 0} .sheet:first-child .intro-box{padding:.4rem .65rem;margin:.45rem 0} .sheet:first-child p{margin:.25rem 0 .45rem} .sheet:first-child ol{margin:.2rem 0 .35rem} .sheet:first-child ol li{margin:.2rem 0 .35rem} .sheet:first-child .fill-line{min-height:1.35em;margin:.12rem 0} .sheet:first-child th,.sheet:first-child td{padding:.28rem .45rem} .sheet:first-child table{margin:.35rem 0} .sheet:not(:last-child){break-after:page;page-break-after:always} h2{break-after:avoid;page-break-after:avoid} .intro-box,table,.part,.scenario-box,.sketch-box,.checklist-wrapper,.picto-row{break-inside:avoid;page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
-.medium-sketch{min-height:136px}.medium-sketch{min-height:136px}.medium-sketch{min-height:136px}.medium-sketch{min-height:136px}</style></head><body>
-<div class="sheet"><h1>Sensors: Technical Worksheet</h1><p class="subtitle"><strong>Grade 5 · Worksheet · About 25 minutes</strong><br>Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.</p><div class="student-info"><strong>Name:</strong><span class="fill-line"></span><strong>Grade/Section:</strong><span class="fill-line"></span><strong>Date:</strong><span class="fill-line"></span></div><div class="intro-box"><strong>How to use this worksheet</strong><ul><li>Do the parts <strong>in order</strong> from top to bottom.</li><li>Each part has a <strong>time</strong> so you know how long to spend.</li><li>Read every instruction before you write. You can do this on your own.</li></ul></div><section class="part"><h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2><p><strong>What you will learn:</strong> A <strong>sensor</strong> detects something about the environment and produces a measurement or signal that a device can use. A light sensor detects light, a temperature sensor detects temperature and a moisture sensor can detect moisture in soil.</p><p><strong>Do this:</strong></p><ol><li>Circle a sensor: Device that detects temperature · A blank paper folder.</li><li>Name one thing a sensor can measure.<span class="fill-line"></span></li></ol></section>
-<section class="part"><h2>Part 2 – Choose a sensor <span class="time">(about 5 minutes)</span></h2><p>Different sensors notice different quantities. A light sensor can measure light level, a temperature sensor measures temperature and a motion sensor detects movement.</p><p><strong>Do this:</strong></p><ol><li>Match each need with a suitable sensor.<table><thead><tr><th scope="col">Need</th><th scope="col">Sensor</th></tr></thead><tbody><tr><td>Measure room temperature</td><td><span class="fill-line"></span></td></tr><tr><td>Notice motion in a hallway</td><td><span class="fill-line"></span></td></tr><tr><td>Measure brightness near a plant</td><td><span class="fill-line"></span></td></tr></tbody></table></li></ol></section>
-</div>
-<div class="sheet"><section class="part"><h2>Part 3 – Interpret measurements <span class="time">(about 5 minutes)</span></h2><p>A numerical reading needs a unit or scale. A fictional room sensor reports temperatures in degrees Celsius. It reports 20, 24 and 22 °C during three checks.</p><p><strong>Do this:</strong></p><ol><li>Write readings in order and calculate their total and average (total ÷ 3).<table><thead><tr><th scope="col">Check</th><th scope="col">Temperature (°C)</th></tr></thead><tbody><tr><td>1</td><td><span class="fill-line"></span></td></tr><tr><td>2</td><td><span class="fill-line"></span></td></tr><tr><td>3</td><td><span class="fill-line"></span></td></tr><tr><td>Total</td><td><span class="fill-line"></span></td></tr><tr><td>Average</td><td><span class="fill-line"></span></td></tr></tbody></table></li></ol></section>
-<section class="part"><h2>Part 4 – Apply a threshold <span class="time">(about 5 minutes)</span></h2><p>A <strong>threshold</strong> is a value where a rule changes. In a fictional desk-light model with light readings from 0 to 100, if the reading is below 30, turn the lamp on; otherwise turn it off.</p><p><strong>Do this:</strong></p><ol><li>Fill the expected state.<table><thead><tr><th scope="col">Light reading</th><th scope="col">Lamp state</th></tr></thead><tbody><tr><td>20</td><td><span class="fill-line"></span></td></tr><tr><td>30</td><td><span class="fill-line"></span></td></tr><tr><td>45</td><td><span class="fill-line"></span></td></tr><tr><td>28</td><td><span class="fill-line"></span></td></tr></tbody></table></li></ol></section>
-</div>
-<div class="sheet"><section class="part"><h2>Part 5 – Check a sensor <span class="time">(about 5 minutes)</span></h2><p>A sensor may give inaccurate readings or be affected by its location. A useful test compares sensor readings to a controlled example and repeats the measurements. An unusual value may need investigation before an action is taken.</p><p><strong>Do this:</strong></p><ol><li>Draw a fictional light sensor test with a known bright setting and a known dim setting. Label expected readings relative to the threshold of 30 and expected lamp states.<div class="sketch-box"></div></li><li>Think: why might measuring more than once help you interpret the result?<span class="fill-line"></span></li></ol></section>
-<section class="part checklist-wrapper"><h2>Part 6 – Check what you learned <span class="time">(about 2 minutes)</span></h2><p>Put a ✓ in the box when the statement is true for you.</p><ul class="checklist"><li>□ I can define a sensor.</li><li>□ I can match sensors to measurements.</li><li>□ I can read values and units.</li><li>□ I can apply a threshold.</li><li>□ I can design a sensor test.</li></ul><p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p><p class="footer">Worksheet on Sensors (Technical). Central topic: Sensors. Main technology area: Sensors, measurements and decisions.</p></section></div></body></html>
+@media print {
+body {padding:.35rem .5rem;line-height:1.38} h2{margin:.6rem 0 .35rem}
+.subtitle{margin-bottom:.4rem} .student-info{padding:.35rem .6rem;margin:.4rem 0}
+.intro-box{padding:.4rem .65rem;margin:.45rem 0} p{margin:.25rem 0 .45rem}
+ol{margin:.2rem 0 .35rem} ol li{margin:.2rem 0 .35rem}
+th,td{padding:.26rem .4rem} .pixel-grid :is(td,th){padding:0} table{margin:.35rem 0}
+.fill-line{min-height:1.65em;margin:.12rem 0} table .fill-line{min-height:1.5em;margin:.05rem 0}
+.sheet:first-child{line-height:1.30}
+.sheet:first-child .intro-box{padding:.25rem .6rem;margin:.3rem 0}
+.sheet:first-child .student-info{padding:.25rem .6rem;margin:.3rem 0}
+.sheet:first-child .fill-line{min-height:1.5em;margin:.08rem 0}
+.sheet:first-child .student-info .fill-line{min-height:1.2em;margin:0}
+.sheet:not(:last-child){break-after:page;page-break-after:always}
+h2{break-after:avoid;page-break-after:avoid}
+.intro-box,table,.part,.sketch-box,.panels,.checklist-wrapper{break-inside:avoid;page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style></head><body>
+<div class="sheet"><h1>Sensors: Technical Worksheet</h1><p class="subtitle"><strong>Grade 5 · Worksheet · About 25 minutes</strong><br>Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.</p><div class="student-info"><strong>Name:</strong><span class="fill-line"></span><strong>Grade/Section:</strong><span class="fill-line"></span><strong>Date:</strong><span class="fill-line"></span></div><div class="intro-box"><strong>How to use this worksheet</strong><ul><li>Do the parts <strong>in order</strong> from top to bottom.</li><li>Each part has a <strong>time</strong> so you know how long to spend.</li><li>Read every instruction before you write. You can do this on your own.</li></ul></div><section class="part"><h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2><p><strong>What you will learn:</strong> A <strong>sensor</strong> detects something about the environment and produces a measurement or signal that a device can use. A light sensor detects light, a temperature sensor detects temperature and a moisture sensor can measure how moist (wet) soil is.</p><p><strong>Do this:</strong></p><ol><li>Circle a sensor: Device that detects temperature · A blank paper folder.</li><li>Name one thing a sensor can measure.<span class="fill-line"></span></li></ol></section><section class="part"><h2>Part 2 – Choose a sensor <span class="time">(about 5 minutes)</span></h2><p>Different sensors detect different things. A light sensor can measure light level, a temperature sensor measures temperature and a motion sensor detects movement.</p><p><strong>Do this:</strong></p><ol><li>Match each need with a suitable sensor.<table class="answer-table"><thead><tr><th scope="col">Need</th><th scope="col">Sensor</th></tr></thead><tbody><tr><td>Measure room temperature</td><td><span class="fill-line"></span></td></tr><tr><td>Notice motion in a hallway</td><td><span class="fill-line"></span></td></tr><tr><td>Measure brightness near a plant</td><td><span class="fill-line"></span></td></tr></tbody></table></li></ol></section></div>
+<div class="sheet"><section class="part"><h2>Part 3 – Interpret measurements <span class="time">(about 5 minutes)</span></h2><p>A numerical reading needs a unit or scale. A fictional room sensor reports temperatures in degrees Celsius (°C). It reports 20, 24 and 22 °C during three checks. To find the <strong>average</strong>, add readings and divide by how many there are. For example, (18 + 20) ÷ 2 = 19 °C.</p><p><strong>Do this:</strong></p><ol><li>Write readings in order and calculate their total and average (total ÷ 3).<table class="answer-table"><thead><tr><th scope="col">Check</th><th scope="col">Temperature (°C)</th></tr></thead><tbody><tr><td>1</td><td><span class="fill-line"></span></td></tr><tr><td>2</td><td><span class="fill-line"></span></td></tr><tr><td>3</td><td><span class="fill-line"></span></td></tr><tr><td>Total</td><td><span class="fill-line"></span></td></tr><tr><td>Average</td><td><span class="fill-line"></span></td></tr></tbody></table></li></ol></section><section class="part"><h2>Part 4 – Apply a threshold <span class="time">(about 5 minutes)</span></h2><p>A <strong>threshold</strong> is a value where a rule changes. In a fictional desk-light model, light readings range from 0 (very dim) to 100 (very bright). If a reading is below 30, turn the lamp on; if it is 30 or above, turn it off.</p><p><strong>Do this:</strong></p><ol><li>Fill the expected state.<table class="answer-table"><thead><tr><th scope="col">Light reading</th><th scope="col">Lamp state</th></tr></thead><tbody><tr><td>20</td><td><span class="fill-line"></span></td></tr><tr><td>30</td><td><span class="fill-line"></span></td></tr><tr><td>45</td><td><span class="fill-line"></span></td></tr><tr><td>28</td><td><span class="fill-line"></span></td></tr></tbody></table></li></ol></section></div>
+<div class="sheet"><section class="part"><h2>Part 5 – Check a sensor <span class="time">(about 5 minutes)</span></h2><p>A sensor may give inaccurate readings or be affected by its location. A useful test compares readings with a known condition, such as a dim or bright room, and repeats measurements under the same conditions. An unusual value may need investigation before an action is taken.</p><p><strong>Do this:</strong></p><ol><li>Draw a fictional light sensor test in a bright room and a dim room. For each, write a sample reading you expect on the model’s 0–100 scale and the expected lamp state.<div class="panels panels-2"><div class="panel"></div><div class="panel"></div></div></li><li>Think: why might measuring more than once help you interpret the result?<span class="fill-line"></span></li></ol></section><section class="part checklist-wrapper"><h2>Part 6 – Check what you learned <span class="time">(about 2 minutes)</span></h2><p>Put a ✓ in the box when the statement is true for you.</p><ul class="checklist"><li><span class="box" aria-hidden="true"></span>I can define a sensor.</li><li><span class="box" aria-hidden="true"></span>I can match sensors to measurements.</li><li><span class="box" aria-hidden="true"></span>I can read values and units.</li><li><span class="box" aria-hidden="true"></span>I can apply a threshold.</li><li><span class="box" aria-hidden="true"></span>I can design a sensor test.</li></ul><p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p><p class="footer">Worksheet on Sensors (Technical). Central topic: Sensors. Main technology area: Sensors, measurements and decisions.</p></section></div>
+</body></html>

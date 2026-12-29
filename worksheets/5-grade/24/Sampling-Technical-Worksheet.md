@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Sampling** means measuring a changing signal at separate moments. A digital audio recorder takes many such measurements, called samples. A sample rate is the number of samples taken in one second.
+**What you will learn:** **Sampling** means measuring a changing signal at separate moments. A digital audio recorder takes many such measurements, called samples. A **sample rate** is the number of samples taken in one second.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Compare snapshots (about 5 minutes)
 
-Imagine a signal measured at four moments. The values are 1, 3, 2 and 4 in that order. Samples preserve measurements at those moments, not every detail between them.
+Imagine a changing sound signal measured at four moments. The sample values on a made-up scale are 1, 3, 2 and 4 in that order. Samples preserve measurements at those moments, not every detail between them.
 
 **Do this:**
 
@@ -48,6 +48,10 @@ Imagine a signal measured at four moments. The values are 1, 3, 2 and 4 in that 
 | 3 | _____ |
 | 4 | _____ |
 
+2. Which sample number has the highest measured value? Could an unmeasured moment between samples be higher? Explain briefly.
+
+   _________________________
+
 ---
 
 ## Part 3 – Model two rates (about 5 minutes)
@@ -56,14 +60,12 @@ For this simplified box model, a recorder takes either one sample per second or 
 
 **Do this:**
 
-1. Draw four equal boxes. Put one dot in each for recorder A. Draw four more boxes and put two dots in each for recorder B.
+1. Draw or use the eight boxes below. Each box is one second. For A put one dot in each; for B put two separated dots in each.
 
-   ```
-   +-------------------------------------------+
-   |                                           |
-   |                                           |
-   +-------------------------------------------+
-   ```
+   | Recorder | Second 1 | Second 2 | Second 3 | Second 4 |
+   | --- | --- | --- | --- | --- |
+   | A | _____ | _____ | _____ | _____ |
+   | B | _____ | _____ | _____ | _____ |
 
 2. Count dots for A and B. Write both totals.
 
@@ -93,15 +95,11 @@ A higher sample rate can preserve more changes in the signal when the system is 
 
 **Do this:**
 
-1. Draw one pair of simple sampling plans for an imaginary changing signal over four seconds, with different amounts of measured dots.
+1. A recorder can take 2 or 5 samples per second. Write two sampling plans for 4 seconds, including rate and number of samples. Circle the plan that would use less storage if each sample takes the same space.
 
-   ```
-   +-------------------------------------------+
-   |                                           |
-   |                                           |
-   |                                           |
-   +-------------------------------------------+
-   ```
+   Plan A: _________________________
+
+   Plan B: _________________________
 
 2. Think: why might someone choose a lower sample rate when storage is limited?
 
@@ -120,5 +118,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can model the trade-off.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Sampling (Technical). Central topic: Sampling. Main technology area: Sampling signals and sample rates.*

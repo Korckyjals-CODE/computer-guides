@@ -33,7 +33,7 @@
 
 ## Part 2 – Respect in comments (about 5 minutes)
 
-Online messages can lack the tone of face-to-face speech. Describe the problem politely rather than attacking someone.
+Online messages can lack the **tone** (how words sound and feel) of face-to-face speech. Describe the problem politely rather than attacking someone.
 
 **Do this:**
 
@@ -63,7 +63,7 @@ Honest work means doing your own thinking, following teacher rules about help, a
 
 ## Part 4 – Private information (about 5 minutes)
 
-A class discussion does not need home addresses, passwords or sensitive information about other people. Share appropriate material using approved channels and permission.
+A class discussion does not need home addresses, passwords or sensitive information about other people. Use only school-approved ways to share appropriate material. Get permission from people affected before sharing their work, photo or private message; do not share if they do not agree. Ask a trusted adult if unsure.
 
 **Do this:**
 

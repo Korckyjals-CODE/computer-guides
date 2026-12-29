@@ -35,7 +35,7 @@
 
 ## Part 2 – Consider access needs (about 5 minutes)
 
-A student may have a slow connection, a person may need captions, and another person may need written descriptions. Video should not be the only route to essential information if viewers cannot access it.
+A student may have a slow connection and need a smaller file. **Captions** show spoken words in text. A written or spoken description can explain visible actions for someone who cannot see them. A **transcript** is a written record of what is said. Video should not be the only route to essential information if viewers cannot access it.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ A student may have a slow connection, a person may need captions, and another pe
 
 ## Part 3 – Compare modeled file sizes (about 5 minutes)
 
-A fictional video is available in two versions: A uses 12 MB and B uses 30 MB. Both explain the same essential steps. A learner has only 20 MB available for download.
+A fictional video is available in two versions: A uses 12 MB and B uses 30 MB. MB is a unit of file size. Both explain the same essential steps. A learner has only 20 MB available for download.
 
 **Do this:**
 
@@ -69,7 +69,7 @@ A video that opens on one device may not open on every device. A short test can 
 
 **Do this:**
 
-1. Circle the stronger evidence: Test the video with different fictional devices and a question about the content · Assume the largest file is best.
+1. Circle the stronger evidence: Plan a test on different devices and ask viewers a question about the content · Assume the largest file is best.
 
 2. Think: why is a transcript useful even when video works?
 
@@ -83,7 +83,7 @@ A responsible plan defines the audience, storage or data needs, permission and a
 
 **Do this:**
 
-1. Draw a distribution plan for a fictional school demonstration. Include the video version, a data estimate, permission, captions or descriptions, and an offline alternative.
+1. Plan how to share a fictional paper-folding demonstration. Use the 12 MB or 30 MB version from Part 3, note its data size, write one permission check, and include captions or descriptions plus a printed alternative.
 
    ```
    +-------------------------------------------+
@@ -93,9 +93,11 @@ A responsible plan defines the audience, storage or data needs, permission and a
    +-------------------------------------------+
    ```
 
-2. Write one way to measure whether the viewers could access the main idea.
+2. Write one question to check whether a viewer understood the demonstration, and one way to check they could open it.
 
-   _________________________
+   Understanding: _________________________
+
+   Access: _________________________
 
 ---
 
@@ -110,5 +112,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can plan responsible video sharing.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Video Systems (Social). Central topic: Video Systems. Main technology area: Video systems and responsible design.*

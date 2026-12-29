@@ -35,11 +35,11 @@
 
 ## Part 2 – Apply mechanics (about 5 minutes)
 
-In a fictional garden game, Move takes a piece forward one square and costs 1 energy point, Collect adds 2 points when the piece is on a leaf square, and Rest adds 1 energy point. A player starts at square 1 with 0 points and 3 energy.
+In a fictional garden game, Move takes a piece forward one square and costs 1 energy point (only allowed with energy of at least 1), Collect adds 2 score points when on a leaf square and removes that leaf, and Rest adds 1 energy point. The **state** is the information describing the player now: square, score and energy.
 
 **Do this:**
 
-1. Write the value or values each action changes.
+1. When each action is allowed, write which state values change: square, score or energy. Ignore the leaf itself for this table.
 
 | Action | Value(s) changed |
 | --- | --- |
@@ -51,7 +51,7 @@ In a fictional garden game, Move takes a piece forward one square and costs 1 en
 
 ## Part 3 – Track changes (about 5 minutes)
 
-Use these fictional rules: Move costs 1 energy and advances 1 square; Collect adds 2 points on a leaf square; Rest adds 1 energy. Start on square 1, score 0, energy 3. Square 2 contains a leaf. No other changes occur in this example.
+Use the same rules: Move costs 1 energy and advances 1 square; Collect on a leaf square adds 2 points and removes the leaf; Rest adds 1 energy. Start on square 1, score 0, energy 3. Square 2 contains a leaf. No other changes occur in this example.
 
 **Do this:**
 
@@ -81,19 +81,16 @@ A **resource** is something a player can use, such as energy. In this game, the 
 
 ## Part 5 – Plan a mechanic test (about 5 minutes)
 
-A mechanic can be checked with normal actions and edge cases. An edge case is a situation near a limit, such as having zero energy. A clear mechanic gives a defined result.
+A mechanic can be checked with normal actions and **edge cases** (situations near a limit), such as having zero energy. A clear mechanic gives a defined result.
 
 **Do this:**
 
-1. Draw two test cases for the fictional Move mechanic. Use initial energy 1 and 0, respectively. Show the action and expected energy and position changes, or no change if not allowed.
+1. Both players start on square 2 of a path with at least 3 squares and try Move once. Complete the expected square and energy for each test. Write Allowed or Blocked.
 
-   ```
-   +-------------------------------------------+
-   |                                           |
-   |                                           |
-   |                                           |
-   +-------------------------------------------+
-   ```
+   | Start energy | End square | End energy | Allowed or blocked |
+   | --- | --- | --- | --- |
+   | 1 | _____ | _____ | _____ |
+   | 0 | _____ | _____ | _____ |
 
 2. Write one test result that would reveal an error in the rule.
 
@@ -109,8 +106,10 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can distinguish an action from a rule.
 - [ ] I can calculate state changes.
 - [ ] I can identify a resource limit.
-- [ ] I can design and check a mechanic.
+- [ ] I can predict and check a mechanic’s test results.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Mechanics (Technical). Central topic: Mechanics. Main technology area: Game mechanics and state changes.*

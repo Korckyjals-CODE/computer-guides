@@ -52,7 +52,7 @@ A mouse, processor and screen are hardware. A browser, spreadsheet and operating
 
 ## Part 3 – Work as partners (about 5 minutes)
 
-A program instructs hardware. When writing, the keyboard sends a command, the word processor handles it, and the monitor shows the text.
+A program instructs hardware. When writing, the keyboard sends input, the word processor handles it, and the monitor shows the text.
 
 **Do this:**
 
@@ -74,7 +74,7 @@ A printer is hardware, but it needs instructions from software to print a docume
 
 1. Circle the item that gives instructions: Printing software · Paper tray.
 
-2. Discuss or reflect: why is installing a program not the same as installing a physical part?
+2. Why is installing a program different from attaching a physical part?
 
    _________________________
 
@@ -82,11 +82,11 @@ A printer is hardware, but it needs instructions from software to print a docume
 
 ## Part 5 – Map the process (about 5 minutes)
 
-Hardware and software interact each time we save a document. The software asks the storage device to keep the data.
+Hardware and software interact each time we save a document. The program receives input from a person, asks the system to store the document, and may display a Saved message. A properly saved file remains in storage after shutdown.
 
 **Do this:**
 
-1. Draw a diagram with the person, document program, storage device and monitor. Use arrows for commands and results.
+1. Draw a diagram with Person, Document program, Storage device and Monitor. Use arrows from person to program, program to storage, and program to monitor; label Input, Save and Result.
 
    ```
    +-------------------------------------------+
@@ -109,7 +109,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can distinguish hardware from software.
 - [ ] I can classify examples.
 - [ ] I can explain how the two work together.
-- [ ] I can identify a simple mismatch.
+- [ ] I can distinguish installing software from adding hardware.
 - [ ] I can diagram a file action.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

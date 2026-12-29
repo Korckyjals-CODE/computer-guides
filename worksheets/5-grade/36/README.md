@@ -5,7 +5,7 @@
 ## Learning objectives
 
 ### Technical
-- I define team goals and roles.
+- I state a clear team goal.
 - I break work into dependent tasks.
 - I read a simple task board.
 - I recognize blockers.

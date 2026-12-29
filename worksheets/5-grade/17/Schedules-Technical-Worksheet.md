@@ -1,12 +1,12 @@
 # Schedules: Technical Worksheet
 
-**Grade 5 · Worksheet · About 25 minutes**  
+**Grade 5 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -35,7 +35,7 @@
 
 ## Part 2 – Reading a schedule (about 5 minutes)
 
-A schedule is often a **table**. Rows show times and columns show days or activities.
+A schedule is often a **table**. Rows go across and columns go down. A row can show one time and activity.
 
 **Real-life scenario:** Look: 8:00 Math, 9:00 Science, 10:00 Recess.
 
@@ -55,7 +55,7 @@ _________________________________________
 
 ## Part 3 – Digital schedules (about 5 minutes)
 
-A **digital calendar** shows events and sends **alerts**. You can repeat an event each week and **share** it with others.
+A **digital calendar** lists events and can send **alerts** (reminders). You can repeat a weekly event and share approved events with others. Keep personal details private.
 
 **Real-life scenario:** Mateo has soccer on Tuesdays and music on Thursdays.
 
@@ -77,9 +77,9 @@ _________________________________________
 
 ## Part 4 – Fixing conflicts (about 5 minutes)
 
-A **conflict** happens when two things are at the same time. We **choose** one or move one.
+A **conflict** happens when activities overlap in time. Choose which must stay and ask permission to move a flexible activity.
 
-**Real-life scenario:** Ana has dance and a test at 3:00 p.m.
+**Real-life scenario:** Ana has a required test from 3:00–3:30 p.m. and a flexible dance practice from 3:15–4:00 p.m.
 
 **Discuss with a partner or reflect in writing:** How can she fix it?
 
@@ -97,15 +97,19 @@ _________________________________________
 
 ## Part 5 – My weekly schedule (about 5 minutes)
 
-A **weekly schedule** shows each day of the week.
+A **weekly schedule** shows each day of the week. Duration is the time from start to finish: 3:00–3:30 is 30 minutes (30 − 0 = 30); 3:00–4:00 is 60 minutes.
 
-**Do this:** Draw a table with Monday to Friday and one activity each day.
+**Do this:** Complete the fictional weekly schedule with one activity per day. Start each activity at 3:00 p.m. and choose an end time of 3:30 or 4:00 p.m. Use both lengths and calculate each duration in minutes.
 
-```
-(Draw here)
-```
+| Day | Activity | End time (p.m.) | Duration (min) |
+| --- | --- | --- | --- |
+| Monday | _____ | _____ | _____ |
+| Tuesday | _____ | _____ | _____ |
+| Wednesday | _____ | _____ | _____ |
+| Thursday | _____ | _____ | _____ |
+| Friday | _____ | _____ | _____ |
 
-Write which day is busiest.
+Write which day has the most scheduled minutes in your table, including ties.
 
 _________________________
 

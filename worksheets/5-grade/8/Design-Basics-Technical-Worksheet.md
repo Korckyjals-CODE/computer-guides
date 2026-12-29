@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Good digital design uses **hierarchy**, contrast, alignment and repetition. These principles help people notice important information and understand how elements relate.
+**What you will learn:** Good digital design uses **hierarchy** (order of importance), contrast (visible differences), alignment (lining elements up) and repetition (consistent style). These help people understand a page.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Use contrast (about 5 minutes)
 
-Contrast makes an element distinguishable from its background. Dark text on a light background can be easier to read than similar shades.
+Contrast makes an element distinguishable from its background. For text, the brightness difference matters. Dark text on a light background can be easier to read than similar shades.
 
 **Do this:**
 
@@ -55,7 +55,7 @@ Alignment creates a visual connection. Related controls belong near each other; 
 
 **Do this:**
 
-1. Draw two groups of aligned buttons with blank space between them.
+1. Draw two sets of buttons: two aligned book-search controls, and two aligned account controls, with blank space between groups.
 
    ```
    +-------------------------------------------+
@@ -77,7 +77,7 @@ Consistent headings, labels and button appearance help users predict what an ele
 
 1. Circle consistent design: Same primary button style · Every Save button looks unrelated.
 
-2. Discuss or reflect: Why should the main action stand out?
+2. Write one reason the main action should stand out.
 
    _________________________
 
@@ -89,7 +89,7 @@ A good page has a main goal, readable hierarchy, aligned groups and a clear acti
 
 **Do this:**
 
-1. Draw a page with title, search field, results and a primary button.
+1. Draw a school book finder with a clear title, search field, sample book results and a prominent Search button. Use clear alignment and repeated result styles.
 
    ```
    +-------------------------------------------+

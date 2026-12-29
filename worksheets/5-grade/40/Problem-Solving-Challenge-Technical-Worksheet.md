@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **problem-solving challenge** has a goal, rules and a solution to check. Digital tools can use algorithms (step-by-step instructions) and conditions to solve tasks. Today use paper.
+**What you will learn:** A **problem-solving challenge** has a goal, rules and a solution to check. Digital tools can use **algorithms** (step-by-step instructions) and **conditions** (checks that decide what to do next) to solve tasks. Today use paper.
 
 **Do this:**
 
@@ -50,7 +50,7 @@ A locator receives an item name, searches a fixed table and returns the shelf. I
 
 ## Part 3 – Compare solutions (about 5 minutes)
 
-A fictional trial checks how quickly a learner finds five items. Design A locates 3 of 5 in one minute. Design B locates 5 of 5 in one minute. Both use the same items and time limit.
+A fictional trial checks how quickly a learner finds five items. Design A locates 3 of 5 in one minute. Design B locates 5 of 5 in one minute. Both use the same items and time limit. This one small trial cannot tell us how every learner would do.
 
 **Do this:**
 
@@ -112,8 +112,8 @@ Design a fictional locator for two classroom items. Give each a different shelf 
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I define a problem and success criterion.
-- [ ] I divide it into steps.
+- [ ] I state a goal that can be checked.
+- [ ] I trace a lookup using its rule.
 - [ ] I compare solutions using evidence.
 - [ ] I detect a rule mismatch.
 - [ ] I design and verify a paper solution.

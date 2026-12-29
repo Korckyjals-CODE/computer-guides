@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Digital citizenship includes understanding how systems identify users. An **account** identifies a user; a device may be shared.
+**What you will learn:** Digital citizenship includes understanding how systems identify users. An **account** identifies a user and manages access. A device may be shared. Separate accounts help protect each person’s work and permissions.
 
 **Do this:**
 
@@ -45,7 +45,7 @@
 
 ## Part 3 – Authorization (about 5 minutes)
 
-Authentication says who someone is. **Authorization** determines what they may access. A class account may view a document but not edit it.
+Authentication checks a user’s claimed identity. **Authorization** determines what an authenticated user may access. In this fictional document, a Viewer may open but not edit it; an Editor may open and edit it.
 
 **Do this:**
 
@@ -64,7 +64,7 @@ Locking a device restricts access until it is unlocked. Logging out ends the cur
 
 **Do this:**
 
-1. A user leaves a shared computer for lunch. Explain which action is appropriate if another user will use it next.
+1. A user finishes work and leaves a shared computer for lunch. Another user will use it next. Explain why saving work and logging out is appropriate.
 
    _________________________
 
@@ -78,7 +78,7 @@ A login system checks supplied proof and either allows account access or refuses
 
 **Do this:**
 
-1. Create a flowchart: enter account details, verify proof, access allowed or refused, check permission before editing.
+1. Draw Start→Enter pretend account details→Proof valid? Yes: allow account access, then ask “May edit?” If yes, edit; if no, view only if allowed. No valid proof: refuse access and ask authorized support. Mark the end of each path. Do not write real account details.
 
    ```
    +-------------------------------------------+

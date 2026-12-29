@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** An efficient team reaches a goal without wasting time or excluding people. **Optimize** the process, not the people: keep checks and make the work fair.
+**What you will learn:** An efficient team reaches a goal without wasting time or excluding people. To **optimize** a process means improving steps without losing quality or fairness. Keep checks and include everyone.
 
 **Do this:**
 
@@ -39,7 +39,7 @@ If two people edit the same file without agreement, work may be lost. A shared p
 
 **Do this:**
 
-1. Suggest a useful role for each activity.
+1. Suggest a useful role (such as researcher, writer, checker) for each activity.
 
    | Activity | Role |
    | --- | --- |
@@ -86,7 +86,7 @@ A good process can be described and improved with evidence. Consider what work w
 
 **Do this:**
 
-1. Draw a team workflow with roles and a final review.
+1. Draw a workflow (ordered steps) for a fictional three-person digital poster team. Assign one role for each step and include a final review.
 
    ```
    +-------------------------------------------+
@@ -110,7 +110,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can divide work fairly.
 - [ ] I can avoid unsafe shortcuts.
 - [ ] I can compare a team process.
-- [ ] I can review whether an improvement helps.
+- [ ] I can name evidence to review whether an improvement helps.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

@@ -14,7 +14,7 @@
 ### Social
 - I know patterns have limits.
 - I distinguish evidence from assumptions.
-- I identify biased examples.
+- I can explain how one-sided examples can cause errors.
 - I choose relevant information.
 - I plan a fairer test.
 

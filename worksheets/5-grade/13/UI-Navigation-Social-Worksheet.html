@@ -39,7 +39,22 @@
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
       @page { size: letter; margin: 0.5in; }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:23px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:40%}td:has(.fill-line) .fill-line{min-height:23px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}th,td{padding:4px;overflow-wrap:anywhere}}
+</style>
 </head>
 <body>
 
@@ -64,7 +79,7 @@
 
 <div class="part">
 <h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2>
-<p><strong>What you will learn:</strong> Interfaces are made by people for people. A good UI should be understandable by users of different ages, languages, and abilities. Everyone deserves an interface they can use.</p>
+<p><strong>What you will learn:</strong> A <strong>user interface (UI)</strong> is what someone sees and uses on a screen. A good UI should be understandable by users of different ages, languages, and abilities. Everyone deserves an interface they can use.</p>
 <p><strong>Do this:</strong></p>
 <ol>
 <li><strong>Write</strong> one app that is easy for a younger child to use, and say why.<br><span class="fill-line"></span></li>
@@ -74,7 +89,7 @@
 <div class="part">
 <h2>Part 2 – Who uses the interface? <span class="time">(about 5 minutes)</span></h2>
 <p>Children, older adults, and people with disabilities may all use the same app. Designers think about all of them.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> A grandmother cannot read tiny text on a banking app. A larger font helps her.</div>
+<div class="scenario-box"><strong>Real-life scenario:</strong> A user cannot read tiny text in a school notice app. A larger font helps her.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> What might be hard about an interface for someone new to technology?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong> Circle <strong>Helps</strong> or <strong>Hurts</strong>.</p>
@@ -88,10 +103,10 @@
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Language and symbols <span class="time">(about 5 minutes)</span></h2>
-<p>Icons and words can mean different things in different places. Labels, translations, and clear symbols help everyone.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> A visitor from another country does not understand an icon. A text label solves it.</div>
+<p>Icons and words can mean different things in different places. A <strong>label</strong> names a tool; a <strong>translation</strong> gives words in another language. A <strong>clear symbol</strong> uses shape or text, not only color, to identify something.</p>
+<div class="scenario-box"><strong>Real-life scenario:</strong> A visitor from another country does not understand an icon. A text label in a language they understand can help.</div>
 <p><strong>Critical thinking:</strong> Why add words to icons?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Word bank:</strong> <em>Label</em> · <em>Translation</em> · <em>Clear symbol</em></p>
@@ -99,9 +114,9 @@
 <table>
 <thead><tr><th>Problem</th><th>Fix</th></tr></thead>
 <tbody>
-<tr><td>Icon is confusing</td><td><span class="fill-line"></span></td></tr>
-<tr><td>User speaks another language</td><td><span class="fill-line"></span></td></tr>
-<tr><td>User cannot see colors well</td><td><span class="fill-line"></span></td></tr>
+<tr><td>Add text that names an unclear icon</td><td><span class="fill-line"></span></td></tr>
+<tr><td>Give words in the user’s language</td><td><span class="fill-line"></span></td></tr>
+<tr><td>Use different shapes, not only colors</td><td><span class="fill-line"></span></td></tr>
 </tbody>
 </table>
 </div>
@@ -117,10 +132,10 @@
 <li><strong>Circle</strong> the helpful feedback: The button label is unclear · This app is dumb</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – Interface for all <span class="time">(about 5 minutes)</span></h2>
-<p>Accessible navigation respects different ways people read, see, and move through a digital space.</p>
-<p><strong>Do this:</strong> Draw one change you would make so that everyone can use an app.</p>
+<p><strong>Accessible navigation</strong> (making it possible for more people to use a screen) respects different ways people read, see, and move through a digital space.</p>
+<p><strong>Do this:</strong> Draw a before-and-after change to a made-up app that helps more users, such as larger labels.</p>
 <div class="sketch-box"></div>
 <p>Write who benefits from your change.</p>
 <p><span class="fill-line"></span></p>

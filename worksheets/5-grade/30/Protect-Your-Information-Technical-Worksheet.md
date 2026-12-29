@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Information protection** keeps data accessible to appropriate people and prevents unwanted access, changes or loss. Different safeguards address different risks.
+**What you will learn:** **Information protection** keeps data available to people with permission and reduces unwanted access, changes or loss. A safeguard is a protective action; different ones address different risks.
 
 **Do this:**
 
@@ -37,7 +37,7 @@
 
 ## Part 2 – Choose safeguards (about 5 minutes)
 
-Use unique long passwords and a second sign-in check where available. Use an approved backup for recovery and official updates to fix software weaknesses.
+Use a different long password for each account and a second sign-in check where available. This extra step helps verify your identity. Keep passwords and codes private. A backup is a separate copy for recovery; official updates can repair software weaknesses.
 
 **Do this:**
 
@@ -53,13 +53,13 @@ Use unique long passwords and a second sign-in check where available. Use an app
 
 ## Part 3 – Protected connection (about 5 minutes)
 
-HTTPS helps protect information in transit. It does not guarantee that a website is legitimate. Check whether the address is the expected one and use a known official sign-in path.
+**HTTPS** at the start of a web address means data is protected as it travels between a browser and that site. A deceptive site may also use HTTPS; it does not guarantee the site is genuine or honest. Use a known official address to sign in and ask a trusted adult if unsure.
 
 **Do this:**
 
 1. Circle the better response to an unknown link requesting login: Use the known official site with adult guidance · Trust it because HTTPS is shown.
 
-2. Explain why HTTPS alone does not prove identity or purpose of a website.
+2. Explain why a website can use HTTPS and still be trying to trick people.
 
    _________________________
 
@@ -67,7 +67,7 @@ HTTPS helps protect information in transit. It does not guarantee that a website
 
 ## Part 4 – Permissions (about 5 minutes)
 
-**Access permissions** control who can view or edit files. Only give the access needed for the task, through an approved channel.
+**Access permissions** control who can view (read without changing) or edit (make changes to) files. Only give the access needed for the task, through an approved channel.
 
 **Do this:**
 
@@ -87,7 +87,7 @@ A fictional group has a draft and must let one teammate edit it while the teache
 
 **Do this:**
 
-1. Draw a plan showing who can view or edit and where the backup is stored. Add one response for an unexpected login request.
+1. Draw a plan for the fictional draft. Label the teammate’s and teacher’s permissions, choose a separate approved location for a backup (such as school storage), and write one safe response to an unexpected login request.
 
    ```
    +-------------------------------------------+
@@ -114,5 +114,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I plan layered protection.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Protect Your Information (Technical). Central topic: Protect Your Information. Main technology area: Information protection.*

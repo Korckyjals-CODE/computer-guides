@@ -21,27 +21,21 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Digital **communication** transfers information between devices. A sender sends a message through a channel; a receiver receives it. An acknowledgement is a reply confirming receipt.
+**What you will learn:** Digital **communication** transfers information between devices. A **sender** sends a message through a **channel** (a way of sending data); a **receiver** receives it. An **acknowledgement** is a reply confirming receipt.
 
 **Do this:**
 
-1. Label sender and receiver when one device sends a fictional hello to another.
+1. Imagine device A sends Hello to device B. Write which device is the sender and which is the receiver.
 
    _________________________
 
-2. Draw the acknowledgement arrow back.
-
-   ```
-   +-------------------------------------------+
-   |                                           |
-   +-------------------------------------------+
-   ```
+2. Circle who should send Received as the acknowledgement: Device A · Device B.
 
 ---
 
 ## Part 2 – Choose a channel (about 5 minutes)
 
-Asynchronous communication, such as email, permits later reading. Synchronous communication, such as a live call, happens while participants are present.
+**Asynchronous** communication, such as email, allows people to send and read at different times. **Synchronous** communication, such as a live call, happens while people are connected at the same time.
 
 **Do this:**
 
@@ -81,7 +75,7 @@ A network carries data along paths. A delivered message may be unread; a confirm
 
 ## Part 4 – When delivery is uncertain (about 5 minutes)
 
-An interruption may delay a message. Sending repeated copies without checking can create confusion. A unique message ID can help identify duplicates.
+An interruption may delay a message. Sending repeated copies without checking can create confusion. A **message ID** is a label for one message. A system can use its ID to recognize a duplicate (an extra copy of that same message).
 
 **Do this:**
 
@@ -97,11 +91,11 @@ An interruption may delay a message. Sending repeated copies without checking ca
 
 ## Part 5 – Design a flow (about 5 minutes)
 
-A communication plan can include message, acknowledgement, timeout (wait limit) and a check before retrying.
+A communication plan can include a message, an acknowledgement, a **timeout** (a wait limit) and a check before trying again. For example, after 1 minute without a reply, check whether the message is pending or delivered.
 
 **Do this:**
 
-1. Draw a flow for sending a fictional homework question, receiving confirmation or checking after a wait. Label sender, receiver and two decisions.
+1. Draw a flow for sending a fictional homework question. Label sender and receiver. Show what happens if receipt is confirmed and what to check if it is not confirmed after the wait limit.
 
    ```
    +-------------------------------------------+
@@ -122,10 +116,10 @@ A communication plan can include message, acknowledgement, timeout (wait limit) 
 Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can distinguish sender and receiver.
-- [ ] I can compare communication channels.
+- [ ] I can compare live communication and messages read later.
 - [ ] I can trace a message and acknowledgement.
 - [ ] I can plan for missing delivery.
-- [ ] I can design a robust message flow.
+- [ ] I can plan a message flow with a wait limit.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

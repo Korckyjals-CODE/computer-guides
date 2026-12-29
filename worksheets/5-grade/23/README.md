@@ -5,7 +5,7 @@
 ## Learning objectives
 
 ### Technical
-- I can define pixel dimensions.
+- I can identify the width and height in pixel dimensions.
 - I can calculate total pixel count.
 - I can compare resolution.
 - I can explain scaling limits.
@@ -14,7 +14,7 @@
 ### Social
 - I can compare detail and file needs.
 - I understand that resolution is not proof of accuracy.
-- I can consider different displays.
+- I can choose an image for a display or data limit.
 - I can protect private details.
 - I can propose an accessible sharing plan.
 

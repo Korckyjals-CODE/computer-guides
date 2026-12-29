@@ -52,6 +52,22 @@
     }
 
   @media print { .closing-block { break-inside: avoid; page-break-inside: avoid; } }
+@media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:23px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:40%}td:has(.fill-line) .fill-line{min-height:23px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}th,td{padding:4px;overflow-wrap:anywhere}}
+@media print {.student-info{margin:4px 0;padding:2px 8px}.intro-box{margin:4px 0;padding:3px 8px}.first-page-table table th,.first-page-table table td{padding:2px 6px}.first-page-table .scenario-box{padding:3px 8px;margin:3px 0}.first-page-table p{margin:3px 0}.first-page-table p:has(.fill-line) br{display:none}}
 </style>
 </head>
 <body>
@@ -85,9 +101,9 @@
     </ol>
   </div>
 
-  <div class="part">
+  <div class="part first-page-table">
     <h2>Part 2 – What maintenance includes <span class="time">(about 5 minutes)</span></h2>
-    <p>Maintenance can be <strong>physical</strong> (dust, cables, cases) or <strong>digital</strong> (updates, backups, clearing space). Both kinds keep a system reliable. Skipping either kind can cause slowdowns or sudden failures.</p>
+    <p>Maintenance can be <strong>physical</strong> (equipment care) or <strong>digital</strong> (software and file care). An <strong>update</strong> installs a newer software version; a <strong>backup</strong> is an extra copy of important files. Both kinds keep a system reliable. Skipping either kind can cause slowdowns or sudden failures.</p>
     <div class="scenario-box">
       <strong>Real-life scenario:</strong> A class laptop feels hot and shuts down during videos. The vents are packed with dust. Another laptop is slow because the storage is almost full. Both need maintenance—but different kinds.
     </div>
@@ -97,24 +113,24 @@
     <table>
       <thead><tr><th>Maintenance task</th><th>Physical or Digital?</th></tr></thead>
       <tbody>
-        <tr><td>Wipe dust from vents with a soft brush</td><td><span class="fill-line"></span></td></tr>
-        <tr><td>Install a software update</td><td><span class="fill-line"></span></td></tr>
+        <tr><td>Have authorized staff safely clean dusty vents</td><td><span class="fill-line"></span></td></tr>
+        <tr><td>Have IT install an approved software update</td><td><span class="fill-line"></span></td></tr>
         <tr><td>Copy important files to a backup drive</td><td><span class="fill-line"></span></td></tr>
-        <tr><td>Check that charger cables are not frayed</td><td><span class="fill-line"></span></td></tr>
+        <tr><td>Look for visible cable damage without touching damaged parts</td><td><span class="fill-line"></span></td></tr>
       </tbody>
     </table>
   </div>
 
-  <div class="part">
+  <div class="part page-start">
     <h2>Part 3 – Signs that maintenance is needed <span class="time">(about 5 minutes)</span></h2>
-    <p>Warning signs include unusual heat, strange noises, low-storage messages, slow apps, and error pop-ups. Noticing signs early is part of good maintenance.</p>
+    <p>Warning signs include unusual heat, strange noises, low-storage messages, slow apps, and error pop-ups. Noticing signs early is part of good maintenance. Report heat or damaged cables, stop using the device, and tell an adult. IT staff decide on repairs, updates, or file removal after checking what is safe to change.</p>
     <div class="scenario-box">
-      <strong>Real-life scenario:</strong> For two weeks a classroom desktop shows “storage almost full.” Students keep downloading large videos. On presentation day, the computer will not save the slides.
+      <strong>Real-life scenario:</strong> For two weeks a classroom desktop shows “storage almost full.” Students keep downloading large videos approved for class but do not report the storage warning. On presentation day, the computer will not save the slides.
     </div>
     <p><strong>Critical thinking:</strong> What maintenance step could have prevented this? Write one sentence.</p>
     <p><span class="fill-line"></span></p>
-    <p><strong>Do this:</strong> Match each sign with a likely maintenance action from the word bank.</p>
-    <p><strong>Word bank:</strong> <em>Clear unused files</em> · <em>Check vents / cooling</em> · <em>Update or reinstall the app</em> · <em>Inspect / replace cable</em></p>
+    <p><strong>Do this:</strong> Match each sign with an appropriate safe action. Write A, B, C or D.</p>
+    <p><strong>Word bank:</strong> A. Review storage with IT · B. Stop using device; report heat to an adult or IT · C. Report app crash to IT · D. Stop using charger; report damage</p>
     <table>
       <thead><tr><th>Sign</th><th>Likely action</th></tr></thead>
       <tbody>
@@ -130,13 +146,13 @@
     <h2>Part 4 – A simple maintenance schedule <span class="time">(about 5 minutes)</span></h2>
     <p>A <strong>schedule</strong> turns care into a habit: some tasks weekly, some monthly. Waiting until something breaks is reactive; a schedule is planned maintenance.</p>
     <div class="scenario-box">
-      <strong>Real-life scenario:</strong> The school laptop cart has a posted checklist: Friday = plug in all devices; monthly = wipe screens and check cases; each term = ask IT about updates.
+      <strong>Real-life scenario:</strong> The school laptop cart has a posted checklist: Daily = ask the teacher to check charge; monthly = approved staff wipe screens and check cases; each term = ask IT about updates.
     </div>
     <p><strong>Discuss with a partner or reflect in writing:</strong> Why might a posted schedule help more than “clean it when it feels dirty”?</p>
     <p><span class="fill-line"></span></p>
-    <p><strong>Do this:</strong> Build a mini schedule for one shared device. Write three tasks and how often.</p>
+    <p><strong>Do this:</strong> Build a mini schedule for one shared device. Write three safe tasks, who is responsible, and how often.</p>
     <table>
-      <thead><tr><th>Task</th><th>How often?</th></tr></thead>
+      <thead><tr><th>Task and responsible person</th><th>How often?</th></tr></thead>
       <tbody>
         <tr><td><span class="fill-line"></span></td><td><span class="fill-line"></span></td></tr>
         <tr><td><span class="fill-line"></span></td><td><span class="fill-line"></span></td></tr>
@@ -145,7 +161,7 @@
     </table>
   </div>
 
-  <div class="closing-block">
+  <div class="closing-block page-start">
 <div class="part">
     <h2>Part 5 – Draw a maintenance map <span class="time">(about 5 minutes)</span></h2>
     <p>A maintenance map connects warning signs to appropriate care and a regular schedule.</p>
@@ -155,7 +171,7 @@
     </ol>
     <div class="sketch-box"></div>
     <ol start="2">
-      <li><strong>Write one sentence</strong> about which zone you would check first and why.<br><span class="fill-line"></span><br><span class="fill-line"></span></li>
+      <li><strong>Write one sentence</strong> about which zone you would report if it showed a warning sign, and why.<br><span class="fill-line"></span><br><span class="fill-line"></span></li>
     </ol>
   </div>
 

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Security** protects data and devices from unauthorized access, unwanted changes and loss. No single safeguard prevents every problem.
+**What you will learn:** **Security** protects data and devices from access without permission, unwanted changes and loss. A **safeguard** is a protective action or feature; no single one prevents every problem.
 
 **Do this:**
 
@@ -37,7 +37,7 @@
 
 ## Part 2 – Match risks to safeguards (about 5 minutes)
 
-A screen lock restricts access when a device is unattended. A backup provides a recovery copy. Official updates can fix known weaknesses.
+A **screen lock** blocks ordinary access to an unattended device until it is unlocked. A **backup** is a separate recovery copy. Official software updates can fix known security weaknesses.
 
 **Do this:**
 
@@ -53,7 +53,7 @@ A screen lock restricts access when a device is unattended. A backup provides a 
 
 ## Part 3 – Prevention and recovery (about 5 minutes)
 
-**Prevention** reduces the chance of a problem. **Recovery** helps restore data or access after a problem. Some safeguards can support both.
+**Prevention** reduces the chance of a problem. **Recovery** helps restore data or access after a problem. A unique long password helps prevent unwanted access; an official account recovery process restores access when the authorized user cannot sign in. Some safeguards can support both.
 
 **Do this:**
 
@@ -70,11 +70,13 @@ A screen lock restricts access when a device is unattended. A backup provides a 
 
 ## Part 4 – Check a request (about 5 minutes)
 
-**Phishing** is a deceptive message trying to make someone disclose information or perform an unsafe action. An urgent request or unknown link can be a warning sign.
+**Phishing** is a deceptive message trying to make someone give away private information or take an unsafe action. An urgent request, unknown link or request for a password can be a warning sign. Never send a password in a message or enter it through an unexpected link.
 
 **Do this:**
 
-1. A message says “Your account closes today. Enter your password using this button.” Write two warning signs.
+1. A message says “Your account closes today. Enter your password using this button.” Write two warning signs in this message.
+
+   _________________________
 
    _________________________
 
@@ -86,7 +88,7 @@ A screen lock restricts access when a device is unattended. A backup provides a 
 
 ## Part 5 – Combine safeguards (about 5 minutes)
 
-Use unique passwords, official updates, screen locks and backups together. A second sign-in check adds protection. Use only approved devices and services.
+Use unique passwords, official updates, screen locks and backups together. A second sign-in check may ask for an extra proof of identity, such as a code when signing in through an approved site. Keep codes private; never send them in messages. Use only approved devices and services.
 
 **Do this:**
 
@@ -117,5 +119,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I plan layered protection.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Security Basics (Technical). Central topic: Security Basics. Main technology area: Security basics and safeguards.*

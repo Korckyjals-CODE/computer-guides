@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** AI tools may use **patterns** in examples. A pattern can be useful without being true for every case. People must check whether it is relevant to a decision.
+**What you will learn:** Some artificial intelligence (AI) tools learn **patterns**, or repeated relationships, from examples. A pattern can be useful without being true for every case. People must check whether it is relevant to a decision.
 
 **Do this:**
 
@@ -33,13 +33,13 @@
 
 ## Part 2 – Examples matter (about 5 minutes)
 
-A shape model learned from five red circles and five blue squares. It calls a blue circle square.
+A pretend AI system that labels shapes learned from five red circles and five blue squares. It incorrectly calls a blue circle a square.
 
 **Do this:**
 
 1. Circle a useful correction: Collect only more blue squares · Add circles and squares of many colors.
 
-2. Explain why a color shortcut is unreliable.
+2. Explain why using only color to identify the shape can cause errors.
 
    _________________________
 
@@ -47,7 +47,7 @@ A shape model learned from five red circles and five blue squares. It calls a bl
 
 ## Part 3 – Separate evidence (about 5 minutes)
 
-A fictional book recommendation uses which books were borrowed before. This does not establish what a reader likes or dislikes today.
+A fictional book tool uses past borrowing records to suggest another book. A suggestion does not prove what a reader likes or dislikes today.
 
 **Do this:**
 
@@ -63,7 +63,7 @@ A fictional book recommendation uses which books were borrowed before. This does
 
 ## Part 4 – Relevant data (about 5 minutes)
 
-A shape model does not need a learner's personal information. A recommendation tool should use only information relevant to the stated task.
+A shape model only needs examples that help it identify shapes. A tool should use only information relevant (useful) to its task, not private details.
 
 **Do this:**
 
@@ -81,7 +81,7 @@ A classroom tool should group drawings of shapes accurately regardless of color 
 
 **Do this:**
 
-1. Create a four-example test set with two types of shape in varied sizes or colors. Label expected answers and show how a person can correct an error.
+1. Draw four new examples: two circles and two squares, with a mix of sizes (colors optional). Label the correct shape names. Pretend the tool calls one circle a square; show how a person should correct that label.
 
    ```
    +-------------------------------------------+
@@ -103,10 +103,12 @@ Put a ✓ in the box when the statement is true for you.
 
 - [ ] I know patterns have limits.
 - [ ] I distinguish evidence from assumptions.
-- [ ] I identify biased examples.
+- [ ] I can explain how one-sided examples can cause errors.
 - [ ] I choose relevant information.
 - [ ] I plan a fairer test.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Patterns (Social). Central topic: Patterns. Main technology area: Patterns and fairness.*

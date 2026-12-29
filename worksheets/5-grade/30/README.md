@@ -13,7 +13,7 @@
 
 ### Social
 - I identify private information.
-- I choose a legitimate sharing purpose.
+- I can choose only information needed for a sharing task.
 - I respect consent.
 - I respond to unexpected requests.
 - I plan responsible sharing.

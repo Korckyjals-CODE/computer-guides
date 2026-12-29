@@ -33,7 +33,7 @@
 
 ## Part 2 – Explore interests fairly (about 5 minutes)
 
-A learner may enjoy drawing interfaces, solving problems or explaining data. Interests and skills can grow with practice.
+A learner may enjoy drawing screen layouts, solving problems or explaining data. Interests and skills can grow with practice.
 
 **Do this:**
 
@@ -47,7 +47,7 @@ A learner may enjoy drawing interfaces, solving problems or explaining data. Int
 
 ## Part 3 – Responsibility at work (about 5 minutes)
 
-Technology workers should use appropriate data, test their work and respect people's needs and privacy.
+Technology workers should use appropriate data, test their work and respect people's needs and privacy. A **designer** plans a tool, a **data analyst** finds patterns in information, and a **tester** checks whether a tool works. **Feedback** means comments that help improve work.
 
 **Do this:**
 
@@ -63,7 +63,7 @@ Technology workers should use appropriate data, test their work and respect peop
 
 ## Part 4 – Weigh needs (about 5 minutes)
 
-A fictional school needs clearer signs, working devices and understandable survey results. Different technology roles may address different needs.
+A fictional school needs clearer signs, working devices and understandable survey results. A designer can plan signs, a technician can help maintain devices, and a data analyst can explain survey results.
 
 **Do this:**
 

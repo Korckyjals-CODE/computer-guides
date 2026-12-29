@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Image resolution affects how much detail can be represented. Larger images may need more storage or data, but format and compression also matter. Choose what people actually need.
+**What you will learn:** **Image resolution** is one way to describe detail: the number of tiny picture squares, or pixels, across and down an image. Images with more pixels may need more storage or internet data, but the file type and how it is compressed (made smaller) also matter. Choose what people need.
 
 **Do this:**
 
@@ -35,11 +35,11 @@
 
 ## Part 2 – Consider access (about 5 minutes)
 
-A class shares a fictional diagram. A 2 MB version is readable on a small screen, while the 12 MB version includes print detail.
+A class shares a fictional diagram. A 2 MB version is readable on a small screen; the 12 MB version has more fine detail for print. MB (megabyte) is a unit of file size.
 
 **Do this:**
 
-1. A learner has 5 MB left. Which version fits?
+1. A learner’s internet plan has 5 MB left for downloads. Which version fits? How many MB would remain?
 
    _________________________
 
@@ -51,11 +51,11 @@ A class shares a fictional diagram. A 2 MB version is readable on a small screen
 
 ## Part 3 – Do not assume authenticity (about 5 minutes)
 
-A very sharp image can still contain edits or misleading context. A low-resolution picture does not automatically mean the claim is false.
+A very sharp image can still be edited or shown with a misleading explanation. A low-resolution picture does not mean a claim is false. Check who made the original image, when it was made and whether a reliable source supports the claim.
 
 **Do this:**
 
-1. A sharp edited picture is shared as evidence. Write one question about its source.
+1. A sharp edited picture is shared as proof that a school event happened today. Write one question about its source.
 
    _________________________
 
@@ -67,11 +67,11 @@ A very sharp image can still contain edits or misleading context. A low-resoluti
 
 ## Part 4 – Respect privacy (about 5 minutes)
 
-High-resolution photos may make background details easier to read. Review who will receive an image and what is visible before sharing.
+High-resolution photos may make background details easier to read. Review who will receive an image and what is visible before sharing. For example, cover an address label or choose another photo; obtain permission before sharing images of other people.
 
 **Do this:**
 
-1. Name two private details to look for (use fictional examples only).
+1. Name two types of private details to look for (do not write actual private information).
 
    _________________________
 
@@ -85,11 +85,11 @@ High-resolution photos may make background details easier to read. Review who wi
 
 ## Part 5 – Choose a fair distribution (about 5 minutes)
 
-An accessible plan may offer a readable smaller version, a larger optional version and a text alternative. The same main learning idea should remain available.
+An accessible plan helps different learners get the same information. It may offer a readable smaller version, a larger optional version and a written description. Give people a way to request a printed copy if needed.
 
 **Do this:**
 
-1. Draw a plan for sharing a fictional science diagram at two sizes, with an alternative text description and a help route.
+1. Draw or outline a plan for sharing a fictional science diagram showing a seed becoming a plant. Include a readable smaller version, a detailed print version, a short text description or list of the diagram’s ideas, and a way to ask for help.
 
    ```
    +-------------------------------------------+
@@ -99,7 +99,7 @@ An accessible plan may offer a readable smaller version, a larger optional versi
    +-------------------------------------------+
    ```
 
-2. State a test of readability and a privacy rule.
+2. Write how you would check readability at the intended size and one privacy rule.
 
    _________________________
 
@@ -113,7 +113,7 @@ Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can compare detail and file needs.
 - [ ] I understand that resolution is not proof of accuracy.
-- [ ] I can consider different displays.
+- [ ] I can choose an image for a display or data limit.
 - [ ] I can protect private details.
 - [ ] I can propose an accessible sharing plan.
 

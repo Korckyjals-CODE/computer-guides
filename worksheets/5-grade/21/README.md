@@ -6,13 +6,13 @@
 
 ### Technical
 - I can distinguish sender and receiver.
-- I can compare communication channels.
+- I can compare live communication and messages read later.
 - I can trace a message and acknowledgement.
 - I can plan for missing delivery.
-- I can design a robust message flow.
+- I can plan a message flow with a wait limit.
 
 ### Social
-- I consider audience and timing.
+- I can choose the audience, channel and timing.
 - I can write a clear respectful message.
 - I can recognize misunderstandings.
 - I protect private information.

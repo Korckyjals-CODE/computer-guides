@@ -5,7 +5,7 @@
 ## Learning objectives
 
 ### Technical
-- I explain a design goal and requirements.
+- I state a design goal.
 - I compare designs with criteria.
 - I plan a clear interface.
 - I evaluate fictional test results.

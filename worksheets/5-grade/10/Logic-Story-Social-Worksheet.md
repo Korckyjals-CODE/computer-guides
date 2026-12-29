@@ -35,7 +35,7 @@
 
 ## Part 2 – Use safety conditions (about 5 minutes)
 
-If a message asks for private data, stop and ask an adult; otherwise read only familiar, appropriate messages.
+If a message asks for private information, do not reply; stop and ask a trusted adult. Otherwise, read only familiar, appropriate messages from approved sources.
 
 **Do this:**
 
@@ -50,7 +50,7 @@ If a message asks for private data, stop and ask an adult; otherwise read only f
 
 ## Part 3 – Consider needs (about 5 minutes)
 
-A fair rule can allow support if someone needs help. A turn-taking agreement should still give each person an opportunity.
+A fair rule can allow support if someone needs help. If a friend understands the instruction, let them take their turn; if they need help, offer a hint and keep everyone’s agreed turns.
 
 **Do this:**
 
@@ -61,7 +61,7 @@ A fair rule can allow support if someone needs help. A turn-taking agreement sho
    | Friend understands instruction | _____ |
    | Friend needs help | _____ |
 
-2. Discuss or reflect: How can a rule include someone without being unfair to others?
+2. Write one way to give support while keeping everyone’s turn.
 
    _________________________
 
@@ -69,7 +69,7 @@ A fair rule can allow support if someone needs help. A turn-taking agreement sho
 
 ## Part 4 – Check consequences (about 5 minutes)
 
-A rule can have an unintended effect. If a player who reads slowly always loses their turn, change the rule to support understanding.
+A rule can have an unintended effect. If a player who reads slowly always loses a turn, provide time or support while keeping others’ turns.
 
 **Do this:**
 
@@ -87,7 +87,7 @@ A logic story shows a choice and its consequences. Use fictional characters and 
 
 **Do this:**
 
-1. Draw a story about deciding whether to share a drawing, with permission and no-permission paths.
+1. Draw a fictional story about sharing another person’s drawing: ask permission from the creator and trusted adult. If both agree, share through the approved channel; otherwise do not share. Label both paths.
 
    ```
    +-------------------------------------------+

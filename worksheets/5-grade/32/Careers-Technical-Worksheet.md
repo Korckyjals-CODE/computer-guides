@@ -29,11 +29,13 @@
 
    _________________________
 
+   _________________________
+
 ---
 
 ## Part 2 – Career responsibilities (about 5 minutes)
 
-A software developer builds and maintains programs. A user interface designer plans clear screens. A data analyst finds and explains patterns in data.
+A **software developer** builds and maintains programs. A **user interface designer** plans clear screens and buttons people use. A **data analyst** finds and explains patterns in data.
 
 **Do this:**
 
@@ -83,7 +85,7 @@ A fictional learner is interested in data analysis. Goal A: “Learn computers.�
 
 ## Part 5 – Learning pathway (about 5 minutes)
 
-A career may change as someone learns and discovers interests. Choose one fictional technology career and plan two skills to practice. Use no real account information.
+A career may change as someone learns and discovers interests. Choose one technology career from Part 2 and plan two skills to practice. Use no real account information.
 
 **Do this:**
 
@@ -107,7 +109,7 @@ A career may change as someone learns and discovers interests. Choose one fictio
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I distinguish a job from a career.
+- [ ] I name a technology career and a responsibility.
 - [ ] I match careers to responsibilities.
 - [ ] I identify transferable skills.
 - [ ] I compare training goals.

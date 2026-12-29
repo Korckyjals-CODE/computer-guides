@@ -39,7 +39,22 @@
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
       @page { size: letter; margin: 0.5in; }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:23px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:40%}td:has(.fill-line) .fill-line{min-height:23px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}th,td{padding:4px;overflow-wrap:anywhere}}
+</style>
 </head>
 <body>
 
@@ -73,7 +88,7 @@
 </div>
 <div class="part">
 <h2>Part 2 – Shared folders <span class="time">(about 5 minutes)</span></h2>
-<p>In a shared folder, many people can see or change files. Rules protect everyone's work.</p>
+<p>A shared folder lets approved people view or edit files. A <strong>backup</strong> is an extra copy stored safely. Rules protect everyone's work.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> A student deletes a team file by accident.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> What rule could prevent this?</p>
 <p><span class="fill-line"></span></p>
@@ -81,17 +96,17 @@
 <table>
 <thead><tr><th>Rule</th><th>Good or risky?</th></tr></thead>
 <tbody>
-<tr><td>Only the owner deletes</td><td>Good rule · Risky</td></tr>
+<tr><td>Only an authorized person deletes after checking with the team</td><td>Good rule · Risky</td></tr>
 <tr><td>Everyone deletes anything</td><td>Good rule · Risky</td></tr>
-<tr><td>Keep a backup</td><td>Good rule · Risky</td></tr>
+<tr><td>Keep an approved backup</td><td>Good rule · Risky</td></tr>
 <tr><td>Share the password with everyone</td><td>Good rule · Risky</td></tr>
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Permissions <span class="time">(about 5 minutes)</span></h2>
-<p><strong>Permissions</strong> say who can view or edit a folder. Give only the access that is needed.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> The teacher lets students view but not edit the answer key.</div>
+<p><strong>Permissions</strong> define which actions a person is allowed to take, such as <strong>view</strong> (read) or <strong>edit</strong> (change). An <strong>owner</strong> manages the folder and can grant access within school rules. Give only the needed access.</p>
+<div class="scenario-box"><strong>Real-life scenario:</strong> The teacher lets students view a class instruction guide but not edit it.</div>
 <p><strong>Critical thinking:</strong> Why limit access?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Word bank:</strong> <em>View</em> · <em>Edit</em> · <em>Owner</em></p>
@@ -101,26 +116,26 @@
 <tbody>
 <tr><td>Can only read</td><td><span class="fill-line"></span></td></tr>
 <tr><td>Can change the file</td><td><span class="fill-line"></span></td></tr>
-<tr><td>Person who made the folder</td><td><span class="fill-line"></span></td></tr>
+<tr><td>Person responsible for managing folder access</td><td><span class="fill-line"></span></td></tr>
 </tbody>
 </table>
 </div>
 <div class="part">
 <h2>Part 4 – Fair teamwork <span class="time">(about 5 minutes)</span></h2>
 <p>Clear folders show who did what and help share credit.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> A team folder names each file with the author's initials.</div>
+<div class="scenario-box"><strong>Real-life scenario:</strong> A fictional team uses school-approved author labels A, B and C in filenames. Avoid exposing personal details in publicly shared files.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> How does this help fairness?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong></p>
 <ol>
 <li><strong>Write</strong> one way to show who made a file.<br><span class="fill-line"></span></li>
-<li><strong>Circle</strong> the fair choice: Put initials in names · Remove names</li>
+<li><strong>Circle</strong> the fair choice: Use approved author labels · Remove all credit</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – Team folder map <span class="time">(about 5 minutes)</span></h2>
 <p>Clear folder organization helps a team share resources while respecting private files.</p>
-<p><strong>Do this:</strong> Draw a shared folder with a place for each team member.</p>
+<p><strong>Do this:</strong> Draw a shared folder for three fictional teammates, with a separate place for each and approved author labels.</p>
 <div class="sketch-box"></div>
 <p>Write one rule your team would follow.</p>
 <p><span class="fill-line"></span></p>

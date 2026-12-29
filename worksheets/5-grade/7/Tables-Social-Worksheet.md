@@ -51,7 +51,7 @@ A class needs to know how many materials are available. A table with item and qu
 
 ## Part 3 – Compare fairly (about 5 minutes)
 
-Two fictional groups have the same number of students. Group A returned 8 pencils and Group B returned 6. Counts can be compared because their size is the same.
+Two fictional groups have 10 students each and one pencil to return per student. Group A returned 8 pencils and Group B returned 6. Both groups had the same opportunity to return pencils.
 
 **Do this:**
 
@@ -59,7 +59,7 @@ Two fictional groups have the same number of students. Group A returned 8 pencil
 
    _________________________
 
-2. Write one reason comparing unequal group sizes could be unfair.
+2. Write one reason comparing raw return counts from unequal group sizes could be unfair.
 
    _________________________
 
@@ -67,13 +67,13 @@ Two fictional groups have the same number of students. Group A returned 8 pencil
 
 ## Part 4 – Read a table carefully (about 5 minutes)
 
-A row with no value means the number is missing, not necessarily zero. Check with the responsible person before drawing a conclusion.
+In this supply table, a blank count means information is missing, not necessarily zero. A written 0 means none. Check with the responsible person before drawing a conclusion.
 
 **Do this:**
 
 1. Circle the correct interpretation of a blank count: Missing information · Definitely zero.
 
-2. Discuss or reflect: Why might an incorrect count cause a problem?
+2. Write one problem that could happen if a blank count were treated as zero.
 
    _________________________
 
@@ -85,7 +85,7 @@ A table for a class resource inventory should show the materials and quantities,
 
 **Do this:**
 
-1. Draw a table with three fictional resources and quantities. Add a clear title.
+1. Draw a table titled Class Supplies with Item and Quantity headings and three fictional resources and quantities.
 
    ```
    +-------------------------------------------+

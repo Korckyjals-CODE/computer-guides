@@ -8,7 +8,7 @@
 - I can define a real-life goal.
 - I can break a problem into actions.
 - I can use a condition.
-- I can test a sequence.
+- I can identify and handle missing data in a sequence.
 - I can revise a solution and measure success.
 
 ### Social
@@ -16,7 +16,7 @@
 - I can consider different users.
 - I can suggest fair rules.
 - I can minimize personal data.
-- I can review outcomes and improve.
+- I can plan how to review outcomes and collect feedback.
 
 ## Files
 

@@ -8,11 +8,11 @@
 - I can distinguish hardware from software.
 - I can classify examples.
 - I can explain how the two work together.
-- I can identify a simple mismatch.
+- I can distinguish installing software from adding hardware.
 - I can diagram a file action.
 
 ### Social
-- I can care for shared equipment.
+- I can recommend a safe care or software-use rule.
 - I can use software with permission.
 - I can evaluate tool needs.
 - I can avoid unsafe software sources.

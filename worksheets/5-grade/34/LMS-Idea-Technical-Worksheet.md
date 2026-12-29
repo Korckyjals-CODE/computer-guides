@@ -50,7 +50,7 @@ A teacher posts lessons and due dates. A student reads directions and submits wo
 
 ## Part 3 – Main areas (about 5 minutes)
 
-A platform may have Home for news, Assignments for tasks, Materials for lesson files, Calendar for dates and Grades or Progress for results and feedback in this fictional platform.
+A platform may have Home for news, Assignments for tasks, Materials for lesson files, Calendar for dates and Progress for results and feedback in this fictional platform.
 
 **Do this:**
 
@@ -59,7 +59,7 @@ A platform may have Home for news, Assignments for tasks, Materials for lesson f
 | Need | Section |
 | --- | --- |
 | Find a study guide file | _____ |
-| Check when a task is due | _____ |
+| See dates for several upcoming tasks in one place | _____ |
 | Read a new announcement | _____ |
 | Find feedback on completed work | _____ |
 
@@ -67,7 +67,7 @@ A platform may have Home for news, Assignments for tasks, Materials for lesson f
 
 ## Part 4 – Assignment workflow (about 5 minutes)
 
-A **workflow** is a series of stages. A teacher assigns a task, a learner submits it and the teacher may provide feedback. Submitted does not necessarily mean graded or correct.
+A **workflow** is a series of stages. A teacher assigns a task, a learner submits it and the teacher may provide feedback. **Submitted** means the system received the work; it does not necessarily mean graded or correct.
 
 **Do this:**
 
@@ -91,7 +91,7 @@ A fictional assignment page says Due Friday, but its Calendar entry shows Thursd
 
 **Do this:**
 
-1. Draw a four-box LMS map (Home, Assignments, Materials, Calendar) and mark where to look for updated instructions. Write two ways to confirm a conflicting due date.
+1. Draw a four-box LMS map (Home, Assignments, Materials, Calendar) and mark where to look for updated instructions. Write two ways to confirm a conflicting due date on the two lines below the map.
 
    ```
    +-------------------------------------------+
@@ -100,6 +100,10 @@ A fictional assignment page says Due Friday, but its Calendar entry shows Thursd
    |                                           |
    +-------------------------------------------+
    ```
+
+   _________________________
+
+   _________________________
 
 ---
 

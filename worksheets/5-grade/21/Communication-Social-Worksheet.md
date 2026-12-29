@@ -21,11 +21,11 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Good **digital communication** uses respectful words, clear purpose, and the right audience. A message may be read later.
+**What you will learn:** Good **digital communication** means sharing information using digital devices. It uses respectful words, a clear purpose and the right audience (people who should receive a message). A message may be read later.
 
 **Do this:**
 
-1. Rewrite “Send it now” as a polite non-urgent request.
+1. A fictional club member needs a drawing for tomorrow. Rewrite “Send it now” as a polite request to send the drawing by tomorrow.
 
    _________________________
 
@@ -37,15 +37,15 @@
 
 ## Part 2 – Choose a channel (about 5 minutes)
 
-Use a private channel for a private question, and a public notice only when the information is intended for everyone.
+A **channel** is a way to send a message, such as a private message or a group notice. Use a private message for a personal question, and a group notice for news meant for that group.
 
 **Do this:**
 
-1. Choose a suitable audience for a fictional club meeting reminder and an individual student's private question.
+1. Write a suitable audience and channel for each situation: a meeting reminder for club members; a private question about a grade for the student’s teacher.
 
-   _________________________
+   Meeting reminder: _________________________
 
-   _________________________
+   Grade question: _________________________
 
 ---
 
@@ -55,7 +55,7 @@ Text messages do not always show tone. A question can resolve confusion before a
 
 **Do this:**
 
-1. A message says “OK.” Write a neutral question if you are unsure whether the task is finished.
+1. A teammate replies “OK” when asked to finish a poster by Friday. Write a polite question to check whether the poster is ready.
 
    _________________________
 
@@ -71,7 +71,7 @@ Do not forward another person's private information without permission. A file m
 
 **Do this:**
 
-1. Select two checks: intended recipient, document contents, number of emojis. Explain why those checks matter.
+1. Before sending a club report, circle two important checks: correct recipient · document contents · number of emojis. Explain why each of the two checks matters.
 
    _________________________
 
@@ -81,7 +81,7 @@ Do not forward another person's private information without permission. A file m
 
 ## Part 5 – Plan respectful communication (about 5 minutes)
 
-A good message includes a greeting, purpose, relevant information and a respectful close. Allow time for a reply.
+A good message includes a greeting, purpose, relevant information and a respectful close. Allow a reasonable time for a reply; if there is no answer, send one polite reminder or ask the advisor in person.
 
 **Do this:**
 
@@ -105,7 +105,7 @@ A good message includes a greeting, purpose, relevant information and a respectf
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I consider audience and timing.
+- [ ] I can choose the audience, channel and timing.
 - [ ] I can write a clear respectful message.
 - [ ] I can recognize misunderstandings.
 - [ ] I protect private information.

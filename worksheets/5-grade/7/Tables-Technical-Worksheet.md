@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **table** arranges data in rows and columns. Each cell holds one value. Column headings explain what the values mean.
+**What you will learn:** A **table** arranges data in rows and columns. Each cell is the place where a row and a column meet. A cell usually holds one value. Column headings explain what the values mean.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Read a table (about 5 minutes)
 
-A row describes one record. A column contains values of the same kind. Use this fictional classroom inventory.
+In this inventory, each data row describes one item or record. A column contains values of the same kind. Use this fictional classroom inventory.
 
 | Item | Quantity |
 | --- | --- |
@@ -69,7 +69,7 @@ A table helps us compare values without guessing.
 
 ## Part 4 – Calculate a total (about 5 minutes)
 
-To find a total, add the quantities once. Use the inventory in Part 2.
+To find the total quantity, add each quantity once. Use the inventory in Part 2.
 
 **Do this:**
 
@@ -77,7 +77,7 @@ To find a total, add the quantities once. Use the inventory in Part 2.
 
    _________________________
 
-2. Discuss or reflect: Why should the “Item” names not be added?
+2. Why should item names not be added to the numeric quantities?
 
    _________________________
 
@@ -89,7 +89,7 @@ A useful table has clear column names and one record per row. Imagine tracking t
 
 **Do this:**
 
-1. Draw a table with the columns Book and Pages, and enter three fictional records.
+1. Draw a table with two columns, Book and Pages, and enter three fictional books and page counts.
 
    ```
    +-------------------------------------------+
@@ -109,7 +109,7 @@ A useful table has clear column names and one record per row. Imagine tracking t
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can identify rows and columns.
+- [ ] I can identify headings and read values in rows and columns.
 - [ ] I can read a cell.
 - [ ] I can compare table values.
 - [ ] I can calculate a total.
