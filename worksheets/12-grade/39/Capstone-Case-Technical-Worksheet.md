@@ -43,7 +43,7 @@ A **data model** describes what information a system stores. Record only needed 
 
 **Do this:**
 
-1. Suggest a field for each purpose.
+1. Suggest fields for each purpose, including separate start and end fields.
 
 ---
 
@@ -59,7 +59,7 @@ Two candidate systems each process 40 tests. A passes 30; B passes 36. **Pass ra
 
    _________________________
 
-2. Calculate the percentage-point difference.
+2. Calculate the **percentage-point difference** (subtract the two percentages).
 
    _________________________
 
@@ -97,7 +97,7 @@ A system proposal should connect goal, model, test evidence, constraint and revi
    +-------------------------------------+
    ```
 
-2. Write a test and its expected result for this rule: no two approved bookings for the same resource may overlap; adjacent bookings are allowed.
+2. Write a test and expected result for this rule: no two approved bookings for the same resource may overlap; adjacent bookings are allowed. Check and reserve in the same official record as one indivisible operation.
 
    _________________________
 

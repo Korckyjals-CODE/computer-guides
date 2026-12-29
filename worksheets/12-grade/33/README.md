@@ -14,7 +14,7 @@
 ### Social
 - I can discuss benefits and concerns of platforms.
 - I can identify affected participant groups.
-- I can recognize transparent charges and placement labels.
+- I can recognize transparent placement labels.
 - I can propose a fair dispute process.
 - I can outline accountable participation.
 

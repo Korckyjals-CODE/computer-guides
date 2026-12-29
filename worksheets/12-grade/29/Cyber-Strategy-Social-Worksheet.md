@@ -43,7 +43,7 @@
 
 **Do this:**
 
-1. List two safe actions before acting on the request.
+1. List two safe actions without clicking a link, entering credentials or opening unexpected attachments.
 
    _________________________
 
@@ -57,7 +57,7 @@
 
 **Individuals**, **organizations** and **governments** all play a role in security through their choices, safeguards, policies or applicable rules. Responsibility is often shared.
 
-**Real-life scenario:** A fictional student reuses a password on different services. One service reports a breach, and the school did not require a second sign-in factor.
+**Real-life scenario:** A fictional student reuses a password on different services. One service reports a breach, and the school did not require a second sign-in factor (an additional independent way to verify identity).
 
 | Party | Action |
 | --- | --- |
@@ -67,7 +67,7 @@
 
 **Do this:**
 
-1. Suggest a risk-reduction action for each party.
+1. Suggest a risk-reduction action for each party, including unique passphrases and approved reporting/support for affected accounts where appropriate.
 
 2. Explain why responsibility should not be assigned using only the student’s mistake.
 
@@ -123,11 +123,11 @@ A **security culture** encourages people to protect information and report probl
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I know what the social side of cyber strategy involves (people, policy, culture, ethics).
-- [ ] I understand human factors in security (phishing and awareness).
-- [ ] I understand shared responsibility.
+- [ ] I can explain the social side of cyber strategy (people, policy, culture, ethics).
+- [ ] I can propose safe responses to a suspected phishing request.
+- [ ] I can distinguish shared responsibilities.
 - [ ] I can explain responsible disclosure.
-- [ ] I understand the difference between security culture and blame culture.
+- [ ] I can explain the difference between security culture and blame culture.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

@@ -35,7 +35,7 @@
 
 ## Part 2 – Identify stakeholders (about 5 minutes)
 
-A **stakeholder** is a person or group affected by a decision. Their needs can be different, and meaningful feedback should include people who might otherwise be overlooked.
+A **stakeholder** is a person or group affected by a decision. Their needs can be different, and meaningful **feedback** (comments about what works or needs improvement) should include people who might otherwise be overlooked. Ask permission, explain the purpose and audience, and collect only needed comments.
 
 **Real-life scenario:** A fictional community proposes a low-cost shared equipment rental service.
 
@@ -63,7 +63,7 @@ A venture may make predictions about future growth, but predictions are not esta
 
 **Do this:**
 
-1. Mark Evidence or Forecast for each statement.
+1. Write E (evidence) or F (forecast) for each statement.
 
 2. Explain why the forecast should not be presented as proven.
 
@@ -93,7 +93,7 @@ A venture assessment should include needs, evidence, impacts, consent and a rout
 
 **Do this:**
 
-1. Draw a decision gate: stakeholder needs, evidence, social impact, feedback and revise or proceed.
+1. Draw a **decision gate** for the equipment-rental service: review stakeholder needs, evidence, impact and permission-based feedback, then choose Revise or Proceed. Show which condition leads to each choice.
 
    ```
    +-------------------------------------+

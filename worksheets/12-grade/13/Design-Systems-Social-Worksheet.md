@@ -1,12 +1,12 @@
 # Design Systems: Social Worksheet
 
-**Grade 12 · Worksheet · About 25 minutes**  
+**Grade 12 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Design systems shape the experience of millions of people. They carry values: **accessibility**, **inclusion**, **brand voice**, and **collaboration** across teams. Who decides, and who is included, matters.
+**What you will learn:** A **design system** is a shared collection of reusable interface parts and design rules. It can shape many people’s experiences. It carries values: **accessibility**, **inclusion**, **brand voice**, and **collaboration** across teams. Who decides, and who is included, matters.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Accessibility built in (about 5 minutes)
 
-If a component is accessible, every product using it inherits that benefit. If it is not, the barrier spreads everywhere.
+Accessible components can support access across products when implemented correctly. Each complete product still needs accessibility checks; an inaccessible component may spread barriers.
 
 **Real-life scenario:** A button component includes keyboard focus and sufficient contrast by default.
 
@@ -47,10 +47,10 @@ _________________________________________
 
 | Practice | Effect |
 |---|---|
-| Contrast checked in tokens | Inclusive · Exclusionary |
+| Contrast checked for shared color values | Inclusive · Exclusionary |
 | Components work with a keyboard | Inclusive · Exclusionary |
-| Icons with no text alternative | Inclusive · Exclusionary |
-| Only English labels | Inclusive · Exclusionary |
+| Action icons without accessible labels | Inclusive · Exclusionary |
+| Only English labels on an app for a multilingual audience | Inclusive · Exclusionary |
 
 ---
 
@@ -58,7 +58,7 @@ _________________________________________
 
 Design systems need designers, engineers, writers, and users to work together. Clear ownership prevents neglect and conflict.
 
-**Real-life scenario:** Engineers say the system slows them; designers say it is ignored. A shared roadmap helps.
+**Real-life scenario:** Engineers say the system slows them; designers say it is ignored. A shared **roadmap** (planned changes and priorities) helps. Office hours offer guidance, feedback forms gather suggestions, and credit recognizes contributors.
 
 **Critical thinking:** How can a team make contribution welcoming?
 
@@ -70,8 +70,8 @@ _________________________________________
 
 | Problem | Practice |
 |---|---|
-| Teams do not know the roadmap | _____ |
-| Contributors feel ignored | _____ |
+| Teams do not know what changes are planned next | _____ |
+| Contributors’ approved work is not acknowledged | _____ |
 | People need guidance | _____ |
 
 ---
@@ -80,7 +80,7 @@ _________________________________________
 
 Names, icons, examples, and imagery can include or exclude cultures and genders. Inclusive language matters.
 
-**Real-life scenario:** An example form requires a gender choice with two options. Users complain.
+**Real-life scenario:** A library signup form requires a gender choice even though this service does not need that information. Users raise privacy concerns.
 
 **Discuss with a partner or reflect in writing:** How could the design be more respectful?
 
@@ -103,7 +103,10 @@ A shared design system can make inclusive decisions reusable across many product
 **Do this:** Draw a poster of three values your design system will protect.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write how you would measure one of them.

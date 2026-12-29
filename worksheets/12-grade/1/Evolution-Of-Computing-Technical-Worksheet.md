@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Computing evolved from mechanical and early electronic calculation to integrated circuits, personal computers, networked systems and mobile or cloud computing. Each transition involved technical constraints as well as new capabilities.
+**What you will learn:** Computing evolved from mechanical and early electronic calculation to integrated circuits, personal computers, networked systems and mobile or cloud computing. Transistors replaced bulky vacuum tubes in many designs, helping reduce size and power use. Each transition brought capabilities and constraints.
 
 **Do this:**
 
@@ -35,11 +35,11 @@
 
 ## Part 2 – Sequence technical shifts (about 5 minutes)
 
-Mechanical calculators use moving parts. Vacuum-tube and transistor computers use electronic circuits. Integrated circuits put many components together on a chip. Personal and mobile computers make systems smaller and more accessible.
+Mechanical calculators use moving parts, limiting speed. Early vacuum-tube computers use electronic circuits but require space and power; later transistor circuits reduce these needs. Integrated circuits put many components on a chip. Personal/mobile computers and networks increase access but depend on software, power and connectivity.
 
 **Do this:**
 
-1. Order these broad developments from 1 to 4.
+1. Order these broad developments by emergence, from earliest (1) to latest (4); the technologies can coexist.
 
    | Development | Order |
    | --- | --- |
@@ -52,7 +52,7 @@ Mechanical calculators use moving parts. Vacuum-tube and transistor computers us
 
 ## Part 3 – Compare measurements (about 5 minutes)
 
-Fictional historical storage examples are 10 MB, 100 MB and 1,000 MB. Growth factor = newer size ÷ older size. This table is illustrative, not a claim about specific historical machines.
+In three fictional successive systems, storage capacities are 10 MB, 100 MB and 1,000 MB (MB = megabytes). Growth factor = newer size ÷ older size. This table is illustrative, not a claim about specific historical machines.
 
 **Do this:**
 
@@ -74,7 +74,7 @@ Smaller components, improved memory and storage, software interfaces and network
 
 1. Circle a valid conclusion: More storage can hold more data · More storage always means all programs run faster.
 
-2. Discuss or reflect: why should a historical comparison include multiple measures?
+2. Explain why a comparison should include measures such as storage, speed and power use.
 
    _________________________
 
@@ -86,7 +86,7 @@ A timeline is useful when it connects each change to a capability or constraint 
 
 **Do this:**
 
-1. Draw a four-stage timeline from mechanical to electronic, integrated and networked/mobile computing. Add one capability and constraint at each stage.
+1. Draw a four-stage timeline from mechanical to early electronic, integrated-circuit and networked/mobile computing. Add one capability and constraint at each stage.
 
    ```
    +-------------------------------------------+
@@ -107,8 +107,8 @@ A timeline is useful when it connects each change to a capability or constraint 
 Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can describe major technical transitions.
-- [ ] I can compare storage and performance changes.
-- [ ] I can distinguish hardware and software innovations.
+- [ ] I can calculate storage growth factors.
+- [ ] I can distinguish technical capabilities from constraints.
 - [ ] I can analyze a historical measure.
 - [ ] I can relate technical change to design decisions.
 

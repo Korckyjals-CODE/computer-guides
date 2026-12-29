@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Formal logic** represents propositions (statements that are true or false) and connects them with operators. Validity concerns argument structure, not whether assumptions are true.
+**What you will learn:** **Formal logic** represents propositions (statements that are true or false) and connects them with operators. An argument is valid if it cannot have all true premises (starting statements) and a false conclusion at once. Validity concerns structure, not whether the premises actually hold.
 
 **Do this:**
 
@@ -33,11 +33,11 @@
 
 ## Part 2 – Connectives (about 5 minutes)
 
-Conjunction P ∧ Q is true if both are true. Disjunction P ∨ Q is true if at least one is true. Negation ¬P reverses P.
+T means true and F means false. Conjunction P ∧ Q is true if both are true. Disjunction P ∨ Q is true if at least one is true. Negation ¬P reverses P.
 
 **Do this:**
 
-1. Complete four rows.
+1. Write T or F for each expression in all four rows.
 
    | P | Q | P ∧ Q | P ∨ Q | ¬P |
    | --- | --- | --- | --- | --- |
@@ -54,7 +54,7 @@ Classical material implication P → Q is false only if P is true and Q is false
 
 **Do this:**
 
-1. Complete.
+1. Write T or F in each implication row.
 
    | P | Q | P → Q |
    | --- | --- | --- |
@@ -67,7 +67,7 @@ Classical material implication P → Q is false only if P is true and Q is false
 
 ## Part 4 – Argument forms (about 5 minutes)
 
-Modus ponens: P → Q, P, therefore Q is valid. Affirming the consequent: P → Q, Q, therefore P is not valid in general.
+Modus ponens: P → Q, P, therefore Q is valid. Affirming the consequent: P → Q, Q, therefore P is not valid in general. A counterexample is a truth assignment with true premises but false conclusion.
 
 **Do this:**
 
@@ -85,7 +85,7 @@ A sound deductive argument is valid and has true premises. Formal notation makes
 
 **Do this:**
 
-1. Draw an argument map for P → Q, P, therefore Q. Label a check for whether each premise is actually true, then illustrate why a valid form may still be unsound.
+1. Draw an argument map for modus ponens using fictional file checks: P = file passed a required check; Q = file is marked ready. Assume P → Q is a stated rule. Show P and Q and label how to check each premise; explain how a false premise makes a valid argument unsound.
 
    ```
    +-------------------------------------------+
@@ -102,7 +102,7 @@ A sound deductive argument is valid and has true premises. Formal notation makes
 Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can distinguish propositions from questions.
-- [ ] I can translate connectives.
+- [ ] I can evaluate logical connectives.
 - [ ] I can test implication truth values.
 - [ ] I can identify a valid argument form.
 - [ ] I can diagram validity and assumptions.

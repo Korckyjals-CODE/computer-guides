@@ -29,26 +29,23 @@
 
    _________________________
 
-   _________________________
-
 ---
 
 ## Part 2 – Resolve and connect (about 5 minutes)
 
-DNS resolves domain names to information such as IP addresses; IP supports addressing and forwarding. In a simplified HTTPS-over-TCP example, a browser resolves a name if needed, establishes TCP and TLS, then exchanges HTTP requests and responses.
+**DNS** (Domain Name System) resolves names to information such as IP addresses; **IP** (Internet Protocol) supports addressing and forwarding. In a simplified HTTPS-over-TCP example, a browser resolves a name if needed, establishes **TCP** (Transmission Control Protocol, reliable byte-stream transport) and **TLS** (Transport Layer Security, encryption and authenticated server identity when validated), then exchanges **HTTP** (Hypertext Transfer Protocol) requests and responses.
 
 **Do this:**
 
-1. Number the sequence (assume no cache and a new connection).
+1. Write the letters in connection order (assume no cache and a new connection): A Exchange protected HTTP messages; B Resolve domain name; C Establish TCP connection; D Establish TLS.
 
-   | Action | Number |
-   | --- | --- |
-   | Exchange protected HTTP messages | _____ |
-   | Resolve domain name | _____ |
-   | Establish TCP connection | _____ |
-   | Establish TLS | _____ |
+   _________________________
 
-2. Explain the purpose of TLS (protect data in transit and authenticate the server when validated).
+2. Explain why establishing TLS matters before exchanging private web messages.
+
+   _________________________
+
+3. Match each role to DNS, IP or TCP: name lookup / addressing and forwarding / reliable transport.
 
    _________________________
 
@@ -76,7 +73,7 @@ A fictional graph connects Client—R1, R1—R2, R2—Server, R1—R3, R3—Serv
 
 ## Part 4 – Evaluate latency (about 5 minutes)
 
-In a simplified model assume sequential per-link delay, no other delay, and independent of data size for this exercise. Route A has link delays 5, 10, 7 ms; B has 5, 15, 5 ms.
+In a simplified model assume sequential per-link delay, no other delay, and independent of data size for this exercise. A millisecond (ms) is one thousandth of a second. Route A has link delays 5, 10, 7 ms; B has 5, 15, 5 ms.
 
 **Do this:**
 
@@ -86,6 +83,7 @@ In a simplified model assume sequential per-link delay, no other delay, and inde
    | --- | --- |
    | A | _____ |
    | B | _____ |
+   | Difference | _____ |
 
 2. Explain why real response time also depends on factors skipped by the model.
 
@@ -99,7 +97,7 @@ A design proposal should include an architecture diagram, assumptions, failure c
 
 **Do this:**
 
-1. Sketch two possible routes between a client network and service network. Label client, server, routers and one failed link. Add a separate arrow from client to DNS for the name lookup.
+1. Sketch the two possible routes from Part 3 between a client network and service network. Label client, server, routers and one failed link. Add a separate arrow from client to DNS for the name lookup.
 
    ```
    +-------------------------------------------+
@@ -109,7 +107,9 @@ A design proposal should include an architecture diagram, assumptions, failure c
    +-------------------------------------------+
    ```
 
-2. Write a normal and outage test, an acceptable outcome, and one limitation.
+2. Write a normal and outage test with an acceptable outcome for each, and one limitation. Use fictional requests only.
+
+   _________________________
 
    _________________________
 
@@ -121,10 +121,10 @@ A design proposal should include an architecture diagram, assumptions, failure c
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can distinguish edge and core functions.
+- [ ] I can distinguish endpoint and router functions.
 - [ ] I can explain DNS, IP and transport roles.
 - [ ] I can trace a simplified web request.
-- [ ] I can analyze bottlenecks and redundancy.
+- [ ] I can compare route latency and reason about redundancy.
 - [ ] I can propose an architecture with measurable tests.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

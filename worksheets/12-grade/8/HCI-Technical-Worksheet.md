@@ -35,11 +35,11 @@
 
 ## Part 2 – Compare interaction modes (about 5 minutes)
 
-A user can interact through keyboard, mouse, touch or assistive technology. Every required action should have an appropriate way to be performed.
+A user can interact through keyboard, mouse, touch or assistive technology (such as a screen reader, which reads interface text aloud). Every required action should have an accessible way to be performed.
 
 **Do this:**
 
-1. Choose suitable modes.
+1. Write one suitable interaction mode for each fictional task; more than one can be valid.
 
    | Task | Interaction mode |
    | --- | --- |
@@ -51,7 +51,7 @@ A user can interact through keyboard, mouse, touch or assistive technology. Ever
 
 ## Part 3 – Measure task performance (about 5 minutes)
 
-A fictional test records five task times for interface A: 10, 12, 8, 11, 9 seconds. Interface B times are 16, 14, 15, 13, 17. Mean = sum ÷ count.
+A fictional test uses the same task, comparable conditions and five successful attempts per interface. Interface A times: 10, 12, 8, 11, 9 seconds. Interface B times: 16, 14, 15, 13, 17. Mean = sum ÷ count.
 
 **Do this:**
 
@@ -70,18 +70,18 @@ A fictional test records five task times for interface A: 10, 12, 8, 11, 9 secon
 
 ## Part 4 – Check human factors (about 5 minutes)
 
-Speed alone is not enough. Visual contrast, mental effort, error recovery, focus order and accessibility also matter.
+Speed alone is not enough. Visual contrast helps text stand out from background; focus order is the sequence of controls reached by keyboard. Error recovery helps users correct mistakes; mental effort and accessibility also matter.
 
 **Do this:**
 
-1. Write two test cases that check access or recovery.
+1. For fictional interfaces, write two test cases with a specific action and observable expected result (e.g., keyboard navigation or correcting input).
 
    | Test | Expected outcome |
    | --- | --- |
    | _____ | _____ |
    | _____ | _____ |
 
-2. Discuss or reflect: Why should the same goal be tested with different users?
+2. Explain why the same goal should be tested with users who have different access needs.
 
    _________________________
 
@@ -93,7 +93,7 @@ A study defines tasks, measures, test users and limitations. It should protect p
 
 **Do this:**
 
-1. Draw a study plan for two fictional interfaces, with task, measures, access check and review.
+1. Draw a paper study plan for two fictional library-search interfaces using a common task, comparable conditions, diverse access needs, measures and review. Use only synthetic examples; do not conduct a real study.
 
    ```
    +-------------------------------------------+
@@ -113,7 +113,7 @@ A study defines tasks, measures, test users and limitations. It should protect p
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can define HCI.
+- [ ] I can identify HCI questions.
 - [ ] I can identify interaction modes.
 - [ ] I can measure task efficiency.
 - [ ] I can test accessible interactions.

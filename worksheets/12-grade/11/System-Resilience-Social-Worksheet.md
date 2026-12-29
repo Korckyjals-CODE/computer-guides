@@ -19,7 +19,7 @@ _________________________
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Technical resilience fails without **people, policy, and trust** . Outages create stress, unequal impact, and pressure to hide problems. In this worksheet you will examine communication, equity, drills, and ethical priorities when systems are under stress.
+**What you will learn:** **System resilience** is the ability to continue essential functions during disruption and recover afterward. It depends on **people, policy, and trust**. Outages create stress, unequal impact, and pressure to hide problems. In this worksheet you will examine communication, equity, drills, and ethical priorities when systems are under stress.
 
 **Do this:**
 
@@ -30,7 +30,7 @@ _________________________
 
 ## Part 2 – People as part of the resilient system (about 5 minutes)
 
-Operators, teachers, students, and vendors are part of the system. Unclear roles, blame culture, or missing runbooks turn a small failure into chaos. Resilience includes knowing **who decides** , **who communicates** , and **who can escalate** .
+Operators, teachers, students, and vendors are part of the system. Unclear roles, blame culture, or missing runbooks (documented response steps) turn a small failure into chaos. Resilience includes knowing **who decides**, **who communicates**, and **who can escalate**.
 
 **Real-life scenario:** The learning platform fails during finals week. IT knows a workaround. Teachers are not told for three hours. Students flood social media with rumors that grades were deleted.
 
@@ -39,7 +39,7 @@ Operators, teachers, students, and vendors are part of the system. Unclear roles
 _________________________
 _________________________
 
-**Do this:** Assign each need to a role: **IT** , **School leadership** , or **Teachers/students** (best primary owner).
+**Do this:** Assign each need to a role: **IT**, **School leadership**, or **Teachers/students** (best primary owner).
 
 | Need during an outage | Primary owner |
 | --- | --- |
@@ -49,7 +49,7 @@ _________________________
 
 ## Part 3 – Equity under stress (about 5 minutes)
 
-Disruptions hit unevenly: limited home bandwidth, shared devices, disability accommodations, or rigid timed assessments. A resilient organization plans **fair alternatives** , not only technical failover.
+Disruptions hit unevenly: limited home bandwidth, shared devices, disability accommodations, or rigid timed assessments. A resilient organization plans **fair alternatives**, not only switching to a standby technical service.
 
 **Real-life scenario:** Online exam software fails. Students with mobile data finish; others cannot. Leadership insists “the window was the same for everyone,” refusing extensions.
 
@@ -60,18 +60,18 @@ _________________________
 
 **Do this:** List two groups who may need extra support during a school-wide tech outage.
 
-1. _________________________
-2. _________________________
+Group 1: _________________________
+Group 2: _________________________
 
 ## Part 4 – Drills, transparency, and ethical trade-offs (about 5 minutes)
 
-**Drills** (tabletops, restore tests) build muscle memory. **Transparency** about known risks builds trust—hiding fragility to protect image often worsens harm. Organizations also face trade-offs: spend on resilience vs other needs; disclose vs over-alarm.
+**Drills** (practice scenarios and backup restore tests) help teams rehearse recovery. **Transparency** about known risks builds trust—hiding fragility to protect image often worsens harm. Organizations also face trade-offs: spend on resilience vs other needs; disclose vs over-alarm.
 
-**Real-life scenario:** An audit finds untested backups. Leadership delays telling the community until “after the open house,” hoping nothing fails. A ransomware event hits the next week.
+**Real-life scenario:** In a fictional school, an audit finds backups have not been tested. Staff arrange a safe restore test, keep existing records protected, and plan an update tomorrow. No data loss has been confirmed.
 
 **Do this:**
 
-1. **Draft 2–3 sentences** of an honest (non-panic) community update when a critical resilience gap is found.
+1. **Draft 2–3 sentences** of an honest (non-panic) community update for this school. State the confirmed gap, planned action and next update; avoid sensitive technical details.
 _________________________
 _________________________
 _________________________
@@ -88,7 +88,10 @@ A community resilience board connects essential needs with fair recovery priorit
 1. **Sketch a four-box board** for outage readiness: Technical controls · Roles & communication · Equity supports · Drill / learn cycle.
 
 ```
-(Draw here / Dibuja aquí)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 2. **Explain** why leaving any one box empty weakens the whole plan.
@@ -99,11 +102,11 @@ _________________________
 
 **Checklist.** Put a ✓ in the box when it is true for you.
 
-- □ I see **people and process** as part of system resilience.
-- □ I can assign clear roles during an outage.
-- □ I can explain why outages create **unequal** impacts.
-- □ I can argue for drills and honest communication.
-- □ I can outline a community resilience board spanning tech and social factors.
+- [ ] I see **people and process** as part of system resilience.
+- [ ] I can assign clear roles during an outage.
+- [ ] I can explain why outages create **unequal** impacts.
+- [ ] I can argue for drills and honest communication.
+- [ ] I can outline a community resilience board spanning tech and social factors.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

@@ -39,7 +39,22 @@
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
       @page { size: letter; margin: 0.5in; }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:22px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:42%}td:has(.fill-line) .fill-line{min-height:22px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}table{font-size:13px;table-layout:auto}th,td{padding:3px;overflow-wrap:normal;word-break:normal}th{min-width:42px}td:has(.fill-line){min-width:40px}}
+</style>
 </head>
 <body>
 
@@ -64,7 +79,7 @@
 
 <div class="part">
 <h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2>
-<p><strong>What you will learn:</strong> Design systems shape the experience of millions of people. They carry values: <strong>accessibility</strong>, <strong>inclusion</strong>, <strong>brand voice</strong>, and <strong>collaboration</strong> across teams. Who decides, and who is included, matters.</p>
+<p><strong>What you will learn:</strong> A <strong>design system</strong> is a shared collection of reusable interface parts and design rules. It can shape many people’s experiences. It carries values: <strong>accessibility</strong>, <strong>inclusion</strong>, <strong>brand voice</strong>, and <strong>collaboration</strong> across teams. Who decides, and who is included, matters.</p>
 <p><strong>Do this:</strong></p>
 <ol>
 <li><strong>Write</strong> one value a company might want its design system to express.<br><span class="fill-line"></span></li>
@@ -73,7 +88,7 @@
 </div>
 <div class="part">
 <h2>Part 2 – Accessibility built in <span class="time">(about 5 minutes)</span></h2>
-<p>If a component is accessible, every product using it inherits that benefit. If it is not, the barrier spreads everywhere.</p>
+<p>Accessible components can support access across products when implemented correctly. Each complete product still needs accessibility checks; an inaccessible component may spread barriers.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> A button component includes keyboard focus and sufficient contrast by default.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> Why is it efficient to fix accessibility once, in the system?</p>
 <p><span class="fill-line"></span></p>
@@ -81,17 +96,17 @@
 <table>
 <thead><tr><th>Practice</th><th>Effect</th></tr></thead>
 <tbody>
-<tr><td>Contrast checked in tokens</td><td>Inclusive · Exclusionary</td></tr>
+<tr><td>Contrast checked for shared color values</td><td>Inclusive · Exclusionary</td></tr>
 <tr><td>Components work with a keyboard</td><td>Inclusive · Exclusionary</td></tr>
-<tr><td>Icons with no text alternative</td><td>Inclusive · Exclusionary</td></tr>
-<tr><td>Only English labels</td><td>Inclusive · Exclusionary</td></tr>
+<tr><td>Action icons without accessible labels</td><td>Inclusive · Exclusionary</td></tr>
+<tr><td>Only English labels on an app for a multilingual audience</td><td>Inclusive · Exclusionary</td></tr>
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Collaboration and ownership <span class="time">(about 5 minutes)</span></h2>
 <p>Design systems need designers, engineers, writers, and users to work together. Clear ownership prevents neglect and conflict.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> Engineers say the system slows them; designers say it is ignored. A shared roadmap helps.</div>
+<div class="scenario-box"><strong>Real-life scenario:</strong> Engineers say the system slows them; designers say it is ignored. A shared <strong>roadmap</strong> (planned changes and priorities) helps. Office hours offer guidance, feedback forms gather suggestions, and credit recognizes contributors.</div>
 <p><strong>Critical thinking:</strong> How can a team make contribution welcoming?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Word bank:</strong> <em>Roadmap</em> · <em>Office hours</em> · <em>Feedback form</em> · <em>Credit</em></p>
@@ -99,8 +114,8 @@
 <table>
 <thead><tr><th>Problem</th><th>Practice</th></tr></thead>
 <tbody>
-<tr><td>Teams do not know the roadmap</td><td><span class="fill-line"></span></td></tr>
-<tr><td>Contributors feel ignored</td><td><span class="fill-line"></span></td></tr>
+<tr><td>Teams do not know what changes are planned next</td><td><span class="fill-line"></span></td></tr>
+<tr><td>Contributors’ approved work is not acknowledged</td><td><span class="fill-line"></span></td></tr>
 <tr><td>People need guidance</td><td><span class="fill-line"></span></td></tr>
 </tbody>
 </table>
@@ -108,7 +123,7 @@
 <div class="part">
 <h2>Part 4 – Culture and inclusion <span class="time">(about 5 minutes)</span></h2>
 <p>Names, icons, examples, and imagery can include or exclude cultures and genders. Inclusive language matters.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> An example form requires a gender choice with two options. Users complain.</div>
+<div class="scenario-box"><strong>Real-life scenario:</strong> A library signup form requires a gender choice even though this service does not need that information. Users raise privacy concerns.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> How could the design be more respectful?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong></p>
@@ -117,7 +132,7 @@
 <li><strong>Circle</strong> the inclusive choice: Flexible, optional fields · Forced narrow categories</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – Values poster <span class="time">(about 5 minutes)</span></h2>
 <p>A shared design system can make inclusive decisions reusable across many products.</p>
 <p><strong>Do this:</strong> Draw a poster of three values your design system will protect.</p>

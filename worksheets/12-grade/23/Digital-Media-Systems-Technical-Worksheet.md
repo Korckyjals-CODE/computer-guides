@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A digital **media system** may combine creation tools, ingestion, encoding, storage, metadata, distribution and playback. Different components can fail independently. A model should specify assumptions and boundaries.
+**What you will learn:** A digital **media system** may combine creation tools, ingestion (accepting and validating source files), encoding (representing media in a file format), storage, metadata (data about files), distribution and playback. Different components can fail independently. A model should specify assumptions and boundaries.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Represent sources and derivatives (about 5 minutes)
 
-A source is the original media; a derivative is a processed copy for a particular purpose. Metadata can identify format, duration, version and authorized use. A catalog references files and their relevant metadata.
+A **source** is the original media; a **derivative** is a processed copy for a particular purpose. Metadata can identify format, duration, version and authorized use. A catalog references files and their relevant metadata.
 
 **Do this:**
 
@@ -54,11 +54,13 @@ A source is the original media; a derivative is a processed copy for a particula
 
 ## Part 3 – Calculate delivery demand (about 5 minutes)
 
-Assume 20 simultaneous viewers each receive one constant 3 Mb/s stream; 10 others use constant 1 Mb/s streams. Ignore overhead. Aggregate demand is the sum of rates.
+Assume 20 simultaneous viewers each receive one constant 3 Mb/s stream; 10 others use constant 1 Mb/s streams. Mb/s means megabits per second. Ignore overhead (extra data needed for delivery). Aggregate demand is the sum of rates.
 
 **Do this:**
 
 1. Calculate each group's demand and total Mb/s.
+
+   _________________________
 
    _________________________
 
@@ -72,7 +74,7 @@ Assume 20 simultaneous viewers each receive one constant 3 Mb/s stream; 10 other
 
 ## Part 4 – Analyze dependencies (about 5 minutes)
 
-Two media servers can provide redundancy but may share the same storage or authentication service. A failure of a shared dependency may interrupt both. A cached authorized copy may serve limited requests while a source is offline.
+Two media servers can provide **redundancy** (a working alternative to one failing component) but may share the same storage or authentication service. A failure of a shared dependency may interrupt both. A cached authorized copy may serve limited requests while a source is offline.
 
 **Do this:**
 
@@ -92,7 +94,7 @@ Specify source protection, derivative generation, catalog, distribution, user ac
 
 **Do this:**
 
-1. Draw a system with source store, encoder, derivative store, authorized delivery and player. Add an alternative distribution path and a review checkpoint.
+1. Draw a system with source store, encoder, derivative store, authorized delivery and player. Add a catalog linked to the files, an alternative authorized distribution path and a review checkpoint.
 
    ```
    +-------------------------------------------+
@@ -103,6 +105,8 @@ Specify source protection, derivative generation, catalog, distribution, user ac
    ```
 
 2. Define one load-test threshold, one content check and a fallback condition.
+
+   _________________________
 
    _________________________
 

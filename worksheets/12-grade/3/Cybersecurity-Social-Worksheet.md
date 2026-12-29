@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Cybersecurity supports privacy, trust and continuity of education and services. Decisions about safeguards affect people, time, accessibility and cost. Good policies consider both protection and the needs of legitimate users.
+**What you will learn:** Cybersecurity protects information and systems from unauthorized access, changes and disruption. It supports privacy, trust and continuity of education and services. Decisions about safeguards affect people, time, accessibility and cost. Good policies consider both protection and the needs of legitimate users.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Analyze consequences (about 5 minutes)
 
-A fictional school service becomes unavailable. Staff may need paper alternatives; students may lose access to tasks, and support teams need accurate reports.
+A fictional school service for assignments becomes unavailable; the cause is unknown. Staff may need paper alternatives; students may lose access to tasks, and support teams need accurate reports.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ A fictional school service becomes unavailable. Staff may need paper alternative
 
 ## Part 3 – Compare policy options (about 5 minutes)
 
-Fictional policy A requires an additional login check; B uses the same check plus approved account recovery assistance. B may support more users while retaining protection.
+Fictional policy A requires an additional identity check at login; B uses the same check plus approved, identity-verified account recovery assistance. B may support more users while retaining protection.
 
 **Do this:**
 
@@ -70,9 +70,9 @@ During a security incident, avoid speculation and exposing private records. Info
 
 **Do this:**
 
-1. Circle a suitable report: State observed disruption and known next steps · Publish unverified accusations and records.
+1. Circle a suitable report: The assignment service is unavailable; cause unknown; use the approved paper route · A named student caused the outage (no evidence).
 
-2. Discuss or reflect: why does clear communication support trust even when recovery is incomplete?
+2. Explain why clear communication supports trust even when recovery is incomplete.
 
    _________________________
 
@@ -94,7 +94,9 @@ A good policy defines assets, risks, safeguards, responsibilities, accessible re
    +-------------------------------------------+
    ```
 
-2. Write one measure of protection and one of legitimate access.
+2. Write one measure of protection and one of legitimate access (e.g., authorized recovery success rate).
+
+   _________________________
 
    _________________________
 

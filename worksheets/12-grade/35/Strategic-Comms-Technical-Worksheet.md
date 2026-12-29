@@ -1,4 +1,4 @@
-# Strategic comms: Technical Worksheet
+# Strategic communication: Technical Worksheet
 
 **Grade 12 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
@@ -88,7 +88,7 @@ A communication strategy should include an objective, audience, message, channel
 
 **Do this:**
 
-1. Sketch a plan for a fictional open-day invitation using these six elements.
+1. Sketch a plan for the recycling project’s open-day invitation using the six elements. Match each audience to its relevant message and approved channel; avoid exposing private responses.
 
    ```
    +-------------------------------------+
@@ -118,4 +118,4 @@ When all boxes are checked, you have reviewed the main ideas from this worksheet
 
 ---
 
-*Worksheet on Strategic comms (Technical). Central topic: Strategic comms. Main technology area: Strategic communication planning and measurement.*
+*Worksheet on Strategic communication (Technical). Central topic: Strategic communication. Main technology area: Strategic communication planning and measurement.*

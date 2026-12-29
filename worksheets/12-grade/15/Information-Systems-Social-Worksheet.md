@@ -1,12 +1,12 @@
 # Information Systems: Social Worksheet
 
-**Grade 12 · Worksheet · About 25 minutes**  
+**Grade 12 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Information systems shape society: they affect jobs, privacy, access and power. Designers and users share responsibility for **ethical**, **inclusive** and **sustainable** systems.
+**What you will learn:** An **information system** combines people, procedures, data and technology to support tasks and decisions. Information systems shape society: they affect jobs, privacy, access and power. Designers and users share responsibility for **ethical**, **inclusive** and **sustainable** systems.
 
 **Do this:**
 
@@ -37,7 +37,7 @@
 
 If a government service exists only online, people without internet or devices may be excluded. This is the **digital divide**.
 
-**Real-life scenario:** An office moves all procedures online. Elders and rural families struggle.
+**Real-life scenario:** An office moves all procedures online. Some users without reliable internet or accessible devices struggle.
 
 **Discuss with a partner or reflect in writing:** What can the organization do?
 
@@ -92,6 +92,8 @@ _________________________________________
 
    _________________________
 
+   _________________________
+
 2. **Circle** the responsible action: Offer retraining · Surprise layoffs
 
 ---
@@ -103,7 +105,10 @@ Information systems should protect personal information and help people make inf
 **Do this:** Draw a map showing how an information system touches users, workers and community.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Mark one risk and one benefit.

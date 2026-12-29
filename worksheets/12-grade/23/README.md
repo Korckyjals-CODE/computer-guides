@@ -14,7 +14,7 @@
 ### Social
 - I can analyze stakeholder impacts.
 - I can distinguish permission from technical access.
-- I can evaluate quality and accessibility measures.
+- I can compare measured access rates and explain their limits.
 - I can reason about retention and privacy.
 - I can recommend an accountable media service.
 

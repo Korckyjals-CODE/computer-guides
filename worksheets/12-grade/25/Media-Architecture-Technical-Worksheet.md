@@ -51,7 +51,7 @@ A device can process media locally, or send it to a service. Local processing ca
 
 ## Part 3 – Size an architecture (about 5 minutes)
 
-A queue holds jobs waiting for processing. If 18 jobs arrive each minute and a service completes 12, the queue grows by 6 per minute. Parallel independent workers add their capacities when no other bottleneck limits them.
+A queue holds jobs waiting for processing. If 18 jobs arrive each minute and a busy worker completes 12, the waiting queue grows by 6 per minute. Treat arrivals and completions as continuous rates in this model. Parallel independent workers add their capacities when no other bottleneck limits them.
 
 **Real-life scenario:** A fictional animation service processes identical tasks continuously; ignore startup effects.
 
@@ -71,7 +71,7 @@ A queue holds jobs waiting for processing. If 18 jobs arrive each minute and a s
 
 ## Part 4 – Separate services and recovery (about 5 minutes)
 
-A durable source store, a processing queue and output delivery serve different roles. Services should handle retry without confusing incomplete outputs with valid results.
+A durable source store, a processing queue and output delivery serve different roles. Services should handle retry without confusing incomplete outputs with valid results. Use a stable job ID, incomplete/pending status, verify a completed output before publishing, and enforce one approved final record per job ID.
 
 **Real-life scenario:** A worker stops halfway through converting a training video.
 
@@ -93,7 +93,7 @@ Architecture decisions relate constraints to components. Mark data flows, queue 
 
 **Do this:**
 
-1. Sketch a capture → queue → worker → verified output → viewer design. Add a retry route and a source store.
+1. Sketch a capture → queue → worker → verified output → viewer design. Add a retry route, source store and a gate that publishes only verified complete output.
 
    ```
    +-------------------------------------+

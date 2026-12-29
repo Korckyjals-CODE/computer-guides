@@ -1,4 +1,4 @@
-# Org design: Technical Worksheet
+# Organizational design: Technical Worksheet
 
 **Grade 12 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
@@ -67,7 +67,7 @@ A fictional team handles 24 requests. Group A handles 15; group B handles 9. **W
 
 ## Part 4 – Review coordination (about 5 minutes)
 
-A **handoff** transfers responsibility or information to another role. Receipt alone does not establish comprehension or acceptance.
+A **handoff** transfers responsibility or information to another role. Receipt alone does not establish comprehension or acceptance. A handoff record specifies the request ID, status, next owner and due date; the receiver confirms the assignment.
 
 **Do this:**
 
@@ -117,4 +117,4 @@ When all boxes are checked, you have reviewed the main ideas from this worksheet
 
 ---
 
-*Worksheet on Org design (Technical). Central topic: Org design. Main technology area: Organizational design and role-based workflows.*
+*Worksheet on Organizational design (Technical). Central topic: Organizational design. Main technology area: Organizational design and role-based workflows.*

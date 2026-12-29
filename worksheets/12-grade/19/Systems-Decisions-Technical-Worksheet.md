@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **system** is a group of connected components that work toward a goal. A decision about one component can affect other parts, so evaluate dependencies and feedback, not just local improvements.
+**What you will learn:** A **system** is a group of connected components that work toward a goal. A decision about one component can affect others. A **dependency** is a relationship where one component needs another to work.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ A school information system has a user interface, network, data storage and auth
 
 ## Part 3 – Compare system costs (about 5 minutes)
 
-A team has 9 fictional budget points. Four independent improvements cost A=4, B=5, C=3, D=6 and offer benefits A=6, B=8, C=4, D=9. Choose a feasible pair with maximum combined benefit.
+A team has 9 fictional budget points. Four independent improvements cost A=4, B=5, C=3, D=6 and offer benefits A=6, B=8, C=4, D=9. Assume costs and benefits add; choose exactly two with maximum combined benefit within the budget.
 
 **Do this:**
 
@@ -110,7 +110,7 @@ A system-level recommendation identifies objectives, dependencies, constraints, 
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can define a system boundary.
+- [ ] I can identify a system and its components.
 - [ ] I can trace dependencies.
 - [ ] I can compare system-level effects.
 - [ ] I can test a constraint.

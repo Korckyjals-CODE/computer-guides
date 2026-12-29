@@ -15,7 +15,7 @@
 - I can consider stakeholder interests.
 - I can distinguish privacy from surveillance.
 - I can identify proportional controls.
-- I can evaluate an exception process.
+- I can set criteria for a secure alternative.
 - I can write a defensible policy.
 
 ## Files

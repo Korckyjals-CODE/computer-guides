@@ -43,7 +43,7 @@ A platform can receive a listing from a provider, show it to a user and record a
 
 **Do this:**
 
-1. Match each operation to Listing, Request or Confirmation.
+1. Write L (listing), R (request) or C (confirmation) for each operation.
 
 ---
 
@@ -86,7 +86,7 @@ A **network effect** occurs when the usefulness of a platform changes as partici
 
 ## Part 5 – Sketch a platform structure (about 5 minutes)
 
-A model can show the participating groups, matching process, confirmation record, revenue source and support route. Include checks for inconsistent availability.
+A model can show the participating groups, matching process, confirmation record, revenue source and support route. Check availability and reserve the exact item in the same official record as one indivisible operation before confirming, so simultaneous requests cannot reserve the same item for the same time.
 
 **Do this:**
 
@@ -100,7 +100,9 @@ A model can show the participating groups, matching process, confirmation record
    +-------------------------------------+
    ```
 
-2. Write one safeguard to avoid showing an unavailable item as available.
+2. Write one safeguard against an unavailable item being offered or reserved, and one test of simultaneous requests.
+
+   _________________________
 
    _________________________
 

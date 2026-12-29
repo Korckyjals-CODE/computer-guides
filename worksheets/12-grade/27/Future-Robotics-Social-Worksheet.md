@@ -57,7 +57,7 @@ A new system may succeed in some conditions and fail in others. Considering seve
 
 ## Part 3 – Consider life-cycle impacts (about 5 minutes)
 
-A robot’s impact includes materials, energy, repair and end-of-life handling. A long service life with accessible repair may reduce waste compared with frequent replacement.
+A robot’s **life-cycle impact** includes materials, energy, repair and end-of-life handling. A long service life with accessible repair may reduce waste compared with frequent replacement.
 
 | Option | Expected service life (years) | Repair parts available |
 | --- | --- | --- |
@@ -94,7 +94,7 @@ A review can consider accessibility, safety, privacy, repair, energy and the peo
 
 **Do this:**
 
-1. Draw a decision process with a community needs check, technical evidence, impact review and a feedback route.
+1. Draw a decision process with a community needs check, technical evidence, impact review and a voluntary feedback route with permission for its intended use and audience, without unnecessary personal data.
 
    ```
    +-------------------------------------+

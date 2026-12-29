@@ -71,7 +71,7 @@ An observed test result describes what happened under stated conditions. A judgm
 
 ## Part 4 – Consider reporting and privacy (about 5 minutes)
 
-Reviews can use feedback to identify barriers, but should collect only necessary data. Explain the purpose, limit access and provide a way for people to question a decision.
+Reviews can use feedback to identify barriers, but should collect only necessary data. Explain the purpose and intended audience, obtain consent for voluntary feedback, limit access and provide a way for people to question a decision. Do not request passwords or verification codes.
 
 **Do this:**
 
@@ -91,7 +91,7 @@ A responsible evaluation connects safeguards to user needs, measured results, pr
 
 **Do this:**
 
-1. Draw an evaluation process with user input, evidence, review, corrective action and a feedback loop.
+1. Draw an evaluation process for the fictional archive sign-in policy with user input, evidence, review, corrective action and a feedback loop.
 
    ```
    +-------------------------------------+

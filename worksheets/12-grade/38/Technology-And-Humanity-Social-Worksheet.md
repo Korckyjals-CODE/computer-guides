@@ -83,7 +83,7 @@ A tool can automate routine steps while leaving important judgments and appeals 
 
 ## Part 5 – Plan an inclusive technology policy (about 5 minutes)
 
-A policy should include accessible alternatives, privacy, voluntary choices where possible, and a way to correct errors.
+A policy should include accessible alternatives, privacy, voluntary choices where possible, and a way to correct errors. Ask permission before collecting feedback, explain purpose and audience, collect only needed information and limit access to relevant private records.
 
 **Do this:**
 

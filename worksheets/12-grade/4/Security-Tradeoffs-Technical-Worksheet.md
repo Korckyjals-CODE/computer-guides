@@ -21,11 +21,11 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Security engineering balances **confidentiality, integrity and availability** with usability, cost and other constraints. A stronger control can have disadvantages.
+**What you will learn:** Security engineering balances **confidentiality** (limit unauthorized disclosure), **integrity** (accurate, authorized changes), and **availability** (authorized access when needed) with usability and cost. A stronger control can have disadvantages.
 
 **Do this:**
 
-1. Explain why restricting every user from accessing a resource protects confidentiality but harms availability.
+1. Explain why denying every user access may reduce disclosure through that access route but harm availability.
 
    _________________________
 
@@ -35,11 +35,11 @@
 
 ## Part 2 – Compare options (about 5 minutes)
 
-A fictional policy rates security benefit and usability cost on a 1–5 scale. Net score = benefit − cost. This is illustrative, not an objective measure.
+In a fictional document system, candidate policies already meet mandatory safety and privacy requirements. A uses extra checks at every request; B extra checks for sensitive changes; C shorter session times. Estimated security benefit and usability burden are rated 1–5 (higher = more). Net score = benefit − cost; higher net is preferred in this model, not proof of real quality.
 
 **Do this:**
 
-1. Compute scores and compare.
+1. Compute each net score and state the highest-scoring option.
 
    | Option | Benefit | Cost | Net |
    | --- | --- | --- | --- |
@@ -51,11 +51,13 @@ A fictional policy rates security benefit and usability cost on a 1–5 scale. N
 
 ## Part 3 – Challenge assumptions (about 5 minutes)
 
-Weights encode priorities. If security counts twice, score = 2× benefit − cost. Different assumptions may change a ranking.
+Weights express priorities. If security benefit counts twice, score = 2× benefit − cost. Different assumptions may change a ranking; ties remain possible.
 
 **Do this:**
 
 1. Recompute A, B and C with the new score. Which ranking changes, if any?
+
+   _________________________
 
    _________________________
 
@@ -69,7 +71,11 @@ Defense in depth combines different safeguards: account verification, role restr
 
 **Do this:**
 
-1. Map each control to an objective. Explain why there is no single perfect safeguard.
+1. Match account verification, role restrictions, backups and monitoring to a protective purpose. Explain why combining controls matters.
+
+   _________________________
+
+   _________________________
 
    _________________________
 
@@ -83,7 +89,7 @@ A good recommendation states goals, limits, evidence and likely adverse effects.
 
 **Do this:**
 
-1. Draw a decision chart with two candidate policies, evaluation criteria, mitigation and one remaining risk.
+1. Draw a decision chart comparing two candidates from Part 2: criteria, scores, a way to reduce one burden without weakening mandatory safeguards, remaining risk and a conditional choice.
 
    ```
    +-------------------------------------------+

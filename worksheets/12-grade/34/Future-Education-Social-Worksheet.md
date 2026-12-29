@@ -33,7 +33,7 @@
 
 ## Part 2 – Consider inclusion (about 5 minutes)
 
-A fictional school tries a digital tutor. Some learners need larger text, more time or a non-digital alternative.
+A fictional school tries a digital tutor. Some learners need larger text, more time or a non-digital alternative. An **accommodation** is an adjustment that helps a person participate.
 
 | Need | Accommodation |
 | --- | --- |
@@ -83,7 +83,7 @@ A **human review** process lets authorized people consider context and correct p
 
 ## Part 5 – Plan a fair transition (about 5 minutes)
 
-A future education plan should involve students, teachers and families, test effects and provide accessible alternatives.
+A future education plan should involve students, teachers and families, test effects and provide accessible alternatives. Ask permission before gathering feedback, explain its purpose and audience, and collect only needed information.
 
 **Do this:**
 

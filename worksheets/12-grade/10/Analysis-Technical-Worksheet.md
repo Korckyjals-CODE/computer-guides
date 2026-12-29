@@ -35,7 +35,7 @@
 
 ## Part 2 – Calculate comparable rates (about 5 minutes)
 
-In a fictional trial, method A has 18 successes among 30 attempts; method B has 14 among 20. Completion rate = success ÷ attempts × 100.
+In a fictional trial of two ways to find a library resource, A has 18 successes among 30 attempts; B has 14 among 20. Success means finding the correct resource. Task conditions are intended to be comparable. Completion rate = success ÷ attempts × 100.
 
 **Do this:**
 
@@ -54,7 +54,7 @@ In a fictional trial, method A has 18 successes among 30 attempts; method B has 
 
 ## Part 3 – Compare variability (about 5 minutes)
 
-Trial times in seconds: A = 3, 4, 5; B = 1, 4, 7. Mean = sum ÷ count; range = maximum − minimum.
+In a separate small timing sample of successful comparable tasks, times in seconds: A = 3, 4, 5; B = 1, 4, 7. Mean = sum ÷ count; range = maximum − minimum.
 
 **Do this:**
 
@@ -65,7 +65,7 @@ Trial times in seconds: A = 3, 4, 5; B = 1, 4, 7. Mean = sum ÷ count; range = m
    | A | _____ | _____ |
    | B | _____ | _____ |
 
-2. Which is more consistent in this sample?
+2. Which has the smaller range (more consistent by this measure) in this sample?
 
    _________________________
 
@@ -73,7 +73,7 @@ Trial times in seconds: A = 3, 4, 5; B = 1, 4, 7. Mean = sum ÷ count; range = m
 
 ## Part 4 – Examine causation (about 5 minutes)
 
-If a new method and higher completion occur together, other factors may also differ (task, users or access). A controlled, comparable test can improve evidence.
+Correlation means two variables vary together; it does not establish that one causes the other. If a new method and higher completion occur together, other factors may differ. A confounding factor is another difference (such as user experience or access) that could help explain the result. A controlled, comparable test can improve evidence. A denominator is the total number of attempts used in a rate.
 
 **Do this:**
 
@@ -81,7 +81,7 @@ If a new method and higher completion occur together, other factors may also dif
 
    _________________________
 
-2. Discuss or reflect: Why should the denominator be reported with a percentage?
+2. Explain why the denominator should be reported with a percentage.
 
    _________________________
 
@@ -93,7 +93,7 @@ A good analysis states question, measures, evidence, limits and a next step. Avo
 
 **Do this:**
 
-1. Sketch a short analysis page with the two completion rates and time variability.
+1. Sketch a short analysis report with both completion rates and counts, plus the separate timing sample means and ranges. If using bars, use a common scale beginning at zero.
 
    ```
    +-------------------------------------------+
@@ -103,7 +103,9 @@ A good analysis states question, measures, evidence, limits and a next step. Avo
    +-------------------------------------------+
    ```
 
-2. Write one evidence-based conclusion and one limitation.
+2. Write one evidence-based conclusion and one limitation; do not combine the timing sample with the full completion trial.
+
+   _________________________
 
    _________________________
 
@@ -115,7 +117,7 @@ Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can define a question.
 - [ ] I can calculate a rate.
-- [ ] I can compare distributions.
+- [ ] I can compare mean and range.
 - [ ] I can distinguish correlation and causation.
 - [ ] I can communicate limitations.
 

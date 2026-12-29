@@ -6,7 +6,7 @@
 
 ### Technical
 - I can distinguish propositions from questions.
-- I can translate connectives.
+- I can evaluate logical connectives.
 - I can test implication truth values.
 - I can identify a valid argument form.
 - I can diagram validity and assumptions.

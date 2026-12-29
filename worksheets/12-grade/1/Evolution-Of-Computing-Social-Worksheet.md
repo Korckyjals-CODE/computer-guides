@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Changes in computing have altered work, communication, education and access to services. New capabilities do not automatically benefit everyone equally. Analyze both the technology and the social context.
+**What you will learn:** Changes in computing have altered work, communication, education and access to services. New capabilities do not automatically benefit everyone equally. Adoption means the use of a technology by people or organizations. Analyze both the technology and the social context.
 
 **Do this:**
 
@@ -41,7 +41,7 @@ Early computing often served specialized organizations. Personal computers made 
 
 1. Give one opportunity and concern for each transition.
 
-   | Transition | Opportunity | Concern |
+   | Transition | Benefit | Concern |
    | --- | --- | --- |
    | Specialized to personal computing | _____ | _____ |
    | Personal to networked computing | _____ | _____ |
@@ -51,7 +51,7 @@ Early computing often served specialized organizations. Personal computers made 
 
 ## Part 3 – Use illustrative data (about 5 minutes)
 
-A fictional community had 30 of 100 households using a shared digital service in year A and 65 of 100 in year B. These are illustrative values, not actual historical evidence.
+A fictional community had 30 of 100 households using the same digital service in year A and 65 of 100 in year B. Adoption rate = households using service ÷ total × 100. Change in percentage points = later percentage minus earlier percentage. These are illustrative values, not actual historical evidence.
 
 **Do this:**
 
@@ -73,7 +73,7 @@ An online service can reduce travel for some people, yet create barriers for tho
 
 1. Circle an inclusive practice: Offer assisted and offline access · Remove all alternatives immediately.
 
-2. Discuss or reflect: why does increased adoption not prove that all users benefit?
+2. Explain why increased adoption does not prove that all users benefit.
 
    _________________________
 
@@ -85,7 +85,7 @@ A responsible transition preserves essential services, offers training and check
 
 **Do this:**
 
-1. Draw a transition timeline for a fictional community service, including pilot, support, safeguards and review.
+1. Draw a transition timeline for a fictional library changing from paper-only to a digital catalog; include a small trial (pilot), assisted access, privacy safeguards and review.
 
    ```
    +-------------------------------------------+
@@ -105,7 +105,7 @@ A responsible transition preserves essential services, offers training and check
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can compare computer adoption across eras.
+- [ ] I can compare social opportunities and concerns across transitions.
 - [ ] I can identify societal benefits and risks.
 - [ ] I can interpret an illustrative adoption rate.
 - [ ] I can consider uneven access.

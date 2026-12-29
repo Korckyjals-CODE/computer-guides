@@ -87,7 +87,7 @@ Automatic processing can save time, but incorrect records and inaccessible tools
 
 ## Part 5 – Create an impact recommendation (about 5 minutes)
 
-An accountable recommendation includes expected benefit, possible barrier, privacy safeguard, feedback route and review criterion.
+An accountable recommendation includes expected benefit, possible barrier, privacy safeguard, feedback route and review criterion. Ask permission before collecting comments; explain purpose and audience and collect only needed data.
 
 **Do this:**
 

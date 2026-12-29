@@ -1,4 +1,4 @@
-# Strategic comms – Grade 12, Week 35
+# Strategic communication – Grade 12, Week 35
 
 **Use:** Whenever the topic is taught, in two independent sessions. **Format:** Offline, pen and paper; about 25 minutes per worksheet. **Guidance:** Self-guided and self-contained, not tied to a computer project. Print on Letter paper without browser headers or footers.
 

@@ -10,23 +10,30 @@
 ## Files
 
 ### Technical
-- **System-Resilience-Technical-Worksheet.html** / **.md**
+
+- `System-Resilience-Technical-Worksheet.html` — Browser view and print.
+- `System-Resilience-Technical-Worksheet.md` — Editable content source.
+- `System-Resilience-Technical-Worksheet.pdf` — Letter-size print-ready PDF.
 
 ### Social
-- **System-Resilience-Social-Worksheet.html** / **.md**
+
+- `System-Resilience-Social-Worksheet.html` — Browser view and print.
+- `System-Resilience-Social-Worksheet.md` — Editable content source.
 
 ## Learning objectives
 
 ### Technical
-- Distinguish uptime from resilience.
-- Explain redundancy, backup, failover, and monitoring.
-- Identify SPOFs and discuss RTO/RPO ideas.
-- Sketch a resilient mini-architecture.
+
+- I can distinguish **uptime** from **resilience**.
+- I can explain **redundancy**, **backup**, **failover**, and **monitoring**.
+- I can identify a **single point of failure**.
+- I can discuss **RTO/RPO** ideas in plain language.
+- I can sketch a simple resilient design with recovery in mind.
 
 ### Social
-- Treat people and process as part of resilience.
-- Assign outage roles; plan for unequal impact.
-- Argue for drills and transparent communication.
-- Outline a community resilience board.
 
-- **System-Resilience-Technical-Worksheet.pdf** — Printable PDF.
+- I see **people and process** as part of system resilience.
+- I can assign clear roles during an outage.
+- I can explain why outages create **unequal** impacts.
+- I can argue for drills and honest communication.
+- I can outline a community resilience board spanning tech and social factors.

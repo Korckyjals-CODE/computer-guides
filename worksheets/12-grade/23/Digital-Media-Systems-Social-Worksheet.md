@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Media systems can improve education and communication but raise questions of consent, creative rights, accessibility, distribution and retention. **Governance** sets responsibilities and review rules.
+**What you will learn:** **Media systems** combine creation, processing, storage and delivery of media. They can improve education and communication but raise questions of consent, creative rights, accessibility, distribution and retention. **Governance** sets responsibilities and review rules.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Access and permission (about 5 minutes)
 
-A file being technically reachable does not mean anyone may redistribute it. Source and processed copies may have different access requirements. Test only with synthetic or authorized content.
+A file being technically reachable does not mean anyone may redistribute it. Source and processed copies may have different access requirements. Before sharing, check creator/owner rights and obtain permission from identifiable people for the intended audience; do not release if required permission is missing. Test only with synthetic (fabricated) or authorized content.
 
 **Do this:**
 
@@ -49,11 +49,13 @@ A file being technically reachable does not mean anyone may redistribute it. Sou
 
 ## Part 3 – Compare quality and access (about 5 minutes)
 
-Trial A: 72 of 80 fictional learners can access essential material; B: 85 of 100. Access percentage = successful ÷ attempted × 100. A faster load time is another metric, not a substitute.
+Trial A: 72 of 80 fictional learners can access essential material; B: 85 of 100. Access percentage = successful ÷ attempted × 100. The percentage-point difference is the larger percentage minus the smaller. A faster load time is another metric, not a substitute.
 
 **Do this:**
 
 1. Calculate both percentages and their difference in percentage points.
+
+   _________________________
 
    _________________________
 
@@ -67,11 +69,13 @@ Trial A: 72 of 80 fictional learners can access essential material; B: 85 of 100
 
 ## Part 4 – Retention and privacy (about 5 minutes)
 
-An edited image can still contain private details or metadata. A policy should define what is stored, who can access it, what is kept, and how errors are corrected.
+An edited image can still contain private details or **metadata** (data about the file, such as time or location). A policy should define what is stored, who can access it, what is kept, and how errors are corrected.
 
 **Do this:**
 
-1. Name two safeguards for an original-media store and one rule for reviewing a derivative before release.
+1. Name two safeguards for an original-media store and one rule for reviewing a derivative (processed copy) before release.
+
+   _________________________
 
    _________________________
 
@@ -109,7 +113,7 @@ Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can analyze stakeholder impacts.
 - [ ] I can distinguish permission from technical access.
-- [ ] I can evaluate quality and accessibility measures.
+- [ ] I can compare measured access rates and explain their limits.
 - [ ] I can reason about retention and privacy.
 - [ ] I can recommend an accountable media service.
 

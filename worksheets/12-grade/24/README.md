@@ -9,7 +9,7 @@
 - I can compute a moving average.
 - I can explain effects of smoothing.
 - I can apply a sampling-rate condition.
-- I can choose a filter for a purpose.
+- I can compare original and filtered signals and explain when to retain the original.
 
 ### Social
 - I can distinguish noise from possible events.

@@ -35,7 +35,7 @@
 
 ## Part 2 – Consider different participant groups (about 5 minutes)
 
-A platform may affect customers, providers and staff. Each group can have different needs and responsibilities; listening to affected people helps identify unfair barriers.
+A platform may affect customers, providers and staff. Each group can have different needs and responsibilities; listening to affected people helps identify unfair barriers. Ask permission before collecting feedback, explain the intended audience and collect only relevant information.
 
 **Real-life scenario:** A fictional workshop platform connects craft tutors with learners.
 
@@ -109,7 +109,7 @@ Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can discuss benefits and concerns of platforms.
 - [ ] I can identify affected participant groups.
-- [ ] I can recognize transparent charges and placement labels.
+- [ ] I can recognize transparent placement labels.
 - [ ] I can propose a fair dispute process.
 - [ ] I can outline accountable participation.
 

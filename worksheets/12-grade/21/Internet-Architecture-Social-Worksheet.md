@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Internet architecture connects independent networks using agreed protocols. Architecture choices affect access, availability and privacy; technical reachability does not itself establish permission to use data.
+**What you will learn:** **Internet architecture** connects independent networks using agreed protocols (rules for communication). Stakeholders are people or groups affected by the service, such as learners who use it and staff who operate it. Architecture choices affect access, availability and privacy; technical reachability does not itself establish permission to use data.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Evaluate redundancy (about 5 minutes)
 
-An alternate network path can preserve service when one path fails, but has costs. If both paths share the same failed link, redundancy may not help.
+An alternate network path can preserve service when one path fails, but has costs. **Redundancy** means providing an alternative that can work when a component fails. If both paths share the same failed link, redundancy may not help.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ An alternate network path can preserve service when one path fails, but has cost
 
 ## Part 3 – Privacy and trust (about 5 minutes)
 
-HTTPS protects information in transit when correctly configured and validated. It does not prove that a service's request is legitimate or that stored data is secure.
+**HTTPS** (HTTP protected by encryption and server authentication) protects information in transit when correctly configured and validated. It does not prove that a service's request is legitimate or that stored data is secure.
 
 **Do this:**
 
@@ -65,11 +65,15 @@ HTTPS protects information in transit when correctly configured and validated. I
 
 ## Part 4 – Compare evidence (about 5 minutes)
 
-In two equal-duration fictional tests, network A serves 95 of 100 requests and B 49 of 50. Availability-by-request for the test = successful ÷ attempted × 100; this is not time-based uptime.
+In two equal-duration fictional tests, network A serves 95 of 100 requests and B 49 of 50. Availability-by-request for the test = successful ÷ attempted × 100; this is not time-based uptime. A percentage-point difference is the larger percentage minus the smaller.
 
 **Do this:**
 
 1. Calculate both rates and the difference in percentage points.
+
+   _________________________
+
+   _________________________
 
    _________________________
 
@@ -85,7 +89,7 @@ Accountable design specifies service targets, privacy safeguards, monitoring and
 
 **Do this:**
 
-1. Draw a governance plan for an Internet service with verification of availability, privacy and accessibility before launching, and a review path during outages.
+1. Draw a governance plan for a fictional school learning service with verification of availability, privacy and accessibility before launching, and a review path during outages.
 
    ```
    +-------------------------------------------+
@@ -109,7 +113,7 @@ Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can explain infrastructure dependencies.
 - [ ] I can evaluate resilience and access tradeoffs.
-- [ ] I understand the limits of privacy controls.
+- [ ] I can explain the limits of secure connections as evidence of trust.
 - [ ] I can compare evidence across networks.
 - [ ] I can propose accountable service design.
 

@@ -8,7 +8,7 @@
 - I can identify sensitive fields.
 - I can set role-based permissions.
 - I can test validation rules.
-- I can compare retention choices.
+- I can include a retention limit in a data flow.
 - I can design audit safeguards.
 
 ### Social

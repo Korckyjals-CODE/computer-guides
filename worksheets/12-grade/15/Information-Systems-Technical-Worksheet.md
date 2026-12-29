@@ -1,12 +1,12 @@
 # Information Systems: Technical Worksheet
 
-**Grade 12 · Worksheet · About 25 minutes**  
+**Grade 12 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -35,7 +35,7 @@
 
 ## Part 2 – Components (about 5 minutes)
 
-**Hardware** (servers, devices), **software** (applications), **data** (records), **networks** (connections), **people** (users, administrators) and **processes** (procedures). A system fails when any component is weak.
+**Hardware** (servers, devices), **software** (applications), **data** (records), **networks** (connections), **people** (users, administrators) and **processes** (procedures). A weakness in one component may reduce overall performance or reliability.
 
 **Real-life scenario:** A school system has fast servers but staff never learned the process for entering grades.
 
@@ -50,25 +50,25 @@ _________________________________________
 | Server | Hardware · Software · Data · People · Process |
 | Gradebook application | Hardware · Software · Data · People · Process |
 | Student records | Hardware · Software · Data · People · Process |
-| Teacher training | Hardware · Software · Data · People · Process |
+| Documented steps for entering grades | Hardware · Software · Data · People · Process |
 
 ---
 
 ## Part 3 – Types of systems (about 5 minutes)
 
-Common types: **TPS** (transactions like sales), **MIS** (reports for managers), **DSS** (decision support), **ERP** (integrated business), and **CRM** (customer relations).
+Common types: **TPS** (transaction processing system, records transactions), **MIS** (management information system, provides reports), **DSS** (decision support system), **ERP** (enterprise resource planning, integrates functions), and **CRM** (customer relationship management).
 
 **Real-life scenario:** A shop uses one system for sales, another for stock and another for customers.
 
-**Critical thinking:** Which type could integrate them?
+**Critical thinking:** Which type could integrate functions such as sales and stock?
 
 _________________________________________
 
 **Word bank:** *TPS* · *MIS* · *ERP*
 
-**Do this:** Match the system to its use.
+**Do this:** Write the most appropriate system for each use.
 
-| System | Use |
+| Use | System |
 |---|---|
 | Record each sale | _____ |
 | Show monthly reports | _____ |
@@ -92,6 +92,10 @@ _________________________________________
 
    _________________________
 
+   _________________________
+
+   _________________________
+
 2. **Circle** the safer start: Analyze needs first · Code immediately
 
 ---
@@ -103,7 +107,10 @@ Information systems combine people, processes, data and technology to support ta
 **Do this:** Draw a diagram of an information system for a small library with its components.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Explain the flow of data.

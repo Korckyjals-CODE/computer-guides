@@ -21,13 +21,15 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Global digital systems connect communities across regions and support shared learning, commerce and communication. Their design also creates questions about language, accessibility, data handling, reliability and local needs. Decisions should not assume that all regions have identical access.
+**What you will learn:** **Global digital systems** connect communities across regions and support shared learning, commerce and communication. Their design also creates questions about language, accessibility, data handling, reliability and local needs. Decisions should not assume that all regions have identical access.
 
 **Do this:**
 
 1. Circle a relevant concern: Who can access and understand the service? · Is its logo modern?
 
-2. Name one group that might depend on a global service.
+2. Name one group that might depend on a global service and explain one benefit for that group.
+
+   _________________________
 
    _________________________
 
@@ -35,11 +37,11 @@
 
 ## Part 2 – Different access contexts (about 5 minutes)
 
-A global resource may need translation, low-bandwidth access or offline alternatives. A service that works well for one population may not work equally for others.
+A global resource may need translation, low-bandwidth access (small data needs), or offline alternatives. Assistive technology includes tools such as screen readers that read text aloud. A service that works well for one population may not work equally for others.
 
 **Do this:**
 
-1. Name one barrier and one design response.
+1. For each context, name one barrier and one design response.
 
    | Context | Barrier | Response |
    | --- | --- | --- |
@@ -71,13 +73,13 @@ A fictional survey finds that 90 of 100 people in region A and 56 of 80 in regio
 
 ## Part 4 – Govern data responsibly (about 5 minutes)
 
-Data moved across regions can be subject to different organizational requirements and applicable rules. A responsible operator should identify purpose, authorized access, retention and safeguards rather than assuming the same policy always applies.
+Data moved across regions can be subject to different organizational requirements and applicable rules. A responsible operator should identify purpose, authorized access, retention (how long data are kept) and safeguards rather than assuming the same policy always applies.
 
 **Do this:**
 
 1. Circle a sound approach: Review applicable requirements before transfer · Send private data anywhere without checking.
 
-2. Discuss or reflect: why is high availability not enough to establish trust?
+2. Explain in writing: why is high availability not enough to establish trust?
 
    _________________________
 
@@ -89,7 +91,7 @@ A service decision must balance technical evidence with accessibility and privac
 
 **Do this:**
 
-1. Draw a stakeholder and safeguards map for a fictional global learning service. Include access alternatives, privacy controls and an evidence-based review point.
+1. Draw a map of stakeholders (people or groups affected) and safeguards for a fictional global learning service. Include access alternatives, privacy controls and an evidence-based review point.
 
    ```
    +-------------------------------------------+

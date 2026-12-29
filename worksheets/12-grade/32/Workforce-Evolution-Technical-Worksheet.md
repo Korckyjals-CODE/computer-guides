@@ -99,7 +99,7 @@ A decision process should state original duties, expected changes, skills, pract
 
 **Do this:**
 
-1. Sketch a workforce transition map linking task changes, training, evidence of skills and review.
+1. Sketch a transition map for the fictional office. Link the actual task-share changes in Part 2 and training coverage in Part 3 to needed skills, practical evidence and review.
 
    ```
    +-------------------------------------+

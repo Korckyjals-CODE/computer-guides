@@ -10,31 +10,31 @@
 
 ## Files
 
-### Worksheet 1 – Technical
+### Technical
 
-- **Information-Systems-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Information-Systems-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
-- **Information-Systems-Technical-Worksheet.pdf** — Print-ready PDF (exported from the HTML).
+- `Information-Systems-Technical-Worksheet.html` — Browser view and print.
+- `Information-Systems-Technical-Worksheet.md` — Editable content source.
+- `Information-Systems-Technical-Worksheet.pdf` — Letter-size print-ready PDF.
 
-### Worksheet 2 – Social
+### Social
 
-- **Information-Systems-Social-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Information-Systems-Social-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+- `Information-Systems-Social-Worksheet.html` — Browser view and print.
+- `Information-Systems-Social-Worksheet.md` — Editable content source.
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- The **components** of a system.
-- Name **system types**.
-- The **life cycle**.
-- Why **analysis** matters.
-- Diagram a system.
+- I know the **components** of a system.
+- I can name **system types**.
+- I know the **life cycle**.
+- I know why **analysis** matters.
+- I can diagram a system.
 
-### Social worksheet
+### Social
 
-- Understand the **digital divide**.
-- **privacy principles**.
-- Think about **work impact**.
-- Support **inclusion**.
-- Weigh risks and benefits.
+- I understand the **digital divide**.
+- I know **privacy principles**.
+- I think about **work impact**.
+- I support **inclusion**.
+- I can weigh risks and benefits.

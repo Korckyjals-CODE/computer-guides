@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** HCI explores how technology shapes people's experiences and opportunities. An ethical design respects accessibility, autonomy, privacy and the ability to correct mistakes.
+**What you will learn:** Human-computer interaction (HCI) explores how people use technology and how design affects their experiences and opportunities. An ethical design respects accessibility, autonomy, privacy and the ability to correct mistakes.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ People may have different physical abilities, vision, reading skills or device a
 
 ## Part 3 – Respect informed choice (about 5 minutes)
 
-Consent should be understandable and voluntary. A user should be able to see, change or withdraw a choice when appropriate.
+Consent is a specific, understandable and freely given choice. In a fictional library app, optional sharing of a user’s picture requires separate permission and stated audience; declining must not block unrelated library access. Users should be able to review or withdraw choices when applicable.
 
 **Do this:**
 
@@ -66,17 +66,17 @@ Consent should be understandable and voluntary. A user should be able to see, ch
 
 ## Part 4 – Evaluate evidence (about 5 minutes)
 
-A usability study may show success for a limited sample. Report coverage and avoid claiming the interface works for everyone without diverse testing.
+A usability study checks whether people can complete tasks easily and correctly. A fictional library app test included only mouse users. Report this coverage limit; do not claim keyboard or screen-reader usability without evidence.
 
 **Do this:**
 
-1. Write one sample limitation and a way to address it.
+1. Name a limitation of the fictional sample and a way to address it.
 
    _________________________
 
    _________________________
 
-2. Discuss or reflect: How can designers learn about barriers without collecting unnecessary sensitive data?
+2. Explain how designers can record task barriers using minimal, non-identifying observations rather than sensitive personal details.
 
    _________________________
 
@@ -88,7 +88,7 @@ A responsible HCI recommendation states goals, user needs, safeguards, evidence,
 
 **Do this:**
 
-1. Draw an evaluation map with access, autonomy, privacy, task success and review.
+1. Draw an evaluation map for the fictional library app: access, voluntary choice, privacy, task success and authorized review. Plan only; no real study or personal data.
 
    ```
    +-------------------------------------------+
@@ -110,7 +110,7 @@ Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can describe human needs.
 - [ ] I can identify accessibility barriers.
-- [ ] I can distinguish usability and consent.
+- [ ] I can distinguish voluntary from manipulative choices.
 - [ ] I can evaluate evidence limits.
 - [ ] I can recommend an inclusive design.
 

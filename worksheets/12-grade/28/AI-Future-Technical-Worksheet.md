@@ -33,7 +33,7 @@
 
 ## Part 2 – Distinguish a claim from evidence (about 5 minutes)
 
-A forecast describes a possibility; a measured result describes an observed test. A useful evaluation states how a test was performed and what it did not establish.
+A **forecast** describes a possibility; a measured result describes an observed test. A useful evaluation states how a test was performed and what it did not establish.
 
 | Statement | Type |
 | --- | --- |
@@ -53,7 +53,7 @@ A forecast describes a possibility; a measured result describes an observed test
 
 ## Part 3 – Estimate resource requirements (about 5 minutes)
 
-For a fixed request rate, daily energy use in this exercise = number of requests × energy per request. One kilowatt-hour equals 1,000 watt-hours. The numbers are fictional.
+For a fixed request rate, daily energy use in this exercise = number of requests × energy per request. One kilowatt-hour (kWh) equals 1,000 watt-hours (Wh). The numbers are fictional.
 
 | System | Requests/day | Wh/request | Wh/day; kWh/day |
 | --- | --- | --- | --- |
@@ -72,7 +72,7 @@ For a fixed request rate, daily energy use in this exercise = number of requests
 
 ## Part 4 – Test quality under new conditions (about 5 minutes)
 
-An improvement on one benchmark may not transfer to a different task. Define success, test new examples and document changed conditions before claiming a system is ready.
+An improvement on one **benchmark** (a defined test used for comparison) may not transfer to a different task. Define success, test new examples and document changed conditions before claiming a system is ready.
 
 **Real-life scenario:** A fictional educational summarizer performs well on short science descriptions but will be evaluated on longer historical passages.
 
@@ -96,7 +96,7 @@ A responsible technology comparison checks actual quality, resource use, limitat
 
 **Do this:**
 
-1. Sketch an evaluation flow with a claim, test, quality check, resource check and supervised review.
+1. Sketch an evaluation flow for the educational summarizer with a claim, test on fictional or authorized non-private passages, quality check, energy-budget check and supervised review.
 
    ```
    +-------------------------------------+

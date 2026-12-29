@@ -10,31 +10,31 @@
 
 ## Files
 
-### Worksheet 1 – Technical
+### Technical
 
-- **Lean-Thinking-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Lean-Thinking-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
-- **Lean-Thinking-Technical-Worksheet.pdf** — Print-ready PDF (exported from the HTML).
+- `Lean-Thinking-Technical-Worksheet.html` — Browser view and print.
+- `Lean-Thinking-Technical-Worksheet.md` — Editable content source.
+- `Lean-Thinking-Technical-Worksheet.pdf` — Letter-size print-ready PDF.
 
-### Worksheet 2 – Social
+### Social
 
-- **Lean-Thinking-Social-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Lean-Thinking-Social-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+- `Lean-Thinking-Social-Worksheet.html` — Browser view and print.
+- `Lean-Thinking-Social-Worksheet.md` — Editable content source.
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- Tell **value** from **waste**
-- The types of **waste**
-- **flow** and **pull**
-- **kaizen** and PDCA
-- Draw a value stream map
+- I can tell **value** from **waste**.
+- I know the types of **waste**.
+- I understand **flow** and **pull**.
+- I know **kaizen** and PDCA.
+- I can draw a value stream map.
 
-### Social worksheet
+### Social
 
-- Lean includes **respect** for people
-- Name **unethical** uses of lean
-- Ask for **ideas** from workers
-- Care about **sustainability**
-- Make a lean values poster
+- I know lean includes **respect** for people.
+- I can name **unethical** uses of lean.
+- I can explain why asking workers for **ideas** matters.
+- I care about **sustainability**.
+- I can make a lean values poster.

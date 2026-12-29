@@ -10,31 +10,31 @@
 
 ## Files
 
-### Worksheet 1 – Technical
+### Technical
 
-- **Human-Factors-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Human-Factors-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
-- **Human-Factors-Technical-Worksheet.pdf** — Print-ready PDF (exported from the HTML).
+- `Human-Factors-Technical-Worksheet.html` — Browser view and print.
+- `Human-Factors-Technical-Worksheet.md` — Editable content source.
+- `Human-Factors-Technical-Worksheet.pdf` — Letter-size print-ready PDF.
 
-### Worksheet 2 – Social
+### Social
 
-- **Human-Factors-Social-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Human-Factors-Social-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+- `Human-Factors-Social-Worksheet.html` — Browser view and print.
+- `Human-Factors-Social-Worksheet.md` — Editable content source.
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- Define **human factors** for systems design.
-- Map basic error types to defenses.
-- Improve feedback for mental models.
-- Simplify choices under stress.
-- Produce a case card with a design defense.
+- I can define **human factors** in systems.
+- I can identify defenses for execution and memory errors.
+- I value feedback that matches mental models.
+- I can propose simpler paths under stress or heavy workload.
+- I can propose a concrete design defense.
 
-### Social worksheet
+### Social
 
-- Prefer system fixes over scapegoating.
-- Enable safe near-miss reporting.
-- Practice blameless learning habits.
-- Require oversight of automation.
-- Propose a digital safety culture plan.
+- I contrast person vs **system** approaches.
+- I value near-miss **reporting** safety.
+- I question pure blame after failures.
+- I insist on oversight of automation.
+- I can propose culture practices that reduce harm.

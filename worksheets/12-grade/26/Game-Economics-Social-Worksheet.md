@@ -54,7 +54,7 @@ An accessible team puzzle can recognize different contributions, such as solving
 
 ## Part 3 – Allocate limited resources (about 5 minutes)
 
-A shared pool can support collaboration when its rules are clear. Discuss essential needs before optional uses, and make decisions that allow the team to participate.
+A shared pool can support collaboration when its rules are clear. Evaluate essential needs before optional uses, and make decisions that allow the team to participate.
 
 | Use | Units |
 | --- | --- |
@@ -94,7 +94,7 @@ Players should understand resource costs and how choices affect progress. Avoid 
 
 ## Part 5 – Create a fair resource policy (about 5 minutes)
 
-Fair resource rules state how units are earned and spent, preserve essential access, and allow players to pause. Evaluate effects using feedback from different players.
+Fair resource rules state how units are earned and spent, preserve essential access, and allow players to pause. Evaluate effects using voluntary feedback from different players, with consent for its purpose and intended audience and without collecting unnecessary personal information.
 
 **Do this:**
 
