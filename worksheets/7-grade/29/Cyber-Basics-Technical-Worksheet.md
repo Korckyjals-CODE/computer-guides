@@ -21,19 +21,21 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Cybersecurity** protects devices, services and information by reducing risks and preparing for recovery. Three common goals are **confidentiality** (limit who can see information), **integrity** (keep information accurate and protected against unauthorized change) and **availability** (keep needed services and data accessible).
+**What you will learn:** **Cybersecurity** helps protect devices, services and information by reducing risks and preparing for recovery. Three common goals are **confidentiality** (limit who can see information), **integrity** (keep information accurate and protected against unauthorized change) and **availability** (keep needed services and data accessible).
 
 **Do this:**
 
-1. Match the goal with keeping a school document available to an authorized user when needed. Name the goal and explain your choice.
+1. Name the goal in each example: prevent strangers reading private records; prevent unauthorized edits to instructions; keep a school document available to authorized users when needed.
 
-   _________________________
+   | Goal for private records | Goal for edit protection | Goal for access |
+   | --- | --- | --- |
+   | _____ | _____ | _____ |
 
 ---
 
 ## Part 2 – Protect devices and accounts (about 5 minutes)
 
-Physical protection keeps devices from being lost or accessed without permission. Account protection includes strong, unique passwords and an additional trusted sign-in factor where available. Locking a screen helps prevent casual access when a device is unattended.
+Physical protection keeps devices from being lost or accessed without permission. Account protection includes a long, unique password for each account and an additional trusted sign-in check where available. Keep passwords and verification codes private. Locking a screen helps prevent casual access when a device is unattended.
 
 **Do this:**
 
@@ -49,7 +51,7 @@ Physical protection keeps devices from being lost or accessed without permission
 
 ## Part 3 – Protect connections and software (about 5 minutes)
 
-For sensitive tasks, use a trusted connection and the school's approved service. HTTPS helps protect information sent between a device and the intended service, but the service must also be authentic. Genuine software updates can fix known vulnerabilities; antivirus can help detect harmful software. No network label or single tool guarantees safety.
+For sensitive tasks, use a trusted connection and the school's approved service. **HTTPS** protects data while it travels between a browser and the site it connects to, but a deceptive site may also use HTTPS. Verify the known official address. Official software updates can fix known **vulnerabilities** (security weaknesses); approved antivirus or malware-detection software helps detect harmful software. No network label or single tool guarantees safety.
 
 **Do this:**
 
@@ -58,7 +60,7 @@ For sensitive tasks, use a trusted connection and the school's approved service.
    | Action | Network, update or detection |
    | --- | --- |
    | Use an authorized connection for sensitive school work | _____ |
-   | Install a verified security update | _____ |
+   | Apply a verified update through the school-approved process | _____ |
    | Use approved malware-detection software | _____ |
 
 2. Explain why a connection labeled Free Wi-Fi should not be trusted based only on its name.
@@ -87,7 +89,7 @@ Complementary security measures address different problems. A locked screen prot
 
 **Do this:**
 
-1. Draw a protection plan for a fictional school laptop. Include physical protection, account and screen protection, software updates and backup. Label at least two different problems these measures address.
+1. Draw a four-part protection plan for a fictional school laptop: secure storage; account and screen protection; approved software updates; separate approved backup. Label the risks these actions address, including how one supports recovery.
 
    ```
    +-------------------------------------------+

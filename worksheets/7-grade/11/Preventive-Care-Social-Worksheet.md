@@ -1,12 +1,12 @@
 # Preventive Care: Social Worksheet
 
-**Grade 7 · Worksheet · About 25 minutes**  
+**Grade 7 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Preventive care is also a **shared responsibility**. Labs, families, and teams succeed when people report early warnings, respect update times, and avoid “someone else will fix it.” In this worksheet you will examine habits, peer pressure, and fair lab rules.
+**What you will learn:** **Preventive care** means taking safe action before problems become serious. It is also a **shared responsibility**. Labs, families, and teams succeed when people report early warnings, respect update times, and avoid “someone else will fix it.” In this worksheet you will examine habits, peer pressure, and fair lab rules.
 
 **Do this:**
 
@@ -41,7 +41,7 @@ When many people use the same machines, small problems grow if nobody speaks up.
 
 **Real-life scenario:** Three students notice a laptop battery drains in 20 minutes. Each thinks, “The next class will deal with it.” By Friday the device dies mid-presentation.
 
-**Discuss with a partner or reflect in writing:** What social barrier stops students from reporting small issues? How could a simple report form or sticky-note board help?
+**Discuss with a partner or reflect in writing:** What social barrier stops students from reporting small issues? How could an approved report form with no private information help?
 
 _________________________________________
 
@@ -49,7 +49,7 @@ _________________________________________
 
 | Behavior | Helps or Hurts? |
 |----------|-----------------|
-| Leaving a note: “Trackpad sticks on #12” | _____ |
+| Reporting privately to staff: “Trackpad sticks on #12” | _____ |
 | Hiding a cracked charger so you are not blamed | _____ |
 | Telling the teacher a fan is louder than usual | _____ |
 
@@ -57,11 +57,11 @@ _________________________________________
 
 ## Part 3 – Peer pressure and ignored warnings (about 5 minutes)
 
-Friends may joke that updates are “annoying” or that backups are “for nerds.” Ignoring warnings to look casual can put shared work at risk.
+A **software update** installs a newer software version; a **backup** is a separate copy of files. Friends may joke that updates are “annoying” or that backups are “for nerds.” Ignoring warnings to look casual can put shared work at risk.
 
-**Real-life scenario:** During club time, a dialog asks to restart for an update. Someone says, “Skip it—we only have 15 minutes.” The group skips. Next meeting the app crashes and the project file corrupts.
+**Real-life scenario:** During club time, a dialog asks to restart for an update. Someone says, “Skip it—we only have 15 minutes.” The group repeatedly postpones the approved update. Next meeting the app fails to open. IT later confirms the installed version is no longer supported.
 
-**Critical thinking:** Write one respectful sentence you could say to defend taking the update (or saving and restarting).
+**Critical thinking:** Write one respectful sentence you could say to support saving work and asking the teacher when to install the approved update.
 
 _________________________________________
 
@@ -69,9 +69,9 @@ _________________________________________
 
 | Situation | Wiser choice (circle) |
 |-----------|------------------------|
-| Low-storage warning before saving a shared video | Clear space first · Ignore and keep filming |
+| Low-storage warning before saving a shared video | Ask staff to check storage and save an approved copy · Ignore and keep filming |
 | Unknown USB found on a lab desk | Plug it in to “see what's on it” · Give it to a teacher/IT |
-| Backup reminder before a big edit session | Back up, then edit · Skip—“we'll remember” |
+| Backup reminder before a big edit session | Make an approved backup, then edit · Skip—“we'll remember” |
 
 ---
 
@@ -87,8 +87,9 @@ _________________________________________
 
 **Do this:** Write two fair-rule ideas for a shared lab.
 
-1. _________________________
-2. _________________________
+Rule 1: _________________________
+
+Rule 2: _________________________
 
 ---
 
@@ -101,7 +102,10 @@ A pledge turns shared care into specific responsibilities and habits.
 1. **Design a poster or pledge card** with three group habits for preventive care (report, update, backup, leave tidy).
 
 ```
-(Your sketch)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 2. **Explain** who benefits if the pledge is followed.
@@ -116,7 +120,7 @@ A pledge turns shared care into specific responsibilities and habits.
 
 - [ ] I see preventive care as a **shared** responsibility, not only an IT job.
 - [ ] I can explain why **early reporting** helps a group.
-- [ ] I can resist peer pressure to skip updates or backups.
+- [ ] I can write a respectful response to pressure to skip approved updates or backups.
 - [ ] I can suggest **fair rules** around maintenance downtime.
 - [ ] I can draft a short community care pledge.
 

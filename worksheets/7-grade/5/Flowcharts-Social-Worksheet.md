@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **flowchart** can show the rules a human group follows. Visualizing a process helps people identify confusion or unfair barriers.
+**What you will learn:** A **flowchart** uses connected boxes and arrows to show steps and decisions. A human group can use it to identify confusion or unfair barriers.
 
 **Do this:**
 
@@ -37,7 +37,7 @@ An action says what to do; a decision asks a specific question. Labels help peop
 
 **Do this:**
 
-1. Rewrite a chart's branch labels “green” and “red” as clear words for a completed or incomplete form.
+1. A form chart sends green to review (complete) and red to correction (incomplete). Replace the colour-only labels with clear words.
 
    _________________________
 
@@ -52,6 +52,8 @@ A fictional club sends a completed form to review and returns an incomplete form
 **Do this:**
 
 1. Trace one completed form and one incomplete form. Explain why the correction path matters.
+
+   _________________________
 
    _________________________
 
@@ -79,7 +81,7 @@ A transparent flowchart includes an ordinary path, understandable branches, a wa
 
 **Do this:**
 
-1. Draw a club registration process. Show a completed form, an incomplete form and a help route without revealing any real personal information.
+1. Draw the fictional club registration process: check complete? Yes → review; No → mark missing fields and allow corrections. Add a help route if the form is inaccessible; show how it returns to the completeness check. No real personal information.
 
    ```
    +-------------------------------------------+
@@ -95,7 +97,7 @@ A transparent flowchart includes an ordinary path, understandable branches, a wa
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can explain why diagrams help teamwork.
+- [ ] I can identify a process that a diagram could clarify.
 - [ ] I can recognize an inaccessible route.
 - [ ] I can compare decision paths.
 - [ ] I can propose an exception path.

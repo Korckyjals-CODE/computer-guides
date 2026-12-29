@@ -1,12 +1,12 @@
 # Data Organization: Technical Worksheet
 
-**Grade 7 · Worksheet · About 25 minutes**  
+**Grade 7 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Data organization** is arranging data so it is accurate, easy to find, and ready to use. Key ideas: **categories**, **consistent formats**, **naming rules**, and **metadata** (data about data).
+**What you will learn:** **Data organization** is arranging data so it is easier to find, check, and use. Key ideas: **categories**, **consistent formats**, **naming rules**, and **metadata** (data about data).
 
 **Do this:**
 
@@ -57,13 +57,13 @@ _________________________________________
 
 **Metadata** describes a file: author, date, size, and type. It helps you search and sort.
 
-**Real-life scenario:** A photo's metadata shows the date and place it was taken.
+**Real-life scenario:** A photo’s metadata may include its capture date and location. Check authorization before sharing location details.
 
 **Critical thinking:** How can metadata help find a file?
 
 _________________________________________
 
-**Word bank:** *Author* · *Date* · *Size* · *Type*
+**Word bank:** *Author* · *Date* · *Size*
 
 **Do this:** Write the metadata that matches.
 
@@ -79,7 +79,7 @@ _________________________________________
 
 Check possible **duplicates**, fix verified **errors**, and flag **missing** values. Fill them only with confirmed information.
 
-**Real-life scenario:** A contact list has two entries for the same person and one with no number.
+**Real-life scenario:** A fictional library list has two entries with the same book code and one missing return status. Verify before merging duplicates or changing a status.
 
 **Discuss with a partner or reflect in writing:** What would you do first?
 
@@ -91,7 +91,9 @@ _________________________________________
 
    _________________________
 
-2. **Circle** the cleaner list: No duplicates · Many duplicates
+   _________________________
+
+2. **Circle** the better goal: Verified duplicates removed · Entries deleted without checking
 
 ---
 
@@ -99,13 +101,16 @@ _________________________________________
 
 Organized data uses clear categories and consistent records so information can be found and compared.
 
-**Do this:** Draw a table that organizes ten contacts with four columns.
+**Do this:** Draw a fictional book inventory table with four columns (Book code, Title, Category, Return date) and four made-up records. Use YYYY-MM-DD dates. Do not write private details.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
-Write one naming rule you would use.
+Write one consistent code-naming rule you would use.
 
 _________________________
 
@@ -118,7 +123,7 @@ _________________________
 - [ ] I can group data into **categories**.
 - [ ] I use consistent **formats**.
 - [ ] I know what **metadata** is.
-- [ ] I can **clean** data.
+- [ ] I can describe safe steps to **clean** data.
 - [ ] I plan how to organize data.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

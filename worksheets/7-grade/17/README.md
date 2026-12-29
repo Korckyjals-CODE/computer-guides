@@ -23,18 +23,18 @@
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- Describe a **workflow**
-- **input**, **steps**, and **output**
-- Read a **diagram**
-- Find a **bottleneck**
-- Draw a workflow
+- I can describe a **workflow**.
+- I know **input**, **steps**, and **output**.
+- I can read a **diagram**.
+- I can find a **bottleneck**.
+- I can draw a workflow.
 
-### Social worksheet
+### Social
 
-- Each person has a **role**
-- Take **responsibility** for my step
-- Give clear **handoffs**
-- Think about a **fair** workload
-- Credit teammates
+- I know each person has a **role**.
+- I can identify actions that show **responsibility**.
+- I can give clear **handoffs**.
+- I think about a **fair** workload.
+- I can credit teammates.

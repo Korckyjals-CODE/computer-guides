@@ -9,12 +9,12 @@
 - I can distinguish bit depth and dimensions.
 - I can calculate ideal uncompressed size.
 - I can represent a simple image code.
-- I can test reconstruction.
+- I can describe how to check image reconstruction.
 
 ### Social
 - I can describe image data's uses.
 - I can recognize unequal access.
-- I distinguish a file from its claims.
+- I can compare download data and image readability.
 - I can identify metadata risks.
 - I can design a responsible image workflow.
 

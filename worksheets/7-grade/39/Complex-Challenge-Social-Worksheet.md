@@ -67,7 +67,7 @@ A **trade-off** means receiving a benefit while accepting a limitation. Plan A l
 
 ## Part 4 – Handle disagreements (about 5 minutes)
 
-A responsible team shares expectations, checks task status and uses constructive feedback. If a member cannot use a tool, the group can offer an accessible way to contribute or ask a teacher for support.
+A responsible team shares expectations, checks task status and uses **constructive feedback** (comments about the work that suggest an improvement). If a member cannot use a tool, the group can offer an accessible way to contribute or ask a teacher for support.
 
 **Do this:**
 
@@ -81,7 +81,7 @@ A responsible team shares expectations, checks task status and uses constructive
 
 ## Part 5 – Design a fair review (about 5 minutes)
 
-A team can review both the finished work and the process. Useful criteria include accuracy, deadline, participation, access and respectful communication. A review should distinguish observable evidence from assumptions about people.
+A team can review both the finished work and the process. Useful **criteria** (rules for evaluation) include accuracy, deadline, participation, access and respectful communication. A review should distinguish observable evidence from assumptions about people.
 
 **Do this:**
 

@@ -25,7 +25,7 @@
 
 **Do this:**
 
-1. Explain the difference between expected and actual output.
+1. Expected output is what the program should produce; actual output is what it produces. Explain the difference in a simple example.
 
    _________________________\
    _________________________
@@ -52,7 +52,7 @@ A **test case** has an input and expected result. Reproduce the problem with the
 
 ## Part 3 – Trace step by step (about 5 minutes)
 
-A **trace table** records the value of a variable after each instruction. For this pseudocode: total = 0; total = total + 3; total = total - 1; show total. If expected final total is 4, a subtraction may be the bug.
+A **trace table** records the value of a variable after each instruction. For this pseudocode: total = 0; total = total + 3; total = total - 1; show total. The intended instructions add 3 and then add 1; expected final total is 4.
 
 **Do this:**
 
@@ -88,7 +88,7 @@ Change only the instruction that explains the failing output. If a minus sign sh
 
 ## Part 5 – Regression testing (about 5 minutes)
 
-A **regression test** checks that a fix did not break behavior that already worked. After a fix, test normal values and edge cases such as zero. Document inputs, expected outputs and observed outputs.
+A **regression test** checks that a fix did not break behavior that already worked. After a fix, test normal inputs and **edge cases**, unusual inputs such as zero. Plan expected outputs, then record observed outputs when tests actually run.
 
 **Do this:**
 
@@ -115,10 +115,10 @@ A **regression test** checks that a fix did not break behavior that already work
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can reproduce a bug.
+- [ ] I can describe how to reproduce a bug.
 - [ ] I can compare expected and actual output.
 - [ ] I can trace values.
-- [ ] I can test a focused fix.
+- [ ] I can predict the result of a focused fix.
 - [ ] I can design regression tests.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

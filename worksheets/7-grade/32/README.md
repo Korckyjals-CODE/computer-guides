@@ -6,7 +6,7 @@
 
 ### Technical
 - I can distinguish a role from a skill.
-- I can describe more than one path to a technology role.
+- I can order learning activities and identify independent practice.
 - I can match practice activities to skill goals.
 - I can measure progress using clear evidence.
 - I can design a flexible learning pathway.

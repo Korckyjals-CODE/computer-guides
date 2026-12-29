@@ -41,7 +41,7 @@ A fictional school uses a public noticeboard for general events, an approved pri
 
    | Purpose | Code |
    | --- | --- |
-   | General event time for everyone | _____ |
+   | Post general event time on a shared board at school | _____ |
    | Private feedback for one learner | _____ |
    | Same event notice for someone without a network connection | _____ |
 
@@ -63,7 +63,7 @@ A fictional event reminder says Meeting moved. It does not state the new locatio
 
 ## Part 4 – Protect privacy (about 5 minutes)
 
-A public notice can be seen by many people. Private individual information belongs in an approved restricted channel and should go only to its intended recipients. Forwarding it without permission can cause harm.
+A public notice can be seen by many people. Private individual information belongs in an approved restricted channel and should go only to its intended recipients. Do not forward someone’s private information without their permission. If it appears in a public notice by mistake, stop sharing it and contact authorized staff privately through an approved restricted channel.
 
 **Do this:**
 

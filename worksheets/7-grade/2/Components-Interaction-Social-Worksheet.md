@@ -67,7 +67,7 @@ Check visible status and report errors. Do not open equipment or bypass password
 
 ## Part 4 – Consider reliability (about 5 minutes)
 
-A backup process can help when a system is unavailable. It should not duplicate sensitive records unnecessarily and should have a plan to reconcile them.
+A backup process can help when a system is unavailable. It should not duplicate sensitive records unnecessarily. When the system returns, compare temporary records with the original records before entering them to avoid duplicates.
 
 **Do this:**
 
@@ -75,7 +75,7 @@ A backup process can help when a system is unavailable. It should not duplicate 
 
    _________________________
 
-2. Discuss or reflect: how would it protect private work?
+2. Explain how your temporary alternative protects private work.
 
    _________________________
 
@@ -83,7 +83,7 @@ A backup process can help when a system is unavailable. It should not duplicate 
 
 ## Part 5 – Plan support (about 5 minutes)
 
-A support workflow should record the symptom, perform safe checks, contact the responsible person and verify recovery.
+A support workflow records the symptom (what happened), performs visible safe checks, contacts responsible staff for protected changes and verifies recovery.
 
 **Do this:**
 
@@ -108,7 +108,7 @@ A support workflow should record the symptom, perform safe checks, contact the r
 Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can identify how system parts affect users.
-- [ ] I can interpret a failure report.
+- [ ] I can identify an appropriate response to a symptom.
 - [ ] I can respect permissions.
 - [ ] I can consider access and reliability.
 - [ ] I can plan a support workflow.

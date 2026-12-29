@@ -47,7 +47,7 @@ A fictional classroom team creates a paper noticeboard. Its rules allow every pe
 
 ## Part 3 – Use constructive feedback (about 5 minutes)
 
-Feedback should explain what makes an idea useful or difficult to use. Criticizing someone's ability or worth is not the same as evaluating a design feature.
+**Constructive feedback** explains what makes an idea useful or difficult to use and suggests a specific improvement. Criticizing someone's ability or worth is not the same as evaluating a design feature.
 
 **Do this:**
 
@@ -61,7 +61,7 @@ Feedback should explain what makes an idea useful or difficult to use. Criticizi
 
 ## Part 4 – Consider constraints and access (about 5 minutes)
 
-Creative systems may use a time limit, a material limit or an interface. A limit can support focus, but designs involving small text or tiny drawing spaces may make participation harder for some people.
+Creative systems may use **constraints** (limits), such as time, materials or the space available for drawing. A limit can support focus, but designs involving small text or tiny drawing spaces may make participation harder for some people.
 
 **Do this:**
 
@@ -75,7 +75,7 @@ Creative systems may use a time limit, a material limit or an interface. A limit
 
 ## Part 5 – Plan a respectful workflow (about 5 minutes)
 
-A collaborative creative process asks for contributions, explains selection criteria, shares constructive feedback, improves candidate designs and gives credit for contributions. It should support different participation methods and avoid automatically rejecting unfamiliar ideas.
+A collaborative creative process asks for contributions, explains **selection criteria** (rules for comparing ideas), shares constructive feedback, improves candidate designs and gives credit for contributions. It should support different participation methods and avoid automatically rejecting unfamiliar ideas.
 
 **Do this:**
 

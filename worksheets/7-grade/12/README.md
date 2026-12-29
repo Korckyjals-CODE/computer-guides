@@ -23,18 +23,18 @@
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- Define **input optimization**.
-- Match methods to tasks.
-- Reduce repeated entry.
-- Use validation and confirms.
-- Propose a before/after plan with a success metric.
+- I can explain **input optimization**.
+- I match input **methods to tasks**.
+- I can propose ways to reduce repeated entry with templates or defaults.
+- I can identify useful **validation** and confirmations.
+- I can propose a before/after optimization.
 
-### Social worksheet
+### Social
 
-- Design for **inclusion** and assistive needs.
-- Protect privacy with autofill habits.
-- Support teammates without shaming speed.
-- Offer alternative input paths.
-- Write an inclusive optimization brief.
+- I know optimization must be **inclusive**.
+- I consider **privacy** on shared devices.
+- I avoid shaming slower input.
+- I can propose alternative input paths.
+- I can draft an inclusive optimization brief.

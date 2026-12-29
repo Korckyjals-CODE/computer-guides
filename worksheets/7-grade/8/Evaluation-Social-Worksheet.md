@@ -27,7 +27,7 @@
 
 1. Circle a fair test: Invite different users · Invite only the fastest users.
 
-2. Name a stakeholder in a school site.
+2. Name a stakeholder (a person affected by the site), such as a user or staff member.
 
    _________________________
 
@@ -49,7 +49,7 @@ A trial of an app using only students with newer devices may miss people with ol
 
 ## Part 3 – Ask useful questions (about 5 minutes)
 
-A useful question asks about a task, not personal characteristics unrelated to the goal.
+A useful question asks about a task, not private or irrelevant personal details. In a real approved study, participation should be voluntary; here all examples are fictional.
 
 **Do this:**
 
@@ -74,7 +74,7 @@ Suppose 9 of 10 invited users complete a task. That does not prove everyone will
 
    _________________________
 
-2. Discuss or reflect: Why should a report avoid naming a person who struggled?
+2. Explain why a summary should avoid naming a person who struggled.
 
    _________________________
 
@@ -82,11 +82,11 @@ Suppose 9 of 10 invited users complete a task. That does not prove everyone will
 
 ## Part 5 – Present feedback (about 5 minutes)
 
-A responsible report summarizes results, barriers, evidence limitations and recommended changes. Use fictional or anonymized examples.
+A responsible report summarizes results, barriers, evidence limitations and recommended changes. Use fictional examples only. A small sample may not represent everyone.
 
 **Do this:**
 
-1. Draw a feedback report with one successful task, one barrier and one recommended change.
+1. Draw a fictional feedback report about finding a school schedule: one successful task, one barrier and one recommended change.
 
    ```
    +-------------------------------------------+

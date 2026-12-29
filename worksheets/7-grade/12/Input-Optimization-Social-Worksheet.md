@@ -1,12 +1,12 @@
 # Input Optimization: Social Worksheet
 
-**Grade 7 · Worksheet · About 25 minutes**  
+**Grade 7 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,11 +21,11 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Optimizing input is not only speed—it must stay **inclusive**, respectful of privacy, and fair to people who type slowly, use assistive tech, or share devices.
+**What you will learn:** **Input optimization** means making data entry easier and more accurate, not only faster—it must stay **inclusive**, respectful of privacy, and fair to people who type slowly, use assistive tech, or share devices.
 
 **Do this:**
 
-1. **Name a classmate need** that could affect input (language, motor skill, vision, shared device…).
+1. **Name a possible user need** that could affect input (language, motor skill, vision, shared device…).
 
    _________________________
 
@@ -35,9 +35,9 @@
 
 ## Part 2 – Inclusive options (about 5 minutes)
 
-Voice input, larger targets, keyboard-only navigation, and clear labels help more people. Optimization that excludes is incomplete.
+Voice input, larger buttons, keyboard-only navigation, and clear labels can help more people. **Inclusive** design provides usable alternatives. Optimization that excludes is incomplete.
 
-**Real-life scenario:** A timed quiz only accepts lightning mouse clicks on tiny buttons. A student using keyboard navigation cannot finish.
+**Real-life scenario:** A timed quiz requires very fast mouse clicks on tiny, unlabeled buttons. A student using keyboard navigation cannot finish.
 
 **Discuss with a partner or reflect in writing:** What alternative input should the quiz offer?
 
@@ -49,13 +49,13 @@ _________________________________________
 |---|---|
 | Allow keyboard and mouse paths | Yes · No |
 | Tiny hit areas with no labels | Yes · No |
-| Extra time option when documented need exists | Yes · No |
+| Allow approved extra time when needed | Yes · No |
 
 ---
 
 ## Part 3 – Privacy in autofill (about 5 minutes)
 
-Saved passwords and autofill are convenient but risky on **shared** school devices. Optimization must not leak personal data.
+**Autofill** enters previously saved information in a field. Saved passwords and autofill are convenient but risky on **shared** school devices. Optimization must not leak personal data.
 
 **Real-life scenario:** A student saves a personal email password on a lab PC. The next period’s user sees suggested logins.
 
@@ -75,7 +75,7 @@ _________________________________________
 
 ## Part 4 – Pressure vs support (about 5 minutes)
 
-Teams sometimes “optimize” by shaming slower typists. Better social optimization teaches shortcuts and shares load fairly.
+Teams sometimes “optimize” by shaming slower typists. Better social practice teaches shortcuts (key combinations) and shares work fairly.
 
 **Real-life scenario:** During paired coding, one partner mocks the other’s typing speed instead of offering to alternate roles.
 
@@ -97,10 +97,13 @@ _________________________________________
 
 An inclusive brief considers who benefits from an input change and who might need alternatives.
 
-**Do this:** Write/draw a one-page brief: optimize a class check-in form for speed AND inclusion (list 3 features).
+**Do this:** Write/draw a one-page brief: optimize a fictional class check-in form for speed AND inclusion (list three features, including one privacy safeguard). Do not write real student details.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 **Star** the feature that protects privacy or accessibility most.

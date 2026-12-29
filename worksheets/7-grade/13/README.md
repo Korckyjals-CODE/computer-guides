@@ -23,18 +23,18 @@
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- **input** and **feedback**.
-- Name **affordance** and **signifier**.
-- Ways to prevent **errors**.
-- Describe an interaction flow.
-- Sketch a simple screen.
+- I know **input** and **feedback**.
+- I can name **affordance** and **signifier**.
+- I know ways to prevent **errors**.
+- I can describe an interaction flow.
+- I can sketch a simple screen.
 
-### Social worksheet
+### Social
 
-- Describe **respectful** vs. **manipulative** design.
-- **inclusive** features.
-- Why **consent** matters.
-- Question persuasive design.
-- State a rule for ethical design.
+- I can describe **respectful** vs. **manipulative** design.
+- I know **inclusive** features.
+- I know why **consent** matters.
+- I can question persuasive design.
+- I can state a rule for ethical design.

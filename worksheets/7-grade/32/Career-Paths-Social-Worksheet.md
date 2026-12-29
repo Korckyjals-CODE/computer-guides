@@ -49,7 +49,7 @@ Two fictional learners want to explore interface design. One has regular access 
 
 ## Part 3 – Question an assumption (about 5 minutes)
 
-A career should not be assigned to a person based on a stereotype. Skills and interests can develop, and people may need different kinds of support to pursue learning opportunities.
+A career should not be assigned to a person based on a **stereotype** (an assumption about an entire group). Skills and interests can develop, and people may need different kinds of support to pursue learning opportunities.
 
 **Do this:**
 

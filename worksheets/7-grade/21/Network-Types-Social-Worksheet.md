@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A network choice affects access and reliability. A local network supports shared school resources; wide-area links may reach remote services.
+**What you will learn:** A network connects devices to exchange information. A **LAN** (local area network) connects devices in a limited area, such as a school lab. A **WAN** (wide area network) links networks across long distances, allowing access to remote services. Network choices affect access and reliability.
 
 **Do this:**
 
@@ -35,21 +35,21 @@
 
 ## Part 2 – Consider users' needs (about 5 minutes)
 
-Wired and wireless access have different practical benefits. A good plan supports learners who move between rooms without assuming that everyone owns a personal device.
+**Wired access** uses cables and can provide stable access for fixed computers. **Wireless access** uses radio signals, allowing devices to move within coverage. A good plan supports learners who move between rooms without assuming that everyone owns a personal device.
 
 **Do this:**
 
-1. Propose an access option for a stationary workstation and a shared mobile tablet.
+1. Choose wired or wireless access for a fixed workstation and a shared tablet moving between rooms. Explain one reason for each choice.
 
-   _________________________
+   Workstation: _________________________
 
-   _________________________
+   Tablet: _________________________
 
 ---
 
 ## Part 3 – Share capacity fairly (about 5 minutes)
 
-**Bandwidth** is the amount of data a link can carry per unit time. Many simultaneous downloads can share the available capacity. A policy can reduce interruptions for essential tasks.
+**Bandwidth** is the amount of data a link can carry per unit time. Many simultaneous downloads share available capacity and may slow other tasks. A policy can reduce interruptions for essential tasks.
 
 **Do this:**
 
@@ -63,13 +63,13 @@ Wired and wireless access have different practical benefits. A good plan support
 
 ## Part 4 – Keep permissions consistent (about 5 minutes)
 
-A private network is not a guarantee that data is safe. Permissions and responsible use still matter. Do not share credentials or open files without authorization.
+A private network is not a guarantee that data is safe. Permissions and responsible use still matter. Do not share **credentials** (sign-in information such as passwords) or open files without authorization.
 
 **Do this:**
 
 1. Choose a safe procedure: ask staff for an authorized login · borrow another student's password.
 
-2. Explain why the first is better.
+2. Explain why the safer procedure protects other users’ accounts and data.
 
    _________________________
 
@@ -81,7 +81,7 @@ A policy should account for who needs network resources, privacy, and a backup w
 
 **Do this:**
 
-1. Sketch a school access plan with shared workstations, wireless access for school devices and an offline alternative. Mark a help route.
+1. Sketch a school access plan showing shared wired workstations, wireless access for school devices, a protected connection to remote services and an offline paper alternative when the WAN fails. Mark where a learner asks authorized staff for access or help.
 
    ```
    +-------------------------------------------+

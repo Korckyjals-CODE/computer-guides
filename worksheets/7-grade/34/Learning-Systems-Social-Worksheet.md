@@ -33,7 +33,7 @@
 
 ## Part 2 – Interpret progress fairly (about 5 minutes)
 
-A fictional system reports four of five tasks complete for Learner A and three of five for Learner B. Learner B completed one extra task on paper that has not been entered. Neither count tells us how well the learners understand the topic.
+A fictional system reports four of five tasks complete for Learner A and three of five for Learner B. Learner B completed one extra task on paper that has not been entered. Neither count tells us how well the learners understand the topic. To find the **completion percentage**, divide completed tasks by assigned tasks and multiply by 100 (2 of 5 = 40%).
 
 **Do this:**
 

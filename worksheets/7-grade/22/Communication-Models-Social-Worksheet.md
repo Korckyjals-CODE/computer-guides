@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Communication models show interactions between people, devices and channels. One-way messages can inform many people, while two-way communication permits replies and clarification. Different audiences may receive information unequally.
+**What you will learn:** A **communication model** shows how a message passes between people or devices. A **channel** is the way a message is sent (such as a written notice or chat). One-way messages can inform many people, while two-way communication permits replies and clarification. Different audiences may receive information unequally.
 
 **Do this:**
 
@@ -39,19 +39,19 @@ A one-way announcement can inform quickly. A two-way conversation helps people c
 
 **Do this:**
 
-1. Suggest a direction and reason.
+1. Choose one-way or two-way communication for each purpose. Give a reason.
 
    | Purpose | Model | Reason |
    | --- | --- | --- |
    | Announce closure | _____ | _____ |
    | Discuss a class plan | _____ | _____ |
-   | Collect questions | _____ | _____ |
+   | Answer questions about an announcement and allow follow-up | _____ | _____ |
 
 ---
 
 ## Part 3 – Identify barriers (about 5 minutes)
 
-Technical barriers include missed delivery. Language barriers include unclear expressions. Accessibility barriers include audio without captions. A person may need another format.
+Technical barriers include missed delivery. Language barriers include unclear expressions. **Accessibility barriers** make information hard or impossible for some users to receive, such as spoken audio without captions (written words from speech). A person may need another format.
 
 **Do this:**
 
@@ -67,13 +67,13 @@ Technical barriers include missed delivery. Language barriers include unclear ex
 
 ## Part 4 – Evaluate feedback (about 5 minutes)
 
-A device receipt is evidence of delivery, not proof a person understood. Ask a clear follow-up or offer a brief way to confirm the instructions.
+A delivery **receipt** is a notice that a message arrived at a specified device or service. It is evidence of delivery, not proof a person understood. Ask a clear follow-up or offer a brief way to confirm the instructions.
 
 **Do this:**
 
 1. Circle the accurate statement: A receipt proves understanding · A receipt alone does not prove understanding.
 
-2. Discuss or reflect: how could you verify understanding without pressuring a learner?
+2. Write one way to check understanding without pressuring the learner, such as asking them privately to restate an instruction or ask a question.
 
    _________________________
 
@@ -81,11 +81,11 @@ A device receipt is evidence of delivery, not proof a person understood. Ask a c
 
 ## Part 5 – Design an inclusive model (about 5 minutes)
 
-A communication plan identifies the audience, message, channel, feedback and fallback. A private matter should not be broadcast to all users.
+A communication plan identifies the audience, message, channel, **feedback** (return information), and **fallback** (an alternative if the first method fails). A private matter should not be broadcast to all users.
 
 **Do this:**
 
-1. Draw a model for announcing a fictional club event. Offer a two-way question channel and an offline fallback, without using real personal information.
+1. Draw a model for a fictional club meeting on Tuesday at 10:00 a.m. in Room 4: organizer → announcement → club members. Show a two-way way to ask questions, plus an offline way to receive the same details. Use roles only, no real personal information.
 
    ```
    +-------------------------------------------+

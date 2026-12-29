@@ -1,4 +1,4 @@
-# Technology In My Future: Technical Worksheet
+# Technology in My Future: Technical Worksheet
 
 **Grade 7 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
@@ -35,7 +35,7 @@
 
 ## Part 2 – Match tools and functions (about 5 minutes)
 
-A spreadsheet organizes data and calculates values, a design tool helps create visual layouts, and a communication tool transfers messages. One future job or study task may use several tools.
+A **spreadsheet** organizes data and calculates values, a **design tool** helps create visual layouts, and a **communication tool** transfers messages. One future job or study task may use several tools.
 
 **Do this:**
 
@@ -112,11 +112,11 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can identify technologies that support different future tasks.
 - [ ] I can distinguish human goals from a tool's functions.
 - [ ] I can trace a digital task workflow.
-- [ ] I can estimate time and check-resource requirements.
+- [ ] I can calculate task times and identify an assumption to verify.
 - [ ] I can design a reliable workflow that includes human verification.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
 ---
 
-*Worksheet on Technology In My Future (Technical). Central topic: Technology In My Future. Main technology area: Technology in future tasks, functions and verification.*
+*Worksheet on Technology in My Future (Technical). Central topic: Technology in My Future. Main technology area: Technology in future tasks, functions and verification.*

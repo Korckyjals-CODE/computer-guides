@@ -89,7 +89,7 @@ A helpful system can be tried with fictional requests and evaluated for clarity,
 
 **Do this:**
 
-1. Draw a trial plan for the paper request system. Include an example request, accessible alternative, review message, privacy rule and one observation that would justify improving the design.
+1. Draw and label a small request form with request code, material category and quantity. Fill it in using a fictional request. In the same box, write an accessible alternative, a respectful review message for a missing quantity, one privacy rule and one change you would make if a learner could not understand a label.
 
    ```
    +-------------------------------------------+

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A communication model describes how information passes from source to destination. An encoder turns information into a suitable representation, a channel carries it and a decoder interprets it. A model simplifies a real system.
+**What you will learn:** A **communication model** describes how information passes from a source (sender) to a destination (receiver). An **encoder** represents the information as suitable data, a **channel** carries it, and a **decoder** interprets that data. A model simplifies a real system.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Map the chain (about 5 minutes)
 
-A simple model is sender, encoder, channel, decoder, receiver. In a voice message, the microphone and software help turn sound into data; the listener's device reconstructs sound.
+A simple model is sender → encoder → channel → decoder → receiver. For a voice message, a microphone converts sound into a signal and recording software represents measurements as data; the listener's device decodes the data and produces sound.
 
 **Do this:**
 
@@ -46,14 +46,14 @@ A simple model is sender, encoder, channel, decoder, receiver. In a voice messag
    | Person speaks | _____ |
    | App turns sound into digital data | _____ |
    | Network carries data | _____ |
-   | Receiver reconstructs sound | _____ |
+   | Receiving device interprets data to reconstruct sound | _____ |
    | Person hears message | _____ |
 
 ---
 
 ## Part 3 – Compare directions (about 5 minutes)
 
-A one-way model allows messages in one direction. A two-way model supports messages both ways. Feedback is a return message that may confirm receipt, request clarification or give a response.
+A one-way model allows messages in one direction. A two-way model supports messages both ways. **Feedback** is a return message that may confirm receipt, request clarification or give a response.
 
 **Do this:**
 
@@ -69,13 +69,13 @@ A one-way model allows messages in one direction. A two-way model supports messa
 
 ## Part 4 – Evaluate a channel (about 5 minutes)
 
-A channel can lose, delay or alter information. Redundancy or a retry may improve delivery; feedback can detect some failures. The receiving side cannot always know why a message is missing.
+A channel can lose, delay or alter information. **Redundancy** means including extra information or copies to help recover from errors. A checked retry may also improve delivery; feedback can help detect some failures but does not always reveal their precise cause. The receiving side cannot always know why a message is missing.
 
 **Do this:**
 
 1. Circle a useful test: Send a known message and check what arrives · Assume every missing message means a broken receiver.
 
-2. Discuss or reflect: how does feedback help narrow down a problem?
+2. Write how a receipt or missing receipt from the receiver could help narrow down a delivery problem, without proving its exact cause.
 
    _________________________
 
@@ -83,11 +83,11 @@ A channel can lose, delay or alter information. Redundancy or a retry may improv
 
 ## Part 5 – Construct a model (about 5 minutes)
 
-A good model labels the source, encoding, channel, decoding and destination. A feedback arrow is separate from the forward path.
+A good model labels the source, encoding, channel, decoding and destination. A feedback arrow is separate from the forward path. An **acknowledgement** is a reply that confirms receipt.
 
 **Do this:**
 
-1. Draw a model of a fictional message with all five stages. Include possible delay in the channel and an acknowledgement returned to the sender.
+1. Draw a model for a fictional text message READY from device A to device B using source, encoder, channel, decoder and destination. Mark a possible channel delay, and a separate acknowledgement returning to A after B receives it.
 
    ```
    +-------------------------------------------+
@@ -97,7 +97,7 @@ A good model labels the source, encoding, channel, decoding and destination. A f
    +-------------------------------------------+
    ```
 
-2. Describe one expected test result.
+2. Describe one expected test result: what should arrive at B, and what acknowledgement should return to A if delivery succeeds?
 
    _________________________
 

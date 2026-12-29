@@ -35,7 +35,7 @@
 
 ## Part 2 – Define a fair test (about 5 minutes)
 
-Ask users to complete the same task using the same instructions. Record whether they succeed, time spent and observed errors.
+In a fictional interface test, users try the same task with the same instructions. Define success (e.g., save a document in the correct folder) before testing. Record success, time and observed errors. No actual user testing is required here.
 
 **Do this:**
 
@@ -49,7 +49,7 @@ Ask users to complete the same task using the same instructions. Record whether 
 
 ## Part 3 – Calculate rates (about 5 minutes)
 
-A fictional trial has 12 users. Nine complete the task, and three fail. Success rate = successful users ÷ total × 100.
+A fictional trial has 12 users. Nine complete the task, and three fail. Success rate = successful users ÷ total × 100. Failure rate = users who do not complete the task ÷ total × 100.
 
 **Do this:**
 
@@ -70,7 +70,7 @@ A faster interface may still create more mistakes. Compare speed and accuracy to
 
 1. Circle a valid comparison: Same task and users · Different tasks with different goals.
 
-2. Discuss or reflect: Why should testers include a person who uses keyboard navigation?
+2. Explain why keyboard-only navigation (using keys instead of a mouse) should be included in a usability test.
 
    _________________________
 
@@ -82,7 +82,7 @@ An evaluation summary includes task, sample, measures, results, limitations and 
 
 **Do this:**
 
-1. Draw a report with two measure boxes and a section for limitations and proposed improvement.
+1. Draw a fictional report for the Part 3 trial: name a task being tested, give the two calculated rates and one limitation, then propose an improvement.
 
    ```
    +-------------------------------------------+
@@ -104,7 +104,7 @@ Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can define task success.
 - [ ] I can choose measurable criteria.
-- [ ] I can calculate success and error rates.
+- [ ] I can calculate success and failure rates.
 - [ ] I can identify test limits.
 - [ ] I can organize evaluation results.
 

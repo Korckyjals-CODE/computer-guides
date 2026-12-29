@@ -1,12 +1,12 @@
 # Workflow: Technical Worksheet
 
-**Grade 7 · Worksheet · About 25 minutes**  
+**Grade 7 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -35,7 +35,7 @@
 
 ## Part 2 – Steps in order (about 5 minutes)
 
-A workflow has **inputs**, **steps**, and an **output**. Each step passes its result to the next.
+A workflow has **inputs** (materials or information needed), **steps** (actions), and an **output** (result). A step may pass its result to another.
 
 **Real-life scenario:** A student writes, designs, and prints a poster, but prints before checking it.
 
@@ -80,7 +80,7 @@ _________________________________________
 
 Find **bottlenecks**: steps where work waits. Remove repeated steps and add a check before the final output.
 
-**Real-life scenario:** Every member waits for one person to approve each change.
+**Real-life scenario:** Every member waits for one authorized reviewer even for minor formatting changes. The team can agree who may review minor changes while keeping approval for major decisions.
 
 **Discuss with a partner or reflect in writing:** How could the workflow improve?
 
@@ -92,7 +92,7 @@ _________________________________________
 
    _________________________
 
-2. **Circle** the best improvement: Add a checklist · Add more waiting
+2. **Circle** the best improvement: Allow approved reviewers for minor changes · Remove all approval checks
 
 ---
 
@@ -100,10 +100,13 @@ _________________________________________
 
 A **flow diagram** uses boxes and arrows to show each step in a workflow and where work can get stuck.
 
-**Do this:** Draw a workflow with boxes and arrows for making a report.
+**Do this:** Draw a workflow with boxes and arrows for making a fictional report. Include a check before sharing and mark the step that could delay later work.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write where mistakes may occur.

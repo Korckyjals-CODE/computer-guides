@@ -48,7 +48,7 @@ Different listening settings call for different equipment. Headphones let one pe
 
 ## Part 3 – Listen safely (about 5 minutes)
 
-Very loud sound and long listening periods can harm hearing. Listeners can keep volume comfortable, take breaks and avoid raising volume simply to compete with background noise.
+Loud sound can harm hearing, especially with longer exposure. Keep volume comfortably low, take listening breaks and avoid raising volume to compete with background noise. If sound is difficult to hear, reduce background noise or provide another format.
 
 **Do this:**
 
@@ -66,11 +66,11 @@ Very loud sound and long listening periods can harm hearing. Listeners can keep 
 
 ## Part 4 – Keep the message accessible (about 5 minutes)
 
-People differ in how they receive information. A clear spoken instruction, a written transcript and a visible cue can provide more than one route to the same meaning.
+People differ in how they receive information. A clear spoken instruction, a written **transcript** (record of spoken words) and a visible cue can provide more than one route to the same meaning.
 
 **Do this:**
 
-1. A public-address speaker is hard to hear in a corridor. Propose one audio improvement and one non-audio alternative. Explain how they reach different listeners.
+1. A public-address speaker (a speaker for announcements to a group) is hard to hear in a corridor. Propose one audio improvement and one non-audio alternative. Explain how they reach different listeners.
 
    _________________________
 
@@ -80,11 +80,11 @@ People differ in how they receive information. A clear spoken instruction, a wri
 
 ## Part 5 – Make a shared-space plan (about 5 minutes)
 
-An audio plan should identify the intended listeners, conditions for recording, volume control and a backup message channel. It should consider consent before recording a person's voice.
+An audio plan should identify the intended listeners, conditions for recording, volume control and a backup message channel. Obtain permission from every person whose voice will be recorded and confirm the intended listeners before sharing; withhold the recording if required permission is missing. Live announcements should not reveal private details.
 
 **Do this:**
 
-1. Sketch a fictional library announcement system. Mark where the microphone and listeners are, where volume is controlled, and one written notice location. Add one rule for respecting privacy.
+1. Sketch a fictional library announcement system. Mark where the microphone and listeners are, where volume is controlled, and one written notice location. Add a privacy rule for recording and sharing voices, including what to do if consent is missing.
 
    ```
    +-------------------------------------------+

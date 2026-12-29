@@ -35,11 +35,11 @@
 
 ## Part 2 – Local and remote traces (about 5 minutes)
 
-Browser history is stored on a device or synced account. A site's own access log is separate. Clearing local history may not erase remote records.
+A browser can store visited-page history on a device or sync it with an account. A site's own access log is separate. Clearing local history may not erase remote records.
 
 **Do this:**
 
-1. Identify which trace can remain after local history is cleared: site log · paper note. Explain.
+1. Identify which digital trace can remain after local history is cleared: site access log · history only stored on that device. Explain.
 
    _________________________
 
@@ -61,7 +61,7 @@ A system may record a time, account identifier and action. A timestamp shows a r
 
 ## Part 4 – Reduce unnecessary data (about 5 minutes)
 
-Settings may control optional tracking. Necessary data may still be recorded to keep a service functioning or secure.
+Settings may control optional tracking, such as personalized ad preferences. Necessary data, like failed sign-in records, may still be kept to protect an account or run a service.
 
 **Do this:**
 
@@ -99,7 +99,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can explain local history.
 - [ ] I can describe account activity records.
 - [ ] I can interpret a small activity log.
-- [ ] I can design privacy-conscious settings.
+- [ ] I can identify privacy-conscious settings.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

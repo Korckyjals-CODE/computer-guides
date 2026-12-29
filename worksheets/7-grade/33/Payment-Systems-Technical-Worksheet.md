@@ -33,7 +33,7 @@
 
 ## Part 2 – Trace roles and stages (about 5 minutes)
 
-An **authorization** means a payment request has been approved under the system's rules; this need not mean the final transfer is complete. In the paper model, completion occurs after approved value is recorded as transferred. A receipt then records that result.
+An **authorization** means a payment request has been approved under the system's rules; this need not mean the final transfer is complete. In the paper model, completion occurs after approved value is recorded as transferred. A **receipt** is a record of the completed exchange.
 
 **Do this:**
 

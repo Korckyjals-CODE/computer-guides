@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **media pipeline** can shape what viewers see, from initial recording through editing and delivery. Separate stages offer opportunities to improve clarity, protect consent and avoid misrepresenting an event.
+**What you will learn:** A **media pipeline** is a sequence of stages that capture, edit, **encode** (represent media as data) and share media. These stages can shape what viewers see and understand. Separate stages offer opportunities to improve clarity, protect consent and avoid misrepresenting an event.
 
 **Do this:**
 
@@ -47,7 +47,7 @@ Editing can remove irrelevant material, but cutting the beginning or changing th
 
 ## Part 3 – Arrange permission checks (about 5 minutes)
 
-Capturing, editing and sharing are different steps. Someone may agree to being recorded for a private class activity but not to public distribution. Consent needs to fit the intended use.
+Capturing, editing and sharing are different steps. Someone may agree to being recorded for a private class activity but not to public distribution. **Consent** means clear permission, not just being told. Obtain permission from people shown or recorded and confirm the audience and intended use; do not record or share if the relevant consent is absent.
 
 **Do this:**
 
@@ -81,7 +81,7 @@ A responsible publishing workflow keeps original evidence, avoids misleading edi
 
 **Do this:**
 
-1. Draw a review pipeline for a fictional school garden demonstration. Include capture, editing, accessibility review, permission review and sharing. Add one reason for keeping an original version.
+1. Draw a review pipeline for a fictional school garden demonstration showing how to plant a seed. Include permission to record before capture, editing, accessibility review, consent for intended sharing, and sharing only if permission is present. Add one reason for keeping an original version.
 
    ```
    +-------------------------------------------+
@@ -90,6 +90,8 @@ A responsible publishing workflow keeps original evidence, avoids misleading edi
    |                                           |
    +-------------------------------------------+
    ```
+
+   Reason to keep original: _________________________
 
 ---
 

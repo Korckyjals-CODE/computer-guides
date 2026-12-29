@@ -21,11 +21,11 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **logic story** can represent a program through characters, variables and decisions. A program state describes current values; actions change those values.
+**What you will learn:** A **logic story** can represent a program through characters, variables and decisions. A variable is a named value that can change. A program state describes current values; actions change those values.
 
 **Do this:**
 
-1. Circle a state: Coins = 3 · Walk somehow.
+1. Circle a state: Coins = 3 · Take a step.
 
 2. Name a game variable.
 
@@ -78,6 +78,8 @@ The values around the cutoff show whether the condition is correct. Check 3, 4 a
 
    _________________________
 
+   _________________________
+
 2. Discuss or reflect: Why is 4 a particularly important test?
 
    _________________________
@@ -86,11 +88,11 @@ The values around the cutoff show whether the condition is correct. Check 3, 4 a
 
 ## Part 5 – Design a logic story (about 5 minutes)
 
-Create a story with a variable, two events that change it and a condition deciding the ending.
+Create a story with a variable, two events that change it, and a condition deciding the ending. Let one update depend on a fictional choice or input so different endings are possible.
 
 **Do this:**
 
-1. Draw a flowchart with initial value, updates, true and false paths.
+1. Draw a fictional story flowchart with one named variable, initial value, two updates (one depends on a choice or input) and a condition deciding two endings. Label True and False arrows.
 
    ```
    +-------------------------------------------+
@@ -100,7 +102,9 @@ Create a story with a variable, two events that change it and a condition decidi
    +-------------------------------------------+
    ```
 
-2. Write two test values and expected endings.
+2. Write two hypothetical input choices, their final variable values and the expected ending for each.
+
+   _________________________
 
    _________________________
 

@@ -7,9 +7,9 @@
 ### Technical
 - I can distinguish symptom and cause.
 - I can plan a safe test.
-- I can change one factor at a time.
+- I can explain why one factor should be checked at a time.
 - I can record expected results.
-- I can verify a fix.
+- I can propose a way to verify a fix.
 
 ### Social
 - I can report a symptom accurately.

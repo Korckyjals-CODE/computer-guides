@@ -39,7 +39,7 @@ A useful report explains what happened, what was expected and what was already c
 
 **Do this:**
 
-1. Write a report outline for a fictional login issue.
+1. Imagine a school site displays “Sign-in unavailable” after the fictional user enters their own credentials; they checked the network status and it is connected. Complete a report without credentials.
 
    | Field | Message |
    | --- | --- |
@@ -73,7 +73,7 @@ A delayed or broken device may frustrate users. Offer calm support; do not make 
 
 1. Circle the helpful statement: “You are bad at computers” · “Let us describe what is happening.”
 
-2. Discuss or reflect: how can a support team communicate an outage fairly?
+2. Explain how a team can tell all affected users about an outage and an available alternative without blame.
 
    _________________________
 
@@ -81,7 +81,7 @@ A delayed or broken device may frustrate users. Offer calm support; do not make 
 
 ## Part 5 – Make a support plan (about 5 minutes)
 
-A support procedure should state what users can check safely, who can authorize change and how to confirm recovery.
+A support procedure should state what users can check safely, who can authorize change and how to confirm recovery. Use a fictional nonprivate test record to check whether the service works.
 
 **Do this:**
 

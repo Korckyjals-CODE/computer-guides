@@ -1,4 +1,4 @@
-# Technology In My Future: Social Worksheet
+# Technology in My Future: Social Worksheet
 
 **Grade 7 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
@@ -79,7 +79,7 @@ An automated tool may create an inaccurate answer or summary. People should veri
 
 ## Part 5 – Plan adaptable learning (about 5 minutes)
 
-Preparing for the future can involve learning concepts, practicing skills, asking questions and evaluating new tools. A useful plan includes affordable or accessible learning options and a way to check progress.
+Preparing for the future can involve learning concepts, practicing skills, asking questions and evaluating new tools. A useful plan includes affordable or accessible learning options and a way to check progress. **Transferable skills** are useful in different jobs or tools, such as checking information and explaining ideas clearly.
 
 **Do this:**
 
@@ -109,4 +109,4 @@ When all boxes are checked, you have reviewed the main ideas from this worksheet
 
 ---
 
-*Worksheet on Technology In My Future (Social). Central topic: Technology In My Future. Main technology area: Technology in the future, opportunity and adaptable skills.*
+*Worksheet on Technology in My Future (Social). Central topic: Technology in My Future. Main technology area: Technology in the future, opportunity and adaptable skills.*

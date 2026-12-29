@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **digital footprint** can influence how others understand a person. Posts may be shared or saved beyond the original audience.
+**What you will learn:** A **digital footprint** is the collection of traces left by digital activity. It can influence how others understand a person. Posts may be shared or saved beyond the original audience.
 
 **Do this:**
 
@@ -43,11 +43,13 @@ A public post can be seen by strangers, while a private group may be limited. Sc
 
    _________________________
 
+   _________________________
+
 ---
 
 ## Part 3 – Ask for consent (about 5 minutes)
 
-People should have a choice about being identified in a photo or story. Consent for one audience does not imply consent for all.
+Consent means freely giving permission. People should choose whether they are identified in a photo or story; permission for one audience does not apply to all. Ask a trusted adult before sharing other people’s information.
 
 **Do this:**
 
@@ -75,11 +77,11 @@ Someone may post an inaccurate statement. A calm correction, request to remove i
 
 ## Part 5 – Build a thoughtful footprint (about 5 minutes)
 
-A positive footprint includes useful contributions, respectful communication and controlled disclosure. The aim is thoughtful participation, not silence.
+Thoughtful participation includes useful contributions, respectful communication and sharing only what is necessary with permission.
 
 **Do this:**
 
-1. Draw a small planning map with audience, purpose, permission and a final review question for each post.
+1. Draw a planning map for one fictional school club post: purpose, intended audience, permission needed and one final review question.
 
    ```
    +-------------------------------------------+

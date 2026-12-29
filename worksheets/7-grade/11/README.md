@@ -11,23 +11,30 @@
 ## Files
 
 ### Technical
-- **Preventive-Care-Technical-Worksheet.html** / **.md**
+
+- `Preventive-Care-Technical-Worksheet.html` — Browser view and print.
+- `Preventive-Care-Technical-Worksheet.md` — Editable content source.
+- `Preventive-Care-Technical-Worksheet.pdf` — Letter-size print-ready PDF.
 
 ### Social
-- **Preventive-Care-Social-Worksheet.html** / **.md**
+
+- `Preventive-Care-Social-Worksheet.html` — Browser view and print.
+- `Preventive-Care-Social-Worksheet.md` — Editable content source.
 
 ## Learning objectives
 
 ### Technical
-- Distinguish **preventive** from **reactive** care.
-- Link updates, backups, and storage habits to reliability.
-- Plan physical and scheduled checks.
-- Sketch a preventive plan for one device.
+
+- I can explain **preventive care** versus **reactive care**.
+- I can connect **updates**, **backups**, and **storage** habits to preventing problems.
+- I can name physical checks (dust, cables, vents) that belong on a schedule.
+- I can build a short preventive checklist with frequencies.
+- I can sketch a preventive plan for one device.
 
 ### Social
-- Treat preventive care as a **shared** responsibility.
-- Practice **early reporting** and resist pressure to skip care steps.
-- Propose fair rules for maintenance downtime.
-- Draft a community care pledge.
 
-- **Preventive-Care-Technical-Worksheet.pdf** — Printable PDF.
+- I see preventive care as a **shared** responsibility, not only an IT job.
+- I can explain why **early reporting** helps a group.
+- I can write a respectful response to pressure to skip approved updates or backups.
+- I can suggest **fair rules** around maintenance downtime.
+- I can draft a short community care pledge.

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **game loop** repeats actions and feedback. This can help players practice a skill, but endless repetition or time pressure can make it difficult to stop or participate comfortably.
+**What you will learn:** A **game loop** repeats player actions, game rule checks and feedback until a stopping condition is reached. **Feedback** tells the player what happened after an action. This can help players practice a skill, but endless repetition or time pressure can make it difficult to stop or participate comfortably.
 
 **Do this:**
 
@@ -49,7 +49,7 @@ Immediate feedback can help a player understand whether a move followed the rule
 
 ## Part 3 – Make timing flexible (about 5 minutes)
 
-A fixed countdown can challenge some players while excluding others who need extra time to read or move. Different timing modes can preserve the same goal if the timing is not the skill being practiced.
+A fixed countdown can challenge some players while excluding others who need extra time to read or move. Different timing modes can preserve the same goal if timing is not the skill being practiced. In shape recognition, identifying shapes correctly can be assessed without measuring speed.
 
 **Do this:**
 
@@ -63,7 +63,7 @@ A fixed countdown can challenge some players while excluding others who need ext
 
 ## Part 4 – Make a pause meaningful (about 5 minutes)
 
-A pause control should stop timing and avoid unfair progress changes until play resumes, if appropriate for the activity. Players should be able to leave a practice session at a clear stopping point.
+A **pause control** should stop the timer in this single-player practice puzzle and keep score unchanged until play resumes. Players can continue from their saved state (current score and position). Players should be able to leave a practice session at a clear stopping point.
 
 **Do this:**
 
@@ -81,7 +81,7 @@ A helpful game loop lets people act, receive understandable feedback, practice a
 
 **Do this:**
 
-1. Sketch a player experience loop showing action, feedback, retry or completion, pause and exit. Mark where a learner can choose to stop without losing the record of earned progress.
+1. Sketch the shape sorting experience: choose shape → check bin → show helpful feedback → retry or complete. Add a pause/resume path and an exit choice that saves completed progress. Label a natural stopping point.
 
    ```
    +-------------------------------------------+

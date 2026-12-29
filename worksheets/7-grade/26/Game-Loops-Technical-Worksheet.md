@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **game loop** repeats a sequence: read input, update state according to rules, and render (display) the current result. The next repetition starts with the state produced by the previous one.
+**What you will learn:** A **game loop** repeats a sequence: read **input** (player action), update **state** (current values such as position and score) according to rules, and **render** (display) the current result. The next repetition starts with the state from the previous one.
 
 **Do this:**
 
@@ -33,7 +33,7 @@
 
 ## Part 2 – Trace repeated updates (about 5 minutes)
 
-In a simplified grid game, a cursor starts at position 2. Right increases position by one; Left decreases it by one; Wait leaves it unchanged. Each row represents one repetition of the loop. Assume all positions in this trace are inside the grid.
+In a simplified grid game, a cursor starts at position 2. Right increases position by one; Left decreases it by one; Wait leaves it unchanged. Each row represents one **tick** (one update of the loop in this paper model). Assume all positions in this trace are inside the grid.
 
 **Do this:**
 
@@ -54,7 +54,7 @@ In a simplified grid game, a cursor starts at position 2. Right increases positi
 
 ## Part 3 – Check an edge condition (about 5 minutes)
 
-A **boundary rule** prevents a position from moving outside the allowed range. Suppose positions 0 through 4 are allowed. At position 4, an attempted Right leaves the position at 4. Start at 3.
+A **boundary rule** prevents a position from moving outside the allowed range. Suppose positions 0 through 4 are allowed. At position 4, an attempted Right leaves the position at 4; at position 0, an attempted Left leaves the position at 0. Other moves follow the earlier rule. Start at 3.
 
 **Do this:**
 
@@ -75,7 +75,7 @@ A **boundary rule** prevents a position from moving outside the allowed range. S
 
 ## Part 4 – Compare loop frequency (about 5 minutes)
 
-A **tick** is one update in this paper model. If the game updates at 5 ticks per second, it performs 20 ticks in 4 seconds. A render may occur after each tick or at another rate, depending on design.
+A tick is one update in this paper model. **Tick frequency** is updates per second. If the game updates at 5 ticks per second, it performs 20 ticks in 4 seconds. A render may occur after each tick or at another rate. More frequent state updates can keep controls responsive, while drawing fewer pictures per second can reduce processing work.
 
 **Do this:**
 
@@ -86,7 +86,7 @@ A **tick** is one update in this paper model. If the game updates at 5 ticks per
    | 10 | 3 | _____ |
    | 8 | 5 | _____ |
 
-2. Explain why two games can display the same scene but run different numbers of updates.
+2. Explain why a game may perform more state updates than rendered pictures per second.
 
    _________________________
 
@@ -98,7 +98,7 @@ A loop can end when a condition is reached. In an original maze puzzle, the game
 
 **Do this:**
 
-1. Draw a flowchart for that loop: input, update, exit check, render and repeat or show completion. Label the arrows from the decision Yes and No.
+1. Draw a flowchart for that loop: read movement input → update position → reached exit? Label No leading to render and repeat, and Yes leading to show completion and stop movement.
 
    ```
    +-------------------------------------------+

@@ -7,7 +7,7 @@
 ### Technical
 - I can explain features and target labels.
 - I can distinguish training and test examples.
-- I can infer a simple classification boundary.
+- I can apply a classification threshold, including its boundary.
 - I can calculate test accuracy.
 - I can assess a model's limitations and propose a new test.
 

@@ -1,12 +1,12 @@
 # System Naming: Technical Worksheet
 
-**Grade 7 · Worksheet · About 25 minutes**  
+**Grade 7 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -37,7 +37,7 @@
 
 A **path** shows where a file lives: **C:/School/Math/Report-1.docx**. The path is made of folder names and the file name. Changing a folder name changes the path.
 
-**Real-life scenario:** A student renames the folder Math to Maths. A shortcut to Report-1 stops working.
+**Real-life scenario:** A student renames the folder Math to Maths. A shortcut that still points to the old path stops working.
 
 **Discuss with a partner or reflect in writing:** Why did the shortcut break?
 
@@ -56,9 +56,9 @@ _________________________________________
 
 ## Part 3 – Rules in different systems (about 5 minutes)
 
-Systems differ. **Windows** ignores upper and lower case, many **Linux** systems do not, and each limits characters. Names like **CON** or **a/b** may be blocked.
+Systems differ. Common **Windows** file settings treat upper/lowercase as the same. Many **Linux** file systems distinguish case. Exact rules depend on the file system and settings; Windows normally blocks reserved names like **CON**, and / cannot be part of a single filename on either system.
 
-**Real-life scenario:** Report.docx and report.docx can exist together in Linux but not in Windows.
+**Real-life scenario:** Report.docx and report.docx can exist together on a case-sensitive file system but may conflict when copied to a case-insensitive one.
 
 **Critical thinking:** What problem does this cause when moving files?
 
@@ -80,7 +80,7 @@ _________________________________________
 
 Systems also name **users** (login names), **devices** (LAPTOP-02) and **networks** (Wi-Fi names). A clear naming plan avoids duplicates and makes troubleshooting easier.
 
-**Real-life scenario:** Two lab computers have the same device name. The network confuses them.
+**Real-life scenario:** Two lab computers have the same device name. IT cannot distinguish the computers easily by their displayed names.
 
 **Discuss with a partner or reflect in writing:** How can a naming plan help?
 
@@ -88,7 +88,9 @@ _________________________________________
 
 **Do this:**
 
-1. **Write** a pattern for naming five lab computers.
+1. **Write** a unique pattern for naming five fictional lab computers.
+
+   _________________________
 
    _________________________
 
@@ -103,7 +105,10 @@ System names distinguish resources such as devices, accounts or services so they
 **Do this:** Draw a map of one system: drive, folders and a file. Write each name.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write the full path of your file.
