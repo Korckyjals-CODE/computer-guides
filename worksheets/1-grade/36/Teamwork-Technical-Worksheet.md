@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Teamwork** means people work together toward one goal. They can each do a task. A team can make a drawing using paper or a computer.
+**What you will learn:** **Teamwork** means people work together toward one goal. They can each do a task. A team can make one drawing on paper or a computer.
 
 **Do this:**
 
@@ -39,7 +39,7 @@
 
 ## Part 2 – Tools for tasks (about 5 minutes)
 
-A team making a classroom poster can use pencils to draw, a computer to make a digital picture and a printer to make a paper copy.
+A pencil draws on paper. A computer makes a picture on a screen. A **printer** puts a picture on paper.
 
 **Do this:**
 
@@ -88,11 +88,11 @@ A team wants a poster that shows two pencils and one book. They check it togethe
 
 ## Part 5 – Draw a team plan (about 5 minutes)
 
-A group can share a drawing task. One learner can draw the title picture and another can add an arrow.
+One team member draws a pencil for a shelf sign. The other adds an arrow.
 
 **Do this:**
 
-1. Draw a pretend team poster for a pencil shelf. Show one learner adding a pencil picture and another adding an arrow.
+1. Draw two learners making a shelf sign. One adds a pencil and the other adds an arrow to the right.
 
    ```
    +-------------------------------------------+

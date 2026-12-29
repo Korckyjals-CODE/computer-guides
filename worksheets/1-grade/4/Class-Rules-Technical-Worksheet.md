@@ -1,4 +1,4 @@
-# Class Rules: Technical Worksheet
+# Class Rules – Technical Worksheet
 
 **Grade 1 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
@@ -21,71 +21,73 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **rule** tells us how to use a computer safely. A tidy desk helps us work.
+**What you will learn:** A **rule** helps us use a computer safely. Keep drinks away.
 
 **Do this:**
 
-1. Circle the safe setup: Juice beside keys · Juice away from keys.
+1. Circle a safe desk: Juice beside keys · Juice away from keys.
 
 ---
 
 ## Part 2 – Move the mouse (about 5 minutes)
 
-A mouse moves a pointer. Move it gently on a flat surface.
+Move a mouse gently on a flat desk.
 
 **Do this:**
 
-1. Draw a mouse on a flat desk.
+1. Circle the safe action: Slide the mouse slowly · Pull its cord.
+
+2. Draw a mouse on a desk.
 
    ```
    +-------------------------------------------+
    |                                           |
+   |                                           |
    +-------------------------------------------+
    ```
-
-2. Circle the action: Pull its cord · Slide the mouse slowly.
 
 ---
 
 ## Part 3 – Use keys gently (about 5 minutes)
 
-Press a key once to type a letter. A hard push can hurt the key.
+Tap a key gently once.
 
 **Do this:**
 
-1. Write the letter A as if you pressed it once.
+1. Circle a gentle action: Hit hard · Tap once.
+
+2. Write A once, as if you tapped its key.
 
    _________________________
 
-2. Circle the gentle action: Tap once · Hit hard.
-
 ---
 
-## Part 4 – Stop when something breaks (about 5 minutes)
+## Part 4 – Stop and tell (about 5 minutes)
 
-Do not pull broken cables. Stop and tell an adult.
+If a cable is loose, do not pull or touch it. Tell an adult.
 
 **Do this:**
 
-1. A cable is loose. Circle: Pull it · Tell an adult.
+1. Circle the safe choice: Tell an adult · Pull the cable.
 
 2. Draw a stop sign.
 
    ```
    +-------------------------------------------+
    |                                           |
+   |                                           |
    +-------------------------------------------+
    ```
 
 ---
 
-## Part 5 – Make a tidy station (about 5 minutes)
+## Part 5 – Make a tidy desk (about 5 minutes)
 
-A keyboard, mouse and screen need space. Drinks stay away.
+Leave space for the screen, keyboard and mouse.
 
 **Do this:**
 
-1. Draw a computer station with space for the mouse and no drinks.
+1. Draw a computer desk with space for the mouse. Keep drinks away.
 
    ```
    +-------------------------------------------+
@@ -101,14 +103,14 @@ A keyboard, mouse and screen need space. Drinks stay away.
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can explain a safe setup.
+- [ ] I choose a safe desk.
 - [ ] I know how to move a mouse.
-- [ ] I can use the keyboard gently.
-- [ ] I know when to stop.
-- [ ] I can draw a tidy computer station.
+- [ ] I choose gentle keys.
+- [ ] I ask for help with cables.
+- [ ] I draw a tidy desk.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
 ---
 
-*Worksheet on Class Rules (Technical). Central topic: Class Rules. Main technology area: Computer care.*
+*Worksheet on Class Rules (Technical). Central topic: Class Rules. Main technology area: Computer care and rules.*

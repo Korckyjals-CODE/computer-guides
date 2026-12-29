@@ -70,7 +70,7 @@ Two people may want to speak. Taking turns helps each person share an idea.
 
 ## Part 4 – Ask for help (about 5 minutes)
 
-If a message on a screen makes you worried or confused, show it to a trusted adult. Do not share private details.
+If a message on a screen makes you worried or confused, show it to a trusted adult. Keep your password private. Do not send your name or address to a stranger.
 
 **Do this:**
 
@@ -93,7 +93,7 @@ Pictures and kind words can help classmates understand what to do.
 
 **Do this:**
 
-1. Draw two learners sharing a kind message about taking turns with a tablet. Add a speech bubble or a helpful picture.
+1. Draw a learner asking for a pencil and another lending one. Add a heart or the word Please.
 
    ```
    +-------------------------------------------+

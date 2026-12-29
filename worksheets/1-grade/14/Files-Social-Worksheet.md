@@ -1,12 +1,10 @@
 # Files: Social Worksheet
 
-**Grade 1 · Worksheet · About 25 minutes**  
+**Grade 1 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
----
-
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,109 +19,103 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** People share and care for files together. We save our work, keep it tidy, and ask before we open or change a friend's files.
+**What you will learn:** A friend made a drawing. Ask before opening their file.
 
-**Do this:**
+**Do this:** Circle the kind choice.
 
-1. **Name** one file you would like to share with a friend.
-
-   _________________________
-
-2. **Circle** the kind thing to do with a friend's file: Ask first · Delete it
+- Ask first
+- Delete
 
 ---
 
-## Part 2 – Ask first (about 5 minutes)
+## Part 2 – Respect work (about 5 minutes)
 
-A file made by a friend belongs to that friend. We ask before we open or change it.
+If a friend says no, leave the file as it is.
 
-**Real-life scenario:** Sam sees Ana's drawing file. He asks, “May I look?”
+**Do this:** Circle what to do with their file.
 
-**Discuss with a partner or reflect in writing:** Why do we ask first?
+- Delete
+- Leave it
 
-_________________________________________
+Draw a friend asking first.
 
-**Do this:** Circle **Kind** or **Not kind**.
-
-| What happens | Kind? |
-|---|---|
-| We ask before opening | Kind · Not kind |
-| We delete a friend's file | Kind · Not kind |
-| We say thank you | Kind · Not kind |
-| We change it without asking | Kind · Not kind |
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
 
 ---
 
 ## Part 3 – Tidy folders (about 5 minutes)
 
-A tidy folder helps everyone find files quickly. We put files back where they belong.
+Put files in their agreed folder. It helps others find them.
 
-**Real-life scenario:** The class folder is messy. Nobody finds the story.
+**Do this:** Circle what holds files.
 
-**Critical thinking:** How can we keep a folder tidy?
+- Folder
+- Loose files
 
-_________________________________________
+Draw a folder with one file inside.
 
-**Word bank:** *Tidy* · *Name* · *Together*
-
-**Do this:** Fill in the best word.
-
-| Situation | Good choice |
-|---|---|
-| We give each file a clear ... | _____ |
-| We keep the folder ... | _____ |
-| We work ... as a class | _____ |
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
 
 ---
 
-## Part 4 – Sharing work (about 5 minutes)
+## Part 4 – Share safely (about 5 minutes)
 
-Sharing a file lets friends see your work. We share only with people we trust.
+Ask a teacher before sharing work online.
 
-**Real-life scenario:** Zoe shares her story with her teacher.
+**Do this:** Circle what you should do.
 
-**Discuss with a partner or reflect in writing:** Who can you share a file with?
+- Ask teacher
+- Say nothing
 
-_________________________________________
+Draw an adult you can ask.
 
-**Do this:**
-
-1. **Write** one kind word you can say about a friend's work.
-
-   _________________________
-
-2. **Circle** the kind helper: Says something nice · Laughs at the work
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
 
 ---
 
-## Part 5 – Friends and files (about 5 minutes)
+## Part 5 – Draw a rule (about 5 minutes)
 
-Saving your own work and asking before changing another person's file protects everyone's efforts.
+A file belongs to someone's work. Respect it.
 
-**Do this:** Draw two friends looking at a file together.
+**Do this:** Draw friends showing a picture with permission. Circle the kind action.
+
+- Ask first
+- Delete
+
 
 ```
-(Draw here)
++--------------------------------------+
+|                                      |
+|                                      |
++--------------------------------------+
 ```
-
-Write one kind thing you can do with files.
-
-_________________________
 
 ---
 
 ## Part 6 – Check what you learned (about 2 minutes)
 
-**Checklist.** Put a ✓ in the box when it is true for you.
+Put a ✓ in the box when the statement is true for you.
 
-- [ ] I know to **ask first** before opening a friend's file.
-- [ ] I know to keep folders **tidy**.
-- [ ] I can **share** work with kind people.
-- [ ] I can say something **kind** about work.
-- [ ] I can say one rule for sharing files.
+- [ ] I ask before using work.
+- [ ] I respect files.
+- [ ] I keep folders tidy.
+- [ ] I share safely.
+- [ ] I can draw a caring rule.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
 ---
 
-*Worksheet on Files (Social). Central topic: Files on a computer. Main technology area: Computers (files and storage).*
+*Worksheet on Files (Social). Central topic: Files. Main technology area: Caring for shared files.*

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Communication** means sharing information. People can use words, pictures or gestures. Computers can show pictures and words.
+**What you will learn:** **Communication** means sharing information. People can use words, pictures or hand signs. Computers can show pictures and words.
 
 **Do this:**
 
@@ -39,7 +39,7 @@
 
 ## Part 2 – Tools for messages (about 5 minutes)
 
-A screen can show a picture. A speaker can play a spoken message. A pencil can write words on paper.
+A **screen** can show a picture. A **speaker** can play a voice. A pencil can write words.
 
 **Do this:**
 
@@ -71,7 +71,7 @@ A clear picture can help a person understand what to do. A picture of an open bo
 
 **Do this:**
 
-1. Draw a picture of an open book with an arrow pointing to it.
+1. Draw an open book and an arrow pointing to it.
 
    ```
    +-------------------------------------------+
@@ -88,7 +88,7 @@ Use a picture, a few words, or both to share information.
 
 **Do this:**
 
-1. Draw a pretend classroom message that tells learners where to return pencils. Include a pencil picture and an arrow.
+1. Draw a pretend classroom message that shows the pencil box on the left. Include a pencil and an arrow pointing left.
 
    ```
    +-------------------------------------------+
@@ -107,7 +107,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I recognize communication.
 - [ ] I match a tool to a message.
 - [ ] I understand sender and receiver.
-- [ ] I choose clear pictures.
+- [ ] I draw a clear picture with an arrow.
 - [ ] I draw a message.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

@@ -1,12 +1,10 @@
 # Instructions Game: Social Worksheet
 
-**Grade 1 · Worksheet · About 25 minutes**\
+**Grade 1 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
----
-
-**Name:** _________________________\
-**Grade/Section:** _________________________\
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,83 +19,88 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** In an instructions game, we listen, take turns and use kind words. A computer game can be more fun when everyone understands how to play.
+**What you will learn:** In an instruction game, listen before taking a turn.
 
-**Do this:**
+**Do this:** Circle how to listen.
 
-1. Circle the kind instruction: “Move the piece, please” · “Move it, silly.”
-
-2. Name a game with rules.
-
-   _________________________
+- Listen
+- Shout
 
 ---
 
-## Part 2 – Listen and ask (about 5 minutes)
+## Part 2 – Ask (about 5 minutes)
 
-A friend may not hear an instruction. **Listen** and ask them to repeat it if you are unsure.
+If a step is not clear, ask a friend to repeat it.
 
-**Do this:**
+**Do this:** Circle what helps.
 
-1. Circle what helps: Guess and grab · Ask to hear it again.
+- Grab
+- Ask
 
-2. Draw a face that is listening.
+Draw a friend asking for help.
 
-   ```
-   +-------------------------------------------+
-   |                                           |
-   +-------------------------------------------+
-   ```
-
----
-
-## Part 3 – Take turns (about 5 minutes)
-
-When people share a tablet, taking turns gives each person time to play. A turn ends before the next player starts.
-
-**Do this:**
-
-1. Circle the fair action in each row.
-
-   | Situation | Choice |
-   | --- | --- |
-   | Two players want a turn | Take turns · Grab it |
-   | Your turn ends | Hide it · Pass it |
-   | A friend is confused | Help kindly · Laugh |
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
 
 ---
 
-## Part 4 – Give kind directions (about 5 minutes)
+## Part 3 – Turns (about 5 minutes)
 
-Say one thing at a time. If a friend makes a mistake, do not shout. A clear step helps them try again.
+Two friends want to play. Each needs a turn.
 
-**Do this:**
+**Do this:** Circle the fair way.
 
-1. Circle the useful direction: “Wrong!” · “Tap the star, please.”
+- Take turns
+- Grab
 
-2. Discuss or think on your own: What could you say if a friend needs help?
+Draw two friends waiting and playing.
 
-   _________________________
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
+
+---
+
+## Part 4 – Kind directions (about 5 minutes)
+
+A friend makes a mistake. Give a clear, kind instruction.
+
+**Do this:** Circle the kind words.
+
+- You are wrong!
+- Try the star
+
+Draw a friend giving kind directions.
+
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
 
 ---
 
 ## Part 5 – Play together (about 5 minutes)
 
-Good instructions help everyone take part. Make a simple picture game that a friend could follow.
+A good game gives both friends a turn.
 
-**Do this:**
+**Do this:** Draw two friends. Give one a circle card and one a star card. Draw an arrow from the first turn to the next. Circle who gets a turn.
 
-1. Draw two cards, one with a circle and one with a star. Draw arrows to show which card to choose first.
+- Both friends
+- Only one
 
-   ```
-   +-------------------------------------------+
-   |                                           |
-   |                                           |
-   |                                           |
-   +-------------------------------------------+
-   ```
 
-2. Circle how to finish the game: Let both play · Give only yourself a turn.
+```
++--------------------------------------+
+|                                      |
+|                                      |
++--------------------------------------+
+```
 
 ---
 
@@ -105,14 +108,14 @@ Good instructions help everyone take part. Make a simple picture game that a fri
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can listen to instructions.
-- [ ] I can take turns.
-- [ ] I can ask for help.
-- [ ] I can give kind directions.
-- [ ] I can check that a friend understands.
+- [ ] I listen to instructions.
+- [ ] I ask for help.
+- [ ] I take turns.
+- [ ] I give kind directions.
+- [ ] I draw a fair game.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
 ---
 
-*Worksheet on Instructions Game (Social). Central topic: Instructions Game. Main technology area: Digital citizenship and cooperation.*
+*Worksheet on Instructions Game (Social). Central topic: Instructions Game. Main technology area: Kind instructions and turns.*

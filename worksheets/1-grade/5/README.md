@@ -5,32 +5,34 @@
 ## Learning objectives
 
 ### Technical
-- I can find a pattern.
-- I can say what repeats.
-- I can finish a color pattern.
-- I can spot a different shape.
-- I can draw a repeating pattern.
+- I recognize a pattern.
+- I finish a shape pattern.
+- I finish a color pattern.
+- I find a mistake.
+- I draw a repeating pattern.
 
 ### Social
-- I can find a classroom routine.
-- I can follow a turn pattern.
-- I can see when a routine changes.
-- I can share with others.
-- I can draw a helpful pattern.
+- I recognize a routine.
+- I follow a turn pattern.
+- I know what happens before and after.
+- I give a missed turn.
+- I draw a class routine.
 
 ## Files
 
-HTML: browser printing; MD: editable source text; technical PDF: print-ready Letter format.
+HTML: browser printing; MD: editable source text; PDF: print-ready Letter format.
 
+- `Patterns-Social-Worksheet.html`
+- `Patterns-Social-Worksheet.md`
 - `Patterns-Technical-Worksheet.html`
 - `Patterns-Technical-Worksheet.md`
 - `Patterns-Technical-Worksheet.pdf`
-- `Patterns-Social-Worksheet.html`
-- `Patterns-Social-Worksheet.md`
-- `adapted/spanish/Patrones-Tecnica-Worksheet.html`
-- `adapted/spanish/Patrones-Tecnica-Worksheet.pdf`
 - `adapted/spanish/Patrones-Social-Worksheet.html`
 - `adapted/spanish/Patrones-Social-Worksheet.pdf`
+- `adapted/spanish/Patrones-Tecnica-Worksheet.html`
+- `adapted/spanish/Patrones-Tecnica-Worksheet.pdf`
 - `adapted/spanish/README.md`
+
+## Adapted Spanish siblings
 
 The Spanish adaptation uses larger pictograms, short instructions and less writing for beginning readers; it teaches the same ideas.

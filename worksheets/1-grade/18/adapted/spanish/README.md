@@ -1,10 +1,26 @@
-# Solución de problemas – Versión adaptada en español (1.º, semana 18)
+# Solucion De Problemas – Hojas adaptadas (español)
 
-- **Uso:** Dos hojas independientes para lectores iniciales o estudiantes que todavía no leen con fluidez.
-- **Formato:** Lápiz y papel, sin computadora ni internet; pictogramas SVG grandes y autocontenidos junto a las opciones, consignas cortas, círculos y dibujos; escritura mínima (números).
-- **Tiempo:** Aproximadamente 25 minutos por hoja. Si es necesario, un adulto puede facilitar el acceso a la consigna sin indicar la respuesta.
-- **Técnica:** Reconocer el problema, mirar una pista, ordenar pasos, probar, comprobar y representar una solución.
-- **Social:** Mantener la calma, escuchar, compartir turnos, pedir ayuda a un adulto de confianza y buscar una solución justa.
-- **Archivos:** `Solucion-De-Problemas-Tecnica-Worksheet.html` y `Solucion-De-Problemas-Tecnica-Worksheet.pdf` (Carta); `Solucion-De-Problemas-Social-Worksheet.html` y `Solucion-De-Problemas-Social-Worksheet.pdf` (Carta).
+**Uso:** Primer grado, lectores iniciales. Dos hojas autónomas, lápiz y papel, unos 25 minutos por hoja. Frases breves, pictogramas SVG internos grandes, encerrar y dibujar con escritura mínima. No se requiere conexión, computadora ni material extra. Mismas ideas centrales que la versión en inglés, en español sencillo. Imprimir en Carta sin encabezados o pies del navegador.
 
-Complementan las dos hojas estándar en inglés sobre Problem solving. No las reemplazan ni requieren un proyecto posterior.
+## Objetivos
+
+### Técnica
+- Veo un problema.
+- Miro antes de elegir.
+- Hago un plan.
+- Pruebo y reviso.
+- Dibujo una solución.
+
+### Social
+- Mantengo la calma.
+- Digo qué pasó.
+- Tomo turnos.
+- Pido ayuda.
+- Dibujo solución justa.
+
+## Archivos
+
+- `Solucion-De-Problemas-Social-Worksheet.html`
+- `Solucion-De-Problemas-Social-Worksheet.pdf`
+- `Solucion-De-Problemas-Tecnica-Worksheet.html`
+- `Solucion-De-Problemas-Tecnica-Worksheet.pdf`

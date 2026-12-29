@@ -1,12 +1,10 @@
 # Computer Care: Social Worksheet
 
-**Grade 1 · Worksheet · About 25 minutes**  
+**Grade 1 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
----
-
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,108 +19,103 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Computers at school are for **everyone**. Care means being kind to the machine and kind to classmates. In this worksheet you will think about sharing, telling a grown-up when something is wrong, and class care rules.
+**What you will learn:** One school computer is for the class to use.
 
-**Do this:**
+**Do this:** Circle who can use it.
 
-1. **Name one computer or tablet** your class shares.
-
-   _________________________
-
-2. **Circle** who it belongs to: Only me · The whole class · A friend
+- Only one child
+- Classmates
 
 ---
 
-## Part 2 – We share the computer (about 5 minutes)
+## Part 2 – Leave it ready (about 5 minutes)
 
-When many children use one computer, each person leaves it ready for the next person. That is **fair care**.
+Leave the table clear for the next friend. Ask a teacher to help with spills.
 
-**Real-life scenario:** Omar finishes his turn. He leaves sticky juice on the keys and walks away. Mia sits down next. Her fingers stick. She cannot type well.
+**Do this:** Circle the keyboard ready for a friend.
 
-**Discuss with a partner or reflect in writing:** What should Omar do before he leaves?
+- Clear
+- Crumbs
 
-_________________________________________
-
-**Do this:** Circle **Yes** or **No**.
-
-| End of turn | Kind for the next student? |
-|-------------|----------------------------|
-| Push the chair in and leave the computer ready | Yes · No |
-| Leave crumbs on the keyboard | Yes · No |
-| Tell the next child if a key feels sticky | Yes · No |
-
----
-
-## Part 3 – Tell a grown-up (about 5 minutes)
-
-If something looks broken, wet, or strange, tell a **teacher** or another grown-up. Do not hide it. Asking for help is part of care.
-
-**Real-life scenario:** Sofia sees a crack on the tablet screen. She did not make the crack. She wonders if she should stay quiet so nobody thinks she broke it.
-
-**Critical thinking:** Why is telling the teacher a brave and helpful choice?
-
-_________________________________________
-
-**Do this:** Circle **Tell a grown-up** or **Keep it secret**.
-
-| What you notice | Better choice |
-|-----------------|---------------|
-| A cable is almost broken | Tell a grown-up · Keep it secret |
-| Water spilled near the computer | Tell a grown-up · Keep it secret |
-| The screen will not turn on | Tell a grown-up · Keep it secret |
-
----
-
-## Part 4 – Class care rules (about 5 minutes)
-
-A short **rule** helps everyone remember how to care for shared computers.
-
-**Real-life scenario:** Two children reach for the same mouse at once. One pulls hard. The mouse cord stretches. Both children feel upset.
-
-**Discuss with a partner or reflect in writing:** What fair rule would help next time?
-
-_________________________________________
-
-**Do this:** Number these steps 1, 2, and 3. 1 happens first.
-
-| Action | Order (1, 2, or 3) |
-|--------|---------------------|
-| The next child uses the computer gently | _____ |
-| Children agree who goes first | _____ |
-| The first child finishes and leaves it ready | _____ |
-
----
-
-## Part 5 – A care poster (about 5 minutes)
-
-A poster can remind everyone to keep a shared computer clean and safe.
-
-**Do this:**
-
-1. **Draw a class poster** about computer care. Write one short rule on it.
+Draw a clear table beside a computer.
 
 ```
-(Draw here)
++--------------------------------------+
+|                                      |
++--------------------------------------+
 ```
 
-2. **Write who** your poster helps.
+---
 
-   _________________________
+## Part 3 – Tell an adult (about 5 minutes)
+
+Kim sees a crack in the computer screen. Do not touch it. Tell a teacher.
+
+**Do this:** Circle what Kim should do.
+
+- Say nothing
+- Tell teacher
+
+Draw a teacher you can tell.
+
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
+
+---
+
+## Part 4 – Fair turns (about 5 minutes)
+
+First one friend, then the next. Do not pull the mouse.
+
+**Do this:** Circle the fair way.
+
+- Wait a turn
+- Pull mouse
+
+Draw two friends and an arrow from one to the next.
+
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
+
+---
+
+## Part 5 – Class sign (about 5 minutes)
+
+A sign can remind the class to care.
+
+**Do this:** Circle one care rule. Draw a sign that shows it.
+
+- Take turns
+- Tell teacher
+
+
+```
++--------------------------------------+
+|                                      |
+|                                      |
++--------------------------------------+
+```
 
 ---
 
 ## Part 6 – Check what you learned (about 2 minutes)
 
-**Checklist.** Put a ✓ in the box when it is true for you.
+Put a ✓ in the box when the statement is true for you.
 
-- [ ] I know school computers are for the **whole class**.
-- [ ] I can leave a computer **ready** for the next student.
-- [ ] I know to **tell a grown-up** if something looks wrong.
-- [ ] I can think of a **fair rule** for sharing.
-- [ ] I can make a short care poster.
+- [ ] I know the computer is shared.
+- [ ] I leave keys ready.
+- [ ] I tell an adult.
+- [ ] I wait for a turn.
+- [ ] I can draw a class rule.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
 ---
 
-*Worksheet on Computer Care (Social). Central topic: Computer care. Main technology area: Computers and how we share them.*
+*Worksheet on Computer Care (Social). Central topic: Computer Care. Main technology area: Shared computer care.*

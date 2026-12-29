@@ -21,11 +21,11 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **AI** means artificial intelligence. AI tools trained on examples may group pictures or suggest words. An AI tool is a computer tool, not a person.
+**What you will learn:** **AI** means artificial intelligence. Some AI tools learn from many examples, like pictures of cats and dogs. An AI tool is a computer tool, not a person.
 
 **Do this:**
 
-1. Circle the computer tool: Playground slide · App trained on examples to group pictures.
+1. Circle the computer tool: Playground slide · App that learned from examples of pictures.
 
 2. Draw a computer.
 
@@ -39,13 +39,16 @@
 
 ## Part 2 – Check its answers (about 5 minutes)
 
-AI may make mistakes. A person can check what it shows.
+An AI tool can make a wrong guess. Look at the picture to check its guess.
 
 **Do this:**
 
-1. A tool calls a picture of a cat a dog. Circle what to do: Check the picture · Copy the wrong word.
+1. The tool says Dog. Look at the picture. Circle the right name: Cat · Dog.
 
-2. Draw a cat.
+   <!-- Keep this printed animal drawing with the question. -->
+   <svg viewBox="0 0 100 96" role="img" aria-label="Animal picture to check" style="display:block;width:100px;height:auto;margin:.2rem 0;color:#222"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M18 30 20 8l22 15h16L80 8l2 22q14 37-32 52Q4 67 18 30zM29 43h8m26 0h8M44 56l6 5 6-5M50 61v6m0 0-10 5m10-5 10 5M4 55l22 5m70-5-22 5"/></g></svg>
+
+2. Draw another picture of the same animal.
 
    ```
    +-------------------------------------------+
@@ -58,7 +61,7 @@ AI may make mistakes. A person can check what it shows.
 
 ## Part 3 – Keep things private (about 5 minutes)
 
-Your home address and private photos should not be given to a tool without a trusted adult's help.
+Your home address and private photos are not for AI games. Use a made-up picture instead. Ask a grown-up you trust for help.
 
 **Do this:**
 
@@ -93,7 +96,7 @@ A person can check an AI tool that groups pictures.
 
 **Do this:**
 
-1. Draw a learner checking a picture of a bird on a screen with a trusted adult. Show the learner pointing to the picture.
+1. Draw a bird on a screen. Draw a child and a trusted adult looking at it.
 
    ```
    +-------------------------------------------+
@@ -112,11 +115,13 @@ A person can check an AI tool that groups pictures.
 Put a ✓ in the box when the statement is true for you.
 
 - [ ] I know AI is a tool.
-- [ ] I check its answers.
+- [ ] I can check a picture guess.
 - [ ] I keep private information safe.
 - [ ] I ask for help.
 - [ ] I can show safe use.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on AI Idea (Social). Central topic: AI Idea. Main technology area: Responsible artificial intelligence.*

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Games can help us enjoy time together. **Rules** and **turn-taking** help make games fair. We can be kind whether we win or lose.
+**What you will learn:** Games can be fun together. A **rule** tells us how to play. **Taking turns** means each player gets a chance. The same rule is fair to everyone.
 
 **Do this:**
 
@@ -43,7 +43,7 @@ Everyone needs to know the rules. If a game allows one move each turn, everyone 
 
 **Do this:**
 
-1. Circle the fair action.
+1. Circle one fair action in each row.
 
 | Situation | Choice |
 | --- | --- |
@@ -55,7 +55,7 @@ Everyone needs to know the rules. If a game allows one move each turn, everyone 
 
 ## Part 3 – Be kind when playing (about 5 minutes)
 
-A friend may make a mistake. We can explain a rule politely. We should never laugh at them or hurt them.
+If a friend makes a mistake, help them try again. Use kind words. Do not laugh at them.
 
 **Do this:**
 
@@ -73,15 +73,13 @@ A friend may make a mistake. We can explain a rule politely. We should never lau
 
 ## Part 4 – Include others (about 5 minutes)
 
-Some friends may need a large game piece or more time to make a move. Find a way for everyone to take part.
+A friend may need a big game piece to see it. Another friend may need more time. Ask what helps so everyone can play.
 
 **Do this:**
 
 1. Circle the helpful choice: Offer a larger game piece if it helps · Refuse to let a friend play.
 
-2. Think: how can you help someone who cannot see a small piece?
-
-   _________________________
+2. Circle another helpful action: Give a friend more time · Take their turn away.
 
 ---
 
@@ -91,7 +89,7 @@ A game can finish when someone reaches a goal. Players can say good job and than
 
 **Do this:**
 
-1. Draw two players celebrating kindly after a game.
+1. Draw two players smiling and waving after a game.
 
    ```
    +-------------------------------------------+
@@ -116,5 +114,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can handle a game ending.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Games (Social). Central topic: Games. Main technology area: Playing kindly and fairly.*

@@ -15,7 +15,7 @@
 - I recognize fair teamwork.
 - I take turns with tools.
 - I listen to ideas.
-- I ask for help kindly.
+- I offer help kindly.
 - I draw a helpful team.
 
 ## Files

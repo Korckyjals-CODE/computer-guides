@@ -8,3 +8,19 @@ Versión adaptada en español para lectores iniciales. Mantiene las ideas de las
 - `La-Idea-De-Los-Robots-Tecnica-Worksheet.pdf`
 - `La-Idea-De-Los-Robots-Social-Worksheet.html`
 - `La-Idea-De-Los-Robots-Social-Worksheet.pdf`
+
+## Objetivos verificados
+
+Técnica:
+- Reconozco un robot.
+- Elijo un paso.
+- Reconozco una rueda.
+- Veo la meta.
+- Dibujo un robot útil.
+
+Social:
+- Elijo un trabajo útil.
+- Dejo espacio.
+- Pido permiso.
+- Pido ayuda.
+- Dibujo un robot útil.

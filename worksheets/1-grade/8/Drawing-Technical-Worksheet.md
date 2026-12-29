@@ -1,4 +1,4 @@
-# Drawing: Technical Worksheet
+# Drawing – Technical Worksheet
 
 **Grade 1 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
@@ -21,31 +21,23 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A drawing can be made with shapes, lines and colors. A **drawing tool** helps us create pictures on a computer or on paper.
+**What you will learn:** A drawing uses lines and shapes. A pencil or drawing app can make them.
 
 **Do this:**
 
-1. Circle what can draw a line: Pencil · Cup.
-
-2. Draw a line.
-
-   ```
-   +-------------------------------------------+
-   |                                           |
-   +-------------------------------------------+
-   ```
+1. Circle what draws a line: Cup · Pencil.
 
 ---
 
-## Part 2 – Choose a shape (about 5 minutes)
+## Part 2 – Choose shapes (about 5 minutes)
 
-A circle is round. A square has four equal straight sides and four corners like the corner of a page. Drawing programs often have tools for both.
+A circle is round. A square has four equal sides and four square corners. A triangle has three straight sides.
 
 **Do this:**
 
-1. Choose the shape.
+1. Circle the shape.
 
-   | Picture | Shape |
+   | Thing | Circle one |
    | --- | --- |
    | Ball outline | Circle · Square |
    | Square window | Circle · Square |
@@ -55,43 +47,40 @@ A circle is round. A square has four equal straight sides and four corners like 
 
 ## Part 3 – Use color (about 5 minutes)
 
-A color tool can fill a shape. On paper, you can color inside a shape with crayons or pencils.
+Fill a shape with color. You can shade with a pencil.
 
 **Do this:**
 
-1. Draw a circle and color it if you have a color pencil. Otherwise shade it.
+1. Draw a circle. Color or shade inside it.
 
    ```
    +-------------------------------------------+
    |                                           |
+   |                                           |
    +-------------------------------------------+
    ```
-
-2. Circle where the color belongs: All over the table · Inside the circle.
 
 ---
 
 ## Part 4 – Change a drawing (about 5 minutes)
 
-An eraser removes a mark. Undo in a drawing program goes back one action.
+**Undo** in a drawing app goes back one action. An eraser removes a pencil mark.
 
 **Do this:**
 
-1. Circle what helps when a line is wrong: Add more random lines · Undo.
+1. Circle what helps if a digital line is wrong: Undo · Random lines.
 
-2. Discuss or think: What do you do if you draw the wrong shape?
-
-   _________________________
+2. Circle what helps on paper: Cup · Eraser.
 
 ---
 
 ## Part 5 – Make a picture (about 5 minutes)
 
-Combine shapes to make a picture. Look at your drawing and check if it has all the shapes you planned.
+A picture can combine different shapes.
 
 **Do this:**
 
-1. Draw a house with a square and triangle, and a round sun above it.
+1. Draw a house with a square and triangle. Draw a round sun above it. Check all three shapes.
 
    ```
    +-------------------------------------------+
@@ -100,8 +89,6 @@ Combine shapes to make a picture. Look at your drawing and check if it has all t
    |                                           |
    +-------------------------------------------+
    ```
-
-2. Circle how to check: Count the shapes · Hide the drawing.
 
 ---
 
@@ -109,14 +96,14 @@ Combine shapes to make a picture. Look at your drawing and check if it has all t
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can recognize drawing tools.
-- [ ] I can choose a shape.
-- [ ] I can use color.
-- [ ] I can change a drawing.
-- [ ] I can check my picture.
+- [ ] I recognize drawing tools.
+- [ ] I choose shapes.
+- [ ] I color or shade a shape.
+- [ ] I know Undo can fix a mark.
+- [ ] I draw and check a picture.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
 ---
 
-*Worksheet on Drawing (Technical). Central topic: Drawing. Main technology area: Computers and drawing tools.*
+*Worksheet on Drawing (Technical). Central topic: Drawing. Main technology area: Drawing and digital tools.*

@@ -56,19 +56,19 @@ Shapes can have different features. A triangle has three straight sides. A squar
 
 ## Part 3 – Follow an arrow (about 5 minutes)
 
-A token starts in box 2. An arrow right means move one box right. An arrow left means move one box left. Imagine four numbered boxes: 1, 2, 3, 4.
+A counter starts in box 2. → moves one box right. ← moves one box left. Row: [1] [2] [3] [4].
 
 **Do this:**
 
-1. Move right once. Circle the new box: 1 · 2 · 3 · 4.
+1. Move right once (→). Circle the new box: 1 · 2 · 3 · 4.
 
-2. From that box, move left twice. Circle the finish: 1 · 2 · 3 · 4.
+2. From that box, move left twice (← ←). Circle the finish: 1 · 2 · 3 · 4.
 
 ---
 
 ## Part 4 – Check a sequence (about 5 minutes)
 
-A drawing rule says: triangle, circle, triangle, circle. A learner drew triangle, circle, circle, circle.
+A **sequence** is an order of shapes. Rule: △ ○ △ ○. A learner drew △ ○ ○ ○.
 
 **Do this:**
 
@@ -91,7 +91,7 @@ A puzzle needs a clear rule and a place for an answer. Make a shape puzzle with 
 
 **Do this:**
 
-1. Draw a triangle, a circle and a square, in any order. Write or draw a clue that tells someone to find the shape with three straight sides. Leave the answer unmarked.
+1. Draw a triangle, circle and square. Draw three little straight lines as a clue for the shape with three sides. Do not mark the answer.
 
    ```
    +-------------------------------------------+

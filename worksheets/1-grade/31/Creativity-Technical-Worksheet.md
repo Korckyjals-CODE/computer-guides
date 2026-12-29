@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Creativity** means making new ideas or using familiar things in new ways. Shapes can become many pictures.
+**What you will learn:** **Creativity** means thinking of new ideas or using things in new ways. Shapes can become many pictures.
 
 **Do this:**
 
@@ -73,11 +73,11 @@ A triangle can be a roof or a mountain. A square can be a window or a gift box.
 
 ## Part 4 – Improve a drawing (about 5 minutes)
 
-A designer can add or change a detail to make an idea clearer. A picture of an umbrella needs a handle.
+We can improve a drawing by adding a missing part. An umbrella needs a handle so we can hold it.
 
 **Do this:**
 
-1. Draw a simple umbrella with a handle. Add one new detail to your drawing.
+1. Draw an umbrella. Add its missing handle and one detail you choose.
 
    ```
    +-------------------------------------------+
@@ -94,7 +94,7 @@ A drawing helps people understand your ideas. Use shapes, lines and details.
 
 **Do this:**
 
-1. Draw an invented playground sign for a place to put balls away. Use a shape, an arrow and a ball picture.
+1. Draw a sign for the ball box on your right. Use a shape, an arrow and a ball picture.
 
    ```
    +-------------------------------------------+
@@ -104,7 +104,7 @@ A drawing helps people understand your ideas. Use shapes, lines and details.
    +-------------------------------------------+
    ```
 
-2. Circle: Does your drawing show the purpose? Yes · Not yet.
+2. Circle: Does it show a ball and an arrow to the right? Yes · Not yet.
 
 ---
 

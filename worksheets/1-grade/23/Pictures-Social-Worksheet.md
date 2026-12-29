@@ -21,11 +21,11 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Pictures help us tell ideas and feelings. A **kind** picture can make someone smile or help someone learn.
+**What you will learn:** A **picture** can show an idea. A kind picture can help someone learn or feel happy.
 
 **Do this:**
 
-1. Circle a kind picture idea: a flower for a friend · a picture making fun of a friend.
+1. Circle a kind picture idea: a flower for a friend · a picture that hurts a friend’s feelings.
 
 2. Draw a flower.
 
@@ -43,7 +43,7 @@ A picture can show people what to do. A drawing of a bin can help us know where 
 
 **Do this:**
 
-1. Circle a helpful sign for books: a book · a shoe.
+1. You need a sign for the book shelf. Circle the picture: book · shoe.
 
 2. Draw a sign for a pencil box.
 
@@ -57,7 +57,7 @@ A picture can show people what to do. A drawing of a bin can help us know where 
 
 ## Part 3 – Respect drawings (about 5 minutes)
 
-Other people make their own drawings. Ask before you change or take someone else's picture.
+If a friend makes a picture, ask before you take it or change it. If the friend says no, leave it alone.
 
 **Do this:**
 
@@ -75,11 +75,11 @@ Other people make their own drawings. Ask before you change or take someone else
 
 ## Part 4 – Share safely (about 5 minutes)
 
-A photo can show a person or private things. Ask a trusted adult before sharing a photo of someone else.
+A photo can show a person or a home. Ask the person first before sharing a photo of them. If they say no, stop. Ask a trusted adult for help.
 
 **Do this:**
 
-1. Circle the safe choice: an invented drawing · someone else's private photo shared without asking.
+1. Circle the safe choice: your own drawing of a flower · a friend’s photo you did not ask to share.
 
 2. Draw an adult you can ask for help.
 
@@ -118,10 +118,12 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I know pictures can tell ideas.
 - [ ] I can choose a useful picture.
 - [ ] I respect other people's drawings.
-- [ ] I can ask before sharing a photo.
+- [ ] I can choose a safe picture to share.
 - [ ] I can draw a kind picture.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 ---
 

@@ -1,12 +1,10 @@
 # Files: Technical Worksheet
 
-**Grade 1 · Worksheet · About 25 minutes**  
+**Grade 1 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
----
-
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,109 +19,105 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **file** is one piece of work saved on a computer. A picture, a story, or a song can each be a file. A **folder** is like a box that holds many files.
+**What you will learn:** A **file** is saved work, like a drawing.
 
-**Do this:**
+**Do this:** Circle a saved picture.
 
-1. **Name** one thing you could save as a file, like a picture.
-
-   _________________________
-
-2. **Circle** the box that holds files: Folder · Spoon
+- Picture file
+- Real ball
 
 ---
 
-## Part 2 – What is a file (about 5 minutes)
+## Part 2 – Names (about 5 minutes)
 
-A file keeps your work safe. Every file has a **name** so we can find it again.
+A drawing of a cat can be saved as Cat.
 
-**Real-life scenario:** Ana draws a cat on the computer. She saves it as a file named Cat.
+**Do this:** Circle the name that matches this picture.
 
-**Discuss with a partner or reflect in writing:** Why does a file need a name?
 
-_________________________________________
+Picture: [visual: cat]
+- Sun
+- Cat
 
-**Do this:** Circle **Yes** or **No**.
-
-| Thing | Can it be a file? |
-|---|---|
-| A picture | Yes · No |
-| A story | Yes · No |
-| A song | Yes · No |
-| A real apple | Yes · No |
-
----
-
-## Part 3 – Files and folders (about 5 minutes)
-
-A **folder** holds files together, like a school bag holds notebooks. Files go inside folders.
-
-**Real-life scenario:** Leo puts all his animal pictures in a folder named Animals.
-
-**Critical thinking:** Why is a folder helpful?
-
-_________________________________________
-
-**Word bank:** *File* · *Folder* · *Name*
-
-**Do this:** Fill in the word that matches.
-
-| Clue | Word |
-|---|---|
-| Holds many files | _____ |
-| One saved piece of work | _____ |
-| Helps us find a file | _____ |
-
----
-
-## Part 4 – Open and save (about 5 minutes)
-
-To **save** means to keep your work. To **open** means to look at it again.
-
-**Real-life scenario:** Mia finishes a drawing. She clicks Save before she turns off the computer.
-
-**Discuss with a partner or reflect in writing:** What can happen if you forget to save?
-
-_________________________________________
-
-**Do this:**
-
-1. **Write** the word for keeping your work.
-
-   _________________________
-
-2. **Circle** the best choice: Save your work · Turn off without saving
-
----
-
-## Part 5 – My file drawing (about 5 minutes)
-
-A file stores something you made or collected. A folder keeps related files together so you can find them.
-
-**Do this:** Draw a folder with two files inside. Write a name on each file.
+Draw another cat. Copy Cat.
 
 ```
-(Draw here)
++--------------------------------------+
+|                                      |
++--------------------------------------+
 ```
 
-Write one name you could give to a drawing file.
+---
 
-_________________________
+## Part 3 – Folders (about 5 minutes)
+
+A **folder** holds files. It is like a box for saved work.
+
+**Do this:** Circle the folder.
+
+- Folder
+- File
+
+Draw a file inside a folder.
+
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
+
+---
+
+## Part 4 – Save and open (about 5 minutes)
+
+**Save** keeps work. **Open** lets us see it again.
+
+**Do this:** Circle what keeps work before turning off.
+
+- Turn off
+- Save
+
+Draw a saved picture open on a screen.
+
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
+
+---
+
+## Part 5 – Draw a folder (about 5 minutes)
+
+Two files can go in one folder.
+
+**Do this:** Draw a folder with two picture files. Circle what you open to see saved work.
+
+- File
+- Real ball
+
+
+```
++--------------------------------------+
+|                                      |
+|                                      |
++--------------------------------------+
+```
 
 ---
 
 ## Part 6 – Check what you learned (about 2 minutes)
 
-**Checklist.** Put a ✓ in the box when it is true for you.
+Put a ✓ in the box when the statement is true for you.
 
-- [ ] I know a **file** is saved work.
-- [ ] I know a **folder** holds files.
-- [ ] I know a file has a **name**.
-- [ ] I know **save** keeps my work.
-- [ ] I can open a file to see it again.
+- [ ] I know a file.
+- [ ] I name files.
+- [ ] I find a folder.
+- [ ] I know save and open.
+- [ ] I draw a folder.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
 ---
 
-*Worksheet on Files (Technical). Central topic: Files on a computer. Main technology area: Computers (files and storage).*
+*Worksheet on Files (Technical). Central topic: Files. Main technology area: Files and folders.*

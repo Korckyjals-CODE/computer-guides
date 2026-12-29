@@ -5,32 +5,32 @@
 ## Learning objectives
 
 ### Technical
-- I can recognize a computer.
-- I can name computer parts.
-- I know what a computer uses to work.
-- I can tell what a screen shows.
+- I know what a computer is.
+- I know computer parts.
+- I can choose an instruction.
+- I can check a result.
 - I can draw a computer.
 
 ### Social
-- I can name a helpful computer use.
-- I can care for equipment.
-- I can ask for permission.
-- I can share a computer kindly.
-- I can take a break.
+- I choose a helpful computer use.
+- I keep drinks away.
+- I ask permission.
+- I share fairly.
+- I plan a screen break.
 
 ## Files
 
-HTML: browser printing; MD: editable source text; technical PDF: print-ready Letter format.
+HTML: browser printing; MD: editable source text; PDF: print-ready Letter format.
 
+- `What-Is-A-Computer-Social-Worksheet.html`
+- `What-Is-A-Computer-Social-Worksheet.md`
 - `What-Is-A-Computer-Technical-Worksheet.html`
 - `What-Is-A-Computer-Technical-Worksheet.md`
 - `What-Is-A-Computer-Technical-Worksheet.pdf`
-- `What-Is-A-Computer-Social-Worksheet.html`
-- `What-Is-A-Computer-Social-Worksheet.md`
-- `adapted/spanish/Que-Es-Una-Computadora-Tecnica-Worksheet.html`
-- `adapted/spanish/Que-Es-Una-Computadora-Tecnica-Worksheet.pdf`
 - `adapted/spanish/Que-Es-Una-Computadora-Social-Worksheet.html`
 - `adapted/spanish/Que-Es-Una-Computadora-Social-Worksheet.pdf`
+- `adapted/spanish/Que-Es-Una-Computadora-Tecnica-Worksheet.html`
+- `adapted/spanish/Que-Es-Una-Computadora-Tecnica-Worksheet.pdf`
 - `adapted/spanish/README.md`
 
 ## Adapted Spanish siblings

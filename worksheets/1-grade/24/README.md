@@ -13,7 +13,7 @@
 
 ### Social
 - I can choose a helpful sound.
-- I can listen kindly.
+- I can choose a quiet voice in a library.
 - I can protect my ears.
 - I can help someone who cannot hear.
 - I can draw a safe sound reminder.

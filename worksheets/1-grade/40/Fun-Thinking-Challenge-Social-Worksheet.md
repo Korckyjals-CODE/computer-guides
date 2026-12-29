@@ -58,7 +58,7 @@ Two learners share a shape puzzle. One is ready to answer and the other needs mo
 
 ## Part 3 – Give useful clues (about 5 minutes)
 
-A clue can help a learner think. If a friend must find a square, a clue could say “Look for four equal sides.”
+A **clue** helps a learner think without giving the answer. If a friend must find a square, a clue could say “Look for four equal sides.”
 
 **Do this:**
 
@@ -70,11 +70,11 @@ A clue can help a learner think. If a friend must find a square, a clue could sa
 
 ## Part 4 – Respect different ways (about 5 minutes)
 
-A learner may point to a shape, while another draws it. Both can show thinking when the task allows those responses.
+In a puzzle, a learner can point to a circle or draw one if either is allowed. Both show the right shape.
 
 **Do this:**
 
-1. Circle the fair choice: Respect both valid ways · Laugh at a different way.
+1. Circle the fair choice: Accept both ways · Laugh at a different way.
 
 2. Draw a learner pointing to a shape.
 
@@ -93,7 +93,7 @@ A fair challenge has a clear clue and gives someone a chance to think.
 
 **Do this:**
 
-1. Draw a puzzle with a square, circle and triangle. Add a clue to find the shape with no straight sides, and a friendly heart or words. Do not mark the answer.
+1. Draw a square, circle and triangle. Draw four little corners as a clue for a square. Add a heart. Do not mark the answer.
 
    ```
    +-------------------------------------------+
@@ -109,10 +109,10 @@ A fair challenge has a clear clue and gives someone a chance to think.
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I follow fair puzzle rules.
+- [ ] I choose kind words when a puzzle is hard.
 - [ ] I let others think.
 - [ ] I give useful clues.
-- [ ] I respect different valid answers and methods.
+- [ ] I respect two correct ways to answer.
 - [ ] I draw a friendly puzzle.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

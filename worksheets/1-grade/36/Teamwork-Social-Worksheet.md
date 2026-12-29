@@ -40,13 +40,13 @@
 
 ## Part 2 – Take turns (about 5 minutes)
 
-If two friends need a tablet, they can take turns. While waiting, one can plan a picture on paper.
+Two friends need one tablet to make a poster. One draws on the tablet. The other plans on paper. Then they swap.
 
 **Do this:**
 
 1. Circle the helpful choice: Take turns · Grab the tablet.
 
-2. Draw two learners taking turns with one tablet.
+2. Draw one learner with a tablet and one planning on paper.
 
    ```
    +-------------------------------------------+
@@ -94,7 +94,7 @@ A team can share drawing jobs and help each other check the work.
 
 **Do this:**
 
-1. Draw two learners making a pretend classroom sign. Add a heart or speech bubble to show kind teamwork.
+1. Draw two learners making an animal poster. Show one drawing and one coloring. Add a heart to show kindness.
 
    ```
    +-------------------------------------------+
@@ -113,7 +113,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I recognize fair teamwork.
 - [ ] I take turns with tools.
 - [ ] I listen to ideas.
-- [ ] I ask for help kindly.
+- [ ] I offer help kindly.
 - [ ] I draw a helpful team.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

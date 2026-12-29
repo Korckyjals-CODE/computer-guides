@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Safety** online means protecting yourself and others. A trusted adult can help when you see something strange.
+**What you will learn:** Being **safe** online means keeping yourself and other people from harm. If a message scares you, show a grown-up you trust, like your teacher.
 
 **Do this:**
 
@@ -39,7 +39,7 @@
 
 ## Part 2 – Keep information private (about 5 minutes)
 
-Do not share your home address or private pictures with strangers online.
+Keep your home address and private photos to yourself. Do not send them in online games or messages.
 
 **Do this:**
 
@@ -70,7 +70,7 @@ Words on a screen can hurt. Be kind. If an online message hurts you, stop and as
 
 ## Part 4 – Ask before sharing (about 5 minutes)
 
-A photo of someone belongs to their private life. Ask the person in the photo for permission before sharing and get a trusted adult's help.
+Ask the person in a photo: “May I share this?” If they say no, do not share it. Ask a trusted adult for help.
 
 **Do this:**
 
@@ -92,7 +92,7 @@ Stop, ask for help, and choose kind words when something feels wrong online.
 
 **Do this:**
 
-1. Draw a learner showing an upsetting message to a trusted adult. Draw a speech bubble for the adult's kind response.
+1. Draw a child showing a mean message to a trusted adult. Draw a heart by the adult to show care.
 
    ```
    +-------------------------------------------+
@@ -102,9 +102,7 @@ Stop, ask for help, and choose kind words when something feels wrong online.
    +-------------------------------------------+
    ```
 
-2. Write or draw one way to help a friend.
-
-   _________________________
+2. Circle how to help a friend who gets a mean message: Show a trusted adult · Send it to everyone.
 
 ---
 
@@ -119,5 +117,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can draw a safe online choice.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Safety (Social). Central topic: Safety. Main technology area: Safe digital citizenship.*

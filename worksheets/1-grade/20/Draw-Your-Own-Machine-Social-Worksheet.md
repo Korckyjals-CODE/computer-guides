@@ -1,12 +1,10 @@
 # Draw Your Own Machine: Social Worksheet
 
-**Grade 1 · Worksheet · About 25 minutes**\
+**Grade 1 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
----
-
-**Name:** _________________________\
-**Grade/Section:** _________________________\
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,93 +19,88 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A helpful **invention** is a new idea that makes a job easier for someone.
+**What you will learn:** A helpful machine makes a job easier for someone.
 
-**Do this:**
+**Do this:** Circle a machine to move books.
 
-1. Circle a helpful machine: a toy sorter · a toy breaker.
-
-2. Draw a job you can help with.
-
-   ```
-   +-------------------------------------------+
-   |                                           |
-   +-------------------------------------------+
-   ```
+- Book cart
+- Fan
 
 ---
 
-## Part 2 – Help someone (about 5 minutes)
+## Part 2 – Help a person (about 5 minutes)
 
-People may need different kinds of help. A machine can help someone carry books or reach things.
+A friend carries many books. A cart can help.
 
-**Do this:**
+**Do this:** Circle what helps carry books.
 
-1. Circle a helpful idea for a child with many books: a book cart · a noisy bell.
+- More books
+- Cart
 
-2. Draw a person using the cart.
+Draw books on a cart.
 
-   ```
-   +-------------------------------------------+
-   |                                           |
-   +-------------------------------------------+
-   ```
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
 
 ---
 
-## Part 3 – Take turns (about 5 minutes)
+## Part 3 – Share safely (about 5 minutes)
 
-Two children want to try a new machine. Taking turns is fair.
+Two friends need a cart. Take turns with help from an adult.
 
-**Do this:**
+**Do this:** Circle the fair choice.
 
-1. Circle the fair choice: grab first · wait for your turn.
+- Take turns
+- Grab
 
-2. Draw two children taking turns.
+Draw a friend waiting for a turn.
 
-   ```
-   +-------------------------------------------+
-   |                                           |
-   +-------------------------------------------+
-   ```
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
 
 ---
 
 ## Part 4 – Test safely (about 5 minutes)
 
-A paper drawing is a safe first test. Ask a grown-up before using a real machine with moving parts.
+First draw your idea. An adult can help with real moving parts.
 
-**Do this:**
+**Do this:** Circle what to do before a real test.
 
-1. Circle the safe choice: draw a plan · touch moving gears.
+- Touch gears
+- Draw a plan
 
-2. Think: Whom could you ask for help? Draw them.
+Draw an adult who can help.
 
-   ```
-   +-------------------------------------------+
-   |                                           |
-   +-------------------------------------------+
-   ```
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
 
 ---
 
-## Part 5 – Design for kindness (about 5 minutes)
+## Part 5 – Design for someone (about 5 minutes)
 
-A good idea helps someone without hurting or taking things from others.
+A good idea helps a person safely.
 
-**Do this:**
+**Do this:** Draw a friend and a machine that carries books. Circle what to do before testing a real machine.
 
-1. Draw a machine that helps a classmate. Show the person and the machine.
+- Ask an adult
+- Touch gears
 
-   ```
-   +-------------------------------------------+
-   |                                           |
-   |                                           |
-   |                                           |
-   +-------------------------------------------+
-   ```
 
-2. Circle the best way to share your idea: ask kindly · shout at a friend.
+```
++--------------------------------------+
+|                                      |
+|                                      |
++--------------------------------------+
+```
 
 ---
 
@@ -115,14 +108,14 @@ A good idea helps someone without hurting or taking things from others.
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can choose a helpful machine.
-- [ ] I can think about who uses it.
-- [ ] I can share turns.
-- [ ] I can ask before changing things.
-- [ ] I can draw a kind invention.
+- [ ] I choose a helpful machine.
+- [ ] I consider other people.
+- [ ] I take turns.
+- [ ] I ask for adult help.
+- [ ] I draw a helpful invention.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
 ---
 
-*Worksheet on Draw Your Own Machine (Social). Central topic: Draw Your Own Machine. Main technology area: Helpful and responsible design.*
+*Worksheet on Draw Your Own Machine (Social). Central topic: Draw Your Own Machine. Main technology area: Helpful machines and safe use.*

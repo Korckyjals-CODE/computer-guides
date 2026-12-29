@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Sound can help us learn, communicate and notice danger. We should listen kindly and use safe sound levels.
+**What you will learn:** **Sound** is what we hear. A sound can help us learn, talk or hear a warning. Loud sound can hurt our ears.
 
 **Do this:**
 
@@ -43,7 +43,7 @@ A doorbell tells us someone is at the door. An alarm warns us about danger. A qu
 
 **Do this:**
 
-1. Circle the helpful sound.
+1. Circle one helpful sound in each row.
 
 | Situation | Sound |
 | --- | --- |
@@ -55,13 +55,13 @@ A doorbell tells us someone is at the door. An alarm warns us about danger. A qu
 
 ## Part 3 – Care for your ears (about 5 minutes)
 
-Very loud sounds can hurt our ears. We can turn down a device or move away from a loud sound and tell a trusted adult.
+Very loud sounds can hurt our ears. Turn down loud headphones. Move away from a loud sound and tell a trusted adult.
 
 **Do this:**
 
-1. Circle the safe choice: Turn them louder · Turn down loud headphones.
+1. Circle the safe choice: Turn headphones louder · Turn down loud headphones.
 
-2. Draw a hand lowering the volume.
+2. Draw headphones. Draw a minus sign (−) for lower sound.
 
    ```
    +-------------------------------------------+
@@ -73,13 +73,13 @@ Very loud sounds can hurt our ears. We can turn down a device or move away from 
 
 ## Part 4 – Help everyone (about 5 minutes)
 
-Some people cannot hear a sound well. A picture, written word or hand signal can help them get the same message.
+Some people cannot hear sounds well. A picture or hand sign can give the same message. A raised hand can mean stop.
 
 **Do this:**
 
 1. Circle a helpful alternative to a spoken reminder: No reminder · A picture card.
 
-2. Think: what picture might help someone know when to stop? Draw it.
+2. Draw a raised hand on a card to mean stop.
 
    ```
    +-------------------------------------------+
@@ -95,7 +95,7 @@ We can help people choose a good sound level. A simple picture or sign can remin
 
 **Do this:**
 
-1. Draw a sign that tells people to keep sounds quiet when others are reading.
+1. Draw a book and a small sound symbol for a quiet reading sign.
 
    ```
    +-------------------------------------------+
@@ -114,11 +114,13 @@ We can help people choose a good sound level. A simple picture or sign can remin
 Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can choose a helpful sound.
-- [ ] I can listen kindly.
+- [ ] I can choose a quiet voice in a library.
 - [ ] I can protect my ears.
 - [ ] I can help someone who cannot hear.
 - [ ] I can draw a safe sound reminder.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Sound (Social). Central topic: Sound. Main technology area: Sound and respectful listening.*

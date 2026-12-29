@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **safe situation** online helps protect you and others. If a message feels strange, stop and ask a trusted adult.
+**What you will learn:** A **safe choice** online helps keep people from harm. If a strange message scares you or asks for a secret, stop and show a grown-up you trust.
 
 **Do this:**
 
@@ -39,7 +39,7 @@
 
 ## Part 2 – Protect your details (about 5 minutes)
 
-Do not send your address or private photos to people you do not know online.
+Keep your home address and private photos to yourself. Do not send them in online games or messages.
 
 **Do this:**
 
@@ -70,11 +70,11 @@ Kind messages can help people. If you get an upsetting message, do not send mean
 
 ## Part 4 – Plan to ask (about 5 minutes)
 
-You can ask a trusted adult for help even if you are unsure whether something is unsafe.
+If a message says “Keep this a secret,” you can still tell a trusted adult. You can ask for help even if you are not sure.
 
 **Do this:**
 
-1. Circle what to do if something worries you: Keep it secret · Ask a trusted adult.
+1. A player says to keep a message secret. Circle what to do: Keep it secret · Show a trusted adult.
 
 2. Draw a person asking for help.
 
@@ -92,7 +92,7 @@ A safe choice can help a friend too.
 
 **Do this:**
 
-1. Draw two learners showing a confusing message to a trusted adult. Add a speech bubble to show kind words.
+1. Draw two children showing a strange message to a trusted adult. Draw a heart to show care.
 
    ```
    +-------------------------------------------+
@@ -102,7 +102,7 @@ A safe choice can help a friend too.
    +-------------------------------------------+
    ```
 
-2. Circle: I can ask for help. Yes · Not yet.
+2. Circle how to help a friend: Go with them to ask a trusted adult · Tell them not to ask.
 
 ---
 
@@ -117,5 +117,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I draw a safe choice.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Safe Vs Unsafe Situations (Social). Central topic: Safe Vs Unsafe Situations. Main technology area: Safe digital choices.*

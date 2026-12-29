@@ -8,3 +8,19 @@ Versión adaptada en español para lectores iniciales. Mantiene las ideas de las
 - `Situaciones-Seguras-E-Inseguras-Tecnica-Worksheet.pdf`
 - `Situaciones-Seguras-E-Inseguras-Social-Worksheet.html`
 - `Situaciones-Seguras-E-Inseguras-Social-Worksheet.pdf`
+
+## Objetivos verificados
+
+Técnica:
+- Elijo una mesa segura.
+- Veo el paso libre.
+- Pido ayuda.
+- Cuido mi clave.
+- Dibujo lugar seguro.
+
+Social:
+- Reconozco ayuda.
+- Cuido mis datos.
+- Elijo palabras amables.
+- Cuento a un adulto lo que me asusta.
+- Dibujo una ayuda.

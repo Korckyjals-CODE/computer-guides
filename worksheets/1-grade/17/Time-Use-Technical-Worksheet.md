@@ -1,12 +1,10 @@
 # Time Use: Technical Worksheet
 
-**Grade 1 · Worksheet · About 25 minutes**  
+**Grade 1 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
----
-
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,108 +19,103 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Time** is how long things take. We can use time well when we know what to do and how long it takes. Computers have a **clock** that shows the time.
+**What you will learn:** A **clock** shows the time. A computer can have a clock.
 
-**Do this:**
+**Do this:** Circle a clock.
 
-1. **Write** one thing you do every day.
-
-   _________________________
-
-2. **Circle** the choice that fits the topic: Clocks show time · Clocks show colors
+- Book
+- Clock
 
 ---
 
-## Part 2 – Clocks and timers (about 5 minutes)
+## Part 2 – Timer (about 5 minutes)
 
-A **clock** shows the time. A **timer** counts down and rings when time is up. Computers and tablets have both.
+A **timer** counts down. It tells us when time is up.
 
-**Real-life scenario:** Mia plays a game on a tablet. She forgets to stop and it is very late.
+**Do this:** Circle the timer to stop a tablet game on time.
 
-**Discuss with a partner or reflect in writing:** What could Mia use to help her stop?
+- Timer
+- Clock
 
-_________________________________________
-
-**Do this:** Circle the best choice in each row.
-
-| Item | Choice |
-|---|---|
-| Shows what time it is | Clock · Timer |
-| Rings when time is up | Clock · Timer |
-| Counts minutes down | Clock · Timer |
-
----
-
-## Part 3 – Short and long (about 5 minutes)
-
-Some things take a **short** time. Some take a **long** time. A computer can open a file fast, but a big game may take longer.
-
-**Real-life scenario:** Leo has 5 minutes before class. He wants to draw a whole picture.
-
-**Critical thinking:** What can Leo do in 5 minutes?
-
-_________________________________________
-
-**Word bank:** *short* · *long* · *minutes*
-
-**Do this:** Fill in the word that fits.
-
-| Sentence | Word |
-|---|---|
-| Washing hands is a ... time | _____ |
-| Growing a plant takes a ... time | _____ |
-| A timer counts ... | _____ |
-
----
-
-## Part 4 – Plan my time (about 5 minutes)
-
-We can plan time with **steps**: first, next, last. A plan helps us finish on time.
-
-**Real-life scenario:** Sam must pack his bag, eat, and brush his teeth before school.
-
-**Discuss with a partner or reflect in writing:** Which step is first?
-
-_________________________________________
-
-**Do this:**
-
-1. **Write** one thing you do first in the morning.
-
-   _________________________
-
-2. **Circle** the helpful plan: First, next, last · Do all at once
-
----
-
-## Part 5 – My day (about 5 minutes)
-
-A **day plan** shows what we do from morning to night.
-
-**Do this:** Draw three things you do in your day: morning, afternoon, night.
+Draw a timer near a tablet.
 
 ```
-(Draw here)
++--------------------------------------+
+|                                      |
++--------------------------------------+
 ```
 
-Write the thing you like most.
+---
 
-_________________________
+## Part 3 – Short or long (about 5 minutes)
+
+A drop falls quickly. A plant takes days to grow.
+
+**Do this:** Circle what takes longer.
+
+- A falling drop
+- A growing plant
+
+Draw one thing that happens quickly.
+
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
+
+---
+
+## Part 4 – Order your time (about 5 minutes)
+
+First wake up. Next read a book before class.
+
+**Do this:** Circle what happens first in this plan.
+
+- Wake up
+- Read
+
+Draw a bed and a book. Draw an arrow from the first to the next.
+
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
+
+---
+
+## Part 5 – Draw your day (about 5 minutes)
+
+A plan shows what happens first and next.
+
+**Do this:** Draw two pictures: learn in the morning and rest at night. Circle what happens at night in this plan.
+
+- Learn
+- Rest
+
+
+```
++--------------------------------------+
+|                                      |
+|                                      |
++--------------------------------------+
+```
 
 ---
 
 ## Part 6 – Check what you learned (about 2 minutes)
 
-**Checklist.** Put a ✓ in the box when it is true for you.
+Put a ✓ in the box when the statement is true for you.
 
-- [ ] I know what **time** is.
-- [ ] I can tell a **clock** from a **timer**.
-- [ ] I know **short** and **long** times.
-- [ ] I can say what I do **first**.
-- [ ] I can draw my day.
+- [ ] I know a clock.
+- [ ] I know a timer.
+- [ ] I compare short and long times.
+- [ ] I order steps.
+- [ ] I draw a day plan.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
 ---
 
-*Worksheet on Time Use (Technical). Central topic: Using our time wisely. Main technology area: Computers (using time well).*
+*Worksheet on Time Use (Technical). Central topic: Time Use. Main technology area: Clocks, timers and order.*

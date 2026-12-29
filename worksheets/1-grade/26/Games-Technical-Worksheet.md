@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **game** is an activity with a **goal** and **rules**. The goal tells us what we want to do. The rules tell us which actions we can take.
+**What you will learn:** A **game** is an activity with a **goal** and **rules**. The goal is what we want to reach. Rules tell us how to play.
 
 **Do this:**
 
@@ -45,7 +45,7 @@ In an imaginary path game, a piece can move one square forward on each turn. Mov
 
 1. Circle the allowed move: Move two squares · Move one square.
 
-2. Draw three squares in a row. Put a circle in the first square and an arrow toward the next square.
+2. Draw three squares in a row. Put a circle in square 1. Draw an arrow to square 2.
 
    ```
    +-------------------------------------------+
@@ -61,7 +61,7 @@ A **turn** is a chance to act in a game. On your turn, move your piece one squar
 
 **Do this:**
 
-1. Imagine the piece starts at square 1. Write the square number after each turn.
+1. Your piece starts in square 1. It moves one square on each of your turns. Write the square number after each of your turns.
 
 | Turn | Square number |
 | --- | --- |
@@ -73,7 +73,7 @@ A **turn** is a chance to act in a game. On your turn, move your piece one squar
 
 ## Part 4 – Reach the goal (about 5 minutes)
 
-In our path game, the star is at square 4. A piece reaches its goal when it lands on square 4. It does not need to keep moving.
+In this game the star is in square 4. When a piece lands there, the game ends.
 
 **Do this:**
 
@@ -105,7 +105,7 @@ A path game needs a start, a goal and a rule. A drawing can show how to play wit
    +-------------------------------------------+
    ```
 
-2. Think: which rule tells you how far to move each turn? Circle One square or Three squares.
+2. Use the same rule as Part 2. Circle the move for one turn: One square · Three squares.
 
 ---
 
@@ -120,5 +120,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can design a simple game.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Games (Technical). Central topic: Games. Main technology area: Game goals, rules and turns.*

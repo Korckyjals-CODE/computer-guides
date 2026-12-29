@@ -9,11 +9,11 @@
 - I can recognize examples.
 - I can match pictures to groups.
 - I know AI can make mistakes.
-- I can draw an AI tool.
+- I can draw examples for an AI tool.
 
 ### Social
 - I know AI is a tool.
-- I check its answers.
+- I can check a picture guess.
 - I keep private information safe.
 - I ask for help.
 - I can show safe use.

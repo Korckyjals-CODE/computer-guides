@@ -8,3 +8,19 @@ Versión adaptada en español para lectores iniciales. Las dos hojas mantienen l
 - `Mensajes-Tecnica-Worksheet.pdf`
 - `Mensajes-Social-Worksheet.html`
 - `Mensajes-Social-Worksheet.pdf`
+
+## Objetivos verificados
+
+Técnica:
+- Reconozco un mensaje.
+- Sé quién envía.
+- Entiendo un dibujo.
+- Ordeno pasos.
+- Dibujo el camino.
+
+Social:
+- Saludo con cariño.
+- Elijo palabras amables.
+- Pido permiso.
+- Pido ayuda.
+- Dibujo un saludo.

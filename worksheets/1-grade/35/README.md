@@ -8,7 +8,7 @@
 - I recognize communication.
 - I match a tool to a message.
 - I understand sender and receiver.
-- I choose clear pictures.
+- I draw a clear picture with an arrow.
 - I draw a message.
 
 ### Social

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **robot** is a machine that can carry out actions by following instructions. Some robots have wheels or moving arms. Robots do not need to look like people.
+**What you will learn:** A **robot** is a machine that follows steps to do a job. A robot may have wheels or moving arms. It need not look like a person.
 
 **Do this:**
 
@@ -39,7 +39,7 @@
 
 ## Part 2 – Follow an instruction (about 5 minutes)
 
-An **instruction** tells a robot what to do. A robot with wheels may be told to move one square forward or stop.
+An **instruction** tells a robot what to do. If a robot faces right, move one square forward means move one square right.
 
 **Do this:**
 
@@ -57,11 +57,11 @@ An **instruction** tells a robot what to do. A robot with wheels may be told to 
 
 ## Part 3 – Find useful parts (about 5 minutes)
 
-Some robots have wheels to move, sensors to notice things, and a controller to follow rules. A sensor may help a robot notice an object.
+Wheels help a robot move. A **sensor** helps it notice something, like a box in its way. A **controller** is the part that follows the rules.
 
 **Do this:**
 
-1. Circle the part for each job.
+1. Circle one part for each job.
 
 | Job | Part |
 | --- | --- |
@@ -73,17 +73,17 @@ Some robots have wheels to move, sensors to notice things, and a controller to f
 
 ## Part 4 – Put steps in order (about 5 minutes)
 
-A robot can follow steps in a certain order. Imagine a robot moves one square, then another square, then stops at a star.
+A robot can follow steps in a certain order. A pretend robot starts in square 1. It moves to square 2, then square 3. It stops at the star in square 3.
 
 **Do this:**
 
-1. Number the labels in the correct order.
+1. Write 1 for first, 2 for next, and 3 for last.
 
 | Step | Number |
 | --- | --- |
 | Stop at star | _____ |
-| First move forward | _____ |
-| Second move forward | _____ |
+| Move to square 2 | _____ |
+| Move to square 3 | _____ |
 
 ---
 
@@ -112,11 +112,13 @@ A helpful robot needs a clear job and instructions. Its parts should help it do 
 Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can recognize a robot.
-- [ ] I can describe an instruction.
+- [ ] I can choose an instruction.
 - [ ] I can identify a robot part.
 - [ ] I can follow a sequence.
 - [ ] I can draw a helpful robot.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Robots Idea (Technical). Central topic: Robots Idea. Main technology area: Robots and instructions.*

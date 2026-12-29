@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Robots** can help with useful jobs, such as moving objects or cleaning a floor. People choose and check what a robot does. We should use robots with care.
+**What you will learn:** A **robot** is a machine that follows steps. Some robots help move things or clean floors. People choose and check the job.
 
 **Do this:**
 
@@ -43,7 +43,7 @@ A **helpful robot** can do a job that people need. It should not hurt people or 
 
 **Do this:**
 
-1. Circle a helpful action.
+1. Circle one helpful action in each row.
 
 | Situation | Action |
 | --- | --- |
@@ -55,7 +55,7 @@ A **helpful robot** can do a job that people need. It should not hurt people or 
 
 ## Part 3 – Ask permission (about 5 minutes)
 
-A robot may belong to the school or another person. Ask before using it. A teacher or trusted adult can help you know what is safe.
+Ask the teacher before using a school robot. Wait for the teacher to say yes and show you what is safe.
 
 **Do this:**
 
@@ -73,15 +73,13 @@ A robot may belong to the school or another person. Ask before using it. A teach
 
 ## Part 4 – Ask for help (about 5 minutes)
 
-If a robot makes an unusual sound or moves in an unexpected way, stay away from its moving parts. Tell a trusted adult. Do not reach inside the robot.
+If a robot moves in a strange way, step back. Moving wheels can hurt fingers. Do not touch them. Tell a trusted adult.
 
 **Do this:**
 
 1. Circle the safe action: Tell a trusted adult · Put fingers inside a moving part.
 
-2. Think: why should you keep your hands away from moving wheels?
-
-   _________________________
+2. Circle why: Moving wheels can hurt fingers · Moving wheels are soft pillows.
 
 ---
 
@@ -91,7 +89,7 @@ A robot can be planned to help people. A drawing can show the job, a clear path 
 
 **Do this:**
 
-1. Draw a robot carrying books to a shelf. Leave room for a person to walk safely away from the robot.
+1. Draw a robot with a book and a shelf. Keep a child away from the robot’s path.
 
    ```
    +-------------------------------------------+
@@ -116,5 +114,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can draw a kind robot idea.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Robots Idea (Social). Central topic: Robots Idea. Main technology area: Robots that help people safely.*

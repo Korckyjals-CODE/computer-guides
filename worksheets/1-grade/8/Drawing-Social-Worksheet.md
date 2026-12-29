@@ -1,4 +1,4 @@
-# Drawing: Social Worksheet
+# Drawing – Social Worksheet
 
 **Grade 1 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
@@ -21,37 +21,33 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Drawings can share ideas and feelings. We can use drawing tools kindly, take turns and respect the pictures others make.
+**What you will learn:** Drawings help us share ideas. Respect another child's picture.
 
 **Do this:**
 
-1. Circle the kind response: “I like your idea” · “Your picture is bad.”
-
-2. Name something you like to draw.
-
-   _________________________
+1. Circle kind words: “I like your idea.” · “Your picture is bad.”
 
 ---
 
 ## Part 2 – Share materials (about 5 minutes)
 
-When two children need a drawing tool, they can take turns. A shared computer works the same way.
+Friends can take turns with a crayon or a shared computer.
 
 **Do this:**
 
 1. Circle helpful actions.
 
-   | Situation | Action |
+   | Situation | Circle one |
    | --- | --- |
    | Both need a crayon | Take turns · Grab |
-   | A friend is drawing | Wait · Delete it |
+   | Friend is drawing | Delete it · Wait |
    | Your turn ends | Hide the tool · Pass it |
 
 ---
 
-## Part 3 – Ask before changing (about 5 minutes)
+## Part 3 – Ask first (about 5 minutes)
 
-A drawing belongs to the person who made it. Ask before editing or erasing another person's work.
+A picture belongs to the person who made it. Ask before changing it.
 
 **Do this:**
 
@@ -62,32 +58,29 @@ A drawing belongs to the person who made it. Ask before editing or erasing anoth
    ```
    +-------------------------------------------+
    |                                           |
+   |                                           |
    +-------------------------------------------+
    ```
 
 ---
 
-## Part 4 – Give kind feedback (about 5 minutes)
+## Part 4 – Give a kind idea (about 5 minutes)
 
-Helpful words talk about the picture, not the person. Say one thing you notice or an idea to try.
+Say something about the drawing, not something hurtful about the person.
 
 **Do this:**
 
-1. Circle respectful words: “Try a bigger circle” · “You're bad.”
-
-2. Discuss or think: What could you say about a friend's drawing?
-
-   _________________________
+1. Circle a helpful suggestion: “Try a bigger circle.” · “You're bad.”
 
 ---
 
 ## Part 5 – Share an idea (about 5 minutes)
 
-Draw a picture that helps someone understand a message. A simple drawing can show a kind action.
+A picture can show a kind action.
 
 **Do this:**
 
-1. Draw two people sharing colors and show how they take turns.
+1. Draw two children sharing pencils. Draw a heart or kind words in a speech bubble.
 
    ```
    +-------------------------------------------+
@@ -96,8 +89,6 @@ Draw a picture that helps someone understand a message. A simple drawing can sho
    |                                           |
    +-------------------------------------------+
    ```
-
-2. Circle how to share fairly: Ask if they want to see it · Force them to look.
 
 ---
 
@@ -105,14 +96,14 @@ Draw a picture that helps someone understand a message. A simple drawing can sho
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can share drawing tools.
-- [ ] I can respect another picture.
-- [ ] I can ask before editing.
-- [ ] I can give kind feedback.
-- [ ] I can draw a helpful picture.
+- [ ] I use kind words.
+- [ ] I share drawing tools.
+- [ ] I ask before editing.
+- [ ] I give kind feedback.
+- [ ] I draw a fair way to share.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
 ---
 
-*Worksheet on Drawing (Social). Central topic: Drawing. Main technology area: Creative expression and responsible sharing.*
+*Worksheet on Drawing (Social). Central topic: Drawing. Main technology area: Respectful drawing and sharing.*

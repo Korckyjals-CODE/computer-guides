@@ -15,12 +15,12 @@
 - I wait for a fair turn.
 - I respect others' screens.
 - I use kind words.
-- I follow classroom rules.
+- I ask a teacher before helping.
 - I draw safe and fair sharing.
 
 ## Files
 
-HTML: browser printing; MD: editable source text; technical PDF: print-ready Letter format.
+HTML: browser printing; MD: editable source text; PDF files: print-ready Letter format.
 
 - `School-Tech-Technical-Worksheet.html`
 - `School-Tech-Technical-Worksheet.md`

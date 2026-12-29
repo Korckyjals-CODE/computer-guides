@@ -5,7 +5,7 @@
 ## Learning objectives
 
 ### Technical
-- I recognize technology tools.
+- I recognize a digital tool.
 - I match a tool to its purpose.
 - I identify what a device needs.
 - I compare tools for a task.

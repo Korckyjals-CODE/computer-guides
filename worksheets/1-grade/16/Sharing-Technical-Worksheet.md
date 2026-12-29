@@ -1,12 +1,10 @@
 # Sharing: Technical Worksheet
 
-**Grade 1 · Worksheet · About 25 minutes**  
+**Grade 1 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
----
-
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,109 +19,103 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Sharing** means letting others use or see something. On a computer, friends can take turns and share a drawing or a story.
+**What you will learn:** Sharing lets others use a device or see saved work.
 
-**Do this:**
+**Do this:** Circle the example of sharing a file.
 
-1. **Write** one thing you like to share.
-
-   _________________________
-
-2. **Circle** the best way to share the computer: Take turns · Grab it
+- Show saved work
+- Hide it
 
 ---
 
-## Part 2 – Taking turns (about 5 minutes)
+## Part 2 – Choose saved work (about 5 minutes)
 
-When two friends use one computer, they **take turns**. First one friend, then the other.
+First find the saved picture file. Then open it to show on the screen.
 
-**Real-life scenario:** Mia and Leo want the same computer. Both pull the mouse.
+**Do this:** Circle what to choose first.
 
-**Discuss with a partner or reflect in writing:** What can they do?
+- Saved picture file
+- Show on screen
 
-_________________________________________
+Draw the file, then a screen with an arrow between them.
 
-**Do this:** Circle **Yes** or **No**.
-
-| What they do | Good idea? |
-|---|---|
-| Take turns | Yes · No |
-| Pull the mouse | Yes · No |
-| Count to ten, then switch | Yes · No |
-| Hide the computer | Yes · No |
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
 
 ---
 
-## Part 3 – Sharing a drawing (about 5 minutes)
+## Part 3 – Show or send (about 5 minutes)
 
-You can show a drawing to a friend. A friend can look at it and say something nice.
+Ana shows her saved drawing on her screen. A friend beside her can see it. Sending online shares a file to another device.
 
-**Real-life scenario:** Ana makes a drawing on the computer. She shows it to Tom.
+**Do this:** Circle how Ana shows it without sending.
 
-**Critical thinking:** How does Tom feel?
+- Show on screen
+- Send online
 
-_________________________________________
+Draw a screen with a picture.
 
-**Word bank:** *show* · *look* · *nice*
-
-**Do this:** Fill in the word that fits.
-
-| Sentence | Word |
-|---|---|
-| I ... my drawing | _____ |
-| My friend can ... at it | _____ |
-| Tom says something ... | _____ |
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
 
 ---
 
-## Part 4 – Share and keep safe (about 5 minutes)
+## Part 4 – Ask before sharing (about 5 minutes)
 
-We share with people we know. We ask a teacher before we share on the internet.
+Ask your teacher before sending a photo or file online.
 
-**Real-life scenario:** A game asks Sam to send his picture to a stranger.
+**Do this:** Circle whom to ask.
 
-**Discuss with a partner or reflect in writing:** What should Sam do?
+- Teacher
+- No one
 
-_________________________________________
+Draw the teacher you ask.
 
-**Do this:**
-
-1. **Write** who you ask first.
-
-   _________________________
-
-2. **Circle** the safe choice: Ask a teacher · Send it now
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
 
 ---
 
 ## Part 5 – Share a picture (about 5 minutes)
 
-A picture can be shared on a screen. First you **draw** or make it. Then you **show** it to a friend.
+Showing the work on your screen is different from sending it online. Ask a teacher before sending.
 
-**Do this:** Draw something to share with a friend. Draw your friend too.
+**Do this:** Draw a picture on your screen. Circle what to do before sending it online.
+
+- Send without asking
+- Ask teacher
+
 
 ```
-(Draw here)
++--------------------------------------+
+|                                      |
+|                                      |
++--------------------------------------+
 ```
-
-Write the name of the friend you share with.
-
-_________________________
 
 ---
 
 ## Part 6 – Check what you learned (about 2 minutes)
 
-**Checklist.** Put a ✓ in the box when it is true for you.
+Put a ✓ in the box when the statement is true for you.
 
-- [ ] I know **sharing** is letting others use something.
-- [ ] I can **take turns**.
-- [ ] I can show my drawing to a friend.
-- [ ] I ask a teacher before sharing online.
-- [ ] I can draw something to share.
+- [ ] I know ways to share.
+- [ ] I find saved work before showing it.
+- [ ] I show saved work.
+- [ ] I ask before sharing online.
+- [ ] I can draw a sharing plan.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
 ---
 
-*Worksheet on Sharing (Technical). Central topic: Sharing things and sharing work. Main technology area: Computers (sharing and working together).*
+*Worksheet on Sharing (Technical). Central topic: Sharing. Main technology area: Sharing on a computer.*

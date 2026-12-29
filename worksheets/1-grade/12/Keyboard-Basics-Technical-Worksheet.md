@@ -1,12 +1,10 @@
 # Keyboard Basics: Technical Worksheet
 
-**Grade 1 · Worksheet · About 25 minutes**  
+**Grade 1 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
----
-
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,111 +19,103 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **keyboard** is the set of buttons (called **keys**) you press to put letters, numbers, and spaces into a computer or tablet. In this worksheet you will find letter keys, the space bar, and the Enter key, and practice careful pressing.
+**What you will learn:** A **keyboard** has keys. Keys help us type letters.
 
-**Do this:**
+**Do this:** Circle the keyboard.
 
-1. **Name one place** you have seen a keyboard (school, home, library…).
-
-   _________________________
-
-2. **Circle** what a keyboard helps you do: Type words · Draw with a crayon · Eat lunch
+- Drink
+- Keyboard
 
 ---
 
-## Part 2 – What is a keyboard? (about 5 minutes)
+## Part 2 – Letters (about 5 minutes)
 
-A keyboard sits in front of you (or appears on a tablet screen). Each **key** is one button. When you press a key softly, the computer shows a letter, number, or does a small job.
+The A key types A. Press gently.
 
-**Real-life scenario:** Lina sits at the school computer. She sees rows of keys with letters. She presses **A**. The letter A appears on the screen.
+**Do this:** Circle the letter key.
 
-**Discuss with a partner or reflect in writing:** Why do keyboards have many keys instead of just one big button?
+- A
+- Space bar
 
-_________________________________________
-
-**Do this:** Circle **Yes** or **No**.
-
-| Thing | Keyboard? Circle |
-|---|---|
-| A board with letter buttons | Yes · No |
-| A juice box | Yes · No |
-| Keys on a tablet screen | Yes · No |
-
----
-
-## Part 3 – Letter keys and the space bar (about 5 minutes)
-
-**Letter keys** type the alphabet. The long **space bar** at the bottom makes a blank space between words so they do not stick together.
-
-**Real-life scenario:** Omar types his name as “OmarLopez” with no space. His teacher cannot read the two words. He presses the space bar between Omar and Lopez.
-
-**Critical thinking:** What happens to words if you forget the space bar?
-
-_________________________________________
-
-**Do this:** Circle the matching job.
-
-| Key | Job |
-|---|---|
-| A, B, C … | Letter · Space · Enter |
-| Long bar at the bottom | Letter · Space · Enter |
-
----
-
-## Part 4 – Enter and careful fingers (about 5 minutes)
-
-The **Enter** key (sometimes called Return) starts a **new line**, like moving down on a page. Press keys with soft fingers—hard slamming can hurt the keys.
-
-**Real-life scenario:** Mia finishes one short sentence. She presses Enter. Her next words start on a new line under the first sentence.
-
-**Discuss with a partner or reflect in writing:** When would you want a new line on the screen?
-
-_________________________________________
-
-**Do this:**
-
-1. **Circle** the safer press: Soft finger · Hard slam
-
-2. **Write one word** you would type with letter keys.
-
-   _________________________
-
----
-
-## Part 5 – Draw a keyboard tip (about 5 minutes)
-
-A keyboard tip helps you remember which key to press and how to press it gently.
-
-**Do this:**
-
-1. **Think of one tip** for using a keyboard (soft press, use space bar, or find Enter).
-
-   _________________________
-
-Draw a simple keyboard. Mark the **space bar** or the **Enter** key.
+Copy the letter A into the box.
 
 ```
-(Draw here)
++--------------------------------------+
+|                                      |
++--------------------------------------+
 ```
 
-**Write your tip** in a few words under your drawing.
+---
 
-_________________________
+## Part 3 – Space (about 5 minutes)
+
+The long **space bar** makes a gap between words, like MY CAT.
+
+**Do this:** Circle the space bar.
+
+- Enter
+- Space bar
+
+Write MY CAT with a space.
+
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
+
+---
+
+## Part 4 – New line (about 5 minutes)
+
+When typing a story, Enter can start a new line.
+
+**Do this:** Circle Enter.
+
+- Enter
+- A
+
+Draw the Enter arrow. ↵
+
+```
++--------------------------------------+
+|                                      |
++--------------------------------------+
+```
+
+---
+
+## Part 5 – Draw keys (about 5 minutes)
+
+Use light fingers. Each key has a job.
+
+**Do this:** Draw a keyboard with A and a long space bar. Circle the key that makes a gap.
+
+- A
+- Space bar
+
+
+```
++--------------------------------------+
+|                                      |
+|                                      |
++--------------------------------------+
+```
 
 ---
 
 ## Part 6 – Check what you learned (about 2 minutes)
 
-**Checklist.** Put a ✓ in the box when it is true for you.
+Put a ✓ in the box when the statement is true for you.
 
-- [ ] I know a **keyboard** has many **keys**.
-- [ ] I know **letter keys** type the alphabet.
-- [ ] I know the **space bar** makes a blank between words.
-- [ ] I know **Enter** can start a new line.
-- [ ] I know to press keys **softly**.
+- [ ] I know a keyboard.
+- [ ] I find a letter key.
+- [ ] I find the space bar.
+- [ ] I find Enter.
+- [ ] I can draw a key.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
 ---
 
-*Worksheet on Keyboard Basics (Technical). Central topic: Keyboard basics. Main technology area: Keyboard and input.*
+*Worksheet on Keyboard Basics (Technical). Central topic: Keyboard Basics. Main technology area: Keyboard keys.*

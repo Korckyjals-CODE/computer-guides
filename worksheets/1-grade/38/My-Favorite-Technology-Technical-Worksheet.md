@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Technology** includes tools people make to help do tasks. Computers, pencils and bicycles are examples. Digital tools may use electricity or batteries.
+**What you will learn:** **Technology** includes tools people make to help do tasks. Computers, pencils and bicycles are examples. A **digital tool**, like a computer, uses electricity to work with pictures, words or sounds.
 
 **Do this:**
 
@@ -55,13 +55,13 @@ A camera takes pictures. A computer can show learning activities. A pencil can w
 
 ## Part 3 – What tools need (about 5 minutes)
 
-Some technology uses power. A tablet needs a charged battery or power source. A paper book does not need electricity to be read.
+Some technology uses power. A tablet needs electricity from a charged **battery** or an outlet. A paper book does not need electricity to be read.
 
 **Do this:**
 
 1. Circle what needs power to work: Paper book · Tablet.
 
-2. Draw a tablet with a battery picture.
+2. Draw a tablet and a battery (a small rectangle with a short line on top).
 
    ```
    +-------------------------------------------+
@@ -106,7 +106,7 @@ Choose a technology tool that helps you learn, draw, communicate or play. It may
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I recognize technology tools.
+- [ ] I recognize a digital tool.
 - [ ] I match a tool to its purpose.
 - [ ] I identify what a device needs.
 - [ ] I compare tools for a task.

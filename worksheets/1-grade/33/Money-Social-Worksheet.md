@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Money** helps people buy things they need or want. We can think before spending. Today's shop examples are pretend only.
+**What you will learn:** **Money** helps people buy things they need or want. We can run out of money. Think before spending. Today's shop examples are pretend only.
 
 **Do this:**
 
@@ -39,11 +39,11 @@
 
 ## Part 2 – Needs and wants (about 5 minutes)
 
-A need is something important to have, like water. A want is something we would like but can live without. Imagine a thirsty child.
+A **need** is something important, like water. A **want** is something we would like but do not need. Imagine a child who needs to write at school.
 
 **Do this:**
 
-1. Circle what to choose first: Stickers · Water.
+1. Circle what to choose first: Stickers · Pencil.
 
 2. Draw one thing you might need for school.
 
@@ -64,7 +64,7 @@ A button on a game may ask for money. Children should ask a trusted adult before
 
 1. Circle what to do: Press buy now · Ask a trusted adult.
 
-2. Circle a safe thing to draw as a pretend example: Toy picture · Real payment card details.
+2. Circle a safe thing to draw as a pretend example: Toy picture · A real card number.
 
 ---
 
@@ -88,11 +88,11 @@ A shop has a price label. People should pay the agreed price and check change wi
 
 ## Part 5 – Make a thoughtful choice (about 5 minutes)
 
-Imagine you have $3 in pretend money. Water costs $1 and a pencil costs $2. You need both for school.
+You have $3 in pretend money. You need water ($1) and a pencil ($2). You also want a toy ($3).
 
 **Do this:**
 
-1. Draw the two items you would choose. Label their prices. Write how much pretend money you would spend.
+1. Draw the two things you need. Label their prices. Write how much pretend money you would spend.
 
    ```
    +-------------------------------------------+
@@ -108,7 +108,7 @@ Imagine you have $3 in pretend money. Water costs $1 and a pencil costs $2. You 
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I know money is limited.
+- [ ] I choose what I can buy with $3.
 - [ ] I tell needs from wants in a situation.
 - [ ] I ask before buying.
 - [ ] I choose fairly.

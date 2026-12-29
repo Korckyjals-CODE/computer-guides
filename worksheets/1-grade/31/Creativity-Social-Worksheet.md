@@ -68,7 +68,7 @@ Drawing and making things can be more fun when everyone gets a turn.
 
 ## Part 4 – Kind feedback (about 5 minutes)
 
-A friend may draw a different picture from you. Notice something you like and ask a kind question.
+A friend draws a different picture. **Feedback** tells what you like or what could be better. Use kind words.
 
 **Do this:**
 
@@ -86,11 +86,11 @@ A friend may draw a different picture from you. Notice something you like and as
 
 ## Part 5 – Create to help (about 5 minutes)
 
-A useful picture can help someone find where things belong.
+A friendly picture can help a new learner find the book shelf.
 
 **Do this:**
 
-1. Draw a friendly sign showing where to put books. Add a smiling face or a welcoming picture.
+1. Draw a book on a sign for the book shelf. Add a smiling face or a welcoming picture.
 
    ```
    +-------------------------------------------+
@@ -100,7 +100,7 @@ A useful picture can help someone find where things belong.
    +-------------------------------------------+
    ```
 
-2. Circle: Can your picture help another person? Yes · Not yet.
+2. Circle: Does it show a book and a friendly picture? Yes · Not yet.
 
 ---
 
@@ -111,7 +111,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I welcome different ideas.
 - [ ] I can add to an idea.
 - [ ] I share materials fairly.
-- [ ] I give kind feedback.
+- [ ] I choose kind feedback.
 - [ ] I draw a creative design that helps someone.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

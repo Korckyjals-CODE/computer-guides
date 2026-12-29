@@ -1,48 +1,38 @@
-# Machines Help – Worksheets (Grade 1, Week 9)
+# Machines Help – Grade 1, Week 9
 
-## For the teacher
-
-- **Use:** Use these worksheets **whenever** the topic of machines that help people fits your curriculum. They are self-contained learning activities, not tied to a specific computer project.
-- **Format:** Students work **offline**, with **pen and paper** (and color pencils if you like). No computer or internet needed.
-- **Time:** About **25 minutes** per worksheet. Each part has a suggested time (roughly 3–6 minutes) so students can pace themselves. Sentences and tasks are kept short for grade 1.
-- **Guidance:** The text is written so that students can complete it **on their own**; no teacher guidance is required during the activity.
-- **Standalone value:** Each worksheet teaches on its own. No computer project is required; optional hands-on activities may complement them if you choose.
-
-## Files
-
-### Worksheet 1 – Technical
-
-- **Machines-Help-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Machines-Help-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
-- **Machines-Help-Technical-Worksheet.pdf** — Print-ready PDF (exported from the HTML).
-
-### Worksheet 2 – Social
-
-- **Machines-Help-Social-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Machines-Help-Social-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+**Use:** Whenever the topic is taught, in two independent sessions. **Format:** Offline, pen and paper; about 25 minutes per worksheet. **Guidance:** Self-guided and self-contained, not tied to a computer project. Print on Letter paper without browser headers or footers.
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
+- I recognize a machine.
+- I know a machine's job.
+- I know start and stop.
+- I know what to do if a machine stops.
+- I draw a classroom machine.
 
-- Name a **machine** and the **job** it helps a person do.
-- Point to a visible **part**, such as a button, handle, or door.
-- Tell a **start** from a **stop**.
-- Notice that a machine can repeat a job while a person still checks it.
-- Draw a classroom helper and label its part and its job.
+### Social
+- I recognize machines that help.
+- I know people may need help.
+- I choose a safe action.
+- I take turns.
+- I draw a helpful sign.
 
-### Social worksheet
+## Files
 
-- Say who a machine helps and who still needs a person.
-- Choose a safer action around machines that spin, move, or get hot.
-- Write a **fair rule** for one shared classroom machine.
-- Put turn-taking steps in order.
-- Make a short sign that states the rule.
+HTML: browser printing; MD: editable source text; PDF: print-ready Letter format.
+
+- `Machines-Help-Social-Worksheet.html`
+- `Machines-Help-Social-Worksheet.md`
+- `Machines-Help-Technical-Worksheet.html`
+- `Machines-Help-Technical-Worksheet.md`
+- `Machines-Help-Technical-Worksheet.pdf`
+- `adapted/spanish/Maquinas-Que-Ayudan-Social-Worksheet.html`
+- `adapted/spanish/Maquinas-Que-Ayudan-Social-Worksheet.pdf`
+- `adapted/spanish/Maquinas-Que-Ayudan-Tecnica-Worksheet.html`
+- `adapted/spanish/Maquinas-Que-Ayudan-Tecnica-Worksheet.pdf`
+- `adapted/spanish/README.md`
 
 ## Adapted Spanish siblings
 
-See `adapted/spanish/` for early-reader Spanish worksheets, aligned with the same topic.
-
-- `Maquinas-Que-Ayudan-Tecnica-Worksheet.html` and `Maquinas-Que-Ayudan-Tecnica-Worksheet.pdf`
-- `Maquinas-Que-Ayudan-Social-Worksheet.html` and `Maquinas-Que-Ayudan-Social-Worksheet.pdf`
-- `README.md` (adapted folder)
+The Spanish adaptation uses larger pictograms, short instructions and less writing for beginning readers; it teaches the same ideas.

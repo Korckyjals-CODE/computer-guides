@@ -6,7 +6,7 @@
 
 ### Technical
 - I can recognize a robot.
-- I can describe an instruction.
+- I can choose an instruction.
 - I can identify a robot part.
 - I can follow a sequence.
 - I can draw a helpful robot.

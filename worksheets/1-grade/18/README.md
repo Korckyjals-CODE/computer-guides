@@ -1,49 +1,27 @@
-# Problem Solving – Worksheets (Grade 1, Week 18)
+# Problem Solving – Grade 1, Week 18
 
-## For the teacher
-
-- **Use:** Whenever this topic fits the curriculum; the technical and social worksheets are independent.
-
-- **Format:** Offline, pen and paper. No computer or internet needed.
-
-- **Time:** About 25 minutes per worksheet.
-
-- **Guidance:** Students can work from the explanations and instructions on the sheet.
-
-- **Standalone value:** No follow-up computer project is required.
-
-## Files
-
-- `Problem-Solving-Technical-Worksheet.html` and `Problem-Solving-Technical-Worksheet.md`: print-ready HTML and editable source text; `Problem-Solving-Technical-Worksheet.pdf`: letter-size PDF.
-
-- `Problem-Solving-Social-Worksheet.html` and `Problem-Solving-Social-Worksheet.md`: print-ready HTML and editable source text.
+**Use:** Whenever the topic is taught, two independent worksheets. **Format:** Pen and paper, no computer or internet. **Time:** About 25 minutes each. **Guidance:** Short English with simple picture choices, drawing and minimal writing, self-contained. Each page prints on Letter with no browser headers or footers.
 
 ## Learning objectives
 
 ### Technical
-
-- I can spot a problem.
-
-- I can make a plan with steps.
-
-- I can try one idea.
-
-- I can check my answer.
-
-- I can draw a way to solve a problem.
+- I spot a problem.
+- I look before choosing.
+- I plan steps.
+- I try and check.
+- I draw a solution.
 
 ### Social
+- I stay calm.
+- I tell what happened.
+- I take turns.
+- I ask for help.
+- I draw a fair solution.
 
-- I can stay calm.
+## Files
 
-- I can listen to a friend.
-
-- I can share and take turns.
-
-- I can ask an adult for help.
-
-- I can draw a fair solution.
-
-## Adapted Spanish siblings
-
-See `adapted/spanish/` for simplified Spanish reading, large inline pictograms and drawing/circling tasks. The files are `adapted/spanish/Solucion-De-Problemas-Tecnica-Worksheet.html`, `adapted/spanish/Solucion-De-Problemas-Tecnica-Worksheet.pdf`, `adapted/spanish/Solucion-De-Problemas-Social-Worksheet.html`, `adapted/spanish/Solucion-De-Problemas-Social-Worksheet.pdf` and `adapted/spanish/README.md`. They complement, not replace, the English sheets.
+- `Problem-Solving-Social-Worksheet.html`
+- `Problem-Solving-Social-Worksheet.md`
+- `Problem-Solving-Technical-Worksheet.html`
+- `Problem-Solving-Technical-Worksheet.md`
+- `Problem-Solving-Technical-Worksheet.pdf`

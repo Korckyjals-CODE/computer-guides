@@ -21,77 +21,68 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **computer** is an electronic machine. It follows instructions to work with words, numbers, pictures and sounds.
+**What you will learn:** A **computer** follows instructions. It can show words and pictures.
 
 **Do this:**
 
 1. Circle the computer: Chair · Laptop.
 
-2. Draw one place where you see a computer.
-
-   ```
-   +-------------------------------------------+
-   |                                           |
-   +-------------------------------------------+
-   ```
-
 ---
 
 ## Part 2 – See the parts (about 5 minutes)
 
-A screen shows pictures and words. A keyboard has keys for letters and numbers. A mouse helps you point.
+A screen shows pictures. A keyboard has keys. A mouse helps us point.
 
 **Do this:**
 
-1. Match each part to its job by circling the right choice.
+1. Circle the job for each part.
 
-   | Part | Job |
+   | Part | Circle one |
    | --- | --- |
-   | Screen | Shows pictures · Makes marks on paper |
-   | Keyboard | Plays music · Enters letters |
-   | Mouse | Moves the pointer · Lights a room |
+   | Screen | Shows pictures · Holds paper |
+   | Keyboard | Shows pictures · Enters letters |
+   | Mouse | Moves pointer · Enters letters |
 
 ---
 
-## Part 3 – Give a command (about 5 minutes)
+## Part 3 – Give an instruction (about 5 minutes)
 
-A computer needs an instruction. Pressing a key or clicking a picture can tell it what to do.
+A key or click gives a computer an instruction.
 
 **Do this:**
 
-1. Circle the action that gives a computer an instruction: Look at the wall · Press a key.
+1. Circle the instruction: Look at a wall · Press a key.
 
-2. Draw a little picture of a mouse button.
+2. Draw a mouse.
 
    ```
    +-------------------------------------------+
+   |                                           |
    |                                           |
    +-------------------------------------------+
    ```
 
 ---
 
-## Part 4 – Watch what happens (about 5 minutes)
+## Part 4 – Watch the result (about 5 minutes)
 
-A computer responds to instructions. If you press the A key in a writing app, you can see A on the screen.
+In this pretend writing app, press A to see A.
 
 **Do this:**
 
-1. Circle what you might see after pressing B: B · A shoe.
+1. Circle what appears if you press B: B · A.
 
-2. Discuss or think on your own: what could you do if you cannot find a key?
-
-   _________________________
+2. If the letter is wrong, circle what helps: Hide the screen · Check the key.
 
 ---
 
 ## Part 5 – Show a computer (about 5 minutes)
 
-Parts work together. The keys let you enter a command, and the screen lets you see what happens.
+A screen, keyboard and mouse work together.
 
 **Do this:**
 
-1. Draw a computer with a screen, keyboard and mouse. Use arrows to show which part you touch and which part you look at.
+1. Draw a computer with its screen, keyboard and mouse. Draw a letter on the screen.
 
    ```
    +-------------------------------------------+
@@ -100,8 +91,6 @@ Parts work together. The keys let you enter a command, and the screen lets you s
    |                                           |
    +-------------------------------------------+
    ```
-
-2. Circle the part you look at: Mouse · Screen.
 
 ---
 
@@ -109,14 +98,14 @@ Parts work together. The keys let you enter a command, and the screen lets you s
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can recognize a computer.
-- [ ] I can name computer parts.
-- [ ] I know what a computer uses to work.
-- [ ] I can tell what a screen shows.
+- [ ] I know what a computer is.
+- [ ] I know computer parts.
+- [ ] I can choose an instruction.
+- [ ] I can check a result.
 - [ ] I can draw a computer.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
 ---
 
-*Worksheet on What Is A Computer? (Technical). Central topic: What Is A Computer?. Main technology area: Computer basics.*
+*Worksheet on What Is A Computer? (Technical). Central topic: What Is A Computer. Main technology area: Computer basics.*
