@@ -51,7 +51,7 @@ A fictional factory proposes automatic packing. Workers may spend less time lift
 
 ## Part 3 – Use meaningful evidence (about 5 minutes)
 
-A trial makes 100 products with 4 defects before automation and 120 with 9 defects after automation. For each period, defect percentage = defects divided by total products times 100.
+In two fictional trial periods of equal duration and comparable tasks, production makes 100 products with 4 defects before automation and 120 with 9 defects after automation. For each period, defect percentage = defects divided by total products times 100.
 
 **Do this:**
 
@@ -62,7 +62,7 @@ A trial makes 100 products with 4 defects before automation and 120 with 9 defec
    | Before | _____ |
    | After | _____ |
 
-2. Does higher output alone show an improvement? Explain.
+2. Does higher output alone show an improvement in overall performance? Explain using the defect rates.
 
    _________________________
 
@@ -70,7 +70,7 @@ A trial makes 100 products with 4 defects before automation and 120 with 9 defec
 
 ## Part 4 – Safeguard workers (about 5 minutes)
 
-Training, accessible procedures, proper maintenance and clear responsibility can reduce risks. Collect data necessary for safety without unnecessary worker surveillance.
+Approved training, accessible procedures, proper maintenance by qualified personnel and clear responsibility can reduce risk. Unexpected stops must be reported and assessed safely by authorized staff; never bypass protective controls. Collect data necessary for safety without unnecessary worker surveillance.
 
 **Do this:**
 
@@ -90,7 +90,7 @@ A recommendation includes a goal, evidence, stakeholder input and a way to stop 
 
 **Do this:**
 
-1. Draw a trial plan with feedback from workers, production quality and a review date.
+1. Draw a fictional trial review plan: worker feedback, comparable output/defect measures, safety checks, assigned review role and review date.
 
    ```
    +-------------------------------------------+
@@ -100,7 +100,7 @@ A recommendation includes a goal, evidence, stakeholder input and a way to stop 
    +-------------------------------------------+
    ```
 
-2. Discuss or reflect: What results would justify expanding the system?
+2. State what evidence would support expansion, including safety, quality and accessible worker support; avoid assuming trial results guarantee future outcomes.
 
    _________________________
 

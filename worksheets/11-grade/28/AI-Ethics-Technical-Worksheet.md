@@ -56,7 +56,7 @@ In this damage-flagging task, a **false positive** flags an undamaged item. A **
 
 ## Part 3 – Compare error rates (about 5 minutes)
 
-**Error rate** = number of incorrect results ÷ number tested × 100. Comparing test settings helps identify possible performance gaps that an overall rate might hide.
+**Error rate** = number of incorrect results ÷ number tested × 100. A percentage-point gap equals the larger rate minus the smaller rate. Comparing test settings helps identify possible performance gaps that an overall rate might hide.
 
 | Setting | Tested | Incorrect | Error rate (%) |
 | --- | --- | --- | --- |
@@ -81,7 +81,7 @@ A difference is evidence of a performance gap, not proof of its cause. Repeat te
 
 **Do this:**
 
-1. Suggest two improved test conditions or checks.
+1. Suggest two improved test conditions or checks that help isolate whether lighting causes the difference.
 
    _________________________
 
@@ -99,7 +99,7 @@ A validation process defines a task, tests conditions, compares mistakes, identi
 
 **Do this:**
 
-1. Draw a validation path with separate test settings, error comparison, review and decision.
+1. Draw a validation path for the library cover tool with the same labeled covers tested in separate light conditions, error comparison, human review and decision.
 
    ```
    +-------------------------------------+

@@ -27,7 +27,7 @@
 
 1. Circle a meaningful outcome: Users find correct information · More accidental clicks.
 
-2. Name one stakeholder in a school digital product.
+2. Name one stakeholder (a person or group affected) in a school digital product.
 
    _________________________
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Understand needs (about 5 minutes)
 
-A product may solve a problem for teachers but create additional work for office staff. Ask what each group needs and who may be missed.
+A fictional class resource finder aims to help teachers and students find current resources; office staff may need to maintain links. Ask what each group needs and who may be missed.
 
 **Do this:**
 
@@ -69,11 +69,11 @@ A product should not hide cancel options, make sharing private data the default 
 
 **Do this:**
 
-1. Rewrite a confusing “Yes, continue” prompt into a clear choice to share or not share a picture.
+1. Rewrite a fictional vague “Yes, continue” prompt into a clear optional choice to share a picture with a stated audience or continue without sharing. Follow school permission rules; no real pictures.
 
    _________________________
 
-2. Discuss or reflect: Why should a user be able to decline?
+2. Explain why optional sharing should be informed and freely declined without losing the unrelated service.
 
    _________________________
 
@@ -85,7 +85,7 @@ A trial should have a clear purpose, privacy safeguards, inclusive test users, m
 
 **Do this:**
 
-1. Draw a product test plan with those five elements.
+1. Draw a fictional resource-finder trial: purpose, synthetic data/privacy safeguard, different user needs, task-success measure and review point. Do not conduct a real study.
 
    ```
    +-------------------------------------------+
@@ -95,7 +95,7 @@ A trial should have a clear purpose, privacy safeguards, inclusive test users, m
    +-------------------------------------------+
    ```
 
-2. Write one condition for stopping or revising the trial.
+2. Write one measurable condition for stopping or revising the trial, including any serious privacy/access issue.
 
    _________________________
 

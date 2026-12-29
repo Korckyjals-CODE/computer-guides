@@ -39,7 +39,22 @@
       .part, .scenario-box, .sketch-box, .checklist-wrapper { page-break-inside: avoid; break-inside: avoid; }
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:22px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:42%}td:has(.fill-line) .fill-line{min-height:22px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}table{font-size:13px;table-layout:auto}th,td{padding:3px;overflow-wrap:normal;word-break:normal}th{min-width:42px}td:has(.fill-line){min-width:40px}}
+</style>
 </head>
 <body>
 
@@ -64,7 +79,7 @@
 
 <div class="part">
 <h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2>
-<p><strong>What you will learn:</strong> <strong>Team systems</strong> combine people, processes, and technology to deliver shared results. Examples include project boards, repositories, ticketing, and shared knowledge bases.</p>
+<p><strong>What you will learn:</strong> <strong>Team systems</strong> combine people, processes, and technology to deliver shared results. Examples include project boards, repositories (shared organized file or code storage), ticketing (tracking requests) and shared knowledge bases (organized reference information).</p>
 <p><strong>Do this:</strong></p>
 <ol>
 <li><strong>Write</strong> one system a team can use to track work.<br><span class="fill-line"></span></li>
@@ -87,11 +102,11 @@
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Tracking work <span class="time">(about 5 minutes)</span></h2>
-<p>Boards show states such as <strong>to do</strong>, <strong>doing</strong>, <strong>done</strong>, which make progress visible. <strong>Limits</strong> on work in progress avoid overload.</p>
+<p>Boards show states such as <strong>to do</strong>, <strong>doing</strong>, <strong>done</strong>, which make progress visible. A <strong>backlog</strong> lists future tasks; <strong>progress</strong> is movement toward completion. A work-in-progress <strong>limit</strong> caps how many tasks can be active at once to reduce overload.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> A board has 40 tasks in “doing”.</div>
-<p><strong>Critical thinking:</strong> What does this reveal?</p>
+<p><strong>Critical thinking:</strong> What might this suggest, and what would you check before concluding the team is overloaded?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Word bank:</strong> <em>backlog</em> · <em>limit</em> · <em>progress</em></p>
 <p><strong>Do this:</strong> Fill in the word that fits.</p>
@@ -116,7 +131,7 @@
 <li><strong>Circle</strong> the best practice: Document decisions · Keep it in memory</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – System design <span class="time">(about 5 minutes)</span></h2>
 <p>A <strong>system design</strong> connects a task board, a file repository, and a chat channel so information stays findable.</p>
 <p><strong>Do this:</strong> Draw a team system with a board, a repository, and a chat channel.</p>
@@ -129,9 +144,9 @@
 <p><strong>Checklist.</strong> Put a ✓ in the box when it is true for you.</p>
 <ul class="checklist">
 <li>□ I identify <strong>components</strong>.</li>
-<li>□ I use <strong>boards</strong>.</li>
-<li>□ I limit <strong>work in progress</strong>.</li>
-<li>□ I <strong>document</strong> decisions.</li>
+<li>□ I can explain how <strong>boards</strong> make progress visible.</li>
+<li>□ I can explain a limit on <strong>work in progress</strong>.</li>
+<li>□ I can propose how to <strong>document</strong> decisions.</li>
 <li>□ I can design a team system.</li>
 </ul>
 <p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p>

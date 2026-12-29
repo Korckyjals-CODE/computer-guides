@@ -69,7 +69,7 @@ Ten active users each pay an imaginary $4 per month. In this simplified example,
 
 ## Part 4 – Evaluate small test evidence (about 5 minutes)
 
-A fictional paper prototype test invites six people. Five try it and four of those find the schedule without help.
+A **prototype** is an early model used to test an idea. A fictional paper prototype test invites six people. Five try it and four of those find the schedule without help.
 
 **Do this:**
 
@@ -77,7 +77,7 @@ A fictional paper prototype test invites six people. Five try it and four of tho
 
    _________________________
 
-2. Of all six invitees, what percentage found the schedule without help? Round to one decimal place.
+2. Of all six invitees, what percentage demonstrated success in this trial? Round to one decimal place. The outcome for the person who did not try is unknown, not a failed test.
 
    _________________________
 
@@ -93,7 +93,7 @@ A concept card combines the problem, intended customer, value, test evidence and
 
 **Do this:**
 
-1. Draw a five-field concept card for the scheduler.
+1. Draw a completed five-field concept card for the scheduler using the target customer, benefit and test evidence from Parts 2–4; state the unresolved assumption.
 
    ```
    +-------------------------------------+

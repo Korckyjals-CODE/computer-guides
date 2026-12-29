@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Media infrastructure** affects who can receive information, how fast they receive it and what service operators can learn about them. Fair delivery considers access, reliability and privacy.
+**What you will learn:** **Media infrastructure** includes the servers, networks and storage used to deliver media. It affects who can receive information, how fast they receive it and what service operators can learn about them. Fair delivery considers access, reliability and privacy.
 
 **Do this:**
 
@@ -33,7 +33,7 @@
 
 ## Part 2 – Access depends on infrastructure (about 5 minutes)
 
-A nearby cache can help reduce delays, but it does not remove every barrier. Slow local links, older devices or limited data can still prevent access.
+A nearby **cache** stores reusable copies closer to viewers and can help reduce delays, but it does not remove every barrier. Slow local links, older devices or limited data can still prevent access.
 
 **Real-life scenario:** A museum offers a public explanation in video.
 
@@ -55,7 +55,7 @@ A nearby cache can help reduce delays, but it does not remove every barrier. Slo
 
 ## Part 3 – Collect only what is needed (about 5 minutes)
 
-Network logs can help detect faults. Detailed records may also reveal a person’s habits. Limit collection, restrict access and keep data only for an agreed purpose.
+Network **logs** are records of events that can help detect faults. An aggregate metric summarizes many events, such as a percentage, without listing individual records. Detailed records may also reveal a person’s habits. Limit collection, restrict access and keep data only for an agreed purpose.
 
 **Real-life scenario:** A library service wants to know whether files fail to load during busy periods.
 
@@ -75,7 +75,7 @@ Network logs can help detect faults. Detailed records may also reveal a person�
 
 A responsible provider plans how to inform users of outages and provide essential information through an alternative channel.
 
-**Real-life scenario:** The media server goes offline while people seek updated opening hours.
+**Real-life scenario:** A fictional media server goes offline while people seek updated opening hours.
 
 **Do this:**
 
@@ -95,7 +95,7 @@ Reliable infrastructure includes a technical recovery path and a user-facing com
 
 **Do this:**
 
-1. Sketch a service plan with normal delivery, outage fallback and a privacy check.
+1. Sketch a service plan for the Part 4 opening-hours service with normal delivery, outage fallback and a privacy check.
 
    ```
    +-------------------------------------+

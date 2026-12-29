@@ -10,31 +10,31 @@
 
 ## Files
 
-### Worksheet 1 – Technical
+### Technical
 
-- **Ergonomics-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Ergonomics-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
-- **Ergonomics-Technical-Worksheet.pdf** — Print-ready PDF (exported from the HTML).
+- `Ergonomics-Technical-Worksheet.html` — Browser view and print.
+- `Ergonomics-Technical-Worksheet.md` — Editable content source.
+- `Ergonomics-Technical-Worksheet.pdf` — Letter-size print-ready PDF.
 
-### Worksheet 2 – Social
+### Social
 
-- **Ergonomics-Social-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Ergonomics-Social-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+- `Ergonomics-Social-Worksheet.html` — Browser view and print.
+- `Ergonomics-Social-Worksheet.md` — Editable content source.
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- Define computing **ergonomics**.
-- Audit posture, reach, and screen height.
-- Plan microbreaks and safer device placement.
-- Manage glare and visual strain factors.
-- Prioritize station adjustments.
+- I can define **ergonomics** for computing.
+- I can audit posture and screen height.
+- I plan **microbreaks** and safer input placement.
+- I address glare/vision factors.
+- I can prioritize practical station changes.
 
-### Social worksheet
+### Social
 
-- Build protective lab norms.
-- Advocate for equitable accommodations.
-- Avoid mocking adjustments.
-- Account for home-setup inequality.
-- Draft an upgrade advocacy one-pager.
+- I see ergonomics as a **shared-space** issue.
+- I support norms that protect bodies.
+- I respect **accommodations**.
+- I avoid shaming home setups without options.
+- I can advocate for practical upgrades.

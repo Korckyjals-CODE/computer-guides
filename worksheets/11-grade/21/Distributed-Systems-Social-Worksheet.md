@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A distributed service uses several cooperating computers. **Partial failure** means some components stop or become unreachable while others keep working.
+**What you will learn:** A **distributed service** uses several cooperating computers, called nodes. **Partial failure** means some components stop or become unreachable while others keep working.
 
 **Do this:**
 
@@ -37,7 +37,7 @@
 
 ## Part 2 – Communicate state (about 5 minutes)
 
-When data may be stale, users need clear status: pending, last synchronized, or confirmed. A service should avoid representing uncertainty as a final answer.
+When data may be **stale** (out of date), users need clear status: pending, last synchronized, or confirmed. A service should avoid representing uncertainty as a final answer.
 
 **Do this:**
 
@@ -51,11 +51,13 @@ When data may be stale, users need clear status: pending, last synchronized, or 
 
 ## Part 3 – Compare service outcomes (about 5 minutes)
 
-Pilot A correctly confirms 45 of 50 fictional requests; B 47 of 50. B has a longer average wait. For accuracy percentage, divide correct by total, then multiply by 100.
+Pilot A correctly confirms 45 of 50 fictional requests; B 47 of 50. B has a longer average wait. For accuracy percentage, divide correct by total, then multiply by 100. A percentage-point difference is the larger percentage minus the smaller.
 
 **Do this:**
 
 1. Calculate the rates and percentage-point difference.
+
+   _________________________
 
    _________________________
 
@@ -69,11 +71,13 @@ Pilot A correctly confirms 45 of 50 fictional requests; B 47 of 50. B has a long
 
 ## Part 4 – Protect replicated data (about 5 minutes)
 
-Extra copies may improve recovery, but they also expand the places where data must be protected. Access should be limited and retention should follow an approved policy.
+**Replication** means keeping copies of the same data on separate nodes. Extra copies may improve recovery, but they also expand the places where data must be protected. Access should be limited to authorized roles and retention (how long records are kept) should follow an approved policy; protect copies and remove those no longer needed according to that policy.
 
 **Do this:**
 
 1. List two safeguards for fictional backup records and one risk of unnecessary copies.
+
+   _________________________
 
    _________________________
 
@@ -87,7 +91,7 @@ A responsible service explains status, avoids duplicate consequences, records co
 
 **Do this:**
 
-1. Sketch a workflow for a fictional room request when nodes disagree: pending state, reconciliation, confirmed result or help.
+1. Sketch a workflow for a fictional room request when nodes disagree: pending state, reconciliation (checking and resolving conflicting versions), confirmed result or help.
 
    ```
    +-------------------------------------------+
@@ -111,7 +115,7 @@ Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can identify human effects of partial failure.
 - [ ] I can reason about stale information.
-- [ ] I can distinguish availability from correctness.
+- [ ] I can compare correctness and waiting time.
 - [ ] I can protect records in replicated services.
 - [ ] I can propose a responsible outage policy.
 

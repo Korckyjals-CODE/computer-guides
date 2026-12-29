@@ -33,7 +33,7 @@
 
 ## Part 2 – Avoid unnecessary access (about 5 minutes)
 
-Access should match each person’s assigned responsibilities, not unrelated tasks.
+Access should match each person’s assigned responsibilities, not unrelated tasks. Deny actions not explicitly authorized by the fictional policy below.
 
 **Real-life scenario:** At a fictional center, receptionists view hours, coordinators update appointments and records officers view private records.
 
@@ -78,7 +78,7 @@ People should know how access decisions are made and how to request correction w
 
 **Do this:**
 
-1. Write a respectful message asking for review of a mistaken access denial.
+1. Write a respectful message asking authorized support for review of a mistaken access denial. Include only fictional role and problem, never passwords or codes.
 
    _________________________
 
@@ -92,7 +92,7 @@ A fair policy identifies roles, permits only necessary access, provides accessib
 
 **Do this:**
 
-1. Sketch a workflow with access request, role verification, decision, and review route.
+1. Sketch a workflow for the Part 2 fictional center with access request, identity and role verification, decision, and review route.
 
    ```
    +-------------------------------------+

@@ -1,12 +1,12 @@
 # Risk Management: Technical Worksheet
 
-**Grade 11 · Worksheet · About 25 minutes**  
+**Grade 11 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -57,29 +57,29 @@ _________________________________________
 
 ## Part 3 – Likelihood vs impact (about 5 minutes)
 
-**Likelihood** is how probable an event is. **Impact** is how severe the harm would be if it occurs. High impact + low likelihood (rare catastrophic disk failure) and high likelihood + lower impact (frequent brief Wi-Fi blips) need different responses. Rough scales (Low / Medium / High) are enough for classroom analysis.
+**Likelihood** is how probable an event is over a defined period. **Impact** is how severe the harm would be if it occurs. High impact + low likelihood (rare catastrophic disk failure) and high likelihood + lower impact (frequent brief Wi-Fi blips) need different responses. Rough scales (Low / Medium / High) are enough for classroom analysis.
 
-**Real-life scenario:** Risk A: ransomware encrypts the student information system (low–medium likelihood for a well-patched school, very high impact). Risk B: a club printer jams weekly (high likelihood, low impact if a backup printer exists).
+**Real-life scenario:** In this fictional term, Risk A is assessed as Medium likelihood / High impact: harmful software locks the student information system. Risk B is High likelihood / Low impact: the club printer jams weekly, but a backup printer exists.
 
 **Critical thinking:** Which risk deserves priority spending if the budget allows only one major control—and why? Use likelihood and impact in your answer.
 
 _________________________________________
 
-**Do this:** Rate each risk **L** / **M** / **H** for likelihood and impact (your reasoned judgment).
+**Do this:** Rate each risk **L** / **M** / **H** for likelihood and impact over this term. Use the stated clues and assumptions; several justified ratings may be reasonable.
 
 | Risk | Likelihood | Impact |
 |------|------------|--------|
-| Forgotten USB with unencrypted club passwords is lost on a bus | _____ | _____ |
-| Brief Wi-Fi drop during advisory announcements | _____ | _____ |
-| No tested backup of graduation photo archives before a disk failure | _____ | _____ |
+| A club routinely carries a drive containing sensitive unprotected files off-site; loss could expose the files | _____ | _____ |
+| Wi-Fi drops briefly each week; announcements also have a paper copy | _____ | _____ |
+| The only photo archive is on an aging disk; no tested backup exists | _____ | _____ |
 
 ---
 
 ## Part 4 – Treat risks: mitigate, transfer, avoid, accept (about 5 minutes)
 
-After assessment, choose a treatment: **Mitigate** (reduce likelihood or impact with controls), **Transfer** (shift some consequence, e.g. insurance or a vendor SLA), **Avoid** (do not do the activity), or **Accept** (knowingly live with residual risk when cost of more control outweighs benefit). Acceptance should be deliberate—not accidental neglect.
+After assessment, choose a treatment: **Mitigate** (reduce likelihood or impact with controls), **Transfer** (shift some consequence, e.g. insurance or a vendor service agreement specifying obligations), **Avoid** (do not do the activity), or **Accept** (deliberately retain remaining risk after evaluating safeguards, affected people, obligations and cost). **Residual risk** is risk remaining after controls. Acceptance should be deliberate—not accidental neglect.
 
-**Real-life scenario:** A journalism site collects tips. Mitigate: MFA and encryption. Avoid: refuse anonymous uploads entirely (hurts mission). Accept: residual risk that a determined attacker still breaches despite controls—documented and reviewed yearly.
+**Real-life scenario:** A journalism site collects tips. Mitigate: multi-factor authentication (MFA, an additional identity check), approved secure storage and access controls. Avoid: refuse anonymous uploads entirely (hurts mission). Accept: residual risk that a determined attacker still breaches despite controls—documented and reviewed yearly.
 
 **Do this:** Choose the **best-fit treatment** for each case (Mitigate / Transfer / Avoid / Accept).
 
@@ -88,7 +88,7 @@ After assessment, choose a treatment: **Mitigate** (reduce likelihood or impact 
 | Store competition code on one laptop; add cloud + offline backups and weekly restore tests | _____ |
 | Cancel a public live stream of unfinished exam questions after spotting a leak risk | _____ |
 | Buy device insurance for loaner laptops taken on field trips | _____ |
-| Keep using a popular free plugin with a known low-severity bug; document why and revisit next term | _____ |
+| Keep an approved plugin with a known low-impact display bug; document why and revisit next term | _____ |
 
 **Write one residual risk** you would still accept after mitigating the robotics-laptop scenario (what remains, and why acceptance is reasonable).
 
@@ -105,10 +105,13 @@ A risk register links a threat, its likelihood and impact, and the action that r
 1. **Sketch a mini risk register** with four columns for one school digital service: Risk · Likelihood · Impact · Treatment. Fill at least two rows.
 
 ```
-(Your sketch)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
-2. **Star the risk** you would treat first and justify using likelihood × impact thinking.
+2. **Star the risk** you would treat first and justify using likelihood and impact together. Explain your reason, not a precise numeric product.
 
    _________________________
 

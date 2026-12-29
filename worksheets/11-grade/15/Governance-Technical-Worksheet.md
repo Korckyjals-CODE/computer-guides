@@ -1,12 +1,12 @@
 # Governance: Technical Worksheet
 
-**Grade 11 · Worksheet · About 25 minutes**  
+**Grade 11 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Governance** is the system of **policies, roles, decisions and controls** that guides how an organization uses its resources. In IT, governance ensures that technology supports goals, manages risk and follows rules.
+**What you will learn:** **Governance** is the system of **policies, roles, decisions and controls** that guides how an organization uses its resources. In IT, governance helps technology support goals, manage risk and follow rules.
 
 **Do this:**
 
@@ -56,7 +56,7 @@ _________________________________________
 
 ## Part 3 – Frameworks (about 5 minutes)
 
-Organizations use **frameworks** such as COBIT or ISO 27001. A framework offers proven practices so that each organization does not start from zero.
+Organizations use **frameworks** (structured guidance, e.g. COBIT for IT governance) or standards (e.g. ISO/IEC 27001 for managing information security). They help organize practices around goals: **risk** (possible harm), **compliance** (meeting requirements) and **value** (useful benefits).
 
 **Real-life scenario:** A company adopts a security framework and then trains staff.
 
@@ -66,9 +66,9 @@ _________________________________________
 
 **Word bank:** *risk* · *compliance* · *value*
 
-**Do this:** Match the goal to its meaning.
+**Do this:** Write the goal term that matches each meaning.
 
-| Goal | Meaning |
+| Meaning | Goal |
 |---|---|
 | Reduce harm | _____ |
 | Follow laws | _____ |
@@ -78,7 +78,7 @@ _________________________________________
 
 ## Part 4 – Accountability (about 5 minutes)
 
-Accountability means a named person answers for results. **RACI** charts show who is Responsible, Accountable, Consulted and Informed.
+Accountability means a named person answers for results. **RACI** charts specify roles: Responsible does the work; Accountable answers for the outcome; Consulted gives input; Informed receives updates.
 
 **Real-life scenario:** A system fails and each manager blames another team.
 
@@ -103,7 +103,10 @@ Governance defines responsibilities and procedures that help a team keep informa
 **Do this:** Draw a diagram with policy, roles, process and controls connected.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Explain how they work together.
@@ -120,7 +123,7 @@ _________________________
 - [ ] I know four **elements**.
 - [ ] I know why **frameworks** help.
 - [ ] I can explain **accountability**.
-- [ ] I can read a simple **RACI**.
+- [ ] I can explain how a **RACI** chart clarifies roles.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

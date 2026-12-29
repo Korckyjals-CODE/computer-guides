@@ -27,7 +27,7 @@
 
 1. Circle a privacy question: Who needs this information and why? · How many colors are in the logo?
 
-2. Name one stakeholder in a school data system.
+2. Name one stakeholder (a person or group affected) in a school data system.
 
    _________________________
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Analyze purpose (about 5 minutes)
 
-A fictional club register may need a contact for schedule changes. It does not normally need personal medical history or private passwords for that task.
+A fictional club register sends confirmation and schedule changes; it needs a requested day and approved contact for that purpose. It does not normally need personal medical history or private passwords for that task.
 
 **Do this:**
 
@@ -52,7 +52,7 @@ A fictional club register may need a contact for schedule changes. It does not n
 
 ## Part 3 – Consent and boundaries (about 5 minutes)
 
-Permission should relate to the actual use. Agreeing to submit work to a teacher does not automatically authorize its publication to everyone.
+Meaningful consent is informed, specific and freely given; a person can decline without pressure. Permission should relate to the actual use. Follow school policy and trusted adult guidance for another person’s image. Agreeing to submit work to a teacher does not automatically authorize its publication to everyone.
 
 **Do this:**
 
@@ -62,7 +62,7 @@ Permission should relate to the actual use. Agreeing to submit work to a teacher
    | --- | --- |
    | Submit work for authorized teacher review | _____ |
    | Post private work publicly without permission | _____ |
-   | Ask separately before sharing a photo | _____ |
+   | Ask the person separately before sharing a photo; respect refusal | _____ |
 
 ---
 
@@ -74,7 +74,7 @@ Some records may be needed for accountability, but keeping them longer or sharin
 
 1. Circle a clear policy: Keep information forever without stated purpose · Record specific purpose and retention rules.
 
-2. Discuss or reflect: why might anonymized or group-level data need careful review in small groups?
+2. Explain why a total from a tiny group might still reveal someone’s information even without names.
 
    _________________________
 
@@ -86,7 +86,7 @@ A privacy recommendation identifies purpose, information needed, authorized read
 
 **Do this:**
 
-1. Draw a decision map for fictional event registration showing what is collected, why and who may see it.
+1. Draw a decision map for fictional event registration: purpose, required fields only, authorized roles, correction/help route and a retention limit.
 
    ```
    +-------------------------------------------+
@@ -96,7 +96,11 @@ A privacy recommendation identifies purpose, information needed, authorized read
    +-------------------------------------------+
    ```
 
-2. Write one safeguard and how it would be checked.
+2. Write one privacy safeguard and one fictional check with expected outcome.
+
+   _________________________
+
+   _________________________
 
    _________________________
 

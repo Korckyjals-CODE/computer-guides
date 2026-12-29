@@ -10,31 +10,31 @@
 
 ## Files
 
-### Worksheet 1 – Technical
+### Technical
 
-- **Governance-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Governance-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
-- **Governance-Technical-Worksheet.pdf** — Print-ready PDF (exported from the HTML).
+- `Governance-Technical-Worksheet.html` — Browser view and print.
+- `Governance-Technical-Worksheet.md` — Editable content source.
+- `Governance-Technical-Worksheet.pdf` — Letter-size print-ready PDF.
 
-### Worksheet 2 – Social
+### Social
 
-- **Governance-Social-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Governance-Social-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+- `Governance-Social-Worksheet.html` — Browser view and print.
+- `Governance-Social-Worksheet.md` — Editable content source.
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- Define **governance**.
-- Four **elements**.
-- Why **frameworks** help.
-- Explain **accountability**.
-- Read a simple **RACI**.
+- I can define **governance**.
+- I know four **elements**.
+- I know why **frameworks** help.
+- I can explain **accountability**.
+- I can explain how a **RACI** chart clarifies roles.
 
-### Social worksheet
+### Social
 
-- Good governance is **transparent**.
-- Name **stakeholders**.
-- Understand **conflict of interest**.
-- Value **fairness**.
-- Write a charter.
+- I know good governance is **transparent**.
+- I can name **stakeholders**.
+- I understand **conflict of interest**.
+- I value **fairness**.
+- I can write a charter.

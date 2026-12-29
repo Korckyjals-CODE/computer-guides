@@ -1,12 +1,12 @@
 # Team Systems: Technical Worksheet
 
-**Grade 11 · Worksheet · About 25 minutes**  
+**Grade 11 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Team systems** combine people, processes, and technology to deliver shared results. Examples include project boards, repositories, ticketing, and shared knowledge bases.
+**What you will learn:** **Team systems** combine people, processes, and technology to deliver shared results. Examples include project boards, repositories (shared organized file or code storage), ticketing (tracking requests) and shared knowledge bases (organized reference information).
 
 **Do this:**
 
@@ -55,11 +55,11 @@ _________________________________________
 
 ## Part 3 – Tracking work (about 5 minutes)
 
-Boards show states such as **to do**, **doing**, **done**, which make progress visible. **Limits** on work in progress avoid overload.
+Boards show states such as **to do**, **doing**, **done**, which make progress visible. A **backlog** lists future tasks; **progress** is movement toward completion. A work-in-progress **limit** caps how many tasks can be active at once to reduce overload.
 
 **Real-life scenario:** A board has 40 tasks in “doing”.
 
-**Critical thinking:** What does this reveal?
+**Critical thinking:** What might this suggest, and what would you check before concluding the team is overloaded?
 
 _________________________________________
 
@@ -102,7 +102,10 @@ A **system design** connects a task board, a file repository, and a chat channel
 **Do this:** Draw a team system with a board, a repository, and a chat channel.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Label what data flows between them.
@@ -116,9 +119,9 @@ _________________________
 **Checklist.** Put a ✓ in the box when it is true for you.
 
 - [ ] I identify **components**.
-- [ ] I use **boards**.
-- [ ] I limit **work in progress**.
-- [ ] I **document** decisions.
+- [ ] I can explain how **boards** make progress visible.
+- [ ] I can explain a limit on **work in progress**.
+- [ ] I can propose how to **document** decisions.
 - [ ] I can design a team system.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

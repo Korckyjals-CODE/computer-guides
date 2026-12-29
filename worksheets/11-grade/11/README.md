@@ -10,23 +10,30 @@
 ## Files
 
 ### Technical
-- **Risk-Management-Technical-Worksheet.html** / **.md**
+
+- `Risk-Management-Technical-Worksheet.html` — Browser view and print.
+- `Risk-Management-Technical-Worksheet.md` — Editable content source.
+- `Risk-Management-Technical-Worksheet.pdf` — Letter-size print-ready PDF.
 
 ### Social
-- **Risk-Management-Social-Worksheet.html** / **.md**
+
+- `Risk-Management-Social-Worksheet.html` — Browser view and print.
+- `Risk-Management-Social-Worksheet.md` — Editable content source.
 
 ## Learning objectives
 
 ### Technical
-- Identify risks as asset–threat–consequence statements.
-- Separate likelihood from impact; prioritize treatments.
-- Choose mitigate / transfer / avoid / accept deliberately.
-- Sketch a mini risk register.
+
+- I can write a clear risk (asset, threat, consequence)—not only a vague fear.
+- I can separate **likelihood** from **impact**.
+- I can choose among **mitigate / transfer / avoid / accept**.
+- I can explain deliberate acceptance of residual risk.
+- I can sketch a simple risk register and prioritize a treatment.
 
 ### Social
-- Ask whose harms count in risk decisions.
-- Contrast org-centered vs people-centered impact framing.
-- Practice honest risk communication; weigh ethical trade-offs.
-- Outline a stakeholder-aware risk decision board.
 
-- **Risk-Management-Technical-Worksheet.pdf** — Printable PDF.
+- I can question whose harms count in a risk decision.
+- I can contrast org-centered and people-centered impact framing.
+- I can argue for honest, calm risk communication.
+- I can evaluate ethical tensions among avoid, mitigate, and accept.
+- I can outline a stakeholder-aware risk decision board.

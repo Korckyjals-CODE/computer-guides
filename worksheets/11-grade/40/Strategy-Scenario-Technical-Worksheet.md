@@ -63,7 +63,7 @@ Each configuration receives 25 test sign-ins using the same conditions, one atte
 
    _________________________
 
-2. Calculate the percentage-point difference (subtract percentages).
+2. Calculate the **percentage-point difference** (subtract percentages).
 
    _________________________
 
@@ -71,7 +71,7 @@ Each configuration receives 25 test sign-ins using the same conditions, one atte
 
 ## Part 4 – Review an unresolved risk (about 5 minutes)
 
-The fictional tests did not include connection loss. A higher completion rate in these tests does not prove reliability during outages.
+The fictional tests did not include connection loss. Test whether an interrupted sign-in can resume or be recorded once without losing or duplicating a record when the connection returns. Review conflicts privately using authorized fictional records. A higher completion rate in these tests does not prove reliability during outages.
 
 **Do this:**
 

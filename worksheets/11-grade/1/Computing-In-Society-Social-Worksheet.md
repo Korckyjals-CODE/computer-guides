@@ -27,7 +27,7 @@
 
 1. Circle a relevant social concern: Accessibility · Only the newest processor speed.
 
-2. Name one stakeholder in a learning platform.
+2. Name one stakeholder (a person or group affected) in a learning platform.
 
    _________________________
 
@@ -51,7 +51,7 @@ An online service may save time for users with stable connections but exclude pe
 
 ## Part 3 – Interpret evidence (about 5 minutes)
 
-A fictional survey found that 48 of 60 users with devices and 12 of 20 users without home devices could complete a service task. Completion rate = completed ÷ group size × 100.
+In a fictional service-task trial, 48 of 60 users with a home device and 12 of 20 users without one completed the task using available access routes. Completion rate = completed ÷ group size × 100.
 
 **Do this:**
 
@@ -62,7 +62,7 @@ A fictional survey found that 48 of 60 users with devices and 12 of 20 users wit
    | With devices | _____ |
    | Without home devices | _____ |
 
-2. Write one limitation of the survey.
+2. Write one limitation of the trial (for example, whether these participants represent all users).
 
    _________________________
 
@@ -76,7 +76,7 @@ Data collection, automated decisions and outages can affect rights and trust. Ke
 
 1. Circle a safeguard: Let users correct mistaken records · Deny all requests without review.
 
-2. Discuss or reflect: why should human review be available when a decision has important consequences?
+2. Explain why authorized human review should be available when an automated decision has important consequences.
 
    _________________________
 
@@ -88,7 +88,7 @@ A fair technology decision considers evidence, stakeholders, risks and a way to 
 
 **Do this:**
 
-1. Draw a stakeholder map for a fictional community service. Add one safeguard and a way to measure equitable access.
+1. Draw a stakeholder map for the fictional service: home-device users, others and support staff. Add a privacy/access safeguard and a measure comparing completion across groups.
 
    ```
    +-------------------------------------------+
@@ -98,7 +98,7 @@ A fair technology decision considers evidence, stakeholders, risks and a way to 
    +-------------------------------------------+
    ```
 
-2. Write a cautious recommendation based on the survey.
+2. Write a cautious recommendation based on the trial; do not claim it proves the cause of the gap.
 
    _________________________
 

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Privacy** concerns appropriate collection, use and protection of personal information. Technical controls include authentication, authorization, minimization, retention limits and secure handling. A control must serve a clear purpose.
+**What you will learn:** **Privacy** concerns appropriate collection, use and protection of personal information. Controls include authentication (identity checks), authorization (permission checks), minimization (collect only necessary data), retention (how long data is kept) and secure handling. A control must serve a clear purpose.
 
 **Do this:**
 
@@ -35,11 +35,11 @@
 
 ## Part 2 – Map the lifecycle (about 5 minutes)
 
-A system can collect information for a purpose, process it, store it with protections, provide authorized access and remove it when an agreed retention period ends.
+In this simplified appointment lifecycle, collect necessary information, validate/process it, store it with protections, then remove it when approved retention ends. Authorized access and protection apply throughout; systems may also use different processing/storage sequences.
 
 **Do this:**
 
-1. Order the conceptual stages.
+1. Number the four stages of this specific simplified lifecycle in order.
 
    | Stage | Order |
    | --- | --- |
@@ -52,7 +52,7 @@ A system can collect information for a purpose, process it, store it with protec
 
 ## Part 3 – Apply access rules (about 5 minutes)
 
-In a fictional library app, a member sees their own loans; staff see records necessary for lending; public visitors see available books only.
+In a fictional library app, authenticated members see their own loans; authorized staff manage records necessary for lending; public visitors see book availability only. Deny other private record actions.
 
 **Do this:**
 
@@ -69,13 +69,13 @@ In a fictional library app, a member sees their own loans; staff see records nec
 
 ## Part 4 – Test a safeguard (about 5 minutes)
 
-A privacy test checks that a control actually blocks unauthorized access and still permits expected use. Avoid testing with real private data without authorization.
+A privacy test checks that a control actually blocks unauthorized access and still permits expected use. Use only fictional records and synthetic accounts in isolated tests; never expose real private data.
 
 **Do this:**
 
 1. Circle a safe test strategy: Use synthetic accounts with expected permissions · Copy actual private records into public tests.
 
-2. Discuss or reflect: why should tests include both a denied and a permitted action?
+2. Explain why a test should verify both an expected denial and an expected permission.
 
    _________________________
 
@@ -87,7 +87,7 @@ A data-flow diagram can label purpose, storage, authorized role and retention. A
 
 **Do this:**
 
-1. Draw a data lifecycle for fictional appointments, marking collection, approval, storage and deletion policy.
+1. Draw the simplified fictional appointment lifecycle: necessary date/time and approved contact, validation, secure storage, permitted roles, retention/deletion. Mark where access is checked.
 
    ```
    +-------------------------------------------+
@@ -97,7 +97,9 @@ A data-flow diagram can label purpose, storage, authorized role and retention. A
    +-------------------------------------------+
    ```
 
-2. Write one specific test of a role restriction.
+2. Write one synthetic role-restriction test and expected result.
+
+   _________________________
 
    _________________________
 

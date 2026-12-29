@@ -9,7 +9,7 @@
 - I can distinguish funding models.
 - I can calculate revenue and costs.
 - I can identify unclear charges.
-- I can propose a transparent budget.
+- I can propose a transparent funding plan with stated costs.
 
 ### Social
 - I can explain ethical monetization.

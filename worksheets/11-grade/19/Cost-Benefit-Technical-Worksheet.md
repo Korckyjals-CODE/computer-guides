@@ -35,7 +35,7 @@
 
 ## Part 2 – Identify costs (about 5 minutes)
 
-A fictional service has a setup cost of $30 and a monthly fee of $10. Over six months, total cost = setup + six months of fees.
+A fictional service has a setup cost of $30 and a monthly fee of $10. Over six months, **Total cost** = setup + six months of fees.
 
 **Do this:**
 
@@ -50,7 +50,7 @@ A fictional service has a setup cost of $30 and a monthly fee of $10. Over six m
 
 ## Part 3 – Estimate net benefit (about 5 minutes)
 
-Net benefit = total benefit minus total cost. For the same six months, option A has estimated benefit $150, and B $140. Use your costs from Part 2.
+**Net benefit** = total benefit minus total cost. For the same six months, option A has estimated benefit $150, and B $140. Use your costs from Part 2.
 
 **Do this:**
 

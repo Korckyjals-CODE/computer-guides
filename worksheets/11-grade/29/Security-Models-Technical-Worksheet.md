@@ -49,7 +49,7 @@
 
 ## Part 3 – Use role-based access (about 5 minutes)
 
-**Role-based access control** assigns permissions according to responsibilities. **Least privilege** means giving only the permissions needed for a task.
+**Role-based access control** assigns permissions according to responsibilities after identity and role have been verified. **Least privilege** means giving only the permissions needed for a task.
 
 **Real-life scenario:** A fictional club archive has three roles: reader can view approved records; editor can view approved records and update drafts; supervisor can view approved records and approve publication. All actions not expressly permitted by these rules are denied.
 
@@ -67,7 +67,7 @@
 
 ## Part 4 – Identify complementary controls (about 5 minutes)
 
-Different safeguards address different problems. Access controls limit permitted actions; version history can support checking changes; backups support restoring data after loss.
+Different safeguards address different problems. Access controls limit permitted actions; **Version history** records earlier versions to support checking changes; **backups** are separate verified copies for restoring data after loss.
 
 **Do this:**
 

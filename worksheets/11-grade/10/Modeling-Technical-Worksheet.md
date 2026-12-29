@@ -35,7 +35,7 @@
 
 ## Part 2 – Define a rule (about 5 minutes)
 
-A fictional print queue starts with 0 jobs. Each minute 6 arrive and the printer processes up to 4. Rule: next backlog = maximum of 0 and previous backlog + arrivals − completed.
+A fictional print queue starts at 0. In each modeled minute, six jobs arrive at the start; the printer can finish up to four waiting jobs. Completed = smaller of capacity and total waiting jobs. Next backlog = prior backlog + arrivals − completed, never below zero.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ A fictional print queue starts with 0 jobs. Each minute 6 arrive and the printer
 
 ## Part 3 – Test a changed input (about 5 minutes)
 
-A new method increases capacity to 5 jobs per minute, while arrivals remain 6. Start from zero again.
+A fictional change increases capacity to five jobs per minute while arrivals remain six at the start of each minute. Start from zero and assume the same rules.
 
 **Do this:**
 
@@ -73,7 +73,9 @@ The model assumes constant arrivals and processing capacity. In reality requests
 
 1. Circle a limitation: Assumes constant arrival rates · Predicts every future event perfectly.
 
-2. Discuss or reflect: What happens if only 2 jobs arrive in a minute and the queue is empty?
+2. If only two jobs arrive in one minute and the initial queue is empty, state completed jobs and ending backlog for the four-job capacity case.
+
+   _________________________
 
    _________________________
 
@@ -85,7 +87,7 @@ A useful model states variables, rules, assumptions and what would validate it. 
 
 **Do this:**
 
-1. Draw a model flow or chart for the two backlog scenarios.
+1. Draw a line or bar chart comparing minute 1–3 backlog for both scenarios. Label time, count and same-scale series.
 
    ```
    +-------------------------------------------+
@@ -95,7 +97,7 @@ A useful model states variables, rules, assumptions and what would validate it. 
    +-------------------------------------------+
    ```
 
-2. Write one data source needed to test the model against actual operations.
+2. Write one source of aggregate arrival/completion counts that an authorized reviewer could use to validate the model.
 
    _________________________
 

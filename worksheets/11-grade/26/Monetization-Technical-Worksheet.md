@@ -49,7 +49,7 @@ A one-time purchase has a stated upfront price. A subscription has a recurring c
 
 ## Part 3 – Calculate a simple budget (about 5 minutes)
 
-Revenue = price × number of paid copies. Total cost = fixed development cost + cost per copy × copies. Difference = revenue minus total cost. The figures below are imaginary dollars, not real offers.
+Revenue = price × number of paid copies. Total cost = fixed development cost + cost per copy × copies. Difference = revenue minus total cost (a negative result represents an estimated loss in this model). The figures below are imaginary dollars, not real offers.
 
 **Real-life scenario:** A fictional educational maze game has a stated price of $5 per copy, fixed cost of $100 and distribution cost of $1 per copy.
 
@@ -94,7 +94,7 @@ A project can estimate costs, select a clear funding source, state included feat
 
 **Do this:**
 
-1. Draw a diagram linking costs, funding, included content and a transparency check.
+1. Draw a diagram for the fictional maze game linking the modeled costs from Part 3, a proposed funding source, essential included content and a transparency check. This is a paper comparison, not a real purchase or offer.
 
    ```
    +-------------------------------------+
@@ -118,7 +118,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can distinguish funding models.
 - [ ] I can calculate revenue and costs.
 - [ ] I can identify unclear charges.
-- [ ] I can propose a transparent budget.
+- [ ] I can propose a transparent funding plan with stated costs.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

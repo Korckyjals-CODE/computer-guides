@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Compression decisions influence access, costs and preservation. Responsible choices retain information needed by the audience and avoid treating reduced file size as the only measure of success.
+**What you will learn:** **Compression** reduces data size. Compression decisions influence access, costs and preservation. Responsible choices retain information needed by the audience and avoid treating reduced file size as the only measure of success.
 
 **Do this:**
 
@@ -33,7 +33,7 @@
 
 ## Part 2 – Different users, different needs (about 5 minutes)
 
-A large file can be difficult to download; a heavily compressed file can obscure details. Offer meaningful alternatives instead of assuming every audience has the same conditions.
+A large file can be difficult to download; a heavily compressed file can obscure details. A **master** is the preserved high-quality source, a **preview** is a small browsing copy, and a **readable copy** retains details needed for study. Offer meaningful alternatives instead of assuming every audience has the same conditions.
 
 **Real-life scenario:** A historical society has digitized a fictional map.
 
@@ -55,7 +55,7 @@ A large file can be difficult to download; a heavily compressed file can obscure
 
 ## Part 3 – Preserve meaning (about 5 minutes)
 
-Lossy changes can remove fine details. For material used as evidence, retain an accurate master and label modified copies so readers know what they are seeing.
+**Lossy compression** permanently discards some information from the compressed copy, which can remove fine details. For material used as evidence, retain an accurate master and label modified copies so readers know what they are seeing.
 
 **Real-life scenario:** A local museum publishes a low-resolution scan of a damaged sign. A researcher needs to examine the tiny letters.
 
@@ -73,7 +73,7 @@ Lossy changes can remove fine details. For material used as evidence, retain an 
 
 ## Part 4 – Costs and tradeoffs (about 5 minutes)
 
-Small files may use less storage and data, but measuring access means checking whether information remains usable. Consider the people affected before choosing.
+Small files may use less storage and data, but measuring access means checking whether information remains usable. Consider the people affected before choosing. MB means megabytes, a measure of file size.
 
 | Version | Download MB | Labels readable? |
 | --- | --- | --- |
@@ -83,7 +83,7 @@ Small files may use less storage and data, but measuring access means checking w
 
 **Do this:**
 
-1. Recommend a version for public reading; justify using two columns.
+1. Recommend the smallest listed version with readable labels for public reading; justify using file size and readability.
 
    _________________________
 
@@ -93,7 +93,7 @@ Small files may use less storage and data, but measuring access means checking w
 
 ## Part 5 – Make a responsible policy (about 5 minutes)
 
-A preservation policy can retain original files, provide accessible copies, document modifications and ask users whether the result meets their needs.
+A preservation policy can retain original files, provide accessible copies, document modifications, obtain creator rights and permission from identifiable people for intended sharing, and ask users whether the result meets their needs. Do not share without required permission.
 
 **Do this:**
 

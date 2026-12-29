@@ -68,7 +68,7 @@ Each active paying seat produces $4 per month; each school license produces $100
 
 ## Part 4 – Plan implementation checks (about 5 minutes)
 
-An **integration** lets systems exchange information. Incorrect roster matching can place users in the wrong group.
+An **integration** lets systems exchange information. Incorrect roster matching can place users in the wrong group. **Synchronization** updates shared records between systems; compare stable fictional IDs, expected group and permissions, not just names.
 
 **Do this:**
 
@@ -90,7 +90,7 @@ A **pilot** is a small trial before wider use. It should examine support, reliab
 
 **Do this:**
 
-1. Sketch a pilot flow with test, review, correction and decision.
+1. Sketch a pilot flow for the scheduling service with test, review, correction and decision. Include access testing, matched fictional IDs and a measurable criterion for reliable records.
 
    ```
    +-------------------------------------+

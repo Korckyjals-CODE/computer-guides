@@ -8,7 +8,7 @@
 - I can identify sensitive data and access.
 - I can distinguish authentication and authorization.
 - I can evaluate a minimization rule.
-- I can trace an audit record.
+- I can identify appropriate content for an audit record.
 - I can design safeguards in a system.
 
 ### Social

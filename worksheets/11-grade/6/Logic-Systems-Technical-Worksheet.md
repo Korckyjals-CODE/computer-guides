@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **logic system** represents true/false states, often as 1 and 0. Gates combine inputs according to defined rules.
+**What you will learn:** A **logic system** represents true/false states, often as 1 and 0. A logic gate produces an output from inputs. AND gives 1 only if both inputs are 1; inclusive OR gives 1 if either or both are 1; NOT reverses 1 and 0.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Combine gates (about 5 minutes)
 
-For X = A AND B and Y = X OR C, calculate the intermediate and final values.
+For X = A AND B and Y = X OR C, calculate intermediate X first, then final Y.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ For X = A AND B and Y = X OR C, calculate the intermediate and final values.
 
 ## Part 3 – Truth table (about 5 minutes)
 
-A complete two-input Boolean truth table has four input combinations. Consider N = NOT(A AND B).
+A complete two-input Boolean truth table lists all four input combinations (00, 01, 10, 11). Consider N = NOT(A AND B).
 
 **Do this:**
 
@@ -68,11 +68,13 @@ A complete two-input Boolean truth table has four input combinations. Consider N
 
 ## Part 4 – Equivalence (about 5 minutes)
 
-De Morgan's rule: NOT(A AND B) = NOT A OR NOT B. Compare the right side to N on the same inputs.
+De Morgan’s rule: NOT(A AND B) = (NOT A) OR (NOT B). First negate each input, then combine with OR; compare with N on the same inputs.
 
 **Do this:**
 
-1. Evaluate NOT A OR NOT B for all four input combinations. Explain if results match.
+1. Evaluate (NOT A) OR (NOT B) for 00, 01, 10, 11 in order. State whether all four outputs match N.
+
+   _________________________
 
    _________________________
 
@@ -82,11 +84,11 @@ De Morgan's rule: NOT(A AND B) = NOT A OR NOT B. Compare the right side to N on 
 
 ## Part 5 – Design a circuit (about 5 minutes)
 
-Gate diagrams show inputs, intermediate values and final outputs. To model a fictional approval output, use (A OR B) AND NOT C.
+A gate diagram can use labeled boxes for operators, arrows for inputs and outputs, and intermediate labels. To model a fictional approval output, use (A OR B) AND NOT C.
 
 **Do this:**
 
-1. Draw OR on A/B, NOT on C and AND combining them. Label gates, then trace 1,0,0 and 1,0,1.
+1. Draw an OR box on A/B, a NOT box on C and an AND box combining them; label intermediate results and final output. Below, trace inputs (A,B,C)=(1,0,0) and (1,0,1).
 
    ```
    +-------------------------------------------+
@@ -95,6 +97,10 @@ Gate diagrams show inputs, intermediate values and final outputs. To model a fic
    |                                           |
    +-------------------------------------------+
    ```
+
+   _________________________
+
+   _________________________
 
 ---
 

@@ -81,7 +81,7 @@ A transition can reduce confusion by providing clear instructions, alternative a
 
 ## Part 5 – Plan a responsible transition (about 5 minutes)
 
-A strategy should seek feedback, protect records, help users learn and review results before expanding.
+A strategy should seek feedback with permission, explain the intended audience, protect records, help users learn and review results before expanding.
 
 **Do this:**
 

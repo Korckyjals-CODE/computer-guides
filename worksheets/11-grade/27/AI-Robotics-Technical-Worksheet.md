@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **AI robotics** combines physical devices with software that uses patterns in data to support decisions. A robot can use a sensor to classify an item, but a predicted label is not proof of its true identity.
+**What you will learn:** **AI robotics** combines physical devices with software that uses patterns in data to support decisions. A robot can use sensor data to classify an item, but a predicted label is not proof of its true identity.
 
 **Do this:**
 
@@ -33,7 +33,7 @@
 
 ## Part 2 – Trace a classification workflow (about 5 minutes)
 
-A sensor captures information; a classifier estimates a category; a controller uses a verified rule to choose a permitted action. Uncertain items can be set aside for review instead of being sorted automatically.
+A **sensor** captures information; a **classifier** estimates a category; a **controller** uses a verified rule to choose a permitted action. Uncertain items can be set aside for review instead of being sorted automatically.
 
 **Real-life scenario:** A fictional recycling center tests a robot for sorting empty paper and plastic containers.
 
@@ -55,7 +55,7 @@ A sensor captures information; a classifier estimates a category; a controller u
 
 ## Part 3 – Evaluate accuracy (about 5 minutes)
 
-Accuracy = correct classifications ÷ tested items × 100. This overall measure should be considered alongside the types of errors and the conditions of the test.
+**Accuracy** = correct classifications ÷ tested items × 100. Here, tested items = correct + incorrect. This overall measure should be considered alongside the types of errors and the conditions of the test.
 
 | Actual type | Correct | Incorrect |
 | --- | --- | --- |
@@ -98,7 +98,7 @@ A test should reflect expected operating conditions, including variations in sha
 
 ## Part 5 – Design a safe decision path (about 5 minutes)
 
-An AI-assisted system can separate classification from action and provide a route for human review. Record errors so performance can be evaluated before changing the operating rules.
+An AI-assisted system can separate classification from action and provide a route for human review. Record errors with fictional item IDs and verify them so performance can be evaluated before changing the operating rules; validation and approval precede any rule change.
 
 **Do this:**
 

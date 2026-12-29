@@ -37,7 +37,7 @@
 
 ## Part 2 – Represent data placement (about 5 minutes)
 
-Replication stores copies of the same data on multiple nodes. Partitioning splits data between nodes. A system may use both.
+**Replication** stores copies of the same data on multiple nodes. **Partitioning** splits data between nodes. For example, replication can preserve another readable copy after a failure, but needs extra storage and coordination when data changes. A system may use both.
 
 **Do this:**
 
@@ -58,7 +58,7 @@ Replication stores copies of the same data on multiple nodes. Partitioning split
 
 ## Part 3 – Reason about failure (about 5 minutes)
 
-Assume two read-only replicated nodes A and B hold identical records, with automatic failover to B if A stops. In a partitioned alternative, A holds 1–5 and B holds 6–10 only.
+Assume two read-only replicated nodes A and B hold identical records, with automatic **failover** (switching service to an available alternative) to B if A stops. In a partitioned alternative, A holds 1–5 and B holds 6–10 only.
 
 **Do this:**
 
@@ -76,7 +76,7 @@ Assume two read-only replicated nodes A and B hold identical records, with autom
 
 ## Part 4 – Updates and consistency (about 5 minutes)
 
-When both replicas can accept updates, they may temporarily disagree if messages are delayed. A design may wait for coordination before confirming an update, or allow local writes and reconcile later.
+**Consistency** concerns whether copies follow the same agreed view of data; **availability** concerns whether a service responds. When both replicas can accept updates, they may temporarily disagree if messages are delayed. A design may wait for coordination before confirming an update, or allow local writes and reconcile (resolve conflicting versions) later.
 
 **Do this:**
 
@@ -106,7 +106,7 @@ A proposal should specify the role of each node, where data lives, what happens 
    +-------------------------------------------+
    ```
 
-2. Write two test cases (normal and node or link failure) with expected results.
+2. Write two test cases (normal and node or link failure) with expected results. Use fictional data only.
 
    _________________________
 

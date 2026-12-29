@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Big data** describes datasets large, fast or varied enough to challenge ordinary processing. Volume is amount, velocity is arrival speed, variety is different formats.
+**What you will learn:** **Big data** describes datasets large, fast or varied enough to challenge ordinary processing. Volume is amount, velocity is arrival rate and variety is different formats. Streaming data arrive continuously or in successive events rather than one fixed collection.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ A system receives images, text and numeric readings. It may receive many new rec
 
 ## Part 3 – Calculate growth (about 5 minutes)
 
-A fictional sensor generates 200 records per minute. Each record uses 50 bytes. Assume 60 minutes and no compression.
+A fictional sensor generates 200 records per minute. Each record uses 50 bytes. Assume constant rate for 60 minutes, no compression, and 50 bytes per stored record with no extra storage overhead. Records = rate × minutes; bytes = records × 50.
 
 **Do this:**
 
@@ -72,7 +72,7 @@ Large datasets can contain duplicates, missing values and inconsistent formats. 
 
 1. Circle the better step: Check completeness and duplicates · Trust the dataset because it is large.
 
-2. Discuss or reflect: Why might a sample omit important rare events?
+2. Explain why a small or narrowly selected sample might miss rare events.
 
    _________________________
 
@@ -80,11 +80,11 @@ Large datasets can contain duplicates, missing values and inconsistent formats. 
 
 ## Part 5 – Design a processing plan (about 5 minutes)
 
-A big-data workflow may collect, validate, store, analyze and summarize records. Describe a manageable check at each stage.
+A big-data workflow may collect, validate, store, analyze and summarize records. For example, check expected record counts at collection, missing or malformed readings at validation, access and capacity at storage, calculation accuracy during analysis, and clear units/coverage in summaries.
 
 **Do this:**
 
-1. Draw a five-step workflow for fictional sensor data, with one quality check.
+1. Draw a five-step workflow for fictional temperature readings: collect → validate → store → analyze → summarize. Label one check at each stage, including handling missing readings.
 
    ```
    +-------------------------------------------+
@@ -94,7 +94,7 @@ A big-data workflow may collect, validate, store, analyze and summarize records.
    +-------------------------------------------+
    ```
 
-2. Write one measure to monitor growth over time.
+2. Write a measurable storage-growth indicator, including a unit and time interval.
 
    _________________________
 

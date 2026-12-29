@@ -46,7 +46,7 @@ A service may charge per month or per user, or be funded by an institution. Clea
 
 **Do this:**
 
-1. Mark Transparent or Not transparent for each fictional practice.
+1. Write T (transparent) or N (not transparent) for each fictional practice.
 
 ---
 
@@ -70,7 +70,7 @@ A hosted application may require internet access. A service outage or end of acc
 
 ## Part 4 – Protect user information (about 5 minutes)
 
-A provider should explain how it handles data, limit collection to necessary information, set appropriate access permissions and provide a route to report problems.
+A provider should explain how it handles data, limit collection to necessary information, set appropriate access permissions, explain retention and deletion, obtain required consent, and provide a route to report problems.
 
 **Do this:**
 

@@ -55,7 +55,7 @@ Use the same definitions and distinguish missing data from failures. Completion 
 
 **Do this:**
 
-1. Compute completion rates; compare percentage-point difference.
+1. Compute both completion percentages and subtract the smaller from the larger to find the percentage-point difference.
 
    _________________________
 
@@ -83,7 +83,7 @@ Performance analysis should use aggregate or fictional data where possible. Do n
 
 ## Part 5 – Create a balanced plan (about 5 minutes)
 
-A good pilot monitors throughput, quality and accessibility; a rollback condition prevents harm.
+A **pilot** is a small trial. It monitors **throughput** (work completed per unit of time), quality and accessibility. A **rollback condition** specifies when to stop the trial and restore a safer previous process.
 
 **Do this:**
 
@@ -98,6 +98,8 @@ A good pilot monitors throughput, quality and accessibility; a rollback conditio
    ```
 
 2. State a target, an access safeguard and a stopping criterion.
+
+   _________________________
 
    _________________________
 

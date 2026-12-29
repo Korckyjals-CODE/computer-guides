@@ -8,7 +8,7 @@
 - I can identify a product goal.
 - I can identify a user problem.
 - I can prioritize requirements.
-- I can calculate a priority score.
+- I can compare feasible feature combinations.
 - I can plan validation.
 
 ### Social

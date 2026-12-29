@@ -7,13 +7,13 @@
 ### Technical
 - I can model a media pipeline.
 - I can identify stage inputs and outputs.
-- I calculate throughput from stage times.
+- I can calculate throughput from stage times.
 - I can distinguish parallelism and bottlenecks.
 - I can specify tests and recovery.
 
 ### Social
 - I can identify stakeholders at each stage.
-- I can compare speed and accuracy.
+- I can compare quality-check pass rates and propose a speed measure.
 - I can explain rights and approval checkpoints.
 - I can protect sensitive media.
 - I can recommend a monitored workflow.

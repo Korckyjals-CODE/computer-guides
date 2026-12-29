@@ -49,7 +49,7 @@ A leader can invite feedback through conversation or written messages and give p
 
 ## Part 3 – Check understanding (about 5 minutes)
 
-Receiving a message does not establish that someone understands it. A leader can ask for a short summary or invite questions.
+Receiving a message does not establish that someone understands it. A **read receipt** reports that a message was opened, not understood. A leader can ask for a short summary or invite questions.
 
 **Do this:**
 
@@ -81,7 +81,7 @@ Two fictional team members prefer different layouts. The leader can invite evide
 
 ## Part 5 – Plan a team discussion (about 5 minutes)
 
-A fair discussion sets a goal, offers more than one way to participate, records relevant decisions and explains next steps.
+A fair discussion sets a goal, offers more than one way to participate, records relevant decisions and explains next steps. Ask permission before collecting feedback and restrict any personal comments to authorized recipients.
 
 **Do this:**
 

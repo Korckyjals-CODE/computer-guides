@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Big datasets can reveal patterns, but size does not guarantee accuracy or fairness. A large online sample may omit people who lack access.
+**What you will learn:** Big datasets contain large or fast-arriving collections that may reveal patterns, but size alone does not guarantee accuracy or fairness. A large online sample may omit people who lack access.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ An online survey may collect thousands of responses from frequent internet users
 
 ## Part 3 – Compare rates (about 5 minutes)
 
-A fictional platform has 1000 requests in A, of which 50 fail; B has 200 requests, of which 20 fail. Failure rate = failures ÷ requests × 100.
+In one fictional reporting period with comparable tasks, group A has 1000 requests and 50 failures; group B has 200 requests and 20 failures. Failure rate = failures ÷ requests × 100.
 
 **Do this:**
 
@@ -62,7 +62,7 @@ A fictional platform has 1000 requests in A, of which 50 fail; B has 200 request
    | A | _____ |
    | B | _____ |
 
-2. Which has higher rate?
+2. Which group has the higher failure rate? Explain why raw counts alone tell a different story.
 
    _________________________
 
@@ -76,7 +76,7 @@ Large collections can reveal sensitive patterns when linked. Use only necessary 
 
 1. Circle a safer report: Aggregate counts by group · Public personal records.
 
-2. Discuss or reflect: Why could a small group still be identifiable?
+2. Explain why a small-group total could reveal individual information when combined with other facts.
 
    _________________________
 
@@ -88,7 +88,7 @@ State the source, coverage, rates, limitations and a reasonable next step. Do no
 
 **Do this:**
 
-1. Draw a report layout with two rate bars and boxes for coverage and limitations.
+1. Draw a report for Part 3 with bars starting at zero and the same percentage scale, labels A/B, request counts and rates, source period and one limitation.
 
    ```
    +-------------------------------------------+
@@ -98,7 +98,7 @@ State the source, coverage, rates, limitations and a reasonable next step. Do no
    +-------------------------------------------+
    ```
 
-2. Write one question to ask before acting on the data.
+2. Write one evidence question before acting on the rate difference; do not assume the cause.
 
    _________________________
 

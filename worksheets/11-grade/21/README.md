@@ -14,7 +14,7 @@
 ### Social
 - I can identify human effects of partial failure.
 - I can reason about stale information.
-- I can distinguish availability from correctness.
+- I can compare correctness and waiting time.
 - I can protect records in replicated services.
 - I can propose a responsible outage policy.
 

@@ -39,7 +39,22 @@
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
       @page { size: letter; margin: 0.5in; }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:22px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:42%}td:has(.fill-line) .fill-line{min-height:22px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}table{font-size:13px;table-layout:auto}th,td{padding:3px;overflow-wrap:normal;word-break:normal}th{min-width:42px}td:has(.fill-line){min-width:40px}}
+</style>
 </head>
 <body>
 
@@ -64,7 +79,7 @@
 
 <div class="part">
 <h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2>
-<p><strong>What you will learn:</strong> <strong>UX metrics</strong> are numbers that describe user experience. Examples include <strong>task success rate</strong>, <strong>time on task</strong>, <strong>error rate</strong>, <strong>SUS score</strong>, <strong>NPS</strong>, and <strong>conversion rate</strong>.</p>
+<p><strong>What you will learn:</strong> <strong>User experience (UX) metrics</strong> are numbers that describe how people use and experience an interface. Examples include <strong>task success rate</strong>, <strong>time on task</strong>, <strong>error rate</strong>, <strong>SUS score</strong>, <strong>NPS</strong>, and <strong>conversion rate</strong>.</p>
 <p><strong>Do this:</strong></p>
 <ol>
 <li><strong>Name</strong> one number that could show a website is easy to use.<br><span class="fill-line"></span></li>
@@ -73,11 +88,11 @@
 </div>
 <div class="part">
 <h2>Part 2 – Performance metrics <span class="time">(about 5 minutes)</span></h2>
-<p><strong>Task success rate</strong> = successes ÷ attempts × 100. <strong>Time on task</strong> measures speed. <strong>Error rate</strong> can be expressed as the average number of errors per attempt.</p>
+<p><strong>Task success rate</strong> = successes ÷ attempts × 100. <strong>Time on task</strong> measures duration. <strong>Errors per attempt</strong> = total errors ÷ attempts.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> Of 20 users, 15 finish the task. Success rate = (15 ÷ 20) × 100 = 75%.</div>
-<p><strong>Discuss with a partner or reflect in writing:</strong> Is 75% good enough for a checkout page? Why?</p>
+<p><strong>Discuss with a partner or reflect in writing:</strong> If the agreed target is at least 90% completion, does 75% meet it? Why?</p>
 <p><span class="fill-line"></span></p>
-<p><strong>Do this:</strong> Circle the correct value.</p>
+<p><strong>Do this:</strong> Mark each calculation Correct or Wrong.</p>
 <table>
 <thead><tr><th>Calculation</th><th>Result</th></tr></thead>
 <tbody>
@@ -88,10 +103,10 @@
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Attitude metrics <span class="time">(about 5 minutes)</span></h2>
-<p><strong>SUS</strong> (System Usability Scale) is a 10-question survey scored from 0 to 100. <strong>NPS</strong> summarizes responses to a question about how likely users are to recommend a product. <strong>CSAT</strong> measures satisfaction.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> A SUS score of 68 is considered about average.</div>
+<p><strong>SUS</strong> (System Usability Scale) is a 10-question survey scored from 0 to 100. <strong>NPS</strong> (Net Promoter Score) summarizes responses about willingness to recommend. <strong>CSAT</strong> (customer satisfaction) measures satisfaction.</p>
+<div class="scenario-box"><strong>Real-life scenario:</strong> Two tests both report SUS 68, but one user group reports difficulty reading labels.</div>
 <p><strong>Critical thinking:</strong> Why should you combine numbers with comments?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Word bank:</strong> <em>SUS</em> · <em>NPS</em> · <em>CSAT</em> · <em>Success rate</em></p>
@@ -100,7 +115,7 @@
 <thead><tr><th>Question or data</th><th>Metric</th></tr></thead>
 <tbody>
 <tr><td>10-question usability survey</td><td><span class="fill-line"></span></td></tr>
-<tr><td>“How likely would you recommend this?”</td><td><span class="fill-line"></span></td></tr>
+<tr><td>“How likely are you to recommend this?”</td><td><span class="fill-line"></span></td></tr>
 <tr><td>“How satisfied are you today?”</td><td><span class="fill-line"></span></td></tr>
 </tbody>
 </table>
@@ -108,7 +123,7 @@
 <div class="part">
 <h2>Part 4 – Choosing and reading metrics <span class="time">(about 5 minutes)</span></h2>
 <p>Pick metrics that match goals. A small sample or one metric alone can mislead. Look at <strong>trends</strong>, not one number.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> Conversion rises, but the error rate also rises. Users complete purchases but make mistakes.</div>
+<div class="scenario-box"><strong>Real-life scenario:</strong> <strong>Conversion rate</strong> is the percentage of eligible visits that complete a chosen action. Conversion rises, but errors per attempt also rise. Users complete purchases but make mistakes.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> What does this mixed result suggest?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong></p>
@@ -117,10 +132,10 @@
 <li><strong>Circle</strong> the better practice: Combine metrics · Use one number only</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – Metric dashboard <span class="time">(about 5 minutes)</span></h2>
 <p>A dashboard combines measurements so one number does not hide the limitations of another.</p>
-<p><strong>Do this:</strong> Draw a simple dashboard with three metrics and their values.</p>
+<p><strong>Do this:</strong> Draw a dashboard for a fictional school app: 15 of 20 attempts successful, 10 errors total, total task time 100 minutes across 20 attempts. Calculate success percentage, errors per attempt and mean minutes per attempt.</p>
 <div class="sketch-box"></div>
 <p>Write what decision your dashboard supports.</p>
 <p><span class="fill-line"></span></p>

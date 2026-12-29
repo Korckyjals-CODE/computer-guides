@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A media pipeline affects creators, editors, service operators and viewers. A faster pipeline can still publish errors if review, permission or accessibility is skipped.
+**What you will learn:** A **media pipeline** is a chain of steps that creates, processes, checks and delivers media. Stakeholders are people and groups affected by it: creators (make content), editors (improve it), operators (run delivery) and viewers (receive it). A faster pipeline can still publish errors if review, permission or accessibility is skipped.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Preserve approval (about 5 minutes)
 
-A pipeline may automate resizing and encoding. Publication can still require a human decision, particularly for private content or accessibility checks.
+A pipeline may automate resizing and encoding (representing media in a file format). Publication requires authorization: check creator rights and obtain permission from people shown or recorded for the intended audience; do not release if required permission is missing. Automation does not grant permission.
 
 **Do this:**
 
@@ -49,11 +49,13 @@ A pipeline may automate resizing and encoding. Publication can still require a h
 
 ## Part 3 – Compare outcome evidence (about 5 minutes)
 
-Pilot A passes quality checks on 45 of 50 fictional files. Pilot B passes 57 of 60. Pass percentage = passed ÷ total × 100.
+Pilot A passes quality checks on 45 of 50 fictional files. Pilot B passes 57 of 60. Pass percentage = passed ÷ total × 100. The percentage-point difference is the larger percentage minus the smaller.
 
 **Do this:**
 
 1. Calculate rates and percentage-point difference.
+
+   _________________________
 
    _________________________
 
@@ -67,7 +69,7 @@ Pilot A passes quality checks on 45 of 50 fictional files. Pilot B passes 57 of 
 
 ## Part 4 – Safeguard media (about 5 minutes)
 
-Managing originals and derivatives requires appropriate access control, retention and documented permissions. Use fabricated or authorized media in testing.
+Managing originals and derivatives (modified copies) requires appropriate access control, retention and documented permissions. Use fabricated or authorized media in testing.
 
 **Do this:**
 
@@ -77,11 +79,13 @@ Managing originals and derivatives requires appropriate access control, retentio
 
    _________________________
 
+   _________________________
+
 ---
 
 ## Part 5 – Plan accountable publication (about 5 minutes)
 
-A balanced pipeline includes quality, accessibility and approval checks, plus a review/rollback path if a release is wrong.
+A balanced pipeline includes quality, accessibility and approval checks, plus a review/rollback path (withdraw the wrong version and restore an approved one) if a release is wrong.
 
 **Do this:**
 
@@ -95,7 +99,9 @@ A balanced pipeline includes quality, accessibility and approval checks, plus a 
    +-------------------------------------------+
    ```
 
-2. Propose a measure of speed, one of quality and a stopping criterion.
+2. Propose a measure of speed, one of quality and a stopping criterion for the workflow.
+
+   _________________________
 
    _________________________
 
@@ -108,7 +114,7 @@ A balanced pipeline includes quality, accessibility and approval checks, plus a 
 Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can identify stakeholders at each stage.
-- [ ] I can compare speed and accuracy.
+- [ ] I can compare quality-check pass rates and propose a speed measure.
 - [ ] I can explain rights and approval checkpoints.
 - [ ] I can protect sensitive media.
 - [ ] I can recommend a monitored workflow.

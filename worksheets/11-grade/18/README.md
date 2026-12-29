@@ -14,32 +14,31 @@
 
 ## Files
 
-- `Analytical-Thinking-Technical-Worksheet.html` and `Analytical-Thinking-Technical-Worksheet.md`: print-ready HTML and editable source text; `Analytical-Thinking-Technical-Worksheet.pdf`: letter-size PDF.
+### Technical
 
-- `Analytical-Thinking-Social-Worksheet.html` and `Analytical-Thinking-Social-Worksheet.md`: print-ready HTML and editable source text.
+- `Analytical-Thinking-Technical-Worksheet.html` — Browser view and print.
+- `Analytical-Thinking-Technical-Worksheet.md` — Editable content source.
+- `Analytical-Thinking-Technical-Worksheet.pdf` — Letter-size print-ready PDF.
+
+### Social
+
+- `Analytical-Thinking-Social-Worksheet.html` — Browser view and print.
+- `Analytical-Thinking-Social-Worksheet.md` — Editable content source.
 
 ## Learning objectives
 
 ### Technical
 
 - I can define a measure clearly.
-
 - I can calculate comparable rates.
-
 - I can compare mean and variation.
-
 - I can distinguish correlation from causation.
-
 - I can communicate a conclusion with limitations.
 
 ### Social
 
 - I can evaluate a source and its sample.
-
 - I can compare rates and counts.
-
 - I can identify missing voices.
-
 - I can avoid unsupported causal claims.
-
 - I can report evidence responsibly.

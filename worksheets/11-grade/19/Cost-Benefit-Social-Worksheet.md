@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Cost-benefit analysis considers what a decision consumes and what it improves. Some benefits, such as accessibility or reduced stress, are difficult to price. **Equity** asks how costs and benefits are distributed.
+**What you will learn:** Cost-benefit analysis considers what a decision consumes and what it improves. A **tangible benefit** can be readily measured in money; an **intangible benefit**, such as greater accessibility or reduced stress, can be harder to price. **Equity** asks how costs and benefits are distributed.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ A new learning tool could save teacher time, improve student access or require f
 
 ## Part 3 – Compare money consistently (about 5 minutes)
 
-For a fictional yearly program, option A costs $100 and has estimated benefits worth $150. Option B costs $120 and benefits $160. Net benefit is benefit minus cost.
+For a fictional yearly program, option A costs $100 and has estimated benefits worth $150. Option B costs $120 and benefits $160. **Net benefit** is estimated monetary benefit minus cost.
 
 **Do this:**
 

@@ -65,7 +65,7 @@ A technology change may create new duties or reduce some tasks. Avoid making uns
 
 ## Part 4 – Protect dignity and feedback (about 5 minutes)
 
-Workers should be able to raise concerns and receive clear expectations during a transition. Feedback should be used to identify training or accessibility needs, not to expose private information.
+Workers should be able to raise concerns and receive clear expectations during a transition. Feedback should be used to identify training or accessibility needs, not to expose private information. Explain its purpose and intended audience; ask permission before collecting it.
 
 **Do this:**
 

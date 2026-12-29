@@ -1,12 +1,12 @@
 # Operations Thinking: Technical Worksheet
 
-**Grade 11 · Worksheet · About 25 minutes**  
+**Grade 11 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -55,7 +55,7 @@ _________________________________________
 
 ## Part 3 – Metrics and root causes (about 5 minutes)
 
-A **metric** is a number that tracks performance. A **root cause** is the real reason for a problem. The **5 Whys** asks "why?" repeatedly to find it.
+A **metric** is a number that tracks performance. A **root cause** is an underlying contributor to a failure. The **5 Whys** technique asks repeated “why?” questions to explore possible causes; evidence is needed and several causes may exist.
 
 **Real-life scenario:** Lines at lunch are long. The cashier is slow because the system freezes.
 
@@ -70,14 +70,14 @@ _________________________________________
 | Sentence | Word |
 |---|---|
 | A number that tracks performance is a ... | _____ |
-| The deepest reason for a problem is the ... | _____ |
+| An underlying cause is a ... | _____ |
 | The 5 Whys method keeps asking ... | _____ |
 
 ---
 
 ## Part 4 – Capacity and demand (about 5 minutes)
 
-**Demand** is how much work comes in. **Capacity** is how much work the system can handle. If demand is bigger than capacity, **queues** grow.
+**Demand** is how much work comes in. **Capacity** is how much work the system can handle. If incoming work exceeds capacity over time and is not rejected, **queues** (waiting work) grow.
 
 **Real-life scenario:** A website gets ten times more visitors on exam day.
 
@@ -99,13 +99,16 @@ _________________________________________
 
 A **dashboard** shows key metrics on one screen.
 
-**Do this:** Draw a dashboard with three metrics for a school system.
+**Do this:** Draw a dashboard for a fictional school request service: 30 requests arrived, 24 completed, 6 still waiting. Display these three metrics.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
-Write which metric would warn you first.
+Which metric would warn of accumulating work if its value rose over several days?
 
 _________________________
 
@@ -117,7 +120,7 @@ _________________________
 
 - [ ] I can describe **inputs**, processes, and outputs.
 - [ ] I know what a **metric** is.
-- [ ] I can find a **root cause**.
+- [ ] I can propose a possible **root cause** to investigate.
 - [ ] I understand **capacity** and demand.
 - [ ] I can draw a dashboard.
 

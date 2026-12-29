@@ -27,7 +27,7 @@
 
 1. Circle a relevant ethical question: Who might be harmed? · What color is the app icon?
 
-2. Name a stakeholder in a learning technology system.
+2. Name a stakeholder (a person or group affected) in a learning technology system.
 
    _________________________
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Analyze a scenario (about 5 minutes)
 
-A fictional app may collect students' activity data to help teachers plan. Its benefit is useful evidence; potential risks include unnecessary collection and inaccurate interpretation.
+A fictional learning app records task attempts and completion counts to help teachers plan; it need not collect private conversations or unrelated activities. Its benefit is useful evidence; potential risks include unnecessary collection and inaccurate interpretation.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ A fictional app may collect students' activity data to help teachers plan. Its b
 
 ## Part 3 – Separate observations and claims (about 5 minutes)
 
-The app records that 18 of 20 students completed a task. That does not establish why two did not. Context and the views of those affected matter.
+The fictional roster contains 20 participants; the app records a completion for 18 and has no completion record for two. Missing records do not establish whether or why the task was unfinished. Context and the views of those affected matter.
 
 **Do this:**
 
@@ -60,7 +60,7 @@ The app records that 18 of 20 students completed a task. That does not establish
    | Statement | Type |
    | --- | --- |
    | 18 recorded completions | _____ |
-   | The other two were lazy | _____ |
+   | The two without completion records lacked effort | _____ |
    | Two had no recorded completion | _____ |
 
 ---
@@ -73,7 +73,7 @@ Privacy safeguards can limit collection and viewing. Users should have a way to 
 
 1. Circle a safeguard: Allow appropriate review and correction · Make all personal activity public.
 
-2. Discuss or reflect: what may be lost if the app keeps too little information to evaluate access issues?
+2. Explain what may be missed if the app stores only completion counts and does not record anonymous access errors.
 
    _________________________
 
@@ -85,7 +85,7 @@ A policy should define a purpose, necessary information, audience, retention and
 
 **Do this:**
 
-1. Draw a decision map for the fictional app distinguishing benefit, risk, safeguard and review.
+1. Draw a decision map for the fictional learning app: purpose, benefit, necessary fields, privacy risk, authorized access and correction/retention review.
 
    ```
    +-------------------------------------------+
@@ -95,7 +95,7 @@ A policy should define a purpose, necessary information, audience, retention and
    +-------------------------------------------+
    ```
 
-2. Write a clear, evidence-based recommendation.
+2. Write a cautious recommendation using the 18 recorded completions and two unknown outcomes.
 
    _________________________
 

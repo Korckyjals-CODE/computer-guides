@@ -33,7 +33,7 @@
 
 ## Part 2 – Recognize bias risks (about 5 minutes)
 
-A system trained or tested on narrow examples may not work equally well for other users. Ask whose situations were included and whose may be missing.
+A system trained or tested on narrow examples may not work equally well for other users. **Bias** is a systematic pattern of unfair or unrepresentative outcomes, not merely any single mistake. Ask whose situations were included and whose may be missing.
 
 **Real-life scenario:** A community center’s tool reads requests written in one style of English but struggles with requests phrased differently.
 
@@ -51,7 +51,7 @@ A system trained or tested on narrow examples may not work equally well for othe
 
 ## Part 3 – Respect privacy and consent (about 5 minutes)
 
-A system should have a clear purpose for collecting information. Keeping unnecessary information can expose people to avoidable risk.
+A system should have a clear purpose for collecting information; obtain consent for collecting and intended use of feedback, and do not collect or share it without required permission. Keeping unnecessary information can expose people to avoidable risk.
 
 | Practice | Judgment |
 | --- | --- |
@@ -62,7 +62,7 @@ A system should have a clear purpose for collecting information. Keeping unneces
 
 **Do this:**
 
-1. Mark Appropriate or Inappropriate for a tool that summarizes anonymous feedback.
+1. Mark Appropriate or Inappropriate for a tool that summarizes feedback with no identifying details.
 
 ---
 
@@ -74,7 +74,7 @@ People affected by an important automated decision need a clear explanation, a w
 
 **Do this:**
 
-1. Write a respectful explanation that tells the person how to request review.
+1. Write a respectful explanation for the fictional user that tells them how to request review by authorized staff. Do not ask for private credentials.
 
    _________________________
 

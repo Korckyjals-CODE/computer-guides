@@ -39,7 +39,22 @@
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
       @page { size: letter; margin: 0.5in; }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:22px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:42%}td:has(.fill-line) .fill-line{min-height:22px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}table{font-size:13px;table-layout:auto}th,td{padding:3px;overflow-wrap:normal;word-break:normal}th{min-width:42px}td:has(.fill-line){min-width:40px}}
+</style>
 </head>
 <body>
 
@@ -64,7 +79,7 @@
 
 <div class="part">
 <h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2>
-<p><strong>What you will learn:</strong> Metrics affect people. Collecting data can invade <strong>privacy</strong>, and poorly chosen metrics can push products toward harmful behaviors. <strong>Ethical measurement</strong> respects people and measures what really matters.</p>
+<p><strong>What you will learn:</strong> <strong>User experience (UX) metrics</strong> are measurements of how people use and experience an interface. Metrics affect people. Collecting data can invade <strong>privacy</strong>, and poorly chosen metrics can push products toward harmful behaviors. <strong>Ethical measurement</strong> respects people and measures what really matters.</p>
 <p><strong>Do this:</strong></p>
 <ol>
 <li><strong>Write</strong> one kind of data an app might collect about you.<br><span class="fill-line"></span></li>
@@ -77,20 +92,20 @@
 <div class="scenario-box"><strong>Real-life scenario:</strong> An app tracks location even when you are not using it.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> What could go wrong if this data leaks?</p>
 <p><span class="fill-line"></span></p>
-<p><strong>Do this:</strong> Circle <strong>Needed</strong> or <strong>Excess</strong>.</p>
+<p><strong>Do this:</strong> For a fictional usability study of a school task app, circle <strong>Needed</strong> or <strong>Excess</strong>; the approved goal is to measure task duration and anonymous completion, not location or contacts.</p>
 <table>
 <thead><tr><th>Data</th><th>Judgment</th></tr></thead>
 <tbody>
-<tr><td>Time spent on a task for research</td><td>Needed · Excess</td></tr>
+<tr><td>Time spent on the study task</td><td>Needed · Excess</td></tr>
 <tr><td>Exact location at all times</td><td>Needed · Excess</td></tr>
 <tr><td>Anonymous success rate</td><td>Needed · Excess</td></tr>
-<tr><td>Contacts list for a calculator app</td><td>Needed · Excess</td></tr>
+<tr><td>Contacts list unrelated to the study</td><td>Needed · Excess</td></tr>
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Goodhart's Law <span class="time">(about 5 minutes)</span></h2>
-<p>When a measure becomes a target, it can stop being a good measure. Chasing numbers can lead to bad behavior.</p>
+<p><strong>Goodhart’s Law</strong> is often summarized as: when a measure becomes a target, it can stop being a good measure. Chasing numbers can lead to bad behavior.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> A support team is rewarded for short calls, so agents hang up early.</div>
 <p><strong>Critical thinking:</strong> How could a better metric include real help?</p>
 <p><span class="fill-line"></span></p>
@@ -108,16 +123,16 @@
 <div class="part">
 <h2>Part 4 – Fair samples <span class="time">(about 5 minutes)</span></h2>
 <p>Metrics from a narrow group may not represent everyone. Include different users and report uncertainty.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> A test uses only fast internet users. Slow-connection users struggle.</div>
+<div class="scenario-box"><strong>Real-life scenario:</strong> A test recruits only people with fast internet. It therefore provides no evidence about users with slow connections.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> Who might be missing from your data?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong></p>
 <ol>
-<li><strong>Write</strong> two groups to include in a sample.<br><span class="fill-line"></span></li>
+<li><strong>Write</strong> two groups to include in a sample.<br><span class="fill-line"></span><span class="fill-line"></span></li>
 <li><strong>Circle</strong> the fairer choice: Diverse sample · Only convenient users</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – Ethical dashboard <span class="time">(about 5 minutes)</span></h2>
 <p>An ethical dashboard measures outcomes that matter to people, not simply activity that benefits a company.</p>
 <p><strong>Do this:</strong> Draw a dashboard with one wellbeing metric and one privacy rule.</p>

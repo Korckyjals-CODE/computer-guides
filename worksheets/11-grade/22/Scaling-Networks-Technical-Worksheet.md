@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Scaling** a network means adapting its capacity and design as users, devices or data demand grow. A bottleneck is a component whose limited capacity constrains the overall service. More devices do not automatically mean higher useful capacity.
+**What you will learn:** **Scaling** a network means adapting its capacity and design as users, devices or data demand grow. A **bottleneck** is a component whose limited capacity constrains the overall service. More devices do not automatically mean higher useful capacity.
 
 **Do this:**
 
@@ -51,19 +51,25 @@ In a simplified model, each simultaneous user needs 3 Mb/s. Aggregate demand equ
 
 ## Part 3 – Calculate utilization (about 5 minutes)
 
-Utilization percentage equals actual traffic divided by link capacity times 100. Offered load is demand divided by capacity times 100. A fictional 100 Mb/s link can face demand beyond 100%, but actual utilization cannot exceed capacity.
+**Utilization percentage** equals actual carried traffic divided by link capacity times 100. **Offered load** is demand divided by capacity times 100. A fictional 100 Mb/s link can face demand beyond 100%, but actual utilization cannot exceed capacity.
 
 **Do this:**
 
 1. Calculate offered-load percentages.
 
-   | Traffic (Mb/s) | Demand / capacity (%) |
+   | Offered demand (Mb/s) | Demand / capacity (%) |
    | --- | --- |
    | 60 | _____ |
    | 95 | _____ |
    | 120 | _____ |
 
 2. Identify which load exceeds capacity.
+
+   _________________________
+
+3. For that load, can actual utilization exceed 100%? Can you determine exactly how much traffic is carried from demand alone? Explain.
+
+   _________________________
 
    _________________________
 
@@ -79,7 +85,7 @@ Consider a path through a 100 Mb/s local link, a 40 Mb/s uplink and an 80 Mb/s d
 
    _________________________
 
-2. Discuss or reflect: why might upgrading the 100 Mb/s link alone not improve that path?
+2. Explain in writing: why might upgrading the 100 Mb/s link alone not improve that path?
 
    _________________________
 
@@ -91,7 +97,7 @@ A test should measure representative loads, response times and failures. It may 
 
 **Do this:**
 
-1. Draw a fictional network serving an increasing group of devices. Label the suspected bottleneck, two possible changes and a metric for evaluating each change.
+1. Draw the Part 4 fictional path (100, 40 and 80 Mb/s) serving an increasing group of devices. Label the suspected bottleneck, two possible changes and a metric for evaluating each change.
 
    ```
    +-------------------------------------------+
@@ -113,7 +119,7 @@ Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can explain scaling.
 - [ ] I can distinguish capacity from demand.
-- [ ] I can calculate utilization.
+- [ ] I can calculate offered load and distinguish it from actual utilization.
 - [ ] I can identify bottlenecks.
 - [ ] I can propose capacity tests.
 

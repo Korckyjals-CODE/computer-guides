@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** To **design a protection strategy** responsibly, consider the people affected by its rules. Safeguards should protect privacy, maintain authorized access and specify who can provide support.
+**What you will learn:** A **protection strategy** is a plan of safeguards and responsibilities. To design one responsibly, consider the people affected by its rules. Safeguards should protect privacy, maintain authorized access and specify who can provide support.
 
 **Do this:**
 
@@ -67,11 +67,11 @@ A strategy needs clear roles: a user follows procedures, a support worker verifi
 
 ## Part 4 – Evaluate user trust (about 5 minutes)
 
-People should know why a safeguard exists and how to get help. A feedback process can reveal confusion or barriers without collecting unnecessary identifying information.
+People should know why a safeguard exists and how to get help. A voluntary feedback process can reveal confusion or barriers without collecting unnecessary identifying information. Explain the purpose and intended audience, obtain consent and never request passwords or verification codes.
 
 **Do this:**
 
-1. Write a short notice explaining a new verification requirement and where to obtain help.
+1. Write a short notice explaining a new requirement to verify identity at the fictional center and where to obtain approved help.
 
    _________________________
 

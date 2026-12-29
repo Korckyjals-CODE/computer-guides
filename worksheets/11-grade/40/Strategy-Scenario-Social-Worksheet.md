@@ -81,7 +81,7 @@ A responsible transition provides instructions, assistance, appropriate access p
 
 ## Part 5 – Design a responsible transition (about 5 minutes)
 
-A transition plan should include user feedback, training, accessible options and review of results.
+A transition plan should include user feedback with permission, training, accessible options and review of results. Explain the purpose and intended audience of feedback; collect only needed information.
 
 **Do this:**
 
