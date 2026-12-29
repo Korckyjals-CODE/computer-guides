@@ -52,11 +52,11 @@ The OS coordinates running apps, memory and devices. Applications request resour
 
 ## Part 3 – Files and programs (about 5 minutes)
 
-A file manager uses OS services to list folders, move files and open files with an associated program. A saved file can be opened by compatible software.
+A file manager uses OS services to list folders, move files and open files with a compatible program. A saved file can be opened by compatible software.
 
 **Do this:**
 
-1. Order the steps from 1 to 3.
+1. In this model, choose a saved file, the OS checks that access is allowed, and the application opens the file. Number the steps 1 to 3.
 
    | Step | Order |
    | --- | --- |
@@ -74,7 +74,7 @@ A user account may be allowed to open its own files while being denied access to
 
 1. Circle the safe response if a file is denied: Ask an authorized person · Bypass the account rules.
 
-2. Discuss or reflect: why should one user's account not automatically control all files?
+2. Why should one user’s account not automatically control every file?
 
    _________________________
 
@@ -86,7 +86,7 @@ A model can show the OS as a layer between applications and hardware. It coordin
 
 **Do this:**
 
-1. Draw three layers: applications, OS and hardware. Add two arrows for requests and results.
+1. Draw three layers: applications, OS and hardware. Add a downward arrow from application to OS to hardware for requests, and an upward arrow for results.
 
    ```
    +-------------------------------------------+

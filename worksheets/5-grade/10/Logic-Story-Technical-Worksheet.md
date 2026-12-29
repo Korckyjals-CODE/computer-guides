@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Logic** helps a computer decide between actions. In a story, a character can follow a rule: if a condition is true, do one action; otherwise take another path.
+**What you will learn:** **Logic** helps a computer select actions. A condition is a question or check that can be true or false. In a story, a character can follow a rule: if a condition is true, do one action; otherwise take another path.
 
 **Do this:**
 
@@ -50,7 +50,7 @@ In a fictional game, if the character has a key, open the door; else look for a 
 
 ## Part 3 – Combine checks (about 5 minutes)
 
-A character may need a key and a clear path. Both conditions must be true to enter a room. This is an AND rule.
+A character may need both a key and a clear path. This is an AND rule: if both are true, Enter; otherwise Wait.
 
 **Do this:**
 
@@ -70,9 +70,9 @@ Test cases help confirm that the logic gives the expected outcome. Include at le
 
 **Do this:**
 
-1. Circle the test for a false outcome: Character has key and clear path · Character has no key.
+1. Circle the test for a false outcome: Character has key and clear path · Character has no key, path clear.
 
-2. Discuss or reflect: What happens if both conditions are false?
+2. If both conditions are false (no key, path not clear), write the action.
 
    _________________________
 
@@ -84,7 +84,7 @@ A story with choices can be drawn using a question box and arrows. Include both 
 
 **Do this:**
 
-1. Draw a logic story for a character choosing whether to enter a room. Label both branches.
+1. Draw Start→Question “Has key AND path clear?” Yes→Enter; No→Wait. Label both branches and join at End.
 
    ```
    +-------------------------------------------+

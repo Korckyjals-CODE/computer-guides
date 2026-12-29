@@ -52,6 +52,21 @@
     }
 
   @media print { .closing-block { break-inside: avoid; page-break-inside: avoid; } }
+@media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:23px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:40%}td:has(.fill-line) .fill-line{min-height:23px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}th,td{padding:4px;overflow-wrap:anywhere}}
 </style>
 </head>
 <body>
@@ -87,7 +102,7 @@
 <div class="part">
 <h2>Part 2 – Speed vs accuracy <span class="time">(about 5 minutes)</span></h2>
 <p>Going faster is not efficient if you must redo the work. True efficiency balances <strong>speed</strong> and <strong>accuracy</strong>.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> Two students write the same paragraph. One finishes first with five typos and spends ten minutes fixing. The other types a bit slower and is done once.</div>
+<div class="scenario-box"><strong>Real-life scenario:</strong> Two students write the same paragraph. One types in 5 minutes, then spends 10 minutes fixing five typos, for 15 minutes total. The other finishes the same paragraph correctly in 8 minutes.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> Who used time more efficiently? Why?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong> Circle <strong>Often</strong> or <strong>Rarely</strong>.</p>
@@ -95,14 +110,14 @@
 <thead><tr><th>Approach</th><th>More efficient?</th></tr></thead>
 <tbody>
 <tr><td>Plan headings, then type</td><td>Often · Rarely</td></tr>
-<tr><td>Type anything, fix chaos later always</td><td>Often · Rarely</td></tr>
+<tr><td>Type without a plan and fix mistakes later</td><td>Often · Rarely</td></tr>
 <tr><td>Save early so you do not lose work</td><td>Often · Rarely</td></tr>
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Tools that save steps <span class="time">(about 5 minutes)</span></h2>
-<p>Efficiency tools include <strong>shortcuts</strong>, clear <strong>file names</strong>, folders, templates, and Find (Ctrl+F). Each removes repeated hunting.</p>
+<p>A <strong>shortcut</strong> uses keys to perform an action (Ctrl+C copies selection in many apps). A clear <strong>file name</strong> describes content. A <strong>folder</strong> groups files. A <strong>template</strong> is a reusable form. <strong>Find</strong> (Ctrl+F in many apps) searches for text. These can save repeated steps.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> Aya renames “asdf.docx” to “Science-Lab-Nov6.docx” and saves it in Science/. Next week she finds it in seconds.</div>
 <p><strong>Critical thinking:</strong> How does a clear file name save future time?</p>
 <p><span class="fill-line"></span></p>
@@ -112,24 +127,24 @@
 <thead><tr><th>Situation</th><th>Best efficiency tool</th></tr></thead>
 <tbody>
 <tr><td>Jump to a word in a long doc</td><td><span class="fill-line"></span></td></tr>
-<tr><td>Open last week’s lab notes quickly</td><td><span class="fill-line"></span></td></tr>
-<tr><td>Copy a quote without menus</td><td><span class="fill-line"></span></td></tr>
+<tr><td>Choose last week’s lab notes from many files with clear names</td><td><span class="fill-line"></span></td></tr>
+<tr><td>Copy selected text without opening menus</td><td><span class="fill-line"></span></td></tr>
 </tbody>
 </table>
 </div>
 <div class="part">
 <h2>Part 4 – Reduce context switching <span class="time">(about 5 minutes)</span></h2>
-<p>Jumping between many tabs and chats wastes focus. Efficiency improves when you finish one small goal before switching.</p>
+<p>Switching between unrelated tabs and messages often interrupts focus. Efficiency improves when you finish one small goal before switching.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> Noah writes one sentence, checks messages, opens five tabs, forgets his sentence, and restarts.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> What is one way to protect focus for ten minutes?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong></p>
 <ol>
-<li><strong>Write a 10-minute plan</strong> for one homework task (3 steps).<br><span class="fill-line"></span></li>
+<li><strong>Write a 10-minute plan</strong> for editing a short paragraph. Include three steps and their minutes (total 10).<br>Step 1 and minutes: <span class="fill-line"></span><br>Step 2 and minutes: <span class="fill-line"></span><br>Step 3 and minutes: <span class="fill-line"></span></li>
 <li><strong>Circle</strong> an efficiency habit: Close extra tabs first · Open every site “just in case”</li>
 </ol>
 </div>
-<div class="closing-block">
+<div class="closing-block page-start">
 <div class="part">
 <h2>Part 5 – Efficiency sketch <span class="time">(about 5 minutes)</span></h2>
     <p>An efficiency sketch compares the steps of a task and removes only unnecessary ones.</p>

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Sensors** collect information about the environment, such as light, temperature or movement. Sensor data may help people make decisions. Some data can also reveal information about people, so it should be handled carefully.
+**What you will learn:** **Sensors** are devices that detect or measure something in the environment, such as light, temperature or movement. Sensor data may help people make decisions. Some data can also reveal information about people, so it should be handled carefully.
 
 **Do this:**
 
@@ -35,11 +35,11 @@
 
 ## Part 2 – Choose only needed data (about 5 minutes)
 
-A fictional classroom light system records brightness at several times to check when the room gets dark. It needs brightness and the time of each reading. It does not need students' names or passwords. The data should fit the purpose.
+A fictional classroom light system records brightness at several times to check when the room gets dark. The data should fit the purpose: each measurement must describe what the sensor observed and when. Private account details are not needed.
 
 **Do this:**
 
-1. Choose whether each item is needed for checking light level over time.
+1. Write Needed or Not needed for checking light level over time.
 
 | Data | Needed or not |
 | --- | --- |
@@ -65,7 +65,7 @@ A fictional sensor reports motion in a hallway 12 times in the morning and 8 tim
 
 ## Part 4 – Consider uncertainty (about 5 minutes)
 
-Sensors may miss something or detect something unexpected. An unusual reading is a reason to check the environment and data, not a reason to blame someone.
+Sensors may miss something or detect something unexpected. For example, a moving curtain might trigger a motion sensor. An unusual reading is a reason to check the environment and data, not a reason to blame someone.
 
 **Do this:**
 
@@ -79,11 +79,11 @@ Sensors may miss something or detect something unexpected. An unusual reading is
 
 ## Part 5 – Plan a responsible sensor use (about 5 minutes)
 
-A sensor plan names the purpose, only the data needed, who can view it and how someone checks inaccurate measurements. The system should not expose unnecessary personal details.
+A sensor plan names the purpose, only the data needed, who can view it and how someone checks unusual measurements. For example, a responsible classroom adult could compare a temperature reading with a separate thermometer. The system should not expose unnecessary personal details.
 
 **Do this:**
 
-1. Draw a plan for a fictional room temperature monitor. Include its purpose, measurement, approved viewer and a human check for unusual readings.
+1. Outline a plan for a fictional room temperature monitor. Include its purpose, measurement, who needs permission to view it, and how a person could check unusual readings.
 
    ```
    +-------------------------------------------+
@@ -106,9 +106,11 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can explain what sensors collect.
 - [ ] I can identify privacy risks.
 - [ ] I can distinguish measurements from claims.
-- [ ] I can consider different needs.
+- [ ] I can explain why unusual sensor readings need checking.
 - [ ] I can recommend a responsible sensor use.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Sensors (Social). Central topic: Sensors. Main technology area: Sensor data, people and responsible decisions.*

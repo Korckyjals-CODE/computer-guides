@@ -16,7 +16,7 @@
 - I can divide work fairly.
 - I can avoid unsafe shortcuts.
 - I can compare a team process.
-- I can review whether an improvement helps.
+- I can name evidence to review whether an improvement helps.
 
 ## Files
 

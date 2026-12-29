@@ -1,12 +1,12 @@
 # Folders: Social Worksheet
 
-**Grade 5 · Worksheet · About 25 minutes**  
+**Grade 5 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -35,7 +35,7 @@
 
 ## Part 2 – Shared folders (about 5 minutes)
 
-In a shared folder, many people can see or change files. Rules protect everyone's work.
+A shared folder lets approved people view or edit files. A **backup** is an extra copy stored safely. Rules protect everyone's work.
 
 **Real-life scenario:** A student deletes a team file by accident.
 
@@ -47,18 +47,18 @@ _________________________________________
 
 | Rule | Good or risky? |
 |---|---|
-| Only the owner deletes | Good rule · Risky |
+| Only an authorized person deletes after checking with the team | Good rule · Risky |
 | Everyone deletes anything | Good rule · Risky |
-| Keep a backup | Good rule · Risky |
+| Keep an approved backup | Good rule · Risky |
 | Share the password with everyone | Good rule · Risky |
 
 ---
 
 ## Part 3 – Permissions (about 5 minutes)
 
-**Permissions** say who can view or edit a folder. Give only the access that is needed.
+**Permissions** define which actions a person is allowed to take, such as **view** (read) or **edit** (change). An **owner** manages the folder and can grant access within school rules. Give only the needed access.
 
-**Real-life scenario:** The teacher lets students view but not edit the answer key.
+**Real-life scenario:** The teacher lets students view a class instruction guide but not edit it.
 
 **Critical thinking:** Why limit access?
 
@@ -72,7 +72,7 @@ _________________________________________
 |---|---|
 | Can only read | _____ |
 | Can change the file | _____ |
-| Person who made the folder | _____ |
+| Person responsible for managing folder access | _____ |
 
 ---
 
@@ -80,7 +80,7 @@ _________________________________________
 
 Clear folders show who did what and help share credit.
 
-**Real-life scenario:** A team folder names each file with the author's initials.
+**Real-life scenario:** A fictional team uses school-approved author labels A, B and C in filenames. Avoid exposing personal details in publicly shared files.
 
 **Discuss with a partner or reflect in writing:** How does this help fairness?
 
@@ -92,7 +92,7 @@ _________________________________________
 
    _________________________
 
-2. **Circle** the fair choice: Put initials in names · Remove names
+2. **Circle** the fair choice: Use approved author labels · Remove all credit
 
 ---
 
@@ -100,10 +100,13 @@ _________________________________________
 
 Clear folder organization helps a team share resources while respecting private files.
 
-**Do this:** Draw a shared folder with a place for each team member.
+**Do this:** Draw a shared folder for three fictional teammates, with a separate place for each and approved author labels.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write one rule your team would follow.

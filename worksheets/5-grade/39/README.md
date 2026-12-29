@@ -8,11 +8,11 @@
 - I identify system components.
 - I trace input, process and output.
 - I apply system rules.
-- I diagnose a mismatch from evidence.
+- I identify a mismatch and suggest a check.
 - I design a system challenge.
 
 ### Social
-- I identify people affected by a system.
+- I explain why fictional examples protect privacy.
 - I consider system criteria.
 - I explain fair and inclusive testing.
 - I respect feedback and privacy.

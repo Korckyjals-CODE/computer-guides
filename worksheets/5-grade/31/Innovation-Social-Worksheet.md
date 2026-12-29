@@ -29,6 +29,8 @@
 
    _________________________
 
+   _________________________
+
 ---
 
 ## Part 2 – Consider different needs (about 5 minutes)
@@ -63,7 +65,7 @@ A new classroom tool should collect only what is necessary for its purpose. A sh
 
 ## Part 4 – Weigh tradeoffs (about 5 minutes)
 
-An electronic sign may be easy to update but requires power. A paper sign works without electricity but needs manual replacement.
+A **tradeoff** means gaining one benefit while accepting a drawback. An electronic sign may be easy to update but requires power. A paper sign works without electricity but needs manual replacement.
 
 **Do this:**
 
@@ -85,7 +87,7 @@ An electronic sign may be easy to update but requires power. A paper sign works 
 
 ## Part 5 – Responsible innovation (about 5 minutes)
 
-Improve the way visitors find classrooms without collecting names or personal details. Think about accessibility, clarity and feedback.
+Improve the way visitors find classrooms without collecting names or personal details. Think about **accessibility** (making your design usable by different people) and clarity. **Feedback** is a comment that helps improve a design. **Anonymous feedback** means comments without names or private details.
 
 **Do this:**
 
@@ -111,7 +113,7 @@ Put a ✓ in the box when the statement is true for you.
 
 - [ ] I explain value to users.
 - [ ] I consider different needs.
-- [ ] I respect privacy and consent.
+- [ ] I choose information that protects privacy.
 - [ ] I weigh benefits and drawbacks.
 - [ ] I propose a responsible improvement.
 

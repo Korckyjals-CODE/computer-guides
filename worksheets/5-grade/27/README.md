@@ -15,7 +15,7 @@
 - I can explain what sensors collect.
 - I can identify privacy risks.
 - I can distinguish measurements from claims.
-- I can consider different needs.
+- I can explain why unusual sensor readings need checking.
 - I can recommend a responsible sensor use.
 
 ## Files

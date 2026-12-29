@@ -52,6 +52,21 @@
     }
 
   @media print { .closing-block { break-inside: avoid; page-break-inside: avoid; } }
+@media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:23px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:40%}td:has(.fill-line) .fill-line{min-height:23px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}th,td{padding:4px;overflow-wrap:anywhere}}
 </style>
 </head>
 <body>
@@ -77,7 +92,7 @@
 
   <div class="part">
     <h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2>
-    <p><strong>What you will learn:</strong> Shared devices stay healthy when people share <strong>responsibility</strong>. Maintenance is not only an adult job—students can report problems, leave devices ready, and follow fair class rules. In this worksheet you will practice teamwork around care.</p>
+    <p><strong>What you will learn:</strong> Shared devices stay healthy when people share <strong>responsibility</strong>. Students can help with maintenance by reporting problems, leaving devices ready, and following rules. Adults handle chargers, repairs and technical updates. In this worksheet you will practice teamwork around care.</p>
     <p><strong>Do this:</strong></p>
     <ol>
       <li><strong>Name a shared device</strong> your class uses.<br><span class="fill-line"></span></li>
@@ -97,18 +112,18 @@
     <table>
       <thead><tr><th>Action after using a shared tablet</th><th>Helps or Hurts?</th></tr></thead>
       <tbody>
-        <tr><td>Return it to the cart and plug in the charger</td><td><span class="fill-line"></span></td></tr>
+        <tr><td>Return it to the cart and tell the teacher it needs charging</td><td><span class="fill-line"></span></td></tr>
         <tr><td>Leave crumbs on the keyboard for the next student</td><td><span class="fill-line"></span></td></tr>
         <tr><td>Tell the teacher a case zipper is broken</td><td><span class="fill-line"></span></td></tr>
       </tbody>
     </table>
   </div>
 
-  <div class="part">
+  <div class="part page-start">
     <h2>Part 3 – Report early, without fear <span class="time">(about 5 minutes)</span></h2>
     <p>Small problems grow if people hide them. <strong>Reporting early</strong> is part of care. You do not have to “own” the blame to speak up.</p>
     <div class="scenario-box">
-      <strong>Real-life scenario:</strong> Jordan notices a cracked charger tip on laptop #8. Jordan did not break it, but worries that speaking up will look like admitting fault.
+      <strong>Real-life scenario:</strong> Jordan notices a cracked charger tip on laptop #8. Jordan stops using it and does not touch the damaged part. Jordan did not break it, but worries that speaking up will look like admitting fault.
     </div>
     <p><strong>Critical thinking:</strong> Write one respectful sentence Jordan could say to a teacher.</p>
     <p><span class="fill-line"></span></p>
@@ -118,14 +133,14 @@
       <tbody>
         <tr><td>A fan is much louder than last week</td><td>Report it · Ignore it</td></tr>
         <tr><td>Water near a keyboard (you did not spill it)</td><td>Tell an adult · Walk away quietly</td></tr>
-        <tr><td>A password dialog looks unusual</td><td>Ask a trusted adult · Type the password anyway</td></tr>
+        <tr><td>An unexpected window asks for your password</td><td>Ask a trusted adult · Type the password anyway</td></tr>
       </tbody>
     </table>
   </div>
 
   <div class="part">
     <h2>Part 4 – Fair class maintenance rules <span class="time">(about 5 minutes)</span></h2>
-    <p>Fair rules say who cleans, who plugs in, and how long a turn lasts. Rules work best when students help write them.</p>
+    <p>Fair rules say who tidies, which adult handles charging, and how long a turn lasts. At the end: save and log out, return the device and report charge needs, then tidy the space. Rules work best when students help write them.</p>
     <div class="scenario-box">
       <strong>Real-life scenario:</strong> Two students argue over the only working mouse. One keeps it the whole period. The other cannot finish a design task.
     </div>
@@ -137,18 +152,18 @@
       <tbody>
         <tr><td>Push in chairs and leave the space tidy</td><td><span class="fill-line"></span></td></tr>
         <tr><td>Save work and log out or close apps as instructed</td><td><span class="fill-line"></span></td></tr>
-        <tr><td>Return devices to the cart and check chargers</td><td><span class="fill-line"></span></td></tr>
+        <tr><td>Return devices to the cart and tell an adult if charging is needed</td><td><span class="fill-line"></span></td></tr>
       </tbody>
     </table>
   </div>
 
-  <div class="closing-block">
+  <div class="closing-block page-start">
 <div class="part">
     <h2>Part 5 – Maintenance team poster <span class="time">(about 5 minutes)</span></h2>
     <p>A team poster makes the responsibility for care and reporting clear.</p>
     <p><strong>Do this:</strong></p>
     <ol>
-      <li><strong>Design a class poster</strong> with three maintenance habits (report, recharge, tidy, update reminder).</li>
+      <li><strong>Design a class poster</strong> with three maintenance habits (report, tell adult about charging, tidy, report update needs).</li>
     </ol>
     <div class="sketch-box"></div>
     <ol start="2">

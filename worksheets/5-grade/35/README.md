@@ -5,7 +5,7 @@
 ## Learning objectives
 
 ### Technical
-- I define communication channels.
+- I name channels that can carry a message.
 - I compare channel characteristics.
 - I choose channels for a purpose.
 - I distinguish sending from understanding.

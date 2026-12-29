@@ -37,7 +37,7 @@ An instruction like “click there” is vague. “Choose the Save button” ide
 
 **Do this:**
 
-1. Rewrite two vague instructions: “do the thing”; “go over there.” Use clear actions for a fictional file task.
+1. A fictional file task has a Save button and Pictures folder. Replace “do the thing” with a clear save instruction and “go over there” with a clear folder instruction.
 
    _________________________
 
@@ -47,11 +47,11 @@ An instruction like “click there” is vague. “Choose the Save button” ide
 
 ## Part 3 – Different paths (about 5 minutes)
 
-A service might have a login path for an existing account and a help path for a new user. Both should be easy to find.
+An approved school service may offer Sign in for an existing account or Help for a new user. Help can direct them to a responsible adult or school support. Both should be easy to find.
 
 **Do this:**
 
-1. A new user cannot log in. Write the branch of steps that should lead to help rather than a dead end.
+1. A new user has no account. Write two steps: choose Help, then contact school support through the approved route.
 
    _________________________
 
@@ -65,7 +65,7 @@ Instructions should not depend only on color or tiny icons. Text labels and alte
 
 **Do this:**
 
-1. Suggest a clearer instruction than “press the red button” if a user cannot distinguish red.
+1. The red button is labeled Save. Write a clearer instruction that does not rely on color.
 
    _________________________
 
@@ -77,7 +77,7 @@ A usable procedure has understandable steps, choices and recovery from mistakes.
 
 **Do this:**
 
-1. Draw a simple welcome flow for a fictional learning app. Include a new user, an existing user and a clearly labeled help route.
+1. Draw a welcome flow: Existing approved account? Yes→Sign in, No→Help→School support. Show a Help route for failed sign-in too.
 
    ```
    +-------------------------------------------+

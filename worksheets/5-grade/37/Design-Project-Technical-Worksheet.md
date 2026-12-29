@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **design project** creates a solution for a defined user need. Requirements describe what the design must do, and criteria help evaluate it. Today you will create a paper classroom-help interface.
+**What you will learn:** A **design project** creates a solution for a defined user need. **Requirements** describe what the design must do, and **criteria** are the rules used to judge whether it meets a goal. Today you will create a paper classroom-help **interface** (the screen a user sees and uses).
 
 **Do this:**
 
@@ -53,7 +53,7 @@ Design A has only pictures without labels. Design B has separate, labeled Instru
 
 ## Part 3 – Plan a layout (about 5 minutes)
 
-A layout organizes information and actions. A heading explains the screen's purpose. Buttons should have clear labels and enough separation.
+A **layout** organizes information and actions on a screen. A heading explains the screen's purpose. Buttons should have clear labels and enough separation.
 
 **Do this:**
 
@@ -70,7 +70,7 @@ A layout organizes information and actions. A heading explains the screen's purp
 
 ## Part 4 – Evaluate a test (about 5 minutes)
 
-A fictional paper test asks five learners to locate Help. In Draft 1, three succeed. In Draft 2 with a clearer label, four succeed.
+A fictional paper test asks five learners to locate Help. In Draft 1, three succeed. In Draft 2 with a clearer label, four succeed. This is a small group, so results may differ for other learners.
 
 **Do this:**
 
@@ -112,7 +112,7 @@ Create a finished paper interface for the classroom-help tool. Include title, tw
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I explain a design goal and requirements.
+- [ ] I state a design goal.
 - [ ] I compare designs with criteria.
 - [ ] I plan a clear interface.
 - [ ] I evaluate fictional test results.

@@ -9,7 +9,7 @@
 - I can distinguish an action from a rule.
 - I can calculate state changes.
 - I can identify a resource limit.
-- I can design and check a mechanic.
+- I can predict and check a mechanic’s test results.
 
 ### Social
 - I can identify how a mechanic affects players.

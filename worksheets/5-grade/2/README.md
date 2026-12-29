@@ -8,7 +8,7 @@
 - I can distinguish system and application software.
 - I can match software to tasks.
 - I can explain utility tools.
-- I can trace a file-opening action.
+- I can identify the OS role when opening a file.
 - I can classify software by function.
 
 ### Social

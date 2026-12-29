@@ -25,7 +25,7 @@
 
 **Do this:**
 
-1. Circle the application software: Word processor · Device driver.
+1. A word processor helps write text. A device driver helps the operating system communicate with hardware. Circle the application software: Word processor · Device driver.
 
 2. Write one task software can help with.
 
@@ -52,11 +52,11 @@ An operating system manages resources, a browser retrieves web pages and a sprea
 
 ## Part 3 – Use the right app (about 5 minutes)
 
-Software types may overlap in features, but each has a common purpose. Choose a program whose functions fit the task.
+Software types may overlap in features. A word processor creates text, a spreadsheet calculates tables, and an image editor changes pictures. Choose one that fits the task.
 
 **Do this:**
 
-1. Match the task with software.
+1. Write Word processor, Spreadsheet or Image editor for each task.
 
    | Task | Program type |
    | --- | --- |
@@ -68,13 +68,13 @@ Software types may overlap in features, but each has a common purpose. Choose a 
 
 ## Part 4 – Work together (about 5 minutes)
 
-When opening a report, an application asks the operating system to read the file from storage. Drivers help the operating system communicate with devices.
+When opening a report, an application asks the operating system to read the file from storage. Drivers help the operating system communicate with devices. File permissions help prevent unauthorized access. An app should read only files it is allowed to use.
 
 **Do this:**
 
 1. Circle the role of the operating system: Coordinates resources · Writes a story by itself.
 
-2. Discuss or reflect: why might an app need permission to access a file?
+2. Why should an app only open files it has permission to use?
 
    _________________________
 
@@ -96,7 +96,11 @@ A map can show a device, operating system and applications as different layers. 
    +-------------------------------------------+
    ```
 
-2. Write one task performed by each application.
+2. Write one task for each of your two applications. Write one job for the backup utility.
+
+   _________________________
+
+   _________________________
 
    _________________________
 
@@ -109,7 +113,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can distinguish system and application software.
 - [ ] I can match software to tasks.
 - [ ] I can explain utility tools.
-- [ ] I can trace a file-opening action.
+- [ ] I can identify the OS role when opening a file.
 - [ ] I can classify software by function.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

@@ -1,12 +1,12 @@
 # Standards: Social Worksheet
 
-**Grade 5 · Worksheet · About 25 minutes**  
+**Grade 5 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Standards help communities cooperate. When groups follow shared standards, people from different places can work together without confusion.
+**What you will learn:** A **standard** is an agreed way to do something. Standards help communities cooperate. When groups follow shared standards, people from different places can work together without confusion.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Standards in society (about 5 minutes)
 
-Standards for **electric plugs**, **traffic signs**, and **school uniforms** help people know what to expect.
+Standards for **electric plugs**, **traffic signs**, and **file formats** help people know what to expect. Different countries may use different plug standards. Do not force a plug that does not fit.
 
 **Real-life scenario:** A traveler arrives in a country where plugs are different. Her charger does not fit.
 
@@ -56,7 +56,7 @@ _________________________________________
 
 ## Part 3 – Who decides? (about 5 minutes)
 
-Standards are often created by groups that include **users**, **experts**, and **leaders**. Everyone's voice matters.
+In a school’s fictional file-standard team, **users** (students and teachers) explain daily needs, **experts** (IT staff) explain technical limits, and **leaders** approve the final agreement. All should be heard.
 
 **Real-life scenario:** A school creates its file standard without asking students or teachers.
 
@@ -98,12 +98,15 @@ _________________________________________
 
 ## Part 5 – Poster of standards (about 5 minutes)
 
-A naming standard should balance consistency with clarity and the privacy of the people involved.
+A filename pattern uses the same parts in the same order, such as Subject-Topic (Science-Plants). PDF is a file format that keeps a document’s layout. Shared standards should be clear and protect privacy.
 
-**Do this:** Draw three standards you see in daily life.
+**Do this:** Draw a poster showing three standards: one shared filename pattern, one shared file format and one daily-life standard. Invent your own filename using the pattern, name a file format, and include a daily-life example.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write why one of them matters.

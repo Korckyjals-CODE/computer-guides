@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Digital **security** helps protect people and their work. Everyone can choose safe habits, ask for help and treat others respectfully when something goes wrong.
+**What you will learn:** Digital **security** helps protect people and their work from unwanted access, changes or loss. Everyone can choose safe habits, ask for help and treat others respectfully when something goes wrong.
 
 **Do this:**
 
@@ -33,7 +33,7 @@
 
 ## Part 2 – Who needs access? (about 5 minutes)
 
-Use information only for a legitimate task. A group may need a shared project document, but it does not need everyone's account passwords.
+Use information only for a real, approved task. Each person should use a separate account with a private password; a system may record which account made a change. A group can use an approved shared document without sharing passwords.
 
 **Do this:**
 
@@ -47,7 +47,7 @@ Use information only for a legitimate task. A group may need a shared project do
 
 ## Part 3 – Suspicious requests (about 5 minutes)
 
-An urgent message might be deceptive. Verify unexpected requests by asking a trusted adult or using a known official contact, not the message link.
+An urgent message may be trying to trick you. Check unexpected requests by asking a trusted adult or using a known official contact, not the message link. Never send your password in a message.
 
 **Do this:**
 
@@ -63,7 +63,7 @@ An urgent message might be deceptive. Verify unexpected requests by asking a tru
 
 ## Part 4 – Respect and recovery (about 5 minutes)
 
-Someone who clicked a suspicious message may be upset. A kind response and prompt reporting help people act. Do not forward private details or blame them.
+Someone who clicked a suspicious link may be upset. A kind response and prompt reporting can help an adult secure an account or device. Do not forward private details or blame them.
 
 **Do this:**
 
@@ -79,11 +79,11 @@ Someone who clicked a suspicious message may be upset. A kind response and promp
 
 ## Part 5 – Plan shared safety (about 5 minutes)
 
-A fictional school group stores project files online. The group needs access, backup and a way to report suspicious messages.
+A fictional school group stores project files online. The group needs approved access to project files and a safe way to report suspicious messages.
 
 **Do this:**
 
-1. Draw a poster with three actions: use approved sharing, keep account details private, and report concerns to a trusted adult. Include a kind response when someone makes a mistake.
+1. Draw a small poster showing three actions: share only approved project files, keep account details private, and report concerns to a trusted adult. Write a kind response for a person who makes a mistake.
 
    ```
    +-------------------------------------------+
@@ -110,5 +110,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I design a responsible reporting plan.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Security Basics (Social). Central topic: Security Basics. Main technology area: Security basics and shared responsibility.*

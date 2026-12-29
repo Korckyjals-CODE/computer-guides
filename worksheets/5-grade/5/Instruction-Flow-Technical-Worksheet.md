@@ -49,11 +49,19 @@ Start at 2, add 3, then double the result. Track the value after every instructi
 
 ## Part 3 – Repeat (about 5 minutes)
 
-A loop can repeat a fixed number of steps. Start at zero and run “add 2” four times.
+A loop can repeat a fixed number of steps. Start at zero and run “add 2” four times; the first repeat gives 2.
 
 **Do this:**
 
-1. Write the value after each repeat and the final value.
+1. Write the value after each of the four repeats, then write the final value.
+
+   _________________________
+
+   _________________________
+
+   _________________________
+
+   _________________________
 
    _________________________
 
@@ -61,7 +69,7 @@ A loop can repeat a fixed number of steps. Start at zero and run “add 2” fou
 
 ## Part 4 – Branch (about 5 minutes)
 
-A branch checks a condition. If the current value is above 6, subtract 1; otherwise add 1.
+A branch checks a condition. If the current value is above 6, subtract 1; otherwise add 1. Above 6 means greater than 6.
 
 **Do this:**
 
@@ -79,7 +87,7 @@ A flowchart uses boxes for actions and a diamond for a decision. Arrows show how
 
 **Do this:**
 
-1. Draw a start, input number, decision “above 6?”, both actions and an end. Label Yes and No arrows.
+1. Draw Start→Input number→Decision “above 6?” Label Yes toward Subtract 1 and No toward Add 1; join at Show result→End.
 
    ```
    +-------------------------------------------+

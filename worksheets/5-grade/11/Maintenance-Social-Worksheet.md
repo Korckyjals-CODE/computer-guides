@@ -19,7 +19,7 @@ _________________________
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Shared devices stay healthy when people share **responsibility** . Maintenance is not only an adult job—students can report problems, leave devices ready, and follow fair class rules. In this worksheet you will practice teamwork around care.
+**What you will learn:** Shared devices stay healthy when people share **responsibility** . Students can help with maintenance by reporting problems, leaving devices ready, and following rules. Adults handle chargers, repairs and technical updates. In this worksheet you will practice teamwork around care.
 
 **Do this:**
 
@@ -41,7 +41,7 @@ _________________________
 
 | Action after using a shared tablet | Helps or Hurts? |
 | --- | --- |
-| Return it to the cart and plug in the charger | _________________________ |
+| Return it to the cart and tell the teacher it needs charging | _________________________ |
 | Leave crumbs on the keyboard for the next student | _________________________ |
 | Tell the teacher a case zipper is broken | _________________________ |
 
@@ -49,7 +49,7 @@ _________________________
 
 Small problems grow if people hide them. **Reporting early** is part of care. You do not have to “own” the blame to speak up.
 
-**Real-life scenario:** Jordan notices a cracked charger tip on laptop #8. Jordan did not break it, but worries that speaking up will look like admitting fault.
+**Real-life scenario:** Jordan notices a cracked charger tip on laptop #8. Jordan stops using it and does not touch the damaged part. Jordan did not break it, but worries that speaking up will look like admitting fault.
 
 **Critical thinking:** Write one respectful sentence Jordan could say to a teacher.
 
@@ -61,11 +61,11 @@ _________________________
 | --- | --- |
 | A fan is much louder than last week | Report it · Ignore it |
 | Water near a keyboard (you did not spill it) | Tell an adult · Walk away quietly |
-| A password dialog looks unusual | Ask a trusted adult · Type the password anyway |
+| An unexpected window asks for your password | Ask a trusted adult · Type the password anyway |
 
 ## Part 4 – Fair class maintenance rules (about 5 minutes)
 
-Fair rules say who cleans, who plugs in, and how long a turn lasts. Rules work best when students help write them.
+Fair rules say who tidies, which adult handles charging, and how long a turn lasts. At the end: save and log out, return the device and report charge needs, then tidy the space. Rules work best when students help write them.
 
 **Real-life scenario:** Two students argue over the only working mouse. One keeps it the whole period. The other cannot finish a design task.
 
@@ -79,7 +79,7 @@ _________________________
 | --- | --- |
 | Push in chairs and leave the space tidy | _________________________ |
 | Save work and log out or close apps as instructed | _________________________ |
-| Return devices to the cart and check chargers | _________________________ |
+| Return devices to the cart and tell an adult if charging is needed | _________________________ |
 
 ## Part 5 – Maintenance team poster (about 5 minutes)
 
@@ -87,10 +87,13 @@ A team poster makes the responsibility for care and reporting clear.
 
 **Do this:**
 
-1. **Design a class poster** with three maintenance habits (report, recharge, tidy, update reminder).
+1. **Design a class poster** with three maintenance habits (report, tell adult about charging, tidy, report update needs).
 
 ```
-(Draw here / Dibuja aquí)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 2. **Write who** the poster helps.
@@ -100,11 +103,11 @@ _________________________
 
 **Checklist.** Put a ✓ in the box when it is true for you.
 
-- □ I see maintenance as a **shared** responsibility.
-- □ I can name habits that help the next person using a device.
-- □ I know to **report early** without hiding problems.
-- □ I can suggest a **fair rule** for class care.
-- □ I can design a short maintenance poster.
+- [ ] I see maintenance as a **shared** responsibility.
+- [ ] I can name habits that help the next person using a device.
+- [ ] I know to **report early** without hiding problems.
+- [ ] I can suggest a **fair rule** for class care.
+- [ ] I can design a short maintenance poster.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

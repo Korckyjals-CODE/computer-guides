@@ -1,12 +1,12 @@
 # Efficiency: Technical Worksheet
 
-**Grade 5 · Worksheet · About 25 minutes**  
+**Grade 5 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -37,7 +37,7 @@
 
 Going faster is not efficient if you must redo the work. True efficiency balances **speed** and **accuracy**.
 
-**Real-life scenario:** Two students write the same paragraph. One finishes first with five typos and spends ten minutes fixing. The other types a bit slower and is done once.
+**Real-life scenario:** Two students write the same paragraph. One types in 5 minutes, then spends 10 minutes fixing five typos, for 15 minutes total. The other finishes the same paragraph correctly in 8 minutes.
 
 **Discuss with a partner or reflect in writing:** Who used time more efficiently? Why?
 
@@ -48,14 +48,14 @@ _________________________________________
 | Approach | More efficient? |
 |---|---|
 | Plan headings, then type | Often · Rarely |
-| Type anything, fix chaos later always | Often · Rarely |
+| Type without a plan and fix mistakes later | Often · Rarely |
 | Save early so you do not lose work | Often · Rarely |
 
 ---
 
 ## Part 3 – Tools that save steps (about 5 minutes)
 
-Efficiency tools include **shortcuts**, clear **file names**, folders, templates, and Find (Ctrl+F). Each removes repeated hunting.
+A **shortcut** uses keys to perform an action (Ctrl+C copies selection in many apps). A clear **file name** describes content. A **folder** groups files. A **template** is a reusable form. **Find** (Ctrl+F in many apps) searches for text. These can save repeated steps.
 
 **Real-life scenario:** Aya renames “asdf.docx” to “Science-Lab-Nov6.docx” and saves it in Science/. Next week she finds it in seconds.
 
@@ -70,14 +70,14 @@ _________________________________________
 | Situation | Best efficiency tool |
 |---|---|
 | Jump to a word in a long doc | _____ |
-| Open last week’s lab notes quickly | _____ |
-| Copy a quote without menus | _____ |
+| Choose last week’s lab notes from many files with clear names | _____ |
+| Copy selected text without opening menus | _____ |
 
 ---
 
 ## Part 4 – Reduce context switching (about 5 minutes)
 
-Jumping between many tabs and chats wastes focus. Efficiency improves when you finish one small goal before switching.
+Switching between unrelated tabs and messages often interrupts focus. Efficiency improves when you finish one small goal before switching.
 
 **Real-life scenario:** Noah writes one sentence, checks messages, opens five tabs, forgets his sentence, and restarts.
 
@@ -87,9 +87,13 @@ _________________________________________
 
 **Do this:**
 
-1. **Write a 10-minute plan** for one homework task (3 steps).
+1. **Write a 10-minute plan** for editing a short paragraph. Include three steps and their minutes (total 10).
 
-   _________________________
+   Step 1 and minutes: _________________________
+
+   Step 2 and minutes: _________________________
+
+   Step 3 and minutes: _________________________
 
 2. **Circle** an efficiency habit: Close extra tabs first · Open every site “just in case”
 
@@ -102,7 +106,10 @@ An efficiency sketch compares the steps of a task and removes only unnecessary o
 **Do this:** Draw a before/after: messy desktop vs organized folders + one shortcut you will use.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 **Write one efficiency goal** for this week.

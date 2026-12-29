@@ -39,7 +39,22 @@
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
       @page { size: letter; margin: 0.5in; }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:23px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:40%}td:has(.fill-line) .fill-line{min-height:23px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}th,td{padding:4px;overflow-wrap:anywhere}}
+</style>
 </head>
 <body>
 
@@ -64,7 +79,7 @@
 
 <div class="part">
 <h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2>
-<p><strong>What you will learn:</strong> A <strong>standard</strong> is a rule that many people agree to follow. File <strong>naming standards</strong> make it easier to share, sort, and search files across a whole group.</p>
+<p><strong>What you will learn:</strong> A <strong>standard</strong> is an agreed way to make, describe or do something consistently. File <strong>naming standards</strong> make it easier to share, sort, and search files across a whole group.</p>
 <p><strong>Do this:</strong></p>
 <ol>
 <li><strong>Name</strong> one standard you use every day, such as a traffic signal.<br><span class="fill-line"></span></li>
@@ -73,7 +88,7 @@
 </div>
 <div class="part">
 <h2>Part 2 – What is a standard? <span class="time">(about 5 minutes)</span></h2>
-<p>A standard describes <strong>the same way</strong> to do something. Examples: USB ports, the A4 paper size, and file names like <strong>Report-Math-2026-11-30</strong>.</p>
+<p>A standard describes <strong>the same way</strong> to do something. Examples: USB connector specifications, the A4 paper size, and an agreed file-name pattern such as <strong>Report-Math-2026-11-30</strong>.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> A school uses three different naming styles. Searching is slow.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> How would a standard help?</p>
 <p><span class="fill-line"></span></p>
@@ -81,17 +96,17 @@
 <table>
 <thead><tr><th>Example</th><th>Standard?</th></tr></thead>
 <tbody>
-<tr><td>A rule everyone follows</td><td>Standard · Not a standard</td></tr>
+<tr><td>An agreed pattern everyone uses</td><td>Standard · Not a standard</td></tr>
 <tr><td>A personal habit</td><td>Standard · Not a standard</td></tr>
-<tr><td>A shared template</td><td>Standard · Not a standard</td></tr>
+<tr><td>An agreed template everyone must use</td><td>Standard · Not a standard</td></tr>
 <tr><td>Names chosen at random</td><td>Standard · Not a standard</td></tr>
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Parts of a naming standard <span class="time">(about 5 minutes)</span></h2>
-<p>A standard often has parts: <strong>Subject – Topic – Date – Version</strong>. Example: Science-Plants-2026-11-30-v1.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> Mia names her file “plants thing”. The standard says to follow the four-part format.</div>
+<p>A standard often has parts: <strong>Subject – Topic – Date – Version</strong>. A <strong>version</strong> is a saved stage of a file. Example: Science-Plants-2026-11-30-v1.</p>
+<div class="scenario-box"><strong>Real-life scenario:</strong> Mia names her first science report about plants “plants thing”. Its date is 2026-12-01 and version is 1. The standard says to use the four-part format.</div>
 <p><strong>Critical thinking:</strong> Rewrite her name.</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Word bank:</strong> <em>Subject</em> · <em>Topic</em> · <em>Date</em> · <em>Version</em></p>
@@ -108,20 +123,20 @@
 </div>
 <div class="part">
 <h2>Part 4 – Why dates go year first <span class="time">(about 5 minutes)</span></h2>
-<p><strong>2026-11-30</strong> sorts in the right order. A format such as 30-11-2026 mixes months and years in lists.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> A folder of files sorted by name shows December before November.</div>
+<p>A fixed year-month-day format like <strong>2026-11-30</strong> sorts in date order when the preceding filename parts are the same and names are compared as text. A day-first format sorts by day before month.</p>
+<div class="scenario-box"><strong>Real-life scenario:</strong> Files Report-01-12-2026 and Report-30-11-2026 are sorted by name; December appears first because 01 comes before 30.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> How could the date format help?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong></p>
 <ol>
-<li><strong>Write</strong> today's date in the format 2026-MM-DD.<br><span class="fill-line"></span></li>
+<li><strong>Rewrite</strong> the fictional date 5 March 2027 in the format YYYY-MM-DD (year, two-digit month, two-digit day).<br><span class="fill-line"></span></li>
 <li><strong>Circle</strong> the date format that sorts well: 2026-11-30 · 30-11-2026</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – My standard <span class="time">(about 5 minutes)</span></h2>
 <p>A naming standard sets a common pattern for files so that different people can identify their contents.</p>
-<p><strong>Do this:</strong> Draw a file label with your own standard: Subject – Topic – Date.</p>
+<p><strong>Do this:</strong> Draw a file label for an invented science report. Use the pattern Subject – Topic – Date – Version. Choose a fictional date and version.</p>
 <div class="sketch-box"></div>
 <p>Explain how the standard helps.</p>
 <p><span class="fill-line"></span></p>
@@ -130,7 +145,7 @@
 <h2>Part 6 – Check what you learned <span class="time">(about 2 minutes)</span></h2>
 <p><strong>Checklist.</strong> Put a ✓ in the box when it is true for you.</p>
 <ul class="checklist">
-<li>□ I know a <strong>standard</strong> is a shared rule.</li>
+<li>□ I know a <strong>standard</strong> is an agreed way to do something.</li>
 <li>□ I know the <strong>parts</strong> of a naming standard.</li>
 <li>□ I write dates <strong>year first</strong>.</li>
 <li>□ I know standards help <strong>sorting</strong>.</li>

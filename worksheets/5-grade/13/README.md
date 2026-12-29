@@ -27,7 +27,7 @@
 
 - Name UI parts (icon, menu, toolbar, window).
 - Common navigation patterns.
-- Use breadcrumbs and search.
+- Choose breadcrumbs or search for a need.
 - Where to look for hidden features.
 - Explore a new UI carefully.
 

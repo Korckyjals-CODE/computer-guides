@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **video system** captures, processes, stores, sends or plays moving images. A camera captures images. Processing can represent them as digital frames. Storage holds the file, and a player reads and presents it.
+**What you will learn:** A **video system** captures, processes, stores, sends or plays moving images. A camera is an input device that captures pictures. **Frames** are individual pictures shown in order to make moving images. Processing represents the frames as digital data. Storage keeps the file. A player reads it and sends pictures to an output device, such as a screen.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Follow a system (about 5 minutes)
 
-A video file can include image frames, optional audio and information about how to play them. The player interprets that data and shows the frames in order.
+A video file can include image frames, optional audio and information about how to play them. The four stages are capture (collect pictures), process (turn into data), storage (save) and playback (show in order).
 
 **Do this:**
 
@@ -52,7 +52,7 @@ A video file can include image frames, optional audio and information about how 
 
 ## Part 3 – Estimate data (about 5 minutes)
 
-In a tiny fictional model, each stored frame occupies 2 KB. Use only image data and ignore audio and other file overhead. Image data amount equals frame count × KB per frame.
+In a tiny fictional model, each stored frame uses 2 KB of storage. KB (kilobyte) is a unit of data size. Use only image data and ignore audio and other file overhead. Image data amount equals frame count × KB per frame.
 
 **Do this:**
 
@@ -68,7 +68,7 @@ In a tiny fictional model, each stored frame occupies 2 KB. Use only image data 
 
 ## Part 4 – Troubleshoot playback (about 5 minutes)
 
-A video might fail because the file is unavailable, the player is incompatible, or the device cannot read data fast enough. One symptom does not prove a specific cause.
+A video might fail because the file cannot be found, the player cannot read that file type, or the device cannot read the data fast enough. One symptom does not prove a specific cause.
 
 **Do this:**
 
@@ -86,7 +86,7 @@ A system diagram shows how data moves through each stage. A test checks one expe
 
 **Do this:**
 
-1. Draw a fictional capture–process–storage–playback system. Label the information and a place to verify that it is correct.
+1. Draw four boxes for the capture, process, storage and playback stages of a fictional video. Use arrows to show pictures becoming data and then video pictures. Mark one place to check that the frames are in the right order.
 
    ```
    +-------------------------------------------+
@@ -96,9 +96,11 @@ A system diagram shows how data moves through each stage. A test checks one expe
    +-------------------------------------------+
    ```
 
-2. Write one normal test result and one possible symptom of a problem.
+2. Write one expected successful playback result and one possible sign of a problem.
 
-   _________________________
+   Success: _________________________
+
+   Problem: _________________________
 
 ---
 
@@ -113,5 +115,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can design a test.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Video Systems (Technical). Central topic: Video Systems. Main technology area: Video system inputs, processing and playback.*

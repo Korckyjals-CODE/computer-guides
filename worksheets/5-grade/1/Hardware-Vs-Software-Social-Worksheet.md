@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Hardware and software affect how people learn and work. Responsible technology choices use the right tool, care for devices and respect the rules for using programs.
+**What you will learn:** Hardware is the physical equipment. Software is the programs it runs. Both affect how people learn and work. Responsible technology choices use the right tool, care for devices and respect the rules for using programs.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Match resources (about 5 minutes)
 
-A school task may need both a device and software. A typing task can use a keyboard and a word processor. Buying hardware alone does not provide a usable program.
+A school task may need both a device and software. A typing task can use a keyboard and a word processor. A diagram can use a computer with a drawing program. Buying hardware alone does not provide a usable program.
 
 **Do this:**
 
@@ -50,7 +50,7 @@ A school task may need both a device and software. A typing task can use a keybo
 
 ## Part 3 – Permission matters (about 5 minutes)
 
-Some software is free to use, while some requires a license (permission given by its owner). A shared computer may have rules about installations.
+A software license gives permission to use a program under stated rules. Even free software may have a license; paid software may have a cost. A shared computer may have rules about installations.
 
 **Do this:**
 
@@ -59,18 +59,18 @@ Some software is free to use, while some requires a license (permission given by
    | Situation | Choice |
    | --- | --- |
    | Need an app on school PC | Ask support · Install secretly |
-   | Classmate has a paid program | Copy without permission · Check license |
+   | Classmate has a paid program | Copy without permission · Ask an adult to check license |
    | Unknown pop-up offers software | Close and report · Download |
 
 ---
 
 ## Part 4 – Consider people and costs (about 5 minutes)
 
-A free tool may be appropriate if it supports the task and protects privacy. Expensive hardware is not automatically better for every project.
+A free tool may be appropriate if it supports the task and protects privacy. A simple computer that can run the program may be enough. Expensive hardware is not always better.
 
 **Do this:**
 
-1. Write one question to ask before buying a device and one before choosing software.
+1. For a fictional school poster task, write one question about hardware needs and one about software needs.
 
    _________________________
 
@@ -84,11 +84,11 @@ A free tool may be appropriate if it supports the task and protects privacy. Exp
 
 ## Part 5 – Recommend responsibly (about 5 minutes)
 
-Choose a solution based on need, access, cost, care and safe software use, not a flashy advertisement.
+Choose a solution based on need, access, cost and safe use, not an advertisement. Keep shared equipment clean, dry and in its approved place.
 
 **Do this:**
 
-1. Draw a recommendation card for a fictional class that needs to create posters; label hardware, software and one safeguard.
+1. Draw a recommendation card for a fictional class that needs to create posters; label hardware, software and one equipment care rule or software safeguard.
 
    ```
    +-------------------------------------------+
@@ -108,7 +108,7 @@ Choose a solution based on need, access, cost, care and safe software use, not a
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can care for shared equipment.
+- [ ] I can recommend a safe care or software-use rule.
 - [ ] I can use software with permission.
 - [ ] I can evaluate tool needs.
 - [ ] I can avoid unsafe software sources.

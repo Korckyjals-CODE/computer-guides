@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **sensor** detects something about the environment and produces a measurement or signal that a device can use. A light sensor detects light, a temperature sensor detects temperature and a moisture sensor can detect moisture in soil.
+**What you will learn:** A **sensor** detects something about the environment and produces a measurement or signal that a device can use. A light sensor detects light, a temperature sensor detects temperature and a moisture sensor can measure how moist (wet) soil is.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Choose a sensor (about 5 minutes)
 
-Different sensors notice different quantities. A light sensor can measure light level, a temperature sensor measures temperature and a motion sensor detects movement.
+Different sensors detect different things. A light sensor can measure light level, a temperature sensor measures temperature and a motion sensor detects movement.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ Different sensors notice different quantities. A light sensor can measure light 
 
 ## Part 3 – Interpret measurements (about 5 minutes)
 
-A numerical reading needs a unit or scale. A fictional room sensor reports temperatures in degrees Celsius. It reports 20, 24 and 22 °C during three checks.
+A numerical reading needs a unit or scale. A fictional room sensor reports temperatures in degrees Celsius (°C). It reports 20, 24 and 22 °C during three checks. To find the **average**, add readings and divide by how many there are. For example, (18 + 20) ÷ 2 = 19 °C.
 
 **Do this:**
 
@@ -69,7 +69,7 @@ A numerical reading needs a unit or scale. A fictional room sensor reports tempe
 
 ## Part 4 – Apply a threshold (about 5 minutes)
 
-A **threshold** is a value where a rule changes. In a fictional desk-light model with light readings from 0 to 100, if the reading is below 30, turn the lamp on; otherwise turn it off.
+A **threshold** is a value where a rule changes. In a fictional desk-light model, light readings range from 0 (very dim) to 100 (very bright). If a reading is below 30, turn the lamp on; if it is 30 or above, turn it off.
 
 **Do this:**
 
@@ -86,11 +86,11 @@ A **threshold** is a value where a rule changes. In a fictional desk-light model
 
 ## Part 5 – Check a sensor (about 5 minutes)
 
-A sensor may give inaccurate readings or be affected by its location. A useful test compares sensor readings to a controlled example and repeats the measurements. An unusual value may need investigation before an action is taken.
+A sensor may give inaccurate readings or be affected by its location. A useful test compares readings with a known condition, such as a dim or bright room, and repeats measurements under the same conditions. An unusual value may need investigation before an action is taken.
 
 **Do this:**
 
-1. Draw a fictional light sensor test with a known bright setting and a known dim setting. Label expected readings relative to the threshold of 30 and expected lamp states.
+1. Draw a fictional light sensor test in a bright room and a dim room. For each, write a sample reading you expect on the model’s 0–100 scale and the expected lamp state.
 
    ```
    +-------------------------------------------+
@@ -117,5 +117,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can design a sensor test.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Sensors (Technical). Central topic: Sensors. Main technology area: Sensors, measurements and decisions.*

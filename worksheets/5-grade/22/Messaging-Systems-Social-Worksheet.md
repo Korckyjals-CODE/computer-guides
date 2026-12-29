@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Messaging systems support collaboration, but groups need clear rules. Messages can reach many people rapidly. People may receive, read or understand them at different times.
+**What you will learn:** **Messaging systems** let people exchange messages and work together, but groups need clear rules. Messages can reach many people rapidly. People may receive, read or understand them at different times.
 
 **Do this:**
 
@@ -35,17 +35,17 @@
 
 ## Part 2 – Choose inclusive formats (about 5 minutes)
 
-A long audio message may be difficult for someone who cannot hear. A text summary or caption can help. Large files may be hard to receive with a limited connection.
+A long audio message may be difficult for someone who cannot hear. A text summary or **caption** (written words from the audio) can help. Large files may be hard to receive with a slow connection. A message with a specific date and time can make a deadline clear.
 
 **Do this:**
 
-1. Suggest an accessible alternative.
+1. Suggest an accessible alternative or a clearer communication action.
 
    | Need | Alternative |
    | --- | --- |
    | Cannot hear audio | _____ |
    | Slow internet | _____ |
-   | Needs a clear deadline | _____ |
+   | A message says “Send club work soon” but gives no deadline. | _____ |
 
 ---
 
@@ -59,7 +59,7 @@ Groups should not share private information without permission. A forwarded mess
 
    | Situation | Action |
    | --- | --- |
-   | Photo of another person | Ask first · Post without permission |
+   | Photo of another person | Ask permission and share only if allowed · Post without permission |
    | Private account details | Keep private · Forward to group |
    | Change of meeting time | Send clear notice · Send unrelated records |
 
@@ -67,13 +67,13 @@ Groups should not share private information without permission. A forwarded mess
 
 ## Part 4 – Interpret message status (about 5 minutes)
 
-A read indicator does not prove understanding. A missing reply may mean the person is busy or unable to connect. Check respectfully.
+A **read indicator** is a mark showing that the app reports a message was opened. It does not prove understanding. A missing reply may mean the person is busy or unable to connect. Check respectfully.
 
 **Do this:**
 
 1. Circle a fair conclusion: We do not know why there is no reply · They must be ignoring us.
 
-2. Discuss or reflect: how can a group avoid overwhelming its members?
+2. Write one group rule that limits unnecessary messages (for example, during quiet hours).
 
    _________________________
 
@@ -85,15 +85,15 @@ Good messaging agreements specify purpose, respectful timing, privacy and access
 
 **Do this:**
 
-1. Draw a four-part agreement for a fictional class group. Include a rule for unclear messages and one accessible alternative.
+1. Write four short rules for a fictional class group: what to post; suitable timing; privacy; an accessible format and what to do if a message is unclear.
 
-   ```
-   +-------------------------------------------+
-   |                                           |
-   |                                           |
-   |                                           |
-   +-------------------------------------------+
-   ```
+   Purpose: _________________________
+
+   Timing: _________________________
+
+   Privacy: _________________________
+
+   Access and clarity: _________________________
 
 2. Write one reason not to depend only on read indicators.
 

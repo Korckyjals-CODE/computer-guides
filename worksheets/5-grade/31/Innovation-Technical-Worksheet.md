@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Innovation** means introducing a new or improved idea that provides value in use. An invention creates something new; innovation can also improve an existing tool or process.
+**What you will learn:** **Innovation** means introducing a new or improved idea that provides value in use. An **invention** creates something new; innovation can also improve an existing tool or process.
 
 **Do this:**
 
@@ -33,15 +33,17 @@
 
 ## Part 2 – Identify needs (about 5 minutes)
 
-A user need describes what a person should be able to do. The goal for a classroom folder system is to help learners find their own work quickly without viewing private work of others.
+A **user need** describes what a person should be able to do. The goal for a classroom folder system is to help learners find their own work quickly without viewing private work of others.
 
 **Do this:**
 
-1. Write two features that could address the goal.
+1. Write two features that could address the goal. For example, each learner can use a private folder.
 
    _________________________
 
-2. Sketch one possible interface or paper system.
+   _________________________
+
+2. Sketch one possible **interface** (the part users see and use) or paper system.
 
    ```
    +-------------------------------------------+
@@ -57,7 +59,7 @@ Design A uses one shared list with all entries visible. Design B separates stude
 
 **Do this:**
 
-1. Mark which description meets each criterion.
+1. Mark Yes or No to show whether each design meets the **criteria** (features needed to meet the goal).
 
 | Design | Individual access? | Clear titles? |
 | --- | --- | --- |
@@ -73,7 +75,7 @@ Design A uses one shared list with all entries visible. Design B separates stude
 
 ## Part 4 – Measure improvement (about 5 minutes)
 
-Evidence can help judge innovation. In a fictional test, 12 learners attempt to find a file. Before a change, 7 succeed within one minute. After the change, 10 succeed within one minute.
+**Evidence** (facts from a test) can help judge innovation. In a fictional test, 12 learners attempt to find a file. Before a change, 7 succeed within one minute. After the change, 10 succeed within one minute. This small test shows what happened with these 12 learners, but it may not show how other learners would do.
 
 **Do this:**
 
@@ -113,8 +115,8 @@ Improve a familiar school process, such as locating classroom supplies, without 
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I distinguish invention and innovation.
-- [ ] I identify a user need.
+- [ ] I suggest an improvement to an everyday tool.
+- [ ] I suggest features that meet a user need.
 - [ ] I compare designs using evidence.
 - [ ] I measure improvement.
 - [ ] I propose an innovation and plan a test.

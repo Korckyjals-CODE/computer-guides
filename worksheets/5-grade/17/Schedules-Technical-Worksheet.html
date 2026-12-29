@@ -39,7 +39,23 @@
       .part, .scenario-box, .sketch-box, .checklist-wrapper { page-break-inside: avoid; break-inside: avoid; }
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:23px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:40%}td:has(.fill-line) .fill-line{min-height:23px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}th,td{padding:4px;overflow-wrap:anywhere}}
+@media screen and (max-width:400px){.weekly-table{font-size:13px}.weekly-table th:first-child{width:29%!important}.weekly-table th:nth-child(2){width:27%!important}.weekly-table td:first-child{white-space:nowrap;overflow-wrap:normal}.weekly-table th,.weekly-table td{padding:3px}}
+</style>
 </head>
 <body>
 
@@ -73,7 +89,7 @@
 </div>
 <div class="part">
 <h2>Part 2 – Reading a schedule <span class="time">(about 5 minutes)</span></h2>
-<p>A schedule is often a <strong>table</strong>. Rows show times and columns show days or activities.</p>
+<p>A schedule is often a <strong>table</strong>. Rows go across and columns go down. A row can show one time and activity.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> Look: 8:00 Math, 9:00 Science, 10:00 Recess.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> What happens at 9:00?</p>
 <p><span class="fill-line"></span></p>
@@ -87,9 +103,9 @@
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Digital schedules <span class="time">(about 5 minutes)</span></h2>
-<p>A <strong>digital calendar</strong> shows events and sends <strong>alerts</strong>. You can repeat an event each week and <strong>share</strong> it with others.</p>
+<p>A <strong>digital calendar</strong> lists events and can send <strong>alerts</strong> (reminders). You can repeat a weekly event and share approved events with others. Keep personal details private.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> Mateo has soccer on Tuesdays and music on Thursdays.</div>
 <p><strong>Critical thinking:</strong> How can a calendar help him?</p>
 <p><span class="fill-line"></span></p>
@@ -106,8 +122,8 @@
 </div>
 <div class="part">
 <h2>Part 4 – Fixing conflicts <span class="time">(about 5 minutes)</span></h2>
-<p>A <strong>conflict</strong> happens when two things are at the same time. We <strong>choose</strong> one or move one.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> Ana has dance and a test at 3:00 p.m.</div>
+<p>A <strong>conflict</strong> happens when activities overlap in time. Choose which must stay and ask permission to move a flexible activity.</p>
+<div class="scenario-box"><strong>Real-life scenario:</strong> Ana has a required test from 3:00–3:30 p.m. and a flexible dance practice from 3:15–4:00 p.m.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> How can she fix it?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong></p>
@@ -116,12 +132,12 @@
 <li><strong>Circle</strong> the better solution: Move one event · Miss both</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – My weekly schedule <span class="time">(about 5 minutes)</span></h2>
-<p>A <strong>weekly schedule</strong> shows each day of the week.</p>
-<p><strong>Do this:</strong> Draw a table with Monday to Friday and one activity each day.</p>
-<div class="sketch-box"></div>
-<p>Write which day is busiest.</p>
+<p>A <strong>weekly schedule</strong> shows each day of the week. Duration is the time from start to finish: 3:00–3:30 is 30 minutes (30 − 0 = 30); 3:00–4:00 is 60 minutes.</p>
+<p><strong>Do this:</strong> Complete the fictional weekly schedule with one activity per day. Start each activity at 3:00 p.m. and choose an end time of 3:30 or 4:00 p.m. Use both lengths and calculate each duration in minutes.</p>
+<table class="weekly-table" style="table-layout:fixed"><thead><tr><th style="width:16%">Day</th><th style="width:40%">Activity</th><th style="width:22%">End time (p.m.)</th><th style="width:22%">Duration (min)</th></tr></thead><tbody><tr><td>Monday</td><td><span class="fill-line"></span></td><td><span class="fill-line"></span></td><td><span class="fill-line"></span></td></tr><tr><td>Tuesday</td><td><span class="fill-line"></span></td><td><span class="fill-line"></span></td><td><span class="fill-line"></span></td></tr><tr><td>Wednesday</td><td><span class="fill-line"></span></td><td><span class="fill-line"></span></td><td><span class="fill-line"></span></td></tr><tr><td>Thursday</td><td><span class="fill-line"></span></td><td><span class="fill-line"></span></td><td><span class="fill-line"></span></td></tr><tr><td>Friday</td><td><span class="fill-line"></span></td><td><span class="fill-line"></span></td><td><span class="fill-line"></span></td></tr></tbody></table>
+<p>Write which day has the most scheduled minutes in your table, including ties.</p>
 <p><span class="fill-line"></span></p>
 </div>
 <div class="part checklist-wrapper">

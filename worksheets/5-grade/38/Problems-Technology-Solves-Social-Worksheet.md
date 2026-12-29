@@ -25,7 +25,9 @@
 
 **Do this:**
 
-1. Name one fictional school difficulty that could be improved by a tool.
+1. Name one fictional school difficulty that could be improved by a tool and who would benefit.
+
+   _________________________
 
    _________________________
 
@@ -67,7 +69,7 @@ A tool should use only information needed for its task and should include people
 
 ## Part 4 – Listen to users (about 5 minutes)
 
-A fictional learner says a supply locator is hard to read because the labels are small. Another cannot see colors easily. Feedback can guide changes.
+A fictional learner says a supply locator is hard to read because the labels are small. Another cannot see colors easily. **Feedback** (comments from users) can guide changes.
 
 **Do this:**
 
@@ -87,7 +89,7 @@ A fictional school needs a better system for finding classroom materials. It sho
 
 **Do this:**
 
-1. Draw a solution with a digital or paper locator and an equivalent accessible alternative. Label two features that help users and a way to gather feedback without personal details.
+1. Draw a solution with a digital locator and a paper version that shows the same locations without a device. Label two features that help users and a way to gather feedback without personal details.
 
    ```
    +-------------------------------------------+

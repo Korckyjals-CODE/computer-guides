@@ -1,12 +1,12 @@
 # Schedules: Social Worksheet
 
-**Grade 5 · Worksheet · About 25 minutes**  
+**Grade 5 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -37,11 +37,13 @@
 
 If one person is late, many people may wait. If we respect times, the group works well.
 
-**Real-life scenario:** The bus leaves at 7:00 and one student comes at 7:15.
+**Real-life scenario:** A fictional bus group agrees to meet at 7:00. A student arrives at 7:15 without telling anyone.
 
-**Discuss with a partner or reflect in writing:** How do other students feel?
+**Discuss with a partner or reflect in writing:** How might this affect the group, and what could the student do if delayed?
 
-_________________________________________
+Effect: _________________________
+
+What to do: _________________________
 
 **Do this:** Circle the best choice in each row.
 
@@ -55,7 +57,7 @@ _________________________________________
 
 ## Part 3 – Balanced schedules (about 5 minutes)
 
-A healthy schedule has time for **school**, **family**, **sleep**, and **play**. Too busy is not healthy.
+A healthy schedule has time for **school**, **family**, **sleep**, and **play**. A balanced schedule makes room for different activities and rest.
 
 **Real-life scenario:** Carlos has activities every hour and no time to rest.
 
@@ -63,15 +65,15 @@ A healthy schedule has time for **school**, **family**, **sleep**, and **play**.
 
 _________________________________________
 
-**Word bank:** *balance* · *rest* · *healthy*
+**Word bank:** *balanced* · *rest* · *healthy*
 
 **Do this:** Fill in the word that fits.
 
 | Sentence | Word |
 |---|---|
-| A ... schedule has time for many things | _____ |
+| A ... schedule includes time for different activities | _____ |
 | Sleep and ... help our bodies | _____ |
-| A ... life needs play and school | _____ |
+| Rest, school and play can support a ... life | _____ |
 
 ---
 
@@ -99,10 +101,13 @@ _________________________________________
 
 A fair schedule gives everyone a chance.
 
-**Do this:** Draw a poster with three rules for fair schedules.
+**Do this:** Draw a poster with three rules for fair schedules in a fictional digital-project team. Include rest time, a way to report delays, and flexible options.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write the rule you think matters most.

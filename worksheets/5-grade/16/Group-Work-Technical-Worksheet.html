@@ -39,7 +39,22 @@
       .part, .scenario-box, .sketch-box, .checklist-wrapper { page-break-inside: avoid; break-inside: avoid; }
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:23px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:40%}td:has(.fill-line) .fill-line{min-height:23px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}th,td{padding:4px;overflow-wrap:anywhere}}
+</style>
 </head>
 <body>
 
@@ -64,7 +79,7 @@
 
 <div class="part">
 <h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2>
-<p><strong>What you will learn:</strong> <strong>Group work</strong> needs a clear <strong>plan</strong>: a goal, steps, roles, and a deadline. Technology helps groups keep their plan and files organized.</p>
+<p><strong>What you will learn:</strong> <strong>Group work</strong> needs a clear <strong>plan</strong>: a goal (result), steps (tasks), roles (who does each job), and a deadline (when to finish). Technology helps groups keep their plan and files organized.</p>
 <p><strong>Do this:</strong></p>
 <ol>
 <li><strong>Write</strong> one goal for a group project.<br><span class="fill-line"></span></li>
@@ -87,9 +102,9 @@
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Shared files <span class="time">(about 5 minutes)</span></h2>
-<p>Group files need <strong>shared storage</strong> and clear <strong>names</strong> with date or version, like Report_v2_Fri.</p>
+<p>Group files need approved <strong>shared storage</strong>. <strong>Cloud storage</strong> keeps files on remote systems accessed online; a <strong>backup</strong> is a separate copy; a <strong>version</strong> is a saved stage of work. Use clear names, like Report-v2-Dec01. Only approved teammates get access.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> Three members save files on three different computers.</div>
 <p><strong>Critical thinking:</strong> How can the group avoid losing work?</p>
 <p><span class="fill-line"></span></p>
@@ -107,7 +122,7 @@
 <div class="part">
 <h2>Part 4 – Communicating <span class="time">(about 5 minutes)</span></h2>
 <p>Groups use <strong>messages</strong>, <strong>meetings</strong>, and <strong>comments</strong>. Short clear messages save time.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> A message says “Do it” without saying what or when.</div>
+<div class="scenario-box"><strong>Real-life scenario:</strong> A message says “Do it” without saying what or when. The task is to add two pictures to the slideshow by Thursday.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> How could it be better?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong></p>
@@ -116,13 +131,12 @@
 <li><strong>Circle</strong> the clearer message: Please add the images by Thursday · Do it</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – Work map <span class="time">(about 5 minutes)</span></h2>
 <p>A <strong>work map</strong> shows the steps of a group project from start to finish so nobody skips an important step.</p>
-<p><strong>Do this:</strong> Draw a map of your group steps from start to finish.</p>
+<p><strong>Do this:</strong> Draw a work map for four fictional teammates making a slideshow due Friday. Show at least three ordered steps, roles, and a final review.</p>
 <div class="sketch-box"></div>
-<p>Write the first and last step.</p>
-<p><span class="fill-line"></span></p>
+<p>Write the first and last step.</p><p>First: <span class="fill-line"></span><br>Last: <span class="fill-line"></span></p>
 </div>
 <div class="part checklist-wrapper">
 <h2>Part 6 – Check what you learned <span class="time">(about 2 minutes)</span></h2>

@@ -33,13 +33,13 @@
 
 ## Part 2 – If a condition is true (about 5 minutes)
 
-If temperature is above 30, show Warm; otherwise show Cool. The word otherwise defines the false path.
+In this fictional example, temperatures are in degrees Celsius (C). If temperature is above 30 C, show Warm; otherwise show Cool. The word otherwise defines the false path.
 
 **Do this:**
 
 1. Complete the results.
 
-   | Temperature | Condition true? | Output |
+   | Temperature (C) | Condition true? | Output |
    | --- | --- | --- |
    | 29 | _____ | _____ |
    | 30 | _____ | _____ |
@@ -53,7 +53,9 @@ If temperature is above 30, show Warm; otherwise show Cool. The word otherwise d
 
 **Do this:**
 
-1. Write whether each rule is true at 30 and explain the difference.
+1. At 30 C, write True or False for “above 30” and “at least 30.” Explain why they differ.
+
+   _________________________
 
    _________________________
 
@@ -63,7 +65,7 @@ If temperature is above 30, show Warm; otherwise show Cool. The word otherwise d
 
 ## Part 4 – Combine a condition and action (about 5 minutes)
 
-A program may check whether an item count is zero. If count = 0, display Empty; otherwise display Not empty.
+A program may check whether an item count is zero (no items). If count = 0, display Empty; otherwise display Not empty.
 
 **Do this:**
 
@@ -81,7 +83,7 @@ A flowchart can show a diamond condition with Yes and No arrows leading to diffe
 
 **Do this:**
 
-1. Draw a chart to check whether a score is at least 5. Yes displays Ready; No displays Practice. Include start and end.
+1. Draw Start→Read score→Decision “score at least 5?” Yes displays Ready; No displays Practice. Join both paths at End.
 
    ```
    +-------------------------------------------+

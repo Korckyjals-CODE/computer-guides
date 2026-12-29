@@ -1,12 +1,12 @@
 # Folders: Technical Worksheet
 
-**Grade 5 · Worksheet · About 25 minutes**  
+**Grade 5 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,11 +21,11 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **folder** (or **directory**) is a container that groups files and other folders. Folders form a **hierarchy**, like a tree, with a **root** at the top and **paths** that show where a file lives.
+**What you will learn:** A **folder** (or **directory**) contains files and folders. A folder **hierarchy** is a tree of folders. The **root** is the top of the tree we draw, and a **path** lists the route to a file.
 
 **Do this:**
 
-1. **Write** the path of a file you know, such as School > Math > Test.
+1. **Write** a made-up path like School > Math > Test.docx. Do not include real usernames.
 
    _________________________
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Hierarchy (about 5 minutes)
 
-A **parent** folder contains **child** folders. The path **Documents/School/Math** goes from the parent to the child.
+A **parent** folder contains **child** folders. For this example tree, Documents is the top folder. It contains School, which contains Math. The path **Documents/School/Math** follows that route.
 
 **Real-life scenario:** Ines stores Quiz.docx in Documents/School/Math.
 
@@ -55,15 +55,15 @@ _________________________________________
 
 ## Part 3 – Paths (about 5 minutes)
 
-A **path** lists folders in order, separated by a slash. It tells the computer exactly where to find a file.
+A **path** lists folders in order and may include the file name. In our diagrams, use / between names. Actual systems may use other separators; a path from the complete root identifies the location.
 
-**Real-life scenario:** Hugo wants to find Photo.png in Pictures/Trips/2026.
+**Real-life scenario:** In a fictional Pictures folder, Hugo wants to find Photo.png at Pictures/Trips/2026/Photo.png.
 
 **Critical thinking:** Why must a path be exact?
 
 _________________________________________
 
-**Word bank:** *Path* · *Parent* · *Child* · *Root*
+**Word bank:** *Path* · *Parent* · *Child*
 
 **Do this:** Write the term that matches.
 
@@ -99,10 +99,13 @@ _________________________________________
 
 Folders group related files. Subfolders let you divide a large collection into smaller groups.
 
-**Do this:** Draw a folder tree with one root and at least five folders and files.
+**Do this:** Draw a folder tree with one root folder, at least two subfolders and two files. Add other folders or files so there are at least five items in all.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write the path to one file in your tree.

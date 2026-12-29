@@ -35,7 +35,7 @@
 
 ## Part 2 – Count useful steps (about 5 minutes)
 
-Two plans can reach the same result: open a file and check its name. Count actions to compare work; include steps needed to verify the result.
+Two plans begin with a closed file in the same folder and end with the file open and its name checked. Assume no changes are made between openings. Count each listed action, including the check.
 
 **Do this:**
 
@@ -54,7 +54,7 @@ Two plans can reach the same result: open a file and check its name. Count actio
 
 ## Part 3 – Use repetition (about 5 minutes)
 
-A **loop** repeats an instruction a chosen number of times. “Draw a dot four times” describes four drawing actions in one repeat instruction.
+A **loop** repeats an instruction. A **count-controlled loop** repeats it a chosen number of times. “Repeat four times: draw one dot” still requires four drawing actions but uses one shorter instruction.
 
 **Do this:**
 
@@ -84,11 +84,11 @@ Removing a step may cause errors. If a file must be saved and checked, saving al
 
 ## Part 5 – Design a shorter procedure (about 5 minutes)
 
-Imagine five drawings that must go into one named folder. Use a repeated action to organize them without changing their names. A flowchart shows actions in boxes connected by arrows.
+Imagine five drawings in one approved source folder. Each has a different name. They must go into the empty folder ClassDrawings. Use a repeated move action without changing the names. A **flowchart** shows actions in boxes connected by arrows.
 
 **Do this:**
 
-1. Draw a flowchart with a repeat step and a final check.
+1. Draw a flowchart with a start, repeat five times (move one remaining drawing), then a final check.
 
    ```
    +-------------------------------------------+

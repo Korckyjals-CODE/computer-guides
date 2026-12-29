@@ -5,8 +5,8 @@
 ## Learning objectives
 
 ### Technical
-- I define a problem and success criterion.
-- I divide it into steps.
+- I state a goal that can be checked.
+- I trace a lookup using its rule.
 - I compare solutions using evidence.
 - I detect a rule mismatch.
 - I design and verify a paper solution.

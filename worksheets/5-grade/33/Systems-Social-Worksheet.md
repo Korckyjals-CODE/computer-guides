@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A payment **system** connects shoppers, sellers and payment services. People need clear amounts, permission and trustworthy records. No real payment is made in this worksheet.
+**What you will learn:** A payment **system** connects shoppers, sellers and payment services. People need clear amounts, permission and trustworthy records. A **receipt** is a record of a confirmed purchase. No real payment is made in this worksheet.
 
 **Do this:**
 
@@ -52,7 +52,7 @@ A fictional service offers $10 once or $3 each month. For five months, the month
 
 ## Part 3 – Information and consent (about 5 minutes)
 
-Only a trusted adult should approve real purchases for a child. Payment credentials should be handled through the intended secure process, not shared in chats or class work.
+Only a trusted adult should approve real purchases for a child. Payment details, such as card numbers, passwords and verification codes, should only be handled by an authorized adult through the official payment process, never shared in chats or class work.
 
 **Do this:**
 
@@ -68,7 +68,7 @@ Only a trusted adult should approve real purchases for a child. Payment credenti
 
 ## Part 4 – Unclear status (about 5 minutes)
 
-A fictional purchase shows pending. This does not mean it is confirmed. Repeating payment immediately could lead to an extra payment. Check the status with a trusted adult using a known official channel.
+A fictional purchase shows **pending** (waiting for confirmation). This does not mean it is confirmed. Repeating payment immediately could lead to an extra payment. Check the status with a trusted adult using a known official channel.
 
 **Do this:**
 
@@ -84,7 +84,7 @@ A fictional purchase shows pending. This does not mean it is confirmed. Repeatin
 
 ## Part 5 – Responsible checkout (about 5 minutes)
 
-Imagine designing a pretend service that families might use. People need to see total cost, one-time or recurring terms, permission and confirmation.
+Imagine designing a pretend service that families might use. A **checkout** is a payment review screen. People need to see total cost, whether a charge is one-time or **recurring** (repeats, for example each month), and a way for an adult to approve it before submitting payment. After submitting, the screen may show the payment status.
 
 **Do this:**
 

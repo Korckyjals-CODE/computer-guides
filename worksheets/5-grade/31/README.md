@@ -5,8 +5,8 @@
 ## Learning objectives
 
 ### Technical
-- I distinguish invention and innovation.
-- I identify a user need.
+- I suggest an improvement to an everyday tool.
+- I suggest features that meet a user need.
 - I compare designs using evidence.
 - I measure improvement.
 - I propose an innovation and plan a test.
@@ -14,7 +14,7 @@
 ### Social
 - I explain value to users.
 - I consider different needs.
-- I respect privacy and consent.
+- I choose information that protects privacy.
 - I weigh benefits and drawbacks.
 - I propose a responsible improvement.
 

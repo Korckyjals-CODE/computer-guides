@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **system challenge** asks you to solve a task by understanding parts that work together. Inputs enter the system, a process uses them, and outputs leave it. Today you will model a fictional sorting system on paper.
+**What you will learn:** A **system challenge** asks you to solve a task by understanding parts that work together. **Inputs** enter the system, a **process** uses them, and **outputs** leave it. Today you will model a fictional sorting system on paper.
 
 **Do this:**
 
@@ -68,7 +68,7 @@ In this model count straight sides, not colors or size. Example: a circle has 0 
 
 ## Part 4 – Check a mismatch (about 5 minutes)
 
-A system receives a rectangle with 4 straight sides and outputs Triangle. Compare the observed label with the rule in Part 2. An observed mismatch does not prove which part caused it.
+A system receives a rectangle with 4 straight sides and outputs Triangle. Compare the observed label with the rule in Part 2. A **mismatch** is a result that does not match the rule. It does not prove which part caused it.
 
 **Do this:**
 
@@ -115,7 +115,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I identify system components.
 - [ ] I trace input, process and output.
 - [ ] I apply system rules.
-- [ ] I diagnose a mismatch from evidence.
+- [ ] I identify a mismatch and suggest a check.
 - [ ] I design a system challenge.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

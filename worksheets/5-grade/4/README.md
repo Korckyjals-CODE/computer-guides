@@ -15,7 +15,7 @@
 - I can explain digital citizenship.
 - I can consider different access needs.
 - I can protect consent and credit creators.
-- I can identify misinformation.
+- I can identify checks for an uncertain claim.
 - I can propose a responsible action.
 
 ## Files

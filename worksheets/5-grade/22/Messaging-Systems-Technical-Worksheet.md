@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **messaging system** delivers information between people or devices. A client is an app used to send and receive messages. A service helps route or store messages so they reach the intended receiver.
+**What you will learn:** A **messaging system** delivers information between people or devices. A **client** is an app used to send and receive messages. A **service** is a system that directs messages to the right account or stores them until they can be sent. A message can contain text, a picture or audio.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Map components (about 5 minutes)
 
-A messaging system may contain the sender's client, a network, a service and the receiver's client. The service may temporarily store a message while the receiver is unavailable.
+A **network** connects devices and carries data. The sender's client creates the message, the network carries it, the service directs it to the receiver's account, and the receiver's client displays it. The service may store the message while the receiver is offline.
 
 **Do this:**
 
@@ -52,7 +52,7 @@ A messaging system may contain the sender's client, a network, a service and the
 
 ## Part 3 – Understand delivery states (about 5 minutes)
 
-An illustrative app uses Pending while the sender waits, Sent when the service accepts a message, Delivered when the receiver's device accepts it, and Read when the app reports it was opened. Apps can use different definitions.
+In this pretend app, **Pending** means the message has not yet reached the service, **Sent** means the service accepted it, **Delivered** means the receiver’s device accepted it, and **Read** means the app reports it was opened. Apps can use different definitions.
 
 **Do this:**
 
@@ -60,7 +60,7 @@ An illustrative app uses Pending while the sender waits, Sent when the service a
 
    | Situation | State |
    | --- | --- |
-   | Phone is offline | _____ |
+   | Sender’s phone is offline before sending | _____ |
    | Service accepted message | _____ |
    | Receiver device accepted it | _____ |
    | Receiver opened message | _____ |
@@ -69,7 +69,7 @@ An illustrative app uses Pending while the sender waits, Sent when the service a
 
 ## Part 4 – Choose message type (about 5 minutes)
 
-Text is compact. A picture may use more data but show details. Audio can convey tone. A long file can take more time to send.
+Text usually takes little data. A picture may use more data but shows visual details. Audio can show how words sound. At the same connection speed, a larger file usually takes longer to send.
 
 **Do this:**
 
@@ -89,11 +89,11 @@ Text is compact. A picture may use more data but show details. Audio can convey 
 
 ## Part 5 – Design message flow (about 5 minutes)
 
-A flow diagram can show how a message travels. A waiting box can represent a stored message if the receiver is offline.
+A flow diagram can show how a message travels. A waiting box can represent a stored message if the receiver is offline. An **acknowledgement** is a reply confirming receipt.
 
 **Do this:**
 
-1. Draw a message from client A through the network and service to client B. Show where it could wait and add an arrow for a receipt.
+1. Draw labeled boxes for clients A and B, the network and the service. Show the path from A to B, mark where it could wait if B is offline, and show a return acknowledgement through the system.
 
    ```
    +-------------------------------------------+

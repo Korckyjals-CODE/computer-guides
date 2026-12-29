@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Groups use **conditions** in rules: if an action happens, then a response follows. Fair conditions should be clear and appropriate.
+**What you will learn:** Groups use **conditions** in rules: if an action happens, then a response follows. Fair conditions should be clear and appropriate. For example, if an agreed computer turn ends, pass the device to the next person.
 
 **Do this:**
 
@@ -33,7 +33,7 @@
 
 ## Part 2 – Normal rule (about 5 minutes)
 
-If a student's turn is finished, the next person uses the device. Otherwise, the current user continues until the agreed end.
+If a student’s turn is finished, save and close their own work, then the next person uses the device. Otherwise, the current user continues until the agreed end.
 
 **Do this:**
 
@@ -47,7 +47,7 @@ If a student's turn is finished, the next person uses the device. Otherwise, the
 
 ## Part 3 – Accommodate needs (about 5 minutes)
 
-A condition can include an approved support need, such as extended time. It should not require public disclosure of private information.
+A condition can include an approved support need, such as extended time. Ask the teacher privately to arrange it, keep other learners’ turns, and do not ask for public private details.
 
 **Do this:**
 
@@ -65,7 +65,7 @@ A condition can include an approved support need, such as extended time. It shou
 
 **Do this:**
 
-1. Rewrite the rule using a specific action, such as interrupting another person's assigned turn.
+1. Rewrite the rule with an observable action and a fair response, such as asking the teacher to help if someone interrupts an assigned turn.
 
    _________________________
 
@@ -79,7 +79,7 @@ An agreement can include normal conditions, reasonable exceptions and a way to r
 
 **Do this:**
 
-1. Draw an if/otherwise chart for shared device time. Include an approved accommodation path and a way to resolve a disagreement.
+1. Draw a chart: Is the turn over? If no, continue. If yes, pass to the next user unless the teacher has approved support time. Show how to ask the teacher to settle a disagreement.
 
    ```
    +-------------------------------------------+

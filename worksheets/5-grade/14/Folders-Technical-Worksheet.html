@@ -39,7 +39,22 @@
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
       @page { size: letter; margin: 0.5in; }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:23px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:40%}td:has(.fill-line) .fill-line{min-height:23px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}th,td{padding:4px;overflow-wrap:anywhere}}
+</style>
 </head>
 <body>
 
@@ -64,16 +79,16 @@
 
 <div class="part">
 <h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2>
-<p><strong>What you will learn:</strong> A <strong>folder</strong> (or <strong>directory</strong>) is a container that groups files and other folders. Folders form a <strong>hierarchy</strong>, like a tree, with a <strong>root</strong> at the top and <strong>paths</strong> that show where a file lives.</p>
+<p><strong>What you will learn:</strong> A <strong>folder</strong> (or <strong>directory</strong>) contains files and folders. A folder <strong>hierarchy</strong> is a tree of folders. The <strong>root</strong> is the top of the tree we draw, and a <strong>path</strong> lists the route to a file.</p>
 <p><strong>Do this:</strong></p>
 <ol>
-<li><strong>Write</strong> the path of a file you know, such as School > Math > Test.<br><span class="fill-line"></span></li>
+<li><strong>Write</strong> a made-up path like School &gt; Math &gt; Test.docx. Do not include real usernames.<br><span class="fill-line"></span></li>
 <li><strong>Circle</strong> the top of a folder tree: Root · Leaf</li>
 </ol>
 </div>
 <div class="part">
 <h2>Part 2 – Hierarchy <span class="time">(about 5 minutes)</span></h2>
-<p>A <strong>parent</strong> folder contains <strong>child</strong> folders. The path <strong>Documents/School/Math</strong> goes from the parent to the child.</p>
+<p>A <strong>parent</strong> folder contains <strong>child</strong> folders. For this example tree, Documents is the top folder. It contains School, which contains Math. The path <strong>Documents/School/Math</strong> follows that route.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> Ines stores Quiz.docx in Documents/School/Math.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> Which folder is the parent of Math?</p>
 <p><span class="fill-line"></span></p>
@@ -87,13 +102,13 @@
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Paths <span class="time">(about 5 minutes)</span></h2>
-<p>A <strong>path</strong> lists folders in order, separated by a slash. It tells the computer exactly where to find a file.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> Hugo wants to find Photo.png in Pictures/Trips/2026.</div>
+<p>A <strong>path</strong> lists folders in order and may include the file name. In our diagrams, use / between names. Actual systems may use other separators; a path from the complete root identifies the location.</p>
+<div class="scenario-box"><strong>Real-life scenario:</strong> In a fictional Pictures folder, Hugo wants to find Photo.png at Pictures/Trips/2026/Photo.png.</div>
 <p><strong>Critical thinking:</strong> Why must a path be exact?</p>
 <p><span class="fill-line"></span></p>
-<p><strong>Word bank:</strong> <em>Path</em> · <em>Parent</em> · <em>Child</em> · <em>Root</em></p>
+<p><strong>Word bank:</strong> <em>Path</em> · <em>Parent</em> · <em>Child</em></p>
 <p><strong>Do this:</strong> Write the term that matches.</p>
 <table>
 <thead><tr><th>Description</th><th>Term</th></tr></thead>
@@ -116,10 +131,10 @@
 <li><strong>Circle</strong> the clearer path: Science/Reports/Plants · Stuff/New/Misc</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – Folder tree <span class="time">(about 5 minutes)</span></h2>
 <p>Folders group related files. Subfolders let you divide a large collection into smaller groups.</p>
-<p><strong>Do this:</strong> Draw a folder tree with one root and at least five folders and files.</p>
+<p><strong>Do this:</strong> Draw a folder tree with one root folder, at least two subfolders and two files. Add other folders or files so there are at least five items in all.</p>
 <div class="sketch-box"></div>
 <p>Write the path to one file in your tree.</p>
 <p><span class="fill-line"></span></p>

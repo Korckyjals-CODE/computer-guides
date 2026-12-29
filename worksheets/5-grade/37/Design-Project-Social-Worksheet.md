@@ -33,7 +33,7 @@
 
 ## Part 2 – Consider inclusion (about 5 minutes)
 
-A useful screen can use clear text, recognizable symbols and simple navigation. The tool should help learners request support without making private details public.
+**Accessibility** means making a tool usable by learners with different needs. A useful screen can use clear text, recognizable symbols and simple **navigation** (finding and moving between parts of a screen). The tool should help learners request support without making private details public.
 
 **Do this:**
 
@@ -63,7 +63,7 @@ A fictional school help screen needs a question and topic, not passwords or priv
 
 ## Part 4 – Respond to feedback (about 5 minutes)
 
-Two fictional learners test a paper screen. One cannot find Help; the other says they understand the button but worry their question will be public.
+Two fictional learners test a paper screen and give **feedback** (comments about what worked or needs improvement). One cannot find Help; the other says they understand the button but worry their question will be public.
 
 **Do this:**
 

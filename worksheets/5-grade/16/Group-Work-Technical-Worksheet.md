@@ -1,12 +1,12 @@
 # Group Work: Technical Worksheet
 
-**Grade 5 · Worksheet · About 25 minutes**  
+**Grade 5 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Group work** needs a clear **plan**: a goal, steps, roles, and a deadline. Technology helps groups keep their plan and files organized.
+**What you will learn:** **Group work** needs a clear **plan**: a goal (result), steps (tasks), roles (who does each job), and a deadline (when to finish). Technology helps groups keep their plan and files organized.
 
 **Do this:**
 
@@ -55,7 +55,7 @@ _________________________________________
 
 ## Part 3 – Shared files (about 5 minutes)
 
-Group files need **shared storage** and clear **names** with date or version, like Report_v2_Fri.
+Group files need approved **shared storage**. **Cloud storage** keeps files on remote systems accessed online; a **backup** is a separate copy; a **version** is a saved stage of work. Use clear names, like Report-v2-Dec01. Only approved teammates get access.
 
 **Real-life scenario:** Three members save files on three different computers.
 
@@ -79,7 +79,7 @@ _________________________________________
 
 Groups use **messages**, **meetings**, and **comments**. Short clear messages save time.
 
-**Real-life scenario:** A message says “Do it” without saying what or when.
+**Real-life scenario:** A message says “Do it” without saying what or when. The task is to add two pictures to the slideshow by Thursday.
 
 **Discuss with a partner or reflect in writing:** How could it be better?
 
@@ -99,15 +99,20 @@ _________________________________________
 
 A **work map** shows the steps of a group project from start to finish so nobody skips an important step.
 
-**Do this:** Draw a map of your group steps from start to finish.
+**Do this:** Draw a work map for four fictional teammates making a slideshow due Friday. Show at least three ordered steps, roles, and a final review.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write the first and last step.
 
-_________________________
+First: _________________________
+
+Last: _________________________
 
 ---
 

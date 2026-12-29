@@ -1,12 +1,12 @@
 # Standards: Technical Worksheet
 
-**Grade 5 · Worksheet · About 25 minutes**  
+**Grade 5 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **standard** is a rule that many people agree to follow. File **naming standards** make it easier to share, sort, and search files across a whole group.
+**What you will learn:** A **standard** is an agreed way to make, describe or do something consistently. File **naming standards** make it easier to share, sort, and search files across a whole group.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – What is a standard? (about 5 minutes)
 
-A standard describes **the same way** to do something. Examples: USB ports, the A4 paper size, and file names like **Report-Math-2026-11-30**.
+A standard describes **the same way** to do something. Examples: USB connector specifications, the A4 paper size, and an agreed file-name pattern such as **Report-Math-2026-11-30**.
 
 **Real-life scenario:** A school uses three different naming styles. Searching is slow.
 
@@ -47,18 +47,18 @@ _________________________________________
 
 | Example | Standard? |
 |---|---|
-| A rule everyone follows | Standard · Not a standard |
+| An agreed pattern everyone uses | Standard · Not a standard |
 | A personal habit | Standard · Not a standard |
-| A shared template | Standard · Not a standard |
+| An agreed template everyone must use | Standard · Not a standard |
 | Names chosen at random | Standard · Not a standard |
 
 ---
 
 ## Part 3 – Parts of a naming standard (about 5 minutes)
 
-A standard often has parts: **Subject – Topic – Date – Version**. Example: Science-Plants-2026-11-30-v1.
+A standard often has parts: **Subject – Topic – Date – Version**. A **version** is a saved stage of a file. Example: Science-Plants-2026-11-30-v1.
 
-**Real-life scenario:** Mia names her file “plants thing”. The standard says to follow the four-part format.
+**Real-life scenario:** Mia names her first science report about plants “plants thing”. Its date is 2026-12-01 and version is 1. The standard says to use the four-part format.
 
 **Critical thinking:** Rewrite her name.
 
@@ -79,9 +79,9 @@ _________________________________________
 
 ## Part 4 – Why dates go year first (about 5 minutes)
 
-**2026-11-30** sorts in the right order. A format such as 30-11-2026 mixes months and years in lists.
+A fixed year-month-day format like **2026-11-30** sorts in date order when the preceding filename parts are the same and names are compared as text. A day-first format sorts by day before month.
 
-**Real-life scenario:** A folder of files sorted by name shows December before November.
+**Real-life scenario:** Files Report-01-12-2026 and Report-30-11-2026 are sorted by name; December appears first because 01 comes before 30.
 
 **Discuss with a partner or reflect in writing:** How could the date format help?
 
@@ -89,7 +89,7 @@ _________________________________________
 
 **Do this:**
 
-1. **Write** today's date in the format 2026-MM-DD.
+1. **Rewrite** the fictional date 5 March 2027 in the format YYYY-MM-DD (year, two-digit month, two-digit day).
 
    _________________________
 
@@ -101,10 +101,13 @@ _________________________________________
 
 A naming standard sets a common pattern for files so that different people can identify their contents.
 
-**Do this:** Draw a file label with your own standard: Subject – Topic – Date.
+**Do this:** Draw a file label for an invented science report. Use the pattern Subject – Topic – Date – Version. Choose a fictional date and version.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Explain how the standard helps.
@@ -117,7 +120,7 @@ _________________________
 
 **Checklist.** Put a ✓ in the box when it is true for you.
 
-- [ ] I know a **standard** is a shared rule.
+- [ ] I know a **standard** is an agreed way to do something.
 - [ ] I know the **parts** of a naming standard.
 - [ ] I write dates **year first**.
 - [ ] I know standards help **sorting**.

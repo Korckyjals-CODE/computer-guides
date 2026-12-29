@@ -25,7 +25,7 @@
 
 ### Technical worksheet
 
-- A **standard** is a shared rule.
+- A **standard** is an agreed way to do something.
 - The **parts** of a naming standard.
 - Write dates **year first**.
 - Standards help **sorting**.

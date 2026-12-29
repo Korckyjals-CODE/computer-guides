@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Image **resolution** can describe pixel dimensions, such as 800×600 pixels. More pixels can represent more detail when the source contains it. It does not guarantee sharpness.
+**What you will learn:** Image **resolution** can describe pixel dimensions, such as 800×600 pixels. A **pixel** is a tiny picture element. The first number is width (across), the second height (down). More pixels can represent more detail if the original contains it, but cannot guarantee sharpness.
 
 **Do this:**
 
@@ -57,7 +57,7 @@ Total pixels = width × height. Example: 100×50 = 5000 pixels.
 
 ## Part 3 – Scale proportionally (about 5 minutes)
 
-Doubling both width and height makes four times as many pixels. Keeping the width-to-height ratio avoids stretching the shape.
+Doubling both width and height makes four times as many pixels. Keeping the width and height in the same proportion avoids stretching the image. For example, 40×20 doubled becomes 80×40.
 
 **Do this:**
 
@@ -76,7 +76,7 @@ Resizing a small image to larger dimensions creates additional pixel values by c
 
 **Do this:**
 
-1. Choose the better source for a large print if both are sharp: 100×100 · 1000×1000.
+1. Circle the source usually better for a large print of the same picture, if both are sharp: 100×100 · 1000×1000.
 
 2. Explain why enlarging the first image does not guarantee the same detail.
 
@@ -86,11 +86,11 @@ Resizing a small image to larger dimensions creates additional pixel values by c
 
 ## Part 5 – Choose resolution for a goal (about 5 minutes)
 
-Select dimensions based on where an image will be displayed. A tiny icon may not need the same dimensions as a large poster.
+Choose dimensions for how an image will be used. For this pretend project, the small square icon needs at least 40×40 pixels and the square poster needs at least 800×800 pixels.
 
 **Do this:**
 
-1. Draw a plan for a small icon and a large poster using hypothetical pixel dimensions. Label size and why each is suitable.
+1. Sketch a square icon and a square poster. Choose pixel dimensions that meet each minimum, label them, and explain why one needs more detail than the other. The sketches need not have the actual number of pixels.
 
    ```
    +-------------------------------------------+
@@ -110,7 +110,7 @@ Select dimensions based on where an image will be displayed. A tiny icon may not
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can define pixel dimensions.
+- [ ] I can identify the width and height in pixel dimensions.
 - [ ] I can calculate total pixel count.
 - [ ] I can compare resolution.
 - [ ] I can explain scaling limits.

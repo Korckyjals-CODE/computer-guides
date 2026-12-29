@@ -21,11 +21,11 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Game mechanics** shape what players choose and how they experience a game. A scoring rule may encourage careful choices. A resource limit can make a game challenging. Mechanics should be understandable and fair.
+**What you will learn:** **Game mechanics** are rules that connect a player’s action to a game result. A scoring rule may encourage careful choices. A resource limit, such as three moves per turn, can make a game challenging. Mechanics should be understandable and fair.
 
 **Do this:**
 
-1. Circle a useful design question: What happens when the player acts? · What is the name of the designer's pet?
+1. Circle a question about a game mechanic: What happens when a player collects a token? · What color is the game's title?
 
 2. Name one mechanic you might use in a fictional game.
 
@@ -47,6 +47,10 @@ A fictional garden game has three token types: a leaf worth 2 points, a flower w
 | Leaf worth 2 and seed worth 1 | _____ |
 | Flower worth 3 and seed worth 1 | _____ |
 
+2. Which combination gives the highest score? Why does knowing this rule help a player choose?
+
+   _________________________
+
 ---
 
 ## Part 3 – Think about fairness (about 5 minutes)
@@ -65,13 +69,13 @@ A challenge can be difficult but fair when the rules are known and consistent. A
 
 ## Part 4 – Give people choices (about 5 minutes)
 
-Some people may prefer different controls or need more time. A game mechanic should give clear feedback when an action succeeds or is not allowed.
+Some people may prefer different controls or need more time. **Feedback** tells the player whether an action succeeded or was not allowed, and can explain what to do next.
 
 **Do this:**
 
 1. Circle the accessible response: Show a short text message and clear symbol · Use only a very brief color flash.
 
-2. Write one useful feedback message when a player tries a move that is not allowed.
+2. In a game that allows one move per turn, a player tries a second move. Write useful feedback that explains the rule.
 
    _________________________
 
@@ -93,9 +97,11 @@ A good plan describes the action, its result, available feedback and the way it 
    +-------------------------------------------+
    ```
 
-2. Write one way to check whether the mechanic is enjoyable and fair.
+2. Write one question to ask future test players about enjoyment and one way to check that the same rule is applied to all players.
 
-   _________________________
+   Enjoyment: _________________________
+
+   Fairness: _________________________
 
 ---
 
@@ -110,5 +116,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can propose a fair mechanic.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Mechanics (Social). Central topic: Mechanics. Main technology area: Mechanics, choices and player experience.*

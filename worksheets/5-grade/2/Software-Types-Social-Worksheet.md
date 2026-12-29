@@ -51,7 +51,7 @@ A presentation application makes slides. A spreadsheet can analyze values. A bro
 
 ## Part 3 – Understand permission (about 5 minutes)
 
-An app may ask for access to camera, microphone or storage. Check whether the request makes sense before accepting, and follow school installation rules.
+An app may ask for access to camera, microphone or storage. Ask a trusted adult or school support to review an unexpected request before accepting. Follow school installation rules.
 
 **Do this:**
 
@@ -59,7 +59,7 @@ An app may ask for access to camera, microphone or storage. Check whether the re
 
    | Situation | Choice |
    | --- | --- |
-   | Drawing app asks for contacts | Review request · Accept everything |
+   | Drawing app asks for contacts | Ask an adult to review · Accept everything |
    | Need school software | Install without approval · Ask support |
    | Shared file needs editing | Ask permission · Delete another file |
 
@@ -67,17 +67,17 @@ An app may ask for access to camera, microphone or storage. Check whether the re
 
 ## Part 4 – Compare choices (about 5 minutes)
 
-A free licensed program may meet needs if it is available and accessible. Paid software may offer additional support. Evaluate the features, not just the cost.
+Free and paid programs can both have licenses. Compare whether each has needed features, is accessible, and protects data. Paid software may offer support, but it is not always better.
 
 **Do this:**
 
-1. Write two criteria to compare programs other than price.
+1. Write two criteria other than price for a program used to make a school poster.
 
    _________________________
 
    _________________________
 
-2. Discuss or reflect: why would a program with many features not always be better?
+2. Explain why fewer features may be enough for a simple poster.
 
    _________________________
 
@@ -89,7 +89,7 @@ A recommendation should name the task, software type, access need and safeguardi
 
 **Do this:**
 
-1. Draw a decision card for a fictional club selecting software to create posters.
+1. Draw a decision card for a fictional club selecting software to create posters. State the task, software type, one access need and one safeguarding rule.
 
    ```
    +-------------------------------------------+
