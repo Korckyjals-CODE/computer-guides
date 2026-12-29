@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Las **ideas de producto** pueden ayudar a otras personas. Conviene preguntar qué necesitan, escuchar sus opiniones y cuidar los materiales al hacer dibujos de prueba.
+**Qué aprenderás:** Las **ideas de producto** pueden ayudar a otras personas. Antes de pedir una opinión, pregunta si la persona quiere participar. Explica para qué la necesitas y quién la verá. Escucha solo lo necesario y cuida los materiales.
 
 **Haz esto:**
 
@@ -31,7 +31,7 @@
 
 ## Parte 2 – Escucha distintas necesidades (unos 5 minutos)
 
-Una persona puede necesitar una letra más grande, un objeto que se agarre con facilidad o instrucciones más claras. Los productos pueden adaptarse a diferentes necesidades.
+Una persona puede necesitar una letra más grande, un objeto que se agarre con facilidad o instrucciones más claras. Una característica **accesible** ayuda a una persona a usar el producto con más facilidad.
 
 | Necesidad | Mejora |
 | --- | --- |
@@ -41,7 +41,7 @@ Una persona puede necesitar una letra más grande, un objeto que se agarre con f
 
 **Haz esto:**
 
-1. Relaciona la necesidad con una mejora: letras grandes, asa grande, dibujo explicativo.
+1. Escribe una letra: A = letras grandes, B = asa grande, C = dibujo explicativo.
 
 ---
 
@@ -77,7 +77,7 @@ Al dibujar o hacer modelos de papel, podemos usar los materiales necesarios y ap
 
 ## Parte 5 – Dibuja una idea inclusiva (unos 5 minutos)
 
-Una buena idea de producto puede explicar quién la necesita y cómo le ayuda. También puede mejorar después de recibir comentarios.
+Una idea **inclusiva** permite que más personas usen un producto. La etiqueta grande ayuda a leer y el símbolo ayuda a reconocer qué hay dentro. También puede mejorar después de recibir comentarios.
 
 **Haz esto:**
 
@@ -91,7 +91,7 @@ Una buena idea de producto puede explicar quién la necesita y cómo le ayuda. T
    +-------------------------------------+
    ```
 
-2. Marca una mejora que ayuda a entender el producto.
+2. Rodea la etiqueta o el símbolo de tu dibujo.
 
 ---
 

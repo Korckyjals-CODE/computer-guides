@@ -31,7 +31,7 @@
 
 ## Parte 2 – Reconoce actividades (unos 5 minutos)
 
-La fabricación consiste en hacer productos. Un servicio es una tarea útil para alguien. El transporte lleva materiales o productos de un lugar a otro.
+La **fabricación** consiste en hacer productos. Un **servicio** es una tarea útil para alguien. El **transporte** lleva materiales o productos de un lugar a otro.
 
 | Actividad | Tipo |
 | --- | --- |
@@ -41,7 +41,7 @@ La fabricación consiste en hacer productos. Un servicio es una tarea útil para
 
 **Haz esto:**
 
-1. Escribe Fabricación, Servicio o Transporte.
+1. Escribe F = fabricación, S = servicio o T = transporte.
 
 ---
 
@@ -56,7 +56,7 @@ Las personas pueden contar productos para saber cuántos hay y cuántos necesita
 
 **Haz esto:**
 
-1. Suma los productos de las dos cajas.
+1. Suma los cuadernos: 6 + 4. Puedes hacer marcas para contar.
 
    _________________________
 

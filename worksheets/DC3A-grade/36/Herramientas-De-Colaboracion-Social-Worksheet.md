@@ -31,7 +31,7 @@
 
 ## Parte 2 – Cuida el trabajo compartido (unos 5 minutos)
 
-En un documento digital, respetamos el trabajo de otras personas y seguimos los permisos asignados.
+En un documento digital, respetamos el trabajo de otras personas. Un **permiso** indica qué puedes hacer, por ejemplo leer o editar.
 
 | Acción | Tipo |
 | --- | --- |
@@ -41,7 +41,7 @@ En un documento digital, respetamos el trabajo de otras personas y seguimos los 
 
 **Haz esto:**
 
-1. Escribe Respetuosa o No respetuosa.
+1. Escribe R = respetuosa o N = no respetuosa.
 
 ---
 
@@ -61,7 +61,7 @@ Un compañero puede leer un mensaje sin comprenderlo. Preguntar con calma ayuda 
 
 ## Parte 4 – Protege datos privados (unos 5 minutos)
 
-Los avisos del grupo pueden compartirse por el canal autorizado. No compartas contraseñas ni datos privados.
+Los avisos del grupo pueden compartirse por el canal autorizado. No compartas contraseñas ni datos privados. No reenvíes mensajes o fotos de otros sin permiso de quien los hizo y de las personas que aparecen o están afectadas.
 
 **Haz esto:**
 

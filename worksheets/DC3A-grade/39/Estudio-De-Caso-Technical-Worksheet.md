@@ -53,7 +53,7 @@ Una tabla permite ver qué cantidad es mayor o menor.
 
 1. Encierra el grupo con mayor cantidad: mapas · cuentos.
 
-2. ¿Cuántos materiales hay en total?
+2. ¿Cuántos materiales hay en total? Suma 6 + 4 + 2.
 
    _________________________
 
@@ -79,7 +79,7 @@ Una tabla clara incluye los nombres de materiales, las cantidades y una señal p
 
 **Haz esto:**
 
-1. Dibuja una tabla con cuentos, mapas y revistas. Escribe las cantidades de la Parte 2 y señala la fila que necesita revisión porque se contaron 3 mapas.
+1. Dibuja una tabla con cuentos, mapas y revistas. Escribe las cantidades del registro de la Parte 2. Junto a mapas, anota “Revisar: 3 contados”. No cambies el registro hasta comprobar la diferencia.
 
    ```
    +-------------------------------------+
@@ -89,7 +89,7 @@ Una tabla clara incluye los nombres de materiales, las cantidades y una señal p
    +-------------------------------------+
    ```
 
-2. Marca la fila de mapas.
+2. Rodea la nota “Revisar” que escribiste.
 
 ---
 

@@ -51,7 +51,7 @@ Una señal nos avisa que algo no funciona. No siempre nos dice por qué. Si un v
    | --- | --- |
    | No hay sonido | Icono de volumen · Color de la mesa |
    | No aparece el dibujo | Color del lápiz · Nombre del archivo |
-   | No aparecen letras al escribir | Puerta · Teclado desconectado |
+   | No aparecen letras al escribir | Puerta · Aviso de teclado no conectado |
 
 ---
 
@@ -61,7 +61,7 @@ Una causa explica el problema. Primero revisamos una pista segura. Si no se oye 
 
 **Haz esto:**
 
-1. Si el icono muestra silencio, encierra: Borrar el video · Revisar el volumen.
+1. Si el icono muestra silencio, encierra: Borrar el video · Revisar el volumen con permiso.
 
 2. Comenta con un compañero o reflexiona por tu cuenta: ¿Qué otra pista podrías mirar si todavía no se oye?
 
@@ -91,7 +91,7 @@ Usa un dibujo para mostrar cómo pasas de una señal a una solución. Imagina un
 
 **Haz esto:**
 
-1. Dibuja tres pasos: señal, pista y solución. Une los dibujos con flechas.
+1. Dibuja tres pasos del ejemplo del archivo: señal, pista y solución. Une los dibujos con flechas.
 
    ```
    +-------------------------------------------+

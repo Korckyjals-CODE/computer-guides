@@ -1,12 +1,12 @@
 # Sistemas de Archivos: Hoja de trabajo técnica
 
-**DC3A · Hoja de trabajo · Unos 25 minutos**  
+**DC3A · Hoja de trabajo · Unos 25 minutos**<br>
 *Trabaja con bolígrafo y papel. Puedes usar colores si quieres. No necesitas computadora ni internet.*
 
 ---
 
-**Nombre:** _________________________  
-**Grado o grupo:** _________________________  
+**Nombre:** _________________________<br>
+**Grado o grupo:** _________________________<br>
 **Fecha:** _________________________
 
 ---
@@ -29,7 +29,7 @@
 
 _________________________
 
-2. Encierra la opción que se relaciona con el tema: **Carpeta** · Altavoz
+2. Encierra la opción que se relaciona con el tema: Carpeta · Altavoz
 
 ---
 
@@ -55,7 +55,7 @@ _________________________
 
 ## Parte 3 – Ubicaciones y detalles (unos 5 minutos)
 
-Cada archivo tiene un nombre y una **ubicación**. El sistema registra también detalles como el tamaño.
+Cada archivo tiene un nombre y una **ubicación**, es decir, dónde se guarda. El **tamaño** indica cuánto espacio ocupa; MB significa megabytes, una unidad de tamaño.
 
 **Escenario de la vida real:** En una lista, Foto.png está en Imágenes y Tarea.docx está en Documentos.
 
@@ -102,7 +102,10 @@ Los archivos guardan información y las carpetas permiten agruparlos. Una estruc
 **Haz esto:** Dibuja una carpeta Escolar con dos archivos y escribe sus nombres.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Marca la carpeta donde buscarías los trabajos.

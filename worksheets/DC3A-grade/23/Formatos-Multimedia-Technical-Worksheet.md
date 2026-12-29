@@ -25,7 +25,7 @@
 
 **Haz esto:**
 
-1. Encierra lo que puedes mirar: una foto · un sonido.
+1. Encierra el ejemplo de imagen: una foto · una grabación de voz.
 
 2. Dibuja una imagen.
 
@@ -39,17 +39,17 @@
 
 ## Parte 2 – Elige el tipo (unos 5 minutos)
 
-Un dibujo guardado puede ser una imagen. Una grabación de voz es audio. Una grabación de movimiento es video.
+Un dibujo guardado puede ser una imagen. Una grabación de voz es audio. Una grabación que muestra movimiento es video.
 
 **Haz esto:**
 
-1. Escribe Imagen, Audio o Video junto a cada descripción.
+1. Encierra el tipo de archivo en cada fila.
 
    | Descripción | Tipo |
    | --- | --- |
-   | Dibujo de un árbol | _____ |
-   | Grabación de voz | _____ |
-   | Perro corriendo en una grabación | _____ |
+   | Dibujo de un árbol | Audio · Imagen |
+   | Grabación de voz | Audio · Video |
+   | Perro corriendo en una grabación | Imagen · Video |
 
 ---
 
@@ -95,7 +95,7 @@ Podemos reconocer tipos con dibujos y etiquetas. No hace falta usar una computad
 
 **Haz esto:**
 
-1. Dibuja tres cajas: imagen de un árbol, audio de una voz y video de una pelota que se mueve. Escribe Imagen, Audio y Video.
+1. Usa tres espacios: dibuja un árbol (Imagen), una boca hablando (Audio) y una pelota con flechas de movimiento (Video). Copia las tres palabras.
 
    ```
    +-------------------------------------------+
@@ -116,7 +116,7 @@ Marca ✓ cuando cada afirmación sea verdadera para ti.
 - [ ] Reconozco una imagen.
 - [ ] Reconozco audio y video.
 - [ ] Identifico un archivo por su uso.
-- [ ] Elijo un formato sencillo.
+- [ ] Distingo imágenes, audio y video por su uso.
 - [ ] Dibujo un ejemplo.
 
 Cuando todas las casillas tengan ✓, repasaste las ideas principales de esta hoja de trabajo.

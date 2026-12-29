@@ -39,11 +39,11 @@
 
 ## Parte 2 – Pon nombre al dato (unos 5 minutos)
 
-Un número necesita un nombre para saber qué cuenta. Podemos anotar objetos y su cantidad.
+Un número con una etiqueta indica qué contamos. Por ejemplo, 6 con la etiqueta «mesas» significa 6 mesas. Una computadora puede guardar esta información en una tabla.
 
 **Haz esto:**
 
-1. Completa con la palabra correcta.
+1. Escribe qué objeto se cuenta en cada fila.
 
    | Dato | Qué cuenta |
    | --- | --- |
@@ -55,7 +55,7 @@ Un número necesita un nombre para saber qué cuenta. Podemos anotar objetos y s
 
 ## Parte 3 – Ordena la información (unos 5 minutos)
 
-Una tabla nos ayuda a comparar. En una mesa hay 4 lápices y 2 reglas.
+Una tabla nos ayuda a comparar. En una mesa hay 4 lápices y 2 reglas. Para hallar el total, suma las dos cantidades.
 
 **Haz esto:**
 
@@ -77,7 +77,7 @@ Si vemos 4 lápices y 2 reglas, hay más lápices. Si falta un dato, no podemos 
 
 1. Encierra lo correcto: Hay más reglas · Hay más lápices.
 
-2. Comenta o piensa: ¿qué haces si no sabes cuántas hojas hay?
+2. Escribe qué harías si no sabes cuántas hojas hay.
 
    _________________________
 
@@ -89,7 +89,7 @@ Un dibujo puede mostrar cantidades. La etiqueta ayuda a entender el dibujo.
 
 **Haz esto:**
 
-1. Dibuja 4 lápices y 2 reglas en grupos separados. Escribe o dibuja su total.
+1. Dibuja 4 lápices y 2 reglas en dos grupos. Escribe el número total dentro del recuadro.
 
    ```
    +-------------------------------------------+
@@ -111,7 +111,7 @@ Marca ✓ cuando cada afirmación sea verdadera para ti.
 - [ ] Puedo dar un significado a un número.
 - [ ] Puedo ordenar datos.
 - [ ] Puedo contar los datos.
-- [ ] Puedo explicar un resultado.
+- [ ] Puedo comparar dos cantidades.
 
 Cuando todas las casillas tengan ✓, repasaste las ideas principales de esta hoja de trabajo.
 

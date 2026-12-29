@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Cuando hacemos una tarea en grupo, dividirla en partes permite que todos puedan aportar.
+**Qué aprenderás:** La descomposición divide una tarea grande en partes pequeñas. Al preparar un cartel digital en grupo, repartir las partes permite que todos aporten.
 
 **Haz esto:**
 
@@ -35,7 +35,7 @@ Una persona puede dibujar, otra escribir el nombre del dibujo y otra revisar. La
 
 **Haz esto:**
 
-1. Dibuja a tres personas haciendo distintas partes de una actividad.
+1. Dibuja o escribe tres partes de un cartel: dibujo, título y revisión. Une cada parte a una persona ficticia (A, B o C).
 
    ```
    +-------------------------------------------+
@@ -47,11 +47,11 @@ Una persona puede dibujar, otra escribir el nombre del dibujo y otra revisar. La
 
 ## Parte 3 – Dar turnos (unos 5 minutos)
 
-Si dos personas necesitan usar el mismo lápiz, pueden acordar turnos para que ambas participen.
+Si dos personas necesitan usar la misma computadora, pueden acordar turnos para que ambas participen.
 
 **Haz esto:**
 
-1. Encierra la acción: quitar el lápiz · esperar el turno.
+1. Encierra la acción: esperar el turno · quitar el equipo.
 
 ---
 
@@ -77,7 +77,7 @@ Un plan claro dice quién hace cada parte y cuándo se juntan. El grupo revisa s
 
 **Haz esto:**
 
-1. Dibuja una tarea compartida con tres partes. Escribe o dibuja una señal de que todos tuvieron su turno.
+1. Dibuja tres cajas con las partes del cartel. Añade A, B o C según quién hace cada parte y marca ✓ si las tres personas tienen una responsabilidad.
 
    ```
    +-------------------------------------------+
@@ -95,7 +95,7 @@ Marca ✓ cuando cada afirmación sea verdadera para ti.
 
 - [ ] Puedo dividir una tarea con otros.
 - [ ] Puedo elegir una responsabilidad.
-- [ ] Puedo pedir un turno.
+- [ ] Puedo elegir esperar mi turno.
 - [ ] Puedo ayudar a quien lo necesita.
 - [ ] Puedo revisar un acuerdo.
 

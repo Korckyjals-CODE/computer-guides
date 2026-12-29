@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** El **panorama de la industria** incluye a muchas personas que hacen productos, ofrecen servicios o llevan materiales. El trabajo de cada una puede ayudar a la comunidad. Los equipos pueden usar registros digitales para cuidar materiales y organizar sus tareas.
+**Qué aprenderás:** El **panorama de la industria** incluye trabajos que hacen productos, ofrecen servicios o llevan materiales. El trabajo de cada persona puede ayudar a la comunidad. Los equipos pueden usar registros digitales para cuidar materiales y organizar sus tareas.
 
 **Haz esto:**
 
@@ -41,13 +41,13 @@ En un taller, una persona prepara materiales, otra revisa los productos y otra o
 
 **Haz esto:**
 
-1. Relaciona cada tarea con una acción: preparar, revisar u organizar.
+1. Escribe P = preparar, R = revisar u O = organizar.
 
 ---
 
 ## Parte 3 – Trabaja con seguridad (unos 5 minutos)
 
-Los lugares de trabajo tienen reglas para cuidar a las personas. Si una máquina se detiene o hace algo extraño, conviene avisar a una persona responsable.
+Los lugares de trabajo tienen reglas para cuidar a las personas. Si una máquina se detiene o hace algo extraño, aléjate de la máquina y avisa a la persona responsable. No la toques ni intentes arreglarla.
 
 **Escenario de la vida real:** En un taller ficticio, una máquina se detiene durante el trabajo.
 
@@ -85,7 +85,7 @@ Los productos y servicios llegan a la comunidad gracias a personas que aportan t
 
 **Haz esto:**
 
-1. Dibuja tres personas que preparan, revisan y entregan cajas.
+1. Dibuja tres pasos del equipo: preparar una caja, revisar que esté cerrada y llevarla a la entrega. Puedes dibujar cajas y flechas, sin dibujar personas.
 
    ```
    +-------------------------------------+

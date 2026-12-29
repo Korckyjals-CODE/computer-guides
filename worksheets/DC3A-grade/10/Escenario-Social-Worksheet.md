@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Un escenario cuenta una situación. Podemos escuchar, pensar y elegir una manera de ayudar.
+**Qué aprenderás:** Un escenario cuenta una situación. En informática podemos leer un caso ficticio, pensar y elegir una forma de actuar.
 
 **Haz esto:**
 
@@ -43,7 +43,7 @@ Dos compañeros necesitan una computadora. Pueden escuchar y acordar turnos para
 
 **Haz esto:**
 
-1. Encierra la respuesta justa: Acordar turnos · Arrebatar.
+1. Encierra la respuesta justa: Arrebatar · Acordar turnos.
 
 2. Dibuja o escribe cómo esperan su turno.
 
@@ -57,7 +57,7 @@ Dos compañeros necesitan una computadora. Pueden escuchar y acordar turnos para
 
 ## Parte 3 – Pide permiso (unos 5 minutos)
 
-Si un dibujo no es tuyo, pide permiso antes de moverlo o borrarlo. El compañero puede necesitarlo.
+Si un dibujo no es tuyo, consulta a un adulto de confianza y pide permiso antes de moverlo o borrarlo. El compañero puede necesitarlo.
 
 **Haz esto:**
 
@@ -79,7 +79,7 @@ Si una pantalla pide datos privados, no los escribas sin ayuda. Pide apoyo a un 
 
 1. Encierra lo seguro: Escribir la contraseña de otro · Pedir ayuda.
 
-2. Comenta o piensa: ¿Quién podría ayudarte?
+2. Escribe a qué adulto de confianza pedirías ayuda. No hace falta escribir su nombre.
 
    _________________________
 
@@ -91,7 +91,7 @@ Un escenario puede mostrar qué pasó, qué hicimos y si funcionó. Usa una hist
 
 **Haz esto:**
 
-1. Dibuja tres escenas: necesitan el equipo, acuerdan turnos, ambos participan.
+1. Dibuja tres escenas del caso de la computadora: la necesitan, acuerdan turnos y ambos hacen su actividad.
 
    ```
    +-------------------------------------------+
@@ -101,7 +101,7 @@ Un escenario puede mostrar qué pasó, qué hicimos y si funcionó. Usa una hist
    +-------------------------------------------+
    ```
 
-2. Encierra la señal de que funcionó: Ambos jugaron · Solo uno participó.
+2. Encierra la señal de que funcionó: Solo uno participó · Ambos participaron.
 
 ---
 
@@ -109,7 +109,7 @@ Un escenario puede mostrar qué pasó, qué hicimos y si funcionó. Usa una hist
 
 Marca ✓ cuando cada afirmación sea verdadera para ti.
 
-- [ ] Puedo escuchar lo que pasa.
+- [ ] Puedo reconocer una situación compartida.
 - [ ] Puedo elegir una respuesta amable.
 - [ ] Puedo pedir permiso.
 - [ ] Puedo cuidar información privada.

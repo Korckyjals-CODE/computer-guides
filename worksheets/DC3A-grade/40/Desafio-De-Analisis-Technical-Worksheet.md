@@ -53,7 +53,7 @@ Una cantidad mayor representa más objetos. Podemos sumar los grupos para conoce
 
 1. Encierra el grupo más numeroso: lápices · hojas.
 
-2. ¿Cuántos materiales hay en total?
+2. ¿Cuántos materiales hay en total? Suma 5 + 3 + 2.
 
    _________________________
 
@@ -79,15 +79,11 @@ Cada cuadrito representa un material. Usa cuadritos iguales, una base común y e
 
 **Haz esto:**
 
-1. Dibuja tres barras con el registro original de la Parte 2: hojas 5, lápices 3 y reglas 2. El conteo de 4 hojas en la Parte 4 sigue pendiente de revisión.
+1. Marca los cuadritos de izquierda a derecha para formar las barras del registro original: hojas 5, lápices 3 y reglas 2. Usa una X o colorea. El conteo de 4 hojas sigue pendiente de revisión.
 
-   ```
-   +-------------------------------------+
-   |                                     |
-   |                                     |
-   |                                     |
-   +-------------------------------------+
-   ```
+   Hojas  □ □ □ □ □\
+   Lápices  □ □ □ □ □\
+   Reglas  □ □ □ □ □
 
 2. Marca la barra más larga.
 

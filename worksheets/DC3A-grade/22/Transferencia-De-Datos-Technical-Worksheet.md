@@ -27,13 +27,7 @@
 
 1. Encierra un dato que puedes enviar: Una foto · Una mesa de madera.
 
-2. Dibuja un mensaje sencillo.
-
-   ```
-   +-------------------------------------------+
-   |                                           |
-   +-------------------------------------------+
-   ```
+2. Encierra otro dato que puedes enviar: una palabra · una silla.
 
 ---
 
@@ -43,14 +37,14 @@ Una computadora puede enviar un dibujo a otra. Un cable o una conexión inalámb
 
 **Haz esto:**
 
-1. Completa con Envía o Recibe.
+1. Encierra la acción de cada equipo.
 
    | Equipo | Acción |
    | --- | --- |
-   | Equipo que manda el dibujo | _____ |
-   | Equipo que abre el dibujo | _____ |
+   | Equipo que manda el dibujo | Envía · Recibe |
+   | Equipo que abre el dibujo | Recibe · Envía |
 
-2. Dibuja una flecha que vaya del equipo que envía al que recibe.
+2. Dibuja dos pantallas. Escribe E en la que envía y R en la que recibe. Une E con R usando una flecha.
 
    ```
    +-------------------------------------------+
@@ -84,9 +78,7 @@ Si llega un dibujo, podemos mirar si es el dibujo correcto. Si no aparece, revis
 
 1. Encierra lo útil: Revisar si llegó · Borrar todo.
 
-2. Comenta o piensa: ¿qué harías si no ves el dibujo?
-
-   _________________________
+2. Encierra qué hacer si el dibujo no llega: esperar y pedir ayuda · borrar el trabajo.
 
 ---
 
@@ -96,7 +88,7 @@ Las flechas ayudan a mostrar el camino de los datos. Cada dibujo puede tener un 
 
 **Haz esto:**
 
-1. Dibuja dos equipos. En uno dibuja una flor y en el otro la misma flor. Agrega una flecha para mostrar cómo viajó.
+1. Dibuja dos pantallas. En la izquierda, una flor. En la derecha, la misma flor. Une las pantallas con una flecha de izquierda a derecha.
 
    ```
    +-------------------------------------------+

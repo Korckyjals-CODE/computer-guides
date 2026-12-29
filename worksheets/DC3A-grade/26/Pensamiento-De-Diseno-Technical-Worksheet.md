@@ -39,7 +39,7 @@ Observar y escuchar ayuda a entender qué necesita alguien. No basta con pensar 
 
 1. Encierra lo que necesita Julia: etiquetas claras · más objetos sin nombre.
 
-2. Dibuja una etiqueta sencilla.
+2. Dibuja una etiqueta con un lápiz para una de las cajas.
 
    ```
    +-------------------------------------+
@@ -75,9 +75,7 @@ Al probar una idea, observa si la persona puede completar su tarea. Pregunta qu�
 
 1. Encierra una buena prueba: pedir a Julia que encuentre su caja · decidir sin preguntarle.
 
-2. Escribe o explica una mejora si la etiqueta es difícil de ver.
-
-   _________________________
+2. Encierra una mejora si la etiqueta es difícil de ver: letras más grandes y un dibujo · letras más pequeñas.
 
 ---
 
@@ -87,7 +85,7 @@ Un dibujo de prueba puede mostrar cómo funcionará una solución. Los cambios p
 
 **Haz esto:**
 
-1. Dibuja dos cajas con etiquetas grandes distintas, una para lápices y otra para colores.
+1. Dibuja dos cajas. Pon «LÁPICES» y un lápiz en una; «COLORES» y una caja de colores en la otra.
 
    ```
    +-------------------------------------+
@@ -108,7 +106,7 @@ Marca ✓ cuando cada afirmación sea verdadera para ti.
 - [ ] Escucho antes de proponer una solución.
 - [ ] Reconozco una necesidad.
 - [ ] Ordeno los pasos de una idea.
-- [ ] Puedo probar y mejorar una solución.
+- [ ] Puedo elegir una prueba y una mejora.
 - [ ] Dibujo un modelo sencillo.
 
 Cuando todas las casillas tengan ✓, repasaste las ideas principales de esta hoja de trabajo.

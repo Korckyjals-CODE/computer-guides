@@ -31,7 +31,7 @@
 
 ## Parte 2 – Reconoce necesidades (unos 5 minutos)
 
-Algunas personas necesitan instrucciones claras o una copia impresa.
+Algunas personas necesitan ayuda para comprender, letras grandes para leer o una copia impresa si no tienen conexión.
 
 | Necesidad | Solución |
 | --- | --- |
@@ -79,7 +79,7 @@ Un cartel claro puede mostrar horario, instrucciones y una forma de pedir ayuda.
 
 **Haz esto:**
 
-1. Dibuja un cartel para la biblioteca ficticia con esos tres datos.
+1. Dibuja un cartel ficticio: “Biblioteca, 9 a 10”. Añade una señal para consultar libros y otra para pedir ayuda.
 
    ```
    +-------------------------------------+

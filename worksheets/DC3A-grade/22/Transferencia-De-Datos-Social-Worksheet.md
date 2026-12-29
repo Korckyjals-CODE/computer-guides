@@ -39,7 +39,7 @@
 
 ## Parte 2 – Elige qué enviar (unos 5 minutos)
 
-No necesitamos enviar toda la información para ayudar a alguien. Una hora o una palabra puede bastar. Evita compartir datos privados.
+No necesitamos enviar toda la información para ayudar a alguien. Una hora o una palabra puede bastar. Una contraseña y la dirección de casa son datos privados. Evita compartirlos.
 
 **Haz esto:**
 
@@ -55,7 +55,7 @@ No necesitamos enviar toda la información para ayudar a alguien. Una hora o una
 
 ## Parte 3 – Pide permiso (unos 5 minutos)
 
-Si una foto muestra a otra persona, pide permiso antes de enviarla. Si no sabes qué hacer, pregunta a un adulto de confianza.
+Si una foto muestra a otra persona, pide permiso a la persona y dile quién recibirá la foto. Si no hay permiso, no la envíes. Si no sabes qué hacer, pregunta a un adulto de confianza.
 
 **Haz esto:**
 
@@ -79,9 +79,7 @@ Una transferencia puede tardar. Si el mensaje no llega de inmediato, no podemos 
 
 1. Encierra una buena acción: Esperar y preguntar · Gritar.
 
-2. Comenta o piensa: ¿cómo ayudarías a alguien que no puede recibir un mensaje?
-
-   _________________________
+2. Encierra una forma de ayudar si el mensaje no llega: avisar a un adulto · enviar la contraseña.
 
 ---
 
@@ -91,7 +89,7 @@ Un aviso útil dice algo claro, con una imagen o una palabra. No debe mostrar da
 
 **Haz esto:**
 
-1. Dibuja un aviso amable para compartir el material de una actividad ficticia. Incluye un dibujo sencillo y una flecha que muestre a quién va.
+1. Dibuja un aviso inventado para decir «Trae un lápiz». Dibuja a quien lo recibe y una flecha hacia esa persona.
 
    ```
    +-------------------------------------------+

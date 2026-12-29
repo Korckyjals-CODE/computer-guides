@@ -31,7 +31,7 @@
 
 ## Parte 2 – Reconoce efectos (unos 5 minutos)
 
-La tecnología puede ayudar o causar dificultades según cómo se utilice.
+Un **beneficio** es algo que ayuda. Una **dificultad** es algo que complica una tarea. La tecnología puede tener ambos.
 
 | Situación | Efecto |
 | --- | --- |
@@ -41,7 +41,7 @@ La tecnología puede ayudar o causar dificultades según cómo se utilice.
 
 **Haz esto:**
 
-1. Escribe Beneficio o Dificultad.
+1. Escribe B = beneficio o D = dificultad.
 
 ---
 

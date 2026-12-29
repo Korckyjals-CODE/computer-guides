@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** A veces hay un problema cuando compartimos una computadora. Buscar la **causa** nos ayuda a resolverlo sin culpar. Podemos escuchar, explicar lo que pasó y pedir apoyo.
+**Qué aprenderás:** A veces hay un problema cuando compartimos una computadora. Buscar la **causa raíz**, es decir, lo que origina el problema, nos ayuda a resolverlo sin culpar. Podemos escuchar, explicar lo que pasó y pedir apoyo.
 
 **Haz esto:**
 
@@ -101,7 +101,7 @@ Después del acuerdo, mira si ambos pudieron usar el equipo. Si el problema vuel
    +-------------------------------------------+
    ```
 
-2. Encierra si el plan funciona: Ambas participan · Solo una participa.
+2. Encierra la señal de que el plan funciona: Ambas participan · Solo una participa.
 
 ---
 

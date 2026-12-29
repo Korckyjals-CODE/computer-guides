@@ -31,7 +31,7 @@
 
 ## Parte 2 – Reconoce funciones (unos 5 minutos)
 
-Una plataforma puede mostrar una tarea, recibir un trabajo o confirmar que llegó.
+**Consultar** es leer información; **enviar** es entregar un trabajo; **confirmar** es informar que llegó.
 
 | Acción | Función |
 | --- | --- |
@@ -41,13 +41,13 @@ Una plataforma puede mostrar una tarea, recibir un trabajo o confirmar que lleg�
 
 **Haz esto:**
 
-1. Escribe Consultar, Enviar o Confirmar en cada fila.
+1. Escribe C = consultar, E = enviar o R = confirmar recibido.
 
 ---
 
 ## Parte 3 – Comprueba el envío (unos 5 minutos)
 
-Si un archivo aparece en la pantalla, no significa que ya llegó. Busca una confirmación de envío.
+Si un archivo aparece en la pantalla, no significa que ya llegó. Busca una confirmación de envío. Si no aparece, revisa la conexión y el estado de la tarea; pide ayuda antes de volver a enviarla.
 
 **Haz esto:**
 
@@ -61,11 +61,11 @@ Si un archivo aparece en la pantalla, no significa que ya llegó. Busca una conf
 
 ## Parte 4 – Cuida los permisos (unos 5 minutos)
 
-Cada persona usa las funciones autorizadas para su cuenta. El docente puede revisar trabajos que el alumno entrega.
+Un **permiso** indica qué puede hacer una persona en su cuenta. Usa solo las funciones que te permiten. El docente puede revisar trabajos que el alumno entrega.
 
 **Haz esto:**
 
-1. Encierra qué puede hacer un alumno con su propio trabajo: entregarlo · cambiar notas de otros.
+1. Encierra qué puede hacer un alumno en su cuenta: entregar su trabajo · cambiar notas de otros.
 
 2. Escribe una regla de cuidado.
 

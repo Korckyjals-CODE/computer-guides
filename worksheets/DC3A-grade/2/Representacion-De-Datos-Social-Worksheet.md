@@ -21,13 +21,13 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Las **señales** ayudan a las personas a entender información. Un dibujo, una palabra o una letra puede indicar algo importante.
+**Qué aprenderás:** Las **señales** representan información y ayudan a las personas a entenderla, también en una pantalla. Un dibujo, una palabra o una letra puede indicar algo importante.
 
 **Haz esto:**
 
 1. Encierra una señal útil: Flecha para indicar la salida · Mancha sin significado.
 
-2. Dibuja o escribe una señal de tu escuela.
+2. Dibuja o escribe una señal que podrías ver en un colegio.
 
    ```
    +-------------------------------------------+
@@ -39,7 +39,7 @@
 
 ## Parte 2 – Mira el significado (unos 5 minutos)
 
-Una clave ayuda a entender los símbolos. En una caja ficticia, L significa lápices y R significa reglas.
+Una clave ayuda a entender los símbolos. En una caja ficticia, L significa lápices y R significa reglas. Esta lista usa la clave L/R: cada letra representa un tipo de objeto.
 
 **Haz esto:**
 
@@ -59,7 +59,7 @@ Una persona quizá no entiende solo un color. Podemos mostrar un dibujo y una pa
 
 **Haz esto:**
 
-1. Encierra el aviso más claro: Solo una luz verde · Una luz verde y un símbolo explicado.
+1. Encierra el aviso más claro: Una luz verde y un símbolo explicado · Solo una luz verde.
 
 2. Dibuja una señal con una palabra o imagen.
 
@@ -79,7 +79,7 @@ Al mostrar resultados a otras personas, no necesitamos mostrar contraseñas o da
 
 1. Encierra una información que se puede mostrar en un aviso de materiales: Cantidad de lápices · Contraseña.
 
-2. Comenta o piensa: ¿cómo explicarías un símbolo que un amigo no entiende?
+2. Escribe qué le dirías a un compañero que no entiende un símbolo.
 
    _________________________
 
@@ -91,7 +91,7 @@ Un aviso claro ayuda a quien lo ve. Usa dibujos que correspondan al mensaje.
 
 **Haz esto:**
 
-1. Dibuja dos señales, una para guardar libros y otra para guardar lápices.
+1. Dibuja dos señales distintas, una para guardar libros y otra para guardar lápices. Pon una palabra o un dibujo que aclare cada una.
 
    ```
    +-------------------------------------------+
@@ -110,7 +110,7 @@ Un aviso claro ayuda a quien lo ve. Usa dibujos que correspondan al mensaje.
 Marca ✓ cuando cada afirmación sea verdadera para ti.
 
 - [ ] Puedo usar una señal para informar.
-- [ ] Puedo mirar qué significa.
+- [ ] Puedo leer una señal con su clave.
 - [ ] Puedo ayudar a quien necesita otra señal.
 - [ ] Puedo evitar mostrar datos privados.
 - [ ] Puedo crear un aviso claro.

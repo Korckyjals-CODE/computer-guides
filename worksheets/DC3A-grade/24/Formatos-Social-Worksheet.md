@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Elegir un formato adecuado ayuda a que otras personas puedan recibir y comprender un archivo. Es importante cuidar información privada antes de compartir.
+**Qué aprenderás:** Un formato indica cómo se guarda un archivo, por ejemplo, como imagen o audio. Elegir un formato adecuado ayuda a que otras personas puedan recibir y comprender un archivo. Es importante cuidar información privada antes de compartir.
 
 **Haz esto:**
 
@@ -37,18 +37,18 @@ Algunas personas necesitan leer el texto de una grabación. Una imagen clara o u
 
 | Necesidad | Opción |
 | --- | --- |
-| No puede escuchar el aviso | _____ |
-| Le cuesta ver una imagen pequeña | _____ |
+| No puede escuchar el aviso | Texto del aviso · Audio solo |
+| Le cuesta ver una imagen pequeña | Foto pequeña · Foto grande y clara |
 
 **Haz esto:**
 
-1. Une cada necesidad con una opción: texto del aviso, foto grande.
+1. Encierra una ayuda en cada fila.
 
 ---
 
 ## Parte 3 – Pregunta antes de compartir (unos 5 minutos)
 
-Una foto o grabación puede mostrar a otras personas. No debemos enviarla sin permiso.
+Una foto o grabación puede mostrar a otras personas. Pide permiso a la persona para compartirla con quien la recibirá. Si no hay permiso, no envíes la foto.
 
 **Escenario de la vida real:** Ana quiere enviar una foto del dibujo de su compañero. En una esquina se ve el rostro del compañero.
 
@@ -56,7 +56,7 @@ Una foto o grabación puede mostrar a otras personas. No debemos enviarla sin pe
 
 1. Encierra qué hacer primero: preguntar · enviar sin preguntar.
 
-2. Escribe una pregunta amable para pedir permiso.
+2. Copia o completa: «¿Puedo enviar tu foto al grupo?».
 
    _________________________
 
@@ -86,7 +86,7 @@ Un aviso puede compartir la misma idea en distintos formatos. Así más personas
 
 **Haz esto:**
 
-1. Dibuja dos maneras de avisar que comienza una actividad: una con palabras escritas y otra con una imagen.
+1. En un espacio copia «¡Comenzamos!». En el otro dibuja una señal de inicio, por ejemplo una bandera. Son dos formas de dar el mismo aviso.
 
    ```
    +-------------------------------------+

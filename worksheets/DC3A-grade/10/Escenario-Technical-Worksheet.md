@@ -39,11 +39,11 @@
 
 ## Parte 2 – Mira la situación (unos 5 minutos)
 
-Luz quiere ver el dibujo de una flor. Mira dos archivos y busca la flor.
+En este caso ficticio, Luz quiere ver el dibujo de una flor. Hay dos archivos con los nombres Carro y Flor.
 
 **Haz esto:**
 
-1. Encierra la opción correcta: Dibujo de carro · Dibujo de flor.
+1. Encierra el archivo que debe abrir: Flor · Carro.
 
 2. Dibuja o escribe qué quiere ver Luz.
 
@@ -57,7 +57,7 @@ Luz quiere ver el dibujo de una flor. Mira dos archivos y busca la flor.
 
 ## Parte 3 – Usa una regla (unos 5 minutos)
 
-Si el botón dice Abrir, podemos abrir un archivo. Si dice Guardar, conservamos el trabajo.
+En esta aplicación ficticia, Abrir muestra el archivo seleccionado y Guardar conserva el trabajo.
 
 **Haz esto:**
 
@@ -73,13 +73,13 @@ Si el botón dice Abrir, podemos abrir un archivo. Si dice Guardar, conservamos 
 
 ## Parte 4 – Comprueba lo que pasó (unos 5 minutos)
 
-Si abrió el dibujo equivocado, Luz puede mirar el nombre y elegir otra vez. Revisar ayuda a corregir.
+Si abre el dibujo equivocado, Luz puede mirar el nombre y elegir el archivo correcto. No necesita borrar el otro dibujo. Revisar ayuda a corregir.
 
 **Haz esto:**
 
 1. Encierra la acción que ayuda: Tocar todo · Mirar el nombre.
 
-2. Comenta o piensa: ¿A quién puedes pedir ayuda si no sabes qué hacer?
+2. Escribe a quién pedirías ayuda si no sabes qué hacer.
 
    _________________________
 
@@ -91,7 +91,7 @@ Un escenario puede tener un inicio, una acción y un resultado. Dibuja una maner
 
 **Haz esto:**
 
-1. Dibuja tres pasos con flechas: buscar, abrir y revisar.
+1. Dibuja tres pasos para que Luz vea la flor: buscar el archivo Flor, abrirlo y revisar el dibujo. Une con flechas.
 
    ```
    +-------------------------------------------+

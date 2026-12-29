@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Un **dispositivo inteligente** usa información para hacer una acción. Una persona decide qué debe hacer y revisa si funciona.
+**Qué aprenderás:** Un **dispositivo inteligente** recibe información y aplica reglas para realizar acciones. Una persona decide qué debe hacer y revisa si funciona.
 
 **Haz esto:**
 
@@ -39,7 +39,7 @@
 
 ## Parte 2 – Recibe una señal (unos 5 minutos)
 
-Un **sensor** recibe una señal del entorno. Una luz del pasillo puede detectar movimiento y encenderse.
+Un **sensor** detecta algo del entorno, como la luz, el movimiento o la presencia de una mano. Una luz del pasillo puede detectar movimiento y encenderse.
 
 **Haz esto:**
 
@@ -63,21 +63,21 @@ La regla dice cuándo hacer una acción. Si hay movimiento, enciende la luz. Si 
 
    | Situación | Acción |
    | --- | --- |
-   | Una persona entra | _____ |
-   | Nadie pasa durante un rato | _____ |
-   | Una persona vuelve | _____ |
+   | Se detecta movimiento | _____ |
+   | No se detecta movimiento durante un rato | _____ |
+   | Se vuelve a detectar movimiento | _____ |
 
 ---
 
 ## Parte 4 – Revisa lo que pasó (unos 5 minutos)
 
-Un dispositivo puede equivocarse. Si la luz no se enciende cuando alguien entra, avisa a la persona responsable. No abras el aparato.
+Un dispositivo puede equivocarse. Si se detecta movimiento y la luz debía encenderse, pero no se enciende, avisa a un adulto responsable. No abras el aparato.
 
 **Haz esto:**
 
 1. Encierra la acción segura: Abrir el aparato · Avisar a un adulto.
 
-2. Comenta o piensa: ¿Cómo sabes si la luz funciona?
+2. Escribe qué observarías si la regla de la luz funciona como se espera.
 
    _________________________
 
@@ -85,7 +85,7 @@ Un dispositivo puede equivocarse. Si la luz no se enciende cuando alguien entra,
 
 ## Parte 5 – Dibuja los pasos (unos 5 minutos)
 
-Un dibujo con flechas muestra señal, regla y acción. Puedes usar un grifo automático que detecta una mano y deja salir agua.
+Un dibujo con flechas muestra señal, regla y acción. En este ejemplo, un grifo automático deja salir agua cuando el sensor detecta una mano. Cuando deja de detectarla, el agua se detiene.
 
 **Haz esto:**
 
@@ -99,7 +99,7 @@ Un dibujo con flechas muestra señal, regla y acción. Puedes usar un grifo auto
    +-------------------------------------------+
    ```
 
-2. Encierra qué ocurre cuando quitas la mano: El agua se detiene · El agua sigue siempre.
+2. Encierra qué debería ocurrir en este ejemplo cuando el sensor deja de detectar la mano: El agua sigue siempre · El agua se detiene.
 
 ---
 

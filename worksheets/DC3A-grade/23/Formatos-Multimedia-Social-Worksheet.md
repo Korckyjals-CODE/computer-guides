@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Las imágenes, el audio y el video ayudan a aprender y comunicar ideas. Un recurso debe ser claro y respetar a las personas.
+**Qué aprenderás:** Una imagen se mira, el audio se escucha y un video puede mostrar movimiento y sonido. Estos recursos ayudan a aprender y comunicar ideas. Un recurso debe ser claro y respetar a las personas.
 
 **Haz esto:**
 
@@ -45,7 +45,7 @@ Algunas personas prefieren mirar una imagen; otras pueden escuchar una explicaci
 
 1. Encierra un recurso para escuchar: audio · dibujo sin sonido.
 
-2. Dibuja una imagen con una palabra que explique su idea.
+2. Dibuja una planta y escribe «Planta» si puedes.
 
    ```
    +-------------------------------------------+
@@ -57,7 +57,7 @@ Algunas personas prefieren mirar una imagen; otras pueden escuchar una explicaci
 
 ## Parte 3 – Respeta los archivos (unos 5 minutos)
 
-La foto o la voz de otra persona puede ser privada. Pregunta antes de compartirla.
+La foto o la voz de otra persona puede ser privada. Pide permiso a la persona y dile quién recibirá la foto o voz. Si no hay permiso, no la compartas.
 
 **Haz esto:**
 
@@ -97,7 +97,7 @@ Una actividad puede tener una imagen y una explicación hablada o escrita. No de
 
 **Haz esto:**
 
-1. Dibuja dos formas de explicar el cuidado de un libro: un dibujo y una frase sencilla.
+1. Dibuja unas manos limpias sosteniendo un libro. Escribe debajo «Manos limpias» o copia dos palabras del ejemplo. Así hay una imagen y un texto.
 
    ```
    +-------------------------------------------+
@@ -119,7 +119,7 @@ Marca ✓ cuando cada afirmación sea verdadera para ti.
 - [ ] Elijo una forma de aprender.
 - [ ] Puedo respetar fotos de otros.
 - [ ] Puedo pedir ayuda.
-- [ ] Dibujo una idea que incluya a todos.
+- [ ] Puedo mostrar una idea con dibujos y palabras.
 
 Cuando todas las casillas tengan ✓, repasaste las ideas principales de esta hoja de trabajo.
 

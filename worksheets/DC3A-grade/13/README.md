@@ -10,20 +10,20 @@
 
 ## Archivos
 
-### Hoja 1 – Técnica
+### Técnica
 
-- **Usabilidad-Technical-Worksheet.html** — Abrir en el navegador e **imprimir**.
-- **Usabilidad-Technical-Worksheet.md** — Texto fuente para editar si hace falta.
-- **Usabilidad-Technical-Worksheet.pdf** — PDF listo para imprimir.
+- `Usabilidad-Technical-Worksheet.html` — Vista en navegador e impresión.
+- `Usabilidad-Technical-Worksheet.md` — Fuente editable del contenido.
+- `Usabilidad-Technical-Worksheet.pdf` — PDF tamaño carta listo para imprimir.
 
-### Hoja 2 – Social
+### Social
 
-- **Usabilidad-Social-Worksheet.html** — Abrir en el navegador e **imprimir**.
-- **Usabilidad-Social-Worksheet.md** — Texto fuente para editar si hace falta.
+- `Usabilidad-Social-Worksheet.html` — Vista en navegador e impresión.
+- `Usabilidad-Social-Worksheet.md` — Fuente editable del contenido.
 
 ## Objetivos de aprendizaje
 
-### Hoja técnica
+### Técnica
 
 - Reconozco un botón claro.
 - Sé qué es una prueba.
@@ -31,7 +31,7 @@
 - Sé que Deshacer ayuda.
 - Puedo sugerir una mejora.
 
-### Hoja social
+### Social
 
 - Sé que las personas usan distintas ayudas.
 - Puedo esperar con paciencia.

@@ -21,13 +21,13 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Una pantalla tiene botones que nos ayudan a hacer cosas. Un diseño para el usuario debe ser claro y fácil de usar.
+**Qué aprenderás:** Una pantalla puede tener botones para hacer acciones. Por ejemplo, Abrir muestra un archivo y Guardar conserva el trabajo. Un diseño para el usuario debe ser claro y fácil de usar.
 
 **Haz esto:**
 
 1. Encierra un botón útil para abrir: Abrir · Cerrar.
 
-2. Dibuja o escribe un botón que conoces.
+2. Dibuja un botón con una palabra que indique su acción.
 
    ```
    +-------------------------------------------+
@@ -39,7 +39,7 @@
 
 ## Parte 2 – Mira las etiquetas (unos 5 minutos)
 
-Las etiquetas nos dicen qué hace un botón. El botón Guardar conserva el dibujo.
+Las etiquetas nos dicen qué hace un botón. El botón Ayuda muestra instrucciones o una forma de pedir apoyo. El botón Guardar conserva el dibujo.
 
 **Haz esto:**
 
@@ -59,7 +59,7 @@ Un botón grande y claro puede ser más fácil de tocar. Las palabras y dibujos 
 
 **Haz esto:**
 
-1. Encierra lo más claro: Botón grande con nombre · Botón pequeño sin nombre.
+1. Encierra lo más claro: Botón pequeño sin nombre · Botón grande con nombre.
 
 2. Dibuja o escribe un botón grande de Ayuda.
 
@@ -73,13 +73,13 @@ Un botón grande y claro puede ser más fácil de tocar. Las palabras y dibujos 
 
 ## Parte 4 – Revisa el resultado (unos 5 minutos)
 
-Cuando guardamos un dibujo, buscamos un mensaje que diga que se guardó. Si no encontramos el mensaje, podemos pedir apoyo.
+En esta aplicación ficticia, al guardar un dibujo aparece el mensaje «Dibujo guardado». Si no encontramos el mensaje, podemos pedir apoyo.
 
 **Haz esto:**
 
 1. Encierra la acción útil: Tocar todo · Revisar el mensaje.
 
-2. Comenta o piensa: ¿A quién puedes pedir ayuda?
+2. Escribe a quién pedirías ayuda si no aparece ese mensaje.
 
    _________________________
 
@@ -101,7 +101,7 @@ Un buen diseño pone el dibujo en un lugar grande y los botones donde se pueden 
    +-------------------------------------------+
    ```
 
-2. Encierra cómo revisar: Buscar los botones · Esconderlos.
+2. Encierra qué comprueba que tu diseño se entiende: Los botones tienen nombres claros · Los botones no tienen nombre.
 
 ---
 
@@ -109,7 +109,7 @@ Un buen diseño pone el dibujo en un lugar grande y los botones donde se pueden 
 
 Marca ✓ cuando cada afirmación sea verdadera para ti.
 
-- [ ] Puedo mirar una pantalla.
+- [ ] Puedo identificar una etiqueta clara.
 - [ ] Puedo reconocer un botón.
 - [ ] Puedo elegir una acción.
 - [ ] Puedo revisar el mensaje.

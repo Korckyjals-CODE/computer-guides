@@ -1,12 +1,12 @@
 # Metadatos: Hoja de trabajo social
 
-**DC3A · Hoja de trabajo · Unos 25 minutos**  
+**DC3A · Hoja de trabajo · Unos 25 minutos**<br>
 *Trabaja con bolígrafo y papel. Puedes usar colores si quieres. No necesitas computadora ni internet.*
 
 ---
 
-**Nombre:** _________________________  
-**Grado o grupo:** _________________________  
+**Nombre:** _________________________<br>
+**Grado o grupo:** _________________________<br>
 **Fecha:** _________________________
 
 ---
@@ -21,11 +21,11 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Los **metadatos** pueden incluir **datos personales**, por ejemplo, información sobre dónde se tomó una foto.
+**Qué aprenderás:** Los **metadatos** son detalles guardados con un archivo. Pueden incluir **datos personales**, por ejemplo, información sobre dónde se tomó una foto.
 
 **Haz esto:**
 
-1. Nombra un dato que es mejor mantener privado.
+1. Nombra un tipo de dato que es mejor mantener privado, sin escribir un dato real.
 
 _________________________
 
@@ -99,10 +99,13 @@ _________________________
 
 Algunos metadatos muestran información personal. Antes de compartir, es importante revisar qué información contiene el archivo.
 
-**Haz esto:** Dibuja una ficha con un dato que puedes compartir y otro que debes cuidar.
+**Haz esto:** Dibuja una ficha ficticia de una foto. Escribe «Jardín» como tema y «ubicación de casa» como tipo de dato privado, sin escribir una dirección real.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Marca el dato privado.

@@ -39,7 +39,7 @@
 
 ## Parte 2 – Usa etiquetas (unos 5 minutos)
 
-Una etiqueta puede ser un dibujo o palabra. Nos dice qué hay en una caja o carpeta.
+Una etiqueta puede ser un dibujo o una palabra. Nos dice qué hay en una caja o carpeta digital.
 
 **Haz esto:**
 
@@ -47,7 +47,7 @@ Una etiqueta puede ser un dibujo o palabra. Nos dice qué hay en una caja o carp
 
    | Contenido | Etiqueta |
    | --- | --- |
-   | Dibujos | Imagen · Sonidos |
+   | Dibujos | Sonidos · Dibujos |
    | Lápices | Zapato · Lápiz |
    | Libros | Libro · Pelota |
 
@@ -55,13 +55,13 @@ Una etiqueta puede ser un dibujo o palabra. Nos dice qué hay en una caja o carp
 
 ## Parte 3 – Respeta el trabajo (unos 5 minutos)
 
-Antes de mover o borrar un archivo de otro compañero, pregunta. Puede necesitarlo en ese lugar.
+Antes de mover o borrar un archivo de otro compañero, consulta a un adulto de confianza y pide permiso. Puede necesitarlo en ese lugar.
 
 **Haz esto:**
 
 1. Encierra la acción amable: Borrar · Pedir permiso.
 
-2. Dibuja o escribe cómo puedes preguntar.
+2. Escribe o dibuja una forma de preguntar antes de mover su archivo.
 
    ```
    +-------------------------------------------+
@@ -73,13 +73,13 @@ Antes de mover o borrar un archivo de otro compañero, pregunta. Puede necesitar
 
 ## Parte 4 – Ayuda a encontrar (unos 5 minutos)
 
-Si un amigo no encuentra un dibujo, podemos mirar las carpetas con él y mostrar una etiqueta.
+Si un amigo no encuentra un dibujo, puedes ofrecer ayuda. Miren juntos las carpetas que tiene permiso de usar y sus etiquetas.
 
 **Haz esto:**
 
 1. Encierra la mejor respuesta: Mostrar con calma · Burlarse.
 
-2. Comenta o piensa: ¿Qué puedes hacer si no sabes dónde está?
+2. Escribe qué harías si no sabes dónde está el dibujo.
 
    _________________________
 
@@ -91,7 +91,7 @@ Una manera justa de organizar ayuda a todos. Usa grupos que todos puedan entende
 
 **Haz esto:**
 
-1. Dibuja dos cajas con etiquetas, una para lápices y otra para papel.
+1. Dibuja dos carpetas compartidas de ejemplo, una para Dibujos y otra para Tareas. Añade una etiqueta clara para cada una.
 
    ```
    +-------------------------------------------+
@@ -109,7 +109,7 @@ Una manera justa de organizar ayuda a todos. Usa grupos que todos puedan entende
 
 Marca ✓ cuando cada afirmación sea verdadera para ti.
 
-- [ ] Puedo compartir materiales.
+- [ ] Puedo identificar una forma clara de organizar materiales.
 - [ ] Puedo usar etiquetas.
 - [ ] Puedo respetar el trabajo de otros.
 - [ ] Puedo pedir permiso.

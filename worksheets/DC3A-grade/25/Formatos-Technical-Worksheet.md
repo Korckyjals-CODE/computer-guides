@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Un **formato** indica cómo se guarda el contenido de un archivo. Podemos elegir formatos para ver imágenes, leer documentos o reproducir videos.
+**Qué aprenderás:** Un **formato** indica cómo se guarda el contenido de un archivo. Por ejemplo, .jpg suele guardar una imagen y .txt texto. Podemos elegir formatos para imágenes, texto o video.
 
 **Haz esto:**
 
@@ -31,17 +31,17 @@
 
 ## Parte 2 – Formatos y contenido (unos 5 minutos)
 
-JPG y PNG pueden guardar imágenes. TXT guarda texto sencillo. MP4 puede guardar video. La extensión al final del nombre da una pista del formato.
+JPG y PNG pueden guardar imágenes. TXT guarda texto sencillo. MP4 puede guardar video. La **extensión** está después del último punto del nombre y da una pista del formato.
 
 | Archivo | Contenido |
 | --- | --- |
-| Mapa.png | _____ |
-| Horario.txt | _____ |
-| Viaje.mp4 | _____ |
+| Mapa.png | Imagen · Video |
+| Horario.txt | Video · Texto |
+| Viaje.mp4 | Video · Texto |
 
 **Haz esto:**
 
-1. Escribe Imagen, Texto o Video en cada fila.
+1. Encierra el contenido en cada fila.
 
 ---
 
@@ -69,9 +69,7 @@ Un archivo con extensión conocida aún puede necesitar un programa compatible. 
 
 1. Encierra una acción segura: pedir ayuda para abrirlo · borrar el archivo.
 
-2. ¿Qué parte de su nombre indica el formato?
-
-   _________________________
+2. Encierra la extensión de Mapa.png: Mapa · .png.
 
 ---
 
@@ -81,7 +79,7 @@ Una etiqueta con nombre y extensión ayuda a encontrar un archivo y distinguir s
 
 **Haz esto:**
 
-1. Dibuja dos tarjetas de archivo: una lista llamada Tareas.txt y una foto llamada Patio.jpg.
+1. Dibuja rayas de texto en una tarjeta y copia Tareas.txt. Dibuja un patio en la otra y copia Patio.jpg.
 
    ```
    +-------------------------------------+

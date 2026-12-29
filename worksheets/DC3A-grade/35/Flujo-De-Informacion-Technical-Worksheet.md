@@ -31,7 +31,7 @@
 
 ## Parte 2 – Reconoce las partes (unos 5 minutos)
 
-El **emisor** envía; el **mensaje** contiene información; el **receptor** recibe.
+El **emisor** es quien envía; el **mensaje** es la información que envía; el **receptor** es quien la recibe.
 
 | Ejemplo | Parte |
 | --- | --- |
@@ -41,7 +41,7 @@ El **emisor** envía; el **mensaje** contiene información; el **receptor** reci
 
 **Haz esto:**
 
-1. Escribe Emisor, Mensaje o Receptor.
+1. Escribe E = emisor, M = mensaje o R = receptor.
 
 ---
 
@@ -59,7 +59,7 @@ Un aviso sale, llega y se confirma. La confirmación indica que se recibió.
 
 ## Parte 4 – Comprueba la llegada (unos 5 minutos)
 
-Si falla la conexión, un aviso puede no llegar. Revisa si aparece confirmación.
+Si falla la conexión, un aviso puede no llegar. Revisa si aparece confirmación. Si hay error, revisa la conexión o pide ayuda antes de enviar otra vez.
 
 **Haz esto:**
 

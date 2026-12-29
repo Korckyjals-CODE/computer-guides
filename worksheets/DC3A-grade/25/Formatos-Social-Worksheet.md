@@ -37,12 +37,12 @@ Si una foto es muy pequeña, se puede preparar una imagen clara. Si una persona 
 
 | Necesidad | Ayuda |
 | --- | --- |
-| No distingue los detalles del dibujo | _____ |
-| No puede escuchar la invitación | _____ |
+| No distingue los detalles del dibujo | Imagen clara · Imagen borrosa |
+| No puede escuchar la invitación | Audio solo · Texto escrito |
 
 **Haz esto:**
 
-1. Relaciona cada necesidad con una ayuda: imagen clara o texto escrito.
+1. Encierra una ayuda en cada fila.
 
 ---
 
@@ -56,9 +56,7 @@ Antes de compartir una foto, revisa si aparecen datos personales o personas que 
 
 1. Encierra qué conviene compartir: dibujo del mural sin personas · foto con personas sin permiso.
 
-2. Explica por qué elegiste esa opción.
-
-   _________________________
+2. Encierra por qué: muestra el mural sin exponer personas · permite mostrar personas sin permiso.
 
 ---
 
@@ -86,7 +84,7 @@ Un aviso escrito y una imagen pueden comunicar la misma idea. Así las personas 
 
 **Haz esto:**
 
-1. Dibuja un aviso de traer lápiz: una versión con palabras y otra con un dibujo.
+1. En un espacio escribe o copia «Trae un lápiz». En el otro dibuja un lápiz.
 
    ```
    +-------------------------------------+
@@ -96,9 +94,7 @@ Un aviso escrito y una imagen pueden comunicar la misma idea. Así las personas 
    +-------------------------------------+
    ```
 
-2. Explica cómo los dos avisos comunican lo mismo.
-
-   _________________________
+2. Encierra qué piden los dos avisos: traer un lápiz · traer una silla.
 
 ---
 

@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** La **descomposición** consiste en dividir una tarea grande en partes pequeñas. Así podemos revisar cada parte.
+**Qué aprenderás:** La **descomposición** consiste en dividir una tarea grande en partes pequeñas. Así podemos revisar cada parte. En informática dividimos una tarea, como crear y guardar un dibujo, en pasos.
 
 **Haz esto:**
 
@@ -41,7 +41,7 @@ Para hacer un dibujo, necesitamos primero decidir qué hacer, luego dibujar y re
 
 **Haz esto:**
 
-1. Numera las acciones: revisar dibujo, decidir tema, dibujar.
+1. Escribe 1, 2 y 3 junto a las acciones: ___ revisar el dibujo; ___ decidir el tema; ___ dibujar.
 
 ---
 
@@ -71,7 +71,7 @@ Una tarea grande se puede representar en varias cajas, cada una con una acción 
 
 **Haz esto:**
 
-1. Dibuja tres cajas para preparar una mochila: revisar horario, reunir objetos y comprobar que están dentro.
+1. Dibuja tres cajas para preparar un dibujo digital: elegir qué dibujar, dibujar y comprobar que está listo. Une las cajas con flechas.
 
    ```
    +-------------------------------------------+

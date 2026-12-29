@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Un proceso puede ayudar a muchas personas. Una mejora debe facilitar el trabajo sin tratar mal a otros.
+**Qué aprenderás:** Un **proceso** es una serie de pasos. Puede ayudar a muchas personas. Una mejora debe facilitar el trabajo sin tratar mal a otros.
 
 **Haz esto:**
 
@@ -57,11 +57,11 @@ Las personas pueden necesitar ayuda diferente. Antes de cambiar una regla, escuc
 
 ## Parte 3 – Respeta turnos (unos 5 minutos)
 
-Un proceso para compartir lápices puede incluir una regla para que todos tengan oportunidad.
+Un proceso para compartir materiales de informática puede incluir una regla para que todos tengan oportunidad.
 
 **Haz esto:**
 
-1. Dos personas quieren el mismo lápiz. Encierra la opción justa: tomar turnos · arrebatárselo.
+1. Dos personas quieren usar el mismo ratón. Encierra la opción justa: tomar turnos · arrebatárselo.
 
 2. Escribe o dibuja una señal de turno.
 
@@ -93,7 +93,7 @@ Un buen proceso incluye ayuda, reglas claras y respeto. No necesitas escribir no
 
 **Haz esto:**
 
-1. Dibuja dos personas que comparten una caja de materiales. Agrega una señal de turno y una manera de pedir ayuda.
+1. Dibuja dos personas que comparten una computadora. Agrega una señal de turno y una manera de pedir ayuda.
 
    ```
    +-------------------------------------------+

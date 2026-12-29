@@ -39,7 +39,7 @@ Las personas pueden necesitar ayudas diferentes. Preguntar antes de decidir perm
 
 1. Encierra qué conviene hacer primero: escuchar a ambos · escoger sin escuchar.
 
-2. Escribe una pregunta amable para el grupo.
+2. Copia o completa: «¿Qué señal te ayuda más?».
 
    _________________________
 
@@ -51,13 +51,13 @@ Una solución puede combinar dibujos, palabras e instrucciones sencillas. Así m
 
 | Necesidad | Ayuda |
 | --- | --- |
-| Le cuesta leer letras pequeñas | _____ |
-| Lee pocas palabras | _____ |
-| Necesita terminar con calma | _____ |
+| Le cuesta leer letras pequeñas | Letras grandes · Letras pequeñas |
+| Lee pocas palabras | Muchas palabras · Dibujos |
+| Necesita terminar con calma | Más tiempo · Menos tiempo |
 
 **Haz esto:**
 
-1. Relaciona cada necesidad con una ayuda: letras grandes, dibujos, más tiempo.
+1. Encierra la ayuda más adecuada en cada fila.
 
 ---
 
@@ -69,7 +69,7 @@ Un comentario respetuoso explica qué resulta difícil y propone una mejora. No 
 
 1. Encierra el comentario útil: “Hagamos la señal más grande” · “Tu idea no sirve”.
 
-2. Escribe otra frase amable que ayude a mejorar.
+2. Copia o completa: «Podemos añadir un dibujo».
 
    _________________________
 
@@ -77,11 +77,11 @@ Un comentario respetuoso explica qué resulta difícil y propone una mejora. No 
 
 ## Parte 5 – Dibuja una idea para todos (unos 5 minutos)
 
-Una solución respetuosa se puede mostrar al grupo y cambiar con sus comentarios. Cada persona debe poder decir qué necesita.
+Una solución respetuosa se puede mostrar al grupo y cambiar con sus comentarios. Cada persona puede decir qué necesita si quiere; escucha con respeto.
 
 **Haz esto:**
 
-1. Dibuja una señal para guardar materiales que combine una palabra grande y un dibujo.
+1. Dibuja una señal para guardar lápices. Dibuja un lápiz y escribe «LÁPICES» en letras grandes.
 
    ```
    +-------------------------------------+

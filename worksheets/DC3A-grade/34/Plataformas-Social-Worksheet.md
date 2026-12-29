@@ -31,7 +31,7 @@
 
 ## Parte 2 – Cuida la información (unos 5 minutos)
 
-Los avisos y tareas pueden compartirse según las reglas del grupo. Los datos privados se cuidan.
+Los avisos y tareas pueden compartirse según las reglas del grupo. Los datos privados se cuidan. No compartas contraseñas. No reenvíes mensajes privados ni fotos ajenas sin permiso de quien los hizo y de las personas que aparecen o están afectadas.
 
 | Dato ficticio | Acción |
 | --- | --- |
@@ -41,7 +41,7 @@ Los avisos y tareas pueden compartirse según las reglas del grupo. Los datos pr
 
 **Haz esto:**
 
-1. Escribe Compartir en el grupo autorizado o Mantener privado.
+1. Escribe G = compartir en el grupo autorizado o P = mantener privado.
 
 ---
 
@@ -79,7 +79,7 @@ Un aviso claro usa letras legibles y un mensaje breve.
 
 **Haz esto:**
 
-1. Dibuja un aviso de tarea con fecha y una forma de pedir ayuda.
+1. Dibuja un aviso ficticio: “Leer el jueves”. Añade una señal o frase para pedir ayuda al docente.
 
    ```
    +-------------------------------------+
@@ -89,7 +89,7 @@ Un aviso claro usa letras legibles y un mensaje breve.
    +-------------------------------------+
    ```
 
-2. Marca la fecha.
+2. Marca el día de la semana.
 
 ---
 

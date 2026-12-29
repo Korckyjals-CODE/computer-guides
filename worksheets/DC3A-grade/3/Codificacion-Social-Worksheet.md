@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** A veces usamos señales para informar algo. La clave ayuda a conocer su significado. Una señal clara ayuda a otras personas a entender el mensaje.
+**Qué aprenderás:** La codificación usa símbolos para representar mensajes, en papel o en una computadora. La clave explica cada símbolo. Una señal clara ayuda a otras personas a entender el mensaje.
 
 **Haz esto:**
 
@@ -59,9 +59,9 @@ No todos entendemos un símbolo sin explicación. Podemos usar una palabra, un d
 
 **Haz esto:**
 
-1. Encierra lo que ayuda: Reír de quien no entiende · Explicar el símbolo.
+1. Encierra lo que ayuda: Burlarse de quien no entiende · Explicar el símbolo.
 
-2. Dibuja un aviso con dos señales diferentes.
+2. Dibuja una señal que diga «espera tu turno». Escribe una palabra o añade un dibujo que aclare su significado.
 
    ```
    +-------------------------------------------+
@@ -73,13 +73,13 @@ No todos entendemos un símbolo sin explicación. Podemos usar una palabra, un d
 
 ## Parte 4 – Cuida información (unos 5 minutos)
 
-Un código público no vuelve privada una contraseña. No mostramos contraseñas ni datos de otras personas sin permiso.
+Un código con una clave conocida no mantiene los datos en secreto. No mostramos contraseñas. Para compartir datos de otras personas, consulta a un adulto de confianza y respeta el permiso.
 
 **Haz esto:**
 
 1. Encierra lo adecuado: Mostrar una contraseña · Compartir un aviso de materiales sin datos privados.
 
-2. Comenta o piensa: ¿qué puedes hacer si te piden un dato privado?
+2. Escribe qué harías si una persona desconocida te pide un dato privado.
 
    _________________________
 
@@ -91,7 +91,7 @@ Una señal útil tiene un significado claro. Piensa en un aviso para dejar limpi
 
 **Haz esto:**
 
-1. Dibuja dos avisos con un símbolo explicado para cada regla.
+1. Dibuja dos avisos distintos: escritorio limpio y prestar por turnos. Añade una palabra o un dibujo para aclarar cada aviso.
 
    ```
    +-------------------------------------------+

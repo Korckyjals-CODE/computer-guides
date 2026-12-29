@@ -31,7 +31,7 @@
 
 ## Parte 2 – Reconoce funciones (unos 5 minutos)
 
-Un tablero digital muestra tareas; un documento compartido contiene texto; un chat permite enviar mensajes.
+Un **tablero digital** muestra tareas; un **documento compartido** contiene texto; un **chat** permite enviar mensajes.
 
 | Acción | Herramienta |
 | --- | --- |
@@ -41,13 +41,13 @@ Un tablero digital muestra tareas; un documento compartido contiene texto; un ch
 
 **Haz esto:**
 
-1. Escribe Tablero, Documento o Chat.
+1. Escribe T = tablero, D = documento o C = chat.
 
 ---
 
 ## Parte 3 – Comprueba un cambio (unos 5 minutos)
 
-Si la herramienta tiene historial de versiones, guardar un cambio puede registrar una versión. Un aviso de recibido no significa que otra persona comprendió el cambio.
+Un **historial de versiones** guarda distintas versiones de un documento y permite ver qué cambió. Un aviso de recibido no significa que otra persona comprendió el cambio.
 
 **Haz esto:**
 
@@ -61,7 +61,7 @@ Si la herramienta tiene historial de versiones, guardar un cambio puede registra
 
 ## Parte 4 – Respeta los permisos (unos 5 minutos)
 
-Un permiso indica qué puede hacer una persona. Si solo tiene permiso para leer, no debe modificar el documento.
+Un **permiso** indica qué puede hacer una persona. Si solo tiene permiso para leer, no debe modificar el documento.
 
 **Haz esto:**
 
@@ -75,11 +75,11 @@ Un permiso indica qué puede hacer una persona. Si solo tiene permiso para leer,
 
 ## Parte 5 – Dibuja una lista de tareas (unos 5 minutos)
 
-Una lista permite registrar la tarea, responsable y estado.
+Una lista permite registrar la tarea, quién la hace (responsable) y si está pendiente o terminada (estado).
 
 **Haz esto:**
 
-1. Dibuja una lista con dos tareas ficticias, un responsable ficticio (nombre inventado o rol) por tarea y el estado.
+1. Dibuja una lista de dos tareas: revisar texto y preparar aviso. Escribe quién las hace (puede ser un rol como “editor”). Pon “Terminada” junto a revisar texto y “Pendiente” junto a preparar aviso.
 
    ```
    +-------------------------------------+

@@ -12,7 +12,7 @@
 - Puedo dibujar un escenario.
 
 ### Social
-- Puedo escuchar lo que pasa.
+- Puedo reconocer una situación compartida.
 - Puedo elegir una respuesta amable.
 - Puedo pedir permiso.
 - Puedo cuidar información privada.

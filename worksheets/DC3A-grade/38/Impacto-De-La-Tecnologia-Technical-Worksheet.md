@@ -31,7 +31,7 @@
 
 ## Parte 2 – Relaciona herramienta y tarea (unos 5 minutos)
 
-Cada herramienta cumple una función. Podemos comparar para qué sirve.
+Cada herramienta cumple una función. Un **editor de texto** sirve para escribir y cambiar palabras. Podemos comparar para qué sirve.
 
 | Herramienta | Tarea |
 | --- | --- |
@@ -51,7 +51,7 @@ En un ejemplo imaginario, ordenar una lista a mano tarda 8 minutos y con una her
 
 **Haz esto:**
 
-1. ¿Cuántos minutos se ahorran?
+1. ¿Cuántos minutos se ahorran? Resta 8 − 5. Puedes hacer ocho marcas y tachar cinco.
 
    _________________________
 
@@ -61,7 +61,7 @@ En un ejemplo imaginario, ordenar una lista a mano tarda 8 minutos y con una her
 
 ## Parte 4 – Reconoce límites (unos 5 minutos)
 
-Una computadora puede ayudar a guardar una tarea, pero debemos revisar que el archivo correcto se guardó.
+Una computadora puede ayudar a guardar una tarea, pero debemos revisar el nombre y que al abrirlo aparezca el trabajo esperado.
 
 **Haz esto:**
 

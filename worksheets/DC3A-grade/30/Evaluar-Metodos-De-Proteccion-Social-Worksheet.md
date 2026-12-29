@@ -35,13 +35,13 @@ Una medida puede proteger la información y facilitar que una persona reciba ayu
 
 | Situación | Ayuda |
 | --- | --- |
-| Perdí un dibujo guardado | _____ |
-| Voy a usar el archivo de otra persona | _____ |
-| No entiendo un mensaje inesperado | _____ |
+| Perdí un dibujo guardado | Usar una copia · Pedir permiso |
+| Voy a usar el archivo de otra persona | Usar una copia · Pedir permiso |
+| No entiendo un mensaje inesperado | Pedir ayuda · Usar una copia |
 
 **Haz esto:**
 
-1. Relaciona cada situación con una ayuda: pedir permiso, pedir ayuda, usar una copia.
+1. Encierra la ayuda adecuada por fila.
 
 ---
 
@@ -55,7 +55,7 @@ Si alguien tiene dificultad para acceder a un trabajo autorizado, se puede pedir
 
 1. Encierra una buena acción: prestarle tu contraseña · pedir ayuda al encargado.
 
-2. Escribe una frase respetuosa para pedir ayuda.
+2. Copia o completa: «¿Me ayuda a abrir el archivo autorizado?».
 
    _________________________
 
@@ -85,7 +85,7 @@ Una medida responsable debe ser comprensible para las personas que la usan. Un a
 
 **Haz esto:**
 
-1. Dibuja un cartel con dos símbolos: pedir permiso y avisar a una persona responsable.
+1. Dibuja dos símbolos en un cartel: una mano levantada para pedir permiso y una persona hablando con un adulto para avisar.
 
    ```
    +-------------------------------------+
@@ -95,7 +95,7 @@ Una medida responsable debe ser comprensible para las personas que la usan. Un a
    +-------------------------------------+
    ```
 
-2. Escribe una regla que acompañe uno de los símbolos.
+2. Copia una regla: «Pide permiso» o «Pide ayuda».
 
    _________________________
 
@@ -109,7 +109,7 @@ Marca ✓ cuando cada afirmación sea verdadera para ti.
 - [ ] Puedo pedir permiso.
 - [ ] No comparto contraseñas.
 - [ ] Aviso cuando algo no funciona.
-- [ ] Puedo explicar una regla de cuidado.
+- [ ] Puedo reconocer y representar una regla de cuidado.
 
 Cuando todas las casillas tengan ✓, repasaste las ideas principales de esta hoja de trabajo.
 

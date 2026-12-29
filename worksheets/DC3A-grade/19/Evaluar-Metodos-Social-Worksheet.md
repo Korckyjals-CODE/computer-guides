@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Cuando compartimos una computadora, podemos probar una manera de trabajar y ver si ayuda a todos.
+**Qué aprenderás:** Un **método** es una manera de hacer algo. Cuando compartimos una computadora, podemos comparar métodos y ver cuál ayuda a ambos.
 
 **Haz esto:**
 
@@ -51,7 +51,7 @@ Un compañero quiere usar el equipo. Podemos escuchar su idea antes de decidir. 
 
 ## Parte 3 – Mira si funcionó (unos 5 minutos)
 
-Un acuerdo funciona si las personas pueden participar. Si alguien necesita ayuda, pueden pensar otra manera.
+Un acuerdo funciona si las dos personas tienen oportunidad de participar. Si alguien necesita ayuda, pueden pensar otra manera.
 
 **Haz esto:**
 

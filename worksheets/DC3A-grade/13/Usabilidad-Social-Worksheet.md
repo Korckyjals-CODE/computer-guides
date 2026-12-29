@@ -1,12 +1,12 @@
 # Usabilidad: Hoja de trabajo social
 
-**DC3A · Hoja de trabajo · Unos 25 minutos**  
+**DC3A · Hoja de trabajo · Unos 25 minutos**<br>
 *Trabaja con bolígrafo y papel. Puedes usar colores si quieres. No necesitas computadora ni internet.*
 
 ---
 
-**Nombre:** _________________________  
-**Grado o grupo:** _________________________  
+**Nombre:** _________________________<br>
+**Grado o grupo:** _________________________<br>
 **Fecha:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Las **pantallas claras** pueden ayudar a personas que necesitan más tiempo, texto grande o instrucciones sencillas.
+**Qué aprenderás:** La **usabilidad** es la facilidad con que una persona usa una pantalla. Las **pantallas claras** pueden ayudar a personas que necesitan más tiempo, texto grande o instrucciones sencillas.
 
 **Haz esto:**
 
@@ -37,7 +37,7 @@ _________________________
 
 No todas las personas manejan el ratón o leen del mismo modo.
 
-**Escenario de la vida real:** En la biblioteca, Sofía usa el **teclado** para pasar de un botón a otro. Su compañero prefiere el ratón.
+**Escenario de la vida real:** En la biblioteca, Sofía pulsa la tecla Tab para pasar de un botón a otro. Su compañero prefiere el ratón.
 
 **Comenta con un compañero o reflexiona por escrito:** ¿Por qué conviene permitir ambas formas?
 
@@ -63,7 +63,7 @@ Preguntar antes de ayudar permite que una persona siga tomando sus propias decis
 
 _________________________
 
-**Banco de palabras:** **Paciencia** · Ayuda · Elección
+**Banco de palabras:** Paciencia · Ayuda · Elección
 
 **Haz esto:** Completa cada fila con una palabra del banco.
 
@@ -102,10 +102,13 @@ Una pantalla debe ser fácil de entender para distintas personas. Escuchar a qui
 **Haz esto:** Dibuja un botón con una palabra y un símbolo fáciles de reconocer.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
-Señala una mejora que ayude a otros.
+Marca el nombre o el símbolo que ayuda a reconocer el botón.
 
 _________________________
 

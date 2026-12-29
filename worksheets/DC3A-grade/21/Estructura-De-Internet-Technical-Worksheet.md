@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** **Internet** une muchas redes de computadoras. Permite enviar y recibir mensajes.
+**Qué aprenderás:** **Internet** une muchas redes, es decir, grupos de equipos conectados. Permite enviar y recibir mensajes.
 
 **Haz esto:**
 
@@ -51,7 +51,7 @@ Una conexión permite que dos equipos compartan información. Las líneas de un 
    +-------------------------------------------+
    ```
 
-2. Dibuja una flecha hacia la computadora que recibe.
+2. En tu dibujo, señala la computadora de la izquierda como la que envía. Dibuja una flecha hacia la de la derecha, que recibe.
 
 ---
 
@@ -61,7 +61,7 @@ Un mensaje puede ser una palabra o un dibujo. Un equipo envía y otro recibe.
 
 **Haz esto:**
 
-1. Dibuja dos equipos. Pon la misma estrella en los dos para mostrar el mensaje.
+1. Dibuja dos pantallas. Pon la misma estrella en ambas para mostrar que llegó el mensaje.
 
    ```
    +-------------------------------------------+
@@ -79,7 +79,7 @@ Los equipos pueden tener más de un camino entre ellos. Si un camino falla, otro
 
 **Haz esto:**
 
-1. Dibuja tres puntos A, B y C. Une A con B, B con C y A con C.
+1. Dibuja tres puntos: A a la izquierda, B a la derecha y C abajo. Une A con B, A con C y C con B.
 
    ```
    +-------------------------------------------+
@@ -87,7 +87,7 @@ Los equipos pueden tener más de un camino entre ellos. Si un camino falla, otro
    +-------------------------------------------+
    ```
 
-2. Tacha la línea A–B y traza el camino A–C–B.
+2. Tacha la línea A–B: ese camino falló. Marca con flechas otro camino para ir de A a B pasando por C.
 
 ---
 

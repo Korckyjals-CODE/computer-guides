@@ -1,12 +1,12 @@
 # Sistemas de Archivos: Hoja de trabajo social
 
-**DC3A · Hoja de trabajo · Unos 25 minutos**  
+**DC3A · Hoja de trabajo · Unos 25 minutos**<br>
 *Trabaja con bolígrafo y papel. Puedes usar colores si quieres. No necesitas computadora ni internet.*
 
 ---
 
-**Nombre:** _________________________  
-**Grado o grupo:** _________________________  
+**Nombre:** _________________________<br>
+**Grado o grupo:** _________________________<br>
 **Fecha:** _________________________
 
 ---
@@ -49,7 +49,7 @@ _________________________
 |---|---|
 | Preguntar antes de editar | Sí · No |
 | Borrar el dibujo ajeno | Sí · No |
-| Cerrar un archivo que no te pertenece | Sí · No |
+| Cerrar sin cambiar un archivo abierto por error y avisar al docente | Sí · No |
 
 ---
 
@@ -102,10 +102,13 @@ Separar los archivos personales de los compartidos ayuda a cuidar el trabajo de 
 **Haz esto:** Dibuja dos carpetas: una compartida y una personal.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
-Marca cuál debes abrir solo con permiso.
+Marca la carpeta personal. Si no tienes permiso para abrir cualquier carpeta, pregunta primero.
 
 _________________________
 

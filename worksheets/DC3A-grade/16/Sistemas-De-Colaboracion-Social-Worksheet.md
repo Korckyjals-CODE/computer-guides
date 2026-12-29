@@ -1,12 +1,12 @@
 # Sistemas de Colaboración: Hoja de trabajo social
 
-**DC3A · Hoja de trabajo · Unos 25 minutos**  
+**DC3A · Hoja de trabajo · Unos 25 minutos**<br>
 *Trabaja con bolígrafo y papel. Puedes usar colores si quieres. No necesitas computadora ni internet.*
 
 ---
 
-**Nombre:** _________________________  
-**Grado o grupo:** _________________________  
+**Nombre:** _________________________<br>
+**Grado o grupo:** _________________________<br>
 **Fecha:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Los sistemas de colaboración también afectan a las **personas**: la confianza, la inclusión y el ritmo del equipo. Aprenderás hábitos justos para usarlos juntos.
+**Qué aprenderás:** Un **sistema de colaboración** reúne herramientas y acuerdos para trabajar en equipo. También afecta a las **personas**: la confianza, la inclusión y el ritmo del equipo. Aprenderás hábitos justos para usarlos juntos.
 
 **Haz esto:**
 
@@ -35,7 +35,7 @@
 
 ## Parte 2 – Confianza y transparencia (unos 5 minutos)
 
-La **transparencia** (ver avances y comentarios) genera confianza. Ocultar cambios o criticar en privado daña al equipo.
+La **transparencia** consiste en informar avances y cambios a quienes corresponde. Ocultar cambios importantes o atacar a un compañero puede dañar la confianza. Los asuntos privados se tratan con respeto y solo con quien corresponde.
 
 **Escenario de la vida real:** Un integrante cambia el tema del proyecto sin avisar en el canal compartido.
 
@@ -50,13 +50,13 @@ _________________________________________
 | Anotar decisiones en el documento | Sí · No |
 | Borrar el trabajo de otro sin explicar | Sí · No |
 | Avisar un retraso en el tablero | Sí · No |
-| Criticar a alguien solo en un chat privado | Sí · No |
+| Insultar a alguien en un chat privado | Sí · No |
 
 ---
 
 ## Parte 3 – Inclusión y acceso (unos 5 minutos)
 
-Un sistema inclusivo considera **idioma**, **horario** y **acceso a internet**. Si solo se usa un canal difícil, algunas voces quedan fuera.
+La **inclusión** permite que las personas participen. Un sistema inclusivo considera **idioma**, **horario** y **acceso a internet**. Si solo se usa un canal difícil, algunas voces quedan fuera.
 
 **Escenario de la vida real:** Las reuniones son solo en videollamada a las 8 p. m. y dos estudiantes no tienen datos.
 
@@ -78,7 +78,7 @@ _________________________________________
 
 ## Parte 4 – Ritmo humano del equipo (unos 5 minutos)
 
-Los sistemas pueden crear **urgencia falsa**. Acuerdos claros sobre tiempos de respuesta y tono respetuoso protegen el bienestar.
+Los sistemas pueden crear **la sensación de que todo es urgente**. Acuerdos claros sobre tiempos de respuesta y tono respetuoso protegen el bienestar.
 
 **Escenario de la vida real:** El chat del grupo exige respuestas “ya” a cualquier hora, incluso de madrugada.
 
@@ -103,7 +103,10 @@ Un **acuerdo del equipo** resume confianza, inclusión y tiempos de respuesta pa
 **Haz esto:** Dibuja un cartel con tres reglas humanas para el sistema.
 
 ```
-(Dibuja aquí)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Escribe la regla más importante.
@@ -118,7 +121,7 @@ _________________________
 
 - [ ] Cuido la **confianza** y la transparencia.
 - [ ] Pienso en la **inclusión** y el acceso.
-- [ ] Propongo un **ritmo** humano.
+- [ ] Puedo proponer horarios de respuesta respetuosos.
 - [ ] Sé redactar un **acuerdo** del equipo.
 - [ ] Puedo dibujar reglas claras.
 

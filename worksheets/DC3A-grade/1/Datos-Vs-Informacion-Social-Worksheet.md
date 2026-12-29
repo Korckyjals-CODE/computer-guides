@@ -21,13 +21,13 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Los **datos** nos ayudan a decidir. Una lista de colores favoritos puede ayudar a escoger materiales. No hace falta mostrar datos privados de las personas.
+**Qué aprenderás:** Los **datos** son valores que anotamos. La información es lo que entendemos al leerlos. Una lista de colores favoritos puede ayudar a escoger materiales. No hace falta mostrar datos privados de las personas.
 
 **Haz esto:**
 
 1. Encierra un dato útil para elegir color: Color favorito · Contraseña.
 
-2. Dibuja o escribe un color que te gusta.
+2. Dibuja o escribe un color que podría aparecer en una encuesta ficticia.
 
    ```
    +-------------------------------------------+
@@ -45,11 +45,11 @@ En una actividad ficticia, tres personas escogen azul y dos escogen rojo.
 
 1. Completa la tabla.
 
-   | Color | Cantidad |
+   | Dato | Respuesta |
    | --- | --- |
    | Azul | _____ |
    | Rojo | _____ |
-   | Color con más votos | _____ |
+   | Color ganador | _____ |
 
 ---
 
@@ -63,9 +63,9 @@ No debemos mostrar contraseñas ni datos personales de otras personas. Podemos c
 
    | Situación | Respuesta |
    | --- | --- |
-   | Quieren mi contraseña | Pedir apoyo · Mostrarla |
+   | Quieren mi contraseña | Mostrarla · No darla y pedir ayuda |
    | Quieren ver cuántos prefieren azul | Contar votos · Mostrar contraseñas |
-   | Piden foto de un amigo | Tomarla sin permiso · Pedir permiso |
+   | Piden foto de un amigo | Pedir permiso y respetar la respuesta · Tomarla sin permiso |
 
 ---
 
@@ -77,7 +77,7 @@ Si no sabemos un dato, preguntamos o decimos que falta. No debemos escribir una 
 
 1. Encierra qué decir: «No lo sé aún» · «Pondré un número».
 
-2. Comenta o piensa: ¿a quién puedes pedir ayuda para contar?
+2. Escribe a quién pedirías ayuda para contar (por ejemplo, un docente).
 
    _________________________
 
@@ -89,7 +89,7 @@ Podemos dibujar los resultados sin nombres. Así muchas personas entienden la in
 
 **Haz esto:**
 
-1. Dibuja tres círculos para azul y dos para rojo. Señala el grupo que tiene más.
+1. Dibuja tres círculos con la etiqueta Azul y dos con la etiqueta Rojo. Encierra el grupo que tiene más. No necesitas colores.
 
    ```
    +-------------------------------------------+
@@ -109,7 +109,7 @@ Marca ✓ cuando cada afirmación sea verdadera para ti.
 
 - [ ] Puedo usar datos para saber algo.
 - [ ] Puedo distinguir información privada.
-- [ ] Puedo pedir permiso.
+- [ ] Puedo elegir pedir permiso y respetar la respuesta.
 - [ ] Puedo evitar inventar datos.
 - [ ] Puedo compartir un resultado sin nombres.
 

@@ -1,12 +1,12 @@
 # Usabilidad: Hoja de trabajo técnica
 
-**DC3A · Hoja de trabajo · Unos 25 minutos**  
+**DC3A · Hoja de trabajo · Unos 25 minutos**<br>
 *Trabaja con bolígrafo y papel. Puedes usar colores si quieres. No necesitas computadora ni internet.*
 
 ---
 
-**Nombre:** _________________________  
-**Grado o grupo:** _________________________  
+**Nombre:** _________________________<br>
+**Grado o grupo:** _________________________<br>
 **Fecha:** _________________________
 
 ---
@@ -29,7 +29,7 @@
 
 _________________________
 
-2. Encierra la opción que se relaciona con el tema: Guardar · Dibujar un ruido
+2. Encierra el botón que ayuda a conservar un trabajo: Guardar · Cerrar sin guardar
 
 ---
 
@@ -55,7 +55,7 @@ _________________________
 
 ## Parte 3 – Probar una pantalla (unos 5 minutos)
 
-Probar una pantalla ayuda a descubrir qué pasos son difíciles. Un **observador** anota lo que ocurre.
+Una **prueba** consiste en intentar una tarea para ver qué funciona y qué cuesta. Un **observador** anota lo que ocurre.
 
 **Escenario de la vida real:** Mario quiere imprimir una hoja; encuentra tres botones iguales y pide ayuda.
 
@@ -99,13 +99,16 @@ _________________________
 
 Una pantalla fácil de usar muestra botones claros y permite completar una tarea sin adivinar.
 
-**Haz esto:** Dibuja una pantalla con botones para leer y para volver al inicio.
+**Haz esto:** Dibuja una pantalla de biblioteca con dos botones: «Leer» y «Inicio». Añade un símbolo distinto a cada botón.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
-Señala el botón que debe verse primero.
+Imagina que quieres leer un libro. Señala el botón que usarías primero.
 
 _________________________
 

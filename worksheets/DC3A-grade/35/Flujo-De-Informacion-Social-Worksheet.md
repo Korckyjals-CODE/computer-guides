@@ -31,7 +31,7 @@
 
 ## Parte 2 – Elige destinatarios (unos 5 minutos)
 
-Un aviso común puede ir al grupo autorizado. Una pregunta personal debe ir a la persona adecuada en privado.
+Un aviso común puede ir al grupo autorizado. Una pregunta personal debe ir a la persona adecuada en privado. No reenvíes mensajes privados sin permiso de quien los escribió y de la persona afectada.
 
 | Mensaje | Destino |
 | --- | --- |
@@ -41,7 +41,7 @@ Un aviso común puede ir al grupo autorizado. Una pregunta personal debe ir a la
 
 **Haz esto:**
 
-1. Escribe Grupo autorizado o Privado.
+1. Escribe G = grupo autorizado o P = privado.
 
 ---
 
@@ -79,7 +79,7 @@ Un aviso útil dice qué pasa, cuándo y a quién pedir ayuda.
 
 **Haz esto:**
 
-1. Dibuja un aviso ficticio de una actividad el jueves con una señal de ayuda.
+1. Dibuja un aviso ficticio: “Taller de dibujo, jueves”. Añade una señal o frase para pedir ayuda.
 
    ```
    +-------------------------------------+

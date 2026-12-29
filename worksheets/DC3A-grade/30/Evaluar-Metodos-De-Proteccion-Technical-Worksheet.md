@@ -35,13 +35,13 @@ Una contraseña privada protege el acceso. Una copia de respaldo permite recuper
 
 | Necesidad | Método |
 | --- | --- |
-| Recuperar un dibujo perdido | _____ |
-| Proteger el acceso | _____ |
-| Revisar un mensaje extraño | _____ |
+| Recuperar un dibujo perdido | Contraseña · Copia |
+| Proteger el acceso | Contraseña · Copia |
+| Revisar un mensaje extraño | Copia · Ayuda |
 
 **Haz esto:**
 
-1. Escribe Contraseña, Copia o Ayuda en cada fila.
+1. Encierra el método de cada fila.
 
 ---
 
@@ -69,9 +69,7 @@ Una protección es útil cuando cumple su función. Una copia se debe poder abri
 
 1. Encierra qué demuestra que la copia sirve: tiene un nombre bonito · permite abrir el dibujo correcto.
 
-2. Escribe o explica qué se puede revisar de una copia.
-
-   _________________________
+2. Encierra otra comprobación: el dibujo está completo · el nombre tiene muchos colores.
 
 ---
 
@@ -81,7 +79,7 @@ Un dibujo puede mostrar un problema y la medida que ayuda a resolverlo. Después
 
 **Haz esto:**
 
-1. Dibuja un archivo y una copia, y una cuenta protegida con un candado.
+1. Dibuja dos hojas con la misma estrella (archivo y copia). Dibuja al lado una pantalla con un candado (cuenta protegida).
 
    ```
    +-------------------------------------+

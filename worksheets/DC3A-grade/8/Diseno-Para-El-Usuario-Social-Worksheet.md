@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Un diseño debe ayudar a las personas. Algunas necesitan letras grandes, dibujos claros o un poco más de tiempo.
+**Qué aprenderás:** El diseño para el usuario ayuda a las personas a usar una pantalla y alcanzar una meta. Algunas necesitan letras grandes, dibujos claros o un poco más de tiempo.
 
 **Haz esto:**
 
@@ -39,7 +39,7 @@
 
 ## Parte 2 – Mira las necesidades (unos 5 minutos)
 
-Si alguien no entiende un botón, podemos explicar con calma. Si no ve las letras, podemos hacerlas más grandes.
+Pregunta si necesita ayuda. Si alguien no entiende un botón, explica con calma. Si le cuesta leer las letras pequeñas, ofrece letras más grandes.
 
 **Haz esto:**
 
@@ -47,7 +47,7 @@ Si alguien no entiende un botón, podemos explicar con calma. Si no ve las letra
 
    | Situación | Ayuda |
    | --- | --- |
-   | No ve la letra | Letra grande · Letra más pequeña |
+   | Le cuesta leer letras pequeñas | Letra grande · Letra más pequeña |
    | No entiende el botón | Gritar · Mostrar con calma |
    | Necesita más tiempo | Esperar · Apurarlo |
 
@@ -61,7 +61,7 @@ Cuando dos personas usan un equipo, pueden acordar turnos. Aceptar ayuda no sign
 
 1. Encierra lo justo: Quitar el equipo · Acordar turnos.
 
-2. Dibuja o escribe una manera de ayudar.
+2. Dibuja o escribe una forma de ofrecer ayuda sin quitarle el control a la otra persona.
 
    ```
    +-------------------------------------------+
@@ -77,9 +77,9 @@ Una pantalla extraña puede pedir información privada. No compartas contraseña
 
 **Haz esto:**
 
-1. Encierra la acción segura: Pedir ayuda · Escribir una contraseña ajena.
+1. Encierra la acción segura si una pantalla desconocida pide una contraseña: Escribirla · No escribirla y pedir ayuda.
 
-2. Comenta o piensa: ¿Con quién puedes hablar?
+2. Escribe a qué adulto de confianza puedes pedir ayuda. No hace falta escribir su nombre.
 
    _________________________
 
@@ -91,7 +91,7 @@ Un cartel sencillo con texto y dibujo puede ayudar a encontrar una acción. Crea
 
 **Haz esto:**
 
-1. Dibuja un botón grande y claro para pedir ayuda.
+1. Dibuja un botón grande con la palabra Ayuda y un símbolo claro.
 
    ```
    +-------------------------------------------+
@@ -109,7 +109,7 @@ Un cartel sencillo con texto y dibujo puede ayudar a encontrar una acción. Crea
 
 Marca ✓ cuando cada afirmación sea verdadera para ti.
 
-- [ ] Puedo escuchar a otros.
+- [ ] Puedo reconocer necesidades de otras personas.
 - [ ] Puedo reconocer una pantalla clara.
 - [ ] Puedo ayudar con calma.
 - [ ] Puedo cuidar los datos.

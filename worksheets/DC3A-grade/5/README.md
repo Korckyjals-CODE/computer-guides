@@ -14,7 +14,7 @@
 ### Social
 - Puedo dividir una tarea con otros.
 - Puedo elegir una responsabilidad.
-- Puedo pedir un turno.
+- Puedo elegir esperar mi turno.
 - Puedo ayudar a quien lo necesita.
 - Puedo revisar un acuerdo.
 

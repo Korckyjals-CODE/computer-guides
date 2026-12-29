@@ -9,12 +9,12 @@
 - Puedo dar un significado a un número.
 - Puedo ordenar datos.
 - Puedo contar los datos.
-- Puedo explicar un resultado.
+- Puedo comparar dos cantidades.
 
 ### Social
 - Puedo usar datos para saber algo.
 - Puedo distinguir información privada.
-- Puedo pedir permiso.
+- Puedo elegir pedir permiso y respetar la respuesta.
 - Puedo evitar inventar datos.
 - Puedo compartir un resultado sin nombres.
 

@@ -27,7 +27,7 @@
 
 1. Encierra el proceso: guardar un libro siguiendo pasos · mirar una nube.
 
-2. Dibuja algo que ordenas en clase.
+2. Dibuja un ejemplo de algo que ordenas en clase, como un libro.
 
    ```
    +-------------------------------------------+
@@ -63,7 +63,7 @@ Para guardar libros: primero mira la etiqueta, luego busca el estante y al final
 
 ## Parte 3 – Encuentra una dificultad (unos 5 minutos)
 
-Un paso puede tardar más si la etiqueta no se ve bien. Observa qué paso tarda más.
+Un paso puede tardar más si la etiqueta no se ve bien. En este ejemplo, la etiqueta borrosa demora la búsqueda.
 
 **Haz esto:**
 
@@ -87,7 +87,7 @@ Una **prueba** ayuda a comprobar si una mejora funciona. Etiquetas claras pueden
 
 1. Encierra lo que debes comprobar: el libro queda en el estante correcto · el color es bonito.
 
-2. Si no se lee una etiqueta, ¿qué harías?
+2. Si no se lee una etiqueta, ¿qué harías para aclararla o pedir ayuda?
 
    _________________________
 

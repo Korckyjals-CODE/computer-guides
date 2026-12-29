@@ -8,11 +8,11 @@
 - Puedo reconocer una pregunta.
 - Puedo elegir Sí o No.
 - Puedo seguir dos caminos.
-- Puedo revisar el resultado.
+- Puedo relacionar una respuesta con su acción.
 - Puedo dibujar un árbol sencillo.
 
 ### Social
-- Puedo hacer una pregunta amable.
+- Puedo elegir preguntar antes de actuar.
 - Puedo respetar una respuesta.
 - Puedo esperar si no hay un turno.
 - Puedo pedir ayuda.
