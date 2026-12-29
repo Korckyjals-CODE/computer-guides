@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **bit** has two possible states, written 0 and 1. In binary numerals each place has a power-of-two value. A sequence may also serve as a code, depending on the agreed meaning.
+**What you will learn:** A **bit** has two possible states, written 0 and 1. In binary numerals each place has a power-of-two value, such as 1, 2, 4, 8 from right to left. A sequence may also serve as a code, depending on the agreed meaning.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Place value (about 5 minutes)
 
-Three binary positions have values 4, 2 and 1. Multiply each position by its bit (0 or 1), then add. For 101, the value is 4+0+1=5.
+Three binary positions have values 4, 2 and 1 from left to right. A decimal numeral uses base ten. Multiply each position by its bit (0 or 1), then add. For 101, the value is 4+0+1=5.
 
 **Do this:**
 
@@ -52,7 +52,7 @@ Three binary positions have values 4, 2 and 1. Multiply each position by its bit
 
 ## Part 3 – Represent small values (about 5 minutes)
 
-Use 4, 2 and 1 to represent any whole number from 0 to 7. Turn on the positions whose values sum to the target.
+Use 4, 2 and 1 to represent any whole number from 0 to 7. Write 1 for positions whose values sum to the target, and 0 for the others. Example: 2 → 010.
 
 **Do this:**
 
@@ -87,7 +87,7 @@ A code uses distinct patterns and an agreed legend. Six possible states can fit 
 
 **Do this:**
 
-1. Draw a table coding six fictional states with three bits each. Mark the unused patterns.
+1. Draw a table coding six fictional menu states: Start, Pause, Resume, Save, Help and Exit. Assign each a distinct three-bit pattern and mark the two unused patterns.
 
    ```
    +-------------------------------------------+
@@ -97,7 +97,7 @@ A code uses distinct patterns and an agreed legend. Six possible states can fit 
    +-------------------------------------------+
    ```
 
-2. Write how you would handle an unassigned pattern.
+2. Choose one unassigned pattern from your table and state how the decoder should respond.
 
    _________________________
 

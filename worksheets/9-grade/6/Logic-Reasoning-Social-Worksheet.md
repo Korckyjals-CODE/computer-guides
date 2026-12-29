@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Logical reasoning helps people evaluate digital claims without attacking the person who made them. A conclusion needs relevant evidence.
+**What you will learn:** Logical reasoning helps people evaluate digital claims without attacking the person who made them. An observation reports what was seen or recorded; an interpretation explains what it might mean. A conclusion needs relevant evidence.
 
 **Do this:**
 
@@ -49,7 +49,7 @@ A single problem with one app does not prove every app is unreliable. More evide
 
 ## Part 3 – Check a reversal (about 5 minutes)
 
-If a trusted announcement is posted on the official page, it is visible there. Not every visible message on a screen is an official announcement.
+If a verified announcement is published on the school’s official page, a user can see it there. Seeing a similar-looking message elsewhere does not establish its source. Reversing a rule without other evidence can be misleading. Verify through a known official route, not a link in the message.
 
 **Do this:**
 
@@ -81,7 +81,7 @@ A constructive response states the claim, evidence, uncertainty and next check. 
 
 **Do this:**
 
-1. Draw a claim-evidence-conclusion map for a fictional school announcement. Add a condition that would change your conclusion.
+1. A fictional screenshot says club time changed, but the known official school page still lists the old time. Draw claim, evidence, cautious conclusion and next check. State what verified evidence would change your conclusion.
 
    ```
    +-------------------------------------------+

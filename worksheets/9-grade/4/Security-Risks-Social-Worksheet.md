@@ -33,7 +33,7 @@
 
 ## Part 2 – Manipulation (about 5 minutes)
 
-A message asking for a code while impersonating a trusted person can pressure a user. Confirm requests through a separate trusted route.
+Social manipulation pressures a person to share information. A sender may impersonate an administrator and ask for a password or one-time code. Do not reply with credentials; independently verify through a known official contact or trusted adult.
 
 **Do this:**
 
@@ -47,11 +47,15 @@ A message asking for a code while impersonating a trusted person can pressure a 
 
 ## Part 3 – Balance access (about 5 minutes)
 
-A security rule should reduce risk without unfairly excluding users. People may need accessible recovery or clear instructions.
+A security rule should reduce risk without unfairly excluding users. Long unique passwords help protect accounts; a trusted password manager can generate and store them but requires secure access and recovery. Approved accessible recovery and clear instructions help users.
 
 **Do this:**
 
-1. Compare a mandatory long password with a password manager and supported recovery. Name one benefit and one difficulty of each approach.
+1. Compare remembering unique long passwords versus using an approved password manager with supported recovery. Name one benefit and one difficulty of each.
+
+   _________________________
+
+   _________________________
 
    _________________________
 
@@ -65,7 +69,7 @@ Fear of punishment can discourage reporting. Prompt reporting helps limit harm; 
 
 **Do this:**
 
-1. Write a short factual report of a fictional accidental disclosure, using no private details.
+1. Imagine a fictional user accidentally shared a private access link at 10:00, then removed the message. Write a factual report for authorized support without including the link or credentials. Do not claim that removal guarantees safety.
 
    _________________________
 
@@ -79,15 +83,15 @@ A responsible security policy combines safeguards, usable support and a transpar
 
 **Do this:**
 
-1. Draft a four-part policy with account access, verification, incident reporting and accessible help.
+1. Write a four-part policy for a fictional school service: unique account access, separate trusted verification, prompt private incident reporting and approved accessible recovery/help.
 
-   ```
-   +-------------------------------------------+
-   |                                           |
-   |                                           |
-   |                                           |
-   +-------------------------------------------+
-   ```
+   _________________________
+
+   _________________________
+
+   _________________________
+
+   _________________________
 
 ---
 

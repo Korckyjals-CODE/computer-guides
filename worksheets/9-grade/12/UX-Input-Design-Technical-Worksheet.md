@@ -1,12 +1,12 @@
 # UX Input Design: Technical Worksheet
 
-**Grade 9 · Worksheet · About 25 minutes**  
+**Grade 9 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **UX input design** shapes how people enter information: labels, defaults, feedback, constraints, and flows. Strong design reduces friction and errors.
+**What you will learn:** **User experience (UX) input design** shapes how people enter information: labels, defaults, feedback, constraints, and flows. Strong design reduces friction and errors.
 
 **Do this:**
 
@@ -29,15 +29,15 @@
 
    _________________________
 
-2. **Circle** a UX input concern: Clear labels + feedback · Hidden required fields with no hint
+2. **Circle** a good UX input practice: Clear labels + feedback · Hidden required fields with no hint
 
 ---
 
 ## Part 2 – Labels, affordances, feedback (about 5 minutes)
 
-Every field needs a clear **label**, a visible **affordance** (it looks typeable/clickable), and **feedback** (success, error, progress). Silence after submit confuses users.
+Every field needs a clear **label**, an **affordance** (what action is possible), a clear visual clue that shows it, and **feedback** (success, error, progress). Silence after submit confuses users.
 
-**Real-life scenario:** A “Join club” button does nothing visible for 8 seconds while the server works. Users click five more times and create duplicates.
+**Real-life scenario:** A “Join club” button does nothing visible for 8 seconds while the server works. Users click five more times; a system without duplicate protection creates repeated requests.
 
 **Discuss with a partner or reflect in writing:** What feedback should appear immediately?
 
@@ -49,13 +49,13 @@ _________________________________________
 |---|---|
 | Label above field in plain language | Yes · No |
 | Error text that says only “Invalid” | Yes · No |
-| Disabled button + “Saving…” state | Yes · No |
+| Temporary disabled Submit button + “Saving…” state | Yes · No |
 
 ---
 
 ## Part 3 – Constraints and defaults (about 5 minutes)
 
-**Constraints** guide valid input (date pickers, numeric steppers). Sensible **defaults** speed experts but must not trick beginners into wrong choices.
+**Constraints** limit input to valid choices (e.g. dates in a permitted range). **Defaults** are initial selections; sensible defaults may save effort but must not trick beginners into wrong choices.
 
 **Real-life scenario:** A permission checkbox is pre-checked to share location. Many teens miss it and share unintentionally.
 
@@ -77,11 +77,11 @@ _________________________________________
 
 ## Part 4 – Progressive disclosure (about 5 minutes)
 
-Show only needed fields first; reveal advanced options later. Overwhelming first screens raise abandonment.
+**Progressive disclosure** shows needed fields first and reveals additional relevant options when needed. Omit unnecessary fields entirely.
 
-**Real-life scenario:** A student account form asks for 25 fields including rarely used admin codes on page one. Half the class quits.
+**Real-life scenario:** A fictional club form needs a member ID and event choice; optional time preferences can be selected later. Its first screen instead asks for 25 fields, including admin codes students do not need.
 
-**Discuss with a partner or reflect in writing:** Which fields belong on step 1 vs later?
+**Discuss with a partner or reflect in writing:** Which fields belong on step 1, later, or should be removed?
 
 _________________________________________
 
@@ -89,23 +89,28 @@ _________________________________________
 
 | Field | Step 1 or Later? |
 |---|---|
-| Full name | Step 1 · Later |
-| Optional newsletter preferences | Step 1 · Later |
-| School email | Step 1 · Later |
+| Member ID (required) | Step 1 · Later |
+| Optional time preference | Step 1 · Later |
+| Event choice (required) | Step 1 · Later |
 
 ---
 
 ## Part 5 – Wireframe an input flow (about 5 minutes)
 
-A wireframe shows the sequence of inputs, feedback and recovery from mistakes.
+A **wireframe** is a rough screen layout showing the sequence of inputs, feedback and recovery from mistakes.
 
-**Do this:** Wireframe a 2-step input flow for event signup (boxes + labels + one feedback message).
+**Do this:** Wireframe a fictional 2-step input flow for event signup without real personal details (boxes + labels + one feedback message).
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 **Annotate** one constraint and one default.
+
+_________________________
 
 _________________________
 
@@ -117,7 +122,7 @@ _________________________
 
 - [ ] I can explain core **UX input** ideas (label, feedback, affordance).
 - [ ] I evaluate **defaults** and constraints.
-- [ ] I use **progressive disclosure** thoughtfully.
+- [ ] I can decide when fields should appear using **progressive disclosure**.
 - [ ] I can critique silent submit states.
 - [ ] I can wireframe a short input flow.
 

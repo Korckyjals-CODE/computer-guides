@@ -35,7 +35,7 @@
 
 ## Part 2 – Compare with denominators (about 5 minutes)
 
-A fictional activity has 10 of 20 participants complete a task in group A and 15 of 30 in B. Completion rate = completed ÷ participants × 100.
+In one fictional activity session, 10 of 20 participants complete a task in group A and 15 of 30 in B. Completion rate = completed ÷ participants × 100.
 
 **Do this:**
 
@@ -54,7 +54,7 @@ A fictional activity has 10 of 20 participants complete a task in group A and 15
 
 ## Part 3 – Treat missing values carefully (about 5 minutes)
 
-A record may be absent because a device failed or a person could not participate. A missing record cannot establish what happened.
+A record may be absent for many reasons. A fictional log has no task record for one participant and shows that a connection failed during one check. A missing record does not establish whether the participant completed the task or why it is missing.
 
 **Do this:**
 
@@ -76,7 +76,7 @@ Reports should share only necessary information with authorized people. A public
 
 1. Circle a responsible output: Group totals with collection limits · Individual private records in a public report.
 
-2. Discuss or reflect: why could a small group still require privacy care?
+2. Explain why a total for a tiny group could reveal information about individuals if others know who belongs to it.
 
    _________________________
 
@@ -88,7 +88,7 @@ A useful report states period, source, denominator, missing data and limits. It 
 
 **Do this:**
 
-1. Draw a report layout with counts, rates, a limitation and one follow-up question.
+1. Draw a report for Part 2: counts, denominators, rates, source (one fictional session), one limitation and one follow-up question. Do not invent missing-record counts.
 
    ```
    +-------------------------------------------+
@@ -112,7 +112,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can compare groups with context.
 - [ ] I can identify unsafe data handling.
 - [ ] I can report limitations.
-- [ ] I can design a fair process.
+- [ ] I can propose a follow-up question for a careful report.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Digital decisions often involve **trade-offs**, such as convenience versus privacy or speed versus inclusion. A responsible decision considers benefits, risks and who is affected.
+**What you will learn:** A **trade-off** is a situation where improving one value may reduce another. Digital decisions often involve trade-offs, such as convenience versus privacy or speed versus inclusion. A responsible decision considers benefits, risks and who is affected.
 
 **Do this:**
 
@@ -44,13 +44,13 @@ Imagine a classroom booking tool. Showing every detail may make schedules conven
    | Option | Benefit | Concern |
    | --- | --- | --- |
    | Show times and room availability | _____ | _____ |
-   | Show names and private contact details | _____ | _____ |
+   | Show names and contact details to everyone | _____ | _____ |
 
 ---
 
 ## Part 3 – Consider stakeholders (about 5 minutes)
 
-Different people may value different features. A teacher wants a clear calendar, a student wants access, and an administrator needs accurate records.
+**Stakeholders** are people affected by a decision. They may value different features. A teacher wants a clear calendar, a student wants access, and an administrator needs accurate records.
 
 **Do this:**
 
@@ -84,7 +84,7 @@ A responsible choice names its goals and the trade-offs it accepts. It also incl
 
 **Do this:**
 
-1. Draw a two-column benefits and risks chart for a booking tool; add a safeguard below.
+1. Draw a two-column chart of benefits and privacy risks for a booking tool that shows availability to users and keeps private details staff-only. Add a safeguard and explain your recommended balance.
 
    ```
    +-------------------------------------------+

@@ -37,7 +37,7 @@
 
 ## Part 2 – Trace work between units (about 5 minutes)
 
-A fictional resource center has Intake, Review and Distribution units. Intake records requests; Review checks whether requests meet stated criteria; Distribution provides approved resources and records delivery.
+A fictional resource center has Intake, Review and Distribution units. Intake records requests; Review checks whether requests meet stated **criteria** (rules for approval); Distribution provides approved resources and records delivery.
 
 **Do this:**
 
@@ -100,7 +100,7 @@ After Intake (3 minutes), two independent checks can happen at the same time: st
 
 ## Part 5 – Design oversight (about 5 minutes)
 
-An organizational workflow needs clear responsibilities, verified handoffs, defined access and review of exceptions. Increasing one unit's capacity may shift a constraint to another unit. A change should be evaluated using more than completion counts.
+An organizational workflow needs clear responsibilities, verified **handoffs** (passing work and needed information to the next unit), defined access and review of **exceptions** (requests needing extra checks). Increasing one unit's capacity may shift a constraint to another unit. A change should be evaluated using more than completion counts.
 
 **Do this:**
 

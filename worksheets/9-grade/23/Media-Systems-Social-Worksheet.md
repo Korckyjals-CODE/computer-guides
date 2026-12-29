@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A media system involves creators, service operators and viewers. Good design considers rights, privacy, quality, access and reliable playback.
+**What you will learn:** A **media system** involves creators, operators who store or deliver content, and viewers. These **stakeholders** are people or groups affected by the system. Good design considers rights, privacy, quality, access and reliable playback.
 
 **Do this:**
 
@@ -35,11 +35,11 @@
 
 ## Part 2 – Plan for different conditions (about 5 minutes)
 
-A live stream and a downloadable text guide can serve different needs. Some learners have limited bandwidth or require captions or screen-reader-compatible text.
+A live stream and a downloadable text guide can serve different needs. Some learners have limited **bandwidth** (data a network can carry per unit time), need **captions** (written speech and meaningful sounds) or text that works with a **screen reader** (software that reads text aloud).
 
 **Do this:**
 
-1. Describe an access barrier and alternative for a high-rate live stream.
+1. Describe a barrier to a live stream that needs a fast connection and one alternative retaining the main ideas.
 
    _________________________
 
@@ -53,13 +53,17 @@ A live stream and a downloadable text guide can serve different needs. Some lear
 
 ## Part 3 – Compare viewing results (about 5 minutes)
 
-In fictional trial A, 18 of 20 users finish a media activity; in B, 24 of 30 finish. Completion rate = completed ÷ attempted × 100.
+In fictional trial A, 18 of 20 users finish a media activity; in B, 24 of 30 finish. Completion rate = completed ÷ attempted × 100. Difference in **percentage points** = one percentage minus the other. For example, 70% − 50% = 20 percentage points.
 
 **Do this:**
 
 1. Calculate both rates and their difference in percentage points.
 
-   _________________________
+   Trial A: _________________________
+
+   Trial B: _________________________
+
+   Difference (percentage points): _________________________
 
 2. Explain one reason the measure alone does not establish why users stopped.
 
@@ -69,7 +73,7 @@ In fictional trial A, 18 of 20 users finish a media activity; in B, 24 of 30 fin
 
 ## Part 4 – Respect rights and privacy (about 5 minutes)
 
-Recording and transmitting a picture or voice can involve creators' rights and a person's privacy. Use authorized content and synthetic test clips. Check intended recipients and purpose before sharing.
+Recording and transmitting a picture or voice can involve creators' rights and a person's privacy. Use content with required permission from the creator/owner. Obtain consent from people shown or recorded for recording and the intended sharing audience; do not record or share if consent is missing. Use fictional or non-identifying test clips, and avoid unnecessary private details.
 
 **Do this:**
 
@@ -87,7 +91,7 @@ An inclusive media service offers essential content, lower-bandwidth alternative
 
 **Do this:**
 
-1. Draw a service flow from creator to viewer with an authorization check, captions or text alternative, and outage help route.
+1. Draw a service flow for a fictional spoken school announcement: creator → check consent and rights → store/deliver → intended viewers. Offer captions or a complete written version and a way to get the message when a connection fails.
 
    ```
    +-------------------------------------------+

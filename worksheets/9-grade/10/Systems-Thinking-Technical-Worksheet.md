@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Systems thinking** considers how parts work together. Changing one component can affect several others. Study inputs, outputs, dependencies and feedback.
+**What you will learn:** **Systems thinking** considers how parts work together. Changing one component can affect several others. Study inputs, outputs, dependencies (parts that rely on others) and feedback (results that affect future actions).
 
 **Do this:**
 
@@ -35,17 +35,17 @@
 
 ## Part 2 – Map a simple system (about 5 minutes)
 
-A classroom printer process includes computer, network, printer and paper. A failure in one part affects the output.
+A classroom printer uses a computer to send a request, a network to carry it, a printer to produce pages, and paper. A symptom suggests a possible part but does not prove the cause.
 
 **Do this:**
 
-1. Match symptom and possible component.
+1. For each symptom, name a possible affected component, not a confirmed cause.
 
    | Symptom | Component |
    | --- | --- |
    | No connection | _____ |
    | Paper tray empty | _____ |
-   | Document never sent | _____ |
+   | No request appears in printer queue | _____ |
 
 ---
 
@@ -67,7 +67,7 @@ A system turns inputs into outputs. A print request includes a document and sett
 
 ## Part 4 – Recognize feedback (about 5 minutes)
 
-A feedback loop occurs when a result affects future actions. If a printer is slow, more jobs wait; users may send duplicates, causing longer waits.
+A feedback loop occurs when a result affects future actions. If printing is slow, more jobs wait; users may resend them, increasing the queue and further slowing completion. Clear status and checking the existing job before retrying may reduce duplicates.
 
 **Do this:**
 
@@ -75,7 +75,7 @@ A feedback loop occurs when a result affects future actions. If a printer is slo
 
    _________________________
 
-2. Discuss or reflect: Why might buying more paper not resolve a network failure?
+2. Explain why extra paper does not fix a network connection problem.
 
    _________________________
 
@@ -87,7 +87,7 @@ Map components and connections. Include a failure point and a check that confirm
 
 **Do this:**
 
-1. Draw computer, network and printer with arrows, one possible failure and a review step.
+1. Draw computer → network → printer with paper input and status feedback. Mark one possible failure and a safe, authorized check; show how to verify recovery with a fictional print job.
 
    ```
    +-------------------------------------------+
@@ -97,7 +97,9 @@ Map components and connections. Include a failure point and a check that confirm
    +-------------------------------------------+
    ```
 
-2. Write one outcome measure.
+2. Write one outcome measure, such as completed correct jobs per ten submitted, and how to compare before and after.
+
+   _________________________
 
    _________________________
 
@@ -111,7 +113,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can trace relationships.
 - [ ] I can describe inputs and outputs.
 - [ ] I can recognize feedback.
-- [ ] I can test a system change.
+- [ ] I can plan a test of a system change.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

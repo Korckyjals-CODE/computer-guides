@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **streaming system** sends encoded media to a player in portions called **segments**. The player stores upcoming segments in a **buffer** and decodes them for display. A **content delivery network (CDN)** may serve stored segments from locations closer to viewers.
+**What you will learn:** A **streaming system** sends encoded media to a player in portions called **segments**. The player stores upcoming segments in a **buffer** and decodes them for display. A **content delivery network (CDN)** may serve stored segments from locations closer to viewers, reducing delay and load on the source system.
 
 **Do this:**
 
@@ -37,7 +37,7 @@
 
 ## Part 2 – Estimate segment size (about 5 minutes)
 
-For a constant-rate video-only segment, data in megabits (Mb) = bitrate (Mb/s) × duration (s). A 4-second segment at 2 Mb/s uses 8 Mb. Ignore overhead.
+**Bitrate** is the encoded data per second. For a constant-rate video-only segment, data in megabits (Mb) = bitrate (Mb/s, megabits per second) × duration in seconds. A 4-second segment at 2 Mb/s uses 8 Mb. Ignore overhead.
 
 **Do this:**
 
@@ -78,7 +78,7 @@ Assume a buffer initially holds 6 seconds of video. Each second of playback cons
 
 ## Part 4 – Select a sustainable rate (about 5 minutes)
 
-An adaptive player may choose between encoded quality levels based on recent throughput and buffer state. This simplified policy requires the selected bitrate to be no more than half estimated sustainable throughput. Available rates: 1, 2 and 3 Mb/s.
+An **adaptive player** may choose between encoded quality levels based on recent **throughput** (data delivered per second) and buffer state. This simplified policy requires the selected bitrate to be no more than half estimated sustainable throughput. Available rates: 1, 2 and 3 Mb/s.
 
 **Do this:**
 
@@ -98,11 +98,11 @@ An adaptive player may choose between encoded quality levels based on recent thr
 
 ## Part 5 – Trace delivery from cache (about 5 minutes)
 
-A CDN cache may hold a requested segment. A cache hit returns that segment from the cache; a cache miss may require fetching it from an origin server. Network delays and available data can affect buffering.
+A CDN **cache** stores copies of previously available segments. A **cache hit** returns a segment already stored there; a **cache miss** may require fetching it from the **origin server**, where the original encoded segments are available. Network delays and available data can affect buffering.
 
 **Do this:**
 
-1. Draw a path from original encoded segments to origin server, CDN cache, viewer device, buffer and decoder. Add arrows showing the request path for a cache miss and response path. Mark a possible reason playback pauses even when the file is valid.
+1. Draw a path from original encoded segments to origin server, CDN cache, viewer device, buffer and decoder. For a missing segment S3, show the viewer requesting it from the CDN cache, the cache fetching it from origin on a miss, and the segment returning through the cache to the player buffer and decoder. Mark one possible delay that may empty the buffer.
 
    ```
    +-------------------------------------------+

@@ -1,12 +1,12 @@
 # UX Evaluation: Social Worksheet
 
-**Grade 9 · Worksheet · About 25 minutes**  
+**Grade 9 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** UX evaluation affects real people. Ethical evaluators get **consent**, protect **privacy**, include diverse participants, and report honestly, even when results are unwelcome.
+**What you will learn:** **User experience (UX) evaluation** checks how well a product supports users’ tasks. Ethical evaluators get **consent** (voluntary informed agreement), protect **privacy**, include diverse participants, and report honestly, even when results are unwelcome.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Consent and privacy (about 5 minutes)
 
-Participants should know what will be recorded, why, and how data is stored. They can stop at any time.
+Participants should know what will be recorded, why, and how data is stored. Use approved test data, obtain appropriate school and guardian permission when required, and let participants stop at any time.
 
 **Real-life scenario:** A researcher records screens. Before starting, she explains and asks permission.
 
@@ -48,7 +48,7 @@ _________________________________________
 | Practice | Judgment |
 |---|---|
 | Explain data use first | Ethical · Not ethical |
-| Share a video with names | Ethical · Not ethical |
+| Share a named recording without permission | Ethical · Not ethical |
 | Let users stop anytime | Ethical · Not ethical |
 | Hide that data is collected | Ethical · Not ethical |
 
@@ -56,9 +56,9 @@ _________________________________________
 
 ## Part 3 – Diverse participants (about 5 minutes)
 
-Testing with a narrow group gives a narrow picture. Include different ages, abilities, languages, and devices.
+Testing with a narrow group gives a narrow picture. A **screen reader** reads accessible controls and text aloud. Include different ages, abilities, languages, and devices.
 
-**Real-life scenario:** A bank app is tested only by young adults. Older customers struggle.
+**Real-life scenario:** A fictional library app is tested only by young adults; later some older users report difficulty reading small text.
 
 **Critical thinking:** How could the team recruit a wider group?
 
@@ -70,9 +70,9 @@ _________________________________________
 
 | Group | Could reveal |
 |---|---|
-| Older adults | _____ |
+| Users who need larger text | _____ |
 | Screen reader users | _____ |
-| Non-native speakers | _____ |
+| Users learning the interface language | _____ |
 
 ---
 
@@ -92,6 +92,8 @@ _________________________________________
 
    _________________________
 
+   _________________________
+
 2. **Circle** the responsible action: Report all findings · Keep only good news
 
 ---
@@ -103,7 +105,10 @@ Fair evaluation listens to participants, protects their privacy, and reports fin
 **Do this:** Draw a checklist of 4 ethical rules for evaluation.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write which rule you think is most important and why.

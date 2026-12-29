@@ -6,7 +6,7 @@
 
 ### Technical
 - I can distinguish performance measures for AI systems.
-- I can calculate accuracy and compare error types.
+- I can calculate accuracy and compare error counts.
 - I can estimate review workload.
 - I can interpret subgroup results without overgeneralizing.
 - I can propose a balanced impact evaluation.

@@ -13,7 +13,7 @@
 
 ### Social
 - I can identify groups affected by technology services.
-- I can compare financial value with social benefit.
+- I can consider financial costs and social benefits in a decision.
 - I can recognize barriers created by unequal access.
 - I can evaluate possible changes to work and resources.
 - I can recommend an economic decision that includes human outcomes.

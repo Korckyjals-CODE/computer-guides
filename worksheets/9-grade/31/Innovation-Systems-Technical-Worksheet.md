@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** An **innovation system** connects people, ideas, resources, experimentation and feedback to develop useful improvements. An idea is not automatically an innovation; evidence that it improves an outcome in its intended context is important.
+**What you will learn:** An **innovation system** connects people, ideas, resources, experimentation and feedback to develop useful improvements. Test an idea to find evidence of improvement in its intended context.
 
 **Do this:**
 
@@ -35,15 +35,15 @@
 
 ## Part 2 – Map an innovation process (about 5 minutes)
 
-A fictional school team wants to reduce the time learners spend finding materials. It observes the problem, proposes a paper shelf-label system, tests a prototype, reviews results and chooses whether to revise or adopt it.
+A fictional school wants learners to find materials faster. A team observes the problem, proposes labels, tests a **prototype** (an early model) and reviews results to revise or adopt it.
 
 **Do this:**
 
-1. Match each activity to observation, idea generation, prototype testing or decision review.
+1. Match each activity using O = observation, G = idea generation, T = prototype testing, R = decision review.
 
    | Activity | Stage |
    | --- | --- |
-   | Compare retrieval results from trial and baseline | _____ |
+   | Compare retrieval results from trial and **baseline** (the starting measurement) | _____ |
    | Identify where students struggle to find materials | _____ |
    | Suggest a label layout | _____ |
    | Try a paper model with fictional shelf tasks | _____ |
@@ -56,7 +56,7 @@ A fictional school team wants to reduce the time learners spend finding material
 
 ## Part 3 – Compare measured results (about 5 minutes)
 
-During a fictional pilot, two candidate shelf-label designs are evaluated with the same set of 20 search tasks. Design A produces 16 correct retrievals in 40 total minutes; Design B produces 18 correct retrievals in 30 total minutes. Correct retrieval rate = correct tasks ÷ total tasks × 100. Mean time per task = total minutes ÷ total tasks.
+During a fictional **pilot** (small trial), two candidate shelf-label designs are evaluated with the same set of 20 search tasks. Design A produces 16 correct retrievals in 40 total minutes; Design B produces 18 correct retrievals in 30 total minutes. Correct retrieval rate = correct tasks ÷ total tasks × 100. Mean time per task = total minutes ÷ total tasks.
 
 **Do this:**
 
@@ -89,7 +89,7 @@ A **pilot test** is a limited trial that helps assess a proposed change before l
 
 ## Part 5 – Build an improvement loop (about 5 minutes)
 
-An innovation system connects evidence, criteria, decisions and new tests. It should preserve lessons from unsuccessful ideas and allow changes when a new version does not achieve the expected result.
+An innovation system connects evidence, **criteria** (rules for evaluating results), decisions and new tests. It should preserve lessons from unsuccessful ideas and allow changes when a new version does not achieve the expected result.
 
 **Do this:**
 

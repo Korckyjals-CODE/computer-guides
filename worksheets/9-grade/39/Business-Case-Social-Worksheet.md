@@ -82,11 +82,11 @@ A responsible record tool should require appropriate authorization for private d
 
 ## Part 5 – Recommend a balanced review (about 5 minutes)
 
-Decision-makers can evaluate cost, accuracy, support, access and privacy using a pilot. A recommendation should state the evidence and uncertainties rather than claiming a tool is superior without a comparison.
+Decision-makers can evaluate cost, accuracy, support, access and privacy using a **pilot** (small trial). A recommendation should state the evidence and uncertainties rather than claiming a tool is superior without a comparison.
 
 **Do this:**
 
-1. Sketch a decision matrix for Tools A and B. Include five criteria, one way to hear from affected users and one condition for continuing, revising or stopping the proposed change.
+1. Sketch a decision matrix for Tools A and B. Include five criteria, one way to hear from affected users with their permission and without unnecessary private information and one condition for continuing, revising or stopping the proposed change.
 
    ```
    +-------------------------------------------+

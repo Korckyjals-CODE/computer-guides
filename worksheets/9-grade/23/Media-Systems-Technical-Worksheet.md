@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **media system** captures or creates media, encodes it, stores or transmits it, then decodes and presents it. Components work together to deliver an image, sound or video.
+**What you will learn:** A **media system** captures or creates media. It encodes it (represents it as data), stores or delivers it, then decodes it (interprets the data) and presents it. Components work together to deliver an image, sound or video.
 
 **Do this:**
 
@@ -37,7 +37,7 @@
 
 ## Part 2 – Map functions (about 5 minutes)
 
-Encoding converts media into a representation; decoding interprets that representation to display or play it. Storage holds data, while a transmission path carries it.
+**Encoding** represents media in a format; **decoding** interprets its stored representation. Presentation uses the decoded data to display or play the media. Storage holds data, while a transmission path carries it.
 
 **Do this:**
 
@@ -45,11 +45,11 @@ Encoding converts media into a representation; decoding interprets that represen
 
    | Function | Stage |
    | --- | --- |
-   | Camera records a frame | _____ |
    | File format created | _____ |
    | File saved | _____ |
    | File sent to viewer | _____ |
-   | Viewer plays file | _____ |
+   | Player interprets the encoded file | _____ |
+   | Screen displays decoded images | _____ |
 
 2. Explain why a player must support the encoded representation.
 
@@ -59,7 +59,7 @@ Encoding converts media into a representation; decoding interprets that represen
 
 ## Part 3 – Compare delivery rates (about 5 minutes)
 
-A fictional video consumes 4 Mb/s (megabits per second) and the connection supplies 3 Mb/s. Assume a constant rate, no overhead and an initially full buffer.
+A fictional video plays encoded data at 4 Mb/s (megabits per second) and the connection supplies 3 Mb/s. A **buffer** temporarily stores data ready for playback. Assume constant rates, no overhead and an initially full buffer, with video continuing.
 
 **Do this:**
 
@@ -75,7 +75,7 @@ A fictional video consumes 4 Mb/s (megabits per second) and the connection suppl
 
 ## Part 4 – Analyze a buffer (about 5 minutes)
 
-A **buffer** temporarily holds data. With a 12-megabit initial buffer and a deficit of 1 Mb/s, the ideal time to empty is buffer ÷ deficit.
+The buffer temporarily holds data ahead of playback. With an initial 12-megabit buffer and a **deficit** of 1 Mb/s (consumption minus supply), ideal time to empty = buffer ÷ deficit.
 
 **Do this:**
 
@@ -95,7 +95,7 @@ A system model can show media capture, encoding, server storage, network, decodi
 
 **Do this:**
 
-1. Draw these six components and arrows. Mark a connection too slow for playback and one alternative such as a lower-rate copy.
+1. Draw the six listed components and data arrows for the 4 Mb/s video from Part 3. Mark the 3 Mb/s connection and add a lower-rate 2 Mb/s copy as an alternative. Label which change affects the buffer.
 
    ```
    +-------------------------------------------+
@@ -119,7 +119,7 @@ Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can model capture, encoding, storage and delivery.
 - [ ] I distinguish input and output.
-- [ ] I can calculate a media data rate.
+- [ ] I can calculate a rate shortfall and reason about playback.
 - [ ] I can reason about buffering.
 - [ ] I can trace faults through a media pipeline.
 

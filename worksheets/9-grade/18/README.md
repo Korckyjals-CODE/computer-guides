@@ -14,32 +14,31 @@
 
 ## Files
 
-- `Problem-Models-Technical-Worksheet.html` and `Problem-Models-Technical-Worksheet.md`: print-ready HTML and editable source text; `Problem-Models-Technical-Worksheet.pdf`: letter-size PDF.
+### Technical
 
-- `Problem-Models-Social-Worksheet.html` and `Problem-Models-Social-Worksheet.md`: print-ready HTML and editable source text.
+- `Problem-Models-Technical-Worksheet.html` — Browser view and print.
+- `Problem-Models-Technical-Worksheet.md` — Editable content source.
+- `Problem-Models-Technical-Worksheet.pdf` — Letter-size print-ready PDF.
+
+### Social
+
+- `Problem-Models-Social-Worksheet.html` — Browser view and print.
+- `Problem-Models-Social-Worksheet.md` — Editable content source.
 
 ## Learning objectives
 
 ### Technical
 
 - I can describe a model.
-
 - I can identify inputs, rules, constraints and outputs.
-
 - I can select relevant details.
-
 - I can apply constraints.
-
-- I can test a model with boundary cases.
+- I can propose a boundary test for a model.
 
 ### Social
 
 - I can recognize assumptions in models.
-
 - I can choose relevant data.
-
 - I compare benefits and trade-offs.
-
 - I consider who might be excluded.
-
 - I can suggest fair validation.

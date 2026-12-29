@@ -5,15 +5,15 @@
 ## Learning objectives
 
 ### Technical
-- I can explain packetization.
+- I can explain why a message may be split into packets.
 - I can distinguish header and payload.
 - I can reorder packets.
-- I can calculate simplified overhead.
+- I can calculate total transmitted bytes from payload and overhead.
 - I can model loss and reassembly.
 
 ### Social
 - I can explain why packet loss matters.
-- I can distinguish symptoms from causes.
+- I can compare observed loss percentages without assuming a cause.
 - I can compare access scenarios.
 - I can consider privacy in transmission.
 - I can recommend a fair backup channel.

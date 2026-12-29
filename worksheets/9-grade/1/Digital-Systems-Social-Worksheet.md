@@ -35,7 +35,7 @@
 
 ## Part 2 – Compare access (about 5 minutes)
 
-A digital ticket system may be quicker for a phone user but difficult for someone without a suitable device. A printed option may improve access.
+A digital-only ticket must be shown on a phone. Some users find it quick; others lack a suitable device or battery power. A printed option may improve access but takes printing, supplies and staff time.
 
 **Do this:**
 
@@ -54,13 +54,13 @@ Many digital systems store records. Use only the data needed for a stated purpos
 
 **Do this:**
 
-1. Classify each field for booking a fictional room.
+1. For a fictional room system sending confirmation and change notices, decide which fields the booking record needs. Passwords must never be stored in reservation records.
 
    | Field | Likely necessary or not |
    | --- | --- |
    | Requested date and time | _____ |
    | Private account password | _____ |
-   | Contact for reservation update | _____ |
+   | Approved contact for booking update | _____ |
 
 ---
 
@@ -72,7 +72,7 @@ When services move online, a system failure can interrupt work. A backup procedu
 
 1. Circle a constructive plan: Keep a tested fallback · Assume downtime never occurs.
 
-2. Discuss or reflect: who might be affected by loss of both online and offline access?
+2. Name one user affected if both the online service and the fallback stop working; explain the effect.
 
    _________________________
 
@@ -84,7 +84,7 @@ A decision document can show user needs, data safeguards and a fallback. Use fic
 
 **Do this:**
 
-1. Draw a simple service design with digital and non-digital routes, privacy and a review step.
+1. Draw a fictional ticket service: phone and printed routes to the same access result, an authorized review step and a privacy safeguard.
 
    ```
    +-------------------------------------------+
@@ -94,7 +94,9 @@ A decision document can show user needs, data safeguards and a fallback. Use fic
    +-------------------------------------------+
    ```
 
-2. Write one test that would check accessibility.
+2. Write one fictional test and expected result for a user without a working phone.
+
+   _________________________
 
    _________________________
 

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **security system** combines rules, safeguards, monitoring and recovery to protect information and services. **Authentication** checks an identity claim; **authorization** determines which actions an authenticated identity may perform. Confidentiality, integrity and availability are common objectives.
+**What you will learn:** A **security system** combines rules, safeguards, monitoring and recovery to protect information and services. **Authentication** checks an identity claim; **authorization** determines which actions an authenticated identity may perform. **Confidentiality** limits data access to permitted people; **integrity** protects accuracy and prevents unwanted changes; **availability** keeps needed resources accessible to authorized people.
 
 **Do this:**
 
@@ -33,7 +33,7 @@
 
 ## Part 2 – Trace a defensive rule (about 5 minutes)
 
-In a fictional shared folder, an editing request is allowed only when the requester is authenticated and has the Editor role. If either condition is false, the system denies editing and offers a support route. The role column refers to the requested account’s assigned role, not proof that the requester owns that account. This is a paper model.
+In a fictional shared folder, an editing request is allowed only when the operation verifies the requester’s authenticated identity and the verified account’s assigned Editor role. If either condition is false, the system denies editing and offers a support route. The role column refers to the requested account’s assigned role, not proof that the requester owns that account. This is a paper model.
 
 **Do this:**
 
@@ -54,7 +54,7 @@ In a fictional shared folder, an editing request is allowed only when the reques
 
 ## Part 3 – Apply role permissions (about 5 minutes)
 
-The **principle of least privilege** means giving authorized people only the permissions needed for their work. In a fictional public class guide, Viewer can read but not edit; Editor can read and edit; neither role manages accounts.
+The **principle of least privilege** means giving authorized people only the permissions needed for their work. In a fictional class guide, assume an authenticated identity with a verified Viewer or Editor role. Viewer can read but not edit; Editor can read and edit; neither role manages accounts.
 
 **Do this:**
 
@@ -75,7 +75,7 @@ The **principle of least privilege** means giving authorized people only the per
 
 ## Part 4 – Measure defensive performance (about 5 minutes)
 
-A review compares system outcomes with known test conditions. Consider 20 authorized editing requests and 20 unauthorized requests. The system allowed 18 authorized requests and blocked 19 unauthorized requests. These are fictional test results, not a guarantee of future performance.
+A review compares system outcomes with known test conditions. Consider 20 authorized editing requests and 20 unauthorized requests. The system allowed 18 authorized requests and blocked 19 unauthorized requests. Incorrect count = 20 − correct responses for each group; correct rate = correct responses ÷ 20 × 100. These are fictional test results, not a guarantee of future performance.
 
 **Do this:**
 
@@ -94,7 +94,7 @@ A review compares system outcomes with known test conditions. Consider 20 author
 
 ## Part 5 – Map a complete system (about 5 minutes)
 
-A defensive design combines identity checks, permission rules, event review and recovery. It should provide help when an authorized user cannot complete a legitimate request and avoid granting permissions automatically without review.
+A defensive design combines identity checks, permission rules, event review and recovery. A **backup** is a separate verified copy for restoring damaged or lost data, not a permission control. The security system should provide help when an authorized user cannot complete a legitimate request and avoid granting permissions automatically without review.
 
 **Do this:**
 
@@ -114,7 +114,7 @@ A defensive design combines identity checks, permission rules, event review and 
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can distinguish goals of a security system.
+- [ ] I can distinguish authentication from authorization.
 - [ ] I can trace a defensive authorization rule.
 - [ ] I can identify why different permissions matter.
 - [ ] I can interpret a simple system evaluation.

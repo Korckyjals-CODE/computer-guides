@@ -10,31 +10,31 @@
 
 ## Files
 
-### Worksheet 1 – Technical
+### Technical
 
-- **Tools-Comparison-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Tools-Comparison-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
-- **Tools-Comparison-Technical-Worksheet.pdf** — Print-ready PDF (exported from the HTML).
+- `Tools-Comparison-Technical-Worksheet.html` — Browser view and print.
+- `Tools-Comparison-Technical-Worksheet.md` — Editable content source.
+- `Tools-Comparison-Technical-Worksheet.pdf` — Letter-size print-ready PDF.
 
-### Worksheet 2 – Social
+### Social
 
-- **Tools-Comparison-Social-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Tools-Comparison-Social-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+- `Tools-Comparison-Social-Worksheet.html` — Browser view and print.
+- `Tools-Comparison-Social-Worksheet.md` — Editable content source.
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- Name **criteria**.
-- Make a **table**.
-- Spot **bias**.
-- **test** before choosing.
-- Justify a choice.
+- I can name **criteria**.
+- I can make a **table**.
+- I spot **bias**.
+- I can propose how to **test** before choosing.
+- I justify a choice.
 
-### Social worksheet
+### Social
 
-- Consider **accessibility**.
-- Consider **cost and equity**.
-- Think about **data**.
-- Decide as a **team**.
-- Match tools to users.
+- I consider **accessibility**.
+- I consider **cost and equity**.
+- I think about **data**.
+- I decide as a **team**.
+- I can match tools to users.

@@ -33,11 +33,15 @@
 
 ## Part 2 – Count comparisons (about 5 minutes)
 
-A linear scan checks items one at a time. For a target at position k, it makes k comparisons; an absent target requires n comparisons for n items.
+A linear scan checks list items from the first onward, stopping at the first match. If the first match is at position k, it makes k comparisons; if absent it checks all n items.
 
 **Do this:**
 
-1. For a list of 10 items, count comparisons for a target first, seventh and absent.
+1. For a list of 10 items, count comparisons when the first match is in position 1, in position 7, or absent.
+
+   _________________________
+
+   _________________________
 
    _________________________
 
@@ -45,7 +49,7 @@ A linear scan checks items one at a time. For a target at position k, it makes k
 
 ## Part 3 – Growth (about 5 minutes)
 
-Method A compares every pair of adjacent items once, requiring n−1 comparisons. Method B compares every unordered pair, requiring n(n−1)/2.
+For n items, Method A checks every adjacent pair once: n−1 comparisons. Method B checks every unordered pair once: n(n−1)/2, since A-B and B-A are one pair. Four items need 3 adjacent checks or 6 all-pairs checks.
 
 **Do this:**
 
@@ -74,11 +78,11 @@ Comparisons are a simplified measure. Real performance also depends on hardware,
 
 ## Part 5 – Choose a method (about 5 minutes)
 
-An efficient choice should match the problem; checking adjacent pairs cannot answer every all-pairs question.
+An efficient choice must still answer the same question. Fewer comparisons for a different task do not prove that method solves the all-pairs task.
 
 **Do this:**
 
-1. Draw a comparison of adjacent-only and all-pairs checks for four objects. Label when each is appropriate and which uses fewer checks for its own task.
+1. Draw the adjacent-only and all-pairs checks for objects A, B, C, D in that order. Label counts, show which is sufficient to check whether neighboring items are different, and which is needed to check every pair.
 
    ```
    +-------------------------------------------+

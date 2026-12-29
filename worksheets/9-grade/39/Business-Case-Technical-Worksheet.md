@@ -90,7 +90,7 @@ A cost comparison is only one part of a technology decision. A useful trial also
 
 **Do this:**
 
-1. Draw a review matrix comparing options A and B. Include cost over eight weeks, record accuracy, accessibility, privacy and support. Mark one assumption to verify and a criterion that could justify choosing either option.
+1. Draw a review matrix comparing options A and B. Include cost over eight weeks, record accuracy, accessibility, privacy and support. Mark unknown details as “Needs testing.” Include one assumption to verify and a criterion that could justify choosing either option.
 
    ```
    +-------------------------------------------+

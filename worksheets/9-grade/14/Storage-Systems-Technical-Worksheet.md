@@ -1,12 +1,12 @@
 # Storage Systems: Technical Worksheet
 
-**Grade 9 · Worksheet · About 25 minutes**  
+**Grade 9 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **storage system** keeps data for later. Types include **HDD**, **SSD**, **USB**, **optical discs**, and **cloud storage**. They differ in **speed**, **capacity**, **cost**, and **durability**.
+**What you will learn:** A **storage system** keeps data for later. Types include **HDD** (hard disk drive), **SSD** (solid-state drive with no moving mechanical parts), USB flash drives, optical discs, and cloud storage. They differ in **speed**, **capacity**, **cost**, and **durability**.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Types of storage (about 5 minutes)
 
-An **HDD** uses spinning disks and is cheap per GB. An **SSD** uses flash memory and is faster and quieter. The **cloud** stores data on remote servers.
+An **HDD** uses spinning disks and is often cheaper per GB. An **SSD** uses flash memory and usually offers faster access and quieter operation. The **cloud** stores data on remote servers.
 
 **Real-life scenario:** A laptop with an SSD starts faster than one with an HDD.
 
@@ -49,15 +49,15 @@ _________________________________________
 |---|---|
 | Cheap, large archive | HDD · SSD · Cloud |
 | Fast startup | HDD · SSD · Cloud |
-| Access from anywhere | HDD · SSD · Cloud |
+| Access from authorized connected devices | HDD · SSD · Cloud |
 
 ---
 
 ## Part 3 – Capacity and units (about 5 minutes)
 
-Units grow by about 1000: **KB**, **MB**, **GB**, **TB**. Larger files need more capacity.
+For decimal units, 1 MB = 1000 KB, 1 GB = 1000 MB, 1 TB = 1000 GB; binary units use a different scale. Larger files need more capacity.
 
-**Real-life scenario:** A 4 GB video fits on a 32 GB USB drive about eight times.
+**Real-life scenario:** A 32 GB drive with 32 GB usable free space can fit eight 4 GB videos, ignoring file-system overhead.
 
 **Critical thinking:** How many 4 GB videos fit in 1 TB (1000 GB)?
 
@@ -77,7 +77,7 @@ _________________________________________
 
 ## Part 4 – Redundancy and backup (about 5 minutes)
 
-Some **RAID** configurations help a system tolerate drive failures. They do not replace independent **backups**. The **3-2-1 rule**: 3 copies, 2 media types, 1 offsite.
+**RAID** combines multiple drives into one storage arrangement. Some RAID configurations help a system tolerate drive failures. They do not replace independent **backups**. The **3-2-1 rule**: three total copies (including original), stored on two media types, with one copy at a separate location. Keep backups authorized and protected.
 
 **Real-life scenario:** A school stores all grades on one drive. The drive fails.
 
@@ -91,7 +91,7 @@ _________________________________________
 
    _________________________
 
-2. **Circle** the safer plan: Backups in two places · One copy only
+2. **Circle** the safer plan: Independent approved backups · One copy only
 
 ---
 
@@ -99,13 +99,20 @@ _________________________________________
 
 Storage systems keep information available through different devices and media. Backups help recover lost files.
 
-**Do this:** Draw a diagram with a computer, an SSD, a USB, and the cloud.
+**Do this:** Draw a fictional computer with its internal SSD, an approved USB backup and an approved remote backup. Show the original and two backup copies.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
-Write one strength of each.
+Write one strength of each storage location (SSD, USB, remote).
+
+_________________________
+
+_________________________
 
 _________________________
 
@@ -118,7 +125,7 @@ _________________________
 - [ ] I know **HDD**, **SSD**, and **cloud**.
 - [ ] I understand **units**.
 - [ ] I know **RAID** and backups.
-- [ ] I can apply the **3-2-1 rule**.
+- [ ] I can explain the **3-2-1 rule** and sketch an example backup plan.
 - [ ] I choose storage for a need.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

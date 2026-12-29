@@ -9,7 +9,7 @@
 - I can trace valid state transitions.
 - I can identify rules that prevent invalid states.
 - I can reason about conflicting events.
-- I can model and test a game system.
+- I can model a game system and predict test results.
 
 ### Social
 - I can identify how game-system rules affect participation.

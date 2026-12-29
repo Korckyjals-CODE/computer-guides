@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **AI impact** describes how systems influence people, tasks and opportunities. Benefits may include assistance with repeated work, but errors, resource demands and unfair access can create costs. An evaluation should consider the people affected, not just technical performance.
+**What you will learn:** **Artificial intelligence (AI) impact** describes how such systems influence people, tasks and opportunities. An AI labeling tool, for example, can suggest categories but people still check suggestions. Benefits may include assistance with repeated work, but errors, resource demands and unfair access can create costs. An evaluation should consider the people affected, not just technical performance.
 
 **Do this:**
 
@@ -49,11 +49,11 @@ An AI tool can propose labels while staff check unusual suggestions and decide w
 
 ## Part 3 – Question an overclaim (about 5 minutes)
 
-A fictional provider advertises: Our tool always classifies classroom materials correctly. Its report describes a small test of clearly printed labels only. Evidence from these inputs cannot establish perfect performance in every intended situation.
+A fictional provider advertises: Our tool always classifies classroom materials correctly. Its report says it classified 18 of 20 clearly printed fictional labels correctly. It did not test faded or unusual labels. Evidence from these inputs cannot establish perfect performance in every intended situation.
 
 **Do this:**
 
-1. Rewrite the claim to describe only what the reported test can support. Name one additional test that would be useful.
+1. Rewrite the claim using the reported result and test condition, without claiming more. Name one additional test using varied labels.
 
    _________________________
 
@@ -63,7 +63,7 @@ A fictional provider advertises: Our tool always classifies classroom materials 
 
 ## Part 4 – Protect participation (about 5 minutes)
 
-A system may work differently with faded labels, unusual inputs or accessible materials not represented in its data. A responsible plan should allow people to challenge results and avoid collecting information that is unrelated to the task.
+A system may work differently with faded labels, unusual inputs or accessible materials not represented in its data. A responsible plan lets people challenge results, checks them using a human reviewer, and collects only relevant label or item information. Avoid student names or unrelated private records.
 
 **Do this:**
 
@@ -77,11 +77,11 @@ A system may work differently with faded labels, unusual inputs or accessible ma
 
 ## Part 5 – Decide with accountability (about 5 minutes)
 
-Adoption should rely on a defined purpose, evidence of useful outcomes, review of possible negative effects, and an opportunity for people to give feedback. A limited trial with adjustments can reveal more than an immediate permanent decision.
+Adoption should rely on a defined purpose, evidence of useful outcomes, review of possible negative effects, and an opportunity for people to give feedback. Obtain consent for the purpose and intended audience of feedback; collect only necessary information. A limited trial with adjustments can reveal more than an immediate permanent decision.
 
 **Do this:**
 
-1. Draw a decision chart for the fictional classroom labeling tool: trial evidence, anticipated benefits, risks, review process and a decision to continue, adjust or stop. Label one review criterion that considers users whose needs could be overlooked.
+1. Draw a decision chart using Part 3’s 18/20 clear-label result. Consider expected benefits, error risks, human review, whether to continue a limited trial, adjust or stop, and what new evidence is needed. Label one review criterion that considers users whose needs could be overlooked.
 
    ```
    +-------------------------------------------+

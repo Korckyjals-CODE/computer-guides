@@ -39,7 +39,22 @@
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
       @page { size: letter; margin: 0.5in; }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:22px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:42%}td:has(.fill-line) .fill-line{min-height:22px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}table{font-size:13px;table-layout:auto}th,td{padding:3px;overflow-wrap:normal;word-break:normal}th{min-width:42px}td:has(.fill-line){min-width:40px}}
+</style>
 </head>
 <body>
 
@@ -64,7 +79,7 @@
 
 <div class="part">
 <h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2>
-<p><strong>What you will learn:</strong> Labels reflect human choices. People who label data may have <strong>bias</strong>, may be <strong>underpaid</strong>, and may see <strong>sensitive content</strong>, so labeling raises ethical questions.</p>
+<p><strong>What you will learn:</strong> <strong>Data labeling</strong> assigns descriptions or categories to examples. Labels reflect human choices. People who label data may have <strong>bias</strong> (systematic unfairness), may work under unfair conditions, and may handle sensitive information, so labeling raises ethical questions.</p>
 <p><strong>Do this:</strong></p>
 <ol>
 <li><strong>Name</strong> one person who could be affected by a wrong label.<br><span class="fill-line"></span></li>
@@ -73,7 +88,7 @@
 </div>
 <div class="part">
 <h2>Part 2 – Bias in labels <span class="time">(about 5 minutes)</span></h2>
-<p>If labelers always tag certain jobs with one gender, the model learns stereotypes. Diverse teams and clear rules reduce this risk.</p>
+<p>If training labels associate certain jobs with one gender, a model trained on them may reproduce stereotypes. Diverse teams and clear rules reduce this risk.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> A hiring app learned from labels that favored one group.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> Who might be harmed?</p>
 <p><span class="fill-line"></span></p>
@@ -88,10 +103,10 @@
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – People behind the labels <span class="time">(about 5 minutes)</span></h2>
-<p>Many labelers work long hours for low pay. Some see disturbing content. Ethical companies provide <strong>fair pay</strong> and <strong>support</strong>.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> A worker labels violent images all day without breaks.</div>
+<p>Some labelers face long shifts, low pay or upsetting content. Ethical companies provide <strong>fair pay</strong> and <strong>support</strong>.</p>
+<div class="scenario-box"><strong>Real-life scenario:</strong> A fictional worker must classify distressing content for long periods without breaks or support.</div>
 <p><strong>Critical thinking:</strong> What support does she need?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Word bank:</strong> <em>pay</em> · <em>breaks</em> · <em>support</em></p>
@@ -107,17 +122,17 @@
 </div>
 <div class="part">
 <h2>Part 4 – Privacy in datasets <span class="time">(about 5 minutes)</span></h2>
-<p>Datasets may include faces or voices. <strong>Consent</strong> and <strong>anonymization</strong> protect the people in them.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> A company uses classroom photos to train a face model without asking.</div>
+<p>Datasets may include faces or voices. <strong>Consent</strong> is informed, voluntary permission. <strong>Anonymization</strong> aims to remove links to a person, but faces and voices can still identify them. Use authorized non-identifying examples and follow school policy.</p>
+<div class="scenario-box"><strong>Real-life scenario:</strong> A fictional company uses identifiable classroom photographs to train a model without appropriate permission.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> What is the problem?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong></p>
 <ol>
-<li><strong>Write</strong> two questions to ask before using photos in a dataset.<br><span class="fill-line"></span></li>
-<li><strong>Circle</strong> the ethical choice: Ask for consent · Collect quietly</li>
+<li><strong>Write</strong> two questions to ask before using photos in a dataset.<br><span class="fill-line"></span><span class="fill-line"></span></li>
+<li><strong>Circle</strong> the ethical choice: Obtain required authorization and appropriate consent · Collect quietly</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – Ethics checklist <span class="time">(about 5 minutes)</span></h2>
 <p>Fair labeling requires clear categories and an awareness that weak or biased labels can affect decisions.</p>
 <p><strong>Do this:</strong> Draw a checklist for fair data labeling.</p>

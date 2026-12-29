@@ -6,7 +6,7 @@
 
 ### Technical
 - I can define a protocol.
-- I can distinguish addressing and message format.
+- I can identify fields in a message format and match protocols to goals.
 - I can trace requests and responses.
 - I can explain acknowledgements and retries.
 - I can design a simple protocol.

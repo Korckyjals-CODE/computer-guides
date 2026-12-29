@@ -39,7 +39,7 @@ An improvement can transfer effort from staff to users. Record whose time is sav
 
 **Do this:**
 
-1. A new system saves staff 10 minutes but adds 15 minutes of total user effort. Calculate the net time change under equal weighting.
+1. A new system saves staff 10 minutes but adds 15 minutes of total user effort. Calculate the net change in combined staff and user minutes (treat every minute equally). State whether effort increased or decreased.
 
    _________________________
 
@@ -51,7 +51,7 @@ An improvement can transfer effort from staff to users. Record whose time is sav
 
 ## Part 3 – Protect data (about 5 minutes)
 
-A system can become efficient without collecting unnecessary private information. Anonymous request counts may suffice for a timing study.
+A system can become efficient without collecting unnecessary private information. **Data minimization** means collecting only necessary information. Anonymous request counts may suffice for a timing study.
 
 **Do this:**
 
@@ -81,7 +81,7 @@ Compare rates as well as counts. Completion percentage = completed ÷ total × 1
 
 ## Part 5 – Make a balanced case (about 5 minutes)
 
-A proposal should specify a benefit, a risk, a safeguard and a review measure.
+A proposal should specify a benefit, a risk, a safeguard and a review measure. A **metric** is a measurement; a **pilot** is a small trial before a wider change.
 
 **Do this:**
 
@@ -96,6 +96,8 @@ A proposal should specify a benefit, a risk, a safeguard and a review measure.
    ```
 
 2. Write one efficiency metric and one inclusion metric; propose a pilot decision rule.
+
+   _________________________
 
    _________________________
 

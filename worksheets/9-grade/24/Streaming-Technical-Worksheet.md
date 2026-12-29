@@ -54,7 +54,7 @@
 
 ## Part 3 – Track the buffer (about 5 minutes)
 
-A **buffer** holds media data that has arrived but has not yet played. In this simplified model, playback consumes 2 chunks per second and each row shows chunks arriving during one second. Start with 4 chunks; remaining = prior buffer + arrivals − 2. The examples never require consumption beyond the data available.
+A **buffer** holds media data that has arrived but has not yet played. In this simplified model, playback consumes 2 chunks per second and each row shows chunks arriving during one second. Start with 4 chunks. In this simplified model each second’s arriving chunks become available before that second’s playback. Remaining = prior buffer + arrivals − 2. The examples never require consumption beyond the data available.
 
 **Do this:**
 
@@ -75,11 +75,11 @@ A **buffer** holds media data that has arrived but has not yet played. In this s
 
 ## Part 4 – Adjust the rate (about 5 minutes)
 
-An adaptive system can choose a lower encoded bitrate when estimated available throughput falls. Real systems also leave spare capacity for overhead and variation. In this paper model, choose the largest rate strictly below the stated throughput from 48, 96 and 160 kb/s.
+An **adaptive system** can choose a lower encoded bitrate when estimated **throughput** (delivered data per second) falls. Real systems also leave spare capacity for overhead and variation. In this paper model, choose the largest rate strictly below the stated throughput from 48, 96 and 160 kb/s.
 
 **Do this:**
 
-1. Choose a rate and explain why leaving spare capacity can reduce interruptions.
+1. Choose the highest allowed rate for each estimate. Explain why leaving spare capacity can reduce interruptions.
 
    | Available throughput | Chosen rate |
    | --- | --- |
@@ -87,7 +87,9 @@ An adaptive system can choose a lower encoded bitrate when estimated available t
    | 120 kb/s | _____ |
    | 70 kb/s | _____ |
 
-2. Explain why a lower rate may affect audio quality.
+   Spare capacity helps because: _________________________
+
+2. Explain why a lower encoded bitrate may preserve less audio detail, even if it helps avoid interruptions.
 
    _________________________
 
@@ -99,7 +101,7 @@ A streaming path includes a source, encoded portions, network delivery, a playba
 
 **Do this:**
 
-1. Sketch the path for an invented spoken weather update. Label each stage. Mark where temporary chunks wait and where a rate change could be requested. Add one test for an interruption in delivery.
+1. Sketch the path for an invented spoken weather update: source → encoded chunks → network → playback buffer → decoder → audio output. Mark the player requesting a lower rate if throughput falls. In a test start with 4 chunks, receive no new chunks, and consume 2 per second; state when the buffer reaches zero.
 
    ```
    +-------------------------------------------+
@@ -108,6 +110,8 @@ A streaming path includes a source, encoded portions, network delivery, a playba
    |                                           |
    +-------------------------------------------+
    ```
+
+   Interruption test result: _________________________
 
 ---
 

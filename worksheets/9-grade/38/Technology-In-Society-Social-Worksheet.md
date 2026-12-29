@@ -1,4 +1,4 @@
-# Technology In Society: Social Worksheet
+# Technology in Society: Social Worksheet
 
 **Grade 9 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
@@ -81,7 +81,7 @@ A responsible organization explains how to access a service, what information it
 
 ## Part 5 – Propose an inclusive policy review (about 5 minutes)
 
-A useful review examines whether people can access the service, understand information, complete intended tasks and receive support. Decision-makers should consider evidence from different participants, report limitations and adjust the service when necessary.
+A useful review examines whether people can access the service, understand information, complete intended tasks and receive support. Decision-makers should ask permission before collecting feedback, use only needed information from different participants, report limitations and adjust the service when necessary.
 
 **Do this:**
 
@@ -111,4 +111,4 @@ When all boxes are checked, you have reviewed the main ideas from this worksheet
 
 ---
 
-*Worksheet on Technology In Society (Social). Central topic: Technology In Society. Main technology area: Technology in society, participation and governance.*
+*Worksheet on Technology in Society (Social). Central topic: Technology in Society. Main technology area: Technology in society, participation and governance.*

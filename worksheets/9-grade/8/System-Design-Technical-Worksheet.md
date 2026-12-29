@@ -35,7 +35,7 @@
 
 ## Part 2 – Identify components (about 5 minutes)
 
-A school booking system can include interface, server, database and authentication. Each has a role.
+An interface shows available slots and receives input. A server verifies booking rules and decides outcomes; a database stores confirmed records; authentication checks identity.
 
 **Do this:**
 
@@ -52,7 +52,7 @@ A school booking system can include interface, server, database and authenticati
 
 ## Part 3 – Trace information (about 5 minutes)
 
-A booking request travels from interface to server; the server checks availability and stores a valid reservation. It returns a confirmation to the interface.
+A request from an authenticated, authorized user travels from interface to server; the server validates it and checks availability, stores a valid free reservation, then returns confirmation. The check and save must prevent overlapping reservations.
 
 **Do this:**
 
@@ -69,7 +69,7 @@ A booking request travels from interface to server; the server checks availabili
 
 ## Part 4 – Test failure cases (about 5 minutes)
 
-If the network fails, the system should not claim the booking was saved. If a slot is already taken, it should report conflict.
+If the request never reaches the server, the system cannot save it. If the confirmation is lost after saving, the user must see uncertain status and check the existing reservation before retrying. If a slot is already taken, report conflict.
 
 **Do this:**
 
@@ -77,7 +77,7 @@ If the network fails, the system should not claim the booking was saved. If a sl
 
    | Case | Response |
    | --- | --- |
-   | Network unavailable before save | _____ |
+   | Request never reaches server | _____ |
    | Slot taken | _____ |
    | Valid free slot | _____ |
 
@@ -89,7 +89,7 @@ A system diagram helps show dependencies and error paths. Plan a booking system 
 
 **Do this:**
 
-1. Draw four components and arrows for request, validation, storage and response.
+1. Draw interface, server, database and authentication within a system boundary; label request, identity/validation checks, storage and response arrows. Show an invalid or conflict response.
 
    ```
    +-------------------------------------------+
@@ -99,7 +99,7 @@ A system diagram helps show dependencies and error paths. Plan a booking system 
    +-------------------------------------------+
    ```
 
-2. Discuss or reflect: Why should a server check availability even if the page shows it as free?
+2. Explain why the server must check availability when saving even if the page previously showed the slot as free.
 
    _________________________
 

@@ -6,7 +6,7 @@
 
 ### Technical
 - I can distinguish input, processing and output.
-- I can define a transformation rule.
+- I can apply an aggregation rule.
 - I can calculate a summary.
 - I can identify invalid records.
 - I can design a processing pipeline.
@@ -16,7 +16,7 @@
 - I can compare groups with context.
 - I can identify unsafe data handling.
 - I can report limitations.
-- I can design a fair process.
+- I can propose a follow-up question for a careful report.
 
 ## Files
 

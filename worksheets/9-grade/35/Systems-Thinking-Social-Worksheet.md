@@ -69,7 +69,7 @@ A fictional school compares keeping supplies in each room with keeping them at a
 
 **Do this:**
 
-1. Describe one criterion related to access and one related to resource use. Explain why both should inform the decision.
+1. Describe one **criterion** (rule for comparing options) related to access and one related to resource use. Explain why both should inform the decision.
 
    _________________________
 
@@ -81,7 +81,7 @@ A fictional school compares keeping supplies in each room with keeping them at a
 
 ## Part 5 – Plan evidence-based improvement (about 5 minutes)
 
-A school can test a small change, collect appropriate measures, listen to affected users and revise when new problems appear. Evaluation should avoid treating one number as proof that an entire system works well.
+A school can test a small change, collect appropriate measures, ask affected users for permission before collecting their feedback and revise when new problems appear. Evaluation should avoid treating one number as proof that an entire system works well.
 
 **Do this:**
 

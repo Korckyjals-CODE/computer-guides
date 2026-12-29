@@ -1,12 +1,12 @@
 # Data Labeling: Technical Worksheet
 
-**Grade 9 · Worksheet · About 25 minutes**  
+**Grade 9 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Data labeling** means adding tags to data so that people and programs understand it. A photo of a cat receives the label **cat**. Machine learning models learn from many labeled examples.
+**What you will learn:** **Data labeling** means adding tags to data so that people and programs understand it. A photo of a cat receives the label **cat**. In **supervised machine learning**, a model learns patterns from labeled examples.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Kinds of labels (about 5 minutes)
 
-Labels may be **categories** (cat/dog), **numbers** (price) or **boxes** drawn around objects. The type depends on the task: classification, regression or detection.
+Labels may be **categories** (cat/dog), **numbers** (price) or **boxes** drawn around objects. A **classification** task predicts a category, **regression** predicts a numerical value, and **detection** predicts object location and category.
 
 **Real-life scenario:** A dataset has photos of fruit, each marked apple, banana or orange.
 
@@ -56,7 +56,7 @@ _________________________________________
 
 ## Part 3 – Quality of labels (about 5 minutes)
 
-If labels are wrong, the model learns wrong. Clear **instructions**, **examples**, and a **second reviewer** improve quality.
+Incorrect labels can reduce a model’s accuracy. Clear **instructions**, **examples**, and a **second reviewer** improve quality.
 
 **Real-life scenario:** A labeler marks a lemon as “orange” by mistake. The app later confuses them.
 
@@ -71,14 +71,14 @@ _________________________________________
 | Practice | Benefit |
 |---|---|
 | Written guidelines | _____ |
-| Two people label the same item | _____ |
+| Two people label the same item independently; compare results | _____ |
 | Sample photos | _____ |
 
 ---
 
 ## Part 4 – Label a small set (about 5 minutes)
 
-A **training set** needs balance. If 95% of photos are cats, the model will favor cats. Add more variety.
+A **training set** provides examples for learning. If it contains very few examples of one category, the model may learn that category poorly. The right distribution depends on the goal and intended use.
 
 **Real-life scenario:** A set has 90 cat photos and 10 dog photos.
 
@@ -92,7 +92,7 @@ _________________________________________
 
    _________________________
 
-2. **Circle** the better set: 50 cats and 50 dogs · 95 cats and 5 dogs
+2. **Circle** the better set for equal practice on both categories: 50 cats and 50 dogs · 95 cats and 5 dogs
 
 ---
 
@@ -100,13 +100,16 @@ _________________________________________
 
 Data labels describe categories in a consistent way so data can be understood and analyzed.
 
-**Do this:** Draw three objects and label each with a category and a confidence from 0 to 100%.
+**Do this:** Use these label rules: fruit = apple or pear; tool = hammer or wrench; unclear = cannot tell. Sketch an apple, a wrench, and one ambiguous shape. Label each using the rules and give a confidence estimate (how sure you are, from 0% to 100%).
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
-Explain why confidence matters.
+Explain why low confidence should trigger a second review, not be treated as proof of a correct label.
 
 _________________________
 
@@ -117,9 +120,9 @@ _________________________
 **Checklist.** Put a ✓ in the box when it is true for you.
 
 - [ ] I know what **data labeling** is.
-- [ ] I can name **label types**.
+- [ ] I can distinguish category and numerical **label types**.
 - [ ] I know why **quality** matters.
-- [ ] I know **balanced** data is better.
+- [ ] I can explain why enough examples for each intended category matter.
 - [ ] I can label a small set.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

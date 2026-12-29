@@ -1,12 +1,12 @@
 # IoT: Social Worksheet
 
-**Grade 9 · Worksheet · About 25 minutes**  
+**Grade 9 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________\
+**Grade/Section:** _________________________\
 **Date:** _________________________
 
 ---
@@ -21,121 +21,117 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Connected sensors in public places affect people who never bought a device and never opened an account. In this worksheet you will set limits on a useful city system, ask who **owns** the data, weigh the cost of devices that are always on and often replaced, and write a recommendation that keeps a benefit without pretending everyone agreed.
+**What you will learn:** The **Internet of Things (IoT)** connects physical devices that exchange data with systems. Public sensors may help services but also affect people who did not choose them. Consider limited purposes, privacy, governance and resource costs.
 
 **Do this:**
 
-1. **Name one public place** where a sensor system could help (a street, a bus stop, a school entrance, a park).
+1. Name a fictional public service using a sensor and one group affected by its use.
 
    _________________________
 
-2. **Write one sentence** about who uses that place but would not be the buyer of the system.
-
-   _________________________________________
+   _________________________
 
 ---
 
-## Part 2 – A benefit that can overreach (about 5 minutes)
+## Part 2 – Benefit and purpose (about 5 minutes)
 
-A city can use streetlight sensors to time traffic lights so buses and pedestrians wait less. The same hardware can sometimes estimate how many phones pass, how long people linger, or which corner is busy at night. The first use schedules a signal. The second use describes people’s movements. People walking to school did not sit in the meeting where that choice was made.
-
-**Real-life scenario:** The city proposes sensors on streetlights along the route to your school. The stated goal is shorter waits at two crossings. The vendor’s brochure also offers “crowd paths” and “dwell time” for shops.
-
-**Discuss with a partner or reflect in writing:** Which use is justified by the crossing problem? Which use should be limited or refused? Who is missing from the decision?
-
-_________________________________________
-_________________________________________
-
-**Do this:** Sort the features. Write **Keep**, **Limit**, or **Refuse**.
-
-| Feature | Keep, limit, or refuse? | Reason |
-|---------|-------------------------|--------|
-| Count vehicles so a light can change | _____ | _____ |
-| Estimate how long people stand outside a particular shop | _____ | _____ |
-| Keep a record that follows the same phone along the whole walking route | _____ | _____ |
-| Publish a monthly total of pedestrians at the crossing | _____ | _____ |
-
----
-
-## Part 3 – Who the data belongs to (about 5 minutes)
-
-Three groups often claim IoT data. The **city** says it paid for safer streets. The **vendor** says its software created the reports and its contract allows reuse. The **people counted** say the data describes them in a place they have to use. A contract can say one thing. A fair policy still has to say how long data is kept, whether it can be sold, and how someone can ask what was collected about a place they use every day.
-
-**Critical thinking:** If the vendor may sell “anonymized” path data to advertisers, does removing names finish the question? Write what can still be learned about a neighborhood, and one contract limit you would require.
-
-_________________________________________
-_________________________________________
-
-**Do this:** Decide who should control each decision. Write **City**, **Vendor**, **People who use the street**, or **More than one**.
-
-| Decision | Who should control it? | Why |
-|----------|------------------------|-----|
-| How long raw sensor data is stored | _____ | _____ |
-| Whether path data can be sold | _____ | _____ |
-| Whether a crossing total is published each month | _____ | _____ |
-| Turning the extra “dwell time” feature off | _____ | _____ |
-
----
-
-## Part 4 – Always on, often replaced (about 5 minutes)
-
-IoT hardware uses energy even when the benefit is a small report. Cheap sensors are sometimes replaced on a short cycle because a newer model is easier to manage than an old one. That creates **e-waste** and a stream of devices that must be set up, secured, and disposed of. A system that is slightly less fancy and lasts longer can be the more responsible design.
-
-**Real-life scenario:** Option A replaces streetlight sensors every three years and stores detailed movement data. Option B uses fewer sensors, keeps them for seven years, and stores only hourly crossing totals.
-
-**Do this:** Compare the options, then choose.
-
-| Question | Option A | Option B |
-|----------|----------|----------|
-| Detail available to the city | _____ | _____ |
-| Energy and replacement waste | _____ | _____ |
-| Risk of describing individuals | _____ | _____ |
-| Your choice (A or B) and one sentence why | _____ | _____ |
-
----
-
-## Part 5 – A recommendation with a limit (about 5 minutes)
-
-A useful recommendation does not say only “yes” or “no.” It names the benefit to keep, the limit to require, and the question that is still open.
+A fictional council wants to understand how many people use a crossing. Proposal A uses a non-imaging counter that stores only hourly totals; proposal B collects individual movement histories. The stated purpose is counting crossings, not following individuals.
 
 **Do this:**
 
-1. **Write a short recommendation** to a city council about the school-route sensors.
+1. Compare the two proposals for the stated purpose.
 
-   - Benefit to keep: _________________________________________
-   - Limit to require: _________________________________________
-   - Question still unanswered: _________________________________________
+   | Option | Useful data | Privacy concern |
+   | --- | --- | --- |
+   | Hourly crossing totals | _____ | _____ |
+   | Individual movement histories | _____ | _____ |
 
-2. **Sketch the walking route** to school. Mark one corner where a crossing counter is justified and one place where a sensor that follows a path is not.
+2. Recommend the least intrusive option that meets the goal and give a reason.
 
-```
-┌─────────────────────────────────────────┐
-│  (Sketch the route. Mark yes and no.)   │
-│                                         │
-│                                         │
-│                                         │
-└─────────────────────────────────────────┘
-```
+   _________________________
 
-3. **Critical thinking:** Name one group who should be in the room before a vote (students, shop owners, people without phones, transit riders, or another group). What would they notice that officials might miss?
+---
 
-   _________________________________________
-   _________________________________________
+## Part 3 – Govern the data (about 5 minutes)
+
+The council, vendor and people using the service may have different interests. Governance means agreed rules about what is collected, who may access it, how long it is retained and whether it can be reused. Removing names does not guarantee that movement records are anonymous. Even very small totals can reveal information in context, so sharing should be limited.
+
+**Do this:**
+
+1. For the fictional crossing counter, propose a limit for each decision.
+
+   | Decision | Proposed limit |
+   | --- | --- |
+   | Purpose of collection | _____ |
+   | Who may access detailed records | _____ |
+   | Retention and any reuse | _____ |
+
+2. Explain why removing names alone does not make movement history risk-free.
+
+   _________________________
+
+---
+
+## Part 4 – Resource costs (about 5 minutes)
+
+Consider two hypothetical counters: A uses 10 devices replaced every three years; B uses five devices replaced every six years. Assume identical watts per device, the same hours of operation and equal service quality. Electricity use is proportional to device count in this model. Estimate average replacements per year by dividing device count by years of service. This is not a full environmental assessment.
+
+**Do this:**
+
+1. Compare their relative electricity use and replacement frequency; state one assumption or limitation.
+
+   _________________________
+
+   _________________________
+
+   _________________________
+
+---
+
+## Part 5 – Recommend a responsible service (about 5 minutes)
+
+A careful recommendation states the benefit, a safeguard, an unanswered question and who should help review the proposal. Use fictional places and roles only.
+
+**Do this:**
+
+1. Write three short points for the fictional crossing counter: benefit, privacy limit, and question still unanswered.
+
+   _________________________
+
+   _________________________
+
+   _________________________
+
+2. Draw a fictional crossing (no real location or route), where the aggregate count happens and where the aggregate summary goes.
+
+   ```
+   +-------------------------------------------+
+   |                                           |
+   |                                           |
+   |                                           |
+   +-------------------------------------------+
+   ```
+
+3. Name one affected group that should be heard before adoption and why.
+
+   _________________________
+
+   _________________________
 
 ---
 
 ## Part 6 – Check what you learned (about 2 minutes)
 
-**Checklist.** Put a ✓ in the box when it is true for you.
+Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can separate a public benefit of IoT from a use that describes people’s movements too closely.
-- [ ] I can say who claims ownership of sensor data and which claim I would limit by contract.
-- [ ] I can explain why “anonymized” path data can still describe a neighborhood.
-- [ ] I can compare a data-heavy, short-lived system with a simpler one that lasts longer.
-- [ ] I can write a recommendation that includes a benefit, a limit, and an open question, and I can mark where a sensor belongs on a route.
+- [ ] I can identify people affected by a public sensor.
+- [ ] I can compare collection methods for a stated purpose.
+- [ ] I can recommend data-governance limits.
+- [ ] I can reason about energy and replacement assumptions.
+- [ ] I can make a recommendation with benefits, limits and review.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
 ---
 
-*Worksheet on IoT (Social). Central topic: IoT. Main technology area: Connected systems, public data, and civic choices.*
+*Worksheet on IoT (Social). Central topic: IoT. Main technology area: Connected systems, public data and civic choices.*

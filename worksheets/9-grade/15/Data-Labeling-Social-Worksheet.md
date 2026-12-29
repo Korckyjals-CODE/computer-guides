@@ -1,12 +1,12 @@
 # Data Labeling: Social Worksheet
 
-**Grade 9 · Worksheet · About 25 minutes**  
+**Grade 9 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Labels reflect human choices. People who label data may have **bias**, may be **underpaid**, and may see **sensitive content**, so labeling raises ethical questions.
+**What you will learn:** **Data labeling** assigns descriptions or categories to examples. Labels reflect human choices. People who label data may have **bias** (systematic unfairness), may work under unfair conditions, and may handle sensitive information, so labeling raises ethical questions.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Bias in labels (about 5 minutes)
 
-If labelers always tag certain jobs with one gender, the model learns stereotypes. Diverse teams and clear rules reduce this risk.
+If training labels associate certain jobs with one gender, a model trained on them may reproduce stereotypes. Diverse teams and clear rules reduce this risk.
 
 **Real-life scenario:** A hiring app learned from labels that favored one group.
 
@@ -56,9 +56,9 @@ _________________________________________
 
 ## Part 3 – People behind the labels (about 5 minutes)
 
-Many labelers work long hours for low pay. Some see disturbing content. Ethical companies provide **fair pay** and **support**.
+Some labelers face long shifts, low pay or upsetting content. Ethical companies provide **fair pay** and **support**.
 
-**Real-life scenario:** A worker labels violent images all day without breaks.
+**Real-life scenario:** A fictional worker must classify distressing content for long periods without breaks or support.
 
 **Critical thinking:** What support does she need?
 
@@ -78,9 +78,9 @@ _________________________________________
 
 ## Part 4 – Privacy in datasets (about 5 minutes)
 
-Datasets may include faces or voices. **Consent** and **anonymization** protect the people in them.
+Datasets may include faces or voices. **Consent** is informed, voluntary permission. **Anonymization** aims to remove links to a person, but faces and voices can still identify them. Use authorized non-identifying examples and follow school policy.
 
-**Real-life scenario:** A company uses classroom photos to train a face model without asking.
+**Real-life scenario:** A fictional company uses identifiable classroom photographs to train a model without appropriate permission.
 
 **Discuss with a partner or reflect in writing:** What is the problem?
 
@@ -92,7 +92,9 @@ _________________________________________
 
    _________________________
 
-2. **Circle** the ethical choice: Ask for consent · Collect quietly
+   _________________________
+
+2. **Circle** the ethical choice: Obtain required authorization and appropriate consent · Collect quietly
 
 ---
 
@@ -103,7 +105,10 @@ Fair labeling requires clear categories and an awareness that weak or biased lab
 **Do this:** Draw a checklist for fair data labeling.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Mark the item you think matters most.

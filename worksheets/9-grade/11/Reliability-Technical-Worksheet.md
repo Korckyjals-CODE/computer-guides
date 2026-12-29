@@ -1,12 +1,12 @@
 # Reliability: Technical Worksheet
 
-**Grade 9 · Worksheet · About 25 minutes**  
+**Grade 9 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Reliability** means a system does what users need, when they need it, for as long as expected. You will explore **uptime**, **redundancy** (backup parts or paths), and common **failure modes**—ways systems can stop working—so you can reason about dependable digital systems.
+**What you will learn:** **Reliability** means a system works correctly over an expected period. **Availability** measures how often it is ready for use. You will explore **uptime**, **redundancy** (backup parts or paths), and common **failure modes**—ways systems can stop working—so you can reason about dependable digital systems.
 
 **Do this:**
 
@@ -37,19 +37,21 @@
 
 ## Part 2 – Uptime and availability (about 5 minutes)
 
-**Uptime** is the time a system is working and reachable. **Downtime** is when it is not. People often talk about availability as a percentage (e.g. “up 99% of the month”), but what matters most is whether the system is available during the hours you actually need it.
+**Uptime** is the time a system is working and reachable; **downtime** is when it is not. Availability over a monitored period = uptime ÷ total time × 100%. People often talk about availability as a percentage (e.g. “up 99% of the month”), but what matters most is whether the system is available during the hours you actually need it.
 
 **Real-life scenario:** The school portal was online all weekend but offline Monday 8:00–9:30 a.m. while students submit homework. Weekend uptime looked fine in a report—yet the outage hit the most important window.
 
-**Discuss with a partner or reflect in writing:** Why can high average uptime still feel unreliable to users?
+**Discuss with a partner or reflect in writing:** Calculate availability for 22 of 24 monitored hours (round to one decimal place). Why might high average availability still feel unreliable to users?
 
-_________________________________________
+_________________________
+
+_________________________
 
 **Do this:** Label each statement **U** (supports uptime/availability thinking) or **N** (not about uptime).
 
 | Statement | U or N? |
 |-----------|---------|
-| The printer was reachable for 22 of 24 school hours yesterday | _____ |
+| The printer was reachable for 22 of 24 monitored hours | _____ |
 | The app’s icons look more modern after a redesign | _____ |
 | Login failed for the first period three mornings this week | _____ |
 | Teachers prefer a blue theme over green | _____ |
@@ -58,11 +60,11 @@ _________________________________________
 
 ## Part 3 – Redundancy: backup paths and spare parts (about 5 minutes)
 
-**Redundancy** means having an extra path or spare so one failure does not stop everything. Examples: a second Wi-Fi access point, a spare charger, dual internet links, or saving a file both on a laptop and in a cloud folder. Redundancy costs more (money, space, setup) but raises reliability.
+**Redundancy** means having an extra path or spare so one failure does not stop everything. Examples: a second Wi-Fi access point, a spare charger, dual internet links, or a separate approved backup that supports recovery. Redundancy may cost more (money, space, setup) and can improve availability if the extra path avoids the failed component.
 
-**Real-life scenario:** Lab A has one network switch. When it fails, every computer loses the internet. Lab B has two switches; half the room stays online if one fails.
+**Real-life scenario:** Lab A has one network switch. When it fails, every computer loses the internet. Lab B uses a spare, preconfigured switch that authorized IT staff can use to restore the network when the first switch fails. The change still takes time.
 
-**Critical thinking:** Which lab is designed for higher reliability, and what trade-off does Lab B accept?
+**Critical thinking:** Which lab can recover more quickly from switch failure, and what trade-off does Lab B accept?
 
 _________________________________________
 
@@ -73,7 +75,7 @@ _________________________________________
 | One shared USB drive holds every club’s only copy of videos | _____ |
 | Two projectors so class continues if one bulb dies | _____ |
 | Homework saved only on one phone with no backup | _____ |
-| School Wi-Fi plus a known mobile-hotspot plan for emergencies | _____ |
+| School Wi-Fi plus an independent school-approved backup connection | _____ |
 
 ---
 
@@ -86,11 +88,11 @@ A **failure mode** is a specific way something can break or stop working: power 
 **Do this:**
 
 1. **List three failure modes** for a shared classroom laptop (be specific).
-   a. _________________________
-   b. _________________________
-   c. _________________________
+   Failure mode 1: _________________________
+   Failure mode 2: _________________________
+   Failure mode 3: _________________________
 
-2. **For one failure mode**, write one simple prevention step.
+2. **For one failure mode**, write one safe prevention step; leave electrical repairs, charging strips and system changes to authorized staff.
 
    _________________________
 
@@ -105,10 +107,15 @@ A reliability sketch shows how checks and backups help keep services dependable.
 1. **Sketch a simple reliable setup** for one school service (Wi-Fi, file storage, or printing). Show the main path and at least one redundant/backup idea. Label a failure mode you are guarding against.
 
 ```
-(Your sketch)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 2. **Explain** in one or two sentences how your sketch improves uptime or recovery compared with a single-path design.
+
+   _________________________
 
    _________________________
 
@@ -118,7 +125,7 @@ A reliability sketch shows how checks and backups help keep services dependable.
 
 **Checklist.** Put a ✓ in the box when it is true for you.
 
-- [ ] I can explain **reliability** in everyday language.
+- [ ] I can identify a reliability failure and its impact.
 - [ ] I can describe **uptime** and why timing of downtime matters.
 - [ ] I can give an example of **redundancy** vs a single point of failure.
 - [ ] I can list common **failure modes** and a prevention step.

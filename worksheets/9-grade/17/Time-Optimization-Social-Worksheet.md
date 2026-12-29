@@ -1,12 +1,12 @@
 # Time Optimization: Social Worksheet
 
-**Grade 9 · Worksheet · About 25 minutes**  
+**Grade 9 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,11 +21,11 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Optimizing time is not about working nonstop. It includes **well-being**, fairness, and respect for others' time. Efficient does not mean harmful.
+**What you will learn:** **Time optimization** means using time effectively while meeting meaningful goals. It is not about working nonstop. It includes **well-being**, fairness, and respect for others' time. Efficient does not mean harmful.
 
 **Do this:**
 
-1. **Write** one thing you would never give up time for.
+1. **Write** one important activity that should be protected when planning time.
 
    _________________________
 
@@ -35,9 +35,9 @@
 
 ## Part 2 – Burnout and balance (about 5 minutes)
 
-**Burnout** is deep tiredness from too much work and stress. Optimization should protect rest, family, and health.
+**Burnout** describes exhaustion associated with prolonged unmanaged work-related stress. Excessive workload can also harm student well-being. Optimization should protect rest, family, and health.
 
-**Real-life scenario:** A student cuts sleep to fit more tasks and gets sick.
+**Real-life scenario:** A fictional student repeatedly cuts sleep to fit more tasks and feels tired and unfocused.
 
 **Discuss with a partner or reflect in writing:** Was that good optimization?
 
@@ -57,7 +57,7 @@ _________________________________________
 
 Our efficiency affects others. Meetings with no purpose or last-minute demands waste **their** time.
 
-**Real-life scenario:** A leader calls a long meeting that could be a short message.
+**Real-life scenario:** A fictional team leader calls a long online meeting for a simple update that could be a short message. An **agenda** lists meeting topics.
 
 **Critical thinking:** How do others feel?
 
@@ -70,7 +70,7 @@ _________________________________________
 | Sentence | Word |
 |---|---|
 | Every meeting needs a ... | _____ |
-| A written ... keeps meetings short | _____ |
+| A written ... lists topics and helps meetings stay focused | _____ |
 | Showing ... for others' time builds trust | _____ |
 
 ---
@@ -102,7 +102,10 @@ A team can write a **time promise**: how they respect time and rest.
 **Do this:** Draw a poster with three time promises.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write the promise most important to you.

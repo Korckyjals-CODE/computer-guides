@@ -39,7 +39,22 @@
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
       @page { size: letter; margin: 0.5in; }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:22px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:42%}td:has(.fill-line) .fill-line{min-height:22px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}table{font-size:13px;table-layout:auto}th,td{padding:3px;overflow-wrap:normal;word-break:normal}th{min-width:42px}td:has(.fill-line){min-width:40px}}
+</style>
 </head>
 <body>
 
@@ -64,7 +79,7 @@
 
 <div class="part">
 <h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2>
-<p><strong>What you will learn:</strong> <strong>Data labeling</strong> means adding tags to data so that people and programs understand it. A photo of a cat receives the label <strong>cat</strong>. Machine learning models learn from many labeled examples.</p>
+<p><strong>What you will learn:</strong> <strong>Data labeling</strong> means adding tags to data so that people and programs understand it. A photo of a cat receives the label <strong>cat</strong>. In <strong>supervised machine learning</strong>, a model learns patterns from labeled examples.</p>
 <p><strong>Do this:</strong></p>
 <ol>
 <li><strong>Name</strong> an app that recognizes images or sounds.<br><span class="fill-line"></span></li>
@@ -73,7 +88,7 @@
 </div>
 <div class="part">
 <h2>Part 2 – Kinds of labels <span class="time">(about 5 minutes)</span></h2>
-<p>Labels may be <strong>categories</strong> (cat/dog), <strong>numbers</strong> (price) or <strong>boxes</strong> drawn around objects. The type depends on the task: classification, regression or detection.</p>
+<p>Labels may be <strong>categories</strong> (cat/dog), <strong>numbers</strong> (price) or <strong>boxes</strong> drawn around objects. A <strong>classification</strong> task predicts a category, <strong>regression</strong> predicts a numerical value, and <strong>detection</strong> predicts object location and category.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> A dataset has photos of fruit, each marked apple, banana or orange.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> What type of label is this?</p>
 <p><span class="fill-line"></span></p>
@@ -88,9 +103,9 @@
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Quality of labels <span class="time">(about 5 minutes)</span></h2>
-<p>If labels are wrong, the model learns wrong. Clear <strong>instructions</strong>, <strong>examples</strong>, and a <strong>second reviewer</strong> improve quality.</p>
+<p>Incorrect labels can reduce a model’s accuracy. Clear <strong>instructions</strong>, <strong>examples</strong>, and a <strong>second reviewer</strong> improve quality.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> A labeler marks a lemon as “orange” by mistake. The app later confuses them.</div>
 <p><strong>Critical thinking:</strong> How could the team reduce such errors?</p>
 <p><span class="fill-line"></span></p>
@@ -100,29 +115,29 @@
 <thead><tr><th>Practice</th><th>Benefit</th></tr></thead>
 <tbody>
 <tr><td>Written guidelines</td><td><span class="fill-line"></span></td></tr>
-<tr><td>Two people label the same item</td><td><span class="fill-line"></span></td></tr>
+<tr><td>Two people label the same item independently; compare results</td><td><span class="fill-line"></span></td></tr>
 <tr><td>Sample photos</td><td><span class="fill-line"></span></td></tr>
 </tbody>
 </table>
 </div>
 <div class="part">
 <h2>Part 4 – Label a small set <span class="time">(about 5 minutes)</span></h2>
-<p>A <strong>training set</strong> needs balance. If 95% of photos are cats, the model will favor cats. Add more variety.</p>
+<p>A <strong>training set</strong> provides examples for learning. If it contains very few examples of one category, the model may learn that category poorly. The right distribution depends on the goal and intended use.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> A set has 90 cat photos and 10 dog photos.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> What problem might appear?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong></p>
 <ol>
 <li><strong>Write</strong> one way to make the set more balanced.<br><span class="fill-line"></span></li>
-<li><strong>Circle</strong> the better set: 50 cats and 50 dogs · 95 cats and 5 dogs</li>
+<li><strong>Circle</strong> the better set for equal practice on both categories: 50 cats and 50 dogs · 95 cats and 5 dogs</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – Labeling sketch <span class="time">(about 5 minutes)</span></h2>
 <p>Data labels describe categories in a consistent way so data can be understood and analyzed.</p>
-<p><strong>Do this:</strong> Draw three objects and label each with a category and a confidence from 0 to 100%.</p>
+<p><strong>Do this:</strong> Use these label rules: fruit = apple or pear; tool = hammer or wrench; unclear = cannot tell. Sketch an apple, a wrench, and one ambiguous shape. Label each using the rules and give a confidence estimate (how sure you are, from 0% to 100%).</p>
 <div class="sketch-box"></div>
-<p>Explain why confidence matters.</p>
+<p>Explain why low confidence should trigger a second review, not be treated as proof of a correct label.</p>
 <p><span class="fill-line"></span></p>
 </div>
 <div class="part checklist-wrapper">
@@ -130,9 +145,9 @@
 <p><strong>Checklist.</strong> Put a ✓ in the box when it is true for you.</p>
 <ul class="checklist">
 <li>□ I know what <strong>data labeling</strong> is.</li>
-<li>□ I can name <strong>label types</strong>.</li>
+<li>□ I can distinguish category and numerical <strong>label types</strong>.</li>
 <li>□ I know why <strong>quality</strong> matters.</li>
-<li>□ I know <strong>balanced</strong> data is better.</li>
+<li>□ I can explain why enough examples for each intended category matter.</li>
 <li>□ I can label a small set.</li>
 </ul>
 <p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p>

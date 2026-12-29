@@ -81,7 +81,7 @@ A fictional process uses restricted request information to make decisions. Only 
 
 ## Part 5 – Propose a balanced organizational review (about 5 minutes)
 
-An improvement can be tested on a small scale, with criteria for efficiency, accuracy, access and privacy. An organization should review outcomes with affected participants and revise a process when evidence reveals a problem.
+An improvement can be tested on a small scale, with criteria for efficiency, accuracy, access and privacy. An organization should ask participants for permission before collecting feedback, limit it to needed information and review outcomes with affected participants. It should revise a process when evidence reveals a problem.
 
 **Do this:**
 

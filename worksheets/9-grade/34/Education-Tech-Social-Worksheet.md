@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Education technology** influences who can participate, how work is assessed and how people communicate. Equitable access means reducing barriers to the same learning goal. Privacy, academic integrity and healthy study routines also matter.
+**What you will learn:** **Education technology** influences who can participate, how work is assessed and how people communicate. **Equitable access** means reducing barriers to the same learning goal. Privacy, academic integrity and healthy study routines also matter.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ A fictional video assignment requires a strong connection. Some learners can upl
 
 ## Part 3 – Respect privacy and consent (about 5 minutes)
 
-A screen recording or screenshot can capture private work, messages or personal moments. Consent and school rules matter before sharing. When private information is exposed, a responsible response limits further sharing and seeks help appropriately.
+A screen recording or screenshot can capture private work, messages or personal moments. **Consent** means permission. Obtain permission from the person whose work or information is shown and follow school rules for the intended audience. Do not share if permission is absent. When private information is exposed, a responsible response limits further sharing and seeks help appropriately.
 
 **Do this:**
 
@@ -67,7 +67,7 @@ A screen recording or screenshot can capture private work, messages or personal 
 
 ## Part 4 – Use digital help honestly (about 5 minutes)
 
-**Academic integrity** means work reflects the learner's thinking and follows the teacher's rules. A generative tool may be permitted for brainstorming but prohibited for final answers. A learner should disclose assistance when required and verify information rather than assume a tool is correct.
+**Academic integrity** means work reflects the learner's thinking and follows the teacher's rules. A **generative tool** (a tool that creates new text or images) may be permitted for brainstorming but prohibited for final answers. A learner should disclose assistance when required and verify information rather than assume a tool is correct.
 
 **Do this:**
 
@@ -83,7 +83,7 @@ A screen recording or screenshot can capture private work, messages or personal 
 
 ## Part 5 – Plan balanced digital learning (about 5 minutes)
 
-Well-being can be supported through reasonable notification settings, breaks, private constructive feedback and clear expectations. Schools can evaluate technology through learning evidence and accessibility rather than constant activity or public score comparisons.
+Well-being can be supported through reasonable notification settings, breaks, private constructive feedback and clear expectations. Schools can evaluate technology through learning evidence and accessibility rather than constant activity or public score comparisons. Ask permission before collecting feedback, keep only needed information and restrict access to approved staff.
 
 **Do this:**
 

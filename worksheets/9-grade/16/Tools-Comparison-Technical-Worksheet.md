@@ -1,12 +1,12 @@
 # Tools Comparison: Technical Worksheet
 
-**Grade 9 · Worksheet · About 25 minutes**  
+**Grade 9 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -35,7 +35,7 @@
 
 ## Part 2 – Criteria (about 5 minutes)
 
-Criteria are the qualities used to compare tools: **features**, **cost**, **ease of use**, **security**, and **compatibility**.
+**Criteria** are the qualities used to compare tools: **features**, **cost**, **ease of use**, **security**, and **compatibility**.
 
 **Real-life scenario:** A team must choose a tool to edit documents together.
 
@@ -55,9 +55,9 @@ _________________________________________
 
 ## Part 3 – Comparison table (about 5 minutes)
 
-A **comparison table** lists tools in columns and criteria in rows, with scores or notes.
+A **comparison table** lists tools in columns and criteria in rows, with scores or notes. A **weight** represents a criterion’s importance; a **score** rates a tool on that criterion; a weighted **total** adds weight × score for each criterion.
 
-**Real-life scenario:** Tool A is free but has few features. Tool B has many but costs money.
+**Real-life scenario:** Fictional Tool A is free with basic editing, Tool B costs money with advanced editing. A team requires basic editing only and zero cost, so A meets both requirements.
 
 **Critical thinking:** How do you decide?
 
@@ -69,9 +69,9 @@ _________________________________________
 
 | Sentence | Word |
 |---|---|
-| Give each criterion a ... | _____ |
-| Compare the ... of each tool | _____ |
-| Choose the highest ... | _____ |
+| Assign each criterion an importance value called a ... | _____ |
+| Rate a tool on one criterion with a ... | _____ |
+| Add weighted scores to get the ... | _____ |
 
 ---
 
@@ -99,10 +99,13 @@ _________________________________________
 
 A clear **comparison table** uses the same criteria for each tool so a choice is fair and easy to explain.
 
-**Do this:** Draw a table comparing two tools with four criteria.
+**Do this:** Draw a comparison table using these fictional facts: A—free, basic editing, school-approved privacy, works offline; B—$10, advanced editing, school-approved privacy, online-only. Compare cost, editing, privacy and connection. The team needs basic editing, approved privacy, no cost and offline use.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write your final choice and reason.
@@ -118,7 +121,7 @@ _________________________
 - [ ] I can name **criteria**.
 - [ ] I can make a **table**.
 - [ ] I spot **bias**.
-- [ ] I **test** before choosing.
+- [ ] I can propose how to **test** before choosing.
 - [ ] I justify a choice.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

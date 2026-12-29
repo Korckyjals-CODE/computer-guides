@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Computers can use two states to represent information. A binary flag can record Yes/No, but human experience may need more than two categories. A responsible system represents uncertainty and explains its mappings.
+**What you will learn:** Computers can use two states to represent information. A binary flag is one bit representing two states, such as Yes/No, but human experience may need more than two categories. A responsible system represents uncertainty and explains its mappings.
 
 **Do this:**
 
@@ -50,7 +50,7 @@ A booking may be available or occupied. However, a third state, unknown, may be 
 
 ## Part 3 – Interpret a coded dataset (about 5 minutes)
 
-A fictional device uses 0 for offline and 1 for online. During five checks it recorded 1, 1, 0, 1, 0.
+A fictional monitoring service checks a device at five separate times and records 0 if offline or 1 if online: 1, 1, 0, 1, 0. It does not record between checks.
 
 **Do this:**
 
@@ -75,7 +75,7 @@ A system may show state with an icon or color. Add a label so users do not need 
 
 1. Circle the more accessible display: Text + icon + optional color · Red and green dots only.
 
-2. Discuss or reflect: what might happen if unknown is shown as available?
+2. Explain what could happen if an unknown booking status is incorrectly shown as available.
 
    _________________________
 
@@ -87,7 +87,7 @@ A good status design distinguishes observed states and errors. State mappings an
 
 **Do this:**
 
-1. Draw a display for available, occupied and unknown. Show labels and codes for each.
+1. Draw a fictional room-status display using Part 2 codes. Include accessible text and icons for Available, Occupied and Unknown, and the time of the last successful check.
 
    ```
    +-------------------------------------------+
@@ -97,7 +97,7 @@ A good status design distinguishes observed states and errors. State mappings an
    +-------------------------------------------+
    ```
 
-2. Write one test to check the unknown state.
+2. Describe one paper test (such as no current response) and its expected displayed status.
 
    _________________________
 

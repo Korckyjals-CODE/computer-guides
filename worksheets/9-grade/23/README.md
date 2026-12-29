@@ -7,7 +7,7 @@
 ### Technical
 - I can model capture, encoding, storage and delivery.
 - I distinguish input and output.
-- I can calculate a media data rate.
+- I can calculate a rate shortfall and reason about playback.
 - I can reason about buffering.
 - I can trace faults through a media pipeline.
 

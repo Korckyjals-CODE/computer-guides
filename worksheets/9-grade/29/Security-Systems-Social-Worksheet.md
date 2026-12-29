@@ -35,7 +35,7 @@
 
 ## Part 2 – Compare protections (about 5 minutes)
 
-A fictional school introduces stricter sign-in rules for editing shared materials. Verified accounts reduce some unauthorized access, but a student who loses their verification method may need help. Stronger rules should not mean that authorized users have no recovery path.
+A fictional school introduces stricter sign-in rules for editing shared materials. An extra verification step helps reduce unauthorized access but an authorized user who loses access to that method may need help. For example, verified support may approve an alternate sign-in method after checking identity, without bypassing protection. Stronger rules should not mean that authorized users have no recovery path.
 
 **Do this:**
 
@@ -49,7 +49,7 @@ A fictional school introduces stricter sign-in rules for editing shared material
 
 ## Part 3 – Correct an error (about 5 minutes)
 
-An access system may deny a legitimate action because an account role is wrong or records are outdated. A support process can verify authorization, correct the record and document the outcome without exposing private information.
+An access system may deny a legitimate action because an account role is wrong or records are outdated. An authorized support process can verify identity and intended editing permission, correct a mistaken role, and document the result privately. Do not share passwords or verification codes or bypass a denial.
 
 **Do this:**
 
@@ -87,7 +87,7 @@ A responsible security policy defines the protection goal, authorized access, ap
 
 **Do this:**
 
-1. Draw a decision chart for a fictional school guide: security goal, access rules, evidence of problems, support process and improvement. Add one criterion about protection and one about fair access for authorized users.
+1. Draw a decision chart for the Part 3 class guide: goal, verified editor role, relevant event evidence, private support and review. Show how to correct a confirmed role mistake without bypassing protection. Add one criterion about protection and one about fair access for authorized users.
 
    ```
    +-------------------------------------------+

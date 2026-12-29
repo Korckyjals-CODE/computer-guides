@@ -6,7 +6,7 @@
 
 ### Technical
 - I can identify premises and conclusions.
-- I can distinguish valid reasoning from truth.
+- I can explain why reversing an implication can be invalid.
 - I can use a counterexample.
 - I can trace a logical rule.
 - I can explain a reasoning failure.

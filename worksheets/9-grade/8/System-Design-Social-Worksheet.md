@@ -27,7 +27,7 @@
 
 1. Circle a useful goal: Fair bookings for staff · Collect all personal information.
 
-2. Name a stakeholder in a school system.
+2. Name a stakeholder (a person or group affected by a system) in a school system.
 
    _________________________
 
@@ -51,7 +51,7 @@ A school booking system affects teachers, administrators and support staff. Each
 
 ## Part 3 – Review possible failures (about 5 minutes)
 
-If a system assumes everyone has internet access, some people may not be able to use it. If records are public, privacy may be at risk.
+If a system assumes everyone has internet access, some people may not be able to use it. If private reservation details are public, privacy is at risk. Approved assisted booking, limited record access and a correction process can help.
 
 **Do this:**
 
@@ -73,7 +73,7 @@ A system needs clear roles for accessing, changing and reviewing information. Us
 
 1. Circle a responsible design: Everyone can edit any record · Authorized roles and clear review process.
 
-2. Discuss or reflect: Why should an affected user be told when a booking changes?
+2. Explain why an affected user should receive a timely, private notice when a booking changes.
 
    _________________________
 
@@ -85,7 +85,7 @@ A map connects user needs, safeguards and feedback. A design is not finished jus
 
 **Do this:**
 
-1. Draw a stakeholder diagram for a fictional booking system, with one safeguard and review channel.
+1. Draw a stakeholder diagram for the fictional booking system: users, administrators and support; label needs, one privacy/access safeguard and an authorized review channel.
 
    ```
    +-------------------------------------------+
@@ -95,7 +95,7 @@ A map connects user needs, safeguards and feedback. A design is not finished jus
    +-------------------------------------------+
    ```
 
-2. Write one measure for checking user satisfaction.
+2. Write one measure or respectful fictional question to check whether users can complete their booking task.
 
    _________________________
 

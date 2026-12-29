@@ -51,7 +51,7 @@ A fictional team introduces a new shelf-label layout to help learners locate stu
 
 ## Part 3 – Question a claim (about 5 minutes)
 
-A team advertises that its shelf-label system is perfect because it is new and several fictional testers liked it. Positive feedback is useful but cannot establish performance for all users. A claim about benefit needs relevant evidence.
+A team advertises that its shelf-label system is perfect because it is new and several fictional testers liked it. Positive **feedback** (comments about a design’s usefulness) is useful but cannot establish performance for all users. A claim about benefit needs relevant evidence.
 
 **Do this:**
 
@@ -65,7 +65,7 @@ A team advertises that its shelf-label system is perfect because it is new and s
 
 ## Part 4 – Support participation (about 5 minutes)
 
-Innovation may involve changing responsibilities, resources or habits. A fair process gives affected people an opportunity to share relevant concerns and does not require unnecessary personal information. Accessibility and workload should be considered before adoption.
+Innovation may involve changing responsibilities, resources or habits. A fair process asks for permission before collecting feedback, explains its purpose and audience, and collects only relevant concerns without unnecessary personal information. Accessibility and workload should be considered before adoption.
 
 **Do this:**
 

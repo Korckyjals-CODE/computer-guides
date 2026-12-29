@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **streaming system** can distribute a live or stored video to many viewers. Its choices about data rates, access, privacy and alternate formats affect who can participate. A stream that works for one viewer may not work for another.
+**What you will learn:** A **streaming system** sends media portions for playback as they arrive, distributing a live or stored video to many viewers. Its choices about data rates, access, privacy and alternate formats affect who can participate. A stream that works for one viewer may not work for another.
 
 **Do this:**
 
@@ -33,7 +33,7 @@
 
 ## Part 2 – Estimate viewing data (about 5 minutes)
 
-A video-only stream at constant bitrate transfers bitrate (Mb/s) × duration (s) megabits. Divide by 8 to estimate megabytes (MB); network overhead is ignored. Two silent clips are equally understandable for a small screen.
+At constant **bitrate** (encoded megabits per second, Mb/s), data for a video-only stream = bitrate × duration in seconds, in megabits (Mb). Divide by 8 for megabytes (MB). Example: 2 Mb/s for 20 seconds gives 40 Mb = 5 MB. Ignore overhead. Two silent clips are equally understandable for a small screen.
 
 **Do this:**
 
@@ -52,7 +52,7 @@ A video-only stream at constant bitrate transfers bitrate (Mb/s) × duration (s)
 
 ## Part 3 – Support connection differences (about 5 minutes)
 
-A live stream may have delays or interruptions. An on-demand version allows viewers to start later and pause. A downloadable file or picture summary can help users whose internet access is not continuous.
+A live stream may have delays or interruptions. An **on-demand** version allows viewers to start later and pause. A downloadable file or picture summary can help users whose internet access is not continuous.
 
 **Do this:**
 
@@ -68,7 +68,7 @@ A live stream may have delays or interruptions. An on-demand version allows view
 
 ## Part 4 – Consider delivery analytics (about 5 minutes)
 
-A streaming provider can collect events such as segment requests, playback start and errors. Such records may help troubleshoot access, but request data is not proof a learner watched attentively. Avoid collecting unnecessary details.
+**Delivery analytics** are records of playback-related events. A provider may count requests for small video portions (segments), playback starts and errors. Such records may help troubleshoot access, but request data is not proof a learner watched attentively. Avoid collecting unnecessary details.
 
 **Do this:**
 
@@ -82,11 +82,11 @@ A streaming provider can collect events such as segment requests, playback start
 
 ## Part 5 – Recommend a delivery policy (about 5 minutes)
 
-A fair streaming plan provides reasonable quality choices, an alternative for disconnected viewers, accessible descriptions and clear privacy practices. Its success should be judged by whether people can obtain the same essential information.
+A fair streaming plan provides reasonable quality choices, an alternative for disconnected viewers, accessible descriptions and clear privacy practices. Obtain required creator/owner permission and permission from people shown or recorded for the intended audience; do not distribute if permission is missing. Its success should be judged by whether people can obtain the same essential information.
 
 **Do this:**
 
-1. Draw a delivery plan for an original silent school announcement: live view, lower-data version, authorized offline alternative and text description. Mark who can access it, one privacy safeguard and a method to learn if the content reached viewers.
+1. Draw a delivery plan for a fictional silent announcement: use live view, the smaller 10 MB version from Part 2 if suitable, an approved offline alternative and a text description of key actions. Mark who can access it, one privacy safeguard and a method to learn if the content reached viewers.
 
    ```
    +-------------------------------------------+

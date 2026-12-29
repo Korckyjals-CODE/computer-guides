@@ -39,7 +39,22 @@
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
       @page { size: letter; margin: 0.5in; }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:22px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:42%}td:has(.fill-line) .fill-line{min-height:22px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}table{font-size:13px;table-layout:auto}th,td{padding:3px;overflow-wrap:normal;word-break:normal}th{min-width:42px}td:has(.fill-line){min-width:40px}}
+</style>
 </head>
 <body>
 
@@ -64,7 +79,7 @@
 
 <div class="part">
 <h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2>
-<p><strong>What you will learn:</strong> <strong>UX evaluation</strong> is the process of checking how well a product works for real users. Evaluators use <strong>observation</strong>, <strong>surveys</strong>, <strong>heuristics</strong>, and <strong>metrics</strong> to find problems and decide on improvements.</p>
+<p><strong>What you will learn:</strong> <strong>User experience (UX) evaluation</strong> is the process of checking how well a product works for real users. Evaluators use <strong>observation</strong>, <strong>surveys</strong>, <strong>heuristics</strong>, and <strong>metrics</strong> to find problems and decide on improvements.</p>
 <p><strong>Do this:</strong></p>
 <ol>
 <li><strong>Name</strong> one product you would like to evaluate and one question you would ask users.<br><span class="fill-line"></span></li>
@@ -87,39 +102,39 @@
 </tbody>
 </table>
 </div>
-<div class="part">
-<h2>Part 3 – Nielsen heuristics <span class="time">(about 5 minutes)</span></h2>
-<p>Experts use <strong>heuristics</strong>, such as <em>visibility of system status</em>, <em>error prevention</em>, <em>consistency</em>, and <em>help users recover from errors</em>.</p>
+<div class="part page-start">
+<h2>Part 3 – Usability heuristics <span class="time">(about 5 minutes)</span></h2>
+<p>Experts use <strong>heuristics</strong> (design principles), including visibility of status (show progress), consistency (use familiar patterns), error prevention (reduce mistakes), and recovery (help undo or correct an error).</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> A site shows no progress bar during upload. Users do not know if it works.</div>
 <p><strong>Critical thinking:</strong> Which heuristic is broken here?</p>
 <p><span class="fill-line"></span></p>
-<p><strong>Word bank:</strong> <em>Visibility of status</em> · <em>Consistency</em> · <em>Error prevention</em> · <em>Recovery</em></p>
+<p><strong>Word bank:</strong> <em>Visibility of status</em> · <em>Consistency</em> · <em>Recovery</em></p>
 <p><strong>Do this:</strong> Choose the heuristic being broken.</p>
 <table>
 <thead><tr><th>Problem</th><th>Heuristic</th></tr></thead>
 <tbody>
 <tr><td>Upload shows no progress</td><td><span class="fill-line"></span></td></tr>
 <tr><td>Buttons look different on every page</td><td><span class="fill-line"></span></td></tr>
-<tr><td>A delete has no undo</td><td><span class="fill-line"></span></td></tr>
+<tr><td>A deleted draft cannot be restored after an accidental deletion</td><td><span class="fill-line"></span></td></tr>
 </tbody>
 </table>
 </div>
 <div class="part">
 <h2>Part 4 – Reporting results <span class="time">(about 5 minutes)</span></h2>
-<p>A good report lists problems, <strong>severity</strong> (how bad), evidence, and a recommended fix.</p>
+<p>A good report lists problems, <strong>severity</strong> (impact), evidence and a recommended fix. For this worksheet: high blocks the task or risks data loss; medium causes repeated difficulty but permits completion; low is minor confusion.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> The report says: “3 of 5 users could not find Search. Severity: high. Fix: move it to the top.”</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> Why include evidence, not just opinions?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong></p>
 <ol>
-<li><strong>Write</strong> one usability finding in this style: problem, evidence, fix.<br><span class="fill-line"></span></li>
+<li><strong>Write</strong> one finding using this fictional test: 4 of 5 users mistook Save for Cancel. State problem, evidence and a proposed fix.<br><span class="fill-line"></span><span class="fill-line"></span><span class="fill-line"></span></li>
 <li><strong>Circle</strong> the stronger finding: “4 of 5 users missed the button” · “I do not like it”</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – Evaluation sketch <span class="time">(about 5 minutes)</span></h2>
 <p>A useful UX evaluation links observed behavior to a testable improvement.</p>
-<p><strong>Do this:</strong> Draw a table with three problems, their severity (high/medium/low), and a fix.</p>
+<p><strong>Do this:</strong> Draw a table for three fictional findings: cannot submit at all, confusing label causes repeated mistakes but task is completed, minor spacing inconsistency. Record severity and a proposed fix for each.</p>
 <div class="sketch-box"></div>
 <p>Write which problem you would fix first and why.</p>
 <p><span class="fill-line"></span></p>
@@ -128,7 +143,7 @@
 <h2>Part 6 – Check what you learned <span class="time">(about 2 minutes)</span></h2>
 <p><strong>Checklist.</strong> Put a ✓ in the box when it is true for you.</p>
 <ul class="checklist">
-<li>□ I know four <strong>evaluation methods</strong>.</li>
+<li>□ I can match <strong>evaluation methods</strong> to their strengths.</li>
 <li>□ I can name <strong>heuristics</strong>.</li>
 <li>□ I can rate <strong>severity</strong>.</li>
 <li>□ I can write a finding with <strong>evidence</strong>.</li>

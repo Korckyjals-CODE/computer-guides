@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **risk-benefit decision** compares advantages with potential harms and uncertainty. People may experience the same security decision differently. Some consequences, such as privacy or access barriers, cannot be fully expressed as a single numerical score.
+**What you will learn:** A **risk-benefit decision** compares advantages with potential harms and uncertainty. **Stakeholders** are people or groups affected by a decision. They may experience the same security decision differently. Some consequences, such as privacy or access barriers, cannot be fully expressed as a single numerical score.
 
 **Do this:**
 
@@ -33,7 +33,7 @@
 
 ## Part 2 – Consider different stakeholders (about 5 minutes)
 
-A fictional club wants to require an extra verification step before editing shared drafts. This may help prevent unauthorized changes, while authorized editors may need recovery help if they cannot use their usual verification method.
+A fictional club wants to require an extra verification step before editing shared drafts. This may help prevent unauthorized changes, while authorized editors may need recovery help if they cannot use their usual verification method. A support person can verify identity and approve accessible recovery without requesting passwords or codes in messages.
 
 **Do this:**
 
@@ -49,7 +49,7 @@ A fictional club wants to require an extra verification step before editing shar
 
 ## Part 3 – Recognize non-numerical impact (about 5 minutes)
 
-A security method can save staff time but collect personal details that are not needed for its purpose. A decision about privacy should consider what is collected, who can access it and whether a less intrusive method is available.
+A security method can save staff time but collect personal details that are not needed for its purpose. A decision about privacy should consider the collected data, authorized access and less intrusive alternatives. For a file-editing investigation, the time, result and assigned role of an editing attempt may provide relevant evidence without reading private messages.
 
 **Do this:**
 
@@ -67,7 +67,7 @@ A decision is not always a choice between all protection and no protection. A re
 
 **Do this:**
 
-1. Compare two responses to legitimate sign-in problems: permanently remove all access checks, or keep the checks and offer verified recovery support. Explain how the second option balances competing needs.
+1. Compare two responses to legitimate sign-in problems: permanently remove all access checks, or keep the checks and offer verified recovery support. Choose which option better balances protection and legitimate access, and explain why.
 
    _________________________
 
@@ -81,7 +81,7 @@ A responsible recommendation explains the goal, expected benefit, possible harms
 
 **Do this:**
 
-1. Draw a recommendation chart for a fictional club account-protection policy. Include two alternatives, benefits, concerns about access and privacy, a safeguard and a review criterion. State one reason for continuing, adapting or reversing the policy after the review.
+1. Compare Part 4’s two policies in a recommendation chart: remove checks vs keep checks with verified recovery. Include protection benefits, access and privacy concerns, a safeguard and a review criterion. State one reason for continuing, adapting or reversing the policy after the review.
 
    ```
    +-------------------------------------------+
@@ -99,7 +99,7 @@ Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can compare risks and benefits for different users.
 - [ ] I can identify harms that are difficult to reduce to numbers.
-- [ ] I can distinguish certainty from an estimate.
+- [ ] I can explain how review evidence could change a decision.
 - [ ] I can evaluate alternatives that improve access and protection.
 - [ ] I can propose a reviewable decision with safeguards.
 
