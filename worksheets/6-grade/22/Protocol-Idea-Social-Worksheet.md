@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Protocols make communication predictable. In human groups, agreed formats and response expectations help people cooperate. Rules should be understandable and should not exclude people who need support.
+**What you will learn:** A **protocol** is an agreed set of communication rules. It makes messages predictable. In human groups, agreed formats and response expectations help people cooperate. Rules should be understandable and should not exclude people who need support.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ A fictional class uses REQUEST to ask for something and NOTICE to announce a cha
 
 ## Part 3 – Respect response time (about 5 minutes)
 
-A protocol may define when to wait and when to ask again. A reply confirms something only if the rule says what it means. Human response times may vary.
+A protocol may define when to wait and when to ask again. A reply such as Received confirms receipt, but does not prove understanding or agreement. Human response times may vary; wait a reasonable time before politely asking again.
 
 **Do this:**
 
@@ -81,11 +81,11 @@ An unclear message may come from a bad format, weak connection or misunderstandi
 
 ## Part 5 – Plan a group protocol (about 5 minutes)
 
-A group agreement can explain labels, privacy, expected response and the path for questions. It should be flexible when someone has an access need.
+A group agreement can explain labels, privacy, expected response and the path for questions. Keep passwords private. Obtain permission from the person affected before sharing their private information with the intended audience. If permission is missing, do not share it. Offer text or other accessible options when someone cannot access the normal format.
 
 **Do this:**
 
-1. Draw a communication agreement with four labeled boxes: message format, reply expectation, privacy and error help.
+1. Write four short agreement rules: message format, reply time, privacy (no passwords or private details in group messages), and help when a message is unclear.
 
    ```
    +-------------------------------------------+
@@ -106,7 +106,7 @@ A group agreement can explain labels, privacy, expected response and the path fo
 Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can explain why agreed rules matter.
-- [ ] I can identify clear communication roles.
+- [ ] I can choose a clear message label.
 - [ ] I can compare response rules.
 - [ ] I can identify fair error handling.
 - [ ] I can propose a communication agreement.

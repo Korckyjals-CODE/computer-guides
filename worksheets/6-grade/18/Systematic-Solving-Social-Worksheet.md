@@ -115,7 +115,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I collect only relevant evidence.
 - [ ] I know when to ask an authorized adult.
 - [ ] I protect shared work while testing.
-- [ ] I review the impact with people affected.
+- [ ] I can ask users a question to review the impact.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

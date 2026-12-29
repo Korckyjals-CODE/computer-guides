@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A human policy can use an if/then rule for consistency. The condition must describe observable facts, and the outcome should be justified.
+**What you will learn:** A human policy can use an if/then rule for consistency, such as “if a turn ends, pass to the next student.” The condition must describe observable facts, and the outcome should be justified.
 
 **Do this:**
 
@@ -61,11 +61,13 @@ A simple condition may not account for unexpected needs. For example, online boo
 
 ## Part 4 – Exception process (about 5 minutes)
 
-A fair exception process explains who can review a case, what criteria apply and how the decision is communicated.
+A fair exception is an agreed change to the normal rule. A teacher can privately review a temporary support request and explain the approved schedule without disclosing personal information.
 
 **Do this:**
 
-1. Write two clear and respectful criteria for a fictional temporary exception to a group scheduling rule.
+1. A fictional class shares a computer in 10-minute turns. Write two respectful criteria for a temporary exception, such as an approved support need or equipment failure. Explain how to preserve others’ turns.
+
+   _________________________
 
    _________________________
 
@@ -79,7 +81,7 @@ A conditional policy can make a process predictable while retaining a clear help
 
 **Do this:**
 
-1. Draw an if/else flow for borrowing a shared device. Include an unavailable device, a help route, and a review for unresolved cases.
+1. Draw a shared-device flow: if an approved device is available, borrow it as agreed; otherwise ask about the next turn. If unresolved, show the teacher review route.
 
    ```
    +-------------------------------------------+

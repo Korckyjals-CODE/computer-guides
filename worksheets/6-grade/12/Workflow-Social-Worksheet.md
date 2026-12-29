@@ -1,12 +1,12 @@
 # Workflow: Social Worksheet
 
-**Grade 6 · Worksheet · About 25 minutes**  
+**Grade 6 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Team workflows need **agreed steps**, visible ownership, and respectful handoffs so nobody is blocked or blamed unfairly.
+**What you will learn:** A **workflow** is an ordered set of steps. Team workflows need **agreed steps**, clear responsibilities, and respectful handoffs so nobody is blocked or blamed unfairly.
 
 **Do this:**
 
@@ -35,19 +35,23 @@
 
 ## Part 2 – Handoffs (about 5 minutes)
 
-A **handoff** is when work moves from one person to another. Good handoffs include status, file link, and what is still needed.
+A **handoff** is when work moves from one person to another. Good handoffs include status, the approved shared file location, and what is still needed.
 
-**Real-life scenario:** Alex finishes research but only says “done” in chat with no link. Blair spends a period hunting for notes.
+**Real-life scenario:** Alex finishes research but only says “done” in chat with no approved file location. Blair spends a period hunting for notes.
 
-**Discuss with a partner or reflect in writing:** What three details belong in a good handoff message?
+**Discuss with a partner or reflect in writing:** Write a complete handoff message for Alex to send Blair. Include status, approved file location (invent one), and next action.
 
-_________________________________________
+_________________________
+
+_________________________
+
+_________________________
 
 **Do this:** Circle **Yes** or **No**.
 
 | Handoff content | Include? |
 |---|---|
-| Link to the file | Yes · No |
+| Location of the approved shared file | Yes · No |
 | What is finished vs missing | Yes · No |
 | Vague “k” with no context | Yes · No |
 
@@ -77,7 +81,7 @@ _________________________________________
 
 When a step fails, improve the **process** (checklist, reminder, template) instead of only blaming a person.
 
-**Real-life scenario:** A citation step was skipped. Leadership only scolds one student; nobody adds a checklist to the workflow.
+**Real-life scenario:** A citation (credit for a source) was skipped. Leadership only scolds one student; nobody adds a checklist to the workflow.
 
 **Discuss with a partner or reflect in writing:** What process fix would prevent a repeat?
 
@@ -87,7 +91,7 @@ _________________________________________
 
 | Response | Process-focused? |
 |---|---|
-| Add a “citations done?” checkbox before submit | Yes · No |
+| Add a “citations done?” checkbox before submitting | Yes · No |
 | Call someone lazy and move on | Yes · No |
 | Review the workflow together for gaps | Yes · No |
 
@@ -97,10 +101,13 @@ _________________________________________
 
 A team workflow map shows who does what and where information is handed over.
 
-**Do this:** Map a 4-step team workflow with names on each step and one handoff note.
+**Do this:** Map a 4-step team workflow with fictional roles on each step and one handoff note.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 **Write how** you will confirm a handoff was received.
@@ -115,7 +122,7 @@ _________________________
 
 - [ ] I know teams need agreed **workflows**.
 - [ ] I can write a clear **handoff**.
-- [ ] I negotiate **fair timelines**.
+- [ ] I can suggest a way to agree on **fair timelines**.
 - [ ] I prefer **process fixes** over only blame.
 - [ ] I can map roles onto steps.
 

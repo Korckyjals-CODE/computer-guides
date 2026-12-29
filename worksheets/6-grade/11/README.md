@@ -19,15 +19,17 @@
 ## Learning objectives
 
 ### Technical
-- Explain what **troubleshooting** means and why order matters.
-- Connect **symptoms** to basic first checks.
-- Decide when to **restart**, **document**, or get help.
-- Sketch a simple troubleshooting flow.
+
+- I can name a problem and an initial troubleshooting step.
+- I can put troubleshooting actions in a sensible **order**.
+- I can connect a **symptom** to a basic first check.
+- I know when to **restart**, when to **document**, and when to get help.
+- I can sketch a simple troubleshooting flow.
 
 ### Social
-- Give calm, factual reports instead of **blame**.
-- Help peers without taking over the whole fix.
-- Propose fair team habits under time pressure.
-- Design a class helper poster.
 
-- **Troubleshooting-Steps-Technical-Worksheet.pdf** — Printable PDF.
+- I can give a **calm, factual** problem report instead of blaming.
+- I can help a peer without **taking over** the whole fix.
+- I know why writing error messages helps the group.
+- I can suggest **fair rules** when time is short and tech fails.
+- I can design a short helper poster for my class.

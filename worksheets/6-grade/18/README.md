@@ -23,23 +23,15 @@
 ### Technical
 
 - I can define expected and actual results.
-
 - I can isolate a likely area.
-
 - I can propose a testable hypothesis.
-
-- I can log safe trials.
-
-- I can verify and document a fix.
+- I can use a trial log to choose a safe next step.
+- I can describe a way to verify a fix.
 
 ### Social
 
 - I describe the issue without blame.
-
 - I collect only relevant evidence.
-
 - I know when to ask an authorized adult.
-
 - I protect shared work while testing.
-
-- I review the impact with people affected.
+- I can ask users a question to review the impact.

@@ -9,7 +9,7 @@
 - I can distinguish a risk from an actual incident.
 - I can compare likelihood and impact ratings.
 - I can match protective actions to risks.
-- I can map a simple risk review.
+- I can plan a risk review with a priority and follow-up check.
 
 ### Social
 - I can identify how risks may affect people.

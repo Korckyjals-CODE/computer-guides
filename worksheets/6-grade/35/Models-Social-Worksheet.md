@@ -87,7 +87,7 @@ A helpful map can use labels and symbols instead of color alone, show clear rout
 
 **Do this:**
 
-1. Sketch a library map with an entrance, return shelf and reading area. Use a key with shapes and words. Add one note explaining a route detail that should be checked before use.
+1. Sketch a library map with an entrance, return shelf and reading area. Use a key (a small list explaining the shapes and words). Add one note explaining a route detail that should be checked before use.
 
    ```
    +-------------------------------------------+

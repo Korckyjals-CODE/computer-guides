@@ -21,11 +21,11 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **digital threat** is something that could harm a device, account or information. Examples include misleading messages, harmful software and accidental data loss. A **protective control** is a measure that reduces risk or helps a person recover.
+**What you will learn:** A **digital threat** is something that could harm a device, account or information. Examples include misleading messages, harmful software and the possibility of accidental deletion. Loss of a file is a possible harmful result, not proof of a deliberate attack. A **protective control** is a measure that reduces risk or helps a person recover.
 
 **Do this:**
 
-1. Name one possible digital threat and the information or device it could affect.
+1. Name one possible digital threat, what it could affect and a harmful result if it happened.
 
    _________________________
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Recognize suspicious messages (about 5 minutes)
 
-**Phishing** is a deceptive message intended to trick someone into revealing information or taking an unsafe action. Warning signs include an unexpected request for a secret, an unfamiliar sender or pressure to act quickly. An unexpected message should be checked using a trusted route.
+**Phishing** is a deceptive message intended to trick someone into revealing information or taking an unsafe action. Warning signs include an unexpected request for a secret, an unfamiliar sender or pressure to act quickly. An unexpected message should be checked using a trusted route, such as asking a trusted adult or using a known official address, without clicking its links or sending passwords or login codes.
 
 **Do this:**
 
@@ -54,11 +54,16 @@
 
 ## Part 3 – Protect software (about 5 minutes)
 
-**Malware** is software designed to cause harm. Trusted software sources and timely security updates help reduce risk, although neither guarantees complete protection. A suspected problem should be reported to a trusted adult or support staff.
+**Malware** is software designed to cause harm. Approved software sources reduce the risk of installing harmful software. Security updates from an official source can fix known weaknesses, but neither guarantees complete protection. A suspected problem should be reported to a trusted adult or support staff.
 
 **Do this:**
 
-1. Select the safer choice in each situation: install an unknown attachment to make it disappear · ask trusted support to review it; apply a verified software update · ignore all updates permanently.
+1. Circle the safer action in each situation.
+
+   | Situation | Action |
+   | --- | --- |
+   | Unexpected attachment | Open and install it · Leave it closed and ask trusted support |
+   | Official update approved by school support | Apply through approved process · Ignore updates permanently |
 
 2. Explain why an update from a trusted source may help protect a device.
 
@@ -86,7 +91,7 @@ A safe response to a suspicious message is to stop, avoid providing private info
 
 **Do this:**
 
-1. Draw a response diagram for an unexpected message: stop, check its origin with trusted support, avoid sharing secrets, and report or dismiss the message as appropriate. Label one protective control that could reduce a similar future risk.
+1. Draw a response diagram for an unexpected message: stop, check its origin with trusted support, avoid sharing secrets, and report or dismiss the message as appropriate. Label one protective control that could reduce a similar future risk, such as filtering suspicious messages or keeping sign-in codes private.
 
    ```
    +-------------------------------------------+

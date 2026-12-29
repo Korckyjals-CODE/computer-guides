@@ -1,12 +1,12 @@
 # Sensors: Technical Worksheet
 
-**Grade 6 · Worksheet · About 25 minutes**  
+**Grade 6 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________\
+**Grade/Section:** _________________________\
 **Date:** _________________________
 
 ---
@@ -21,123 +21,112 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **sensor** detects a change in the world and sends a **signal** to the rest of a system. In this worksheet you will learn common sensor types, what a **threshold** is, how a **controller** and an **actuator** use the signal, and why a sensor can be wrong.
+**What you will learn:** A **sensor** measures a physical quantity, such as brightness or temperature, and sends a signal that a system can use.
 
 **Do this:**
 
-1. **List two things** a machine might need to notice (for example light, heat, motion, or distance).
+1. Name two quantities a machine may need to measure. Explain why one is useful.
 
-   - 1. _________________________  2. _________________________
+   _________________________
 
-2. **In one sentence**, why would a machine need that information before it acts?
+   _________________________
 
-   _________________________________________
+   _________________________
 
 ---
 
 ## Part 2 – What a sensor measures (about 5 minutes)
 
-A sensor does not “understand” a place. It measures one kind of change. A **light sensor** measures brightness. A **temperature sensor** measures how hot or cold something is. A **motion sensor** notices movement. A **distance sensor** measures how far away an object is. The measurement becomes a signal the system can use.
-
-**Real-life scenario:** A streetlight stays off at noon and turns on at dusk. Nobody flips a switch at the pole.
-
-**Discuss with a partner or reflect in writing:** Which sensor is doing the work, and what change is it measuring? What would go wrong if that sensor were covered with paint?
-
-_________________________________________
-_________________________________________
-
-**Do this:** Match each place to the sensor that fits. Use each sensor once.
-
-**Word bank:** *Light* · *Temperature* · *Motion* · *Distance*
-
-| Place and job | Sensor |
-|---------------|--------|
-| A streetlight that should turn on when the sky gets dark | _____ |
-| A greenhouse alarm that should sound if the room gets too hot | _____ |
-| A door that should open when a person walks toward it | _____ |
-| A robot that should stop before it bumps a wall | _____ |
-
----
-
-## Part 3 – The line that triggers an action (about 5 minutes)
-
-A **threshold** is the line the system waits for. Below that line, or above it, the system acts. A streetlight might turn on when brightness falls below a set level. A thermostat might start the heat when the room falls below the temperature people chose. If the threshold is too sensitive, the system reacts to tiny changes. If it is not sensitive enough, it reacts too late.
-
-**Critical thinking:** A hallway light turns on when anyone walks by, then turns off after 10 seconds of no motion. A student stands still to read a poster. What happens, and how would you change the threshold or the timer?
-
-_________________________________________
-_________________________________________
-
-**Do this:** For each row, name the sensor and write a sensible threshold in your own words.
-
-| Situation | Sensor | Threshold (when it should act) |
-|-----------|--------|--------------------------------|
-| Classroom gets too warm in the afternoon | _____ | _____ |
-| Porch light should come on after sunset | _____ | _____ |
-| Automatic faucet should run only when hands are under it | _____ | _____ |
-
----
-
-## Part 4 – From sensing to action (about 5 minutes)
-
-A sensor alone does not open a door or turn on a fan. A **controller** reads the signal and decides. An **actuator** does the physical action: a motor, a lamp, a lock, or a valve. The loop is sensor → controller → actuator. Then the world changes, and the sensor can measure again.
-
-**Real-life scenario:** A robot vacuum senses a chair leg, decides to turn, and its wheels change direction. If it only sensed the leg and never turned, it would keep bumping.
-
-**Discuss with a partner or reflect in writing:** Which part measures, which part decides, and which part moves?
-
-_________________________________________
+Light measures brightness; temperature measures how hot or cold; motion detects movement; distance measures how far away an object is.
 
 **Do this:**
 
-1. **Label** each item Sensor, Controller, or Actuator.
+1. Choose Light, Temperature, Motion or Distance, using each once.
 
-| Item | Sensor, Controller, or Actuator? |
-|------|----------------------------------|
-| A chip that compares the room temperature with the set temperature | _____ |
-| The thermometer inside a thermostat | _____ |
-| The heater that switches on | _____ |
-| The motor that slides a door open | _____ |
-
-2. **Draw the loop** for the robot vacuum: sensor → controller → actuator. Label what each part does in that example.
-
-```
-┌─────────────────────────────────────────┐
-│  (Draw the loop and label each part.)   │
-│                                         │
-│                                         │
-│                                         │
-└─────────────────────────────────────────┘
-```
+   | Job | Sensor |
+   | --- | --- |
+   | Turn a streetlight on when dark | _____ |
+   | Detect a person moving near a door | _____ |
+   | Detect if a greenhouse is too warm | _____ |
+   | Measure robot vacuum distance to wall | _____ |
 
 ---
 
-## Part 5 – When the reading is wrong (about 5 minutes)
+## Part 3 – Thresholds and timers (about 5 minutes)
 
-A sensor reports what it can detect from where it sits. Dust, glare, a bad aim, or a sensor in the wrong spot creates a **false reading**. The controller may then make a reasonable decision from bad information.
+A **threshold** is a boundary value in a rule. A light may switch on when brightness is below a threshold. A timer may switch off a light after a set time without motion. Pick settings for the actual task.
 
-**Do this:** Fill in a likely false reading and one fix that does not require replacing the whole system.
+**Do this:**
 
-| Problem | Likely false reading | One fix |
-|---------|----------------------|---------|
-| A light sensor on a streetlight is covered in dust | _____ | _____ |
-| A temperature sensor sits in direct sun on a windowsill | _____ | _____ |
-| A motion sensor faces a swaying curtain, not the doorway | _____ | _____ |
+1. Choose the sensor and describe a suitable condition (no real device changes).
+
+   | Situation | Sensor | When to act |
+   | --- | --- | --- |
+   | Classroom fan turns on if too warm | _____ | _____ |
+   | Porch lamp turns on when dark | _____ | _____ |
+   | Tap runs when hands are near | _____ | _____ |
+
+2. A hallway lamp turns off after 10 seconds with no motion. A student stops to read. Write one setting that might help safely.
+
+   _________________________
+
+---
+
+## Part 4 – Sensor to action (about 5 minutes)
+
+A **controller** reads a signal and applies a rule. An **actuator** carries out a physical action. In a robot vacuum, a distance sensor signals a nearby chair; a controller chooses to turn; wheel motors turn it.
+
+**Do this:**
+
+1. Label each Sensor, Controller or Actuator.
+
+   | Part | Role |
+   | --- | --- |
+   | Temperature sensor in thermostat | _____ |
+   | Chip compares reading with setting | _____ |
+   | Motor opens a door | _____ |
+   | Valve opens tap | _____ |
+
+---
+
+## Part 5 – Check wrong readings (about 5 minutes)
+
+A sensor can report an inaccurate or unexpected reading due to placement or obstruction. A controller may act on that reading. Report problems to responsible adults; do not handle electrical equipment.
+
+**Do this:**
+
+1. For each fictional case, write the likely reading or detection and an adult-approved change.
+
+   | Case | Likely reading | Possible adult-approved fix |
+   | --- | --- | --- |
+   | Dust covers light sensor | _____ | _____ |
+   | Temperature sensor in direct sun | _____ | _____ |
+   | Motion sensor faces moving curtain | _____ | _____ |
+
+2. Draw the robot vacuum signal→controller→motor model from Part 4, labeling each role.
+
+   ```
+   +-------------------------------------------+
+   |                                           |
+   |                                           |
+   |                                           |
+   +-------------------------------------------+
+   ```
 
 ---
 
 ## Part 6 – Check what you learned (about 2 minutes)
 
-**Checklist.** Put a ✓ in the box when it is true for you.
+Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can explain that a **sensor** measures a change and sends a **signal**.
-- [ ] I can match light, temperature, motion, and distance sensors to a job.
-- [ ] I can describe a **threshold** and what happens if it is too sensitive.
-- [ ] I can separate **sensor**, **controller**, and **actuator**.
-- [ ] I can suggest why a sensor might give a false reading and one way to fix the setup.
+- [ ] I can name a quantity a sensor measures.
+- [ ] I can match sensors to jobs.
+- [ ] I can describe thresholds and timers.
+- [ ] I can distinguish sensor, controller and actuator.
+- [ ] I can explain a wrong reading and propose a safe check.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 
 ---
 
-*Worksheet on Sensors (Technical). Central topic: Sensors. Main technology area: Sensing and control systems.*
+*Worksheet on Sensors (Technical). Central topic: Sensors. Main technology area: Sensors, controllers and actuators.*

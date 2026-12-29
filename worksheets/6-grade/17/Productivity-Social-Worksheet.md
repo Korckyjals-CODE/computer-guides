@@ -1,12 +1,12 @@
 # Productivity: Social Worksheet
 
-**Grade 6 · Worksheet · About 25 minutes**  
+**Grade 6 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -47,7 +47,7 @@ _________________________________________
 
 | Item | Choice |
 |---|---|
-| Sleep eight hours or more | Helps · Hurts |
+| Get enough sleep for your age | Helps · Hurts |
 | Skip meals to work more | Helps · Hurts |
 | Take a short walk | Helps · Hurts |
 
@@ -55,7 +55,7 @@ _________________________________________
 
 ## Part 3 – Pressure and comparison (about 5 minutes)
 
-Comparing your speed with others can create **pressure**. Everyone works at their own pace.
+Comparing your speed with others can create **pressure**. Everyone works at their own **pace** (speed).
 
 **Real-life scenario:** Lina feels bad because a classmate finishes faster.
 
@@ -77,7 +77,7 @@ _________________________________________
 
 ## Part 4 – Helping teammates (about 5 minutes)
 
-A productive team **shares** tips and helps others. Winning alone is not the only goal.
+A productive team **shares** tips and helps others. Offer a clue rather than taking over another person’s work.
 
 **Real-life scenario:** You finish early and your teammate is stuck.
 
@@ -102,7 +102,10 @@ A balanced day has work, rest, family, and fun.
 **Do this:** Draw a poster of a balanced day.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write one rule for healthy productivity.
@@ -116,7 +119,7 @@ _________________________
 **Checklist.** Put a ✓ in the box when it is true for you.
 
 - [ ] I know **rest** helps productivity.
-- [ ] I do not compare my **pace** with others.
+- [ ] I can explain why people may work at different **paces**.
 - [ ] I know too much **pressure** is not healthy.
 - [ ] I can **help** teammates.
 - [ ] I can make a poster for a balanced day.

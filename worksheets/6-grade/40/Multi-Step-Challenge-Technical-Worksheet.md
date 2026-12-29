@@ -52,7 +52,7 @@ In this fictional workflow, first create a drawing, then give the saved copy a c
 
 ## Part 3 – Apply a naming rule (about 5 minutes)
 
-A **file name** identifies a stored file. In this model, use topic followed by a hyphen and a two-digit number, such as Leaf-04.png. The extension .png indicates a picture format. Do not include private details in names.
+A **file name** identifies a stored file. In this model, use topic followed by a hyphen and a two-digit number, such as Leaf-04.png. The **extension** .png indicates a picture format. Do not include private details in names.
 
 **Do this:**
 
@@ -68,7 +68,7 @@ A **file name** identifies a stored file. In this model, use topic followed by a
 
 ## Part 4 – Test completion (about 5 minutes)
 
-For this fictional index, both conditions must hold: the file has a valid name AND it opens successfully. If either is false, mark Review. Otherwise mark Ready.
+For this fictional index, a rule using **AND** requires both conditions to be true: the file has a valid name and it opens successfully. If either is false, mark Review. Otherwise mark Ready.
 
 **Do this:**
 

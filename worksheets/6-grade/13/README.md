@@ -23,18 +23,18 @@
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- **efficiency** means fewer steps with quality.
-- Use **shortcuts**.
-- A **template** helps.
-- Plan a simple **workflow**.
-- Compare two methods.
+- I know **efficiency** means fewer steps with quality.
+- I can match **shortcuts** to their actions.
+- I know a **template** helps.
+- I can plan a simple **workflow**.
+- I can compare two methods.
 
-### Social worksheet
+### Social
 
-- Teams are efficient with **clear roles**.
-- Share computers **fairly**.
-- Rushing can cause **mistakes**.
-- Use a **timer** or schedule.
-- Write a fair agreement.
+- I know teams are efficient with **clear roles**.
+- I can share computers **fairly**.
+- I know rushing can cause **mistakes**.
+- I can choose a **timer**, schedule or turns for a situation.
+- I can write a fair agreement.

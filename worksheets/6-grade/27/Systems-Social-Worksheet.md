@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **system** that measures conditions and takes actions may help people care for plants or organize materials. Automation does not remove the need for people to check that the result is useful and appropriate.
+**What you will learn:** A **system** has parts that work together. **Automation** carries out a task automatically using rules, such as a plant monitor that uses a **sensor** (a measuring device) to measure soil **moisture** (how wet the soil is) and send a notice. People still need to check that the result is useful and appropriate.
 
 **Do this:**
 
@@ -47,7 +47,7 @@ A fictional plant-care system sends a notice when a classroom plant may need wat
 
 ## Part 3 – Handle a missing reading (about 5 minutes)
 
-A system that lacks information should not pretend that it knows a condition. A person may need to review the plant or check the system.
+A system that lacks information should show a clear warning such as Sensor unavailable rather than guess. A sensor can fail to produce a valid reading. A person may need to review the plant or check the system.
 
 **Do this:**
 
@@ -65,7 +65,7 @@ People may miss a small light or misunderstand a symbol. Written labels and visi
 
 **Do this:**
 
-1. Suggest two improvements to a plant-care notice that only displays an unexplained colored dot. Make sure the message can be understood without relying on color alone.
+1. Suggest two improvements to a plant-care notice that only displays an unexplained colored dot, such as clear words, a meaningful symbol or a larger display. Make sure the message can be understood without relying on color alone.
 
    _________________________
 
@@ -79,7 +79,7 @@ A responsible automation plan defines who checks the system, what users should d
 
 **Do this:**
 
-1. Draw a care plan with a sensor notice, clear instruction for a student, a person who can inspect problems and one way to confirm the plant remains healthy. Label a feature that helps different users understand the notice.
+1. Draw a plant-care plan: a notice (Check soil), a clear instruction for a student, a responsible adult to inspect a missing reading and one way to check the plant and soil after care. Label a feature that helps different users understand the notice.
 
    ```
    +-------------------------------------------+
@@ -97,7 +97,7 @@ Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can explain how systems help people.
 - [ ] I can recognize when a system needs human attention.
-- [ ] I can consider who benefits from automation.
+- [ ] I can explain how people still help check an automated system.
 - [ ] I can suggest accessible system feedback.
 - [ ] I can propose a responsible care arrangement.
 

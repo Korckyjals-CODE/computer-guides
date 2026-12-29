@@ -13,7 +13,7 @@
 
 ### Social
 - I can identify network users.
-- I can explain shared resource benefits.
+- I can use and explain a fair queue rule.
 - I understand access permissions.
 - I consider availability and privacy.
 - I can propose fair network use.

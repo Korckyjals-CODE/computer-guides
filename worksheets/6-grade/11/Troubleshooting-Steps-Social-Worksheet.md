@@ -1,12 +1,12 @@
 # Troubleshooting Steps: Social Worksheet
 
-**Grade 6 · Worksheet · About 25 minutes**  
+**Grade 6 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Troubleshooting is also about **people**. Calm words, clear reports, and teamwork help groups solve problems without blame. In this worksheet you will practice helpful habits when tech fails in class or at home.
+**What you will learn:** **Troubleshooting** means finding the cause of a technology problem and trying safe steps to solve it. It also involves **people**. Calm words, clear reports, and teamwork help groups solve problems without blame. In this worksheet you will practice helpful habits when tech fails in class or at home.
 
 **Do this:**
 
@@ -37,19 +37,21 @@
 
 ## Part 2 – Calm reporting, not blame (about 5 minutes)
 
-A good report names the **symptom** and what you already tried. Blaming (“You broke it!”) makes people hide problems. Calm facts help the next helper faster.
+A good report names the **symptom** (what you observe) and what you already tried safely. Blaming (“You broke it!”) makes people hide problems. Calm facts help the next person identify the problem faster.
 
 **Real-life scenario:** The class printer stops. Kai yells, “Who jammed it again?” Everyone goes quiet. Later they learn a paper tray was empty—not a jam, and no one “broke” it.
 
-**Discuss with a partner or reflect in writing:** How does blame slow troubleshooting? What could Kai say instead?
+**Discuss with a partner or reflect in writing:** How does blame slow troubleshooting? Write a calm, factual report Kai could say instead.
 
-_________________________________________
+_________________________
+
+_________________________
 
 **Do this:** Mark each line **Helpful report** or **Blame / not helpful**.
 
 | What someone says | Helpful or Blame? |
 |-------------------|-------------------|
-| “Laptop #4 shows a black screen; power light is on; I checked the cable.” | _____ |
+| “Laptop #4 shows a black screen; power light is on; I looked for loose cables without touching damaged parts.” | _____ |
 | “You always mess up the computers.” | _____ |
 | “The Wi-Fi icon has an X; other devices nearby work.” | _____ |
 
@@ -77,9 +79,9 @@ _________________________________________
 
 ## Part 4 – Fair turn-taking when time is short (about 5 minutes)
 
-When a device fails near a deadline, stress rises. Fair habits include sharing backups of work, rotating who uses the working machine, and agreeing who will report the issue.
+When a device fails near a deadline, stress rises. Fair habits include using approved shared backups of work, rotating who uses the working machine, and agreeing who will report the issue.
 
-**Real-life scenario:** Two partners share one lab computer. It freezes 10 minutes before the end of class. One partner refuses to let the other save a copy to a USB while they “keep trying.” Both lose progress.
+**Real-life scenario:** Two partners share one lab computer. It freezes 10 minutes before the end of class. The app responds again. One partner wants to keep trying new settings instead of first saving an approved copy. Both risk losing progress.
 
 **Discuss with a partner or reflect in writing:** What fair step should come first when time is almost up?
 
@@ -87,8 +89,9 @@ _________________________________________
 
 **Do this:** Write two fair-team rules for troubleshooting under time pressure.
 
-1. _________________________
-2. _________________________
+Rule 1: _________________________
+
+Rule 2: _________________________
 
 ---
 
@@ -101,7 +104,10 @@ A helper poster models respectful questions and safe assistance.
 1. **Design a poster** with three social troubleshooting habits (stay calm, report facts, ask before taking over, save work first).
 
 ```
-(Your sketch)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 2. **Explain** who benefits when the class follows the poster.

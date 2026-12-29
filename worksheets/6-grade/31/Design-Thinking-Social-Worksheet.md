@@ -83,7 +83,7 @@ A good team listens, combines ideas and allows everyone a chance to contribute. 
 
 ## Part 5 – Help a community (about 5 minutes)
 
-Design can respond to a community need. For example, a fictional school recycling plan uses bins distinguished by both written and picture labels, so identification does not depend on color alone. Roles for collecting materials can make the system easier to maintain.
+Design can respond to a community need. For example, a fictional school recycling plan uses bins distinguished by both written and picture labels, so identification does not depend on color alone. Roles for collecting materials can make the system easier to maintain. **Feedback** is information about what works or needs improvement.
 
 **Do this:**
 
@@ -103,7 +103,7 @@ Design can respond to a community need. For example, a fictional school recyclin
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can explain who a user is.
+- [ ] I can identify a user and describe one need.
 - [ ] I can recognize that different people have different needs.
 - [ ] I can describe how teamwork helps design.
 - [ ] I can suggest ways design can help a community.

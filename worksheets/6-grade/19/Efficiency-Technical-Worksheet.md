@@ -55,7 +55,7 @@ Compare processing time for equal work, or compute time per item. Method A check
 
 **Do this:**
 
-1. Calculate seconds per record for A and B.
+1. Calculate seconds per record for A and B (divide seconds by records; round to two decimal places if needed).
 
    | Method | Seconds per record |
    | --- | --- |
@@ -84,11 +84,11 @@ A method that skips some records is not efficient if it misses required results.
 
 ## Part 5 – Compare a search plan (about 5 minutes)
 
-A sorted list can sometimes help people find information more quickly. Sorting takes effort but may help repeated searches.
+An alphabetically sorted list can help narrow a search. A list search that checks each item from the start uses one check per item. In a sorted list, you can stop when you pass the target alphabetically. Sorting takes effort but may help repeated searches.
 
 **Do this:**
 
-1. Sketch two search plans for finding a name: unsorted list and alphabetically sorted list.
+1. Sketch two search plans for finding the absent fictional word Moss. Unsorted list: Sun, Kite, Oak, Ant, Leaf. Sorted list: Ant, Kite, Leaf, Oak, Sun. Mark each item checked until you know Moss is absent.
 
    ```
    +-------------------------------------------+
@@ -98,7 +98,11 @@ A sorted list can sometimes help people find information more quickly. Sorting t
    +-------------------------------------------+
    ```
 
-2. Write an example where sorting might not be worth the effort.
+2. Write both comparison counts and one example where sorting might not be worth the effort.
+
+   _________________________
+
+   _________________________
 
    _________________________
 
@@ -112,7 +116,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can compare step counts.
 - [ ] I can calculate time per item.
 - [ ] I can keep results equivalent.
-- [ ] I can test a faster method.
+- [ ] I can compare two search plans.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

@@ -21,21 +21,21 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **system** consists of parts that work together to achieve a purpose. In a digital game, **input** is a player action, **processing** applies rules, and **output** is what the player can see or otherwise receive.
+**What you will learn:** A **system** consists of parts that work together to achieve a purpose. In a digital game, **input** is a player action, **processing** applies rules, and **output** is information the game presents, such as a score displayed on screen or an audible message.
 
 **Do this:**
 
 1. Name one possible input and one possible output in an original puzzle game.
 
-   _________________________
+   Input: _________________________
 
-   _________________________
+   Output: _________________________
 
 ---
 
 ## Part 2 – Trace input and output (about 5 minutes)
 
-Imagine a garden-tile puzzle. The player selects a tile; the game checks whether it contains a seed. If a seed is present, the game adds a point and marks that tile collected. Otherwise, the score stays the same.
+Imagine a garden-tile puzzle. The player selects a tile; the game checks whether it contains a seed. If an uncollected seed is present, the game adds one point and marks that tile collected. Otherwise, the score stays the same. Both tiles in the tests below are uncollected at the start.
 
 **Do this:**
 
@@ -74,7 +74,7 @@ Imagine a garden-tile puzzle. The player selects a tile; the game checks whether
 
 ## Part 4 – Check a rule (about 5 minutes)
 
-A **winning condition** is a rule that decides when a game has been completed. In a seed puzzle, the rule is: win when the score is at least 6 points and all three different seeds have been collected.
+A **winning condition** is a rule that decides when a game has been completed. In a separate seed puzzle, the rule is: win when the score is at least 6 points and all three different seeds have been collected.
 
 **Do this:**
 
@@ -98,7 +98,7 @@ A **winning condition** is a rule that decides when a game has been completed. I
 
 **Do this:**
 
-1. Draw a system diagram for a fictional three-seed puzzle. Include player input, rule check, remembered state and visible feedback. Draw an arrow from the output back toward the player's next choice.
+1. Draw a system diagram for the Part 2 garden-tile puzzle: player selects a tile; rule checks for an uncollected seed; state records score and collected tiles; feedback displays the new score and marks collected tiles. Draw an arrow from the feedback toward the next player choice.
 
    ```
    +-------------------------------------------+

@@ -1,12 +1,12 @@
 # Conventions: Social Worksheet
 
-**Grade 6 · Worksheet · About 25 minutes**  
+**Grade 6 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Conventions are also social. They show what a group agrees is polite or normal. Following conventions helps others feel comfortable.
+**What you will learn:** **Conventions** are agreed habits or patterns. They are also social. They show what a group agrees is polite or normal. Following conventions helps others feel comfortable.
 
 **Do this:**
 
@@ -43,7 +43,7 @@ Groups have **customs**: greetings, turns in conversation, how to speak to elder
 
 _________________________________________
 
-**Do this:** Circle **Fits** or **Does not fit**.
+**Do this:** For a formal school email, circle **Fits** or **Does not fit**.
 
 | Situation | Convention |
 |---|---|
@@ -82,7 +82,7 @@ Conventions can **evolve**. A group may vote to improve them.
 
 **Real-life scenario:** The class convention does not include the version number. Work gets confused.
 
-**Discuss with a partner or reflect in writing:** How might the class change it?
+**Discuss with a partner or reflect in writing:** A **version number** identifies a saved stage, such as v1 or v2. How might the class change its convention?
 
 _________________________________________
 
@@ -100,10 +100,13 @@ _________________________________________
 
 Team conventions reduce misunderstandings when people exchange work and help newcomers find information.
 
-**Do this:** Draw a poster showing a convention your community values.
+**Do this:** Draw a poster showing a fictional class’s digital convention (e.g. clear email subject lines or agreed file naming). Include a good example.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Explain why it matters.

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** An **AI learning system** may find patterns from examples. Its predictions depend on the examples and method it uses. It does not know everything or understand every situation, so people should evaluate its predictions.
+**What you will learn:** An **artificial intelligence (AI) learning system** can find **patterns**, or repeated relationships, from examples. Its predictions depend on the examples and method it uses. It does not know everything or understand every situation, so people should evaluate its predictions.
 
 **Do this:**
 
@@ -33,7 +33,7 @@
 
 ## Part 2 – Notice missing examples (about 5 minutes)
 
-A fictional card sorter has seen only red circles labeled Circle and blue squares labeled Square. Because color and shape always appear together in its examples, a model could wrongly rely on color instead of shape.
+A fictional shape-learning **model** (a system that uses a pattern to predict a category) has seen only red circles labeled Circle and blue squares labeled Square. A **label** gives the correct category during learning. Because color and shape always appear together in its examples, a model could wrongly rely on color instead of shape.
 
 **Do this:**
 
@@ -41,7 +41,7 @@ A fictional card sorter has seen only red circles labeled Circle and blue square
 
    _________________________
 
-2. Suggest another card example that could help a model distinguish shape rather than color.
+2. Suggest another card example, different from the blue circle in Question 1, that could help the model distinguish shape rather than color. State its correct label.
 
    _________________________
 
@@ -53,7 +53,7 @@ A card-classification activity needs the card's shape and correct label, not pri
 
 **Do this:**
 
-1. Circle the information appropriate for the fictional shape-classification task: card shape · student's home address · correct shape label.
+1. Circle the two kinds of information appropriate for the fictional shape-classification task: card shape · student’s home address · correct shape label.
 
 2. Explain why private information is not needed for the task.
 
@@ -67,7 +67,7 @@ Imagine a model labels a triangle as a circle. A person can compare the card wit
 
 **Do this:**
 
-1. Write two actions a student could take to report the model error respectfully and improve the test.
+1. Write one factual report of the wrong label and one change to the example set or test that could help find similar errors. Use only fictional examples.
 
    _________________________
 
@@ -81,7 +81,7 @@ An AI learning-system review should check many different examples, record predic
 
 **Do this:**
 
-1. Draw a four-box plan for a fictional shape classifier: choose relevant examples, make predictions, compare with labels and review mistakes. Add one safeguard that avoids personal information.
+1. Draw a four-box plan for the fictional shape sorter: choose varied shape examples, record predictions, compare with correct labels and review mistakes. Include a test of a different color or size and one safeguard that avoids personal information.
 
    ```
    +-------------------------------------------+

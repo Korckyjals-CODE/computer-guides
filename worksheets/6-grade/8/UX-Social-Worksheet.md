@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** User experience affects whether people can participate confidently. A useful design considers different needs, not just what a designer likes.
+**What you will learn:** User experience (UX) is how people feel and perform while using a system. Usability measures how effectively people complete their tasks. A useful design considers different needs, not just what a designer likes.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Consider context (about 5 minutes)
 
-People may have slow internet, need large text or use a keyboard instead of a mouse. An inclusive design supports different ways to finish a task.
+People may have slow internet, need large text or use a keyboard instead of a mouse. A lightweight page, readable text and keyboard access can help. An inclusive design supports different ways to finish a task.
 
 **Do this:**
 
@@ -65,13 +65,13 @@ Ask about tasks and experiences, not irrelevant personal details. A small volunt
 
 ## Part 4 – Compare participation (about 5 minutes)
 
-A trial may exclude people with access barriers. Record completion, errors and relevant support needs without naming individuals.
+A trial may exclude people with access barriers. Record anonymous task completion and errors; avoid personal or sensitive details.
 
 **Do this:**
 
 1. Circle the safer report: Anonymous task results · Public private accounts.
 
-2. Discuss or reflect: Why might one average completion time hide barriers?
+2. Imagine 8 people complete a task in 1 minute and 2 cannot finish. Explain why the average time of only those who finish hides a barrier.
 
    _________________________
 
@@ -83,7 +83,7 @@ Choose a fictional task, accessible test conditions, feedback and a way to revie
 
 **Do this:**
 
-1. Draw a test plan with a goal, two user needs, a measure and a review step.
+1. Draw a test plan for a fictional school timetable: goal, two user needs, a success measure and a review step. No real participants or personal data.
 
    ```
    +-------------------------------------------+

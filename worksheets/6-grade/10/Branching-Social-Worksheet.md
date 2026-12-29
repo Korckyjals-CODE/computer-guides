@@ -35,11 +35,11 @@
 
 ## Part 2 – Describe a safe rule (about 5 minutes)
 
-A system might show content only to an authorized user. If the person is not authorized, show an explanation without exposing private information.
+A system might show content only to an authorized user. If the person is not authorized, show a general explanation (e.g., “Access not allowed; ask authorized support”) without exposing private information.
 
 **Do this:**
 
-1. Choose the output.
+1. Write the appropriate output for each case.
 
    | Case | Output |
    | --- | --- |
@@ -50,7 +50,7 @@ A system might show content only to an authorized user. If the person is not aut
 
 ## Part 3 – Consider alternatives (about 5 minutes)
 
-An automated decision can be incorrect if data is outdated. A review route allows a person to report the problem.
+An automated decision can be incorrect if data is outdated. For example, a room may appear occupied after a cancellation. A review route lets someone report the discrepancy.
 
 **Do this:**
 
@@ -84,7 +84,7 @@ A responsible flow includes relevant criteria, feedback and a review option. Use
 
 **Do this:**
 
-1. Draw a decision diagram for booking a room: free or occupied; confirmation or choose another time.
+1. Draw a fictional room booking flow: check slot; if free, confirm; if occupied, explain conflict and offer another slot; if the displayed data seems wrong, request a review by authorized staff.
 
    ```
    +-------------------------------------------+
@@ -94,7 +94,7 @@ A responsible flow includes relevant criteria, feedback and a review option. Use
    +-------------------------------------------+
    ```
 
-2. Discuss or reflect: How should the app explain a conflict?
+2. Write a helpful conflict message without naming another person or sharing their booking details.
 
    _________________________
 

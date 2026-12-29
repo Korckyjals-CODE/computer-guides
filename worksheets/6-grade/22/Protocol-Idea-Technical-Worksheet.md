@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **protocol** is an agreed set of rules for communication. It defines how devices form, send and interpret messages. Agreed rules allow separate systems to understand the same information.
+**What you will learn:** A **protocol** is an agreed set of rules for communication. It defines how devices format, send and interpret messages. Agreed rules allow separate systems to understand the same information.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Follow a format (about 5 minutes)
 
-A fictional message format is TYPE:CONTENT. The type NOTE means text and REQ means request. The colon separates the fields. Example: REQ:MAP asks for a map.
+A fictional message format is TYPE:CONTENT. The type NOTE means a notice and REQ means a request. The colon separates the two **fields** (parts of the message). Example: REQ:MAP asks for a map.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ A fictional message format is TYPE:CONTENT. The type NOTE means text and REQ mea
 
 ## Part 3 – Check confirmations (about 5 minutes)
 
-For these short fictional messages, the content field holds an ID. The receiver returns ACK with the same ID after arrival. For example, NOTE:3 receives ACK:3. This is an acknowledgement of receipt, not a guarantee the message was understood.
+In this pretend protocol, every valid NOTE or REQ message gets an ACK response with the same content value. For example, NOTE:3 receives ACK:3. The content can be a number or a word; ACK means the message was received. An ACK itself does not require another ACK. This is an acknowledgement of receipt, not a guarantee the message was understood.
 
 **Do this:**
 
@@ -71,13 +71,13 @@ For these short fictional messages, the content field holds an ID. The receiver 
 
 ## Part 4 – Handle an invalid message (about 5 minutes)
 
-A receiver using TYPE:CONTENT cannot reliably interpret a message with no colon. A protocol can specify an error response rather than guessing. Systems should agree how to handle invalid input.
+A receiver using TYPE:CONTENT cannot reliably interpret a message with no colon. A protocol can specify an error response rather than guessing. In this model, a message without a colon gets ERR:FORMAT, not ACK. Systems should agree how to handle invalid input.
 
 **Do this:**
 
 1. Circle valid format: NOTE:START · NOTESTART.
 
-2. Discuss or reflect: why should both devices agree on the field separator?
+2. Explain in writing why both devices should agree on the field separator.
 
    _________________________
 
@@ -89,7 +89,7 @@ A protocol can describe message order, acknowledgement and an error response. A 
 
 **Do this:**
 
-1. Draw two devices exchanging REQ:LIST, NOTE:LIST and ACK:LIST. Add one response for an invalid format.
+1. Draw devices A and B. A sends REQ:LIST to B. B acknowledges it and then sends NOTE:LIST back. A acknowledges that notice. Label all four directed message arrows. In a separate line, show B’s response if A sends NOTESTART.
 
    ```
    +-------------------------------------------+
@@ -98,6 +98,8 @@ A protocol can describe message order, acknowledgement and an error response. A 
    |                                           |
    +-------------------------------------------+
    ```
+
+   Error response: _________________________
 
 2. Write one rule both devices must follow.
 
@@ -112,7 +114,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can define protocol.
 - [ ] I can apply a message format.
 - [ ] I can interpret a confirmation.
-- [ ] I can detect conflicting rules.
+- [ ] I can identify an invalid message format.
 - [ ] I can design a simple protocol.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

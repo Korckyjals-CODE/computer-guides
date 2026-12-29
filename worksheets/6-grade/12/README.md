@@ -23,18 +23,18 @@
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- Define **workflow** and list ordered steps.
-- Identify **input, process, output**.
-- Add **checkpoints** and versioned saves.
-- Spot **bottlenecks**.
-- Diagram a personal workflow.
+- I can recognize a **workflow** as ordered steps.
+- I can name **input, process, output**.
+- I plan **checkpoints** and sensible saves.
+- I can spot a **bottleneck**.
+- I can diagram a simple workflow.
 
-### Social worksheet
+### Social
 
-- Practice clear **handoffs**.
-- Negotiate fair deadlines.
-- Improve process instead of only blaming.
-- Assign visible ownership per step.
-- Map a team workflow with confirmation habits.
+- I know teams need agreed **workflows**.
+- I can write a clear **handoff**.
+- I can suggest a way to agree on **fair timelines**.
+- I prefer **process fixes** over only blame.
+- I can map roles onto steps.

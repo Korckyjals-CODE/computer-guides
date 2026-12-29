@@ -35,7 +35,7 @@
 
 ## Part 2 – Respect task dependencies (about 5 minutes)
 
-A dependency means one task requires another task to be completed. In this model, collect equipment before checking it, and complete the check before preparing the display.
+A **dependency** means one task requires another task to be completed. In this model, collect equipment before checking it, and complete the check before preparing the display.
 
 **Do this:**
 
@@ -93,7 +93,7 @@ A diagram helps track steps, timing and checks. A digital checklist may reduce r
 
 **Do this:**
 
-1. Draw your chosen strategy with the three task stages, estimated times and a final check. Add an alternative if a digital checklist is unavailable and a way to report a missed deadline.
+1. Draw your chosen strategy with the task stages, estimated times (including checklist setup if used) and a final check. Add an alternative if a digital checklist is unavailable and a way to report a missed deadline.
 
    ```
    +-------------------------------------------+

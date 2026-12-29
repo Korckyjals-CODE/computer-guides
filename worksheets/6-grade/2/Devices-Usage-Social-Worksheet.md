@@ -35,7 +35,7 @@
 
 ## Part 2 – Consider the location (about 5 minutes)
 
-Headphones may help in a quiet study space at a safe listening level. A public screen can reveal information unintentionally. Avoid using a device while doing something that needs attention.
+Headphones may help in a quiet study space at a comfortable, safe volume. A public screen can reveal information unintentionally; use a teacher-approved slideshow with no private details. Avoid using a device while walking near traffic. Stop in a safe place away from traffic before checking it.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ Headphones may help in a quiet study space at a safe listening level. A public s
 
 ## Part 3 – Protect information (about 5 minutes)
 
-Devices may collect location, images or contact information. Ask whether the data is necessary and share it only with appropriate permission.
+Devices may collect location, images or contact information. Ask whether the data is necessary and share it only with appropriate permission from the person involved and a trusted adult if needed. Do not publish live location.
 
 **Do this:**
 
@@ -65,7 +65,7 @@ Devices may collect location, images or contact information. Ask whether the dat
 
 ## Part 4 – Balance and access (about 5 minutes)
 
-People use devices at different speeds. Short breaks, a suitable screen, accessible controls and time for rest help users work more comfortably.
+People use devices at different speeds. Short breaks, a suitable screen, accessible controls and time for rest help users work comfortably. Looking away can rest eyes; a larger font can help reading.
 
 **Do this:**
 
@@ -85,7 +85,7 @@ A good plan identifies a goal, appropriate device, safety rule and alternative w
 
 **Do this:**
 
-1. Draw a plan for a fictional group recording ideas, including shared turns and a non-device option.
+1. Draw a plan for a fictional group recording ideas. Set a goal, choose a device, include shared turns, a privacy rule and a non-device option.
 
    ```
    +-------------------------------------------+
@@ -95,7 +95,7 @@ A good plan identifies a goal, appropriate device, safety rule and alternative w
    +-------------------------------------------+
    ```
 
-2. Discuss or reflect: write one sign that your plan includes everyone.
+2. Write one thing you can check in your plan to see whether everyone can contribute.
 
    _________________________
 

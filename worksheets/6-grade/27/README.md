@@ -14,7 +14,7 @@
 ### Social
 - I can explain how systems help people.
 - I can recognize when a system needs human attention.
-- I can consider who benefits from automation.
+- I can explain how people still help check an automated system.
 - I can suggest accessible system feedback.
 - I can propose a responsible care arrangement.
 

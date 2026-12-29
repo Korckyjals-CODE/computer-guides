@@ -35,7 +35,7 @@
 
 ## Part 2 – Distinguish risk and incident (about 5 minutes)
 
-A **risk** describes something that could happen. An **incident** is an unwanted event that has actually taken place. An incomplete observation should not be treated automatically as proof of an incident.
+A **risk** describes something that could happen. An **incident** is an unwanted event that has actually taken place. An incomplete observation should not be treated as proof of an incident. A verified event has evidence that it actually happened.
 
 **Do this:**
 
@@ -55,7 +55,7 @@ A **risk** describes something that could happen. An **incident** is an unwanted
 
 ## Part 3 – Compare likelihood and impact (about 5 minutes)
 
-**Likelihood** describes how likely an event is estimated to be; **impact** describes how serious the consequence would be if the event occurred. In this paper model, Low = 1, Medium = 2 and High = 3. Higher products indicate higher priority under this simple rule, not exact probabilities.
+**Likelihood** describes how likely an event is estimated to be; **impact** describes how serious the consequence would be if the event occurred. In this paper model, Low = 1, Medium = 2 and High = 3. The **priority score** is the product (likelihood number × impact number). Example: likelihood 3 and impact 2 gives 6. Higher scores indicate higher priority under this model; they are not exact probabilities.
 
 **Do this:**
 
@@ -75,7 +75,7 @@ A **risk** describes something that could happen. An **incident** is an unwanted
 
 ## Part 4 – Match protective actions (about 5 minutes)
 
-A control can reduce the chance of an unwanted event or lessen its harm. A verified backup can reduce the impact of file loss, permission checks can help prevent unwanted changes, and keeping a device in an approved secure location can reduce the chance that it is misplaced.
+A **protective control** can reduce the chance of an unwanted event or lessen its harm. A verified backup can reduce the impact of file loss, permission checks can help prevent unwanted changes, and keeping a device in an approved secure location can reduce the chance that it is misplaced.
 
 **Do this:**
 
@@ -99,7 +99,7 @@ A risk review identifies the possible event, estimates its likelihood and impact
 
 **Do this:**
 
-1. Draw a four-step review for a fictional shared drawing: risk, possible consequence, protective action and follow-up check. Include one way to confirm whether the action is working.
+1. Draw a four-step review for a fictional drawing shared so classmates can view it, but only one teammate may edit: risk and consequence; assign Low, Medium or High likelihood and impact and multiply their numbers; choose an access control; plan a check of the permissions.
 
    ```
    +-------------------------------------------+
@@ -119,7 +119,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can distinguish a risk from an actual incident.
 - [ ] I can compare likelihood and impact ratings.
 - [ ] I can match protective actions to risks.
-- [ ] I can map a simple risk review.
+- [ ] I can plan a risk review with a priority and follow-up check.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

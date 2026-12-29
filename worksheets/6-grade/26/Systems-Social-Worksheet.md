@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** In a game, rules, score displays and controls form a **system** that affects people's choices. A game can encourage fair participation when its rules are clear, accessible and consistent.
+**What you will learn:** A **system** is a group of parts working together. In a game, rules, controls and score displays interact and affect people’s choices. A game can encourage fair participation when its rules are clear, accessible and consistent.
 
 **Do this:**
 
@@ -54,11 +54,11 @@ A fictional classroom board game has one shared control card. Each player should
 
 ## Part 3 – Consider different abilities (about 5 minutes)
 
-Fair game rules may allow different input methods while keeping the same goal and scoring. A player who finds a small button difficult might use a larger equivalent control.
+In this fictional tile puzzle, collect three different seeds. Each new seed gives one point; selecting a collected tile earns no additional points. Fair game rules may allow different input methods while keeping this goal and scoring rule. A player who finds a small button difficult might use a larger button or a keyboard control for the same action. Equal scoring rules need not require everyone to use identical controls.
 
 **Do this:**
 
-1. Suggest two ways to make a fictional tile puzzle easier to control without changing the goal of collecting three different seeds.
+1. Suggest two controls or layout changes for a fictional tile puzzle for a player who finds small buttons hard to use. Keep the same goal of collecting three different seeds and the same scoring rule.
 
    _________________________
 
@@ -68,7 +68,7 @@ Fair game rules may allow different input methods while keeping the same goal an
 
 ## Part 4 – Offer kind feedback (about 5 minutes)
 
-A score change or message should explain what happened. A helpful message lets the player try again without blaming them or making fun of a mistake.
+**Feedback** is information about the result of an action. A score change or message should explain what happened. A helpful message lets the player try again without blaming them or making fun of a mistake.
 
 **Do this:**
 
@@ -86,7 +86,7 @@ A game's design can reduce confusion by showing turn order, explaining scores an
 
 **Do this:**
 
-1. Draw a simple game screen with visible turn order, score, a clear feedback area and a pause control. Label one feature that helps players with different needs participate.
+1. Draw a screen for the three-seed tile game. Include visible turn order (who plays now and next), score (one point per new seed), a helpful text message, a pause control, and one accessible way to select a tile. Label the feature that helps different players.
 
    ```
    +-------------------------------------------+

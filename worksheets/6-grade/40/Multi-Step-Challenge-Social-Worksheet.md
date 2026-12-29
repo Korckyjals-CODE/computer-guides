@@ -51,7 +51,7 @@ Three fictional learners make a digital nature gallery. The tasks include creati
 
 ## Part 3 – Choose useful information (about 5 minutes)
 
-A public gallery index needs a drawing title and an approved shared file location, never a local path or private link. Unrelated private information should not appear in a public gallery. Sharing original work should follow class rules and permissions.
+A public gallery index needs a drawing title and an approved shared file location, never an address that only works on one computer or a private link. Unrelated private information should not appear in a public gallery. Share original work only when school rules allow it and the creator has given permission.
 
 **Do this:**
 

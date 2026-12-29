@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **pseudocode** plan helps people discuss a solution before writing code. It should be readable by the intended team, not just one person.
+**What you will learn:** **Pseudocode** is a plan written in clear structured steps, rather than a specific programming language. It helps people discuss a solution before writing code. It should be readable by the intended team, not just one person.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ Two teammates interpret “repeat the task” as two repeats or as three repeats
 
 **Do this:**
 
-1. Rewrite the instruction to remove the ambiguity. Explain why both interpretations could occur.
+1. The team agrees on exactly three repeats. Rewrite the instruction clearly and explain why the old instruction could mean two or three.
 
    _________________________
 
@@ -65,7 +65,7 @@ A plan may combine short words, diagrams and examples. A person who needs cleare
 
 **Do this:**
 
-1. Suggest two ways to explain a pseudocode decision to someone unfamiliar with programming.
+1. A rule says “IF pages = 3, accept; ELSE review.” Explain that decision in two ways: clear everyday words and one example.
 
    _________________________
 
@@ -79,7 +79,7 @@ A group can review pseudocode with sample inputs and expected results. Feedback 
 
 **Do this:**
 
-1. Draw a review plan with writer, reviewer, sample input, expected result and correction. Add one respectful feedback sentence.
+1. Draw a fictional review plan using the three-page rule: writer, reviewer, sample file with 2 pages, expected result and possible correction if an error occurs. Add one respectful feedback sentence.
 
    ```
    +-------------------------------------------+

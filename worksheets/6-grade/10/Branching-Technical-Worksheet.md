@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Branching** lets a program execute different instructions depending on a condition. An if/else rule has a true path and a false path.
+**What you will learn:** **Branching** lets a program execute different instructions depending on a condition. A Boolean condition has a True or False result. An if/else rule chooses exactly one of those paths.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Trace two branches (about 5 minutes)
 
-For the rule “if temperature is greater than 30, show Hot; otherwise show Not hot,” evaluate the condition before choosing the output.
+Use this fictional rule with temperatures in degrees Celsius (C): if temperature is greater than 30 C, show Hot; otherwise show Not hot. Evaluate the condition before choosing.
 
 **Do this:**
 
@@ -73,7 +73,7 @@ A boundary value sits at the limit of a condition. A rule using “greater than�
 
 1. Circle a boundary test for temperature > 30: 30 · 10.
 
-2. Discuss or reflect: How would the output for 30 change if the rule were at least 30?
+2. Explain how the output for 30 C changes if the rule uses “at least 30” instead.
 
    _________________________
 
@@ -81,11 +81,11 @@ A boundary value sits at the limit of a condition. A rule using “greater than�
 
 ## Part 5 – Draw branching (about 5 minutes)
 
-A flowchart uses a question and two arrows. A program that checks a password should show success only when the check passes; do not use real passwords.
+A flowchart uses a question and two arrows. A fictional login checks supplied proof, such as a password. It should allow account access only if the check passes; if it fails, deny access and suggest approved support. Do not use real passwords.
 
 **Do this:**
 
-1. Draw start, Is check valid?, two branches and end.
+1. Draw Start→Enter fictional proof→Is the check valid? Yes→Allow access; No→Deny access and suggest approved support. Join at End.
 
    ```
    +-------------------------------------------+

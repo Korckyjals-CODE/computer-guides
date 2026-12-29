@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **technology career** is work involving the creation, operation, support or improvement of technology. Developers write instructions for computers; designers plan how people use interfaces; data analysts interpret data; support specialists help people solve problems with technology.
+**What you will learn:** A **technology career** is work involving the creation, operation, support or improvement of technology. **Developers** write instructions for computers; **designers** plan how people use interfaces (the controls a person sees and uses); **data analysts** interpret data; **support specialists** help people solve problems with technology.
 
 **Do this:**
 
@@ -52,7 +52,7 @@ Different roles use different skills. A developer may write or revise program lo
 
 ## Part 3 – Follow a handoff (about 5 minutes)
 
-A **handoff** happens when one person provides work or information to another role. In a fictional school library display, a designer makes a layout, a developer implements the layout, and a tester compares the result with the agreed requirements.
+A **handoff** happens when one person provides work or information to another role. In a fictional school library display, a designer makes a layout, a developer implements the layout, and a **tester** compares the result with the agreed requirements.
 
 **Do this:**
 

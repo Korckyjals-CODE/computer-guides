@@ -33,23 +33,23 @@
 
 ## Part 2 – Private information (about 5 minutes)
 
-Sharing a school timetable or home location may reveal where someone will be. Think about who can see a post.
+Sharing a personal school timetable or home location may reveal where someone will be. Even ordinary interests can become identifying when combined with other details; check with a trusted adult before public posting.
 
 **Do this:**
 
-1. Classify as safer to share publicly or sensitive.
+1. Classify these fictional examples as less sensitive (not an automatic permission to post) or sensitive.
 
    | Information | Classification |
    | --- | --- |
    | Favorite sport | _____ |
    | Home address | _____ |
-   | School timetable | _____ |
+   | Personal school timetable | _____ |
 
 ---
 
 ## Part 3 – Pressure (about 5 minutes)
 
-Urgent words such as “reply now” can make thoughtful decisions harder. A trustworthy request allows time to check.
+Urgent words such as “reply now” can make thoughtful decisions harder. A legitimate urgent message can exist, but urgency is not proof. Verify independently before sharing information. Do not send passwords.
 
 **Do this:**
 
@@ -63,11 +63,11 @@ Urgent words such as “reply now” can make thoughtful decisions harder. A tru
 
 ## Part 4 – Harmful messages (about 5 minutes)
 
-Blocking or reporting can stop contact. Keep evidence private if a trusted adult needs it, rather than repeating hurtful messages to others.
+Blocking may stop further contact from an account; reporting sends the issue for review, but does not guarantee that harm stops. Keep any evidence private and ask a trusted adult for help rather than repeating hurtful messages to others.
 
 **Do this:**
 
-1. A classmate receives repeated insults. Describe two supportive actions that do not spread the insults.
+1. A fictional classmate receives repeated insults. Write two supportive actions: consider trusted adult help and safe blocking/reporting without sharing the insults publicly.
 
    _________________________
 

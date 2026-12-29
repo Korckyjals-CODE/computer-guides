@@ -1,12 +1,12 @@
 # Structures: Social Worksheet
 
-**Grade 6 · Worksheet · About 25 minutes**  
+**Grade 6 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -47,16 +47,16 @@ _________________________________________
 
 | Heading | Clear or confusing? |
 |---|---|
-| Student Name | Clear · Confusing |
+| Book Title | Clear · Confusing |
 | C1 | Clear · Confusing |
-| Date of Birth | Clear · Confusing |
+| Book Return Date | Clear · Confusing |
 | Misc | Clear · Confusing |
 
 ---
 
 ## Part 3 – Fair data (about 5 minutes)
 
-Data should include everyone who needs to be counted.
+**Complete** data includes all relevant entries. **Accurate** data is correct. **Fair** data avoids unfairly excluding people. Use only necessary information.
 
 **Real-life scenario:** A class list leaves out a new student.
 
@@ -70,9 +70,9 @@ _________________________________________
 
 | Situation | Word |
 |---|---|
-| The list should be ... | _____ |
-| Every student must be ... | _____ |
-| Correct names are ... | _____ |
+| The list has all required entries; it is ... | _____ |
+| Each eligible student has the same chance; the process is ... | _____ |
+| Correct entries are ... | _____ |
 
 ---
 
@@ -100,10 +100,13 @@ _________________________________________
 
 A shared structure should be easy for new team members to understand and use consistently.
 
-**Do this:** Draw a shared table with columns the team agreed on.
+**Do this:** Draw a shared table for fictional reading-club book returns: Book code, Return status, and Date. Include two invented rows, no personal details.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write why agreeing helps.
@@ -117,8 +120,8 @@ _________________________
 **Checklist.** Put a ✓ in the box when it is true for you.
 
 - [ ] I know clear structures help **people**.
-- [ ] I include everyone in **data**.
-- [ ] I agree on **rules** with my team.
+- [ ] I can recognize complete and fair **data**.
+- [ ] I can propose **rules** for a shared table.
 - [ ] I label things **clearly**.
 - [ ] I notice who might be left out.
 

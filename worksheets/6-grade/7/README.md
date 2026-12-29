@@ -7,8 +7,8 @@
 ### Technical
 - I can design a folder structure.
 - I can use file names consistently.
-- I can distinguish storage and grouping.
-- I can identify duplicate records.
+- I can choose folders based on a file’s purpose.
+- I can explain why versions may not be duplicates.
 - I can verify an organized folder.
 
 ### Social
@@ -16,7 +16,7 @@
 - I can agree on a shared folder structure.
 - I can use permissions responsibly.
 - I can distinguish duplicate and version.
-- I can evaluate a shared process.
+- I can propose a rule for keeping shared folders tidy.
 
 ## Files
 

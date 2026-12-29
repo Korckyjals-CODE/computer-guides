@@ -23,18 +23,18 @@
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- What **productivity** means
-- Match a **tool** to a job
-- Name common **distractions**
-- Use a **timer** and breaks
-- Draw a productivity plan
+- I know what **productivity** means.
+- I can match a **tool** to a job.
+- I can name common **distractions**.
+- I can plan focus time and breaks.
+- I can draw a productivity plan.
 
-### Social worksheet
+### Social
 
-- **rest** helps productivity
-- Do not compare my **pace** with others
-- Too much **pressure** is not healthy
-- **help** teammates
-- Make a poster for a balanced day
+- I know **rest** helps productivity.
+- I can explain why people may work at different **paces**.
+- I know too much **pressure** is not healthy.
+- I can **help** teammates.
+- I can make a poster for a balanced day.

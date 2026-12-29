@@ -1,12 +1,12 @@
 # Efficiency: Technical Worksheet
 
-**Grade 6 · Worksheet · About 25 minutes**  
+**Grade 6 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Efficiency** means doing a task using the fewest steps, little time, and good quality. With computers, efficient work uses shortcuts, templates, organized files, and a plan.
+**What you will learn:** **Efficiency** means doing a task correctly while using less time or effort. With computers, efficient work uses shortcuts, templates, organized files, and a plan.
 
 **Do this:**
 
@@ -37,13 +37,15 @@
 
 We can compare methods by counting **steps** and **time**. Fewer steps with the same result is usually more efficient.
 
-**Real-life scenario:** To rename five files, Ana does it one by one in 10 steps. Ben uses a pattern and finishes in 4 steps.
+**Real-life scenario:** In a fictional comparison, Ana renames five files correctly in 10 steps; Ben uses an approved batch-renaming tool (one action for several files) in 4 steps. Both obtain the same names.
 
 **Discuss with a partner or reflect in writing:** Which method is more efficient? What if Ben's pattern makes mistakes?
 
-_________________________________________
+_________________________
 
-**Do this:** Circle **More** or **Less** efficient.
+_________________________
+
+**Do this:** Compare actions for the same goal: copying a long paragraph or finding a known word in a long document. In many apps Ctrl+C copies, Ctrl+V pastes and Ctrl+F finds text. Circle **More** or **Less** efficient.
 
 | Method | Efficiency |
 |---|---|
@@ -56,7 +58,7 @@ _________________________________________
 
 ## Part 3 – Shortcuts and templates (about 5 minutes)
 
-**Shortcuts** (like Ctrl+S to save) and **templates** (a ready-made layout) save repeated steps.
+**Shortcuts** are key combinations; in many apps Ctrl+S saves, Ctrl+Z undoes the last action, and Ctrl+F finds text. **Templates** are reusable layouts.
 
 **Real-life scenario:** Rita uses a report template with headings already placed.
 
@@ -64,7 +66,7 @@ _________________________________________
 
 _________________________________________
 
-**Word bank:** *Ctrl+S* · *Ctrl+Z* · *Template* · *Ctrl+F*
+**Word bank:** *Ctrl+S* · *Ctrl+Z* · *Template*
 
 **Do this:** Match each need with a tool.
 
@@ -92,6 +94,10 @@ _________________________________________
 
    _________________________
 
+   _________________________
+
+   _________________________
+
 2. **Circle** the best habit: Save early and often · Save only at the end
 
 ---
@@ -103,7 +109,10 @@ An efficient routine reduces unnecessary steps while keeping the result accurate
 **Do this:** Draw a flow of 4 boxes with arrows for a task you do on a computer.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write one change that would make it faster.
@@ -117,7 +126,7 @@ _________________________
 **Checklist.** Put a ✓ in the box when it is true for you.
 
 - [ ] I know **efficiency** means fewer steps with quality.
-- [ ] I can use **shortcuts**.
+- [ ] I can match **shortcuts** to their actions.
 - [ ] I know a **template** helps.
 - [ ] I can plan a simple **workflow**.
 - [ ] I can compare two methods.

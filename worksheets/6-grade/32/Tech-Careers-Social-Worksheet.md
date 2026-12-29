@@ -35,7 +35,7 @@
 
 ## Part 2 – Make technology useful (about 5 minutes)
 
-A fictional team creates a classroom reading-sign system. One member understands the readers' needs, one designs the interface, one checks the rules and one helps people use it. The group's work is valuable because it helps readers, not only because it uses computers.
+A fictional team creates a classroom reading-sign system. One member understands the readers' needs, one designs the **interface** (the screen and controls people use), one checks the rules and one helps people use it. The group's work is valuable because it helps readers, not only because it uses computers.
 
 **Do this:**
 
@@ -49,7 +49,7 @@ A fictional team creates a classroom reading-sign system. One member understands
 
 ## Part 3 – Challenge a stereotype (about 5 minutes)
 
-A stereotype assumes that everyone in a group has the same abilities or interests. Learning and practice can help people develop different skills over time.
+A **stereotype** assumes that everyone in a group has the same abilities or interests. Learning and practice can help people develop different skills over time.
 
 **Do this:**
 
@@ -63,11 +63,11 @@ A stereotype assumes that everyone in a group has the same abilities or interest
 
 ## Part 4 – Work together (about 5 minutes)
 
-A good team respects different contributions, asks questions and gives feedback about the work rather than attacking the person. Clear explanations can help others learn a new task.
+A good team respects different contributions, asks questions and gives **feedback** (comments about what works or needs improvement) about the work rather than attacking the person. Clear explanations can help others learn a new task.
 
 **Do this:**
 
-1. A teammate cannot find an interface control. Write two kind ways to help them while allowing them to learn rather than taking over their task.
+1. A teammate cannot find a **control**, such as a button on the interface. Write two kind ways to help them while allowing them to learn rather than taking over their task.
 
    _________________________
 

@@ -1,12 +1,12 @@
 # Workflow: Technical Worksheet
 
-**Grade 6 · Worksheet · About 25 minutes**  
+**Grade 6 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -55,7 +55,7 @@ _________________________________________
 
 ## Part 3 – Checkpoints and saves (about 5 minutes)
 
-Build **checkpoints**: after research, after draft, after peer check. Save with versions (v1, v2) or clear dates so you can roll back.
+Build **checkpoints**: after research, after draft, after peer check. Save separate **versions** (saved stages such as v1, v2) or clear dates so you can restore an earlier one.
 
 **Real-life scenario:** Elena overwrites her only file with a bad edit and has no earlier copy. A simple “Essay-v1” backup would have helped.
 
@@ -66,6 +66,10 @@ _________________________________________
 **Do this:**
 
 1. **Design 3 checkpoints** for writing a one-page report.
+
+   _________________________
+
+   _________________________
 
    _________________________
 
@@ -83,13 +87,13 @@ A **bottleneck** is a step that delays everything (waiting for a login, missing 
 
 _________________________________________
 
-**Do this:** Mark Yes or No and be ready to explain.
+**Do this:** In this fictional poster task, mark Yes only if the step is currently blocked and delays later work.
 
 | Step | Possible bottleneck? Yes/No |
 |---|---|
-| Waiting for teacher feedback before any drafting | _____ |
-| Gathering citations before writing quotes | _____ |
-| Exporting PDF after spellcheck | _____ |
+| Drafting cannot start because requested feedback has not arrived | _____ |
+| All citations are ready before drafting | _____ |
+| Exporting PDF on schedule after spellcheck | _____ |
 
 ---
 
@@ -100,7 +104,10 @@ A workflow map shows the order of tasks, checkpoints and decisions.
 **Do this:** Draw a 5-box workflow for a homework task (arrows between boxes).
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 **Label** one checkpoint where you will save a version.
@@ -113,7 +120,7 @@ _________________________
 
 **Checklist.** Put a ✓ in the box when it is true for you.
 
-- [ ] I can define a **workflow** as ordered steps.
+- [ ] I can recognize a **workflow** as ordered steps.
 - [ ] I can name **input, process, output**.
 - [ ] I plan **checkpoints** and sensible saves.
 - [ ] I can spot a **bottleneck**.

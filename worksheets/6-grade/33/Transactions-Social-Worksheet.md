@@ -47,7 +47,7 @@ Suppose a fictional fair provides craft cards for 3 tokens each. A student expec
 
 ## Part 3 – Resolve uncertainty (about 5 minutes)
 
-A pending record is not proof that a transaction has completed or failed. A useful response checks the transaction status through the approved stall process rather than repeating the exchange immediately.
+A **pending** record means the result is not final. It is not proof that a transaction has completed or failed. Ask the stall leader to check the approved record before repeating the exchange.
 
 **Do this:**
 
@@ -61,7 +61,7 @@ A pending record is not proof that a transaction has completed or failed. A usef
 
 ## Part 4 – Keep information private (about 5 minutes)
 
-A receipt can contain useful details such as item, amount and status. It does not need unrelated private information, such as a home address, in this fictional token activity.
+A **receipt** is a record of an exchange and can contain useful details such as item, amount and status. It does not need unrelated private information, such as a home address, in this fictional token activity.
 
 **Do this:**
 
@@ -81,7 +81,7 @@ A receipt can contain useful details such as item, amount and status. It does no
 
 ## Part 5 – Plan a fair process (about 5 minutes)
 
-A responsible process explains the amount before exchange, records the result, allows appropriate review and avoids public accusations when there is a discrepancy.
+A responsible process explains the amount before exchange, records the result, allows appropriate review and avoids public accusations when there is a **discrepancy** (a difference between records).
 
 **Do this:**
 

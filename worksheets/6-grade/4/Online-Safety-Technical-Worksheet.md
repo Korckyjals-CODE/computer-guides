@@ -33,7 +33,7 @@
 
 ## Part 2 – Read a link carefully (about 5 minutes)
 
-A URL has a domain, the website's identifying address. Compare the actual domain with the expected one; a familiar logo does not prove identity.
+A URL is a web address. Its domain identifies the website, but familiar wording or a logo does not prove the site is safe. Compare the domain with an independently known official address and ask authorized school staff or a trusted adult if unsure. The .example names below are fictional, not sites to visit.
 
 **Do this:**
 
@@ -47,7 +47,7 @@ A URL has a domain, the website's identifying address. Compare the actual domain
 
 ## Part 3 – Use multiple factors (about 5 minutes)
 
-Two-factor authentication uses two different types of proof, such as a password and a code from your own device.
+Two-factor authentication uses two different types of proof, such as something you know (password) and something you have (your own security key or approved device). Never share a password or one-time code.
 
 **Do this:**
 
@@ -62,11 +62,11 @@ Two-factor authentication uses two different types of proof, such as a password 
 
 ## Part 4 – Update safely (about 5 minutes)
 
-Updates can fix security weaknesses. Install updates through official system settings or the verified app source, not a random pop-up.
+Updates can fix security weaknesses. Install updates through official system settings or the verified app source, not a random pop-up. Ask a trusted adult or school support before updating a school device.
 
 **Do this:**
 
-1. A pop-up on a game site asks for an update. Write two safer steps.
+1. A pop-up on a game site asks for an update. Write two safer steps without opening it.
 
    _________________________
 
@@ -76,11 +76,11 @@ Updates can fix security weaknesses. Install updates through official system set
 
 ## Part 5 – Respond to an unsafe link (about 5 minutes)
 
-Opening a link may lead to a harmful page. If unsure, stop, avoid entering information and verify through a trusted source.
+Opening a link may lead to a harmful page. If unsure, stop, do not click it or enter information, and verify through a known official source or a trusted adult.
 
 **Do this:**
 
-1. Draw a flowchart from suspicious message to report or verified safe action. Include a stop step.
+1. Draw Start→Suspicious message→Stop, do not click→Verify independently with trusted adult or official source. Verified safe: use the independently confirmed official address. Not verified: report and do not open. Join at End.
 
    ```
    +-------------------------------------------+

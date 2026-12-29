@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** The different types of computers offer different ways to access learning and services. **Access** depends on whether people have a suitable device, connection and support.
+**What you will learn:** Different computer types offer ways to access learning. A desktop usually stays at a desk; a laptop has a keyboard and battery; a tablet is a portable touch-screen device. **Access** depends on whether people have a suitable device, connection and support.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Consider different needs (about 5 minutes)
 
-A student needing to write a long report benefits from a keyboard. Someone carrying a device may need a lightweight option. A school lab may serve students who lack home devices.
+A student needing to write a long report benefits from a keyboard. Someone carrying a device to take short notes may need a lightweight option, like a tablet. A school lab may serve students who lack home devices.
 
 **Do this:**
 
@@ -57,7 +57,7 @@ When there are fewer computers than people, a turn system and saved files help e
 
 1. Circle a fair solution: Leave one student without a turn · Schedule turns and protect accounts.
 
-2. Write one way to help a student who needs longer.
+2. Write one way to give a student extra approved time without removing others’ turns.
 
    _________________________
 
@@ -71,7 +71,7 @@ Replacing equipment unnecessarily can create electronic waste. Maintain devices 
 
 1. Circle a responsible action: Throw a failed battery in a fire · Report it for approved recycling.
 
-2. Discuss or reflect: when might keeping an older computer be better than replacing it?
+2. Explain when keeping an older computer that still works safely and meets the task may reduce waste.
 
    _________________________
 
@@ -83,7 +83,7 @@ A device plan should respect different tasks, budgets and accessibility needs. D
 
 **Do this:**
 
-1. Draw a device-sharing plan for a fictional club with four students and two laptops; include roles or turns.
+1. Draw a device-sharing plan for a fictional club with four students and two laptops. Every student needs 10 minutes of laptop time. Use two or more timed turns and show who uses which laptop.
 
    ```
    +-------------------------------------------+

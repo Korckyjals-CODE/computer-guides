@@ -35,7 +35,7 @@
 
 ## Part 2 – Agree on locations (about 5 minutes)
 
-A team can use separate folders for working drafts and approved files. Permissions matter: not every person needs the ability to change every record.
+A team can use separate folders for shared project work and approved files, while private drafts stay in authorized private storage. Read access allows viewing; edit access allows changes. Not everyone needs edit permission.
 
 **Do this:**
 
@@ -57,7 +57,7 @@ Two people may edit conflicting copies when names are unclear. Choose one agreed
 
 1. Circle a useful action: Check agreed current file · Make another unlabeled copy.
 
-2. Write a clear name for a fictional draft or approved file.
+2. Use the model Topic-Status-Version.extension (e.g., Poster-Draft-v1.png). Write a clear fictional draft or approved filename.
 
    _________________________
 
@@ -85,7 +85,7 @@ A plan names folders, permissions, naming rules and a review step. It should sup
 
 **Do this:**
 
-1. Draw a fictional shared project folder structure and mark who can edit or read each part.
+1. Draw a fictional shared project folder structure, mark who can edit or read each part, and show the filename rule using an example. Use role names, not real names.
 
    ```
    +-------------------------------------------+
@@ -95,7 +95,7 @@ A plan names folders, permissions, naming rules and a review step. It should sup
    +-------------------------------------------+
    ```
 
-2. Discuss or reflect: write one check for finding the correct version.
+2. Write one check for finding the correct version.
 
    _________________________
 
@@ -108,7 +108,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can name files clearly.
 - [ ] I can distinguish private and shared work.
 - [ ] I can explain permissions.
-- [ ] I can prevent duplicate edits.
+- [ ] I can suggest a rule to reduce conflicting edits.
 - [ ] I can recommend a file-sharing routine.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

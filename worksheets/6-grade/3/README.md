@@ -15,7 +15,7 @@
 - I can name files clearly.
 - I can distinguish private and shared work.
 - I can explain permissions.
-- I can prevent duplicate edits.
+- I can suggest a rule to reduce conflicting edits.
 - I can recommend a file-sharing routine.
 
 ## Files

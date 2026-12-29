@@ -27,7 +27,7 @@
 
 1. Circle a meaningful file name: ProjectPlan.docx · X99.docx.
 
-2. Identify a common file extension.
+2. A file extension is the ending of a filename, like .docx or .png. Name one extension from the examples above.
 
    _________________________
 
@@ -35,11 +35,11 @@
 
 ## Part 2 – Use consistent names (about 5 minutes)
 
-A consistent name describes a file's purpose and version or date if helpful. Avoid ambiguous labels. Use a naming rule, such as Topic-Date, for class notes.
+A consistent name describes a file's purpose and version or date if helpful. Avoid ambiguous labels. For this task use Topic-Number.extension, such as Reading-01.docx. Keep the original extension.
 
 **Do this:**
 
-1. Improve the names.
+1. Improve the names using Topic-Number.extension. Use 01 unless another number is specified.
 
    | Old name | Purpose | New name |
    | --- | --- | --- |
@@ -51,7 +51,7 @@ A consistent name describes a file's purpose and version or date if helpful. Avo
 
 ## Part 3 – Read folder paths (about 5 minutes)
 
-A folder can contain another folder. A path School/Science/report.docx points to a file named report.docx inside Science, inside School.
+A folder can contain another folder. The parent folder is the folder directly containing the file. A path School/Science/report.docx points to a file named report.docx inside Science, inside School.
 
 **Do this:**
 
@@ -72,7 +72,7 @@ A user can search by a known name or locate a file in its expected folder. If tw
 
 1. Circle the better choice: Check the file and version · Pick the first search match without reading.
 
-2. Discuss or reflect: why can search not replace good organization completely?
+2. Explain why a clear folder and version system helps even when Search is available.
 
    _________________________
 

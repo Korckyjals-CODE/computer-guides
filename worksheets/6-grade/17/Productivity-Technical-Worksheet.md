@@ -1,12 +1,12 @@
 # Productivity: Technical Worksheet
 
-**Grade 6 · Worksheet · About 25 minutes**  
+**Grade 6 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -55,7 +55,7 @@ _________________________________________
 
 ## Part 3 – Focus and distractions (about 5 minutes)
 
-A **distraction** pulls attention from a task. Notifications, open tabs, and noise are common distractions. We can reduce them.
+A **distraction** pulls attention from a task. A **notification** is an alert from an app. **Focus** means attention to the current task. Use a silent setting on nonessential alerts when permitted, while keeping important safety messages.
 
 **Real-life scenario:** Sara checks her phone every minute while studying.
 
@@ -63,21 +63,21 @@ A **distraction** pulls attention from a task. Notifications, open tabs, and noi
 
 _________________________________________
 
-**Word bank:** *focus* · *notification* · *silent*
+**Word bank:** *focus* · *notifications* · *silent*
 
 **Do this:** Fill in the word that fits.
 
 | Sentence | Word |
 |---|---|
-| Turning off ... helps concentration | _____ |
-| Setting the phone on ... avoids distraction | _____ |
+| Pausing unnecessary ... helps concentration | _____ |
+| Setting the phone to ... can reduce noise | _____ |
 | Good ... means giving attention to one task | _____ |
 
 ---
 
 ## Part 4 – Work in short bursts (about 5 minutes)
 
-The **Pomodoro** idea is working 25 minutes, resting 5, and repeating. Short breaks keep the mind fresh.
+One **Pomodoro** routine uses 25 minutes of focus, then a 5-minute break; adapt the times if needed. Short breaks may help you return to work refreshed.
 
 **Real-life scenario:** Tomas works two hours without stopping and gets tired.
 
@@ -99,10 +99,13 @@ _________________________________________
 
 A plan can combine a list, a timer, and breaks.
 
-**Do this:** Draw a plan with three tasks, a timer, and a break.
+**Do this:** Draw a fictional study plan with three tasks. Assign each a number of focus minutes totaling 25, then add a 5-minute break.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write one change that will help you.
@@ -118,7 +121,7 @@ _________________________
 - [ ] I know what **productivity** means.
 - [ ] I can match a **tool** to a job.
 - [ ] I can name common **distractions**.
-- [ ] I can use a **timer** and breaks.
+- [ ] I can plan focus time and breaks.
 - [ ] I can draw a productivity plan.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

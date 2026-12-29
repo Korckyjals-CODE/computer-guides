@@ -39,7 +39,22 @@
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
       @page { size: letter; margin: 0.5in; }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:22px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:42%}td:has(.fill-line) .fill-line{min-height:22px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}table{font-size:13px;table-layout:auto}th,td{padding:3px;overflow-wrap:normal;word-break:normal}th{min-width:42px}td:has(.fill-line){min-width:40px}}
+</style>
 </head>
 <body>
 
@@ -64,7 +79,7 @@
 
 <div class="part">
 <h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2>
-<p><strong>What you will learn:</strong> Efficiency is also about people. Teams that communicate, divide tasks fairly, and respect each other's time use computers more efficiently and kindly.</p>
+<p><strong>What you will learn:</strong> <strong>Efficiency</strong> means using time and effort well without losing quality. It also involves people. Teams that communicate, divide tasks fairly, and respect each other's time use computers more efficiently and kindly.</p>
 <p><strong>Do this:</strong></p>
 <ol>
 <li><strong>Write</strong> one thing that slows a group down when working on a computer.<br><span class="fill-line"></span></li>
@@ -88,20 +103,20 @@
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Fair use of time <span class="time">(about 5 minutes)</span></h2>
 <p>Respecting time means arriving ready, finishing tasks on time, and not blocking others from using a computer.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> One student keeps a computer for the whole class, and others wait.</div>
 <p><strong>Critical thinking:</strong> How can a class share computers fairly?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Word bank:</strong> <em>Timer</em> · <em>Schedule</em> · <em>Turns</em></p>
-<p><strong>Do this:</strong> Choose a fair tool.</p>
+<p><strong>Do this:</strong> Choose a fair tool. Use each once: a timer alerts when a turn ends; a schedule lists times; turns let different people use a device in sequence.</p>
 <table>
 <thead><tr><th>Situation</th><th>Fair solution</th></tr></thead>
 <tbody>
-<tr><td>Only 3 computers for 12 students</td><td><span class="fill-line"></span></td></tr>
-<tr><td>One student works slowly</td><td><span class="fill-line"></span></td></tr>
-<tr><td>Time is almost over</td><td><span class="fill-line"></span></td></tr>
+<tr><td>Assign each of 4 groups a different time</td><td><span class="fill-line"></span></td></tr>
+<tr><td>Let two students use the mouse one after the other</td><td><span class="fill-line"></span></td></tr>
+<tr><td>Sound an alert when the work period ends</td><td><span class="fill-line"></span></td></tr>
 </tbody>
 </table>
 </div>
@@ -117,10 +132,10 @@
 <li><strong>Circle</strong> the healthy goal: Good work at a steady pace · Fast work with errors</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – Team plan <span class="time">(about 5 minutes)</span></h2>
 <p>Efficiency should save effort without rushing other people or sacrificing safety.</p>
-<p><strong>Do this:</strong> Draw a team of 3 with different roles at a computer.</p>
+<p><strong>Do this:</strong> Draw a fictional three-person team working on a digital poster. Label three different roles and show how they share the computer.</p>
 <div class="sketch-box"></div>
 <p>Write one agreement for fair teamwork.</p>
 <p><span class="fill-line"></span></p>
@@ -132,7 +147,7 @@
 <li>□ I know teams are efficient with <strong>clear roles</strong>.</li>
 <li>□ I can share computers <strong>fairly</strong>.</li>
 <li>□ I know rushing can cause <strong>mistakes</strong>.</li>
-<li>□ I can use a <strong>timer</strong> or schedule.</li>
+<li>□ I can choose a <strong>timer</strong>, schedule or turns for a situation.</li>
 <li>□ I can write a fair agreement.</li>
 </ul>
 <p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p>
