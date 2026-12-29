@@ -13,24 +13,29 @@ _________________________
 
 **Cómo usar esta hoja de trabajo**
 
-- Haz las partes **en orden** , de arriba abajo.
+- Haz las partes **en orden**, de arriba abajo.
 - Cada parte indica un **tiempo** aproximado para que organices tu ritmo.
 - Lee cada instrucción antes de escribir. Puedes hacer esta actividad por tu cuenta.
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-Un **sistema de **productividad**** ayuda a recordar tareas, ponerlas en orden y comprobar que están completas. Puede ser una lista sencilla en papel.
+Un **sistema de productividad** ayuda a recordar tareas, ponerlas en orden y comprobar que están completas. Puede ser una lista sencilla en papel.
 
 **Haz esto:** Escribe o dibuja una tarea que no quieres olvidar.
 
-_________________________
-_________________________
+```
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
+```
+
 
 ## Parte 2 – Recoger tareas (unos 5 minutos)
 
-Capturar significa apuntar una tarea cuando aparece. Organizar significa elegir qué va primero.
+**Capturar** significa apuntar una tarea cuando aparece. **Ordenar** significa elegir qué va primero; **revisar** significa comprobar si está completa.
 
-**Escenario de la vida real:** Una persona necesita entregar una ficha, guardar un dibujo y recoger materiales.
+**Escenario de la vida real:** Una persona necesita entregar una ficha hoy, guardar un dibujo y recoger materiales mañana.
 
 Piensa: ¿Qué tarea escribirías en tu lista primero?
 
@@ -56,7 +61,7 @@ Piensa: ¿Qué paso debe ir antes de guardar?
 _________________________
 _________________________
 
-**Haz esto:** Numera abrir, guardar y escribir el nombre en orden.
+**Haz esto:** Escribe 1, 2 o 3 en cada espacio: abrir ___, guardar ___, escribir el nombre ___.
 
 _________________________
 _________________________
@@ -69,17 +74,25 @@ Revisar permite comprobar si algo falta y decidir el próximo paso.
 
 **Haz esto:** Escribe o dibuja qué harías para comprobar que está completa.
 
-_________________________
-_________________________
+```
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
+```
+
 
 ## Parte 5 – Mi sistema de tareas (unos 5 minutos)
 
 Un esquema con pendiente, en proceso y terminado muestra el estado de una tarea de un vistazo.
 
-**Haz esto:** Dibuja tres columnas y coloca una tarea en cada una.
+**Haz esto:** Dibuja tres columnas: pendiente (falta hacer), en proceso (se está haciendo) y terminado (ya se hizo). Escribe o dibuja una tarea en cada columna.
 
 ```
-(Dibuja aquí)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Explica cómo sabrías qué sigue.
@@ -91,11 +104,11 @@ _________________________
 
 Lista de comprobación. Marca las afirmaciones que sean ciertas para ti.
 
-- □ Puedo capturar una tarea.
-- □ Puedo ordenar pasos.
-- □ Uso una lista de control.
-- □ Reviso antes de entregar.
-- □ Reconozco qué queda pendiente.
+- [ ] Puedo capturar una tarea.
+- [ ] Puedo ordenar pasos.
+- [ ] Uso una lista de control.
+- [ ] Reviso antes de entregar.
+- [ ] Reconozco qué queda pendiente.
 
 Cuando tengas todas las casillas marcadas, has repasado las ideas principales de esta hoja de trabajo.
 

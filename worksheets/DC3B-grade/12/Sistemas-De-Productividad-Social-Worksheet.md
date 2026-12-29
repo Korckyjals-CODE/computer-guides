@@ -13,13 +13,13 @@ _________________________
 
 **Cómo usar esta hoja de trabajo**
 
-- Haz las partes **en orden** , de arriba abajo.
+- Haz las partes **en orden**, de arriba abajo.
 - Cada parte indica un **tiempo** aproximado para que organices tu ritmo.
 - Lee cada instrucción antes de escribir. Puedes hacer esta actividad por tu cuenta.
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-Un equipo se organiza mejor cuando todos conocen su tarea, pueden pedir apoyo y saben qué falta. **Productividad** significa avanzar con calidad, no correr.
+Un equipo se organiza mejor cuando todos conocen su tarea, pueden pedir apoyo y saben qué falta. **Productividad** significa avanzar con calidad, no correr. Un sistema de productividad, como una lista de tareas, ayuda a organizar el trabajo.
 
 **Haz esto:** Escribe una responsabilidad que podrías asumir en un trabajo grupal.
 
@@ -65,7 +65,7 @@ _________________________
 
 Revisar el trabajo en equipo ayuda a detectar pendientes y distribuir el esfuerzo con justicia.
 
-**Escenario de la vida real:** Quedan dos tareas y una persona ya completó su parte.
+**Escenario de la vida real:** Quedan dos tareas: escribir un título y revisar el cartel. Una persona ya terminó su parte. El grupo pregunta quién tiene tiempo para ayudar.
 
 **Haz esto:** Propón cómo repartir los pendientes de forma justa.
 
@@ -76,10 +76,13 @@ _________________________
 
 Un tablero de roles y estado muestra quién hace qué y dónde hace falta ayuda.
 
-**Haz esto:** Dibuja un tablero con tarea, persona y estado.
+**Haz esto:** Dibuja un tablero con tres columnas: tarea, rol y estado. Ejemplo: título / quien escribe / pendiente. Añade otra fila inventada.
 
 ```
-(Dibuja aquí)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Explica cómo lo usarías para pedir ayuda sin culpar.
@@ -91,11 +94,11 @@ _________________________
 
 Lista de comprobación. Marca las afirmaciones que sean ciertas para ti.
 
-- □ Conozco mi rol.
-- □ Acuerdo tareas con respeto.
-- □ Doy avisos claros.
-- □ Reviso pendientes.
-- □ Puedo explicar un tablero de equipo.
+- [ ] Conozco mi rol.
+- [ ] Acuerdo tareas con respeto.
+- [ ] Doy avisos claros.
+- [ ] Reviso pendientes.
+- [ ] Puedo explicar un tablero de equipo.
 
 Cuando tengas todas las casillas marcadas, has repasado las ideas principales de esta hoja de trabajo.
 

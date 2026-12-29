@@ -10,32 +10,32 @@
 
 ## Archivos
 
-### Hoja 1 – Técnica
+### Técnica
 
-- **Optimizacion-De-Interfaces-Technical-Worksheet.html** — Abrir en el navegador e **imprimir**.
-- **Optimizacion-De-Interfaces-Technical-Worksheet.md** — Texto fuente para editar si hace falta.
-- **Optimizacion-De-Interfaces-Technical-Worksheet.pdf** — PDF listo para imprimir.
+- `Optimizacion-De-Interfaces-Technical-Worksheet.html` — Vista en navegador e impresión.
+- `Optimizacion-De-Interfaces-Technical-Worksheet.md` — Fuente editable del contenido.
+- `Optimizacion-De-Interfaces-Technical-Worksheet.pdf` — PDF tamaño carta listo para imprimir.
 
-### Hoja 2 – Social
+### Social
 
-- **Optimizacion-De-Interfaces-Social-Worksheet.html** — Abrir en el navegador e **imprimir**.
-- **Optimizacion-De-Interfaces-Social-Worksheet.md** — Texto fuente.
-- **Optimizacion-De-Interfaces-Social-Worksheet.pdf** — PDF listo para imprimir.
+- `Optimizacion-De-Interfaces-Social-Worksheet.html` — Vista en navegador e impresión.
+- `Optimizacion-De-Interfaces-Social-Worksheet.md` — Fuente editable del contenido.
+- `Optimizacion-De-Interfaces-Social-Worksheet.pdf` — PDF tamaño carta listo para imprimir.
 
 ## Objetivos de aprendizaje
 
-### Hoja técnica
+### Técnica
 
-- Definir la **optimización de interfaces**.
-- Aplicar **jerarquía visual** para priorizar acciones.
-- Usar **señales de uso** y **retroalimentación** claras.
-- Distinguir fricción útil de fricción inútil.
-- Proponer un rediseño concreto tras una auditoría rápida.
+- Puedo definir **optimización de interfaces**.
+- Uso **jerarquía visual** para priorizar acciones.
+- Entiendo **señales de uso** y **retroalimentación**.
+- Distingo fricción útil de fricción inútil.
+- Puedo proponer un rediseño concreto.
 
-### Hoja social
+### Social
 
-- Ver la optimización como decisión **social**.
-- Identificar quién puede quedar **fuera** de una interfaz.
-- Reconocer **patrones oscuros** y su costo ético.
-- Cuidar el **consentimiento** en valores por defecto.
-- Proponer una mejora más justa e inclusiva.
+- Veo la optimización como decisión **social**, no solo técnica.
+- Identifico quién puede quedar **fuera** de una interfaz.
+- Reconozco **patrones oscuros** que dificultan elegir.
+- Cuido el **consentimiento** en valores por defecto.
+- Puedo proponer una mejora más justa.

@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Ordenar información ayuda a encontrarla. Estar primero en una lista no significa siempre ser mejor.
+**Qué aprenderás:** Ordenar información en una lista digital ayuda a encontrarla. Estar primero en una lista no significa siempre ser mejor.
 
 **Haz esto:**
 
@@ -37,7 +37,9 @@ Un horario se ordena por hora. Una lista de libros se puede ordenar por título.
 
 **Haz esto:**
 
-1. Relaciona horario con hora y biblioteca con título. Escribe los dos pares.
+1. Completa: para saber qué actividad empieza primero, ¿ordenas por hora o título? Para buscar un libro por su nombre, ¿ordenas por título o hora? Escribe las dos respuestas.
+
+   _________________________
 
    _________________________
 
@@ -57,11 +59,11 @@ Una lista alfabética no compara habilidades. Las personas merecen respeto sin i
 
 ## Parte 4 – Empates (unos 5 minutos)
 
-Dos actividades pueden empezar a la misma hora. En ese caso hace falta aclarar cómo aparecen, sin decir que una es mejor solo por aparecer primero.
+Dos actividades pueden empezar a la misma hora. Podemos mostrarlas juntas o elegir un segundo criterio, como el nombre. El orden no indica que una sea mejor.
 
 **Haz esto:**
 
-1. Escribe una forma de mostrar dos actividades que empiezan a las 10:00.
+1. Música y Arte empiezan a las 10:00. Escribe ambos nombres con su hora, sin dejar ninguna fuera.
 
    _________________________
 
@@ -73,7 +75,7 @@ Una lista clara muestra qué contiene y cuál es su orden. Evita publicar datos 
 
 **Haz esto:**
 
-1. Dibuja tres tarjetas de actividades ficticias con horarios. Ordénalas y escribe el criterio.
+1. Dibuja tres tarjetas: Arte a las 9:00, Lectura a las 8:00 y Música a las 10:00. Dibuja la fila ordenada por hora y escribe el criterio. No incluyas nombres de personas.
 
    ```
    +-------------------------------------------+

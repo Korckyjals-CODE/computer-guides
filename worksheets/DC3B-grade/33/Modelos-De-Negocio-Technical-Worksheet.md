@@ -31,7 +31,7 @@
 
 ## Parte 2 – Reconoce distintas formas de ofrecer (unos 5 minutos)
 
-Para esta actividad, Producto es un objeto entregado; Servicio es una tarea hecha para alguien; Uso temporal es acceso por un tiempo. Puede usar un registro digital para organizar pedidos.
+Un **producto** es un objeto que se entrega; un **servicio** es una tarea hecha para alguien; el **uso temporal** es usar algo por un tiempo. Un negocio puede usar un registro digital para organizar pedidos.
 
 | Oferta | Tipo |
 | --- | --- |
@@ -41,7 +41,7 @@ Para esta actividad, Producto es un objeto entregado; Servicio es una tarea hech
 
 **Haz esto:**
 
-1. Relaciona cada caso con Producto, Servicio o Uso temporal.
+1. Escribe P = producto, S = servicio o U = uso temporal.
 
 ---
 
@@ -51,11 +51,11 @@ En un ejemplo ficticio, cada separador entregado representa tres fichas de papel
 
 **Haz esto:**
 
-1. Calcula el ingreso imaginario de dos separadores.
+1. Suma 3 + 3 para dos separadores.
 
    _________________________
 
-2. Calcula el ingreso de cuatro separadores.
+2. Suma 3 + 3 + 3 + 3 para cuatro separadores. Puedes contar marcas.
 
    _________________________
 
@@ -81,7 +81,7 @@ Un dibujo de modelo de negocio muestra una necesidad, lo que se ofrece y qué re
 
 **Haz esto:**
 
-1. Dibuja un cliente que necesita marcar una página, el separador que recibe y un registro de tres fichas recibidas y una utilizada en materiales.
+1. Dibuja un libro con separador. A un lado, dibuja 3 fichas recibidas y tacha 1 usada en materiales. Anota cuántas quedan.
 
    ```
    +-------------------------------------+

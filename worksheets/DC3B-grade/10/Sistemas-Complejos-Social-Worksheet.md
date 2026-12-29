@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Un sistema también puede tener personas que trabajan juntas. Si una persona necesita ayuda, otras pueden apoyar para que el grupo funcione.
+**Qué aprenderás:** Un sistema complejo puede incluir equipos y personas conectados. Una actividad con computadora depende de materiales, energía, programas y personas que se organizan. Si una parte falla, otras pueden verse afectadas.
 
 **Haz esto:**
 
@@ -39,7 +39,7 @@
 
 ## Parte 2 – Mira los roles (unos 5 minutos)
 
-Un compañero dibuja y otro revisa. Luego pueden cambiar de rol. Cada persona ayuda al resultado.
+En un cartel digital, un compañero dibuja y otro revisa. Cada rol es una tarea distinta; pueden cambiar de rol y comprobar el resultado.
 
 **Haz esto:**
 
@@ -55,13 +55,13 @@ Un compañero dibuja y otro revisa. Luego pueden cambiar de rol. Cada persona ay
 
 ## Parte 3 – Cuida las partes (unos 5 minutos)
 
-Un equipo necesita materiales, energía y personas que lo cuiden. Si algo no funciona, podemos avisar a una persona responsable.
+Un equipo necesita energía, programas y personas que lo cuiden. Si falla una parte, la actividad puede detenerse. Si algo no funciona, avisa a un adulto responsable; no desarmes el equipo.
 
 **Haz esto:**
 
 1. Encierra la acción segura: Desarmarlo sin permiso · Avisar a un adulto.
 
-2. Dibuja o escribe quién puede ayudar.
+2. Dibuja o escribe qué adulto responsable podría ayudar, sin usar nombres reales.
 
    ```
    +-------------------------------------------+
@@ -79,7 +79,7 @@ Si dos compañeros necesitan el mismo equipo, un acuerdo puede ayudar. Después 
 
 1. Encierra la elección justa: Acordar turnos · Dejar a uno fuera.
 
-2. Comenta o piensa: ¿Qué harías si alguien necesita más tiempo?
+2. Escribe qué acuerdo harías si alguien necesita más tiempo.
 
    _________________________
 
@@ -91,7 +91,7 @@ Un grupo funciona mejor cuando todos tienen una tarea, se ayudan y comprueban el
 
 **Haz esto:**
 
-1. Dibuja personas que trabajan juntas con una computadora. Marca quién hace una tarea y quién revisa.
+1. Dibuja una computadora, dos personas ficticias (A y B) y sus roles: dibujar y revisar. Une con flechas las partes que colaboran. Marca ✓ si ambas personas participan.
 
    ```
    +-------------------------------------------+
@@ -110,7 +110,7 @@ Un grupo funciona mejor cuando todos tienen una tarea, se ayudan y comprueban el
 Marca ✓ cuando cada afirmación sea verdadera para ti.
 
 - [ ] Puedo reconocer roles.
-- [ ] Puedo escuchar dos necesidades.
+- [ ] Puedo proponer turnos según necesidades.
 - [ ] Puedo pedir ayuda.
 - [ ] Puedo cuidar el equipo.
 - [ ] Puedo revisar un acuerdo.

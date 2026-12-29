@@ -39,7 +39,22 @@
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
       @page { size: letter; margin: 0.5in; }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:23px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:43%}td:has(.fill-line) .fill-line{min-height:23px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}table{font-size:13px;table-layout:auto}th,td{padding:3px;overflow-wrap:normal;word-break:normal}th{min-width:42px}td:has(.fill-line){min-width:40px}}
+</style>
 </head>
 <body>
 
@@ -63,26 +78,26 @@
   </div>
 
 <div class="part"><h2>Parte 1 – Qué aprenderás <span class="time">(unos 3 minutos)</span></h2>
-<p><strong>Qué aprenderás:</strong> Los <strong>datos de calidad</strong> son <strong>correctos</strong>, <strong>completos</strong> y <strong>coherentes</strong>. Se revisan antes de usarlos para decidir.</p>
+<p><strong>Qué aprenderás:</strong> Los <strong>datos de calidad</strong> son <strong>correctos</strong> (coinciden con lo comprobado), <strong>completos</strong> (no falta lo necesario) y <strong>coherentes</strong> (no se contradicen). Se revisan antes de usarlos para decidir.</p>
 <p><strong>Haz esto:</strong></p><ol><li>Nombra un dato que debe ser correcto en una lista.<span class="fill-line"></span></li><li>Encierra la opción que se relaciona con el tema: Dato correcto · Decoración</li></ol></div>
 <div class="part"><h2>Parte 2 – Detectar errores <span class="time">(unos 5 minutos)</span></h2>
 <p>Un dato incorrecto puede cambiar un resultado. Una lista incompleta puede esconder información importante.</p>
-<div class="scenario-box"><strong>Escenario de la vida real:</strong> La lista de materiales dice 6 cajas, pero el encargado cuenta 9.</div>
-<p><strong>Comenta con un compañero o reflexiona por escrito:</strong> ¿Qué cantidad conviene comprobar?</p><p><span class="fill-line"></span></p>
+<div class="scenario-box"><strong>Escenario de la vida real:</strong> La lista de materiales dice 6 cajas, pero el encargado cuenta 9. Conviene revisar el conteo antes de corregir.</div>
+<p><strong>Comenta con un compañero o reflexiona por escrito:</strong> ¿Qué diferencia observas entre la lista y el conteo?</p><p><span class="fill-line"></span></p>
 <p><strong>Haz esto:</strong> Encierra Sí si la acción ayuda; No si no ayuda.</p><table><thead><tr><th>Acción</th><th>¿Ayuda?</th></tr></thead><tbody><tr><td>Comprobar con el conteo real</td><td>Sí · No</td></tr><tr><td>Inventar una cantidad</td><td>Sí · No</td></tr><tr><td>Revisar un espacio vacío</td><td>Sí · No</td></tr></tbody></table></div>
-<div class="part"><h2>Parte 3 – Distintos problemas <span class="time">(unos 5 minutos)</span></h2>
-<p>Un dato puede faltar, estar equivocado o aparecer dos veces. Cada problema necesita una revisión.</p>
+<div class="part page-start"><h2>Parte 3 – Distintos problemas <span class="time">(unos 5 minutos)</span></h2>
+<p>Un dato puede faltar, estar equivocado o aparecer dos veces por error (un <strong>duplicado</strong>). Cada problema necesita una revisión.</p>
 <div class="scenario-box"><strong>Escenario de la vida real:</strong> La lista del festival tiene un nombre repetido y una casilla vacía.</div>
 <p><strong>Pensamiento crítico:</strong> ¿Qué dos problemas observas?</p><p><span class="fill-line"></span></p>
-<p><strong>Banco de palabras:</strong> Falta · Error · <strong>Duplicado</strong></p><p><strong>Haz esto:</strong> Completa cada fila con una palabra del banco.</p><table><thead><tr><th>Descripción</th><th>Palabra</th></tr></thead><tbody><tr><td>No hay dato en una casilla</td><td><span class="fill-line"></span></td></tr><tr><td>Cantidad distinta de la comprobada</td><td><span class="fill-line"></span></td></tr><tr><td>El mismo registro aparece dos veces</td><td><span class="fill-line"></span></td></tr></tbody></table></div>
+<p><strong>Banco de palabras:</strong> Falta · Error · Duplicado</p><p><strong>Haz esto:</strong> Completa cada fila con una palabra del banco.</p><table><thead><tr><th>Descripción</th><th>Palabra</th></tr></thead><tbody><tr><td>No hay dato en una casilla</td><td><span class="fill-line"></span></td></tr><tr><td>Cantidad distinta de la comprobada</td><td><span class="fill-line"></span></td></tr><tr><td>El mismo registro aparece dos veces</td><td><span class="fill-line"></span></td></tr></tbody></table></div>
 <div class="part"><h2>Parte 4 – Corregir con una fuente <span class="time">(unos 5 minutos)</span></h2>
 <p>Conviene comprobar la información con una fuente confiable antes de modificarla.</p>
 <div class="scenario-box"><strong>Escenario de la vida real:</strong> En la lista de equipo hay 4 balones, pero el inventario firmado dice 5.</div>
 <p><strong>Comenta con un compañero o reflexiona por escrito:</strong> ¿Qué registro se debe verificar?</p><p><span class="fill-line"></span></p>
 <p><strong>Haz esto:</strong></p><ol><li>Escribe o di un paso para revisar una lista de materiales.<span class="fill-line"></span></li><li>Encierra la opción que mejor ayuda en esta tarea: Comprobar el inventario · Cambiar números al azar</li></ol></div>
-<div class="part"><h2>Parte 5 – Mi lista revisada <span class="time">(unos 5 minutos)</span></h2>
+<div class="part page-start"><h2>Parte 5 – Mi lista revisada <span class="time">(unos 5 minutos)</span></h2>
 <p>Los datos útiles son correctos, completos y coherentes. Una revisión permite detectar errores.</p>
-<p><strong>Haz esto:</strong> Dibuja una tabla de tres materiales con sus cantidades.</p><div class="sketch-box"></div><p>Marca el lugar donde comprobarías un dato.</p><span class="fill-line"></span></div>
+<p><strong>Haz esto:</strong> Dibuja una tabla con estos materiales: cajas (9), balones (5) y lápices (cantidad desconocida).</p><div class="sketch-box"></div><p>Marca la casilla que falta comprobar. No inventes la cantidad.</p><span class="fill-line"></span></div>
 <div class="part checklist-wrapper"><h2>Parte 6 – Revisa lo que aprendiste <span class="time">(unos 2 minutos)</span></h2>
 <p>Marca ✓ en cada casilla cuando sea verdad para ti.</p>
 <ul class="checklist"><li>□ Reconozco datos correctos.</li><li>□ Detecto datos faltantes.</li><li>□ Reconozco duplicados.</li><li>□ Sé que hay que comprobar.</li><li>□ Puedo revisar una lista.</li></ul><p>Cuando todas las casillas estén marcadas, habrás repasado las ideas principales de esta hoja.</p><p class="footer">Hoja sobre Calidad de los Datos (Técnica). Tema central: Medir y mejorar la calidad de los datos. Área tecnológica principal: Gestión y análisis de datos.</p></div>

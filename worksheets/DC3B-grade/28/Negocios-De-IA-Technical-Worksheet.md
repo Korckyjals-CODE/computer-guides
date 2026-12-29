@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Los **negocios de IA** pueden usar sistemas de inteligencia artificial para ordenar información o sugerir respuestas. Una persona debe revisar antes de usar una sugerencia en el trabajo.
+**Qué aprenderás:** Los negocios pueden usar **inteligencia artificial (IA)**: sistemas que usan ejemplos y datos para ordenar información o sugerir respuestas. Una persona debe revisar antes de usar una sugerencia en el trabajo.
 
 **Haz esto:**
 
@@ -49,22 +49,24 @@ Una solicitud es la entrada. El programa sugiere cómo organizarla. Una persona 
 
 ## Parte 3 – Cuenta resultados (unos 5 minutos)
 
-Un negocio puede probar varias sugerencias y contar las que son correctas. Las equivocadas deben revisarse.
+Un negocio puede comprobar varias sugerencias. Para esta tienda: lápiz = Escritura; cuaderno = Papel; regla = Medición; goma = Borrado. Marca las sugerencias equivocadas para revisión.
 
 | Pedido | Grupo sugerido | Resultado |
 | --- | --- | --- |
-| Lápiz | Escritura | Correcto |
-| Cuaderno | Papel | Correcto |
-| Regla | Papel | Incorrecto |
-| Goma | Borrado | Correcto |
+| Lápiz | Escritura | Correcto · Incorrecto |
+| Cuaderno | Papel | Incorrecto · Correcto |
+| Regla | Papel | Correcto · Incorrecto |
+| Goma | Borrado | Correcto · Incorrecto |
 
 **Haz esto:**
 
-1. ¿Cuántas sugerencias son correctas? ¿Cuántas necesitan revisión?
+1. Encierra Correcto o Incorrecto en cada fila.
 
-   _________________________
+2. Cuenta los resultados.
 
-   _________________________
+   Correctas: _________________________
+
+   Necesitan revisión: _________________________
 
 ---
 
@@ -94,7 +96,7 @@ Un diagrama ayuda a ver cómo el negocio recibe información, obtiene una sugere
 
 **Haz esto:**
 
-1. Dibuja tres cajas: llegada del pedido, grupo sugerido y revisión del trabajador. Une con flechas.
+1. Dibuja tres cuadros: pedido de lápiz, grupo Escritura y trabajador revisa. Puedes copiar esas tres etiquetas. Une con flechas.
 
    ```
    +-------------------------------------+

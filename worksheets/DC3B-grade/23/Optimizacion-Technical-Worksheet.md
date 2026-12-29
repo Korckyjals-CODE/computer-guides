@@ -39,7 +39,7 @@
 
 ## Parte 2 – Compara tamaños (unos 5 minutos)
 
-El tamaño se puede medir en MB. Un archivo de 2 MB usa menos espacio que uno de 8 MB.
+El tamaño se puede medir en **MB** (megabytes). Un archivo de 2 MB usa menos espacio que uno de 8 MB.
 
 **Haz esto:**
 
@@ -53,7 +53,7 @@ El tamaño se puede medir en MB. Un archivo de 2 MB usa menos espacio que uno de
 
 ## Parte 3 – Compara calidad (unos 5 minutos)
 
-Una prueba usa una escala del 1 al 5; 5 significa muy clara. Las opciones tienen tamaño y claridad diferentes.
+Una prueba usa una escala del 1 al 5; 1 significa poco clara y 5 muy clara. Las opciones tienen tamaño y claridad diferentes.
 
 | Opción | Tamaño | Claridad |
 | --- | --- | --- |
@@ -71,11 +71,11 @@ Una prueba usa una escala del 1 al 5; 5 significa muy clara. Las opciones tienen
 
 ## Parte 4 – Usa un criterio (unos 5 minutos)
 
-La imagen debe tener claridad mínima de 4 para que se pueda usar. Una opción más pequeña que no cumple queda fuera.
+La imagen debe tener claridad mínima de 4 (4 o 5) para que se pueda usar. Una opción más pequeña que no cumple queda fuera.
 
 **Haz esto:**
 
-1. Escribe las opciones que cumplen mínimo 4.
+1. Escribe las letras de todas las opciones que cumplen mínimo 4.
 
    _________________________
 
@@ -89,7 +89,7 @@ Un buen resultado mantiene la información necesaria. Puedes probar con dibujos 
 
 **Haz esto:**
 
-1. Dibuja dos versiones de un cartel: una con muchos detalles y otra sencilla que aún muestre el mensaje. Señala la parte que debe conservarse.
+1. Dibuja dos carteles que digan «Biblioteca»: uno con elementos decorativos y otro solo con la palabra y un libro. Señala el mensaje que se conserva en los dos.
 
    ```
    +-------------------------------------------+
@@ -99,7 +99,7 @@ Un buen resultado mantiene la información necesaria. Puedes probar con dibujos 
    +-------------------------------------------+
    ```
 
-2. Escribe una razón para elegir la versión sencilla si es clara.
+2. Escribe una razón para elegir la versión sencilla. Puedes usar: se entiende, tiene menos detalles.
 
    _________________________
 

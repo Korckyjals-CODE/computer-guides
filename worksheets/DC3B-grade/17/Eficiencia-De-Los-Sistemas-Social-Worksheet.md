@@ -1,12 +1,12 @@
 # Eficiencia de los sistemas: Hoja de trabajo social
 
-**DC3B · Hoja de trabajo · Unos 25 minutos**  
+**DC3B · Hoja de trabajo · Unos 25 minutos**<br>
 *Trabaja con bolígrafo y papel. Puedes usar colores si quieres. No necesitas computadora ni internet.*
 
 ---
 
-**Nombre:** _________________________  
-**Grado o grupo:** _________________________  
+**Nombre:** _________________________<br>
+**Grado o grupo:** _________________________<br>
 **Fecha:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** La eficiencia tiene efectos en las **personas** y el **planeta**. Un sistema eficiente para un grupo puede perjudicar a otro. Preguntamos: ¿eficiente para quién y a qué costo?
+**Qué aprenderás:** La **eficiencia** consiste en lograr un resultado usando menos recursos, como tiempo o energía. Tiene efectos en las **personas** y el **planeta**. Un sistema eficiente para un grupo puede perjudicar a otro. Preguntamos: ¿eficiente para quién y a qué costo?
 
 **Haz esto:**
 
@@ -29,15 +29,15 @@
 
    _________________________
 
-2. **Encierra** la opción que corresponde al tema: Beneficios justos · Beneficios para pocos
+2. **Encierra** la meta responsable: Beneficios justos · Beneficios para pocos
 
 ---
 
 ## Parte 2 – Eficiencia y empleo (unos 5 minutos)
 
-La automatización puede hacer eficientes los sistemas, pero puede cambiar o quitar empleos. La sociedad debe pensar en recapacitación y justicia.
+La **automatización** permite que una máquina o programa realice tareas con menos intervención humana. Puede mejorar la eficiencia, pero también cambiar o quitar empleos. La sociedad debe pensar en aprender nuevas tareas y tratar a los trabajadores con justicia.
 
-**Escenario de la vida real:** Una tienda reemplaza cajeros con cajas de autoservicio.
+**Escenario de la vida real:** En una tienda ficticia, las cajas de autoservicio reducen la espera y los costos, pero algunos cajeros trabajan menos horas.
 
 **Comenta con un compañero o reflexiona por escrito:** ¿Quién gana y quién pierde?
 
@@ -55,9 +55,9 @@ _________________________________________
 
 ## Parte 3 – Energía y ambiente (unos 5 minutos)
 
-Los centros de datos usan mucha **energía**. Un diseño eficiente reduce **desperdicio** y contaminación. Las decisiones importan.
+Un **centro de datos** es un lugar con muchos **servidores** (computadoras que ofrecen servicios a otras computadoras). Los centros de datos usan **energía** para funcionar y enfriarse. Evitar el consumo innecesario reduce **desperdicio** y puede reducir contaminación. Un diseño **sostenible** cuida los recursos para el futuro.
 
-**Escenario de la vida real:** Una empresa mantiene servidores viejos encendidos toda la noche.
+**Escenario de la vida real:** Una empresa mantiene servidores sin uso encendidos toda la noche. El personal autorizado revisa si se pueden apagar sin afectar el servicio.
 
 **Pensamiento crítico:** ¿Qué podría cambiar?
 
@@ -87,7 +87,7 @@ _________________________________________
 
 **Haz esto:**
 
-1. **Escribe** una medida de justicia además de la velocidad.
+1. **Escribe** algo que se pueda comprobar además de la rapidez, por ejemplo si cada persona recibió ayuda.
 
    _________________________
 
@@ -102,7 +102,10 @@ Quien diseña responsablemente incluye personas, planeta y justicia.
 **Haz esto:** Dibuja un cartel con tres valores para sistemas eficientes.
 
 ```
-(Dibuja aquí)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Escribe el valor que consideras más importante.

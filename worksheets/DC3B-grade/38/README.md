@@ -9,7 +9,7 @@
 - Elijo herramientas.
 - Calculo productos restantes.
 - Compruebo pedidos.
-- Dibujo un registro.
+- Completo un registro.
 
 ### Social
 - Reconozco usos de tecnología.

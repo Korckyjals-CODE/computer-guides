@@ -25,7 +25,7 @@
 
 **Haz esto:**
 
-1. Una opción ordena rápido pero se equivoca. Nombra la ventaja y la desventaja.
+1. Un método para ordenar archivos es rápido, pero a veces los pone en la carpeta equivocada. Nombra la ventaja y la desventaja.
 
    _________________________
 
@@ -35,7 +35,7 @@
 
 ## Parte 2 – Compara dos soluciones (unos 5 minutos)
 
-Mira la misma cantidad de objetos en cada prueba. Más objetos bien ordenados significa mayor precisión.
+En dos pruebas ficticias se ordenan 10 archivos digitales. Más archivos en la carpeta correcta significa mayor precisión.
 
 | Opción | Minutos | Correctos de 10 |
 | --- | --- | --- |
@@ -56,7 +56,7 @@ Un criterio mínimo indica qué debe lograrse. Si se necesitan al menos 9 aciert
 
 **Haz esto:**
 
-1. ¿Cuál opción cumple el mínimo? A · B.
+1. Encierra la opción que cumple el mínimo: A · B.
 
    _________________________
 
@@ -111,7 +111,7 @@ Marca ✓ cuando cada afirmación sea verdadera para ti.
 - [ ] Identifico una ventaja y una desventaja.
 - [ ] Comparo tiempo y precisión.
 - [ ] Uso un criterio mínimo.
-- [ ] Pruebo opciones con ejemplos.
+- [ ] Puedo comparar resultados de dos pruebas.
 - [ ] Justifico una elección.
 
 Cuando todas las casillas tengan ✓, repasaste las ideas principales de esta hoja de trabajo.

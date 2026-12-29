@@ -31,17 +31,17 @@
 
 ## Parte 2 – Distingue pasos (unos 5 minutos)
 
-El sistema recibe un pedido, revisa disponibilidad y confirma el resultado.
+El sistema recibe un pedido, revisa si queda material y confirma el resultado. Revisar y reservar deben hacerse juntos en el mismo registro antes de confirmar, para no prestar el mismo ejemplar de un libro a dos personas al mismo tiempo. Al devolverlo, puede prestarse de nuevo.
 
 | Acción | Paso |
 | --- | --- |
-| Mostrar “Disponible” | _____ |
+| Mostrar “Préstamo confirmado” | _____ |
 | Solicitar un libro | _____ |
 | Consultar existencias | _____ |
 
 **Haz esto:**
 
-1. Escribe Pedido, Revisión o Resultado.
+1. Escribe P = pedido, R = revisión o F = resultado final.
 
 ---
 
@@ -51,11 +51,11 @@ El sistema empieza con 8 libros disponibles. Se prestan 3 y luego se devuelve 1.
 
 **Haz esto:**
 
-1. ¿Cuántos quedan después del préstamo?
+1. ¿Cuántos quedan después del préstamo? Resta 8 − 3.
 
    _________________________
 
-2. ¿Cuántos quedan disponibles después de la devolución?
+2. ¿Cuántos quedan después de la devolución? Suma 1 al resultado anterior.
 
    _________________________
 
@@ -77,11 +77,11 @@ El registro indica 6 libros disponibles, pero el personal cuenta 5. Se debe comp
 
 ## Parte 5 – Dibuja un flujo (unos 5 minutos)
 
-Las cajas y flechas muestran el pedido, la revisión, el resultado y la actualización del registro.
+Las cajas y flechas muestran el pedido, la revisión y reserva en el mismo registro, y el resultado. Si se devuelve un libro, se actualiza el registro.
 
 **Haz esto:**
 
-1. Dibuja esas cuatro etapas para un préstamo ficticio.
+1. Dibuja tres cajas con flechas: Pedido → Revisar y reservar → Resultado. Añade otra caja para registrar una devolución.
 
    ```
    +-------------------------------------+

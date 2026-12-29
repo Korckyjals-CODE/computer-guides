@@ -21,13 +21,13 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Un **compromiso** en una decisión significa que elegimos una ventaja y aceptamos una dificultad. Dos opciones pueden servir de manera distinta.
+**Qué aprenderás:** Un **compromiso** en una decisión significa elegir una opción por su ventaja y aceptar alguna dificultad. Dos opciones pueden servir de manera distinta.
 
 **Haz esto:**
 
 1. Encierra una elección: Elegir una opción · Tocar todo.
 
-2. Dibuja o escribe una elección sencilla.
+2. Dibuja o escribe dos tamaños posibles de un mismo botón.
 
    ```
    +-------------------------------------------+
@@ -39,7 +39,7 @@
 
 ## Parte 2 – Compara una imagen (unos 5 minutos)
 
-Una imagen ampliada en pantalla puede hacer más fácil ver los detalles que ya tiene. Una imagen reducida ocupa menos espacio en la pantalla. Elegimos según la meta.
+Ampliar una imagen en pantalla puede facilitar ver sus detalles, pero no añade detalles nuevos. Reducirla ocupa menos pantalla. Elegimos según la meta y la legibilidad.
 
 **Haz esto:**
 
@@ -47,15 +47,15 @@ Una imagen ampliada en pantalla puede hacer más fácil ver los detalles que ya 
 
    | Meta | Opción |
    | --- | --- |
-   | Ver muchos detalles | Imagen grande · Imagen pequeña |
-   | Ocupar menos espacio en pantalla | Imagen grande · Imagen pequeña |
-   | Ver un dibujo en detalle | Imagen pequeña · Imagen grande |
+   | Ver muchos detalles | Imagen ampliada · Imagen reducida |
+   | Ocupar menos espacio en pantalla | Imagen ampliada · Imagen reducida |
+   | Ver dos imágenes a la vez | Imagen reducida · Imagen ampliada |
 
 ---
 
 ## Parte 3 – Mira una ventaja (unos 5 minutos)
 
-Un botón grande se puede tocar con facilidad. Muchos botones grandes ocupan más pantalla.
+Un botón grande puede ser más fácil de tocar. Muchos botones grandes ocupan más pantalla.
 
 **Haz esto:**
 
@@ -73,7 +73,7 @@ Primero piensa en la meta. Si necesitas ver mejor, elige texto grande. Si necesi
 
 1. Encierra una respuesta útil: Elegir sin mirar · Mirar la meta.
 
-2. Comenta o piensa: ¿Qué harías si ninguna opción ayuda?
+2. Escribe qué harías si ninguna opción permite leer o tocar con facilidad.
 
    _________________________
 
@@ -85,7 +85,7 @@ Un dibujo permite comparar cómo se ve una pantalla. No siempre una opción es m
 
 **Haz esto:**
 
-1. Dibuja dos pantallas, una con botones grandes y otra con varios botones pequeños. Señala dónde tocarías con facilidad.
+1. Dibuja dos pantallas del mismo tamaño: una con botones grandes y otra con más botones pequeños. Marca qué botones son más fáciles de tocar y qué pantalla muestra más opciones.
 
    ```
    +-------------------------------------------+

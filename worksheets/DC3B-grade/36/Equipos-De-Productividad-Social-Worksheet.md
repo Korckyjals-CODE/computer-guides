@@ -41,13 +41,13 @@ Un equipo necesita personas que propongan ideas, organicen materiales y revisen 
 
 **Haz esto:**
 
-1. Relaciona con Proponer, Organizar o Revisar.
+1. Escribe P = proponer, O = organizar o R = revisar.
 
 ---
 
 ## Parte 3 – Ayuda sin culpar (unos 5 minutos)
 
-Una persona del equipo necesita más tiempo. Podemos revisar las tareas y ofrecer apoyo.
+Una persona del equipo necesita más tiempo. Podemos revisar las tareas y ofrecer apoyo. Pregunta si quiere ayuda y respeta su privacidad.
 
 **Haz esto:**
 
@@ -79,7 +79,7 @@ Un acuerdo digital puede mostrar la meta del equipo, reglas de respeto y cuándo
 
 **Haz esto:**
 
-1. Dibuja un cartel con una meta y dos reglas para una actividad ficticia.
+1. Dibuja un cartel con una meta: preparar un aviso de biblioteca. Añade dos reglas cortas para repartir tareas y pedir ayuda.
 
    ```
    +-------------------------------------+

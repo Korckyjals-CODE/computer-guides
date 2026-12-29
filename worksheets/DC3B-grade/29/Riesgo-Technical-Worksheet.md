@@ -31,7 +31,7 @@
 
 ## Parte 2 – Reconoce una situación y una medida (unos 5 minutos)
 
-Un archivo puede perderse, alguien puede acceder sin permiso o un equipo puede dejar de funcionar. Una medida de cuidado ayuda a evitar o reducir el daño.
+Un archivo puede perderse, alguien puede acceder sin permiso o un equipo puede dejar de funcionar. Una copia ayuda si un archivo se pierde. Mantener privada la contraseña protege la cuenta. Si falla el equipo, avisa al encargado.
 
 | Situación | Medida |
 | --- | --- |
@@ -41,7 +41,7 @@ Un archivo puede perderse, alguien puede acceder sin permiso o un equipo puede d
 
 **Haz esto:**
 
-1. Escribe Copia, Contraseña privada o Avisar al encargado.
+1. Copia una medida por fila: Copia, Contraseña privada o Avisar al encargado.
 
 ---
 
@@ -53,7 +53,7 @@ Un problema puede causar poco daño o mucho daño. Conviene pensar en lo que se 
 
 1. Encierra cuál causa más daño: perder una copia extra de un dibujo que aún existe · perder el único archivo de una tarea.
 
-2. Explica por qué.
+2. Completa: «Perder el único archivo causa más daño porque…».
 
    _________________________
 
@@ -69,7 +69,7 @@ Una copia segura permite recuperar un archivo perdido. Una contraseña privada a
 
 1. Encierra qué ayuda a recuperar el trabajo: borrar todos los archivos · revisar una copia autorizada.
 
-2. Escribe otra medida de cuidado.
+2. Escribe otra medida de cuidado. Pista: pedir ayuda antes de cambiar o borrar algo.
 
    _________________________
 
@@ -81,7 +81,7 @@ Podemos representar un riesgo con un dibujo y añadir una medida para reducir el
 
 **Haz esto:**
 
-1. Dibuja un archivo importante y una copia guardada aparte. Agrega una flecha que muestre cómo recuperar el trabajo.
+1. Dibuja dos hojas con el mismo dibujo: escribe «Original» en una y «Copia» en otra. Tacha el original (se perdió). Dibuja una tercera hoja con el dibujo y escribe «Recuperado». Traza una flecha desde la copia hasta esa hoja.
 
    ```
    +-------------------------------------+

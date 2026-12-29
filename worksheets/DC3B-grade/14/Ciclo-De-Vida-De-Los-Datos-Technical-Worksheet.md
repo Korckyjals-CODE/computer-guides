@@ -1,12 +1,12 @@
 # Ciclo de Vida de los Datos: Hoja de trabajo técnica
 
-**DC3B · Hoja de trabajo · Unos 25 minutos**  
+**DC3B · Hoja de trabajo · Unos 25 minutos**<br>
 *Trabaja con bolígrafo y papel. Puedes usar colores si quieres. No necesitas computadora ni internet.*
 
 ---
 
-**Nombre:** _________________________  
-**Grado o grupo:** _________________________  
+**Nombre:** _________________________<br>
+**Grado o grupo:** _________________________<br>
 **Fecha:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Los **datos** pasan por etapas: **crear**, **guardar**, usar, compartir cuando corresponde y eliminar cuando ya no se necesitan.
+**Qué aprenderás:** Los **datos** pasan por etapas: **crear**, **guardar**, usar, compartir cuando corresponde y eliminar cuando ya no se necesitan y existe autorización.
 
 **Haz esto:**
 
@@ -57,13 +57,13 @@ _________________________
 
 Los datos guardados se pueden consultar y, si se permite, compartir.
 
-**Escenario de la vida real:** El club revisa la lista de materiales y entrega al encargado solo los elementos que faltan.
+**Escenario de la vida real:** El club revisa la lista de materiales y comunica al encargado solo los nombres de los materiales que faltan.
 
 **Pensamiento crítico:** ¿Por qué consultan la lista?
 
 _________________________
 
-**Banco de palabras:** Crear · Guardar · Usar
+**Banco de palabras:** Crear · Guardar · Usar · Compartir
 
 **Haz esto:** Completa cada fila con una palabra del banco.
 
@@ -72,6 +72,7 @@ _________________________
 | Anotar un dato nuevo | ____________ |
 | Conservar la lista | ____________ |
 | Consultar una lista | ____________ |
+| Dar información a alguien con permiso | ____________ |
 
 ---
 
@@ -102,7 +103,10 @@ Los datos se crean, se usan, se guardan y a veces se eliminan. Conviene saber qu
 **Haz esto:** Dibuja cuatro cuadros: crear, guardar, usar y decidir qué conservar.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Une los cuadros en orden.
@@ -117,7 +121,7 @@ Marca ✓ en cada casilla cuando sea verdad para ti.
 
 - [ ] Reconozco la etapa de creación.
 - [ ] Sé para qué se guardan datos.
-- [ ] Distingo usar y compartir.
+- [ ] Sé que compartir requiere autorización.
 - [ ] Sé que hay que revisar antes de eliminar.
 - [ ] Puedo ordenar etapas.
 

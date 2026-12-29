@@ -33,7 +33,7 @@
 
 ## Parte 2 – Ordena números (unos 5 minutos)
 
-Para ordenar de menor a mayor, buscamos primero el valor más pequeño.
+Para ordenar de menor a mayor, primero buscamos el número más pequeño, luego el siguiente, hasta usar todos.
 
 **Haz esto:**
 
@@ -45,7 +45,7 @@ Para ordenar de menor a mayor, buscamos primero el valor más pequeño.
 
 ## Parte 3 – Orden alfabético (unos 5 minutos)
 
-Las palabras pueden organizarse por su primera letra. Si empiezan igual, miramos las siguientes letras.
+Orden alfabético: a, b, c, d, e… Si dos palabras empiezan igual, miramos la siguiente letra. En esta actividad, Á se ordena como A.
 
 **Haz esto:**
 
@@ -57,11 +57,11 @@ Las palabras pueden organizarse por su primera letra. Si empiezan igual, miramos
 
 ## Parte 4 – Valores iguales (unos 5 minutos)
 
-Cuando dos elementos tienen el mismo valor de orden, pueden mantenerse en el mismo orden relativo. No se pierde ninguno.
+Cuando dos tarjetas tienen el mismo número, conservamos ambas. En este ejercicio, las que empatan mantienen su orden original.
 
 **Haz esto:**
 
-1. Ordena A(3), B(1), C(3) por número, manteniendo A antes de C.
+1. Ordena estas tarjetas de menor a mayor: A(3), B(1), C(3). Si empatan, conserva su orden original. Escribe las letras.
 
    _________________________
 
@@ -73,7 +73,7 @@ Una lista bien ordenada contiene todos los elementos originales y respeta el cri
 
 **Haz esto:**
 
-1. Dibuja cuatro tarjetas con 4, 1, 3 y 2. Dibuja el resultado ordenado y marca una comprobación de que están las cuatro.
+1. Dibuja una fila de cuatro tarjetas: 4, 1, 3, 2. Debajo, dibuja las mismas tarjetas de menor a mayor. Cuenta las cuatro y marca ✓ si ninguna falta.
 
    ```
    +-------------------------------------------+

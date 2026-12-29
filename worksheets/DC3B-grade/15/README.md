@@ -10,20 +10,20 @@
 
 ## Archivos
 
-### Hoja 1 – Técnica
+### Técnica
 
-- **Calidad-De-Los-Datos-Technical-Worksheet.html** — Abrir en el navegador e **imprimir**.
-- **Calidad-De-Los-Datos-Technical-Worksheet.md** — Texto fuente para editar si hace falta.
-- **Calidad-De-Los-Datos-Technical-Worksheet.pdf** — PDF listo para imprimir.
+- `Calidad-De-Los-Datos-Technical-Worksheet.html` — Vista en navegador e impresión.
+- `Calidad-De-Los-Datos-Technical-Worksheet.md` — Fuente editable del contenido.
+- `Calidad-De-Los-Datos-Technical-Worksheet.pdf` — PDF tamaño carta listo para imprimir.
 
-### Hoja 2 – Social
+### Social
 
-- **Calidad-De-Los-Datos-Social-Worksheet.html** — Abrir en el navegador e **imprimir**.
-- **Calidad-De-Los-Datos-Social-Worksheet.md** — Texto fuente para editar si hace falta.
+- `Calidad-De-Los-Datos-Social-Worksheet.html` — Vista en navegador e impresión.
+- `Calidad-De-Los-Datos-Social-Worksheet.md` — Fuente editable del contenido.
 
 ## Objetivos de aprendizaje
 
-### Hoja técnica
+### Técnica
 
 - Reconozco datos correctos.
 - Detecto datos faltantes.
@@ -31,7 +31,7 @@
 - Sé que hay que comprobar.
 - Puedo revisar una lista.
 
-### Hoja social
+### Social
 
 - Sé que los errores pueden afectar.
 - Puedo avisar sin culpar.

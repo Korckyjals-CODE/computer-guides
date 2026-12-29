@@ -41,13 +41,13 @@ Un producto digital puede usar texto claro, botones grandes y alternativas de ac
 
 **Haz esto:**
 
-1. Relaciona cada necesidad con Texto grande, Botón grande o Copia en papel.
+1. Escribe T = texto grande, B = botón grande o P = copia en papel.
 
 ---
 
 ## Parte 3 – Escucha antes de cambiar (unos 5 minutos)
 
-Una persona que usa un producto puede explicar qué le cuesta. Escuchar ayuda a mejorar el diseño.
+Una persona que usa un producto puede explicar qué le cuesta. Escuchar ayuda a mejorar el diseño. Pide permiso, explica para qué y quién verá la opinión, y pregunta solo lo necesario.
 
 **Haz esto:**
 
@@ -75,7 +75,7 @@ Un aviso digital puede recordar una actividad sin hacer sentir mal a quien neces
 
 ## Parte 5 – Dibuja un producto inclusivo (unos 5 minutos)
 
-Una pantalla clara permite pedir ayuda y realizar la tarea principal.
+Una pantalla **inclusiva** ayuda a distintas personas a realizar la tarea. Puede tener botones grandes, texto legible y una opción de ayuda.
 
 **Haz esto:**
 

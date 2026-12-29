@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Un **modelo** muestra algo real de manera sencilla. Un dibujo de una mesa puede mostrar dónde están sus objetos.
+**Qué aprenderás:** Un **modelo** representa algo real o una idea de forma sencilla. Los modelos ayudan a organizar datos en informática. Un dibujo de una mesa puede mostrar dónde están sus objetos.
 
 **Haz esto:**
 
@@ -39,7 +39,7 @@
 
 ## Parte 2 – Usa símbolos (unos 5 minutos)
 
-Un cuadrado puede representar una caja y un círculo una pelota. Un símbolo debe tener un significado claro.
+En esta clave, un cuadrado representa una caja y un círculo representa una pelota, sin importar su tamaño. Un símbolo debe tener un significado claro.
 
 **Haz esto:**
 
@@ -55,7 +55,7 @@ Un cuadrado puede representar una caja y un círculo una pelota. Un símbolo deb
 
 ## Parte 3 – Representa datos (unos 5 minutos)
 
-Un modelo puede usar números. Tres lápices se pueden representar con tres rayitas. Cuatro libros con cuatro rayitas.
+Un modelo puede usar números o marcas. Ejemplo: tres lápices se representan con tres rayitas o el número 3.
 
 **Haz esto:**
 
@@ -63,9 +63,9 @@ Un modelo puede usar números. Tres lápices se pueden representar con tres rayi
 
    | Dato | Número |
    | --- | --- |
-   | Tres lápices | _____ |
-   | Cuatro libros | _____ |
-   | Dos gomas | _____ |
+   | Cinco lápices | _____ |
+   | Tres libros | _____ |
+   | Dos borradores | _____ |
 
 ---
 
@@ -77,7 +77,7 @@ Un dibujo no muestra todo. Si dibujamos dos cajas y hay tres en la mesa, falta u
 
 1. Encierra la acción útil: Borrar todas las cajas · Añadir la caja que falta.
 
-2. Comenta o piensa: ¿Por qué conviene comparar con lo real?
+2. Escribe por qué conviene comparar un modelo con la realidad.
 
    _________________________
 
@@ -89,7 +89,7 @@ Piensa en una mesa con un libro, dos lápices y una caja. Dibuja solo esas cosas
 
 **Haz esto:**
 
-1. Dibuja el modelo y señala cada objeto.
+1. Dibuja el modelo con figuras sencillas. Etiqueta cada objeto y cuenta que haya un libro, dos lápices y una caja.
 
    ```
    +-------------------------------------------+

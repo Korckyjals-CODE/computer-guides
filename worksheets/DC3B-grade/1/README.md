@@ -7,15 +7,15 @@
 ### Técnica
 - Puedo reconocer entrada.
 - Puedo identificar el procesador.
-- Puedo reconocer memoria y almacenamiento.
-- Puedo ver una salida.
+- Puedo identificar dónde queda un archivo guardado.
+- Puedo identificar un dispositivo de salida.
 - Puedo dibujar una relación entre partes.
 
 ### Social
 - Puedo usar una parte con cuidado.
 - Puedo reconocer necesidades de otras personas.
 - Puedo pedir ayuda si algo falla.
-- Puedo cuidar archivos.
+- Puedo describir una falla sin adivinar su causa.
 - Puedo compartir un equipo.
 
 ## Archivos

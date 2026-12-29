@@ -5,9 +5,9 @@
 ## Objetivos
 
 ### Técnica
-- Puedo explicar cómo ayuda el sistema operativo.
+- Puedo reconocer una función del sistema operativo.
 - Puedo reconocer una aplicación.
-- Puedo guardar un archivo.
+- Puedo ordenar los pasos para guardar un archivo.
 - Puedo reconocer un permiso.
 - Puedo mostrar una tarea paso a paso.
 
@@ -15,7 +15,7 @@
 - Puedo respetar los turnos.
 - Puedo cuidar mi cuenta.
 - Puedo guardar archivos propios.
-- Puedo pedir apoyo al sistema.
+- Puedo pedir apoyo a una persona responsable.
 - Puedo dejar listo un equipo.
 
 ## Archivos

@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** La **industria** transforma materiales y necesita el trabajo de muchas personas. Conviene cuidar la seguridad, colaborar y reducir el desperdicio.
+**Qué aprenderás:** La **industria** transforma materiales para fabricar productos, como cajas de cartón. Participan personas y máquinas. Conviene cuidar la seguridad, colaborar y reducir el desperdicio.
 
 **Haz esto:**
 
@@ -43,7 +43,7 @@ Un equipo puede preparar materiales, revisar productos y organizar pedidos. Las 
 
 **Haz esto:**
 
-1. Relaciona cada tarea con una acción: preparar, revisar u organizar.
+1. Copia una acción por fila: preparar, revisar u organizar.
 
 ---
 
@@ -57,7 +57,7 @@ Las zonas de máquinas tienen reglas de seguridad. Cuando aparece un problema, a
 
 1. Encierra una acción segura: tocar una máquina en movimiento · avisar al responsable.
 
-2. Escribe o explica por qué la regla ayuda.
+2. Escribe una razón breve. Pista: evita acercarse a una máquina que puede causar daño.
 
    _________________________
 
@@ -83,7 +83,7 @@ Un aviso claro puede recordar hábitos de seguridad, ahorro y respeto por el tra
 
 **Haz esto:**
 
-1. Dibuja un cartel con dos símbolos: uno para pedir ayuda y otro para aprovechar materiales.
+1. Dibuja una mano levantada para pedir ayuda y una caja de cartón reutilizada para recordar aprovechar materiales.
 
    ```
    +-------------------------------------+

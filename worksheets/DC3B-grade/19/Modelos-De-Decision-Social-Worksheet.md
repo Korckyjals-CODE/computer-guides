@@ -39,7 +39,7 @@
 
 ## Parte 2 – Usa una regla justa (unos 5 minutos)
 
-Si la computadora está libre, puedes usarla. Si alguien está en su turno, espera. Cuando termina, acuerden quién sigue.
+Si la computadora está libre y es tu turno, puedes usarla. Si alguien está en su turno o todavía no te toca, espera. Cuando termina, acuerden quién sigue.
 
 **Haz esto:**
 
@@ -47,7 +47,7 @@ Si la computadora está libre, puedes usarla. Si alguien está en su turno, espe
 
    | Situación | Decisión |
    | --- | --- |
-   | Computadora libre | _____ |
+   | Computadora libre y es mi turno | _____ |
    | Un amigo está en su turno | _____ |
    | Aún no llega mi turno | _____ |
 

@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Ver videos mediante una **transmisión en continuo** puede ayudar a aprender, pero necesita una conexión adecuada. Podemos ofrecer alternativas y cuidar el tiempo y la privacidad.
+**Qué aprenderás:** Una **transmisión en continuo** permite empezar a ver un video mientras llegan sus datos. Puede ayudar a aprender, pero necesita una conexión adecuada. Podemos ofrecer alternativas y cuidar el tiempo y la privacidad.
 
 **Haz esto:**
 
@@ -31,7 +31,7 @@
 
 ## Parte 2 – Ayuda a todos a participar (unos 5 minutos)
 
-Cuando un aviso llega por video, algunas personas pueden necesitar texto escrito, imágenes claras o una copia que puedan consultar sin conexión.
+Cuando un aviso llega por video, algunas personas pueden necesitar texto escrito, imágenes claras o una copia guardada antes del corte que puedan consultar sin conexión.
 
 **Escenario de la vida real:** Una biblioteca comparte un aviso por video.
 
@@ -43,13 +43,13 @@ Cuando un aviso llega por video, algunas personas pueden necesitar texto escrito
 
 **Haz esto:**
 
-1. Relaciona la dificultad con una ayuda: texto escrito, letra grande, copia descargada.
+1. Copia una ayuda por fila: texto escrito, letra grande o copia descargada antes.
 
 ---
 
 ## Parte 3 – Respeta el tiempo y el volumen (unos 5 minutos)
 
-En equipos compartidos, evita un volumen alto y respeta las pausas de los demás. No es necesario reproducir un video una y otra vez si ya se entendió.
+En equipos compartidos, evita un volumen alto y respeta las pausas de los demás. Si alguien necesita volver a verlo o hacer una pausa para entender, respeta esa necesidad.
 
 **Haz esto:**
 
@@ -63,7 +63,7 @@ En equipos compartidos, evita un volumen alto y respeta las pausas de los demás
 
 ## Parte 4 – Cuida la privacidad (unos 5 minutos)
 
-Cuando se transmite una grabación, otras personas pueden verla. Pide permiso antes de transmitir imágenes de alguien y evita mostrar información privada.
+Cuando se transmite una grabación, otras personas pueden verla. Pide permiso para transmitir imágenes de alguien y explica quién las verá. Si falta permiso, no transmitas. Evita mostrar datos privados.
 
 **Escenario de la vida real:** El grupo quiere mostrar por video una maqueta y aparece una persona invitada.
 
@@ -71,7 +71,7 @@ Cuando se transmite una grabación, otras personas pueden verla. Pide permiso an
 
 1. Encierra qué harías primero: confirmar el permiso · transmitir de inmediato.
 
-2. Escribe una pregunta amable que podrías hacer.
+2. Escribe o completa: «¿Podemos mostrar tu imagen en el video al grupo?».
 
    _________________________
 
@@ -83,7 +83,7 @@ Si una transmisión falla, una alternativa puede llevar el mismo mensaje sin dep
 
 **Haz esto:**
 
-1. Dibuja un aviso que se pueda presentar en video y otro en una hoja impresa.
+1. Dibuja dos avisos inventados de «Biblioteca abierta»: uno dentro de una pantalla de video y otro en una hoja impresa.
 
    ```
    +-------------------------------------+
@@ -93,7 +93,9 @@ Si una transmisión falla, una alternativa puede llevar el mismo mensaje sin dep
    +-------------------------------------+
    ```
 
-2. Marca el aviso impreso que puede leerse sin dispositivo ni internet y explica una regla de privacidad.
+2. Encierra el aviso que puedes leer sin dispositivo ni internet.
+
+3. Escribe una regla de privacidad, por ejemplo pedir permiso.
 
    _________________________
 

@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Las redes ayudan a compartir información. A veces pueden fallar. Una conexión confiable es importante porque otras personas pueden necesitar un aviso o un material.
+**Qué aprenderás:** Las redes ayudan a compartir información. A veces pueden fallar. Una conexión **confiable** ayuda a que la información llegue cuando se necesita. Es importante porque otras personas pueden necesitar un aviso o un material.
 
 **Haz esto:**
 
@@ -43,7 +43,7 @@ Si falla una red, alguien puede perder un aviso. Podemos buscar otra forma de co
 
 **Haz esto:**
 
-1. Encierra una alternativa útil.
+1. Encierra una alternativa útil en cada fila.
 
    | Necesidad | Alternativa |
    | --- | --- |
@@ -79,7 +79,7 @@ Un aviso de falla no debe mostrar contraseñas, cuentas ajenas ni datos privados
 
 1. Encierra lo que sí puedes decir: No llegó el aviso · Mi contraseña.
 
-2. Comenta o piensa: ¿qué podrías hacer si otra persona no recibió la información?
+2. Escribe una ayuda breve si otra persona no recibió la información. Puedes elegir: llevarle una copia impresa o avisar al docente.
 
    _________________________
 
@@ -91,7 +91,7 @@ Un plan claro ayuda a saber qué hacer si no llega un mensaje: revisar, pedir ay
 
 **Haz esto:**
 
-1. Dibuja tres pasos con flechas para ayudar a un grupo ficticio cuando no llega un aviso de clase.
+1. Dibuja tres pasos para un grupo ficticio: 1. Revisar si llegó el aviso. 2. Pedir ayuda. 3. Entregar una copia impresa. Une con flechas.
 
    ```
    +-------------------------------------------+

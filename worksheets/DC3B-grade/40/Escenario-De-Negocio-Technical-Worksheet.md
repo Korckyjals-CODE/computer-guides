@@ -31,7 +31,7 @@
 
 ## Parte 2 – Identifica datos (unos 5 minutos)
 
-Una tabla de negocio registra el producto, la cantidad disponible y el estado del pedido.
+Una tabla registra el producto, la cantidad disponible y el **estado** (por ejemplo pendiente o listo para entregar).
 
 | Dato | Tipo |
 | --- | --- |
@@ -41,7 +41,7 @@ Una tabla de negocio registra el producto, la cantidad disponible y el estado de
 
 **Haz esto:**
 
-1. Relaciona con Producto, Cantidad o Estado.
+1. Escribe P = producto, C = cantidad o E = estado.
 
 ---
 
@@ -51,11 +51,11 @@ Una tienda imaginaria tiene 10 carpetas. Entrega 4 y recibe 2 nuevas. No se hace
 
 **Haz esto:**
 
-1. ¿Cuántas quedan después de entregar 4?
+1. ¿Cuántas quedan después de entregar 4? Resta 10 − 4.
 
    _________________________
 
-2. ¿Cuántas quedan después de recibir 2 nuevas?
+2. ¿Cuántas quedan después de recibir 2 nuevas? Suma 2 al resultado anterior.
 
    _________________________
 
@@ -75,21 +75,21 @@ El registro muestra 8 carpetas, pero la persona responsable cuenta 7. Hay que re
 
 ---
 
-## Parte 5 – Dibuja un registro (unos 5 minutos)
+## Parte 5 – Completa un registro (unos 5 minutos)
 
 Un registro muestra producto, cantidad inicial, entradas, salidas y cantidad final.
 
 **Haz esto:**
 
-1. Dibuja una fila con 5 cuadernos iniciales, 3 recibidos y 2 entregados. Calcula y anota la cantidad final.
+1. Completa la última casilla del registro. Suma 5 + 3 y resta 2.
 
-   ```
-   +-------------------------------------+
-   |                                     |
-   |                                     |
-   |                                     |
-   +-------------------------------------+
-   ```
+   | Dato | Valor |
+   | --- | --- |
+   | Producto | Cuadernos |
+   | Inicio | 5 |
+   | Entradas | 3 |
+   | Salidas | 2 |
+   | Final | _____ |
 
 2. Marca la cantidad final.
 
@@ -103,7 +103,7 @@ Marca ✓ cuando cada afirmación sea verdadera para ti.
 - [ ] Identifico datos.
 - [ ] Cuento existencias.
 - [ ] Compruebo registros.
-- [ ] Dibujo una tabla.
+- [ ] Completo una tabla.
 
 Cuando todas las casillas tengan ✓, repasaste las ideas principales de esta hoja de trabajo.
 

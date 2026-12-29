@@ -31,7 +31,7 @@
 
 ## Parte 2 – Elige funciones (unos 5 minutos)
 
-Una función ayuda a realizar una acción. Un producto digital para organizar materiales puede mostrar una lista, buscar o guardar.
+Una **función** ayuda a realizar una acción. Un producto digital para organizar materiales puede mostrar una lista, buscar o guardar.
 
 | Necesidad | Función |
 | --- | --- |
@@ -41,7 +41,7 @@ Una función ayuda a realizar una acción. Un producto digital para organizar ma
 
 **Haz esto:**
 
-1. Relaciona con Buscar, Guardar o Ver lista.
+1. Escribe B = buscar, G = guardar o V = ver lista.
 
 ---
 
@@ -71,7 +71,7 @@ En una prueba ficticia de un dibujo de pantalla, cuatro de cinco personas encont
 
 **Haz esto:**
 
-1. ¿Cuántas no lo encontraron sin ayuda?
+1. ¿Cuántas no lo encontraron sin ayuda? Resta 5 − 4.
 
    _________________________
 
@@ -85,7 +85,7 @@ Una tarjeta explica qué necesidad resuelve, qué ofrece y cómo verificar si ay
 
 **Haz esto:**
 
-1. Dibuja o escribe una tarjeta con necesidad, función y pregunta de prueba.
+1. Completa una tarjeta para tu pantalla de materiales: necesidad, función “Buscar” y una pregunta para probarla. Puedes escribir “¿Se encuentra el botón sin ayuda?”.
 
    ```
    +-------------------------------------+

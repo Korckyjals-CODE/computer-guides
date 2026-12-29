@@ -41,7 +41,7 @@ Una persona puede crear un cartel, otra organizar una lista y otra ayudar con un
 
 **Haz esto:**
 
-1. Relaciona cada tarea con una categoría: crear avisos, organizar datos, ayudar con un problema.
+1. Escribe C = crear avisos, O = organizar datos o A = ayudar.
 
 ---
 
@@ -63,7 +63,7 @@ Cuando una persona no entiende una instrucción, conviene explicar con calma y p
 
 ## Parte 4 – Cuida la información (unos 5 minutos)
 
-Un trabajador digital debe proteger los datos privados. No hace falta conocer la contraseña personal de otra persona para ofrecer una explicación sencilla.
+Un trabajador digital debe proteger los datos privados. La contraseña protege el acceso a una cuenta. Nunca pidas ni compartas contraseñas; puedes explicar los pasos sin ellas.
 
 **Haz esto:**
 
@@ -81,7 +81,7 @@ Un equipo digital puede compartir tareas con respeto, cuidar información y revi
 
 **Haz esto:**
 
-1. Dibuja un equipo con tres tareas: crear un aviso, ordenar datos y ayudar a otra persona.
+1. Dibuja tres tarjetas de tareas: Aviso, Lista y Ayuda. Añade un símbolo o dibujo para cada una.
 
    ```
    +-------------------------------------+

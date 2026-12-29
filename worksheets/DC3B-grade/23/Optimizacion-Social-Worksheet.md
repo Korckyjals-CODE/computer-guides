@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Una mejora no solo hace un archivo más pequeño. También debe ayudar a la persona que lo utiliza. Una imagen sencilla puede ser más fácil de recibir y entender.
+**Qué aprenderás:** **Optimizar** es mejorar algo sin perder lo importante. Una mejora no solo hace un archivo más pequeño. También debe ayudar a la persona que lo utiliza. Una imagen sencilla puede ser más fácil de recibir y entender.
 
 **Haz esto:**
 
@@ -39,11 +39,11 @@
 
 ## Parte 2 – Piensa en las personas (unos 5 minutos)
 
-Alguien puede tener poco internet o necesitar texto grande. Podemos preparar alternativas con la misma idea.
+Alguien puede tener una conexión lenta o pocos datos disponibles o necesitar texto grande. Podemos preparar alternativas con la misma idea.
 
 **Haz esto:**
 
-1. Encierra una ayuda para quien tiene poco internet: texto breve · video muy pesado obligatorio.
+1. Encierra una ayuda para quien tiene pocos datos: texto breve · video muy pesado obligatorio.
 
 2. Dibuja una forma sencilla de explicar una idea.
 
@@ -57,7 +57,7 @@ Alguien puede tener poco internet o necesitar texto grande. Podemos preparar alt
 
 ## Parte 3 – Compara opciones (unos 5 minutos)
 
-Dos recursos inventados muestran la misma idea. El pequeño es claro en una pantalla, el grande sirve para imprimir.
+Dos recursos inventados muestran la misma idea. MB (megabytes) indica el tamaño de un archivo. El pequeño es claro en una pantalla, el grande sirve para imprimir.
 
 | Recurso | Tamaño | Uso |
 | --- | --- | --- |
@@ -66,7 +66,7 @@ Dos recursos inventados muestran la misma idea. El pequeño es claro en una pant
 
 **Haz esto:**
 
-1. Una persona dispone de 4 MB. Encierra el recurso que puede descargar: A · B.
+1. Una persona puede descargar como máximo 4 MB. Encierra el recurso que puede descargar: A · B.
 
 2. Escribe cuándo conviene ofrecer el otro recurso.
 
@@ -76,7 +76,7 @@ Dos recursos inventados muestran la misma idea. El pequeño es claro en una pant
 
 ## Parte 4 – Respeta datos (unos 5 minutos)
 
-Hacer una imagen más pequeña no da permiso para compartir fotos privadas. Revisa qué muestra y a quién se enviará.
+Hacer una imagen más pequeña no da permiso para compartir fotos privadas. Revisa qué muestra; pide permiso a las personas que aparecen y explica quién verá la foto. Si falta permiso, no la envíes.
 
 **Haz esto:**
 
@@ -94,7 +94,7 @@ Una mejora justa ofrece una alternativa clara y una manera de pedir ayuda.
 
 **Haz esto:**
 
-1. Dibuja dos recursos para aprender sobre una planta: un cartel pequeño y una explicación con palabras o dibujos grandes.
+1. Dibuja un cartel sencillo de una planta en un espacio. En el otro, dibuja la misma planta más grande y escribe «Planta». Conserva la idea en ambos.
 
    ```
    +-------------------------------------------+
@@ -104,7 +104,7 @@ Una mejora justa ofrece una alternativa clara y una manera de pedir ayuda.
    +-------------------------------------------+
    ```
 
-2. Escribe una regla para compartirlos de manera respetuosa.
+2. Escribe una regla corta de privacidad. Puedes usar «Permiso» o «Datos privados».
 
    _________________________
 

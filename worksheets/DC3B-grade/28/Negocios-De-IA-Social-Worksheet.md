@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Los **negocios de IA** pueden usar herramientas para apoyar la atención a clientes. La información debe cuidarse y las personas deben poder pedir ayuda a un trabajador.
+**Qué aprenderás:** En los negocios, la **inteligencia artificial (IA)** usa ejemplos y datos para sugerir respuestas o agrupar información. Estas herramientas pueden apoyar la atención a clientes. La información debe cuidarse y las personas deben poder pedir ayuda a un trabajador.
 
 **Haz esto:**
 
@@ -31,7 +31,7 @@
 
 ## Parte 2 – Escoge lo necesario (unos 5 minutos)
 
-Un negocio que organiza preguntas y prepara respuestas necesita saber qué producto busca el cliente y qué desea saber. No necesita contraseñas personales ni mensajes de otras personas.
+Un negocio que organiza preguntas y prepara respuestas necesita saber qué producto busca el cliente y qué desea saber. No necesita contraseñas personales ni mensajes privados de otras personas. No escribas información real.
 
 **Escenario de la vida real:** Una tienda ficticia ordena preguntas sobre cuadernos y lápices.
 
@@ -44,7 +44,7 @@ Un negocio que organiza preguntas y prepara respuestas necesita saber qué produ
 
 **Haz esto:**
 
-1. Escribe Necesario o No necesario en cada fila.
+1. Escribe N (Necesario) o X (No necesario) en cada fila.
 
 ---
 
@@ -58,7 +58,7 @@ Una respuesta sugerida puede estar equivocada. Si un cliente no entiende la resp
 
 1. Encierra qué debería hacer el negocio: dejar al cliente sin ayuda · ofrecer revisión de un trabajador.
 
-2. Escribe una frase amable para ofrecer ayuda.
+2. Escribe o completa: «Voy a pedir a un trabajador que revise».
 
    _________________________
 
@@ -72,7 +72,7 @@ La información que emite una herramienta debe ser clara. Si no hay un dato conf
 
 1. Encierra una respuesta honesta: “Voy a comprobarlo” · “Seguro que hay, aunque no lo sé”.
 
-2. Explica por qué es importante comprobar.
+2. Escribe una razón breve. Pista: evitar prometer un producto que no está disponible.
 
    _________________________
 
@@ -84,7 +84,7 @@ Una atención útil permite hacer una pregunta, recibir una sugerencia y hablar 
 
 **Haz esto:**
 
-1. Dibuja tres pasos: cliente pregunta, herramienta sugiere y trabajador revisa.
+1. Dibuja tres cuadros: cliente pregunta por un lápiz, programa sugiere una respuesta y trabajador verifica. Une con flechas.
 
    ```
    +-------------------------------------+
@@ -94,7 +94,7 @@ Una atención útil permite hacer una pregunta, recibir una sugerencia y hablar 
    +-------------------------------------+
    ```
 
-2. Escribe una regla para cuidar la información del cliente.
+2. Escribe una regla corta. Puedes usar «Solo datos necesarios» o «No pedir contraseñas».
 
    _________________________
 

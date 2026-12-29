@@ -1,12 +1,12 @@
 # Calidad de los Datos: Hoja de trabajo social
 
-**DC3B · Hoja de trabajo · Unos 25 minutos**  
+**DC3B · Hoja de trabajo · Unos 25 minutos**<br>
 *Trabaja con bolígrafo y papel. Puedes usar colores si quieres. No necesitas computadora ni internet.*
 
 ---
 
-**Nombre:** _________________________  
-**Grado o grupo:** _________________________  
+**Nombre:** _________________________<br>
+**Grado o grupo:** _________________________<br>
 **Fecha:** _________________________
 
 ---
@@ -57,7 +57,7 @@ _________________________
 
 Una persona puede avisar si observa información incorrecta. Se corrige con respeto y sin divulgar datos **privados**.
 
-**Escenario de la vida real:** La lista de préstamos dice que Pablo tiene dos libros, pero entregó uno ayer. Pide revisar el registro.
+**Escenario de la vida real:** Una lista ficticia de préstamos dice que Pablo tiene dos libros, pero él afirma que entregó uno ayer. Pide revisar el registro.
 
 **Pensamiento crítico:** ¿Cómo se puede responder con respeto?
 
@@ -91,7 +91,7 @@ _________________________
 
 _________________________
 
-2. Encierra la opción que mejor ayuda en esta tarea: Escuchar avisos · Culpar antes de **comprobar**
+2. Encierra la opción que mejor ayuda en esta tarea: Escuchar avisos · Culpar antes de comprobar
 
 ---
 
@@ -102,7 +102,10 @@ Los errores en los datos pueden afectar a las personas. Corregirlos con cuidado 
 **Haz esto:** Dibuja una persona que informa un error y otra que revisa la lista.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Marca una acción respetuosa.

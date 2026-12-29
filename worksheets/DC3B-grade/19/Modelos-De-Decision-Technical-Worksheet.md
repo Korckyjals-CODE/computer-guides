@@ -55,7 +55,7 @@ Si queremos escuchar un cuento, buscamos el archivo de audio. Si queremos ver un
 
 ## Parte 3 – Usa una regla (unos 5 minutos)
 
-Una regla puede tener dos caminos: si el archivo es una imagen, guárdalo en Dibujos; si es audio, guárdalo en Sonidos.
+En este ejercicio solo hay imágenes y archivos de audio que puedes organizar. Si es una imagen, guárdala en Dibujos; si es audio, guárdalo en Sonidos.
 
 **Haz esto:**
 
@@ -71,7 +71,7 @@ Una regla puede tener dos caminos: si el archivo es una imagen, guárdalo en Dib
 
 ## Parte 4 – Comprueba tu elección (unos 5 minutos)
 
-Si una foto quedó en Sonidos, podemos mirar su tipo y moverla a la carpeta correcta. Revisar ayuda a corregir errores.
+Si una foto quedó en Sonidos, podemos mirar su tipo y, si tenemos permiso, moverla a la carpeta correcta. Revisar ayuda a corregir errores.
 
 **Haz esto:**
 

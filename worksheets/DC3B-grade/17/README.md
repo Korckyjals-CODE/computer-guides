@@ -10,31 +10,31 @@
 
 ## Archivos
 
-### Hoja 1 – Técnica
+### Técnica
 
-- **Eficiencia-De-Los-Sistemas-Technical-Worksheet.html** — Abrir en el navegador e **imprimir**.
-- **Eficiencia-De-Los-Sistemas-Technical-Worksheet.md** — Texto fuente para editar si hace falta.
-- **Eficiencia-De-Los-Sistemas-Technical-Worksheet.pdf** — PDF listo para imprimir.
+- `Eficiencia-De-Los-Sistemas-Technical-Worksheet.html` — Vista en navegador e impresión.
+- `Eficiencia-De-Los-Sistemas-Technical-Worksheet.md` — Fuente editable del contenido.
+- `Eficiencia-De-Los-Sistemas-Technical-Worksheet.pdf` — PDF tamaño carta listo para imprimir.
 
-### Hoja 2 – Social
+### Social
 
-- **Eficiencia-De-Los-Sistemas-Social-Worksheet.html** — Abrir en el navegador e **imprimir**.
-- **Eficiencia-De-Los-Sistemas-Social-Worksheet.md** — Texto fuente para editar si hace falta.
+- `Eficiencia-De-Los-Sistemas-Social-Worksheet.html` — Vista en navegador e impresión.
+- `Eficiencia-De-Los-Sistemas-Social-Worksheet.md` — Fuente editable del contenido.
 
 ## Objetivos de aprendizaje
 
-### Hoja técnica
+### Técnica
 
-- Definir un sistema **eficiente**
-- Conozco el **rendimiento** y la latencia
-- Detectar un **cuello de botella**
-- Los **compromisos**
-- Dibujar un diagrama de sistema
+- Puedo definir un sistema **eficiente**.
+- Conozco el **rendimiento** y la latencia.
+- Puedo detectar un **cuello de botella**.
+- Entiendo los **compromisos**.
+- Puedo dibujar un diagrama de sistema.
 
-### Hoja social
+### Social
 
-- Pregunto quién **gana** y quién pierde
-- Que la automatización afecta el **empleo**
-- Pienso en el uso de **energía**
-- Valoro la **justicia** junto con la velocidad
-- Hacer un cartel de eficiencia responsable
+- Pregunto quién **gana** y quién pierde.
+- Sé que la automatización afecta el **empleo**.
+- Pienso en el uso de **energía**.
+- Valoro la **justicia** junto con la velocidad.
+- Puedo hacer un cartel de eficiencia responsable.

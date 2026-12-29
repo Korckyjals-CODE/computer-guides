@@ -12,7 +12,7 @@
 - Puedo revisar lo elegido.
 
 ### Social
-- Puedo escuchar dos necesidades.
+- Puedo reconocer necesidades diferentes.
 - Puedo reconocer una ventaja.
 - Puedo pensar en los demás.
 - Puedo hacer un acuerdo.

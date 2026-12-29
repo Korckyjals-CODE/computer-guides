@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Un **sistema multimedia** reúne equipos y programas para crear, guardar y mostrar imágenes, sonido o video. Cada componente cumple una función.
+**Qué aprenderás:** Un **sistema multimedia** reúne equipos y programas para crear, guardar y mostrar imágenes, sonido o video. Cada componente cumple una función, por ejemplo una pantalla muestra imágenes y un parlante reproduce sonido.
 
 **Haz esto:**
 
@@ -33,7 +33,7 @@
 
 ## Parte 2 – Entrada y salida (unos 5 minutos)
 
-La entrada recibe información. La salida permite ver, escuchar o leer el resultado. El almacenamiento conserva archivos, por ejemplo una memoria USB.
+La entrada recibe información. La salida permite ver, escuchar o leer el resultado. El **almacenamiento** conserva archivos, por ejemplo una memoria USB. Un micrófono capta sonido.
 
 | Equipo | Función |
 | --- | --- |
@@ -76,7 +76,7 @@ Si una pantalla no muestra imágenes, revisa que el archivo se pueda abrir y que
 
 1. Encierra una revisión útil: comprobar si el archivo se abre · borrar todos los archivos.
 
-2. Escribe una segunda comprobación que no borre datos.
+2. Escribe otra comprobación segura. Pista: pantalla seleccionada, ayuda de una persona responsable.
 
    _________________________
 
@@ -88,7 +88,7 @@ El recorrido de la información puede representarse con cajas y flechas. Esto ay
 
 **Haz esto:**
 
-1. Dibuja tres cajas de entrada, almacenamiento y salida. Agrega una flecha entre ellas y un equipo en cada caja.
+1. Dibuja tres cuadros: Entrada (cámara), Almacenamiento (memoria) y Salida (pantalla). Puedes escribir los nombres en vez de dibujar los equipos. Une con flechas.
 
    ```
    +-------------------------------------+

@@ -21,7 +21,7 @@
 
 ## Parte 1 – Qué aprenderás (unos 3 minutos)
 
-**Qué aprenderás:** Las redes permiten compartir información. No todas las personas tienen la misma conexión ni la misma velocidad.
+**Qué aprenderás:** Una red conecta dispositivos para compartir información, por ejemplo enviar un trabajo escolar. No todas las personas tienen la misma conexión ni la misma velocidad.
 
 **Haz esto:**
 
@@ -33,7 +33,7 @@
 
 ## Parte 2 – Acceso desigual (unos 5 minutos)
 
-Una persona puede tener señal débil o no disponer de internet fuera del colegio.
+Una persona puede tener señal débil o no disponer de internet fuera del colegio. Una alternativa autorizada puede ser guardar su trabajo sin conexión y entregarlo en el colegio o en papel.
 
 **Haz esto:**
 
@@ -47,11 +47,11 @@ Una persona puede tener señal débil o no disponer de internet fuera del colegi
 
 ## Parte 3 – Cuida los datos (unos 5 minutos)
 
-Una red desconocida puede presentar riesgos. Comprueba la red con una persona de confianza antes de usar una cuenta privada.
+Una red desconocida puede presentar riesgos. Usa una red aprobada por el colegio o un adulto responsable. No introduzcas contraseñas en una pantalla desconocida. Si dudas, pide ayuda.
 
 **Haz esto:**
 
-1. Encierra: entrar sin preguntar · verificar la red y pedir ayuda.
+1. Encierra: verificar la red y pedir ayuda · introducir la contraseña sin preguntar.
 
 ---
 
@@ -71,11 +71,11 @@ Cuando muchos equipos usan una red, una descarga grande puede afectar a otros. A
 
 ## Parte 5 – Acuerdo para conectarnos (unos 5 minutos)
 
-Una red útil necesita acceso y normas que respeten a quienes la usan.
+Una red útil necesita acceso y acuerdos que respeten a quienes la usan. Por ejemplo, priorizar actividades escolares y cuidar las contraseñas.
 
 **Haz esto:**
 
-1. Dibuja un grupo compartiendo una red. Escribe o dibuja dos reglas: una de acceso y una de cuidado de datos.
+1. Dibuja dos equipos que usan una red escolar. Dentro del recuadro, añade dos reglas: una para que ambos tengan acceso y otra para cuidar datos privados.
 
    ```
    +-------------------------------------------+

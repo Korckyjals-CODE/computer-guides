@@ -25,7 +25,7 @@
 
 **Haz esto:**
 
-1. Encierra una decisión: Pulsar al azar · Elegir el archivo correcto.
+1. Encierra una decisión que busca cumplir la meta: Pulsar al azar · Elegir el archivo correcto.
 
 2. Escribe o dibuja una elección que haces en clase.
 
@@ -71,7 +71,7 @@ Antes de elegir, observa las alternativas. Si tienes que guardar un dibujo, el n
 
 ## Parte 4 – Usa una regla (unos 5 minutos)
 
-Una regla puede ser “si está libre, lo uso; si no, espero”. Las computadoras también usan reglas de decisión llamadas **si**. Una regla ayuda a elegir sin adivinar.
+Una regla puede ser: «Si la computadora está libre y es mi turno, la uso; si no, espero». Las computadoras también siguen reglas **si... entonces**. Una regla ayuda a elegir sin adivinar.
 
 **Haz esto:**
 
@@ -79,7 +79,7 @@ Una regla puede ser “si está libre, lo uso; si no, espero”. Las computadora
 
    | Situación | Decisión |
    | --- | --- |
-   | Computadora libre | _____ |
+   | Computadora libre y es mi turno | _____ |
    | Computadora ocupada | _____ |
    | Aún no llega mi turno | _____ |
 
@@ -91,7 +91,7 @@ Después de elegir, mira si alcanzaste la meta. Si abriste otro dibujo, vuelve a
 
 **Haz esto:**
 
-1. Dibuja una computadora con dos archivos. Señala el que elegirías para ver una casa.
+1. Dibuja una pantalla con dos archivos: Casa y Árbol. Señala el que elegirías para ver una casa.
 
    ```
    +-------------------------------------------+
