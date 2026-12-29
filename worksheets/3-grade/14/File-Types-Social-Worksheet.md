@@ -35,7 +35,7 @@
 
 ## Part 2 – Sharing in the right type (about 5 minutes)
 
-If a friend's computer cannot open your file type, they cannot see your work.
+A **file type** describes how saved work is stored. For example, .jpg is a common picture type. If a friend’s program cannot open your file type, choose an approved type it supports.
 
 **Real-life scenario:** Ana sends a drawing in a rare type. Leo cannot open it.
 
@@ -70,7 +70,7 @@ _________________________________________
 
 | Situation | Word |
 |---|---|
-| Open files only from people I ... | _____ |
+| Even from people I ... , ask an adult before opening an unexpected file | _____ |
 | If unsure, I ... an adult | _____ |
 | Careful opening keeps me ... | _____ |
 
@@ -78,9 +78,9 @@ _________________________________________
 
 ## Part 4 – Giving credit (about 5 minutes)
 
-Pictures, songs, and videos belong to the people who made them. We give credit.
+Creators deserve **credit** for their work. Ask permission before using someone else’s work unless your teacher confirms it is allowed. Giving credit does not replace permission.
 
-**Real-life scenario:** Zoe uses a classmate's drawing and writes the artist's name.
+**Real-life scenario:** Zoe asks a classmate for permission to use a drawing. The classmate agrees, and Zoe gives credit.
 
 **Discuss with a partner or reflect in writing:** Why give credit?
 
@@ -100,7 +100,7 @@ _________________________________________
 
 Choosing a suitable file type makes it easier for other people to open and use shared work.
 
-**Do this:** Draw two friends sharing a picture file and a music file.
+**Do this:** Draw two friends sharing an original picture file with permission. Label its type and add a credit to a fictional creator.
 
 ```
 (Draw here)
@@ -118,7 +118,7 @@ _________________________
 
 - [ ] I choose types others can **open**.
 - [ ] I ask an adult about **unexpected** files.
-- [ ] I **ask** an adult if unsure.
+- [ ] I know to ask permission before using others’ work.
 - [ ] I give **credit**.
 - [ ] I share files kindly.
 

@@ -51,7 +51,7 @@ Put information about one topic together. Separate different topics with heading
 
 ## Part 3 – Align objects (about 5 minutes)
 
-Alignment means placing items along a common edge or line. Items with the same left edge look organized.
+**Alignment** means placing items along a common edge or line. Items with the same left edge look organized.
 
 **Do this:**
 
@@ -83,11 +83,11 @@ Blank space separates groups and helps a reader see what belongs together. Do no
 
 ## Part 5 – Plan a layout (about 5 minutes)
 
-Imagine a school news page. Give it a title and two content areas. Use spacing and alignment to make it easy to read.
+Imagine a school news page that announces a fictional book fair in the library. Give it a title, picture area and short news area. Use spacing and alignment to make it easy to read.
 
 **Do this:**
 
-1. Draw a page with a title, picture and short news area.
+1. Draw a page with the title School News, a book picture and a short Book Fair in the Library announcement.
 
    ```
    +-------------------------------------------+

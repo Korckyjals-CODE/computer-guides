@@ -37,7 +37,7 @@ Imagine a learner checks an alarm clock in the morning, uses a computer to type 
 
 **Do this:**
 
-1. Match each activity to an appropriate tool.
+1. Choose from this tool bank: alarm clock, computer, paper book. Match each activity.
 
 | Activity | Tool |
 | --- | --- |
@@ -66,7 +66,7 @@ An **input** is information or action given to a tool; an **output** is a result
 
 ## Part 4 – Power and care (about 5 minutes)
 
-Many digital devices need electricity. A battery-powered flashlight can work during a power outage if charged or fitted with working batteries. A notebook needs no electrical power.
+Many digital devices need electricity. A battery-powered flashlight can work during a power outage if charged or fitted with working batteries. A notebook needs no electrical power. Battery-powered tools still need working batteries or a charge. Ask an adult for help with batteries or damaged cables.
 
 **Do this:**
 
@@ -82,11 +82,11 @@ Many digital devices need electricity. A battery-powered flashlight can work dur
 
 ## Part 5 – A day plan (about 5 minutes)
 
-A fictional learner needs to remember a task, write a report and read later without relying on electricity.
+A fictional learner must remember to return a book, write a report at noon and read in daylight. There may be a power outage.
 
 **Do this:**
 
-1. Draw a three-part day plan showing a suitable tool for each task and a paper alternative for the report.
+1. Draw a three-part day plan. Choose a tool to remember the task, a tool to write the report (plus a paper alternative), and a tool to read during the power outage.
 
    ```
    +-------------------------------------------+
@@ -97,6 +97,8 @@ A fictional learner needs to remember a task, write a report and read later with
    ```
 
 2. Explain why a battery-powered tool may still need care.
+
+   _________________________
 
    _________________________
 

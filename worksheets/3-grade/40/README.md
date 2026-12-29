@@ -5,7 +5,7 @@
 ## Learning objectives
 
 ### Technical
-- I explain rules and clues.
+- I follow a rule to classify an input.
 - I apply a condition.
 - I trace two conditions.
 - I check a proposed result.

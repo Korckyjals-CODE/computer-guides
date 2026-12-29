@@ -29,17 +29,21 @@
 
    _________________________
 
+   _________________________
+
 ---
 
 ## Part 2 – Clear clues (about 5 minutes)
 
-A fictional puzzle says bonus only when a score is at least 5 and a star is collected. Both conditions must be true. A learner is unsure which condition to check.
+A fictional puzzle gives a bonus only when a score is at least 5 (5 or more) **AND** a star is collected. AND means both conditions must be true. A learner is unsure which condition to check.
 
 **Do this:**
 
 1. Circle the helpful clue: “Check both conditions” · “Guess.”
 
-2. Write one reason clear clues help.
+2. Try two cases: score 6 with no star; score 5 with a star. Write which gets a bonus and explain why clear clues help.
+
+   _________________________
 
    _________________________
 
@@ -63,11 +67,13 @@ One learner makes a table and another writes the steps. Both can be valid if the
 
 ## Part 4 – Constructive feedback (about 5 minutes)
 
-A fictional solver overlooks one part of an AND rule. Feedback can help the learner notice the missing check without insulting them.
+A fictional solver thinks score 7 with no star earns the bonus. **Constructive feedback** means helpful words that show what to improve without insulting someone.
 
 **Do this:**
 
 1. Write a kind question that helps the solver notice the other condition.
+
+   _________________________
 
    _________________________
 
@@ -79,7 +85,7 @@ A fictional solver overlooks one part of an AND rule. Feedback can help the lear
 
 ## Part 5 – Make a fair logic puzzle (about 5 minutes)
 
-Create a paper challenge with a rule: a bonus is given only when score is at least 3 and a star is collected. Write two fictional cases and leave spaces for the solver's answers. Include a clue that reminds them to check both conditions.
+Create a paper challenge with a rule: a bonus is given only when score is at least 3 and a star is collected. Write two fictional cases, one that earns the bonus and one that does not. Leave spaces for the solver's answers. Include a clue that reminds them to check both conditions.
 
 **Do this:**
 
@@ -93,7 +99,9 @@ Create a paper challenge with a rule: a bonus is given only when score is at lea
    +-------------------------------------------+
    ```
 
-2. Write one way to check the puzzle's answers fairly.
+2. Write the two correct results separately. Explain how the solver can check both parts of the rule fairly.
+
+   _________________________
 
    _________________________
 

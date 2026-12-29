@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** The Internet supports learning and communication, but not every page is correct or every message is safe.
+**What you will learn:** The **Internet** connects devices so people can learn, look for facts and send messages. Not every online page is correct and not every message is safe. A teacher can help you find information you can trust.
 
 **Do this:**
 
@@ -29,21 +29,25 @@
 
 2. Explain your choice.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 2 – Check information (about 5 minutes)
 
-A **source** tells us where information comes from. Compare a claim with a reliable source when possible.
+A **source** is where information comes from. A claim is something a person says is true. A source you can trust gives reasons and facts you can check, such as a school book or a site your teacher recommends. If pages disagree, check the fact before using it.
 
 **Do this:**
 
-1. One page says penguins can fly; another says they cannot fly. What claim would you check with a trusted animal reference?
+1. Two pages disagree. One says penguins can fly; the other says they cannot. Write the question you would check in a trusted animal book.
 
-   _________________________
+   ________________________________________________________
 
-2. Write one question about the source.
+   ________________________________________________________
+
+2. Circle the source that could help: A school animal book · A message selling shoes.
 
    _________________________
 
@@ -51,23 +55,27 @@ A **source** tells us where information comes from. Compare a claim with a relia
 
 ## Part 3 – Communicate carefully (about 5 minutes)
 
-Messages can be misunderstood without tone of voice. Kind questions help solve confusion.
+A written message does not let us hear the speaker’s voice. Kind questions help us understand what someone means. If a message hurts or scares you, do not answer with insults. Show it privately to a trusted adult.
 
 **Do this:**
 
 1. Change “You are wrong!” into a respectful question.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 2. Write what to do if someone sends an upsetting message.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 4 – Share only what is needed (about 5 minutes)
 
-A class drawing can use made-up information. A personal address, password or private photo should not be sent to an unknown user.
+**Private information** includes a home address, a password (a secret word or code) and a private photo. Keep passwords secret. Do not share private details with classmates or strangers. Follow school rules and ask a trusted adult before sharing photos. For a class drawing, use made-up details.
 
 **Do this:**
 
@@ -75,17 +83,19 @@ A class drawing can use made-up information. A personal address, password or pri
 
 2. Explain why the second choice is private.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 5 – Choose an Internet use (about 5 minutes)
 
-A helpful plan uses an appropriate service, safe information and a way to ask for help.
+You can look for information on a website and use a message to ask a teacher a question. For each activity, choose information that is safe to use and ask for help if something is unclear.
 
 **Do this:**
 
-1. Draw two scenes: finding a fact from a trusted source and sending a kind message to a teacher. Label each one.
+1. Draw two scenes: finding a fact in a source your teacher recommends, and sending a kind school question to a teacher. Label each scene.
 
    ```
    +-------------------------------------------+
@@ -95,9 +105,11 @@ A helpful plan uses an appropriate service, safe information and a way to ask fo
    +-------------------------------------------+
    ```
 
-2. Write one safety rule for both scenes.
+2. Write one short safety rule for each scene.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -106,10 +118,10 @@ A helpful plan uses an appropriate service, safe information and a way to ask fo
 Put a ✓ in the box when the statement is true for you.
 
 - [ ] I know the Internet has useful purposes.
-- [ ] I can check if information is trustworthy.
+- [ ] I can choose a trusted source and say what to check.
 - [ ] I communicate respectfully.
 - [ ] I can protect private information.
-- [ ] I can choose a balanced plan.
+- [ ] I can plan safe ways to find facts and send a message.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

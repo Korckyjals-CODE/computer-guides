@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **guided project** has a goal and clear requirements. A helpful design considers the people who will use it. Today you will make a classroom reading sign.
+**What you will learn:** A **guided project** has a goal and clear **requirements** (things the result must include). A helpful design considers the people who will use it. Today you will make a classroom reading sign.
 
 **Do this:**
 
@@ -53,7 +53,7 @@ The sign should include a large book picture, the words Reading Corner and an ar
 
 ## Part 3 – Include people (about 5 minutes)
 
-A viewer may understand a picture more easily than long text. Clear labels and images give people different ways to understand.
+A viewer may understand a picture more easily than long text. Clear labels and images give people different ways to understand. An **inclusive design** helps different people use it.
 
 **Do this:**
 
@@ -63,11 +63,13 @@ A viewer may understand a picture more easily than long text. Clear labels and i
 
    _________________________
 
+   _________________________
+
 ---
 
 ## Part 4 – Kind feedback (about 5 minutes)
 
-A fictional learner says the text is too small. Respond kindly, acknowledge the problem and suggest a useful change.
+**Feedback** tells what works or what needs to improve. A fictional learner says the text is too small. Respond kindly, acknowledge the problem and suggest a useful change.
 
 **Do this:**
 
@@ -97,7 +99,9 @@ Create a reading sign that follows all three requirements: large book picture, w
    +-------------------------------------------+
    ```
 
-2. Explain how the sign helps someone find the reading corner.
+2. Check your sign for the large book picture, words and arrow. Explain how it helps a new learner find the corner.
+
+   _________________________
 
    _________________________
 
@@ -108,7 +112,7 @@ Create a reading sign that follows all three requirements: large book picture, w
 Put a ✓ in the box when the statement is true for you.
 
 - [ ] I understand a shared goal.
-- [ ] I recognize fair requirements.
+- [ ] I check project requirements.
 - [ ] I consider different learners.
 - [ ] I use respectful feedback.
 - [ ] I complete an inclusive sign.

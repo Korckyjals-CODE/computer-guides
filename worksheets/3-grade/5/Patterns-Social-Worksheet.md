@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Patterns in daily behavior can help us notice habits. A repeated habit may be helpful or unhelpful.
+**What you will learn:** A **pattern** is something that repeats or changes by a rule. A repeated habit may help people, such as saving a file at the end of each lesson.
 
 **Do this:**
 
@@ -37,7 +37,7 @@ A fictional group saves its work at the end of each class. The repeated action c
 
 **Do this:**
 
-1. A group saves on Monday, Tuesday and Wednesday. Write the pattern and predict Thursday if unchanged.
+1. A group saves on Monday, Tuesday and Wednesday. Write the pattern and predict the next action on Thursday if the routine stays the same.
 
    _________________________
 
@@ -75,11 +75,11 @@ We can improve a routine by adding a reminder or useful action. The aim is to su
 
 ## Part 5 – Plan a helpful pattern (about 5 minutes)
 
-A repeated plan can support a fair group, for example switching roles each round so everyone participates.
+A repeated plan can support a fair group. Three imaginary learners, A, B and C, take turns as writer, checker and reader. After each round, every learner moves to the next role.
 
 **Do this:**
 
-1. Draw three rounds with three roles (writer, checker, reader). Rotate roles so everyone tries each one.
+1. Draw a three-row, three-column plan. Put A, B and C in writer, checker and reader roles for each round. Rotate roles so each learner tries all three.
 
    ```
    +-------------------------------------------+
@@ -99,7 +99,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can notice a repeated behavior.
 - [ ] I can avoid unfair conclusions.
 - [ ] I can suggest a better routine.
-- [ ] I can draw a habit plan.
+- [ ] I can plan a fair repeating turn pattern.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Automation: Technical Worksheet – 3</title><style>:root{--theme:#6c3483;--tint:#ebe4ee}
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Automation: Technical Worksheet – 3</title><style>
+:root {--theme:#6c3483;--tint:#ebe4ee}
 * {box-sizing:border-box}
 body {font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;max-width:700px;margin:0 auto;padding:1rem 1.5rem;color:#1a1a1a;line-height:1.5;background:#fff}
 h1 {font-size:1.5rem;color:var(--theme);border-bottom:3px solid var(--theme);padding-bottom:.25rem;margin:0 0 .4rem}
@@ -8,39 +9,56 @@ h2 {font-size:1.1rem;color:var(--theme);margin:1rem 0 .45rem}
 .time {font-size:.85rem;font-weight:normal;color:#666}
 .intro-box {background:var(--tint);border-left:4px solid var(--theme);padding:.55rem .85rem;margin:.7rem 0}
 .intro-box ul {margin:.25rem 0 0 1.1rem;padding:0}
-.part {page-break-inside:avoid;break-inside:avoid}
+.part {break-inside:avoid;page-break-inside:avoid}
 p {margin:.35rem 0 .6rem}
 ol {margin:.3rem 0 .6rem;padding-left:1.5rem}
 ol li {margin:.35rem 0 .55rem}
-table {width:100%;border-collapse:collapse;margin:.55rem 0;font-size:.95rem;page-break-inside:avoid;break-inside:avoid}
-th,td {border:1px solid #bbb;padding:.4rem .55rem;text-align:left;vertical-align:top}
+table {width:100%;border-collapse:collapse;table-layout:fixed;margin:.55rem 0;font-size:.95rem;break-inside:avoid;page-break-inside:avoid}
+th,td {border:1px solid #888;padding:.4rem .5rem;text-align:left;vertical-align:top;overflow-wrap:anywhere}
 th {background:var(--tint)}
-td:has(.fill-line) {min-width:6rem}
-.fill-line {display:block;border-bottom:1px solid #999;min-height:1.65em;margin:.25rem 0}
-.sketch-box {border:2px solid #999;min-height:225px;margin:.5rem 0;background:#fafafa}
-.mini-sketch {min-height:78px;}
-.scenario-box {border-left:3px solid var(--theme);background:#f5f5f5;padding:.45rem .8rem;margin:.55rem 0}
-.student-info {display:grid;grid-template-columns:auto 1fr;gap:.15rem 1rem;align-items:baseline;margin:.65rem 0;padding:.5rem .8rem;background:#f5f5f5;border-radius:4px;font-size:.95rem}
+.choice-table th:first-child {width:46%}
+.option {display:block;margin:0 0 .2rem}
+.pixel-grid td {height:2.25em}
+.pixel-grid td:first-child,.pixel-grid th {text-align:center}
+.fill-line {display:block;border-bottom:1px solid #777;min-height:1.65em;margin:.18rem 0}
+table .fill-line {min-height:1.5em;margin:.05rem 0}
+.sketch-box,.panel {border:2px solid #777;background:#fafafa}
+.sketch-box {min-height:155px;margin:.5rem 0}
+.mini-sketch {min-height:76px}
+.large-sketch {min-height:185px}
+.panels {display:grid;gap:.45rem;margin:.45rem 0;break-inside:avoid}
+.panels-2 {grid-template-columns:repeat(2,minmax(0,1fr))}
+.panels-3 {grid-template-columns:repeat(3,minmax(0,1fr))}
+.panels-4 {grid-template-columns:repeat(4,minmax(0,1fr))}
+.panels-5 {grid-template-columns:repeat(5,minmax(0,1fr))}
+.panel {min-height:135px}
+.student-info {display:grid;grid-template-columns:auto minmax(0,1fr);gap:.15rem 1rem;align-items:baseline;margin:.65rem 0;padding:.5rem .8rem;background:#f5f5f5;border-radius:4px;font-size:.95rem}
 .student-info .fill-line {margin:0;min-height:1.3em}
 .checklist {list-style:none;padding-left:0;margin:.35rem 0}
-.checklist li {margin:.35rem 0}
-.footer {margin-top:.9rem;font-size:.8rem;color:#666;page-break-before:avoid;break-before:avoid}
+.checklist li {display:flex;align-items:flex-start;gap:.45rem;margin:.35rem 0}
+.box {display:inline-block;width:1em;height:1em;min-width:1em;border:1.5px solid #333;margin-top:.22em}
+.footer {margin-top:.9rem;font-size:.8rem;color:#555;break-before:avoid;page-break-before:avoid}
 .sheet {margin:0 auto}
-.picto-row {display:flex;gap:.6rem;margin:.5rem 0;align-items:stretch;break-inside:avoid}
-.choice {flex:1;min-width:0;border:2px solid #aaa;border-radius:6px;text-align:center;padding:.4rem .25rem;background:white}
-.choice svg {width:72px;height:72px;stroke:var(--theme);fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
-.choice .label {display:block;font-weight:600;font-size:1rem}
-.big-circle {display:inline-block;width:1.2em;height:1.2em;border:2px solid var(--theme);border-radius:50%;vertical-align:middle}
-.adapted .sketch-box {min-height:230px}
-.adapted h2 {margin:.7rem 0 .4rem}
+@media screen and (max-width:450px) {.panels-3,.panels-4,.panels-5{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @page {size:letter;margin:.5in}
-@media print {body{padding:.5rem} .sheet:first-child{line-height:1.38} .sheet:first-child h2{margin:.65rem 0 .35rem} .sheet:first-child .subtitle{margin-bottom:.4rem} .sheet:first-child .student-info{padding:.35rem .6rem;margin:.4rem 0} .sheet:first-child .intro-box{padding:.4rem .65rem;margin:.45rem 0} .sheet:first-child p{margin:.25rem 0 .45rem} .sheet:first-child ol{margin:.2rem 0 .35rem} .sheet:first-child ol li{margin:.2rem 0 .35rem} .sheet:first-child .fill-line{min-height:1.35em;margin:.12rem 0} .sheet:first-child th,.sheet:first-child td{padding:.28rem .45rem} .sheet:first-child table{margin:.35rem 0} .sheet:not(:last-child){break-after:page;page-break-after:always} h2{break-after:avoid;page-break-after:avoid} .intro-box,table,.part,.scenario-box,.sketch-box,.checklist-wrapper,.picto-row{break-inside:avoid;page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
-.medium-sketch{min-height:136px}.medium-sketch{min-height:136px}.medium-sketch{min-height:136px}.medium-sketch{min-height:136px}</style></head><body>
-<div class="sheet"><h1>Automation: Technical Worksheet</h1><p class="subtitle"><strong>Grade 3 · Worksheet · About 25 minutes</strong><br>Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.</p><div class="student-info"><strong>Name:</strong><span class="fill-line"></span><strong>Grade/Section:</strong><span class="fill-line"></span><strong>Date:</strong><span class="fill-line"></span></div><div class="intro-box"><strong>How to use this worksheet</strong><ul><li>Do the parts <strong>in order</strong> from top to bottom.</li><li>Each part has a <strong>time</strong> so you know how long to spend.</li><li>Read every instruction before you write. You can do this on your own.</li></ul></div><section class="part"><h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2><p><strong>What you will learn:</strong> <strong>Automation</strong> means a device or system performs a task according to rules without a person doing every step. A person may still set the rules and check the outcome. A <strong>trigger</strong> is the event or condition that starts an action.</p><p><strong>Do this:</strong></p><ol><li>Circle an automated example: A lamp turns on automatically when a room gets dark · A person turns a lamp on by hand every time.</li><li>Name one repeated task in daily life.<span class="fill-line"></span></li></ol></section>
-<section class="part"><h2>Part 2 – Identify trigger and action <span class="time">(about 5 minutes)</span></h2><p>A fictional plant-watering model uses this rule: if a soil indicator says Dry, turn on the water. A second rule says if the indicator says Wet, turn the water off.</p><p><strong>Do this:</strong></p><ol><li>Read each triggering condition and write the action.<table><thead><tr><th scope="col">Condition</th><th scope="col">Action</th></tr></thead><tbody><tr><td>Dry</td><td><span class="fill-line"></span></td></tr><tr><td>Wet</td><td><span class="fill-line"></span></td></tr></tbody></table></li><li>Write the condition that turns water off.<span class="fill-line"></span></li></ol></section>
-</div>
-<div class="sheet"><section class="part"><h2>Part 3 – Follow a rule <span class="time">(about 5 minutes)</span></h2><p>An if–then rule links a condition to an action. In a simple light model, if the light sensor says Dark, turn lamp on; if it says Bright, turn lamp off.</p><p><strong>Do this:</strong></p><ol><li>Fill the expected lamp state as the sensor reading changes over time.<table><thead><tr><th scope="col">Check</th><th scope="col">Sensor reading</th><th scope="col">Lamp state</th></tr></thead><tbody><tr><td>1</td><td>Bright</td><td><span class="fill-line"></span></td></tr><tr><td>2</td><td>Dark</td><td><span class="fill-line"></span></td></tr><tr><td>3</td><td>Dark</td><td><span class="fill-line"></span></td></tr><tr><td>4</td><td>Bright</td><td><span class="fill-line"></span></td></tr></tbody></table></li></ol></section>
-<section class="part"><h2>Part 4 – Check an automated result <span class="time">(about 5 minutes)</span></h2><p>Automation may use incorrect information or stop working. A person should check important results. One unexpected result does not prove what caused the problem.</p><p><strong>Do this:</strong></p><ol><li>Circle a useful observation: The lamp must be broken forever · The lamp stayed off when the room was dark.</li><li>Think: what could you check about the reported sensor reading?<span class="fill-line"></span></li></ol></section>
-</div>
-<div class="sheet"><section class="part"><h2>Part 5 – Plan a small automation <span class="time">(about 5 minutes)</span></h2><p>An automation diagram can show the input, the rule and the action. A test checks what happens for a known input.</p><p><strong>Do this:</strong></p><ol><li>Draw a fictional lamp system with a light sensor, an If Dark rule and the lamp action. Add a branch showing what happens when it is Bright.<div class="sketch-box"></div></li><li>Write one test input and its expected action.<span class="fill-line"></span></li></ol></section>
-<section class="part checklist-wrapper"><h2>Part 6 – Check what you learned <span class="time">(about 2 minutes)</span></h2><p>Put a ✓ in the box when the statement is true for you.</p><ul class="checklist"><li>□ I can define automation.</li><li>□ I can identify a trigger.</li><li>□ I can identify an automated action.</li><li>□ I can trace an if–then rule.</li><li>□ I can design a test.</li></ul><p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p><p class="footer">Worksheet on Automation (Technical). Central topic: Automation. Main technology area: Automation and simple conditions.</p></section></div></body></html>
+@media print {
+body {padding:.35rem .5rem;line-height:1.38} h2{margin:.6rem 0 .35rem}
+.subtitle{margin-bottom:.4rem} .student-info{padding:.35rem .6rem;margin:.4rem 0}
+.intro-box{padding:.4rem .65rem;margin:.45rem 0} p{margin:.25rem 0 .45rem}
+ol{margin:.2rem 0 .35rem} ol li{margin:.2rem 0 .35rem}
+th,td{padding:.26rem .4rem} table{margin:.35rem 0}
+.fill-line{min-height:1.65em;margin:.12rem 0} table .fill-line{min-height:1.5em;margin:.05rem 0}
+.sheet:first-child{line-height:1.30}
+.sheet:first-child .intro-box{padding:.25rem .6rem;margin:.3rem 0}
+.sheet:first-child .student-info{padding:.25rem .6rem;margin:.3rem 0}
+.sheet:first-child .fill-line{min-height:1.5em;margin:.08rem 0}
+.sheet:first-child .student-info .fill-line{min-height:1.2em;margin:0}
+.sheet:not(:last-child){break-after:page;page-break-after:always}
+h2{break-after:avoid;page-break-after:avoid}
+.intro-box,table,.part,.sketch-box,.panels,.checklist-wrapper{break-inside:avoid;page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style></head><body>
+<div class="sheet"><h1>Automation: Technical Worksheet</h1><p class="subtitle"><strong>Grade 3 · Worksheet · About 25 minutes</strong><br>Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.</p><div class="student-info"><strong>Name:</strong><span class="fill-line"></span><strong>Grade/Section:</strong><span class="fill-line"></span><strong>Date:</strong><span class="fill-line"></span></div><div class="intro-box"><strong>How to use this worksheet</strong><ul><li>Do the parts <strong>in order</strong> from top to bottom.</li><li>Each part has a <strong>time</strong> so you know how long to spend.</li><li>Read every instruction before you write. You can do this on your own.</li></ul></div><section class="part"><h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2><p><strong>What you will learn:</strong> <strong>Automation</strong> means a device follows rules to do a task without a person doing every step. People set the rules and check results. A <strong>trigger</strong> is something that starts an action, such as a room becoming dark.</p><p><strong>Do this:</strong></p><ol><li>Circle an automated example: A lamp turns on automatically when a room gets dark · A person turns a lamp on by hand every time.</li><li>Name one repeated task in daily life.<span class="fill-line"></span></li></ol></section><section class="part"><h2>Part 2 – Identify trigger and action <span class="time">(about 5 minutes)</span></h2><p>A pretend plant-watering system uses a <strong>sensor</strong>, a device that checks something. Its sensor tells us if the soil is Dry or Wet. Rule 1: If Dry, turn water on. Rule 2: If Wet, turn water off.</p><p><strong>Do this:</strong></p><ol><li>Write the action for each sensor reading.<table class="answer-table"><thead><tr><th scope="col">Condition</th><th scope="col">Action</th></tr></thead><tbody><tr><td>Dry</td><td><span class="fill-line"></span></td></tr><tr><td>Wet</td><td><span class="fill-line"></span></td></tr></tbody></table></li><li>Write the condition that turns water off.<span class="fill-line"></span></li></ol></section></div>
+<div class="sheet"><section class="part"><h2>Part 3 – Follow a rule <span class="time">(about 5 minutes)</span></h2><p>An <strong>if–then rule</strong> connects a check to an action. A light sensor measures whether the room is bright or dark. If it says Dark, turn the lamp on. If it says Bright, turn the lamp off.</p><p><strong>Do this:</strong></p><ol><li>Fill the expected lamp state as the sensor reading changes over time.<table class="answer-table"><thead><tr><th scope="col">Check</th><th scope="col">Sensor reading</th><th scope="col">Lamp state</th></tr></thead><tbody><tr><td>1</td><td>Bright</td><td><span class="fill-line"></span></td></tr><tr><td>2</td><td>Dark</td><td><span class="fill-line"></span></td></tr><tr><td>3</td><td>Dark</td><td><span class="fill-line"></span></td></tr><tr><td>4</td><td>Bright</td><td><span class="fill-line"></span></td></tr></tbody></table></li></ol></section><section class="part"><h2>Part 4 – Check an automated result <span class="time">(about 5 minutes)</span></h2><p>If the room is dark but an automatic lamp stays off, report what happened instead of guessing why. A person can check if the sensor showed Dark or Bright and whether the lamp can turn on.</p><p><strong>Do this:</strong></p><ol><li>Circle a useful observation: The lamp must be broken forever · The lamp stayed off when the room was dark.</li><li>Write one thing to check about the sensor reading if the lamp stays off in a dark room.<span class="fill-line"></span><span class="fill-line"></span></li></ol></section></div>
+<div class="sheet"><section class="part"><h2>Part 5 – Plan a small automation <span class="time">(about 5 minutes)</span></h2><p>A diagram is a picture of steps with arrows. The light sensor gives the reading (Dark or Bright). The rule decides which action happens. A test checks if the action matches a reading we already know.</p><p><strong>Do this:</strong></p><ol><li>Draw four boxes: Light sensor, Dark or Bright?, Lamp on, Lamp off. Draw an arrow from the sensor to the question, then two arrows labeled Dark and Bright to the right actions.<div class="sketch-box large-sketch"></div></li><li>Write one test input and its expected action.<span class="fill-line"></span></li></ol></section><section class="part checklist-wrapper"><h2>Part 6 – Check what you learned <span class="time">(about 2 minutes)</span></h2><p>Put a ✓ in the box when the statement is true for you.</p><ul class="checklist"><li><span class="box" aria-hidden="true"></span>I can define automation.</li><li><span class="box" aria-hidden="true"></span>I can identify a trigger.</li><li><span class="box" aria-hidden="true"></span>I can identify an automated action.</li><li><span class="box" aria-hidden="true"></span>I can trace an if–then rule.</li><li><span class="box" aria-hidden="true"></span>I can design a test.</li></ul><p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p><p class="footer">Worksheet on Automation (Technical). Central topic: Automation. Main technology area: Automation and simple conditions.</p></section></div>
+</body></html>

@@ -43,20 +43,20 @@ Small buttons and links are hard to click. We slow down and use small hand movem
 
 _________________________________________
 
-**Do this:** Circle the easier target.
+**Do this:** Circle whether each target is Big or Small. A bigger target is usually easier to click.
 
-| Target | Easier to click? |
+| Target | Size of target |
 |---|---|
 | A large Play button | Big · Small |
 | A tiny X in the corner | Big · Small |
 | A big picture | Big · Small |
-| A thin line | Big · Small |
+| A tiny dot | Big · Small |
 
 ---
 
 ## Part 3 – Tools that help precision (about 5 minutes)
 
-Computers offer helps: **zoom** makes things bigger, **arrow keys** move a little at a time, and **mouse speed** settings change how far the pointer goes.
+Computers offer helpful tools: **zoom** makes things bigger, **arrow keys** move a little at a time, and **mouse speed** settings change how far the pointer goes.
 
 **Real-life scenario:** Omar zooms to 200% so he can place a shape exactly on the line.
 
@@ -64,7 +64,7 @@ Computers offer helps: **zoom** makes things bigger, **arrow keys** move a littl
 
 _________________________________________
 
-**Word bank:** *Zoom* · *Arrow keys* · *Mouse speed* · *Grid*
+**Word bank:** *Zoom* · *Arrow keys* · *Mouse speed*
 
 **Do this:** Choose the best help.
 
@@ -78,9 +78,9 @@ _________________________________________
 
 ## Part 4 – Checking your work (about 5 minutes)
 
-Precision also means checking. Look at the result. Did you click the right item? Undo (Ctrl+Z) fixes mistakes.
+Precision also means checking. Look at the result. Did you click the right item? In many editing programs, **Undo** (Ctrl+Z) reverses the last edit. If the wrong file is selected, click the intended file instead.
 
-**Real-life scenario:** Ivy selects the wrong file. She sees it, presses Ctrl+Z, and tries again.
+**Real-life scenario:** Ivy selects the wrong file. She checks its name and selects the intended file.
 
 **Discuss with a partner or reflect in writing:** What can you do after a mistake?
 
@@ -89,6 +89,8 @@ _________________________________________
 **Do this:**
 
 1. **List** two ways to check your work.
+
+   _________________________
 
    _________________________
 
@@ -120,7 +122,7 @@ _________________________
 - [ ] I can use **zoom** or slower movements.
 - [ ] I can name a tool that helps (arrow keys, mouse speed).
 - [ ] I know to **check** my work.
-- [ ] I know **undo** fixes mistakes.
+- [ ] I know how to check and correct a wrong selection.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Not everyone can use a mouse the same way. People have different hands, vision, and tools. **Accessible** technology helps everyone click and type with precision.
+**What you will learn:** Not everyone can use a mouse the same way. People have different hands, vision, and tools. **Accessible** technology helps more people use a device. **Precision** means aiming or typing accurately.
 
 **Do this:**
 
@@ -37,28 +37,28 @@
 
 Some people have shaking hands, a small hand, or only one hand. Others see small things with difficulty. Technology offers choices for all.
 
-**Real-life scenario:** Pablo has a tremor. A large pointer and slow speed help him click.
+**Real-life scenario:** Pablo finds tiny text and a fast pointer hard to use. He can aim more easily with large targets and a slower pointer. A larger pointer may help him see where it is. **Zoom** makes screen content bigger.
 
 **Discuss with a partner or reflect in writing:** Why should settings change to fit the person?
 
 _________________________________________
 
-**Do this:** Circle **Helps** or **Does not help**.
+**Do this:** For Pablo, circle **May help** or **Does not help** based on the example.
 
-| Tool | Helps precision? |
+| Tool | May help Pablo? |
 |---|---|
-| Large pointer | Helps · Does not help |
-| Tiny text | Helps · Does not help |
-| Zoom | Helps · Does not help |
-| Very fast pointer | Helps · Does not help |
+| Large pointer | May help · Does not help |
+| Tiny text | May help · Does not help |
+| Zoom | May help · Does not help |
+| Very fast pointer | May help · Does not help |
 
 ---
 
 ## Part 3 – Accessibility tools (about 5 minutes)
 
-**Accessibility** means everyone can use technology. Tools include a big pointer, **zoom**, sticky keys, and voice control.
+**Accessibility** means reducing barriers so more people can use technology. A large pointer is easier to see; zoom makes content bigger; voice control lets some users give commands by speaking.
 
-**Real-life scenario:** A student with low vision turns on high contrast and zoom to read the screen.
+**Real-life scenario:** A student who finds text hard to see turns on **high contrast** (a clear difference between light and dark) and zoom.
 
 **Critical thinking:** Who benefits when a tool is easy to use?
 
@@ -71,7 +71,7 @@ _________________________________________
 | Person | Helpful tool |
 |---|---|
 | Finds text too small | _____ |
-| Cannot use a mouse | _____ |
+| Can speak commands but has trouble using a mouse | _____ |
 | Has trouble seeing the pointer | _____ |
 
 ---
@@ -116,7 +116,7 @@ _________________________
 
 **Checklist.** Put a ✓ in the box when it is true for you.
 
-- [ ] I know **accessibility** means technology for everyone.
+- [ ] I know accessibility reduces barriers to using technology.
 - [ ] I can name two helpful tools.
 - [ ] I know people need different settings.
 - [ ] I respect people's **pace**.

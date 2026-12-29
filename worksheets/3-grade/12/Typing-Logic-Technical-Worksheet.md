@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Typing logic** means using a plan when you type: home-row idea, spaces between words, capitals with Shift, and fixing mistakes with Backspace—so text is clear and readable.
+**What you will learn:** **Typing logic** means using a plan when you type: spaces between words, capitals with Shift, and fixing mistakes with Backspace—so text is clear and readable.
 
 **Do this:**
 
@@ -65,7 +65,7 @@ _________________________________________
 
 **Do this:**
 
-1. **Write one name** that needs a capital letter.
+1. **Write** the keys for typing the name Mia. Example: Shift + B, e, n.
 
    _________________________
 
@@ -75,9 +75,9 @@ _________________________________________
 
 ## Part 4 – Fix mistakes in order (about 5 minutes)
 
-When you see a typo, move to it (or use Backspace from the end) and fix **one mistake at a time**. Random mashing of keys creates more errors.
+**Backspace** removes the character directly before the typing cursor. If the cursor is at the end, read the word, erase the incorrect ending and type it again. Fix one mistake at a time. Random mashing of keys creates more errors.
 
-**Real-life scenario:** Lila typed “freind”. She uses Backspace to erase d-n-i-e-r-f and retypes “friend” carefully.
+**Real-life scenario:** Lila typed “freind”. Her cursor is at the end. She presses Backspace four times to leave “fr”, then types “iend”.
 
 **Discuss with a partner or reflect in writing:** Why is slow careful fixing better than slamming many keys?
 
@@ -103,11 +103,15 @@ Planning spaces and line breaks makes a short typed sentence easier to read.
 
    _________________________
 
-2. **List the steps** you will use: capitals, spaces, check spelling.
+2. **Write three steps** you would follow to type and check the sentence, using the ideas from Parts 2–4.
 
    _________________________
 
-**Optional:** Draw the keys you need for the first word of your sentence (simple boxes are fine).
+   _________________________
+
+   _________________________
+
+**Draw** the keys for the first letter and the first space (simple boxes are fine).
 
 ```
 (Draw here)

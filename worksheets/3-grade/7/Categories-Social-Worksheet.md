@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Categories make information easier to find. A **fair category** describes relevant information without labeling people unfairly.
+**What you will learn:** A **category** is a named group of similar items. Categories make information easier to find. A **fair category** describes relevant information without labeling people unfairly.
 
 **Do this:**
 
@@ -65,7 +65,7 @@ A label about a person's ability or character may be unfair. Group tasks by topi
 
 ## Part 4 – Respect privacy (about 5 minutes)
 
-Some information should not be grouped into a public list, such as private contact details. Decide what the group's purpose actually requires.
+Do not put private information such as passwords or private contact details in a public folder. Share only information needed for the task, using approved channels and permission.
 
 **Do this:**
 
@@ -93,7 +93,9 @@ A good folder system includes clear names, rules for what belongs and permission
    +-------------------------------------------+
    ```
 
-2. Write a rule for checking whether a file belongs.
+2. Write a rule for checking whether a file belongs. Include how you would check permission to share it.
+
+   _________________________
 
    _________________________
 
@@ -106,7 +108,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can make helpful categories.
 - [ ] I can avoid unfair labels.
 - [ ] I can protect private data.
-- [ ] I can handle different needs.
+- [ ] I can choose clear, neutral category labels.
 - [ ] I can explain a category rule.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

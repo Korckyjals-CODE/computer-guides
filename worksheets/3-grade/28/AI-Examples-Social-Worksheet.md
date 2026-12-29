@@ -21,19 +21,21 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Artificial intelligence (AI)** tools may use patterns to predict labels or suggest words. Their outputs are not always correct.
+**What you will learn:** Some **artificial intelligence (AI)** tools learn from examples. They use patterns to make a prediction (a best guess), such as giving a picture a name. These guesses can be wrong. Check the picture and a source you can trust before using a guess as a fact.
 
 **Do this:**
 
-1. An app labels a photo as a butterfly. What should a learner do before using the label in a report?
+1. An app gives a picture the name butterfly. Write one check to do before saying that it really shows a butterfly.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 2 – Review evidence (about 5 minutes)
 
-A tool labels round objects as balls. It sees a photo of a round plate and labels it ball. A learner sees the rim and flat surface.
+A pretend tool gives round objects the name ball. It looks at a picture of a round, flat plate and guesses ball. The learner can see the edge of the plate and its flat middle. These clues are evidence (facts you can see or check).
 
 **Do this:**
 
@@ -41,43 +43,47 @@ A tool labels round objects as balls. It sees a photo of a round plate and label
 
 2. Explain why the prediction may be wrong.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 3 – Safe choices (about 5 minutes)
 
-Information used in AI tools should be appropriate for the purpose. Avoid uploading private details without a trusted adult's guidance.
+Use only information needed for a task. A tool that sorts shapes can use drawings, not pictures of real classmates. Keep home addresses, passwords and private photos out of AI tools. If a tool asks for private details, stop and ask a trusted adult.
 
 **Do this:**
 
-1. Choose a safer response.
+1. Circle one safer response in each row.
 
 | Situation | Circle one |
 | --- | --- |
-| Test a shape classifier | Use drawings / Upload class photos |
-| Tool requests home address | Stop and ask / Enter it |
+| Test a tool that sorts shapes | Use drawings / Upload class photos |
+| Tool requests home address | Stop and ask a trusted adult / Enter it |
 | Tool suggests a strange answer | Copy it / Check it with evidence |
 
 ---
 
 ## Part 4 – Varied examples (about 5 minutes)
 
-If a tool learned to identify apples from red apples only, it may make more mistakes on green or yellow apples.
+If a tool learned from pictures of red apples only, it might not know that green or yellow apples are also apples. Showing examples that look different can help it learn a better pattern.
 
 **Do this:**
 
-1. Choose two examples to add: A green apple · A yellow apple · Another red apple.
+1. Circle two examples to add: A green apple · A yellow apple · Another red apple.
 
 2. Why could varied examples help?
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 5 – Help others check (about 5 minutes)
 
-A person is preparing a classroom display about plants. A tool may suggest a wrong plant name.
+A student is making a class poster about plants. An AI tool may guess a wrong plant name. Compare details you can see, such as leaves or flowers, with a trusted book. If unsure, ask a teacher.
 
 **Do this:**
 
@@ -91,9 +97,11 @@ A person is preparing a classroom display about plants. A tool may suggest a wro
    +-------------------------------------------+
    ```
 
-2. Write one reason not to copy an AI answer blindly.
+2. Write one reason to check an AI answer before copying it.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -108,5 +116,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I explain a responsible response.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on AI Examples (Social). Central topic: AI Examples. Main technology area: AI examples and responsible choices.*

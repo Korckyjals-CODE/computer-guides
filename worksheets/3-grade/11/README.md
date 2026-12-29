@@ -1,34 +1,29 @@
-# Safe Use – Worksheets (Grade 3, Week 11)
+# Safe Use – Grade 3, Week 11
 
-## For the teacher
-
-- **Use:** Whenever the topic of safe use of technology fits your curriculum. Self-contained; not tied to a computer project.
-- **Format:** Offline, pen and paper (color pencils optional). About **25 minutes** per worksheet.
-- **Guidance:** Students can complete the activities on their own.
-- **Standalone value:** Each worksheet teaches on its own.
-
-## Files
-
-### Technical
-- **Safe-Use-Technical-Worksheet.html** / **.md**
-
-### Social
-- **Safe-Use-Social-Worksheet.html** / **.md**
+**Use:** Whenever the topic is taught, in two independent sessions. **Format:** Offline, pen and paper; about 25 minutes per worksheet. **Guidance:** Self-guided and self-contained, not tied to a computer project. Print on Letter paper without browser headers or footers.
 
 ## Learning objectives
 
 ### Technical
-- Explain what **safe use** means for a device.
-- Practice safe sitting and handling habits.
-- Keep **passwords** private and log out on shared computers.
-- Pause and ask before clicking odd pop-ups or links.
-- Show three safe-use steps in a drawing or list.
+- I can explain what **safe use** means for a device.
+- I know safe ways to **sit** and hold a device.
+- I know a **password** should stay private and I should log out.
+- I can pause and ask before clicking odd pop-ups or links.
+- I can show three safe-use steps in a drawing or list.
 
 ### Social
-- Take **fair turns** with shared devices.
-- Choose **kind** words and ask before sharing photos.
-- **Tell a trusted adult** about spills, cracks, or scary messages.
-- Name actions that help or hurt the group.
-- Create a short class safe-use sign.
+- I know safe use includes **fair turns** with shared devices.
+- I can choose **kind** words and ask before sharing photos.
+- I know to **tell a trusted adult** about spills, cracks, or scary messages.
+- I can name actions that help or hurt the group.
+- I can make a short safe-use sign for the class.
 
-- **Safe-Use-Technical-Worksheet.pdf** — Printable PDF.
+## Files
+
+HTML: browser printing; MD: editable source text; technical PDF: print-ready Letter format.
+
+- `Safe-Use-Social-Worksheet.html`
+- `Safe-Use-Social-Worksheet.md`
+- `Safe-Use-Technical-Worksheet.html`
+- `Safe-Use-Technical-Worksheet.md`
+- `Safe-Use-Technical-Worksheet.pdf`

@@ -16,7 +16,7 @@
 - I can notice a repeated behavior.
 - I can avoid unfair conclusions.
 - I can suggest a better routine.
-- I can draw a habit plan.
+- I can plan a fair repeating turn pattern.
 
 ## Files
 

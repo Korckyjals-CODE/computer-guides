@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>AI Examples: Social Worksheet – 3</title><style>:root{--theme:#6c3483;--tint:#ebe4ee}
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>AI Examples: Social Worksheet – 3</title><style>
+:root {--theme:#6c3483;--tint:#ebe4ee}
 * {box-sizing:border-box}
 body {font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;max-width:700px;margin:0 auto;padding:1rem 1.5rem;color:#1a1a1a;line-height:1.5;background:#fff}
 h1 {font-size:1.5rem;color:var(--theme);border-bottom:3px solid var(--theme);padding-bottom:.25rem;margin:0 0 .4rem}
@@ -8,39 +9,56 @@ h2 {font-size:1.1rem;color:var(--theme);margin:1rem 0 .45rem}
 .time {font-size:.85rem;font-weight:normal;color:#666}
 .intro-box {background:var(--tint);border-left:4px solid var(--theme);padding:.55rem .85rem;margin:.7rem 0}
 .intro-box ul {margin:.25rem 0 0 1.1rem;padding:0}
-.part {page-break-inside:avoid;break-inside:avoid}
+.part {break-inside:avoid;page-break-inside:avoid}
 p {margin:.35rem 0 .6rem}
 ol {margin:.3rem 0 .6rem;padding-left:1.5rem}
 ol li {margin:.35rem 0 .55rem}
-table {width:100%;border-collapse:collapse;margin:.55rem 0;font-size:.95rem;page-break-inside:avoid;break-inside:avoid}
-th,td {border:1px solid #bbb;padding:.4rem .55rem;text-align:left;vertical-align:top}
+table {width:100%;border-collapse:collapse;table-layout:fixed;margin:.55rem 0;font-size:.95rem;break-inside:avoid;page-break-inside:avoid}
+th,td {border:1px solid #888;padding:.4rem .5rem;text-align:left;vertical-align:top;overflow-wrap:anywhere}
 th {background:var(--tint)}
-td:has(.fill-line) {min-width:6rem}
-.fill-line {display:block;border-bottom:1px solid #999;min-height:1.65em;margin:.25rem 0}
-.sketch-box {border:2px solid #999;min-height:225px;margin:.5rem 0;background:#fafafa}
-.mini-sketch {min-height:78px;}
-.scenario-box {border-left:3px solid var(--theme);background:#f5f5f5;padding:.45rem .8rem;margin:.55rem 0}
-.student-info {display:grid;grid-template-columns:auto 1fr;gap:.15rem 1rem;align-items:baseline;margin:.65rem 0;padding:.5rem .8rem;background:#f5f5f5;border-radius:4px;font-size:.95rem}
+.choice-table th:first-child {width:46%}
+.option {display:block;margin:0 0 .2rem}
+.pixel-grid td {height:2.25em}
+.pixel-grid td:first-child,.pixel-grid th {text-align:center}
+.fill-line {display:block;border-bottom:1px solid #777;min-height:1.65em;margin:.18rem 0}
+table .fill-line {min-height:1.5em;margin:.05rem 0}
+.sketch-box,.panel {border:2px solid #777;background:#fafafa}
+.sketch-box {min-height:155px;margin:.5rem 0}
+.mini-sketch {min-height:76px}
+.large-sketch {min-height:185px}
+.panels {display:grid;gap:.45rem;margin:.45rem 0;break-inside:avoid}
+.panels-2 {grid-template-columns:repeat(2,minmax(0,1fr))}
+.panels-3 {grid-template-columns:repeat(3,minmax(0,1fr))}
+.panels-4 {grid-template-columns:repeat(4,minmax(0,1fr))}
+.panels-5 {grid-template-columns:repeat(5,minmax(0,1fr))}
+.panel {min-height:135px}
+.student-info {display:grid;grid-template-columns:auto minmax(0,1fr);gap:.15rem 1rem;align-items:baseline;margin:.65rem 0;padding:.5rem .8rem;background:#f5f5f5;border-radius:4px;font-size:.95rem}
 .student-info .fill-line {margin:0;min-height:1.3em}
 .checklist {list-style:none;padding-left:0;margin:.35rem 0}
-.checklist li {margin:.35rem 0}
-.footer {margin-top:.9rem;font-size:.8rem;color:#666;page-break-before:avoid;break-before:avoid}
+.checklist li {display:flex;align-items:flex-start;gap:.45rem;margin:.35rem 0}
+.box {display:inline-block;width:1em;height:1em;min-width:1em;border:1.5px solid #333;margin-top:.22em}
+.footer {margin-top:.9rem;font-size:.8rem;color:#555;break-before:avoid;page-break-before:avoid}
 .sheet {margin:0 auto}
-.picto-row {display:flex;gap:.6rem;margin:.5rem 0;align-items:stretch;break-inside:avoid}
-.choice {flex:1;min-width:0;border:2px solid #aaa;border-radius:6px;text-align:center;padding:.4rem .25rem;background:white}
-.choice svg {width:72px;height:72px;stroke:var(--theme);fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
-.choice .label {display:block;font-weight:600;font-size:1rem}
-.big-circle {display:inline-block;width:1.2em;height:1.2em;border:2px solid var(--theme);border-radius:50%;vertical-align:middle}
-.adapted .sketch-box {min-height:230px}
-.adapted h2 {margin:.7rem 0 .4rem}
+@media screen and (max-width:450px) {.panels-3,.panels-4,.panels-5{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @page {size:letter;margin:.5in}
-@media print {body{padding:.5rem} .sheet:first-child{line-height:1.38} .sheet:first-child h2{margin:.65rem 0 .35rem} .sheet:first-child .subtitle{margin-bottom:.4rem} .sheet:first-child .student-info{padding:.35rem .6rem;margin:.4rem 0} .sheet:first-child .intro-box{padding:.4rem .65rem;margin:.45rem 0} .sheet:first-child p{margin:.25rem 0 .45rem} .sheet:first-child ol{margin:.2rem 0 .35rem} .sheet:first-child ol li{margin:.2rem 0 .35rem} .sheet:first-child .fill-line{min-height:1.35em;margin:.12rem 0} .sheet:first-child th,.sheet:first-child td{padding:.28rem .45rem} .sheet:first-child table{margin:.35rem 0} .sheet:not(:last-child){break-after:page;page-break-after:always} h2{break-after:avoid;page-break-after:avoid} .intro-box,table,.part,.scenario-box,.sketch-box,.checklist-wrapper,.picto-row{break-inside:avoid;page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
-.medium-sketch{min-height:136px}.medium-sketch{min-height:136px}.medium-sketch{min-height:136px}.medium-sketch{min-height:136px}.medium-sketch{min-height:136px}</style></head><body>
-<div class="sheet"><h1>AI Examples: Social Worksheet</h1><p class="subtitle"><strong>Grade 3 · Worksheet · About 25 minutes</strong><br>Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.</p><div class="student-info"><strong>Name:</strong><span class="fill-line"></span><strong>Grade/Section:</strong><span class="fill-line"></span><strong>Date:</strong><span class="fill-line"></span></div><div class="intro-box"><strong>How to use this worksheet</strong><ul><li>Do the parts <strong>in order</strong> from top to bottom.</li><li>Each part has a <strong>time</strong> so you know how long to spend.</li><li>Read every instruction before you write. You can do this on your own.</li></ul></div><section class="part"><h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2><p><strong>What you will learn:</strong> <strong>Artificial intelligence (AI)</strong> tools may use patterns to predict labels or suggest words. Their outputs are not always correct.</p><p><strong>Do this:</strong></p><ol><li>An app labels a photo as a butterfly. What should a learner do before using the label in a report?<span class="fill-line"></span></li></ol></section>
-<section class="part"><h2>Part 2 – Review evidence <span class="time">(about 5 minutes)</span></h2><p>A tool labels round objects as balls. It sees a photo of a round plate and labels it ball. A learner sees the rim and flat surface.</p><p><strong>Do this:</strong></p><ol><li>Circle what to trust here: The label alone · The visible evidence.</li><li>Explain why the prediction may be wrong.<span class="fill-line"></span></li></ol></section>
-</div>
-<div class="sheet"><section class="part"><h2>Part 3 – Safe choices <span class="time">(about 5 minutes)</span></h2><p>Information used in AI tools should be appropriate for the purpose. Avoid uploading private details without a trusted adult&#x27;s guidance.</p><p><strong>Do this:</strong></p><ol><li>Choose a safer response.<table><thead><tr><th scope="col">Situation</th><th scope="col">Circle one</th></tr></thead><tbody><tr><td>Test a shape classifier</td><td>Use drawings / Upload class photos</td></tr><tr><td>Tool requests home address</td><td>Stop and ask / Enter it</td></tr><tr><td>Tool suggests a strange answer</td><td>Copy it / Check it with evidence</td></tr></tbody></table></li></ol></section>
-<section class="part"><h2>Part 4 – Varied examples <span class="time">(about 5 minutes)</span></h2><p>If a tool learned to identify apples from red apples only, it may make more mistakes on green or yellow apples.</p><p><strong>Do this:</strong></p><ol><li>Choose two examples to add: A green apple · A yellow apple · Another red apple.</li><li>Why could varied examples help?<span class="fill-line"></span></li></ol></section>
-</div>
-<div class="sheet"><section class="part"><h2>Part 5 – Help others check <span class="time">(about 5 minutes)</span></h2><p>A person is preparing a classroom display about plants. A tool may suggest a wrong plant name.</p><p><strong>Do this:</strong></p><ol><li>Design a two-step checking poster with pictures and text. Include looking at evidence and asking a trusted adult or checking a reliable source.<div class="sketch-box"></div></li><li>Write one reason not to copy an AI answer blindly.<span class="fill-line"></span></li></ol></section>
-<section class="part checklist-wrapper"><h2>Part 6 – Check what you learned <span class="time">(about 2 minutes)</span></h2><p>Put a ✓ in the box when the statement is true for you.</p><ul class="checklist"><li>□ I recognize predictions.</li><li>□ I check labels against evidence.</li><li>□ I avoid sharing private details.</li><li>□ I choose varied examples.</li><li>□ I explain a responsible response.</li></ul><p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p><p class="footer">Worksheet on AI Examples (Social). Central topic: AI Examples. Main technology area: AI examples and responsible choices.</p></section></div></body></html>
+@media print {
+body {padding:.35rem .5rem;line-height:1.38} h2{margin:.6rem 0 .35rem}
+.subtitle{margin-bottom:.4rem} .student-info{padding:.35rem .6rem;margin:.4rem 0}
+.intro-box{padding:.4rem .65rem;margin:.45rem 0} p{margin:.25rem 0 .45rem}
+ol{margin:.2rem 0 .35rem} ol li{margin:.2rem 0 .35rem}
+th,td{padding:.26rem .4rem} table{margin:.35rem 0}
+.fill-line{min-height:1.65em;margin:.12rem 0} table .fill-line{min-height:1.5em;margin:.05rem 0}
+.sheet:first-child{line-height:1.30}
+.sheet:first-child .intro-box{padding:.25rem .6rem;margin:.3rem 0}
+.sheet:first-child .student-info{padding:.25rem .6rem;margin:.3rem 0}
+.sheet:first-child .fill-line{min-height:1.5em;margin:.08rem 0}
+.sheet:first-child .student-info .fill-line{min-height:1.2em;margin:0}
+.sheet:not(:last-child){break-after:page;page-break-after:always}
+h2{break-after:avoid;page-break-after:avoid}
+.intro-box,table,.part,.sketch-box,.panels,.checklist-wrapper{break-inside:avoid;page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style></head><body>
+<div class="sheet"><h1>AI Examples: Social Worksheet</h1><p class="subtitle"><strong>Grade 3 · Worksheet · About 25 minutes</strong><br>Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.</p><div class="student-info"><strong>Name:</strong><span class="fill-line"></span><strong>Grade/Section:</strong><span class="fill-line"></span><strong>Date:</strong><span class="fill-line"></span></div><div class="intro-box"><strong>How to use this worksheet</strong><ul><li>Do the parts <strong>in order</strong> from top to bottom.</li><li>Each part has a <strong>time</strong> so you know how long to spend.</li><li>Read every instruction before you write. You can do this on your own.</li></ul></div><section class="part"><h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2><p><strong>What you will learn:</strong> Some <strong>artificial intelligence (AI)</strong> tools learn from examples. They use patterns to make a prediction (a best guess), such as giving a picture a name. These guesses can be wrong. Check the picture and a source you can trust before using a guess as a fact.</p><p><strong>Do this:</strong></p><ol><li>An app gives a picture the name butterfly. Write one check to do before saying that it really shows a butterfly.<span class="fill-line"></span><span class="fill-line"></span></li></ol></section><section class="part"><h2>Part 2 – Review evidence <span class="time">(about 5 minutes)</span></h2><p>A pretend tool gives round objects the name ball. It looks at a picture of a round, flat plate and guesses ball. The learner can see the edge of the plate and its flat middle. These clues are evidence (facts you can see or check).</p><p><strong>Do this:</strong></p><ol><li>Circle what to trust here: The label alone · The visible evidence.</li><li>Explain why the prediction may be wrong.<span class="fill-line"></span><span class="fill-line"></span></li></ol></section></div>
+<div class="sheet"><section class="part"><h2>Part 3 – Safe choices <span class="time">(about 5 minutes)</span></h2><p>Use only information needed for a task. A tool that sorts shapes can use drawings, not pictures of real classmates. Keep home addresses, passwords and private photos out of AI tools. If a tool asks for private details, stop and ask a trusted adult.</p><p><strong>Do this:</strong></p><ol><li>Circle one safer response in each row.<table class="choice-table"><thead><tr><th scope="col">Situation</th><th scope="col">Circle one</th></tr></thead><tbody><tr><td>Test a tool that sorts shapes</td><td><span class="option">Use drawings</span><span class="option">Upload class photos</span></td></tr><tr><td>Tool requests home address</td><td><span class="option">Stop and ask a trusted adult</span><span class="option">Enter it</span></td></tr><tr><td>Tool suggests a strange answer</td><td><span class="option">Copy it</span><span class="option">Check it with evidence</span></td></tr></tbody></table></li></ol></section><section class="part"><h2>Part 4 – Varied examples <span class="time">(about 5 minutes)</span></h2><p>If a tool learned from pictures of red apples only, it might not know that green or yellow apples are also apples. Showing examples that look different can help it learn a better pattern.</p><p><strong>Do this:</strong></p><ol><li>Circle two examples to add: A green apple · A yellow apple · Another red apple.</li><li>Why could varied examples help?<span class="fill-line"></span><span class="fill-line"></span></li></ol></section></div>
+<div class="sheet"><section class="part"><h2>Part 5 – Help others check <span class="time">(about 5 minutes)</span></h2><p>A student is making a class poster about plants. An AI tool may guess a wrong plant name. Compare details you can see, such as leaves or flowers, with a trusted book. If unsure, ask a teacher.</p><p><strong>Do this:</strong></p><ol><li>Design a two-step checking poster with pictures and text. Include looking at evidence and asking a trusted adult or checking a reliable source.<div class="sketch-box large-sketch"></div></li><li>Write one reason to check an AI answer before copying it.<span class="fill-line"></span><span class="fill-line"></span></li></ol></section><section class="part checklist-wrapper"><h2>Part 6 – Check what you learned <span class="time">(about 2 minutes)</span></h2><p>Put a ✓ in the box when the statement is true for you.</p><ul class="checklist"><li><span class="box" aria-hidden="true"></span>I recognize predictions.</li><li><span class="box" aria-hidden="true"></span>I check labels against evidence.</li><li><span class="box" aria-hidden="true"></span>I avoid sharing private details.</li><li><span class="box" aria-hidden="true"></span>I choose varied examples.</li><li><span class="box" aria-hidden="true"></span>I explain a responsible response.</li></ul><p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p><p class="footer">Worksheet on AI Examples (Social). Central topic: AI Examples. Main technology area: AI examples and responsible choices.</p></section></div>
+</body></html>

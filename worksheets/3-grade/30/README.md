@@ -13,7 +13,7 @@
 
 ### Social
 - I identify risky sharing.
-- I know why consent matters.
+- I can explain why permission matters.
 - I recognize harmful messages.
 - I respond to pressure safely.
 - I help friends seek support.

@@ -47,7 +47,7 @@ Ask a person to explain their next step if you are unsure they understood. Repea
 
 **Do this:**
 
-1. Write a friendly question that checks understanding without giving blame.
+1. Write a friendly question that checks understanding without blaming anyone.
 
    _________________________
 
@@ -55,25 +55,34 @@ Ask a person to explain their next step if you are unsure they understood. Repea
 
 ## Part 4 – Offer choices (about 5 minutes)
 
-A person may prefer a picture or spoken explanation. Offering a suitable choice can help them participate.
+A person may prefer a picture or spoken explanation. Offering a suitable choice can help them participate. In a pretend drawing tool, click Open, select the saved drawing, then click Open again. You can describe those steps or sketch them.
 
 **Do this:**
 
-1. Suggest two ways to explain how to open a saved drawing: one with words and one with pictures.
+1. Write the steps to open a saved drawing. Then sketch the same steps with arrows between the pictures.
 
    _________________________
 
    _________________________
+
+   _________________________
+
+   ```
+   +-------------------------------------------+
+   |                                           |
+   |                                           |
+   +-------------------------------------------+
+   ```
 
 ---
 
 ## Part 5 – Write a group plan (about 5 minutes)
 
-A group plan should specify roles, order and a way to ask questions. Everyone deserves the chance to participate.
+A group plan should specify roles (who does which task), order and a way to ask questions. Everyone deserves a turn. A learner can ask what to do next if a step is unclear.
 
 **Do this:**
 
-1. Draw or write four steps for two friends making a paper poster. Include a turn change and a final check.
+1. Draw or write four steps for two friends making a paper poster. Include who does each task, a turn change, a kind question if a step is unclear, and a final check.
 
    ```
    +-------------------------------------------+
@@ -92,7 +101,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can explain a task without shouting.
 - [ ] I can use respectful action words.
 - [ ] I can check understanding.
-- [ ] I can offer help without taking over.
+- [ ] I can offer instructions in words or pictures.
 - [ ] I can write an inclusive group plan.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

@@ -5,7 +5,7 @@
 ## Learning objectives
 
 ### Technical
-- I define a role.
+- I identify a design responsibility.
 - I match responsibilities to project roles.
 - I trace a handoff.
 - I check a task result.

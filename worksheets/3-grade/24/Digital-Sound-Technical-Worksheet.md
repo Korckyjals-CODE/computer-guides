@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Digital sound** is sound represented by numbers so a device can store and process it. A microphone detects changes in sound. The recording device measures the signal and represents the measurements as digital values.
+**What you will learn:** **Digital sound** is sound stored as numbers. A **microphone** picks up sound from the air. The recording device takes many tiny measurements and stores them as numbers. A device can use these numbers to play back the sound.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Measure a sound (about 5 minutes)
 
-A recording can contain many measurements of a signal. We call each measurement a sample. In this simplified example, four samples have positive values 2, 5, 3 and 1.
+A sound recording has many measurements in time order. Each measurement is called a **sample**. In this pretend example, the sample numbers in time order are 2, 5, 3 and 1. Real recordings contain many more samples and can use different kinds of numbers.
 
 **Do this:**
 
@@ -52,19 +52,18 @@ A recording can contain many measurements of a signal. We call each measurement 
 
 ## Part 3 – Draw sample values (about 5 minutes)
 
-A simple bar chart can show measurements with different heights. A larger positive value in this example represents a larger measured signal at that instant.
+A **bar chart** uses bars of different heights to show numbers. In a new pretend recording, the sample numbers are 1, 4, 2 and 3. Use one square for each unit in these sample numbers. A bar of 4 squares shows the number 4.
 
 **Do this:**
 
-1. Draw four bars for the sample values 1, 4, 2 and 3. Label the bars 1 to 4.
+1. Shade squares from the bottom of each column in the grid below. For sample 1 shade 1 square, sample 2 shade 4, sample 3 shade 2, and sample 4 shade 3.
 
-   ```
-   +-------------------------------------------+
-   |                                           |
-   |                                           |
-   |                                           |
-   +-------------------------------------------+
-   ```
+   | Height | 1 | 2 | 3 | 4 |
+   | --- | --- | --- | --- | --- |
+   | 4 | _____ | _____ | _____ | _____ |
+   | 3 | _____ | _____ | _____ | _____ |
+   | 2 | _____ | _____ | _____ | _____ |
+   | 1 | _____ | _____ | _____ | _____ |
 
 2. Circle the highest bar in your drawing.
 
@@ -72,7 +71,7 @@ A simple bar chart can show measurements with different heights. A larger positi
 
 ## Part 4 – Store a sequence (about 5 minutes)
 
-A file can keep sample values in order. Changing the order changes the represented signal. More samples may require more storage.
+A sound file stores sample numbers in time order. Changing their order changes the sound represented. To count samples in several seconds, add the same number for each second.
 
 **Do this:**
 
@@ -86,11 +85,11 @@ A file can keep sample values in order. Changing the order changes the represent
 
 ## Part 5 – Trace recording and playback (about 5 minutes)
 
-A recording system uses a microphone, a device that measures and stores digital values, and a speaker that plays the reconstructed sound.
+A microphone picks up sound from the air and sends a signal to a recording device. The device measures the signal many times and stores the sample numbers in a digital file. During playback, the device reads those numbers and a speaker makes sound in the air.
 
 **Do this:**
 
-1. Draw three boxes for these stages and connect them in order. Label the microphone, digital file and speaker.
+1. Draw three boxes: Microphone, Device with sound file, and Speaker. Draw arrows to show sound recorded first and played back later.
 
    ```
    +-------------------------------------------+
@@ -100,9 +99,11 @@ A recording system uses a microphone, a device that measures and stores digital 
    +-------------------------------------------+
    ```
 
-2. Think: why is checking that the file plays important?
+2. Write why checking that the file plays is important.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -117,5 +118,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can draw a recording path.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Digital Sound (Technical). Central topic: Digital Sound. Main technology area: Digital representation of sound.*

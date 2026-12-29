@@ -21,11 +21,11 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** The Internet connects networks so devices can exchange information. An online **service** offers a way to do something, such as searching for information or sending a message.
+**What you will learn:** The **Internet** connects many groups of devices, called networks, so they can send and receive information. An online **service** helps people do a task, such as searching for facts or sending messages.
 
 **Do this:**
 
-1. Match the goal to search or messaging: find a planet fact; send a note to a teacher.
+1. Write Search or Messaging for each goal, in order: (1) Find a planet fact. (2) Send a note to a teacher.
 
    _________________________
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Choose the right service (about 5 minutes)
 
-A web search helps locate pages; email delivers messages; a video call exchanges sound and images in both directions.
+A **web search** helps you find pages about a topic. **Email** sends written messages to an address. A **video call** lets people talk and see each other live.
 
 **Do this:**
 
@@ -49,21 +49,25 @@ A web search helps locate pages; email delivers messages; a video call exchanges
 
 2. Explain one difference between email and video calls.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 3 – Send and receive (about 5 minutes)
 
-A device can request information and receive a response. For example, a browser requests a page and receives its content.
+A **browser** is an app that opens web pages. It sends a **request** (asks for a page) to a web **server**, a computer that provides pages. The server sends the page back as a **response**.
 
 **Do this:**
 
-1. A browser sends a request to a web server; the server replies with page content. Identify the sender of each message.
+1. Write who sends each message: the request and the response.
 
-   _________________________
+   ________________________________________________________
 
-2. Draw arrows showing request and response.
+   ________________________________________________________
+
+2. Draw two boxes named Browser and Server. Add an arrow for each message. Label the arrows Request and Response.
 
    ```
    +-------------------------------------------+
@@ -75,15 +79,15 @@ A device can request information and receive a response. For example, a browser 
 
 ## Part 4 – Online or offline (about 5 minutes)
 
-A saved drawing can be opened without Internet. Sending it to a distant device needs a working connection or waiting until one returns.
+**Online** means connected to the Internet. **Offline** means not connected. A drawing saved on your own device can open offline. Getting a new web page or sending an online message needs an Internet connection. You can write a message offline, but it cannot go to the recipient until the connection returns.
 
 **Do this:**
 
-1. Classify each: open a saved file, request a new web page, draw on paper, send a message.
+1. Write Yes or No for each task. Does it need an Internet connection?
 
    | Task | Internet needed? |
    | --- | --- |
-   | Open saved file | _____ |
+   | Open a file saved on your device | _____ |
    | Request new page | _____ |
    | Draw on paper | _____ |
    | Send online message | _____ |
@@ -92,11 +96,11 @@ A saved drawing can be opened without Internet. Sending it to a distant device n
 
 ## Part 5 – Plan useful actions (about 5 minutes)
 
-Choose a service that fits the goal and explain how information moves.
+A browser can request a picture from a website and receive it. An email service can send a written question to a teacher. A saved drawing stays on the device even when the Internet is off.
 
 **Do this:**
 
-1. Draw a fictional student requesting a plant picture from a website, then sending a question to a teacher. Label the service and arrows.
+1. Draw two simple scenes for a made-up student: a browser asks a website for a plant picture and receives it; an email goes from the student to a teacher. Label the services and use arrows to show the direction of each message.
 
    ```
    +-------------------------------------------+

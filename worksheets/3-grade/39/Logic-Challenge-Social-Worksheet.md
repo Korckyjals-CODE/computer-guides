@@ -33,13 +33,15 @@
 
 ## Part 2 – Fair puzzle rules (about 5 minutes)
 
-A fictional group plays a number puzzle. Each learner must add 2 to the starting number. Everyone should see the same rule and have a chance to solve it.
+A fictional group plays a number puzzle. Each learner must find the next number by adding 2. Example: start at 1, add 2, get 3. Everyone should see the same rule and have a chance to solve it.
 
 **Do this:**
 
 1. Circle the fair action: Change one person's rule secretly · Give every learner the same rule.
 
-2. Explain why a shared rule helps.
+2. Use the same rule for two fictional players starting at 4. Write their results and explain why the shared rule is fair.
+
+   _________________________
 
    _________________________
 
@@ -63,7 +65,7 @@ A hint helps someone understand the steps without giving the answer. A learner m
 
 ## Part 4 – Respect different methods (about 5 minutes)
 
-One learner uses a number line and another counts mentally. Both may be valid if they follow the rule and reach the same result.
+To add 2 to 3, one learner counts “4, 5”, another jumps two spaces on a number line. Both get 5 and follow the same rule.
 
 **Do this:**
 
@@ -75,11 +77,13 @@ One learner uses a number line and another counts mentally. Both may be valid if
 
    _________________________
 
+   _________________________
+
 ---
 
 ## Part 5 – Make a fair challenge (about 5 minutes)
 
-Make a fictional paper logic challenge using the rule add 2. Include a starting number, three steps, and a helpful hint about counting. Do not give the final answer on the puzzle card.
+Make a fictional paper logic challenge using the rule add 2. Include a starting number and three blank spaces for the next three numbers. Add a hint about counting. Do not write the answers on the puzzle card.
 
 **Do this:**
 
@@ -93,7 +97,9 @@ Make a fictional paper logic challenge using the rule add 2. Include a starting 
    +-------------------------------------------+
    ```
 
-2. Write one way to check their result without criticizing them.
+2. Write the three correct next numbers separately. Explain one kind way to check the solver's steps.
+
+   _________________________
 
    _________________________
 

@@ -1,5 +1,11 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Create Rules: Social Worksheet – 3</title><style>:root{--theme:#6c3483;--tint:#ebe4ee}
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Create Rules: Social Worksheet – 3</title>
+<style>
+:root {--theme:#6c3483;--tint:#ebe4ee}
 * {box-sizing:border-box}
 body {font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;max-width:700px;margin:0 auto;padding:1rem 1.5rem;color:#1a1a1a;line-height:1.5;background:#fff}
 h1 {font-size:1.5rem;color:var(--theme);border-bottom:3px solid var(--theme);padding-bottom:.25rem;margin:0 0 .4rem}
@@ -12,36 +18,136 @@ h2 {font-size:1.1rem;color:var(--theme);margin:1rem 0 .45rem}
 p {margin:.35rem 0 .6rem}
 ol {margin:.3rem 0 .6rem;padding-left:1.5rem}
 ol li {margin:.35rem 0 .55rem}
-table {width:100%;border-collapse:collapse;margin:.55rem 0;font-size:.95rem;page-break-inside:avoid;break-inside:avoid}
-th,td {border:1px solid #bbb;padding:.4rem .55rem;text-align:left;vertical-align:top}
+table {width:100%;border-collapse:collapse;table-layout:fixed;margin:.55rem 0;font-size:.95rem;page-break-inside:avoid;break-inside:avoid}
+th,td {border:1px solid #888;padding:.4rem .55rem;text-align:left;vertical-align:top;overflow-wrap:break-word}
 th {background:var(--tint)}
-td:has(.fill-line) {min-width:6rem}
-.fill-line {display:block;border-bottom:1px solid #999;min-height:1.65em;margin:.25rem 0}
-.sketch-box {border:2px solid #999;min-height:225px;margin:.5rem 0;background:#fafafa}
-.mini-sketch {min-height:78px;}
+.choice-table th:first-child {width:48%}
+.choice-table span {display:block;margin:.12rem 0 .3rem}
+.test-table th:first-child {width:43%}
+.fill-line {display:block;border-bottom:1px solid #777;min-height:1.75em;margin:.25rem 0}
+.test-table .fill-line {margin:.08rem 0;min-height:1.65em}
+.sketch-box {border:2px solid #777;min-height:155px;margin:.5rem 0;background:#fafafa}
 .scenario-box {border-left:3px solid var(--theme);background:#f5f5f5;padding:.45rem .8rem;margin:.55rem 0}
-.student-info {display:grid;grid-template-columns:auto 1fr;gap:.15rem 1rem;align-items:baseline;margin:.65rem 0;padding:.5rem .8rem;background:#f5f5f5;border-radius:4px;font-size:.95rem}
+.scenario-box p {margin:.25rem 0}
+.scenario-box ul {margin:.25rem 0 .25rem 1.2rem;padding:0}
+.student-info {display:grid;grid-template-columns:auto minmax(0,1fr);gap:.15rem 1rem;align-items:baseline;margin:.65rem 0;padding:.5rem .8rem;background:#f5f5f5;border-radius:4px;font-size:.95rem}
 .student-info .fill-line {margin:0;min-height:1.3em}
 .checklist {list-style:none;padding-left:0;margin:.35rem 0}
-.checklist li {margin:.35rem 0}
-.footer {margin-top:.9rem;font-size:.8rem;color:#666;page-break-before:avoid;break-before:avoid}
+.checklist li {display:flex;align-items:flex-start;gap:.45rem;margin:.35rem 0}
+.box {display:inline-block;width:1em;height:1em;min-width:1em;border:1.5px solid #333;margin-top:.22em}
+.footer {margin-top:.9rem;font-size:.8rem;color:#555;page-break-before:avoid;break-before:avoid}
 .sheet {margin:0 auto}
-.picto-row {display:flex;gap:.6rem;margin:.5rem 0;align-items:stretch;break-inside:avoid}
-.choice {flex:1;min-width:0;border:2px solid #aaa;border-radius:6px;text-align:center;padding:.4rem .25rem;background:white}
-.choice svg {width:72px;height:72px;stroke:var(--theme);fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
-.choice .label {display:block;font-weight:600;font-size:1rem}
-.big-circle {display:inline-block;width:1.2em;height:1.2em;border:2px solid var(--theme);border-radius:50%;vertical-align:middle}
-.adapted .sketch-box {min-height:230px}
-.adapted h2 {margin:.7rem 0 .4rem}
 @page {size:letter;margin:.5in}
-@media print {body{padding:.5rem} .sheet:first-child{line-height:1.38} .sheet:first-child h2{margin:.65rem 0 .35rem} .sheet:first-child .subtitle{margin-bottom:.4rem} .sheet:first-child .student-info{padding:.35rem .6rem;margin:.4rem 0} .sheet:first-child .intro-box{padding:.4rem .65rem;margin:.45rem 0} .sheet:first-child p{margin:.25rem 0 .45rem} .sheet:first-child ol{margin:.2rem 0 .35rem} .sheet:first-child ol li{margin:.2rem 0 .35rem} .sheet:first-child .fill-line{min-height:1.35em;margin:.12rem 0} .sheet:first-child th,.sheet:first-child td{padding:.28rem .45rem} .sheet:first-child table{margin:.35rem 0} .sheet:not(:last-child){break-after:page;page-break-after:always} h2{break-after:avoid;page-break-after:avoid} .intro-box,table,.part,.scenario-box,.sketch-box,.checklist-wrapper,.picto-row{break-inside:avoid;page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
-</style></head><body>
-<div class="sheet"><h1>Create Rules: Social Worksheet</h1><p class="subtitle"><strong>Grade 3 · Worksheet · About 25 minutes</strong><br>Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.</p><div class="student-info"><strong>Name:</strong><span class="fill-line"></span><strong>Grade/Section:</strong><span class="fill-line"></span><strong>Date:</strong><span class="fill-line"></span></div><div class="intro-box"><strong>How to use this worksheet</strong><ul><li>Do the parts <strong>in order</strong> from top to bottom.</li><li>Each part has a <strong>time</strong> so you know how long to spend.</li><li>Read every instruction before you write. You can do this on your own.</li></ul></div><section class="part"><h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2><p><strong>What you will learn:</strong> A rule for sharing technology should have a clear purpose. People are more likely to follow it when it is understandable, safe and fair.</p><p><strong>Do this:</strong></p><ol><li>Circle a good purpose: Keep files safe · Give one student all the turns.</li><li>Name a shared device that needs rules.<span class="fill-line"></span></li></ol></section>
-<section class="part"><h2>Part 2 – Include different needs <span class="time">(about 5 minutes)</span></h2><p>A fair rule gives people a chance to participate. One person may need more time or help. Fair does not always mean every person needs exactly the same support.</p><p><strong>Do this:</strong></p><ol><li>Choose the fair response.<table><thead><tr><th scope="col">Situation</th><th scope="col">Choice</th></tr></thead><tbody><tr><td>A student needs help reading</td><td>Ignore them · Offer help</td></tr><tr><td>One device is free</td><td>Take turns · Let one use it all day</td></tr><tr><td>A student needs larger text</td><td>Make text bigger · Remove their turn</td></tr></tbody></table></li></ol></section>
+@media print {
+  .sheet:first-child {line-height:1.3}
+  .sheet:first-child .intro-box {padding:.3rem .6rem;margin:.35rem 0}
+  .sheet:first-child .student-info {padding:.25rem .6rem;margin:.3rem 0}
+  .sheet:first-child .fill-line {min-height:1.5em;margin:.08rem 0}
+  .sheet:first-child .student-info .fill-line {min-height:1.2em;margin:0}
+  .sheet:first-child .choice-table span {margin:0 0 .15rem}
+  body {padding:.35rem .5rem;line-height:1.38}
+  h2 {margin:.6rem 0 .35rem}
+  .subtitle {margin-bottom:.4rem}
+  .student-info {padding:.35rem .6rem;margin:.4rem 0}
+  .intro-box {padding:.4rem .65rem;margin:.45rem 0}
+  p {margin:.25rem 0 .45rem}
+  ol {margin:.2rem 0 .35rem}
+  ol li {margin:.2rem 0 .35rem}
+  th,td {padding:.28rem .45rem}
+  table {margin:.35rem 0}
+  .fill-line {min-height:1.75em;margin:.12rem 0}
+  .test-table .fill-line {min-height:1.65em;margin:.08rem 0}
+  .sheet:not(:last-child) {break-after:page;page-break-after:always}
+  h2 {break-after:avoid;page-break-after:avoid}
+  .intro-box,table,.part,.scenario-box,.sketch-box,.checklist-wrapper {break-inside:avoid;page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<div class="sheet">
+<h1>Create Rules: Social Worksheet</h1>
+<p class="subtitle"><strong>Grade 3 · Worksheet · About 25 minutes</strong><br>Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.</p>
+<div class="student-info"><strong>Name:</strong><span class="fill-line"></span><strong>Grade/Section:</strong><span class="fill-line"></span><strong>Date:</strong><span class="fill-line"></span></div>
+<div class="intro-box"><strong>How to use this worksheet</strong><ul><li>Do the parts <strong>in order</strong> from top to bottom.</li><li>Each part has a <strong>time</strong> so you know how long to spend.</li><li>Read every instruction before you write. You can do this on your own.</li></ul></div>
+<section class="part">
+<h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2>
+<p><strong>What you will learn:</strong> A <strong>rule</strong> tells people what to do. A good rule for sharing a device (like a computer or tablet) keeps people and work safe and gives everyone a chance. You will make, test and improve rules.</p>
+<p><strong>Do this:</strong></p>
+<ol><li>Circle a good reason for a rule: Keep work safe · Make it hard for others to use a device.</li><li>Name one device that people in a class might share.<span class="fill-line"></span></li></ol>
+</section>
+<section class="part">
+<h2>Part 2 – Make fair rules <span class="time">(about 4 minutes)</span></h2>
+<p>A <strong>fair rule</strong> gives everyone a chance. Some people need different help to get that chance. A rule can allow extra help while keeping a turn for everyone.</p>
+<p><strong>Do this:</strong></p>
+<ol>
+<li>Circle one choice in each row. Choose the one that gives both students a chance to finish.
+<table class="choice-table">
+<thead><tr><th scope="col">Situation</th><th scope="col">Choice</th></tr></thead>
+<tbody>
+<tr><td>Mia needs one more minute to finish. Dan is waiting. There is one extra minute available.</td><td><span>A. End Mia's turn now.</span><span>B. Give Mia the extra minute. Dan still gets his full turn.</span></td></tr>
+<tr><td>Sam cannot read the small letters. Lee is waiting for a turn.</td><td><span>A. Make the letters bigger for Sam. Lee still gets a turn.</span><span>B. Keep the small letters the same for both students.</span></td></tr>
+</tbody>
+</table>
+</li>
+<li>Write one short reason for your choice in Mia's case.<span class="fill-line"></span><span class="fill-line"></span></li>
+</ol>
+</section>
 </div>
-<div class="sheet"><section class="part"><h2>Part 3 – Write a privacy rule <span class="time">(about 5 minutes)</span></h2><p><strong>Privacy</strong> means keeping personal information safe. A group rule can explain what information may be shared and when permission is needed.</p><p><strong>Do this:</strong></p><ol><li>Write a rule for sharing a photo of a friend.<span class="fill-line"></span></li><li>Write a rule about passwords.<span class="fill-line"></span></li></ol></section>
-<section class="part"><h2>Part 4 – Test a rule with examples <span class="time">(about 5 minutes)</span></h2><p>Test a rule against real situations. If a rule says “ask before editing someone else&#x27;s work,” it should help whether the work is a picture or a story.</p><p><strong>Do this:</strong></p><ol><li>Decide what to do.<table><thead><tr><th scope="col">Situation</th><th scope="col">Action</th></tr></thead><tbody><tr><td>A friend left a drawing open</td><td><span class="fill-line"></span></td></tr><tr><td>You need a copy of a friend&#x27;s story</td><td><span class="fill-line"></span></td></tr><tr><td>Group file needs a change</td><td><span class="fill-line"></span></td></tr></tbody></table></li></ol></section>
+<div class="sheet">
+<section class="part">
+<h2>Part 3 – Write privacy rules <span class="time">(about 5 minutes)</span></h2>
+<p><strong>Privacy</strong> means keeping information about people safe. Get <strong>permission</strong> (a person says yes) before sharing a photo that shows them. If they say no, do not show or send the photo. Follow school rules about photos, too.</p>
+<p>A <strong>password</strong> is a secret word or code that protects your work on a device or in an app. Keep it secret from classmates. If a classmate forgets a password, ask a teacher for help instead of lending your own.</p>
+<p><strong>Do this:</strong></p>
+<ol>
+<li>Write a rule for sharing a photo that shows a friend. Include what to do if your friend says no.<span class="fill-line"></span><span class="fill-line"></span></li>
+<li>Write a rule to keep passwords safe when a classmate asks to use yours.<span class="fill-line"></span><span class="fill-line"></span></li>
+</ol>
+</section>
+<section class="part">
+<h2>Part 4 – Test a rule <span class="time">(about 6 minutes)</span></h2>
+<p>A <strong>file</strong> is saved work, like a drawing or story. To <strong>test</strong> a rule, use examples to see if the rule helps you decide what to do.</p>
+<div class="scenario-box"><p><strong>Rule to test:</strong> Ask the owner (the person the file belongs to) before you change a file. If a group made the file, ask all group members. Change it only if the owner or all group members say yes. Otherwise, leave it as it is.</p></div>
+<p><strong>Do this:</strong></p>
+<ol>
+<li>Write a short action and reason for each case. Use the rule above.
+<table class="test-table"><thead><tr><th scope="col">Situation</th><th scope="col">Action and reason</th></tr></thead><tbody>
+<tr><td>Ava leaves her drawing open. You want to add a star. She is away.</td><td><span class="fill-line"></span><span class="fill-line"></span><span class="fill-line"></span></td></tr>
+<tr><td>Ben asks you to fix one spelling mistake in his story. He says you may fix it.</td><td><span class="fill-line"></span><span class="fill-line"></span><span class="fill-line"></span></td></tr>
+<tr><td>Two students made a group poster. You want to change its title. One says yes; the other has not answered.</td><td><span class="fill-line"></span><span class="fill-line"></span><span class="fill-line"></span></td></tr>
+</tbody></table>
+</li>
+</ol>
+</section>
 </div>
-<div class="sheet"><section class="part"><h2>Part 5 – Revise together <span class="time">(about 5 minutes)</span></h2><p>A rule may need changing if it excludes someone. Ask for feedback and explain the new rule clearly.</p><p><strong>Do this:</strong></p><ol><li>Draw a rule card for a shared computer: one picture, one clear sentence, one example.<div class="sketch-box"></div></li><li>Discuss or think on your own: How would you know your rule is fair?<span class="fill-line"></span></li></ol></section>
-<section class="part checklist-wrapper"><h2>Part 6 – Check what you learned <span class="time">(about 2 minutes)</span></h2><p>Put a ✓ in the box when the statement is true for you.</p><ul class="checklist"><li>□ I can explain why a rule is useful.</li><li>□ I can include everyone.</li><li>□ I can make a privacy rule.</li><li>□ I can test a group rule.</li><li>□ I can improve a rule fairly.</li></ul><p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p><p class="footer">Worksheet on Create Rules (Social). Central topic: Create Rules. Main technology area: Digital citizenship and collaborative rule-making.</p></section></div>
-</body></html>
+<div class="sheet">
+<section class="part">
+<h2>Part 5 – Improve a rule <span class="time">(about 5 minutes)</span></h2>
+<p>Sometimes a rule does not meet people's needs. <strong>Feedback</strong> is a comment that helps you improve something. Read the two comments. Use them to <strong>revise</strong> (change for the better) the rule.</p>
+<div class="scenario-box"><p><strong>Old rule:</strong> Everyone must use small letters on the screen. Each person gets a five-minute turn.</p>
+<p><strong>Feedback:</strong></p>
+<ul><li>Kim: "The letters are too small for me to read."</li><li>Jo: "I need to know I will still get my five-minute turn."</li></ul>
+</div>
+<p><strong>Do this:</strong></p>
+<ol>
+<li>Write a new rule that solves Kim's problem and keeps Jo's turn.<span class="fill-line"></span><span class="fill-line"></span></li>
+<li>Draw a simple sign showing the new rule.<div class="sketch-box"></div></li>
+<li>Write a short sentence explaining how your new rule helps both students.<span class="fill-line"></span><span class="fill-line"></span></li>
+</ol>
+</section>
+<section class="part checklist-wrapper">
+<h2>Part 6 – Check what you learned <span class="time">(about 2 minutes)</span></h2>
+<p>Put a ✓ in the box when the statement is true for you.</p>
+<ul class="checklist">
+<li><span class="box" aria-hidden="true"></span>I can give a reason for a technology rule.</li>
+<li><span class="box" aria-hidden="true"></span>I can choose a fair way to share a device.</li>
+<li><span class="box" aria-hidden="true"></span>I can write rules to keep photos and passwords safe.</li>
+<li><span class="box" aria-hidden="true"></span>I can use a rule to decide when to change a file.</li>
+<li><span class="box" aria-hidden="true"></span>I can improve a rule using feedback from others.</li>
+</ul>
+<p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p>
+<p class="footer">Worksheet on Create Rules (Social). Central topic: Create Rules. Main technology area: Digital citizenship and collaborative rule-making.</p>
+</section>
+</div>
+</body>
+</html>

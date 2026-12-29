@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **password** protects access to an account. A long, unique password is harder for others to guess. Never use or write a real password in this activity.
+**What you will learn:** A **password** is a secret word or code that helps protect an **account** (your own place in a game or app). A long password that is hard to guess helps keep others out. Use a different password for each account. Never write a real or practice password on this sheet.
 
 **Do this:**
 
@@ -29,25 +29,27 @@
 
 2. Write what can happen if another person gets into an account.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 2 – Length and guessing (about 5 minutes)
 
-A password made from a series of unrelated words is often easier to remember and harder to guess than a short common word. A name or birthday is easy for someone who knows you to guess.
+A long password made from words chosen at random can be harder to guess than a short, common word. Random words do not go together in a usual saying. Names, birthdays and home addresses are easier to guess and may be known by others.
 
 **Do this:**
 
-1. Circle the stronger approach: A pet name with a number · Four or more unrelated words chosen privately.
+1. Circle the stronger approach: A pet name with a number · Several random words chosen privately.
 
-2. Underline the details not to use: Birth year · Random unrelated words · Home address.
+2. Underline two details not to use: Birth year · Random words · Home address.
 
 ---
 
 ## Part 3 – Use different passwords (about 5 minutes)
 
-If two accounts share a password and one password is exposed, the other account may also be at risk. Use unique passwords and ask a trusted adult for help managing them.
+If two accounts use the same password and someone finds it out, that person might try it on both accounts. Use different long passwords and ask a trusted adult for help keeping them safe.
 
 **Do this:**
 
@@ -58,13 +60,13 @@ If two accounts share a password and one password is exposed, the other account 
 | Same password for two games | _____ |
 | Different long passwords | _____ |
 | Password based on birthday | _____ |
-| Private password manager with adult guidance | _____ |
+| Ask a trusted adult for help keeping different passwords safe | _____ |
 
 ---
 
 ## Part 4 – A second check (about 5 minutes)
 
-**Two-step verification** adds another check, such as a code on a trusted device, after a password. Never give an unexpected verification code to another person.
+**Two-step verification** means a second check when signing in. After the password, the real app may ask for a secret code from a trusted device. Someone who only knows the password may not have that code. Never send a verification code to another person. If you did not expect a code, show the message to a trusted adult without sharing the code.
 
 **Do this:**
 
@@ -72,13 +74,15 @@ If two accounts share a password and one password is exposed, the other account 
 
 2. Explain why an extra check can help.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 5 – Plan account recovery (about 5 minutes)
 
-If you forget a password, use the official reset process with a trusted adult. Avoid unknown reset links. Never borrow someone else's account.
+If you forget a password, ask a trusted adult to help use the real app or website’s own reset option (its way to make a new password). Do not open unknown reset links or borrow someone else’s account.
 
 **Do this:**
 
@@ -94,7 +98,9 @@ If you forget a password, use the official reset process with a trusted adult. A
 
 2. Write one safe habit to remember.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -104,10 +110,12 @@ Put a ✓ in the box when the statement is true for you.
 
 - [ ] I explain what passwords protect.
 - [ ] I identify weak password habits.
-- [ ] I use unique long passwords.
+- [ ] I can identify the benefit of different long passwords.
 - [ ] I know what a second check does.
 - [ ] I plan safe account recovery.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Passwords (Technical). Central topic: Passwords. Main technology area: Account security.*

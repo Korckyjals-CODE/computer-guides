@@ -16,7 +16,7 @@
 - I choose designs that help people.
 - I respect differences.
 - I find ways to combine designs.
-- I explain helpful feedback.
+- I give kind, helpful feedback.
 
 ## Files
 

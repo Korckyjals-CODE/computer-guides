@@ -9,13 +9,13 @@
 - I can specify the object.
 - I can put instructions in order.
 - I can test instructions.
-- I can rewrite an unclear procedure.
+- I can write and check a clear procedure.
 
 ### Social
 - I can explain a task without shouting.
 - I can use respectful action words.
 - I can check understanding.
-- I can offer help without taking over.
+- I can offer instructions in words or pictures.
 - I can write an inclusive group plan.
 
 ## Files

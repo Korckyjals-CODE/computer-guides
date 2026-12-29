@@ -52,7 +52,7 @@ The cheapest listed item may not have the cheapest total when delivery is added.
 
 ## Part 3 – Avoid pressure (about 5 minutes)
 
-A message such as “Buy now or lose the offer!” may try to rush someone. Do not use unfamiliar links. A trusted adult can check independently.
+A message such as “Buy now or lose the offer!” may try to rush someone. A **checkout link** opens a page for paying or ordering. Do not use unfamiliar links. A trusted adult can open the trusted shop separately and check.
 
 **Do this:**
 
@@ -68,7 +68,7 @@ A message such as “Buy now or lose the offer!” may try to rush someone. Do n
 
 ## Part 4 – Private information (about 5 minutes)
 
-Payment details are private. Do not write real details in a worksheet, chat, or message. A trusted adult handles approved purchases using the intended checkout.
+**Payment details**, such as bank card numbers and codes, are private. Do not write real details in a worksheet, chat, or message. A trusted adult handles approved purchases using the intended checkout.
 
 **Do this:**
 
@@ -78,15 +78,17 @@ Payment details are private. Do not write real details in a worksheet, chat, or 
 
    _________________________
 
+   _________________________
+
 ---
 
 ## Part 5 – Think before buying (about 5 minutes)
 
-A fictional learner wants a digital drawing tool. One option is a free tool approved by the school; another has a $7 price and a recurring $2 fee each month. A trusted adult must decide any real purchase.
+A fictional learner wants a drawing tool. One school-approved tool costs $0. Another costs $7 to start plus a $2 fee each month, including the first month. That repeated fee is called **recurring**. A trusted adult must decide any real purchase.
 
 **Do this:**
 
-1. Draw a decision poster comparing the two fictional options. Include cost, permission and one way to avoid rushing.
+1. Draw a decision poster comparing the two options. Calculate each first-month cost. Add a permission reminder and one way to avoid rushing.
 
    ```
    +-------------------------------------------+
@@ -97,6 +99,8 @@ A fictional learner wants a digital drawing tool. One option is a free tool appr
    ```
 
 2. Write one question to ask a trusted adult.
+
+   _________________________
 
    _________________________
 

@@ -5,15 +5,15 @@
 ## Learning objectives
 
 ### Technical
-- I explain a guided project.
+- I identify the goal of a guided project.
 - I identify requirements.
 - I plan and organize elements.
 - I check design against criteria.
-- I complete a paper interface.
+- I complete and check a paper menu.
 
 ### Social
 - I understand a shared goal.
-- I recognize fair requirements.
+- I check project requirements.
 - I consider different learners.
 - I use respectful feedback.
 - I complete an inclusive sign.

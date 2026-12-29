@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **role** is a set of responsibilities in a team. In a technology project, designers plan, developers build, and testers check what works.
+**What you will learn:** A **role** is a set of responsibilities in a team. In a technology project, **designers** plan, **developers** build, and **testers** check what works. For example, a tester taps Start to see whether the game begins.
 
 **Do this:**
 
@@ -29,11 +29,13 @@
 
    _________________________
 
+   _________________________
+
 ---
 
 ## Part 2 – Roles in a project (about 5 minutes)
 
-A designer plans the interface. A developer builds it from instructions. A tester tries it and describes problems. A person may perform more than one role.
+A designer plans the **interface** (what people see and use on a screen). A developer builds it, often using **code** (instructions for a computer). A tester tries it and describes problems. A person may perform more than one role.
 
 **Do this:**
 
@@ -49,7 +51,7 @@ A designer plans the interface. A developer builds it from instructions. A teste
 
 ## Part 3 – Work together (about 5 minutes)
 
-A team makes a class schedule screen. Its members plan the layout, build it, and try it. Testing may lead to a new design.
+A team makes a class schedule screen. Its members plan the **layout** (where the parts go), build it, and try it. Testing may lead to a new design.
 
 **Do this:**
 
@@ -65,11 +67,13 @@ A team makes a class schedule screen. Its members plan the layout, build it, and
 
    _________________________
 
+   _________________________
+
 ---
 
 ## Part 4 – Check the result (about 5 minutes)
 
-A tester checks whether a result matches the expected behavior. A button labeled Books should show a list of books.
+A tester checks whether a result matches the expected behavior. A button labeled Books should show a list of books. Mark pass if the **observed result** (what happened) matches the **expected result** (what should happen); otherwise mark needs work.
 
 **Do this:**
 
@@ -85,11 +89,11 @@ A tester checks whether a result matches the expected behavior. A button labeled
 
 ## Part 5 – Plan your project (about 5 minutes)
 
-A library needs a screen to find books and ask for help. Each role contributes to the same goal.
+A library needs a screen with a Books button that shows a book list and a Help button that shows directions.
 
 **Do this:**
 
-1. Draw a screen and a small role plan. Show one design task, one development task, and one test task.
+1. Draw and label the two buttons. Beside the screen, write one task each for a designer, developer and tester.
 
    ```
    +-------------------------------------------+
@@ -99,7 +103,9 @@ A library needs a screen to find books and ask for help. Each role contributes t
    +-------------------------------------------+
    ```
 
-2. Write one expected result to check.
+2. Choose a button. Write what should happen when a tester taps it.
+
+   _________________________
 
    _________________________
 

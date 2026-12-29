@@ -21,59 +21,65 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Email can help people ask questions and share school work. We should respect the receiver and protect personal information. An email can be copied or forwarded.
+**What you will learn:** **Email** is a written message sent to another person’s email address. It can help people ask school questions and share work. A **recipient** is a person who gets the message. An email can be copied or **forwarded** (sent to another person), so think before you share it.
 
 **Do this:**
 
-1. Circle the helpful email: A clear school question · A cruel message.
+1. Circle the helpful email to a teacher about art homework: “Could you tell me what to draw?” · “Why did you give us work?”
 
 2. Name one reason to write to a teacher.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 2 – Be clear and respectful (about 5 minutes)
 
-A greeting, short explanation and polite closing help the reader. A subject such as Class question makes a message easier to find.
+Start with a **greeting** (a polite hello). Write why you are asking and finish with a polite closing. A **subject** is a short title, such as Class question, which helps the recipient know what the email is about.
 
 **Do this:**
 
-1. Circle the better choice.
+1. Circle the choice that greets your teacher, names the art topic, or thanks the teacher in each row.
 
    | Part | Option |
    | --- | --- |
-   | Greeting | Hey you! · Dear teacher |
-   | Subject | Art question · !!!!!!!!! |
-   | Closing | Thanks · Answer now |
+   | Greeting | Hi everyone · Dear teacher |
+   | Subject | Art question · Question |
+   | Closing | Thanks for your help · Answer when you have time |
 
 ---
 
 ## Part 3 – Check who needs it (about 5 minutes)
 
-Send email only to the people who need it. A recipient may not want a private message shared with others. Check permission before forwarding.
+Send email only to the people who need it. Ask for **permission** (the person says yes) before forwarding a private message. If the person says no, do not forward it. Check that each recipient’s address belongs to the right person.
 
 **Do this:**
 
-1. Circle the fair choice: Ask before forwarding · Forward a friend's private message.
+1. Mia gets a private note from a friend. Another student asks to see it. Circle the better action: Ask her friend and respect the answer · Forward the note without asking.
 
-2. Write one thing you should check about the recipients.
+2. Write one thing Mia should check about a recipient before she sends an email.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 4 – Unexpected messages (about 5 minutes)
 
-An unknown person may ask for a password or encourage you to open an unexpected file. Do not reply with private information or open the file. Ask a trusted adult.
+A **password** is a secret word or code that protects your work. An unexpected email might ask for it or tell you to open a file you were not expecting. Do not share your password, reply with private details or open the file. Show the message privately to a trusted adult.
 
 **Do this:**
 
-1. Circle the safe response: Open the unexpected file · Show the message to a trusted adult.
+1. An email from an unknown person says, “Open this file to get a prize.” Circle the safe response: Open the file · Show the message to a trusted adult.
 
-2. Discuss or think: why should a stranger not receive your password?
+2. Write why a stranger should not get your password.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -83,7 +89,7 @@ A respectful email explains its purpose without sharing unnecessary personal inf
 
 **Do this:**
 
-1. Draw a small email card and write a short question about a fictional school task, with greeting, subject and closing.
+1. Draw a small email card to a made-up teacher. Write a subject, a greeting, one school question and a polite closing. Do not enter a real email address.
 
    ```
    +-------------------------------------------+

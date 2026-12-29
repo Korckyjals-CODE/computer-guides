@@ -21,11 +21,13 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **guided project** gives a goal and a set of requirements to follow. A requirement is something the result must include. Today you will make a paper library menu.
+**What you will learn:** A **guided project** gives a goal and a set of **requirements** to follow. A requirement is something the result must include. Today you will make a paper library menu.
 
 **Do this:**
 
 1. Write the menu goal: help a learner find books and get help, in your own words.
+
+   _________________________
 
    _________________________
 
@@ -46,6 +48,8 @@ The fictional menu must have a title, a Books button and a Help button. Both but
 | Help button | _____ |
 
 2. What change is needed?
+
+   _________________________
 
    _________________________
 
@@ -70,7 +74,7 @@ A **layout** is the way parts are placed. A clear layout makes important items e
 
 ## Part 4 – Check the menu (about 5 minutes)
 
-A test compares a design with its requirements. The Books button should be easy to recognize and the Help button should be available.
+A test compares a design with its requirements. Mark pass if every requirement is met; otherwise mark needs change. The Books button should be easy to recognize and the Help button should be available.
 
 **Do this:**
 
@@ -100,7 +104,9 @@ Complete the menu so it meets all requirements. Use separate areas and clear lab
    +-------------------------------------------+
    ```
 
-2. Write one requirement you checked.
+2. Check your menu: clear title, separate labeled Books and Help buttons. Write one thing you fixed or explain why no fix was needed.
+
+   _________________________
 
    _________________________
 
@@ -110,11 +116,11 @@ Complete the menu so it meets all requirements. Use separate areas and clear lab
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I explain a guided project.
+- [ ] I identify the goal of a guided project.
 - [ ] I identify requirements.
 - [ ] I plan and organize elements.
 - [ ] I check design against criteria.
-- [ ] I complete a paper interface.
+- [ ] I complete and check a paper menu.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

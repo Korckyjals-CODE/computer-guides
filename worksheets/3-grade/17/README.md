@@ -1,40 +1,29 @@
-# Priorities – Worksheets (Grade 3, Week 17)
+# Priorities – Grade 3, Week 17
 
-## For the teacher
-
-- **Use:** Use these worksheets **whenever** the topic of priorities fits your curriculum. They are self-contained learning activities, not tied to a specific computer project.
-- **Format:** Students work **offline**, with **pen and paper** (and color pencils if you like). No computer or internet needed.
-- **Time:** About **25 minutes** per worksheet. Each part has a suggested time (roughly 3–6 minutes) so students can pace themselves.
-- **Guidance:** The text is written so that students can complete it **on their own**; no teacher guidance is required during the activity.
-- **Standalone value:** Each worksheet teaches on its own. No computer project is required; optional hands-on activities may complement them if you choose.
-
-## Files
-
-### Worksheet 1 – Technical
-
-- **Priorities-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Priorities-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
-- **Priorities-Technical-Worksheet.pdf** — Print-ready PDF (exported from the HTML).
-
-### Worksheet 2 – Social
-
-- **Priorities-Social-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Priorities-Social-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+**Use:** Whenever the topic is taught, in two independent sessions. **Format:** Offline, pen and paper; about 25 minutes per worksheet. **Guidance:** Self-guided and self-contained, not tied to a computer project. Print on Letter paper without browser headers or footers.
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
+- I know what a **priority** is.
+- I can tell **urgent** from can wait.
+- I can make a priority **list**.
+- I can do one task at a time.
+- I can draw a priority chart.
 
-- What a **priority** is
-- Tell **urgent** from can wait
-- Make a priority **list**
-- Do one task at a time
-- Draw a priority chart
+### Social
+- I consider people’s needs when choosing priorities.
+- I can compare tasks with different deadlines.
+- I make **fair** choices.
+- I can say **later** kindly.
+- I can plan fair turns with a shared device.
 
-### Social worksheet
+## Files
 
-- **people** are a priority
-- Help my **family**
-- Make **fair** choices
-- Say **later** kindly
-- Draw what matters to me
+HTML: browser printing; MD: editable source text; technical PDF: print-ready Letter format.
+
+- `Priorities-Social-Worksheet.html`
+- `Priorities-Social-Worksheet.md`
+- `Priorities-Technical-Worksheet.html`
+- `Priorities-Technical-Worksheet.md`
+- `Priorities-Technical-Worksheet.pdf`

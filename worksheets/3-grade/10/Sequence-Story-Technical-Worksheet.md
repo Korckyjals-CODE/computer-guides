@@ -21,11 +21,11 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **sequence** puts actions in a meaningful order. An event in a story can be represented as an instruction; changing the order can change the outcome.
+**What you will learn:** A **sequence** puts actions in a meaningful order. An event in a story can be represented as an instruction. In this pretend drawing app, open the existing file before editing, then save the changes.
 
 **Do this:**
 
-1. Circle a valid sequence: Open file, edit, save · Save a new file before opening or creating it.
+1. Circle a valid sequence in this app: Open existing file, edit, save changes · Edit and save changes before opening the file.
 
 2. Name a story with three events.
 
@@ -51,7 +51,7 @@ Imagine a robot story: start at position 0, move forward 2 spaces, then move for
 
 ## Part 3 – Find the missing step (about 5 minutes)
 
-A computer story needs every necessary action. To send a fictional drawing to a shared folder, create the drawing, save it, then check the folder.
+A sequence needs every necessary action. To put a fictional drawing in an approved shared folder, first create the drawing, then save it, then check the folder.
 
 **Do this:**
 
@@ -63,11 +63,15 @@ A computer story needs every necessary action. To send a fictional drawing to a 
    | Create the drawing | _____ |
    | Save it to the folder | _____ |
 
+2. A learner only creates the drawing, then checks the folder. Which step did they miss?
+
+   _________________________
+
 ---
 
 ## Part 4 – Check order (about 5 minutes)
 
-If a character tries to wear shoes before putting on socks, something may need to be changed. A computer task has similar order constraints.
+If a character tries to wear shoes before putting on socks, something may need to be changed. A computer task can have a similar constraint. In this pretend app, you must open the correct file before using Print.
 
 **Do this:**
 
@@ -81,11 +85,11 @@ If a character tries to wear shoes before putting on socks, something may need t
 
 ## Part 5 – Create a sequence diagram (about 5 minutes)
 
-A sequence diagram uses boxes and arrows to show actions. Make a story about a robot that reaches a flower by moving right and up.
+A sequence diagram uses boxes and arrows to show actions. Make a story about a robot in the bottom-left square of a two-by-two grid. A flower is in the top-right square. Move right one square, then up one square.
 
 **Do this:**
 
-1. Draw a start, two movements, a goal and arrows in order.
+1. Draw the two-by-two grid with start and flower, then draw arrows for the two moves in order.
 
    ```
    +-------------------------------------------+

@@ -100,7 +100,7 @@ After trying a plan, ask if all group members could take part. Change the plan i
    +-------------------------------------------+
    ```
 
-2. Discuss with a partner or reflect on your own: What question could you ask to see if your plan was fair?
+2. Write one question to check whether each person had a turn. Imagine one learner missed a turn; write one change to improve the plan.
 
    _________________________\
    _________________________
@@ -112,7 +112,7 @@ After trying a plan, ask if all group members could take part. Change the plan i
 Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can agree on a shared problem.
-- [ ] I can listen to different ideas.
+- [ ] I can explain why hearing different ideas helps.
 - [ ] I can choose a fair plan.
 - [ ] I can check whether people were included.
 - [ ] I can improve a group solution.

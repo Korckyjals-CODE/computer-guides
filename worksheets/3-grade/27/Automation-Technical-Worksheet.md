@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Automation** means a device or system performs a task according to rules without a person doing every step. A person may still set the rules and check the outcome. A **trigger** is the event or condition that starts an action.
+**What you will learn:** **Automation** means a device follows rules to do a task without a person doing every step. People set the rules and check results. A **trigger** is something that starts an action, such as a room becoming dark.
 
 **Do this:**
 
@@ -35,11 +35,11 @@
 
 ## Part 2 – Identify trigger and action (about 5 minutes)
 
-A fictional plant-watering model uses this rule: if a soil indicator says Dry, turn on the water. A second rule says if the indicator says Wet, turn the water off.
+A pretend plant-watering system uses a **sensor**, a device that checks something. Its sensor tells us if the soil is Dry or Wet. Rule 1: If Dry, turn water on. Rule 2: If Wet, turn water off.
 
 **Do this:**
 
-1. Read each triggering condition and write the action.
+1. Write the action for each sensor reading.
 
 | Condition | Action |
 | --- | --- |
@@ -54,7 +54,7 @@ A fictional plant-watering model uses this rule: if a soil indicator says Dry, t
 
 ## Part 3 – Follow a rule (about 5 minutes)
 
-An if–then rule links a condition to an action. In a simple light model, if the light sensor says Dark, turn lamp on; if it says Bright, turn lamp off.
+An **if–then rule** connects a check to an action. A light sensor measures whether the room is bright or dark. If it says Dark, turn the lamp on. If it says Bright, turn the lamp off.
 
 **Do this:**
 
@@ -71,25 +71,27 @@ An if–then rule links a condition to an action. In a simple light model, if th
 
 ## Part 4 – Check an automated result (about 5 minutes)
 
-Automation may use incorrect information or stop working. A person should check important results. One unexpected result does not prove what caused the problem.
+If the room is dark but an automatic lamp stays off, report what happened instead of guessing why. A person can check if the sensor showed Dark or Bright and whether the lamp can turn on.
 
 **Do this:**
 
 1. Circle a useful observation: The lamp must be broken forever · The lamp stayed off when the room was dark.
 
-2. Think: what could you check about the reported sensor reading?
+2. Write one thing to check about the sensor reading if the lamp stays off in a dark room.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 5 – Plan a small automation (about 5 minutes)
 
-An automation diagram can show the input, the rule and the action. A test checks what happens for a known input.
+A diagram is a picture of steps with arrows. The light sensor gives the reading (Dark or Bright). The rule decides which action happens. A test checks if the action matches a reading we already know.
 
 **Do this:**
 
-1. Draw a fictional lamp system with a light sensor, an If Dark rule and the lamp action. Add a branch showing what happens when it is Bright.
+1. Draw four boxes: Light sensor, Dark or Bright?, Lamp on, Lamp off. Draw an arrow from the sensor to the question, then two arrows labeled Dark and Bright to the right actions.
 
    ```
    +-------------------------------------------+
@@ -116,5 +118,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can design a test.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Automation (Technical). Central topic: Automation. Main technology area: Automation and simple conditions.*

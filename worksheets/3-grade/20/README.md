@@ -9,7 +9,7 @@
 - I can identify inputs, actions and outputs.
 - I can choose useful components.
 - I can plan a test.
-- I can improve a device drawing.
+- I can suggest an improvement when a test finds a problem.
 
 ### Social
 - I can explain a user's need.
@@ -22,8 +22,8 @@
 
 HTML: browser printing; MD: editable source text; technical PDF: print-ready Letter format.
 
+- `Design-A-Simple-Device-Social-Worksheet.html`
+- `Design-A-Simple-Device-Social-Worksheet.md`
 - `Design-A-Simple-Device-Technical-Worksheet.html`
 - `Design-A-Simple-Device-Technical-Worksheet.md`
 - `Design-A-Simple-Device-Technical-Worksheet.pdf`
-- `Design-A-Simple-Device-Social-Worksheet.html`
-- `Design-A-Simple-Device-Social-Worksheet.md`

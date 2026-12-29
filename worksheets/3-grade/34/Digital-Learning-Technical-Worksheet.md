@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Digital learning** uses technology to read lessons, practice skills or answer questions. A digital lesson can help organize work and provide feedback.
+**What you will learn:** **Digital learning** uses technology to read lessons, practice skills or answer questions. A digital lesson can organize work and give **feedback** (a message showing how you did or how to improve).
 
 **Do this:**
 
@@ -33,7 +33,7 @@
 
 ## Part 2 – Parts of a lesson (about 5 minutes)
 
-A lesson may have instructions, examples, practice questions and feedback. A progress label can show which parts are finished, not necessarily how well someone understands them.
+**Instructions** tell what to do; **examples** show a model; **practice** lets you try; feedback tells how you did. A **progress label** can show which parts are finished, not necessarily how well someone understands them.
 
 **Do this:**
 
@@ -67,11 +67,13 @@ An **input** is information sent to the tool. An **output** is a result the tool
 
 ## Part 4 – Staying organized (about 5 minutes)
 
-A clear file name helps people locate work. A learner saves a fictional story as Dog_Story_May. Another saves a story as Document1.
+A clear file name helps people locate work. Include the topic and type of work. A learner saves a fictional story as Dog_Story_May. Another saves a story as Document1.
 
 **Do this:**
 
 1. Which name is easier to recognize and why?
+
+   _________________________
 
    _________________________
 
@@ -83,11 +85,11 @@ A clear file name helps people locate work. A learner saves a fictional story as
 
 ## Part 5 – Plan a lesson flow (about 5 minutes)
 
-A simple digital lesson can show instructions, an example, a question and feedback. A learner can then move forward or revise.
+A **flowchart** uses boxes and arrows to show steps in order. In a pretend math lesson, a student sees an example and then answers 3 + 4.
 
 **Do this:**
 
-1. Draw a flowchart for a fictional math practice lesson. Include what the student enters and what the tool shows after an answer.
+1. Draw four boxes with arrows: instructions, a worked example, the question 3 + 4, then feedback for an answer of 6.
 
    ```
    +-------------------------------------------+
@@ -97,7 +99,9 @@ A simple digital lesson can show instructions, an example, a question and feedba
    +-------------------------------------------+
    ```
 
-2. Write one way feedback could help a learner improve.
+2. Write the message the tool could show to help the student correct the answer.
+
+   _________________________
 
    _________________________
 

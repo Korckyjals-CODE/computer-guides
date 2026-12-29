@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **role** is a set of responsibilities in a team. A technology project may have designers who plan, makers who create and testers who check results.
+**What you will learn:** A **role** is a set of responsibilities in a team. A technology project may have **designers** who plan, **developers** who create and **testers** who check results.
 
 **Do this:**
 
@@ -69,7 +69,7 @@ A **handoff** happens when work or information moves from one role to another. A
 
 ## Part 4 – Check a result (about 5 minutes)
 
-A tester compares expected and actual outcomes. If a button should open Books but opens Help, it needs a fix.
+**Expected** means what should happen; **actual** means what really happened. Mark pass if they match and needs fix if they differ. If a button should open Books but opens Help, it needs a fix.
 
 **Do this:**
 
@@ -85,11 +85,11 @@ A tester compares expected and actual outcomes. If a button should open Books bu
 
 ## Part 5 – Plan project roles (about 5 minutes)
 
-A library needs a simple screen to show book categories. A designer plans, a developer creates, and a tester checks the buttons.
+A group creates a pretend class schedule screen. The Day button should show today's classes. The designer must send a labeled sketch to the developer, who sends a draft to the tester.
 
 **Do this:**
 
-1. Draw a screen and a role plan with one responsibility per role. Include one expected result to test.
+1. Draw three boxes for the three roles. In each, show what the role makes, then use arrows to show what is handed to the next role. Include the Day button test.
 
    ```
    +-------------------------------------------+
@@ -99,7 +99,9 @@ A library needs a simple screen to show book categories. A designer plans, a dev
    +-------------------------------------------+
    ```
 
-2. Explain what information the tester needs.
+2. Write a report the tester could send back if Day opens a blank page.
+
+   _________________________
 
    _________________________
 
@@ -109,7 +111,7 @@ A library needs a simple screen to show book categories. A designer plans, a dev
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I define a role.
+- [ ] I identify a design responsibility.
 - [ ] I match responsibilities to project roles.
 - [ ] I trace a handoff.
 - [ ] I check a task result.

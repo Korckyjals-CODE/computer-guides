@@ -25,7 +25,7 @@
 
 **Do this:**
 
-1. Explain the repeating group in A A B A A B.
+1. Write the repeating group in A A B A A B. Choose its shortest repeating group.
 
    _________________________
 
@@ -49,7 +49,7 @@ Adding the same number each time makes a growing pattern. Starting with 2 and ad
 
 **Do this:**
 
-1. Complete 2, 5, 8, ___, ___ . State the rule.
+1. Complete 2, 5, 8, ___, ___. State the rule.
 
    _________________________
 
@@ -61,7 +61,7 @@ Check each value against the same rule. A sequence that adds 2 from 4 should sta
 
 **Do this:**
 
-1. Find the incorrect value: 4, 6, 9, 10, 12. Write the correction.
+1. Circle the incorrect value: 4, 6, 9, 10, 12. Write the value that should replace it.
 
    _________________________
 
@@ -73,7 +73,7 @@ A computer may repeat actions using a repeat instruction. “Repeat three times:
 
 **Do this:**
 
-1. Draw the final pattern. Under it, write the repeating unit and number of repeats.
+1. Draw the result of the repeat instruction. Inside the box below your drawing, write the repeating unit and number of repeats.
 
    ```
    +-------------------------------------------+

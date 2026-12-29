@@ -8,7 +8,7 @@
 - I identify AI examples.
 - I describe classification.
 - I simulate a fixed classification rule.
-- I test new examples.
+- I can plan a test with a new example.
 - I improve a sample collection.
 
 ### Social

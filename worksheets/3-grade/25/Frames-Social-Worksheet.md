@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A single frame shows one moment in a video. It may leave out what happened before or after. Viewers need enough context to understand a story fairly.
+**What you will learn:** A **frame** is one still picture from a video. It may leave out what happened before or after. **Context** means the other details and moments that help us understand the story.
 
 **Do this:**
 
@@ -39,7 +39,7 @@ Imagine a fictional video shows a cup standing upright, tipping and then resting
 
 **Do this:**
 
-1. Circle the fair statement: The cup must have been pushed · The cup is on its side; from the last frame alone we do not know how it got there.
+1. Circle the fair statement: The cup must have been pushed · The cup is on its side. One frame alone does not tell us how it fell.
 
 2. Draw the three observed moments in order.
 
@@ -54,29 +54,29 @@ Imagine a fictional video shows a cup standing upright, tipping and then resting
 
 ## Part 3 – Preserve the order (about 5 minutes)
 
-Changing the order of frames can change the meaning of a story. Leaving out frames can hide important information. A fair edit should keep needed context.
+An **edit** is a change to a group of pictures. Changing the order or leaving out a moment can give a different idea of what happened. Keep the moments people need to understand the story.
 
 **Do this:**
 
-1. Choose a responsible choice.
+1. Circle one fair choice for each of these made-up video situations.
 
 | Situation | Choice |
 | --- | --- |
-| Video shows two different actions | Keep the useful sequence · Mix the order to confuse |
-| A frame is unclear | Make up an explanation · Check nearby frames |
-| An image is not needed | Remove it only if context remains clear · Hide the important event |
+| A video shows a ball rolling before a cup falls. | Keep the ball before the cup falls · Put the fallen cup first |
+| A blurry frame seems to show a person reaching for something. | Guess what they took · Check frames before and after |
+| A clip has a clear action, then two identical ending frames. | Remove one repeated ending frame · Remove the action that explains the ending |
 
 ---
 
 ## Part 4 – Respect people (about 5 minutes)
 
-A frame can show a face or personal information. Choose what to share carefully. Ask before recording or sharing another person's image.
+A frame can show a face, name or address. Get **permission** (a yes) before recording someone or sharing their image. Follow school rules. If someone says no, do not record or share that image.
 
 **Do this:**
 
 1. Circle the responsible action: Share a private frame without asking · Ask permission before sharing.
 
-2. Think: why can one still frame still reveal private information?
+2. Write one kind of private information a single frame might show.
 
    _________________________
 
@@ -84,11 +84,11 @@ A frame can show a face or personal information. Choose what to share carefully.
 
 ## Part 5 – Plan an honest story (about 5 minutes)
 
-A fair storyboard shows enough context to understand an event. A sentence can describe the action without guessing motives.
+A **storyboard** is a plan of pictures in order. Show the moments a person needs to understand an event. Write about what you can see, not what you guess another person meant.
 
 **Do this:**
 
-1. Draw three frames of a fictional person picking up a dropped notebook. Add one factual caption about an action, without adding a real person's details.
+1. Draw three numbered frames of an invented person picking up a dropped notebook: before, during and after. Write one caption (a short sentence about what you can see). Use no real names or private details.
 
    ```
    +-------------------------------------------+
@@ -97,10 +97,14 @@ A fair storyboard shows enough context to understand an event. A sentence can de
    |                                           |
    +-------------------------------------------+
    ```
+
+   Caption: ________________________________________________________
 
 2. Write one detail you would keep so the story is clear.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -115,5 +119,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can plan a fair sequence.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on Frames (Social). Central topic: Frames. Main technology area: Frame choices and fair representation.*

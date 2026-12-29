@@ -21,25 +21,25 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Priorities also include **people**. Friends, family, and school are important. We choose well when we think about how others feel.
+**What you will learn:** A **priority** is something we choose to do before another task. When people share technology, deadlines, rest and fair turns can affect those choices.
 
 **Do this:**
 
-1. **Write** a person who is important to you.
+1. **Write** one reason a shared computer needs a fair plan.
 
    _________________________
 
-2. **Circle** the choice that fits the topic: People matter · People do not matter
+2. **Circle** the choice that fits the topic: Consider everyone’s needs · Let the fastest person decide every turn
 
 ---
 
-## Part 2 – Family and school (about 5 minutes)
+## Part 2 – Shared technology and deadlines (about 5 minutes)
 
-Our time has many important things: family, school, friends, and rest.
+A shared tablet may be needed for schoolwork or entertainment. A task with a close deadline may need to come first, while fair turns and rest also matter.
 
-**Real-life scenario:** Your mother asks for help while you watch a video.
+**Real-life scenario:** At a fictional club, a learner needs the tablet for a report due in 10 minutes. Another is watching a video that can wait.
 
-**Discuss with a partner or reflect in writing:** How do you feel about helping?
+**Discuss with a partner or reflect in writing:** Which task should happen first, and why?
 
 _________________________________________
 
@@ -47,9 +47,9 @@ _________________________________________
 
 | Item | Choice |
 |---|---|
-| Helping family when asked | Good priority · Poor priority |
-| Doing homework first | Good priority · Poor priority |
-| Ignoring a friend who needs help | Good priority · Poor priority |
+| Save the report before its deadline | Good priority · Poor priority |
+| Agree on a later turn for the video | Good priority · Poor priority |
+| Keep the tablet past your turn | Good priority · Poor priority |
 
 ---
 
@@ -57,19 +57,19 @@ _________________________________________
 
 When two friends want something at once we think about who **needs** it more. A fair choice is kind.
 
-**Real-life scenario:** Two children want the computer. One has homework to finish.
+**Real-life scenario:** Two children want the computer. One has homework due before class ends; the other wants to choose a wallpaper with no deadline. Both can have a turn.
 
 **Critical thinking:** Who needs the computer more?
 
 _________________________________________
 
-**Word bank:** *need* · *fair* · *kind*
+**Word bank:** *needs* · *fair* · *kind*
 
 **Do this:** Fill in the word that fits.
 
 | Sentence | Word |
 |---|---|
-| We think about who ... something more | _____ |
+| We think about who ... the computer more | _____ |
 | A ... choice treats friends well | _____ |
 | Being ... means caring about others | _____ |
 
@@ -79,7 +79,7 @@ _________________________________________
 
 Sometimes we say **no** or **later** because of a priority. We can say it kindly.
 
-**Real-life scenario:** A friend asks you to play but you must finish homework.
+**Real-life scenario:** A fictional friend asks for a computer game while you are finishing a report due soon.
 
 **Discuss with a partner or reflect in writing:** What can you say?
 
@@ -95,17 +95,17 @@ _________________________________________
 
 ---
 
-## Part 5 – What matters (about 5 minutes)
+## Part 5 – Plan fair turns (about 5 minutes)
 
-We choose what matters by thinking about people.
+A fair technology plan considers deadlines and gives people a chance to use a shared device.
 
-**Do this:** Draw three important things in your life.
+**Do this:** Draw a turn plan for two fictional learners sharing a tablet. Include a report due soon and a video that can wait.
 
 ```
 (Draw here)
 ```
 
-Write the most important one and why.
+Write which task should happen first and why.
 
 _________________________
 
@@ -115,11 +115,11 @@ _________________________
 
 **Checklist.** Put a ✓ in the box when it is true for you.
 
-- [ ] I know **people** are a priority.
-- [ ] I can help my **family**.
+- [ ] I consider people’s needs when choosing priorities.
+- [ ] I can compare tasks with different deadlines.
 - [ ] I make **fair** choices.
 - [ ] I can say **later** kindly.
-- [ ] I can draw what matters to me.
+- [ ] I can plan fair turns with a shared device.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

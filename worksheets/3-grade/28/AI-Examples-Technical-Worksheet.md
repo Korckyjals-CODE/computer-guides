@@ -21,25 +21,27 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Artificial intelligence (AI)** is technology that can use patterns in information to produce results. A simple timer follows a fixed rule, but a photo classifier may learn from examples.
+**What you will learn:** Some **artificial intelligence (AI)** tools learn patterns from examples, then make a guess about new information. This is called a prediction. A timer just follows a fixed rule, but a tool that sorts pictures may learn from examples.
 
 **Do this:**
 
 1. Circle the example of AI: An app trained on pictures to label fruit · A timer that counts ten seconds.
 
-2. Write what the app receives.
+2. Write what the fruit-naming app looks at to make its guess.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
 ## Part 2 – Classification (about 5 minutes)
 
-**Classification** means assigning items to groups. A tool trained on examples of pencils and brushes may predict a group for a new item.
+**Classification** means sorting things into groups, or labels. A tool may learn from examples of pencils and paintbrushes, then guess Pencil or Paintbrush for a new picture.
 
 **Do this:**
 
-1. Write the intended label for each example.
+1. Write Pencil or Paintbrush for each example.
 
 | Picture | Label |
 | --- | --- |
@@ -51,11 +53,11 @@
 
 ## Part 3 – Simulate a classifier (about 5 minutes)
 
-A pretend sorter uses one pattern: if an object is round, label it ball. Otherwise label it not ball. This simple rule models the idea of making a prediction, but does not learn.
+This pretend sorter follows just one fixed rule: If an object is round like a circle, write Ball; if it is not round, write Not ball. We use it to practice checking a guess. It is not a learning AI system.
 
 **Do this:**
 
-1. Fill in the tool result and whether it is correct.
+1. Write Ball or Not ball in the Tool label column. Write Yes or No in Correct? to say if the label is true.
 
 | Object | Tool label | Correct? |
 | --- | --- | --- |
@@ -67,11 +69,11 @@ A pretend sorter uses one pattern: if an object is round, label it ball. Otherwi
 
 ## Part 4 – Better examples (about 5 minutes)
 
-A picture sorter might mistake a coin for a ball if it uses only roundness. Examples of round things that are not balls can help a learned classifier distinguish them.
+Roundness alone is not enough. A coin is flat, but a ball has a round shape like a globe. More pictures, including side views, can help a tool that learns from examples notice useful details.
 
 **Do this:**
 
-1. Choose two new examples that would help: Round coin · Round plate · Another ball.
+1. Circle two new examples that are round but not balls: Round plate · Round button · Another ball.
 
 2. Write another feature that might help distinguish a ball from a coin.
 
@@ -81,11 +83,11 @@ A picture sorter might mistake a coin for a ball if it uses only roundness. Exam
 
 ## Part 5 – Design a small test (about 5 minutes)
 
-Use pretend pictures of things in a pencil case. Choose two labels, pencil and eraser.
+A tool that learns from examples can have groups named Pencil and Eraser. Make example drawings first, then use a new drawing to test the guess. Compare the guessed label to what the drawing really shows.
 
 **Do this:**
 
-1. Draw four example pictures, two per label. Add one new picture as a test.
+1. Draw two different pencils and two different erasers in the box. Label them Pencil or Eraser. Draw a fifth, different item from either group and mark it Test.
 
    ```
    +-------------------------------------------+
@@ -97,7 +99,9 @@ Use pretend pictures of things in a pencil case. Choose two labels, pencil and e
 
 2. Write its expected label and describe how to check a prediction.
 
-   _________________________
+   ________________________________________________________
+
+   ________________________________________________________
 
 ---
 
@@ -108,9 +112,11 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I identify AI examples.
 - [ ] I describe classification.
 - [ ] I simulate a fixed classification rule.
-- [ ] I test new examples.
+- [ ] I can plan a test with a new example.
 - [ ] I improve a sample collection.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
+
+---
 
 *Worksheet on AI Examples (Technical). Central topic: AI Examples. Main technology area: AI examples and classification.*

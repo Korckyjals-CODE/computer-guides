@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Stories help people explain events. A fair story tells what happened in order, distinguishes what was seen from what was guessed and respects people.
+**What you will learn:** A **sequence story** tells events in order. A **fact** is a true statement supported by evidence; a guess is an idea that has not been checked. Imagine a learner tried to open a file and saw that it did not open. A fair story reports that fact without blaming the user.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ Imagine three events: a group creates a drawing, saves it and reviews it. Orderi
 
 ## Part 3 – Avoid blaming (about 5 minutes)
 
-If a file is missing, do not guess who caused it. Describe what happened and ask what other people noticed.
+If a file is missing, do not guess who caused it. Describe what happened, ask what other people noticed and listen to their answers.
 
 **Do this:**
 
@@ -65,7 +65,7 @@ If a file is missing, do not guess who caused it. Describe what happened and ask
 
 ## Part 4 – Ask before sharing (about 5 minutes)
 
-A story about a class can use fictional names. Ask permission before sharing someone else’s private photo. Never share passwords.
+A story about a class can use fictional names. Ask the person and get trusted adult guidance before sharing someone else’s private photo. Never share passwords or private contact information.
 
 **Do this:**
 
@@ -105,7 +105,7 @@ Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can report events in order.
 - [ ] I can distinguish fact and guess.
-- [ ] I can listen to a different view.
+- [ ] I can ask a respectful question without blaming anyone.
 - [ ] I can protect private details.
 - [ ] I can share a fair story.
 

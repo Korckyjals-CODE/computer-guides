@@ -6,14 +6,14 @@
 
 ### Technical
 - I can explain an input action.
-- I can match an input to software.
+- I can match an input device to a task.
 - I can follow control commands.
 - I can trace a selected action.
-- I can compare controls.
+- I can name another way to give a command.
 
 ### Social
 - I can give appropriate commands.
-- I can ask consent for recordings.
+- I can ask permission for recordings.
 - I can protect other users' work.
 - I can choose accessible controls.
 - I can explain responsible input.

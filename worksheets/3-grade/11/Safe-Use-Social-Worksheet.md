@@ -43,13 +43,15 @@ Rushing or grabbing can cause drops and hard feelings. **Fair turns** mean waiti
 
 _________________________________________
 
+_________________________________________
+
 **Do this:** Mark **Helps the group** or **Hurts the group**.
 
 | Action | Helps or Hurts? |
 |--------|-----------------|
 | Wait in line for the tablet cart | _____ |
 | Grab a tablet from someone’s hands | _____ |
-| Return the device plugged in when done | _____ |
+| Return the device to its approved place when done | _____ |
 | Keep a shared tablet past your turn on purpose | _____ |
 
 ---
@@ -68,7 +70,7 @@ _________________________________________
 
 | Action | Kind or Not kind? |
 |--------|-------------------|
-| Ask before taking a classmate’s photo | Kind · Not kind |
+| Ask before taking or sharing a classmate’s photo | Kind · Not kind |
 | Share a funny video of someone without asking | Kind · Not kind |
 | Help a partner fix a typing error quietly | Kind · Not kind |
 

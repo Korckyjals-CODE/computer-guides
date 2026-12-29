@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Design ideas** are possible solutions to a problem. Designers understand the problem, brainstorm multiple ideas, make a sketch, and test or improve their design.
+**What you will learn:** **Design ideas** are possible solutions to a problem. Designers understand the problem, **brainstorm** (think of several ideas), **sketch** (draw a quick plan), then test and improve their design.
 
 **Do this:**
 
@@ -49,7 +49,7 @@ First understand the problem, then brainstorm ideas. Sketch one idea, and plan h
 
 ## Part 3 – Brainstorming (about 5 minutes)
 
-**Brainstorming** means thinking of several possibilities before choosing. A library with mixed books could organize by topic, title, or size.
+**Brainstorming** means thinking of several possibilities before choosing. For example, a lunch box could have small pockets, a removable divider or separate containers.
 
 **Do this:**
 
@@ -65,11 +65,13 @@ First understand the problem, then brainstorm ideas. Sketch one idea, and plan h
 
    _________________________
 
+   _________________________
+
 ---
 
 ## Part 4 – Test and improve (about 5 minutes)
 
-A model tower with big blocks on top might be unstable. Moving bigger blocks to the bottom can improve stability. A test helps reveal if the change works.
+A tower with big blocks on top might fall. **Stability** means staying upright. Moving the bigger blocks to the bottom may help. A test can show if the tower stays upright when its table shakes slightly.
 
 **Do this:**
 
@@ -86,15 +88,17 @@ A model tower with big blocks on top might be unstable. Moving bigger blocks to 
 
    _________________________
 
+   _________________________
+
 ---
 
 ## Part 5 – Design your solution (about 5 minutes)
 
-A good design sketch shows how the solution might work and includes a test idea.
+A class must store 6 pencils, 4 erasers and 3 rulers so each type is easy to find.
 
 **Do this:**
 
-1. Draw a design for organizing classroom supplies. Label the parts and how they meet the need.
+1. Draw a storage design. Label each section with its item and the number it can hold.
 
    ```
    +-------------------------------------------+
@@ -104,7 +108,9 @@ A good design sketch shows how the solution might work and includes a test idea.
    +-------------------------------------------+
    ```
 
-2. Write how you would test and improve it.
+2. Invent a test for your sketch: can every item fit and be found? Explain one possible improvement.
+
+   _________________________
 
    _________________________
 

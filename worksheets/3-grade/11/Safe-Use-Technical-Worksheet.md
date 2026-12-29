@@ -56,7 +56,7 @@ _________________________________________
 
 ## Part 3 – Protect your login (about 5 minutes)
 
-A **password** (or PIN) is a secret key to your account. Do not share it. Do not write it on a sticky note stuck to the screen. Log out when you finish on a shared computer.
+A **password** (or PIN, a secret code) protects your account. Ask a teacher or trusted adult for help if you forget it. Do not share it. Do not write it on a sticky note stuck to the screen. Log out when you finish on a shared computer.
 
 **Real-life scenario:** Leo tells a friend his school password so they can “help” finish a game. Later, the friend logs in as Leo and changes Leo’s avatar without asking.
 
@@ -72,7 +72,7 @@ _________________________________________
 |------|------------|
 | Keep your password this way | _____ |
 | Do this when you leave a shared computer | _____ |
-| A weak place to leave a password | _____ |
+| An unsafe place to leave a password | _____ |
 | Who to ask if you forget a login | _____ |
 
 ---
@@ -93,7 +93,7 @@ _________________________________________
 |-----------|--------------|
 | A pop-up says you won a prize | Click · Ask an adult |
 | You need a site for class work | Use the school list · Type a random site |
-| A download appears without asking | Cancel / ask · Install it |
+| A download appears without asking | Do not open it; ask an adult · Install it |
 
 ---
 

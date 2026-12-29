@@ -1,45 +1,29 @@
-# Steps To Solve – Worksheets (Grade 3, Week 18)
+# Steps To Solve – Grade 3, Week 18
 
-## For the teacher
-
-- **Use:** Whenever this topic fits the curriculum; the technical and social worksheets are independent.
-
-- **Format:** Offline, pen and paper. No computer or internet needed.
-
-- **Time:** About 25 minutes per worksheet.
-
-- **Guidance:** Students can work from the explanations and instructions on the sheet.
-
-- **Standalone value:** No follow-up computer project is required.
-
-## Files
-
-- `Steps-To-Solve-Technical-Worksheet.html` and `Steps-To-Solve-Technical-Worksheet.md`: print-ready HTML and editable source text; `Steps-To-Solve-Technical-Worksheet.pdf`: letter-size PDF.
-
-- `Steps-To-Solve-Social-Worksheet.html` and `Steps-To-Solve-Social-Worksheet.md`: print-ready HTML and editable source text.
+**Use:** Whenever the topic is taught, in two independent sessions. **Format:** Offline, pen and paper; about 25 minutes per worksheet. **Guidance:** Self-guided and self-contained, not tied to a computer project. Print on Letter paper without browser headers or footers.
 
 ## Learning objectives
 
 ### Technical
-
 - I can write a clear goal.
-
 - I can put steps in order.
-
 - I can use an if instruction.
-
 - I can test an algorithm.
-
 - I can correct a step that does not work.
 
 ### Social
-
 - I can agree on a shared problem.
-
-- I can listen to different ideas.
-
+- I can explain why hearing different ideas helps.
 - I can choose a fair plan.
-
 - I can check whether people were included.
-
 - I can improve a group solution.
+
+## Files
+
+HTML: browser printing; MD: editable source text; technical PDF: print-ready Letter format.
+
+- `Steps-To-Solve-Social-Worksheet.html`
+- `Steps-To-Solve-Social-Worksheet.md`
+- `Steps-To-Solve-Technical-Worksheet.html`
+- `Steps-To-Solve-Technical-Worksheet.md`
+- `Steps-To-Solve-Technical-Worksheet.pdf`

@@ -35,7 +35,7 @@
 
 ## Part 2 – Choose conditions and actions (about 5 minutes)
 
-A **condition** is a question that can be true or false. An action is what happens if it is true. For example, if a file is named Cat.png, place it in the Animal folder.
+A **condition** is something that can be true or false. An action is what happens if it is true. For example, if a file is named Cat.png, place it in the Animal folder.
 
 **Do this:**
 
@@ -48,7 +48,7 @@ A **condition** is a question that can be true or false. An action is what happe
 
 ---
 
-## Part 3 – Make a sorting rule (about 5 minutes)
+## Part 3 – Make sorting rules (about 5 minutes)
 
 Rules must cover the items we want to sort. For a small collection of picture and sound files, make a rule for each type.
 
@@ -58,12 +58,12 @@ Rules must cover the items we want to sort. For a small collection of picture an
 
    | File type | Rule |
    | --- | --- |
-   | Picture | _____ |
-   | Sound | _____ |
+   | Picture | _____<br>_____ |
+   | Sound | _____<br>_____ |
 
 ---
 
-## Part 4 – Test your rules (about 5 minutes)
+## Part 4 – Test a number rule (about 5 minutes)
 
 A **test** is an example you use to see whether a rule works. Even numbers can be split into two equal groups of whole items; 0 is even. A clear rule leads to the same answer each time.
 
@@ -77,7 +77,7 @@ A **test** is an example you use to see whether a rule works. Even numbers can b
    | 7 | _____ |
    | 10 | _____ |
 
-2. Discuss or think on your own: What happens with 0?
+2. Write the group for 0 and explain why.
 
    _________________________
 
@@ -89,7 +89,7 @@ A rule such as “put it where it fits” leaves too many choices. A decision di
 
 **Do this:**
 
-1. Draw a question box “Is it a picture?” Draw two arrows for Yes and No. Label the destinations Pictures and Other.
+1. Replace “put it where it fits” with a clear diagram. Draw a question box “Is it a picture?” Draw two arrows for Yes and No. Label the destinations Pictures and Other.
 
    ```
    +-------------------------------------------+

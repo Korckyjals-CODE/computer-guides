@@ -20,7 +20,7 @@
 
 ## Files
 
-HTML: browser printing; MD: editable source text; technical PDF: print-ready Letter format.
+HTML: browser printing; MD: editable source text; PDF files: print-ready Letter format.
 
 - `Technology-In-My-Day-Technical-Worksheet.html`
 - `Technology-In-My-Day-Technical-Worksheet.md`

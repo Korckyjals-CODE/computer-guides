@@ -12,8 +12,8 @@
 - I can create a picture using a grid.
 
 ### Social
-- I can distinguish real and invented images.
-- I can explain a picture's purpose.
+- I know a picture does not always prove an event happened.
+- I can choose who should see a picture.
 - I understand permission.
 - I can identify private details.
 - I can design a safe class image.

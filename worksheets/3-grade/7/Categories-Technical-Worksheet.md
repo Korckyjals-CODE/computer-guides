@@ -71,7 +71,7 @@ Sometimes an item fits more than one category or there is not enough information
 
 **Do this:**
 
-1. Circle the better action for a file with an unknown type: Guess a category · Ask or inspect safely.
+1. Circle the better action for a file with an unknown type: Guess a category · Ask a trusted adult or check the file label without opening an unknown file.
 
 2. Discuss or think: Why might a picture of a dog fit more than one category?
 
@@ -85,7 +85,7 @@ Choose categories based on the task. A small folder of school files can use imag
 
 **Do this:**
 
-1. Draw three folders with names, and draw arrows from example file names to their folders.
+1. Draw three folders with names, and draw arrows from Tree.png, Song.mp3 and Notes.txt to their correct folders.
 
    ```
    +-------------------------------------------+
