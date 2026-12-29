@@ -10,31 +10,31 @@
 
 ## Files
 
-### Worksheet 1 – Technical
+### Technical
 
-- **Productivity-Tools-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Productivity-Tools-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
-- **Productivity-Tools-Technical-Worksheet.pdf** — Print-ready PDF (exported from the HTML).
+- `Productivity-Tools-Technical-Worksheet.html` — Browser view and print.
+- `Productivity-Tools-Technical-Worksheet.md` — Editable content source.
+- `Productivity-Tools-Technical-Worksheet.pdf` — Letter-size print-ready PDF.
 
-### Worksheet 2 – Social
+### Social
 
-- **Productivity-Tools-Social-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Productivity-Tools-Social-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+- `Productivity-Tools-Social-Worksheet.html` — Browser view and print.
+- `Productivity-Tools-Social-Worksheet.md` — Editable content source.
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- Classify **tools**.
-- Use **automation**.
-- Measure **results**.
-- Avoid **tool overload**.
-- Plan a setup.
+- I can classify **tools**.
+- I use **automation**.
+- I measure **results**.
+- I avoid **tool overload**.
+- I can plan a setup.
 
-### Social worksheet
+### Social
 
-- Protect my **focus**.
-- Take **breaks**.
-- Respect others' **time**.
-- Share **workload** fairly.
-- Plan a balanced day.
+- I protect my **focus**.
+- I take **breaks**.
+- I respect others' **time**.
+- I share **workload** fairly.
+- I can plan a balanced day.

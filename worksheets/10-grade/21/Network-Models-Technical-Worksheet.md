@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A layered network model groups communication functions. The conceptual **OSI** model has seven layers. A common four-layer TCP/IP model uses application, transport, Internet and link; correspondences are approximate.
+**What you will learn:** A layered network model groups communication functions. The conceptual **OSI** (Open Systems Interconnection) model has seven layers. A common four-layer **TCP/IP** (Transmission Control Protocol/Internet Protocol) model uses application, transport, Internet and link; correspondences are approximate.
 
 **Do this:**
 
@@ -37,7 +37,7 @@
 
 ## Part 2 – Match functions (about 5 minutes)
 
-Application handles user-facing protocol semantics; transport supports end-to-end communication; Internet layer provides IP packet addressing and forwarding; link handles local delivery across a link.
+The application layer defines rules for services such as HTTP web requests; transport supports communication between programs (such as TCP’s reliable byte stream); the Internet layer uses IP to address and forward packets; the link layer sends local frames, such as over Wi-Fi.
 
 **Do this:**
 
@@ -79,7 +79,7 @@ OSI layers from top: application, presentation, session, transport, network, dat
 
 ## Part 4 – Encapsulation and faults (about 5 minutes)
 
-Encapsulation adds protocol information as data passes down layers. A response moves through networking layers at the receiver. A disconnected cable can stop higher-layer services without proving they are broken.
+**Encapsulation** adds protocol information as data passes down layers. A response moves through networking layers at the receiver. A disconnected cable can stop higher-layer services without proving they are broken.
 
 **Do this:**
 
@@ -95,7 +95,7 @@ Encapsulation adds protocol information as data passes down layers. A response m
 
 ## Part 5 – Trace a conceptual model (about 5 minutes)
 
-Use the four-layer model to show a web request from a client to server. This is simplified; physical transmission and real implementations vary.
+Use the four-layer model to show a web request from a client (requesting device) to a server (service-providing device). This is simplified; physical transmission and real implementations vary.
 
 **Do this:**
 
@@ -111,9 +111,13 @@ Use the four-layer model to show a web request from a client to server. This is 
 
 2. Name a protocol or function for each layer in your example.
 
-   _________________________
+   Application: _________________________
 
-   _________________________
+   Transport: _________________________
+
+   Internet: _________________________
+
+   Link: _________________________
 
 ---
 

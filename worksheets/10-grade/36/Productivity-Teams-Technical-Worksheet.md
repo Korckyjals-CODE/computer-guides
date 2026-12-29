@@ -75,7 +75,7 @@ In a fictional project there are eight planned tasks and five verified complete.
 
    _________________________
 
-3. Why is a delivery notification not proof a task was completed?
+3. A delivery notification confirms a message arrived. Why is it not proof the task was completed?
 
    _________________________
 
@@ -87,7 +87,7 @@ A task board should include responsibility, deadline, status and evidence. Give 
 
 **Do this:**
 
-1. Sketch a board for three fictional tasks using these four fields.
+1. Sketch a board for the layout, printing and copy-check tasks from Part 3. Include role, deadline, status and evidence. Mark the dependencies; do not mark the copy check complete before the printed copy is reviewed.
 
    ```
    +-------------------------------------+

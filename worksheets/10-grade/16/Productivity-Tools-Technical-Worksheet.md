@@ -1,12 +1,12 @@
 # Productivity Tools: Technical Worksheet
 
-**Grade 10 · Worksheet · About 25 minutes**  
+**Grade 10 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -29,7 +29,7 @@
 
    _________________________
 
-2. **Circle** a productivity tool: Calendar · Game console
+2. **Circle** the tool designed for scheduling: Calendar · Game console
 
 ---
 
@@ -55,7 +55,7 @@ _________________________________________
 
 ## Part 3 – Automation (about 5 minutes)
 
-Automation reduces repeated work: reminders, templates, rules, and shortcuts.
+**Automation** uses rules or tools to perform repeated actions. A **template** reuses a layout, a **reminder** prompts action at a scheduled time, and a **shortcut** speeds up a common action.
 
 **Real-life scenario:** A student types the same report heading every week.
 
@@ -87,7 +87,7 @@ _________________________________________
 
 **Do this:**
 
-1. **Write** one metric to measure productivity.
+1. **Write** one metric (a measurable quantity) to compare productivity before and after a tool change.
 
    _________________________
 
@@ -102,7 +102,10 @@ A **setup plan** chooses a few tools, defines how you will use them each week, a
 **Do this:** Sketch a weekly setup using two tools.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write how you will measure the result.

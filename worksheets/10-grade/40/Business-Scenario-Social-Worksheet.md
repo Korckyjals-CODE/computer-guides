@@ -88,7 +88,7 @@ A clear service card explains how to place an order, check its status, request h
 
 **Do this:**
 
-1. Draw a four-field service card for the fictional shop.
+1. Draw a four-field service card for the fictional shop: ordering, checking status, authorized help and accessible alternative. Add a clear instruction for a customer whose order is not found.
 
    ```
    +-------------------------------------+

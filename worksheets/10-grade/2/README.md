@@ -9,7 +9,7 @@
 - I can trace a simplified operation.
 - I can compare memory speed and capacity.
 - I can identify volatile and persistent data.
-- I can analyze an example bottleneck.
+- I can estimate memory access time in a simplified model.
 
 ### Social
 - I can interpret CPU and memory claims.

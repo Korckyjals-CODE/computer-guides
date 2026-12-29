@@ -1,12 +1,12 @@
 # Failure Analysis: Social Worksheet
 
-**Grade 10 · Worksheet · About 25 minutes**  
+**Grade 10 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** When systems fail, people feel stress, blame, and pressure to “just make it work.” Strong teams practice **blameless learning**, clear communication, and honesty about impact. In this worksheet you will analyze the human side of failure analysis.
+**What you will learn:** When systems fail, people feel stress, blame, and pressure to “just make it work.” Strong teams practice **blameless learning** (finding process improvements instead of assigning personal blame), clear communication, and honesty about impact. In this worksheet you will analyze the human side of failure analysis.
 
 **Do this:**
 
@@ -39,7 +39,7 @@
 
 A **blame culture** hunts for a person to punish. A **learning culture** asks what in the system (tools, training, time, process) allowed the failure—and how to improve. Blame often hides information; learning surfaces it.
 
-**Real-life scenario:** A shared drive folder is deleted. Leadership demands “Who did it?” before asking whether recycle bin/versioning was enabled, who had delete rights, or whether a checklist existed for archive moves.
+**Real-life scenario:** A shared drive folder is deleted. Leadership demands “Who did it?” before asking whether file recovery or version history was enabled, who had delete rights, or whether a checklist existed for archive moves.
 
 **Discuss with a partner or reflect in writing:** How might fear of blame stop someone from reporting an early mistake?
 
@@ -59,9 +59,9 @@ _________________________________________
 
 Clear status updates reduce rumor. Good messages state **what is down**, **who is affected**, **what is known**, and **when the next update** will arrive—even if the cause is still unknown.
 
-**Real-life scenario:** The grading portal fails before a deadline. Silence for three hours. Students panic-email teachers; rumors say “grades were wiped.” Actually only login is down; data is intact.
+**Real-life scenario:** The grading portal fails before a deadline. Silence for three hours. Students panic-email teachers; rumors say “grades were wiped.” IT confirms that only login is down; data is intact. The next update is planned for 10:30 a.m.
 
-**Do this:** Draft a 2–3 sentence status update that is honest without blaming anyone.
+**Do this:** Draft a 2–3 sentence status update that is honest without blaming anyone. Use the confirmed facts and next update time.
 
 _________________________________________
 
@@ -76,8 +76,8 @@ Failures hit people unevenly: students with less home internet, one shared famil
 **Do this:**
 
 1. **List two groups** who might be hit harder by a school system outage.
-   a. _________________________
-   b. _________________________
+   Group 1: _________________________
+   Group 2: _________________________
 
 2. **Write one fairness action** decision-makers could take after analyzing the failure.
 
@@ -94,7 +94,10 @@ A post-failure sketch separates facts, support actions and future prevention rat
 1. **Sketch a simple “after-action” board** with four boxes: Facts · Impact on people · What we change · How we communicate.
 
 ```
-(Your sketch)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 2. **Explain** why “Impact on people” belongs next to technical facts.

@@ -51,7 +51,7 @@ A **value proposition** explains the customer, the need and the benefit offered.
 
 ## Part 3 – Estimate a simple cost (about 5 minutes)
 
-**Revenue** = price × quantity sold. **Total cost** = fixed cost + variable cost per item × quantity produced. Difference = revenue − total cost. The fictional business makes art-material kits; assume every kit made is sold and there are no other costs.
+**Revenue** = price × quantity sold. A **fixed cost** stays the same in this model; a **variable cost** changes with the quantity made. **Total cost** = fixed cost + variable cost per item × quantity produced. **Difference** = revenue − total cost. The fictional business makes art-material kits; assume every kit made is sold and there are no other costs. All amounts are fictional; no real purchase or investment is involved.
 
 | Item | Amount |
 | --- | --- |
@@ -77,7 +77,7 @@ A **value proposition** explains the customer, the need and the benefit offered.
 
 ## Part 4 – Test an assumption (about 5 minutes)
 
-A business idea contains assumptions about customer needs and willingness to use the product. Gather feedback from people who face the problem before committing resources.
+A business idea contains assumptions about customer needs and willingness to use the product. Explain the purpose and intended audience, obtain permission to collect feedback, and ask only needed questions before committing resources.
 
 **Real-life scenario:** The fictional center considers an illustrated checkout card instead of a digital tool.
 
@@ -99,7 +99,7 @@ A useful idea description connects a person, a need, a solution, expected resour
 
 **Do this:**
 
-1. Draw a four-box plan: customer, problem, proposed solution and test.
+1. Draw a four-box plan for tracking borrowed art supplies: customer, problem, proposed solution and a measurable test. Use your earlier value proposition and specify what result would justify revising the idea.
 
    ```
    +-------------------------------------+

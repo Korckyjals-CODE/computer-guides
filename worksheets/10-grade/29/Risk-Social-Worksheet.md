@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Risk** decisions involve people as well as technology. A responsible response considers possible harm, avoids blame and gives people clear ways to avoid or report problems.
+**What you will learn:** **Risk** combines the likelihood of harm with its possible impact. Risk decisions involve people as well as technology. A responsible response considers possible harm, avoids blame and gives people clear ways to avoid or report problems.
 
 **Do this:**
 
@@ -59,7 +59,7 @@ Good security decisions are not only the responsibility of the individual. Organ
 
 **Do this:**
 
-1. Suggest one action staff can take and one action management can take.
+1. Suggest one safe action staff can take (without opening suspicious links or sharing personal information) and one action management can take.
 
    _________________________
 

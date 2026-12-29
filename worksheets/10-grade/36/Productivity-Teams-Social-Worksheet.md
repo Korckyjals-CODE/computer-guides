@@ -33,7 +33,7 @@
 
 ## Part 2 – Consider different contributions (about 5 minutes)
 
-Teams need visible roles, but not all valuable work looks the same. Research, review, accessibility and organizing can all support a result.
+Teams need visible roles, but not all valuable work looks the same. Research, review, accessibility and organizing can all support a result. Edit counts do not show contributions made on paper or during discussion.
 
 | Strength | Contribution |
 | --- | --- |
@@ -65,7 +65,7 @@ Fair teams agree on expectations and adapt workloads when needed. A message mark
 
 ## Part 4 – Respond to a workload concern (about 5 minutes)
 
-A fictional team member reports too many tasks. The team should review priorities and responsibilities without blaming anyone.
+A fictional team member reports too many tasks. The team should review priorities and responsibilities privately without blaming anyone. Do not share a teammate’s private circumstances without permission.
 
 **Do this:**
 

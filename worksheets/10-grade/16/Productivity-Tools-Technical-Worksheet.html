@@ -39,7 +39,22 @@
       .part, .scenario-box, .sketch-box, .checklist-wrapper { page-break-inside: avoid; break-inside: avoid; }
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:22px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:42%}td:has(.fill-line) .fill-line{min-height:22px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}table{font-size:13px;table-layout:auto}th,td{padding:3px;overflow-wrap:normal;word-break:normal}th{min-width:42px}td:has(.fill-line){min-width:40px}}
+</style>
 </head>
 <body>
 
@@ -68,7 +83,7 @@
 <p><strong>Do this:</strong></p>
 <ol>
 <li><strong>Write</strong> one productivity tool you use.<br><span class="fill-line"></span></li>
-<li><strong>Circle</strong> a productivity tool: Calendar · Game console</li>
+<li><strong>Circle</strong> the tool designed for scheduling: Calendar · Game console</li>
 </ol>
 </div>
 <div class="part">
@@ -87,9 +102,9 @@
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Automation <span class="time">(about 5 minutes)</span></h2>
-<p>Automation reduces repeated work: reminders, templates, rules, and shortcuts.</p>
+<p><strong>Automation</strong> uses rules or tools to perform repeated actions. A <strong>template</strong> reuses a layout, a <strong>reminder</strong> prompts action at a scheduled time, and a <strong>shortcut</strong> speeds up a common action.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> A student types the same report heading every week.</div>
 <p><strong>Critical thinking:</strong> How can automation help?</p>
 <p><span class="fill-line"></span></p>
@@ -112,11 +127,11 @@
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong></p>
 <ol>
-<li><strong>Write</strong> one metric to measure productivity.<br><span class="fill-line"></span></li>
+<li><strong>Write</strong> one metric (a measurable quantity) to compare productivity before and after a tool change.<br><span class="fill-line"></span></li>
 <li><strong>Circle</strong> the wise choice: Keep few useful tools · Use every app</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – Setup plan <span class="time">(about 5 minutes)</span></h2>
 <p>A <strong>setup plan</strong> chooses a few tools, defines how you will use them each week, and how you will measure results.</p>
 <p><strong>Do this:</strong> Sketch a weekly setup using two tools.</p>

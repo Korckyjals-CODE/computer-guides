@@ -10,31 +10,31 @@
 
 ## Files
 
-### Worksheet 1 – Technical
+### Technical
 
-- **Systems-Efficiency-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Systems-Efficiency-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
-- **Systems-Efficiency-Technical-Worksheet.pdf** — Print-ready PDF (exported from the HTML).
+- `Systems-Efficiency-Technical-Worksheet.html` — Browser view and print.
+- `Systems-Efficiency-Technical-Worksheet.md` — Editable content source.
+- `Systems-Efficiency-Technical-Worksheet.pdf` — Letter-size print-ready PDF.
 
-### Worksheet 2 – Social
+### Social
 
-- **Systems-Efficiency-Social-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Systems-Efficiency-Social-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+- `Systems-Efficiency-Social-Worksheet.html` — Browser view and print.
+- `Systems-Efficiency-Social-Worksheet.md` — Editable content source.
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- Define an **efficient** system
-- **throughput** and **latency**
-- Spot a **bottleneck**
-- **trade-offs**
-- Draw a system diagram
+- I can define an **efficient** system.
+- I know **throughput** and **latency**.
+- I can spot a **bottleneck**.
+- I understand **trade-offs**.
+- I can draw a system diagram.
 
-### Social worksheet
+### Social
 
-- Ask who **gains** and who loses
-- Automation affects **jobs**
-- Think about **energy** use
-- Value **fairness** with speed
-- Make a poster for responsible efficiency
+- I ask who **gains** and who loses.
+- I know automation affects **jobs**.
+- I think about **energy** use.
+- I value **fairness** with speed.
+- I can make a poster for responsible efficiency.

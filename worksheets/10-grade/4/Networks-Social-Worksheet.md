@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Networks make collaboration possible, but access is not equal. A connection may be slow, expensive or unavailable.
+**What you will learn:** A network connects devices; having a connection does not guarantee useful access to a service. Networks make collaboration possible, but access is not equal. A connection may be slow, expensive or unavailable.
 
 **Do this:**
 
@@ -39,7 +39,7 @@ Using a shared connection means devices compete for available capacity. A large 
 
 **Do this:**
 
-1. A link has 20 equal capacity units for four active users. Compute the nominal share if divided evenly. Explain why real shares may differ.
+1. A fictional link has 20 megabits per second of usable capacity shared by four active users. Compute the equal share in Mb/s under this simplified model. Real shares may differ with congestion, device demand and network settings; explain one reason.
 
    _________________________
 
@@ -49,11 +49,11 @@ Using a shared connection means devices compete for available capacity. A large 
 
 ## Part 3 – Shared network privacy (about 5 minutes)
 
-A public or shared network is not proof of trust. Use verified services and avoid sharing confidential data unnecessarily.
+A public or shared Wi-Fi network is not proof of trust. Prefer an approved connection for sensitive work; verify the independently known service address and encrypted connection (HTTPS protects data in transit, not site trust). Do not ignore certificate warnings or share credentials.
 
 **Do this:**
 
-1. A person connects to an unfamiliar Wi-Fi network and opens a sensitive account. Name two precautions without assuming the network is safe.
+1. A fictional user needs to access a sensitive school account while on unfamiliar Wi-Fi. Name two precautions before proceeding; delaying access until an approved connection is acceptable.
 
    _________________________
 
@@ -67,7 +67,11 @@ A policy can prioritize important learning activities. Restrictions should be cl
 
 **Do this:**
 
-1. Compare blocking all downloads with prioritizing school tasks during a class. State a benefit and concern for each.
+1. Compare blocking all downloads with allocating bandwidth to necessary school tasks during a class. State a benefit and concern for each.
+
+   _________________________
+
+   _________________________
 
    _________________________
 
@@ -81,7 +85,7 @@ An inclusive network project considers coverage, affordability, accessibility an
 
 **Do this:**
 
-1. Draw a stakeholder map of users, administrators and families. Write one improvement and one way to measure access fairly.
+1. Draw a stakeholder map of fictional users, administrators and families. Label needs and propose one access improvement. Include one measurable task outcome for different users.
 
    ```
    +-------------------------------------------+

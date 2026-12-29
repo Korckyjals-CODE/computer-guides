@@ -15,7 +15,7 @@
 - I can explain architecture needs.
 - I can compare devices for workloads.
 - I can account for cost and privacy.
-- I can evaluate repair and lifespan.
+- I can consider repair, compatibility and disposal.
 - I can justify a decision.
 
 ## Files

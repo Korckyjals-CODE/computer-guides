@@ -33,7 +33,7 @@
 
 ## Part 2 – Identify people and needs (about 5 minutes)
 
-A security incident can affect access, privacy or trust. Different people may need different support. A report should avoid revealing unnecessary personal information.
+A **security incident** is an event that may harm information or digital services. It can affect access, privacy or trust. Different people may need different support. A report should avoid revealing unnecessary personal information.
 
 **Real-life scenario:** A fictional community center cannot open its appointment list.
 
@@ -89,7 +89,7 @@ A fair response plan explains what is known, protects personal details, provides
 
 **Do this:**
 
-1. Draw an incident communication path: report, authorized review, user support and update.
+1. Draw an incident communication path for the unavailable appointment list: report, authorized review, user support and update. Include a temporary approved way to provide appointment information privately.
 
    ```
    +-------------------------------------+

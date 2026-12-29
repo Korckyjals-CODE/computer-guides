@@ -55,7 +55,7 @@ Players may have different reading speeds, movement abilities and experience. Op
 
 ## Part 3 – Measure fairness carefully (about 5 minutes)
 
-A game score may reflect familiarity with the rules, available practice time or accessibility. Compare outcomes together with player feedback rather than assuming lower scores mean less effort.
+A game result may reflect familiarity with the rules, available practice time or accessibility. Compare outcomes together with player feedback rather than assuming lower scores mean less effort.
 
 | Group | Players who completed the puzzle (out of 5) |
 | --- | --- |
@@ -88,7 +88,7 @@ Explain any rule change before an activity begins, invite feedback and test whet
 
    _________________________
 
-2. Explain how a player could give feedback privately.
+2. Explain how a player could give feedback privately. Use invented feedback only, not personal information.
 
    _________________________
 
@@ -100,7 +100,7 @@ A balanced experience has a clear challenge, consistent rules and adjustments th
 
 **Do this:**
 
-1. Draw two alternative ways to solve a team puzzle and a place to give feedback.
+1. Draw two ways to play the Part 2 exploration game: moving larger pieces or pointing to positions while a partner moves pieces. Keep the same puzzle goal and show a private feedback route.
 
    ```
    +-------------------------------------+

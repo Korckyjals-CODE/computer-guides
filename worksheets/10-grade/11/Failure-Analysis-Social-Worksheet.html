@@ -52,6 +52,21 @@
     }
 
   @media print { .closing-block { break-inside: avoid; page-break-inside: avoid; } }
+@media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:22px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:42%}td:has(.fill-line) .fill-line{min-height:22px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}table{font-size:13px;table-layout:auto}th,td{padding:3px;overflow-wrap:normal;word-break:normal}th{min-width:42px}td:has(.fill-line){min-width:40px}}
 </style>
 </head>
 <body>
@@ -77,7 +92,7 @@
 
   <div class="part">
     <h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2>
-    <p><strong>What you will learn:</strong> When systems fail, people feel stress, blame, and pressure to “just make it work.” Strong teams practice <strong>blameless learning</strong>, clear communication, and honesty about impact. In this worksheet you will analyze the human side of failure analysis.</p>
+    <p><strong>What you will learn:</strong> When systems fail, people feel stress, blame, and pressure to “just make it work.” Strong teams practice <strong>blameless learning</strong> (finding process improvements instead of assigning personal blame), clear communication, and honesty about impact. In this worksheet you will analyze the human side of failure analysis.</p>
     <p><strong>Do this:</strong></p>
     <ol>
       <li><strong>Name a failure</strong> that affected more than one person.<br><span class="fill-line"></span></li>
@@ -89,7 +104,7 @@
     <h2>Part 2 – Blame culture vs learning culture <span class="time">(about 5 minutes)</span></h2>
     <p>A <strong>blame culture</strong> hunts for a person to punish. A <strong>learning culture</strong> asks what in the system (tools, training, time, process) allowed the failure—and how to improve. Blame often hides information; learning surfaces it.</p>
     <div class="scenario-box">
-      <strong>Real-life scenario:</strong> A shared drive folder is deleted. Leadership demands “Who did it?” before asking whether recycle bin/versioning was enabled, who had delete rights, or whether a checklist existed for archive moves.
+      <strong>Real-life scenario:</strong> A shared drive folder is deleted. Leadership demands “Who did it?” before asking whether file recovery or version history was enabled, who had delete rights, or whether a checklist existed for archive moves.
     </div>
     <p><strong>Discuss with a partner or reflect in writing:</strong> How might fear of blame stop someone from reporting an early mistake?</p>
     <p><span class="fill-line"></span><br><span class="fill-line"></span></p>
@@ -104,13 +119,13 @@
     </table>
   </div>
 
-  <div class="part">
+  <div class="part page-start">
     <h2>Part 3 – Communicating during downtime <span class="time">(about 5 minutes)</span></h2>
     <p>Clear status updates reduce rumor. Good messages state <strong>what is down</strong>, <strong>who is affected</strong>, <strong>what is known</strong>, and <strong>when the next update</strong> will arrive—even if the cause is still unknown.</p>
     <div class="scenario-box">
-      <strong>Real-life scenario:</strong> The grading portal fails before a deadline. Silence for three hours. Students panic-email teachers; rumors say “grades were wiped.” Actually only login is down; data is intact.
+      <strong>Real-life scenario:</strong> The grading portal fails before a deadline. Silence for three hours. Students panic-email teachers; rumors say “grades were wiped.” IT confirms that only login is down; data is intact. The next update is planned for 10:30 a.m.
     </div>
-    <p><strong>Do this:</strong> Draft a 2–3 sentence status update that is honest without blaming anyone.</p>
+    <p><strong>Do this:</strong> Draft a 2–3 sentence status update that is honest without blaming anyone. Use the confirmed facts and next update time.</p>
     <p><span class="fill-line"></span><br><span class="fill-line"></span><br><span class="fill-line"></span></p>
   </div>
 
@@ -123,16 +138,13 @@
     <p><strong>Do this:</strong></p>
     <ol>
       <li><strong>List two groups</strong> who might be hit harder by a school system outage.
-        <ol style="list-style-type: lower-alpha; margin-top: 0.35rem;">
-          <li><span class="fill-line"></span></li>
-          <li><span class="fill-line"></span></li>
-        </ol>
+        <p>Group 1: <span class="fill-line"></span></p><p>Group 2: <span class="fill-line"></span></p>
       </li>
       <li style="margin-top:0.75rem;"><strong>Write one fairness action</strong> decision-makers could take after analyzing the failure.<br><span class="fill-line"></span></li>
     </ol>
   </div>
 
-  <div class="closing-block">
+  <div class="closing-block page-start">
 <div class="part">
     <h2>Part 5 – Team post-failure sketch <span class="time">(about 5 minutes)</span></h2>
     <p>A post-failure sketch separates facts, support actions and future prevention rather than assigning blame.</p>

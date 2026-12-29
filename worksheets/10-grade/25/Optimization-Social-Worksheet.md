@@ -33,7 +33,7 @@
 
 ## Part 2 – Choose what must remain (about 5 minutes)
 
-Before shortening or compressing an explanation, identify essential instructions, examples, captions and safety information. A brief version should still convey the essential meaning.
+Before shortening or compressing an explanation, identify essential instructions, examples, **captions** (written speech and meaningful sounds) and safety information. A brief version should still convey the essential meaning.
 
 **Real-life scenario:** A fictional school notice describes an altered pedestrian route.
 
@@ -74,7 +74,7 @@ A small file may help a learner with limited data, while a highly blurred copy m
 
 ## Part 4 – Measure benefits fairly (about 5 minutes)
 
-A low average loading time does not reveal every access barrier. Compare performance in different settings and invite users to report whether they understood.
+A low average loading time does not reveal every access barrier. MB means megabytes, a measure of file size. Compare performance in different settings and invite users to report whether they understood.
 
 | Version | File MB | Captions readable? |
 | --- | --- | --- |
@@ -84,7 +84,7 @@ A low average loading time does not reveal every access barrier. Compare perform
 
 **Do this:**
 
-1. Which version works under a 2 MB limit and has readable captions?
+1. Which version works at or below a 2 MB limit and has readable captions?
 
    _________________________
 
@@ -100,7 +100,7 @@ A responsible media release retains essential meaning, has an option for constra
 
 **Do this:**
 
-1. Draw two delivery versions and a feedback route for an evacuation notice.
+1. Draw two delivery versions and a feedback route for a fictional route-change safety notice. Use the essential entrance and time from Part 2 as labels, not real evacuation instructions.
 
    ```
    +-------------------------------------+

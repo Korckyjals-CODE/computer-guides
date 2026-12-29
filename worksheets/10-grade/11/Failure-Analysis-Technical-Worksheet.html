@@ -52,6 +52,21 @@
     }
 
   @media print { .closing-block { break-inside: avoid; page-break-inside: avoid; } }
+@media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:22px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:42%}td:has(.fill-line) .fill-line{min-height:22px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}table{font-size:13px;table-layout:auto}th,td{padding:3px;overflow-wrap:normal;word-break:normal}th{min-width:42px}td:has(.fill-line){min-width:40px}}
 </style>
 </head>
 <body>
@@ -98,41 +113,37 @@
       <thead><tr><th>Statement</th><th>S or C?</th></tr></thead>
       <tbody>
         <tr><td>The login page never loads</td><td><span class="fill-line"></span></td></tr>
-        <tr><td>DNS settings point to an unreachable server</td><td><span class="fill-line"></span></td></tr>
-        <tr><td>“Disk almost full” warning ignored for weeks</td><td><span class="fill-line"></span></td></tr>
+        <tr><td>Network settings point to an unreachable server</td><td><span class="fill-line"></span></td></tr>
+        <tr><td>A full disk prevents new files from being saved</td><td><span class="fill-line"></span></td></tr>
         <tr><td>Files take minutes to open</td><td><span class="fill-line"></span></td></tr>
       </tbody>
     </table>
   </div>
 
-  <div class="part">
+  <div class="part page-start">
     <h2>Part 3 – Isolate and gather clues <span class="time">(about 5 minutes)</span></h2>
     <p>Good analysis <strong>isolates</strong> factors: Does it happen on one device or many? One account or all? Wired and wireless? After a change (update, new cable)? Capture <strong>error messages</strong>, times, and recent changes. Guessing without evidence wastes effort.</p>
     <div class="scenario-box">
       <strong>Real-life scenario:</strong> Only Room 12 cannot print. Rooms 11 and 13 work. The shared printer is online. Someone swapped Room 12's network cable yesterday during a desk move.
     </div>
-    <p><strong>Critical thinking:</strong> Which clue most strongly points you toward the cable or local connection first? Why?</p>
+    <p><strong>Critical thinking:</strong> Which clues suggest a local connection issue? Why is the cable only a possible cause?</p>
     <p><span class="fill-line"></span><br><span class="fill-line"></span></p>
     <p><strong>Do this:</strong> List three questions you would ask to isolate a “Wi-Fi keeps dropping” report.</p>
-    <ol>
-      <li><span class="fill-line"></span></li>
-      <li style="margin-top:0.35rem;"><span class="fill-line"></span></li>
-      <li style="margin-top:0.35rem;"><span class="fill-line"></span></li>
-    </ol>
+    <p>Question 1: <span class="fill-line"></span></p><p>Question 2: <span class="fill-line"></span></p><p>Question 3: <span class="fill-line"></span></p>
   </div>
 
   <div class="part">
     <h2>Part 4 – Hardware, software, and documentation <span class="time">(about 5 minutes)</span></h2>
     <p>Failures may be <strong>hardware</strong> (physical parts), <strong>software</strong> (apps/OS), <strong>configuration</strong>, or <strong>human process</strong> (wrong steps). Writing a short <strong>incident note</strong>—what happened, evidence, likely cause, fix, prevention—turns a one-off repair into organizational learning.</p>
     <div class="scenario-box">
-      <strong>Real-life scenario:</strong> A club laptop overheats and shuts down. Dust blocks the vents (hardware/environment). Fans spin at 100%. After cleaning, the team also writes: “Monthly vent check; don't block side vents with binders.”
+      <strong>Real-life scenario:</strong> A club laptop overheats and shuts down. Dust blocks the vents (hardware/environment). Fans spin at 100%. After authorized staff safely clean the vents, the team also writes: “Monthly vent check; don't block side vents with binders.”
     </div>
     <p><strong>Do this:</strong> Classify each failure mainly as <strong>Hardware</strong>, <strong>Software</strong>, or <strong>Process</strong> (best fit).</p>
     <table>
       <thead><tr><th>Failure</th><th>Category</th></tr></thead>
       <tbody>
-        <tr><td>App crashes after a rushed update with no test</td><td><span class="fill-line"></span></td></tr>
-        <tr><td>Frayed power cable arcs and cuts power</td><td><span class="fill-line"></span></td></tr>
+        <tr><td>An app has a coding error that causes a crash</td><td><span class="fill-line"></span></td></tr>
+        <tr><td>A damaged power cable cuts power (stop use and tell authorized staff)</td><td><span class="fill-line"></span></td></tr>
         <tr><td>Two people overwrite the same file because there is no naming rule</td><td><span class="fill-line"></span></td></tr>
       </tbody>
     </table>
@@ -140,7 +151,7 @@
     <p><span class="fill-line"></span><br><span class="fill-line"></span><br><span class="fill-line"></span></p>
   </div>
 
-  <div class="closing-block">
+  <div class="closing-block page-start">
 <div class="part">
     <h2>Part 5 – Analysis flow sketch <span class="time">(about 5 minutes)</span></h2>
     <p>An analysis flow separates evidence from possible causes so that the next test is justified.</p>
@@ -150,7 +161,7 @@
     </ol>
     <div class="sketch-box"></div>
     <ol start="2">
-      <li><strong>Star the step</strong> teams most often skip, and say why skipping it is costly.<br><span class="fill-line"></span><br><span class="fill-line"></span></li>
+      <li><strong>Star a step</strong> a team might skip, and say why skipping it is costly.<br><span class="fill-line"></span><br><span class="fill-line"></span></li>
     </ol>
   </div>
 

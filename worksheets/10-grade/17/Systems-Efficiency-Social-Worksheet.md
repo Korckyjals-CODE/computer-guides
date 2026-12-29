@@ -1,12 +1,12 @@
 # Systems Efficiency: Social Worksheet
 
-**Grade 10 · Worksheet · About 25 minutes**  
+**Grade 10 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -29,7 +29,7 @@
 
    _________________________
 
-2. **Circle** the choice that fits the topic: Fair benefits · Benefits for few
+2. **Circle** the responsible goal: Fair benefits · Benefits for few
 
 ---
 
@@ -37,7 +37,7 @@
 
 Automation can make systems efficient but may change or remove jobs. Society must think about retraining and fairness.
 
-**Real-life scenario:** A store replaces cashiers with self-checkout machines.
+**Real-life scenario:** In a fictional store, self-checkout reduces average wait time and cost but some cashier hours are cut.
 
 **Discuss with a partner or reflect in writing:** Who gains and who loses?
 
@@ -47,7 +47,7 @@ _________________________________________
 
 | Item | Choice |
 |---|---|
-| Customers save time | Gain · Loss |
+| Customers save waiting time in this case | Gain · Loss |
 | Cashiers may lose work | Gain · Loss |
 | The store saves money | Gain · Loss |
 
@@ -55,9 +55,9 @@ _________________________________________
 
 ## Part 3 – Energy and the environment (about 5 minutes)
 
-Data centers use large amounts of **energy**. Efficient design reduces **waste** and pollution. Choices matter.
+Data centers consume **energy** to run and cool equipment. Reducing unnecessary energy use can reduce **waste** and related emissions, depending on the energy source. Choices matter.
 
-**Real-life scenario:** A company runs old inefficient servers all night.
+**Real-life scenario:** A company runs unused servers all night. Authorized staff could evaluate their actual workload and safe shutdown or consolidation options.
 
 **Critical thinking:** What can it change?
 
@@ -102,7 +102,10 @@ A responsible designer includes people, planet, and fairness.
 **Do this:** Draw a poster with three values for efficient systems.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write the value most important to you.

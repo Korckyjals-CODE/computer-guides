@@ -1,12 +1,12 @@
 # Data Lifecycle: Technical Worksheet
 
-**Grade 10 · Worksheet · About 25 minutes**  
+**Grade 10 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** The **data lifecycle** describes the stages data goes through: **create**, **store**, **use**, **share**, **archive**, and **delete**. Managing each stage keeps data useful, safe, and legal.
+**What you will learn:** The **data lifecycle** describes the stages data goes through: **create**, **store**, **use**, **share**, **archive**, and **delete**. Managing each stage supports usefulness, safety and compliance with applicable rules.
 
 **Do this:**
 
@@ -35,9 +35,9 @@
 
 ## Part 2 – The stages (about 5 minutes)
 
-Data is **created**, **stored**, **used**, **shared**, **archived** when rarely needed, and finally **deleted**.
+Data may be **created**, **stored**, **used**, **shared**, **archived** (kept for long-term reference), and eventually **deleted** when authorized. Not all data passes through every stage.
 
-**Real-life scenario:** A school creates grades, stores them in a database, shares reports, archives old years, and deletes records after the legal period.
+**Real-life scenario:** A school creates grades, stores them in a database, shares reports, archives old years, and deletes records when its approved retention rules permit.
 
 **Discuss with a partner or reflect in writing:** Why is the final stage important?
 
@@ -63,7 +63,7 @@ Data should stay **accurate** and be kept only as long as needed. A **retention 
 
 _________________________________________
 
-**Word bank:** *Accurate* · *Retention* · *Archive*
+**Word bank:** *Accurate* · *Retention policy* · *Archive*
 
 **Do this:** Write the term that matches.
 
@@ -99,10 +99,13 @@ _________________________________________
 
 Data passes through stages such as collection, use, storage and deletion. Each stage needs clear decisions.
 
-**Do this:** Draw a circle diagram with the six stages and arrows.
+**Do this:** Draw a diagram of the six stages in this example, using arrows. Show deletion as the endpoint.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write one risk at one stage.

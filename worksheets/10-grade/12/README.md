@@ -10,31 +10,31 @@
 
 ## Files
 
-### Worksheet 1 – Technical
+### Technical
 
-- **Productivity-Systems-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Productivity-Systems-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
-- **Productivity-Systems-Technical-Worksheet.pdf** — Print-ready PDF (exported from the HTML).
+- `Productivity-Systems-Technical-Worksheet.html` — Browser view and print.
+- `Productivity-Systems-Technical-Worksheet.md` — Editable content source.
+- `Productivity-Systems-Technical-Worksheet.pdf` — Letter-size print-ready PDF.
 
-### Worksheet 2 – Social
+### Social
 
-- **Productivity-Systems-Social-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Productivity-Systems-Social-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+- `Productivity-Systems-Social-Worksheet.html` — Browser view and print.
+- `Productivity-Systems-Social-Worksheet.md` — Editable content source.
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- Define a **productivity system**.
-- Capture and clarify into next actions.
-- Apply a prioritization framework.
-- Run review loops.
-- Map personal tools into a system.
+- I can define a **productivity system**.
+- I turn vague work into **next actions**.
+- I can prioritize with a simple framework.
+- I understand why **reviews** matter.
+- I can map my personal system.
 
-### Social worksheet
+### Social
 
-- Align on shared sources of truth.
-- Set humane notification norms.
-- Recognize equity in capacity.
-- Mirror personal tools into shared trackers.
-- Draft a team operating agreement.
+- I separate **personal** vs **shared** systems wisely.
+- I can set notification **boundaries**.
+- I challenge hustle myths that hide inequity.
+- I support visible status for teammates.
+- I can draft a team operating agreement.

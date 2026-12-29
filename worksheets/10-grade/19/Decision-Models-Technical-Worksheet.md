@@ -35,7 +35,7 @@
 
 ## Part 2 – Define a feasible set (about 5 minutes)
 
-Suppose a school must select a fictional server plan under a budget of $60. A model first removes plans that exceed the budget.
+Suppose a school must select a fictional server plan with a maximum budget of $60. A model first removes plans that exceed the budget. The **feasible set** is the plans meeting the constraint. Ratings range from 1 (weak) to 5 (strong).
 
 | Plan | Cost | Reliability (1–5) | Speed (1–5) |
 | --- | --- | --- | --- |
@@ -95,7 +95,7 @@ Decision models are useful when rules and limits are visible. A model should not
 
 **Do this:**
 
-1. Draw a model showing inputs, budget filter, score rule and output.
+1. Draw a model showing inputs, budget filter, score rule and output; if scores tie, report the tie for further review.
 
    ```
    +-------------------------------------------+

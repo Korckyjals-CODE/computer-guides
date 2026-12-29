@@ -9,7 +9,7 @@
 - I can compute AND and OR.
 - I can apply NOT.
 - I can evaluate a compound expression.
-- I can design a Boolean rule.
+- I can diagram and test a Boolean rule.
 
 ### Social
 - I can express a clear access policy.

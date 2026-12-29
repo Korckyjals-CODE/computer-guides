@@ -69,13 +69,13 @@ For this exercise, likelihood and impact are scores from 1 (low) to 3 (high). Ca
 
 ## Part 4 – Select controls and review remaining risk (about 5 minutes)
 
-A preventive control can reduce likelihood; a backup can reduce impact by supporting recovery. No control is perfect, so assess remaining risk after a change.
+A **control** is a safeguard. A preventive control can reduce likelihood; a **backup** (separate verified copy) can reduce impact by supporting recovery. No control is perfect, so assess remaining risk after a change.
 
 **Real-life scenario:** A fictional shop prepares and tests a separate copy of its daily inventory list.
 
 **Do this:**
 
-1. Name one control that could reduce the impact of data loss.
+1. Explain how the shop’s separate tested copy could reduce the impact of data loss.
 
    _________________________
 
@@ -91,7 +91,7 @@ A risk process identifies assets, describes possible harm, considers likelihood 
 
 **Do this:**
 
-1. Draw a flow from identifying an asset to assessing risk, selecting a safeguard and reviewing remaining risk.
+1. Draw a flow using the shop’s inventory file: identify asset, assess initial risk, select a safeguard and review remaining risk using Part 4’s changed score.
 
    ```
    +-------------------------------------+

@@ -33,7 +33,7 @@
 
 ## Part 2 – Packets (about 5 minutes)
 
-Large messages may be divided into packets. A packet contains data and addressing information; a network forwards packets toward their destination.
+Large messages may be divided into packets. In this simplified model each packet contains data and destination addressing, so network equipment can forward it toward the intended device or service.
 
 **Do this:**
 
@@ -51,7 +51,11 @@ A router connects networks and forwards traffic. A device may send data through 
 
 **Do this:**
 
-1. For route A–R–B, write source, forwarding node and destination. Count links traversed.
+1. For a packet traveling from A through router R to B (A–R–B), label source, forwarding node, destination and the number of links.
+
+   _________________________
+
+   _________________________
 
    _________________________
 
@@ -65,7 +69,7 @@ A failed link can interrupt a route. If another route exists, the network may be
 
 **Do this:**
 
-1. Routes are A–R1–B and A–R2–B. Link R1–B fails. Identify the remaining route and explain why redundancy helps.
+1. Routes are A–R1–B and A–R2–B. Link R1–B fails; assume the second route is correctly configured and functioning. Identify the remaining route and explain why an alternate route helps.
 
    _________________________
 
@@ -79,7 +83,7 @@ A local network can connect computers to a switch or access point; a router can 
 
 **Do this:**
 
-1. Draw three devices, an access point or switch, a router and a remote server. Label links and the gateway.
+1. Draw three fictional computers connected to a switch or access point, a local router/gateway and a remote server on another network. Label links and the gateway, and circle one connection used by all three computers to reach the remote server.
 
    ```
    +-------------------------------------------+
@@ -98,7 +102,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can distinguish nodes and links.
 - [ ] I can describe packet addressing.
 - [ ] I can trace a network route.
-- [ ] I can identify a single point of failure.
+- [ ] I can identify a failed link and an alternate route.
 - [ ] I can diagram a simple network.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

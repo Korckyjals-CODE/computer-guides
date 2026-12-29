@@ -10,31 +10,31 @@
 
 ## Files
 
-### Worksheet 1 – Technical
+### Technical
 
-- **Interface-Optimization-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Interface-Optimization-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
-- **Interface-Optimization-Technical-Worksheet.pdf** — Print-ready PDF (exported from the HTML).
+- `Interface-Optimization-Technical-Worksheet.html` — Browser view and print.
+- `Interface-Optimization-Technical-Worksheet.md` — Editable content source.
+- `Interface-Optimization-Technical-Worksheet.pdf` — Letter-size print-ready PDF.
 
-### Worksheet 2 – Social
+### Social
 
-- **Interface-Optimization-Social-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Interface-Optimization-Social-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+- `Interface-Optimization-Social-Worksheet.html` — Browser view and print.
+- `Interface-Optimization-Social-Worksheet.md` — Editable content source.
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- **Fitts's** and **Hick's** laws.
-- Use **hierarchy**.
-- Load time affects users.
-- Compare two designs with a metric.
-- Propose optimizations.
+- I know **Fitts's** and **Hick's** laws.
+- I can use **hierarchy**.
+- I know load time affects users.
+- I can compare two designs with a metric.
+- I can propose optimizations.
 
-### Social worksheet
+### Social
 
-- **speed** can conflict with **access**.
-- Recognize **dark patterns**.
-- Wellbeing is a metric.
-- Propose responsible changes.
-- Write a design rule.
+- I know **speed** can conflict with **access**.
+- I can recognize **dark patterns**.
+- I can suggest a metric related to wellbeing.
+- I can propose responsible changes.
+- I can write a design rule.

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** CPU and memory specifications influence performance, but software, storage, settings and workload also matter. Compare results relevant to the user rather than assuming more cores or RAM always improves every task.
+**What you will learn:** The CPU (processor) executes instructions and RAM holds active program data. CPU and memory specifications influence performance, but software, storage, settings and workload also matter. Compare results relevant to the user rather than assuming more cores or RAM always improves every task.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ A computer running many tabs or large images may benefit from memory capacity. A
 
 ## Part 3 – Compare a budget (about 5 minutes)
 
-Two fictional machines cost $420 and $540. A proposed memory upgrade for the first costs $80; the second needs none. Compare total stated purchase and upgrade costs.
+Fictional machine A costs $420; machine B costs $540. A proposed memory upgrade for the first costs $80; the second needs none. Compare total stated purchase and upgrade costs.
 
 **Do this:**
 
@@ -76,7 +76,7 @@ A benchmark measures a specific workload. It may not represent another applicati
 
 1. Circle the better decision: Use a relevant test and check compatibility · Believe every task will become twice as fast.
 
-2. Discuss or reflect: what information is still needed before purchasing the cheaper option?
+2. Name one performance, compatibility or maintenance detail still needed before choosing the cheaper option.
 
    _________________________
 
@@ -88,7 +88,7 @@ A responsible specification identifies task, relevant test, access requirements,
 
 **Do this:**
 
-1. Draw a comparison matrix for the two fictional machines. Include a test you would request and a decision criterion.
+1. Draw a comparison matrix for A and B using the stated purchase-plus-upgrade costs, the required workload, a compatibility question, and a measurable task test. Unknown performance should remain unknown.
 
    ```
    +-------------------------------------------+
@@ -98,7 +98,7 @@ A responsible specification identifies task, relevant test, access requirements,
    +-------------------------------------------+
    ```
 
-2. Write a conditional recommendation rather than an unsupported guarantee.
+2. Write a conditional recommendation using the calculated costs; state a requirement that might change your choice.
 
    _________________________
 

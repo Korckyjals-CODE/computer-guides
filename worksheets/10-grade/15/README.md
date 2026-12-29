@@ -10,31 +10,31 @@
 
 ## Files
 
-### Worksheet 1 – Technical
+### Technical
 
-- **Data-Quality-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Data-Quality-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
-- **Data-Quality-Technical-Worksheet.pdf** — Print-ready PDF (exported from the HTML).
+- `Data-Quality-Technical-Worksheet.html` — Browser view and print.
+- `Data-Quality-Technical-Worksheet.md` — Editable content source.
+- `Data-Quality-Technical-Worksheet.pdf` — Letter-size print-ready PDF.
 
-### Worksheet 2 – Social
+### Social
 
-- **Data-Quality-Social-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Data-Quality-Social-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+- `Data-Quality-Social-Worksheet.html` — Browser view and print.
+- `Data-Quality-Social-Worksheet.md` — Editable content source.
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- **six quality dimensions**.
-- Spot **errors**.
-- Write a **validation rule**.
-- To keep **raw data**.
-- Plan a cleaning step.
+- I know **six quality dimensions**.
+- I can spot **errors**.
+- I can write a **validation rule**.
+- I know to keep **raw data**.
+- I can plan a cleaning step.
 
-### Social worksheet
+### Social
 
-- Errors can **hurt people**.
-- Share **responsibility**.
-- **report** mistakes.
-- **verify** before sharing.
-- Support **honest correction**.
+- I know errors can **hurt people**.
+- I share **responsibility**.
+- I **report** mistakes.
+- I **verify** before sharing.
+- I support **honest correction**.

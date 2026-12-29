@@ -7,9 +7,9 @@
 ### Technical
 - I can explain sorting keys.
 - I can trace adjacent exchanges.
-- I can count comparisons in a pass.
+- I can complete successive sorting passes.
 - I can describe stability.
-- I can design and test a simple sorting process.
+- I can trace and test a simple sorting process.
 
 ### Social
 - I can distinguish sorting from judging.

@@ -1,12 +1,12 @@
 # Interface Optimization: Social Worksheet
 
-**Grade 10 · Worksheet · About 25 minutes**  
+**Grade 10 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -35,9 +35,9 @@
 
 ## Part 2 – Speed vs. access (about 5 minutes)
 
-Removing text and menus can make a screen faster but harder for new users or screen readers.
+Removing visible labels and menus can reduce clutter but make a screen harder to use. A **screen reader** reads accessible labels and controls aloud.
 
-**Real-life scenario:** An app hides labels to look clean. Blind users cannot tell what buttons do.
+**Real-life scenario:** An app removes visible and accessible labels to look clean. Screen-reader users cannot identify the buttons.
 
 **Discuss with a partner or reflect in writing:** How can designers keep both speed and access?
 
@@ -49,14 +49,14 @@ _________________________________________
 |---|---|
 | Keep labels for screen readers | Keeps access · Hurts access |
 | Hide all text | Keeps access · Hurts access |
-| Offer a simple mode | Keeps access · Hurts access |
+| Offer an accessible simple mode with clear labels | Keeps access · Hurts access |
 | Require fast reflexes | Keeps access · Hurts access |
 
 ---
 
 ## Part 3 – Dark patterns (about 5 minutes)
 
-A **dark pattern** tricks users: a hidden cancel button, a pre-checked box, fake timers, or fake scarcity.
+A **dark pattern** steers users toward choices they might not freely make, for example a hidden cancel button, pre-checked optional data sharing, or a false claim that items are nearly sold out (fake scarcity).
 
 **Real-life scenario:** A subscription page shows a huge “Keep” and a tiny gray “Cancel”.
 
@@ -82,7 +82,7 @@ Optimizing for time spent can harm sleep and attention. Healthy designs include 
 
 **Real-life scenario:** A video app tracks only watch time and suggests more videos nonstop.
 
-**Discuss with a partner or reflect in writing:** Which other metric could measure user wellbeing?
+**Discuss with a partner or reflect in writing:** Which other metric could help assess user wellbeing (e.g. whether users take their planned breaks)?
 
 _________________________________________
 
@@ -103,7 +103,10 @@ A responsible interface balances speed with accessibility, wellbeing and informe
 **Do this:** Draw a screen that is quick, accessible, and honest.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write one rule for responsible optimization.
@@ -118,7 +121,7 @@ _________________________
 
 - [ ] I know **speed** can conflict with **access**.
 - [ ] I can recognize **dark patterns**.
-- [ ] I know wellbeing is a metric.
+- [ ] I can suggest a metric related to wellbeing.
 - [ ] I can propose responsible changes.
 - [ ] I can write a design rule.
 

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Complex systems involve many people, processes and rules. An intervention may have unintended effects. Responsible analysis asks whose outcomes change and how to evaluate them.
+**What you will learn:** Complex systems involve interacting people, processes and rules; effects can feed back into future behavior. An intervention may have unintended effects. Responsible analysis asks whose outcomes change and how to evaluate them.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Map stakeholders (about 5 minutes)
 
-A school service affects users who submit requests, staff who process them, and people waiting for results. A change in one group may alter workload for another.
+A fictional school service receives requests, staff process them, and users wait for replies. A faster form may increase request volume without increasing staff capacity. A change in one group may alter workload for another.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ A school service affects users who submit requests, staff who process them, and 
 
 ## Part 3 – Consider feedback (about 5 minutes)
 
-A confusing status message may cause users to resubmit. Duplicate submissions increase staff work and delay replies, leading to more submissions.
+A confusing status message may cause users to resubmit. This forms a reinforcing feedback loop when extra work leads to more delays and more retries. Duplicate submissions increase staff work and delay replies, leading to more submissions.
 
 **Do this:**
 
@@ -67,7 +67,7 @@ A confusing status message may cause users to resubmit. Duplicate submissions in
 
 ## Part 4 – Compare interventions (about 5 minutes)
 
-An intervention can save time but affect access or privacy. Compare both benefits and risks before selecting it.
+An intervention can save time but affect access or privacy. Public display of private details is unacceptable even if fast; a private authorized status view can improve access while protecting records. Compare both benefits and risks before selecting it.
 
 **Do this:**
 
@@ -76,7 +76,7 @@ An intervention can save time but affect access or privacy. Compare both benefit
    | Option | Benefit | Risk |
    | --- | --- | --- |
    | Show private request details publicly | _____ | _____ |
-   | Show private status only after authentication | _____ | _____ |
+   | Show own status after identity and permission checks | _____ | _____ |
 
 ---
 
@@ -86,7 +86,7 @@ An evidence-based decision names assumptions, intended outcomes, unintended risk
 
 **Do this:**
 
-1. Draw a system map showing one feedback loop, a safeguard and a monitoring measure.
+1. Draw a system map of the fictional request service: delay → uncertainty → retry → more work → delay. Add a private status safeguard and a measure of improvement.
 
    ```
    +-------------------------------------------+
@@ -96,7 +96,9 @@ An evidence-based decision names assumptions, intended outcomes, unintended risk
    +-------------------------------------------+
    ```
 
-2. Discuss or reflect: What would make you revise the chosen intervention?
+2. State evidence that would make you revise the chosen intervention, and one limitation of relying on a single measure.
+
+   _________________________
 
    _________________________
 

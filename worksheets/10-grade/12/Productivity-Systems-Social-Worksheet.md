@@ -1,12 +1,12 @@
 # Productivity Systems: Social Worksheet
 
-**Grade 10 · Worksheet · About 25 minutes**  
+**Grade 10 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Productivity systems collide with **other people**—shared deadlines, notifications, and culture. Healthy systems include boundaries and respect for teammates’ methods.
+**What you will learn:** **Productivity systems** are repeatable tools and routines for planning and completing work. In teams, they affect shared deadlines, notifications, and culture. Healthy systems include boundaries and respect for teammates’ methods.
 
 **Do this:**
 
@@ -35,9 +35,9 @@
 
 ## Part 2 – Shared systems vs personal systems (about 5 minutes)
 
-Teams need a **shared** source of truth (board, doc, calendar). Personal systems can differ if handoffs into the shared system are reliable.
+Teams need a **shared** reference list of current tasks and status (board, doc, calendar). Personal systems can differ if handoffs into the shared system are reliable.
 
-**Real-life scenario:** One member tracks only in their head. Others use the board. The head-tracker’s tasks stay invisible until crisis.
+**Real-life scenario:** One member tracks only in their head. Others use the board. The tasks kept only in memory stay invisible until a deadline is missed.
 
 **Discuss with a partner or reflect in writing:** What minimum shared update is fair to require?
 
@@ -69,6 +69,8 @@ _________________________________________
 
    _________________________
 
+   _________________________
+
 2. **Circle** healthier culture: Batch replies · Instant reply or you’re lazy
 
 ---
@@ -97,10 +99,13 @@ _________________________________________
 
 A team agreement defines responsibilities, handoffs and notification habits.
 
-**Do this:** Draft a one-page operating agreement: shared tracker, response window, weekly review, overload signal.
+**Do this:** Draft a short four-point operating agreement: shared tracker, response window, weekly review, overload signal.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 **Define the signal** someone uses when at capacity.

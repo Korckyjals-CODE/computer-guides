@@ -12,7 +12,7 @@
 - I can trace a message through a layered model.
 
 ### Social
-- I understand layered responsibility.
+- I can explain why layered responsibilities matter.
 - I can identify limits of each layer's evidence.
 - I can evaluate privacy and access needs.
 - I can compare diagnostic approaches responsibly.

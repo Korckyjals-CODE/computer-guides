@@ -21,13 +21,13 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Operating systems let people work with shared resources. Settings, permissions, updates and accessibility affect reliability and users' rights. Administrative actions should follow a clear authorized process.
+**What you will learn:** An operating system (OS) manages shared hardware and software resources, including accounts and device settings. Settings, permissions, updates and accessibility affect reliability and users' rights. Administrative actions should follow a clear authorized process.
 
 **Do this:**
 
 1. Circle a sound administration rule: Give only necessary privileges · Give every visitor full control.
 
-2. Name an accessibility setting used by an OS.
+2. An OS may offer text magnification and keyboard navigation. Choose one of these settings and name the need it supports.
 
    _________________________
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Balance permissions (about 5 minutes)
 
-A regular account may access its own files and approved apps. An administrative account may change protected settings if authorized. Too much privilege increases risk.
+In this fictional school model, regular accounts use own files and approved apps. Only authorized administrators can install shared software or change protected settings. No account may view another’s private documents without authorization. Too much privilege increases risk.
 
 **Do this:**
 
@@ -55,12 +55,12 @@ Updates may address defects and improve security, but change can interrupt work.
 
 **Do this:**
 
-1. Give a benefit and risk for each option.
+1. Give one possible benefit and one risk or cost for each update approach.
 
    | Approach | Benefit | Risk |
    | --- | --- | --- |
    | Test update before rollout | _____ | _____ |
-   | Install without warning | _____ | _____ |
+   | Install during class without warning | _____ | _____ |
 
 ---
 
@@ -72,7 +72,7 @@ An OS can provide magnification, keyboard navigation and other settings. Users s
 
 1. Circle a good practice: Offer approved accessibility adjustments · Refuse all settings changes for everyone.
 
-2. Discuss or reflect: why should access and security both appear in a maintenance plan?
+2. Explain why maintenance should preserve both accessibility and security.
 
    _________________________
 
@@ -84,7 +84,7 @@ A policy should state purpose, authorized roles, backup, communication, safe che
 
 **Do this:**
 
-1. Draw a maintenance workflow showing a test, approval, deployment by authorized staff and review.
+1. Draw a fictional update workflow showing compatibility/accessibility test, backup, approval, user notice, authorized installation and review.
 
    ```
    +-------------------------------------------+
@@ -94,7 +94,7 @@ A policy should state purpose, authorized roles, backup, communication, safe che
    +-------------------------------------------+
    ```
 
-2. Write one user-facing success measure.
+2. Name one measurable sign that users can still complete their needed tasks after an update.
 
    _________________________
 

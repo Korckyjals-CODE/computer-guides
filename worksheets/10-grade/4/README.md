@@ -8,7 +8,7 @@
 - I can distinguish nodes and links.
 - I can describe packet addressing.
 - I can trace a network route.
-- I can identify a single point of failure.
+- I can identify a failed link and an alternate route.
 - I can diagram a simple network.
 
 ### Social

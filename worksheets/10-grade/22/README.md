@@ -7,7 +7,7 @@
 ### Technical
 - I can define reliability.
 - I can calculate success and loss rates.
-- I can compare repeated observations.
+- I can calculate availability and compare observations.
 - I can model a redundant route.
 - I can propose meaningful tests.
 
@@ -15,7 +15,7 @@
 - I can identify reliability impacts.
 - I can compare results fairly.
 - I can recognize unsupported conclusions.
-- I can evaluate redundancy and access.
+- I can recommend alternatives to maintain access.
 - I can recommend and review priorities.
 
 ## Files

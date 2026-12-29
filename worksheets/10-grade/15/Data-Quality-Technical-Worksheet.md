@@ -1,12 +1,12 @@
 # Data Quality: Technical Worksheet
 
-**Grade 10 · Worksheet · About 25 minutes**  
+**Grade 10 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -35,28 +35,28 @@
 
 ## Part 2 – Dimensions of quality (about 5 minutes)
 
-**Accuracy**: values are correct. **Completeness**: nothing missing. **Consistency**: same format everywhere. **Timeliness**: up to date. **Validity**: follows rules. **Uniqueness**: no duplicates.
+**Accuracy**: values are correct. **Completeness**: all required values present. **Consistency**: values agree across records and follow shared conventions. **Timeliness**: up to date. **Validity**: follows rules. **Uniqueness**: no unintended duplicate records for the same entity.
 
-**Real-life scenario:** A table lists age = -5, a blank email and the same student twice.
+**Real-life scenario:** A table lists age = -5, a blank required email and the same student listed twice by mistake.
 
 **Discuss with a partner or reflect in writing:** Which dimensions fail?
 
 _________________________________________
 
-**Do this:** Match each problem to a dimension.
+**Do this:** Match each problem to the dimension most directly tested by the stated rule.
 
 | Problem | Dimension |
 |---|---|
-| Age is -5 | Accuracy · Completeness · Validity · Uniqueness |
-| Email is blank | Accuracy · Completeness · Validity · Uniqueness |
+| Age violates permitted range (−5) | Accuracy · Completeness · Validity · Uniqueness |
+| Required email is blank | Accuracy · Completeness · Validity · Uniqueness |
 | The same student appears twice | Accuracy · Completeness · Validity · Uniqueness |
-| Phone has letters | Accuracy · Completeness · Validity · Uniqueness |
+| Phone field violates digits-only rule | Accuracy · Completeness · Validity · Uniqueness |
 
 ---
 
 ## Part 3 – Finding errors (about 5 minutes)
 
-**Profiling** counts blanks, duplicates and unusual values. **Validation rules** such as “age between 3 and 100” stop bad data at entry.
+**Profiling** counts blanks, duplicates and unusual values. **Validation rules** such as “age between 3 and 100” reject entries that break stated rules; valid-looking values can still be incorrect.
 
 **Real-life scenario:** A form accepts the date 31 February.
 
@@ -100,10 +100,13 @@ _________________________________________
 
 Data quality describes whether information is accurate, complete, consistent and useful for its purpose.
 
-**Do this:** Draw a small dashboard with three quality indicators and their percentages.
+**Do this:** Draw three quality indicators for 20 fictional records: 18 complete, 16 valid, 19 unique. Compute each percentage as count ÷ 20 × 100.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Explain which one needs attention first.

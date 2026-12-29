@@ -1,12 +1,12 @@
 # Systems Efficiency: Technical Worksheet
 
-**Grade 10 · Worksheet · About 25 minutes**  
+**Grade 10 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -37,7 +37,7 @@
 
 Common measures are **throughput** (work done per time), **latency** (delay), and **utilization** (how much capacity is used).
 
-**Real-life scenario:** A server answers 100 requests per second with a 2 second delay.
+**Real-life scenario:** A server completes 100 requests per second with an average response time of 2 seconds.
 
 **Discuss with a partner or reflect in writing:** Which numbers are throughput and latency?
 
@@ -55,7 +55,7 @@ _________________________________________
 
 ## Part 3 – Finding inefficiency (about 5 minutes)
 
-Inefficiency hides in **bottlenecks**, **idle** resources, **duplicate** work, and **overload**. Monitoring tools reveal them.
+A **bottleneck** limits overall work rate; **idle** resources are unused; **duplicate** work repeats unnecessarily; **overload** occurs when demand exceeds capacity. Monitoring tools reveal them.
 
 **Real-life scenario:** A network is slow because one link carries all traffic.
 
@@ -102,7 +102,10 @@ A diagram can show where resources are used.
 **Do this:** Draw a system with input, processing, output, and one bottleneck.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write one improvement for the bottleneck.

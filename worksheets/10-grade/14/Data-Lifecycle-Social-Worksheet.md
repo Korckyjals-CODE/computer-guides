@@ -1,12 +1,12 @@
 # Data Lifecycle: Social Worksheet
 
-**Grade 10 · Worksheet · About 25 minutes**  
+**Grade 10 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Data about people has a life too. Respecting privacy, consent, and the right to delete data builds trust between organizations and people.
+**What you will learn:** Data about people has a life too. Respecting **privacy** (appropriate protection and use of personal data), informed permission and applicable deletion rights builds trust.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Consent (about 5 minutes)
 
-People should know what data is collected and agree to it.
+**Consent** is freely given, informed agreement. People should know how personal data is used; when consent is required, obtain it appropriately and follow school rules.
 
 **Real-life scenario:** An app collects location data without asking.
 
@@ -56,11 +56,11 @@ _________________________________________
 
 ## Part 3 – Right to delete (about 5 minutes)
 
-Many laws let people ask companies to delete their data.
+People may request deletion of personal data. Whether deletion is required depends on applicable law, record obligations and the purpose. Organizations should verify requests privately and explain any lawful retention.
 
 **Real-life scenario:** A user asks an app to delete their account and data.
 
-**Critical thinking:** How should the company respond?
+**Critical thinking:** How should the company verify and respond to the request without exposing private information?
 
 _________________________________________
 
@@ -100,13 +100,16 @@ _________________________________________
 
 Responsible data management limits what is collected and retains it only while there is a valid purpose.
 
-**Do this:** Draw a person with a lock and a trash can showing they control their data.
+**Do this:** Draw a data-request flow: submit a request, verify identity privately, check retention obligations, delete where permitted or explain why retained.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
-Write one right people have over their data.
+Write one request people may make about their data.
 
 _________________________
 
@@ -117,7 +120,7 @@ _________________________
 **Checklist.** Put a ✓ in the box when it is true for you.
 
 - [ ] I know **consent**.
-- [ ] I know the right to **delete**.
+- [ ] I can describe a deletion request and its limits.
 - [ ] I value **transparency**.
 - [ ] I protect **privacy**.
 - [ ] I respect people's data.

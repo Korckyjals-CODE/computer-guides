@@ -33,7 +33,7 @@
 
 ## Part 2 – Compare video settings (about 5 minutes)
 
-A video bit rate is the amount of data per second. Higher resolution or frame rate often needs more data at a similar quality. The best settings depend on the content and intended screen.
+A video **bit rate** is the amount of data per second. **Resolution** is image width and height in pixels; **frame rate** is pictures shown per second. Higher resolution or frame rate often needs more data at similar quality. The best settings depend on the content and intended screen.
 
 **Real-life scenario:** A fictional science animation is tested on a classroom tablet. A label score of 1 means unreadable; 5 means very clear.
 
@@ -67,7 +67,7 @@ A 30-second video at a constant 2 Mb/s uses 60 megabits, or 7.5 megabytes (MB), 
 
    _________________________
 
-2. Select all options that meet both a 6 MB limit and a label score of at least 3 (calculate C only if needed).
+2. Select all options that meet both a 6 MB limit and a label score of at least 3 (C may be ruled out by its label score without calculating its size).
 
    _________________________
 
@@ -77,7 +77,7 @@ A 30-second video at a constant 2 Mb/s uses 60 megabits, or 7.5 megabytes (MB), 
 
 A setting that fits the size limit may still fail on a device. Test with the same display and network conditions, and inspect important details instead of relying on one metric.
 
-**Real-life scenario:** A test file fits on a tablet, but a learner reports that its small captions are difficult to read.
+**Real-life scenario:** A test file fits on a tablet, but a learner reports that its small on-screen text labels are difficult to read.
 
 **Do this:**
 
@@ -95,7 +95,7 @@ A setting that fits the size limit may still fail on a device. Test with the sam
 
 ## Part 5 – Decide and verify (about 5 minutes)
 
-Use the mandatory constraints to reject unsuitable settings before comparing optional benefits. Retain the master file so another version can be made if the audience changes.
+Use the mandatory constraints to reject unsuitable settings before comparing optional benefits. Retain the **master file** (the original high-quality editable copy) so another version can be made if the audience changes.
 
 **Do this:**
 

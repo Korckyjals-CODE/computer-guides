@@ -55,9 +55,9 @@ For this exercise, likelihood and impact each range from 1 to 3. Priority = like
 
 | Concern | Likelihood | Impact | Score |
 | --- | --- | --- | --- |
-| Missing backup | 3 | 3 | _____ |
+| Data loss without a backup | 3 | 3 | _____ |
 | Brief service interruption | 2 | 2 | _____ |
-| Unclear permissions | 3 | 2 | _____ |
+| Unauthorized access due to unclear permissions | 3 | 2 | _____ |
 
 **Do this:**
 
@@ -71,17 +71,17 @@ For this exercise, likelihood and impact each range from 1 to 3. Priority = like
 
 ## Part 4 – Choose controls for the case (about 5 minutes)
 
-Different safeguards serve different purposes. A tested backup supports recovery; role-based permissions restrict authorized actions; a reporting route helps bring problems to trained people.
+Different safeguards serve different purposes. A tested backup supports recovery; **role-based permissions** limit each user to approved actions; a reporting route helps bring problems to trained people.
 
 **Do this:**
 
 1. Suggest a control for each concern in Part 3.
 
-   _________________________
+   Data loss: _________________________
 
-   _________________________
+   Service interruption: _________________________
 
-   _________________________
+   Unauthorized access: _________________________
 
 2. Explain why a backup alone does not solve unclear permissions.
 
@@ -95,7 +95,7 @@ A useful case summary separates evidence, uncertainty, risk priority, proposed c
 
 **Do this:**
 
-1. Sketch a case worksheet with boxes for facts, risks, controls and follow-up checks.
+1. Draw a case summary for the unavailable schedule: boxes for facts and uncertainty, possible risks, controls, and follow-up checks. Use Part 3’s fictional scores only as illustrative priorities, not as confirmed findings. Mark the actual likelihood and impact as unknown until there is case-specific evidence.
 
    ```
    +-------------------------------------+

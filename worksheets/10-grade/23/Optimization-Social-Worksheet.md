@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Optimization should improve the experience for the people using media, not merely a technical score. Faster downloads are useful only if essential instructions remain available and readable.
+**What you will learn:** **Optimization** means improving a chosen outcome while meeting essential requirements. It should improve the experience for the people using media, not merely a technical score. Faster downloads are useful only if essential instructions remain available and readable.
 
 **Do this:**
 
@@ -51,15 +51,17 @@ A fictional school guide includes a detailed diagram and text. A smaller version
 
 ## Part 3 – Compare pilot outcomes (about 5 minutes)
 
-Pilot A: 36 of 40 learners complete a fictional task; B: 38 of 50. Completion percentage = completed ÷ attempted × 100. Compare the percentage-point difference.
+Pilot A: 36 of 40 learners complete a fictional task; B: 38 of 50. Completion percentage = completed ÷ attempted × 100. A percentage-point difference is one percentage minus another.
 
 **Do this:**
 
-1. Calculate both completion rates and their difference.
+1. Calculate both completion rates and their percentage-point difference.
 
-   _________________________
+   Pilot A: _________________________
 
-   _________________________
+   Pilot B: _________________________
+
+   Difference: _________________________
 
 2. State one missing detail that could affect the interpretation.
 
@@ -69,7 +71,7 @@ Pilot A: 36 of 40 learners complete a fictional task; B: 38 of 50. Completion pe
 
 ## Part 4 – Protect originals and permissions (about 5 minutes)
 
-A published copy may be optimized, but the source should remain protected. Compression and cropping do not by themselves establish consent or erase all private details.
+A published copy may be optimized, but the source should remain protected. **Compression** reduces file size; **cropping** removes parts of an image. Neither establishes consent or erases all private details. Keep an authorized original and check creator rights and permission from identifiable people for the intended audience; do not share without required permission.
 
 **Do this:**
 
@@ -87,7 +89,7 @@ An accountable media decision states objective, safeguard, test sample and backu
 
 **Do this:**
 
-1. Draw a review process with speed and accessibility checks and a fallback or revision route.
+1. Draw a review process for the Part 2 guide with speed, readable labels and accessibility checks, plus a fallback or revision route.
 
    ```
    +-------------------------------------------+

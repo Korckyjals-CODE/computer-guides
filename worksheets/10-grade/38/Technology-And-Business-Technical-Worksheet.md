@@ -59,7 +59,7 @@ A fictional shop processes eight orders one at a time. Processing takes 6 minute
 
    _________________________
 
-2. Calculate minutes saved.
+2. Calculate minutes saved. If the digital method needs 10 minutes of setup before processing and the old method needs none, compare the new total times.
 
    _________________________
 
@@ -89,7 +89,7 @@ A process diagram shows inputs, actions, outputs and verification. A digital rec
 
 **Do this:**
 
-1. Draw a fictional order flow with four steps, including a check of the completed order.
+1. Draw a fictional order flow from request to stock check, preparation and verification/receipt. Mark the improved step and one check for order accuracy.
 
    ```
    +-------------------------------------+
@@ -99,7 +99,11 @@ A process diagram shows inputs, actions, outputs and verification. A digital rec
    +-------------------------------------+
    ```
 
-2. Mark the step improved by technology.
+2. Using the times from Part 3, explain when the digital method is worth adopting despite setup or training costs.
+
+   _________________________
+
+   _________________________
 
 ---
 

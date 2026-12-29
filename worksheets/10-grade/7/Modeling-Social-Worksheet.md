@@ -27,7 +27,7 @@
 
 1. Circle a good modeling question: Which fields serve the purpose? · How can we collect everything?
 
-2. Name a stakeholder in a reservation system.
+2. Name a stakeholder (a person or group affected) in a reservation system.
 
    _________________________
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Consider perspectives (about 5 minutes)
 
-A room reservation model might help teachers and office staff. Include availability and time; not unnecessary contact details or personal information.
+A room reservation model might help teachers find available times, office staff resolve conflicts and support staff respond to system faults. Each needs different information; avoid unnecessary personal details.
 
 **Do this:**
 
@@ -77,7 +77,7 @@ A model may assume internet access or a fixed schedule, which can exclude users 
 
    _________________________
 
-2. Discuss or reflect: How should a user report an inaccurate reservation?
+2. Explain how a user should report an inaccurate reservation to authorized staff without publicly revealing private details.
 
    _________________________
 
@@ -89,7 +89,7 @@ A model should document its purpose, relevant fields, role access and how errors
 
 **Do this:**
 
-1. Draw a decision map with purpose, fields, access and corrections.
+1. Draw a map for a fictional room booking model: purpose, necessary fields, roles allowed to read/edit, error-report route and correction review.
 
    ```
    +-------------------------------------------+
@@ -99,7 +99,7 @@ A model should document its purpose, relevant fields, role access and how errors
    +-------------------------------------------+
    ```
 
-2. Write one safeguard against an unnecessary data field.
+2. Write a rule that rejects collecting an unnecessary field, with an example.
 
    _________________________
 

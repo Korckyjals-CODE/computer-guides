@@ -10,31 +10,31 @@
 
 ## Files
 
-### Worksheet 1 – Technical
+### Technical
 
-- **Data-Lifecycle-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Data-Lifecycle-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
-- **Data-Lifecycle-Technical-Worksheet.pdf** — Print-ready PDF (exported from the HTML).
+- `Data-Lifecycle-Technical-Worksheet.html` — Browser view and print.
+- `Data-Lifecycle-Technical-Worksheet.md` — Editable content source.
+- `Data-Lifecycle-Technical-Worksheet.pdf` — Letter-size print-ready PDF.
 
-### Worksheet 2 – Social
+### Social
 
-- **Data-Lifecycle-Social-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Data-Lifecycle-Social-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+- `Data-Lifecycle-Social-Worksheet.html` — Browser view and print.
+- `Data-Lifecycle-Social-Worksheet.md` — Editable content source.
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- Name the **six stages**.
-- **retention**.
-- **secure deletion**.
-- Match actions to stages.
-- Plan data from start to end.
+- I can name the **six stages**.
+- I know **retention**.
+- I know **secure deletion**.
+- I can match actions to stages.
+- I plan data from start to end.
 
-### Social worksheet
+### Social
 
-- **consent**.
-- The right to **delete**.
-- Value **transparency**.
-- Protect **privacy**.
-- Respect people's data.
+- I know **consent**.
+- I can describe a deletion request and its limits.
+- I value **transparency**.
+- I protect **privacy**.
+- I respect people's data.

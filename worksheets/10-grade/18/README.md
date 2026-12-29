@@ -14,32 +14,31 @@
 
 ## Files
 
-- `Decision-Making-Technical-Worksheet.html` and `Decision-Making-Technical-Worksheet.md`: print-ready HTML and editable source text; `Decision-Making-Technical-Worksheet.pdf`: letter-size PDF.
+### Technical
 
-- `Decision-Making-Social-Worksheet.html` and `Decision-Making-Social-Worksheet.md`: print-ready HTML and editable source text.
+- `Decision-Making-Technical-Worksheet.html` — Browser view and print.
+- `Decision-Making-Technical-Worksheet.md` — Editable content source.
+- `Decision-Making-Technical-Worksheet.pdf` — Letter-size print-ready PDF.
+
+### Social
+
+- `Decision-Making-Social-Worksheet.html` — Browser view and print.
+- `Decision-Making-Social-Worksheet.md` — Editable content source.
 
 ## Learning objectives
 
 ### Technical
 
 - I can define criteria and constraints.
-
 - I can calculate weighted scores.
-
 - I can compare alternatives.
-
 - I can test sensitivity to assumptions.
-
 - I can verify a decision's outcome.
 
 ### Social
 
 - I can identify stakeholders.
-
 - I can weigh benefits and risks.
-
 - I can recognize possible bias.
-
 - I can explain my decision criteria.
-
 - I can review decisions when evidence changes.

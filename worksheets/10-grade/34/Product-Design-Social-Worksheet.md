@@ -33,7 +33,7 @@
 
 ## Part 2 – Recognize access barriers (about 5 minutes)
 
-The same design can affect users differently. A public daily-login ranking may confuse internet access with effort.
+The same design can affect users differently. A public daily-login ranking may confuse internet access with effort. It also exposes individual activity records; a teacher can review private work evidence rather than rank learners publicly.
 
 **Do this:**
 
@@ -65,7 +65,7 @@ A tool should explain what information it needs and why. Collect only what is ne
 
 ## Part 4 – Listen to users (about 5 minutes)
 
-A fictional school introduces a new learning tool. Some users cannot find earlier feedback, and training is limited.
+A fictional school introduces a new learning tool. Some users cannot find earlier **feedback** (comments about what works and what needs improvement in their work), and training is limited. Ask permission before collecting feedback, explain the purpose and audience, and do not collect unrelated private information.
 
 **Do this:**
 

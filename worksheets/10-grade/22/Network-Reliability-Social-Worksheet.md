@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Reliable networks support education, work and shared services. Interruptions affect users differently. Good planning considers consequences, access alternatives, evidence and cost, not just a high headline percentage.
+**What you will learn:** **Network reliability** means consistently providing the intended service. Reliable networks support education, work and shared services. Interruptions affect users differently. Good planning considers consequences, access alternatives, evidence and cost, not just a high headline percentage.
 
 **Do this:**
 
@@ -39,7 +39,7 @@ A fictional school uses a network for announcements, worksheet access and submit
 
 **Do this:**
 
-1. Describe an impact and fallback.
+1. Describe one impact of an interruption and one fallback (alternative way to provide the service) for each row.
 
    | Service | Impact | Fallback |
    | --- | --- | --- |
@@ -74,7 +74,7 @@ When services fail, users need timely, accurate updates. A statement should desc
 
 1. Circle the helpful update: Access is interrupted; next check at 10 · Someone ruined the network on purpose.
 
-2. Discuss or reflect: why should a support notice include a fallback even when the cause is unknown?
+2. Explain in writing: why should a support notice include a fallback even when the cause is unknown?
 
    _________________________
 
@@ -98,7 +98,9 @@ A reliability plan should state priorities, recovery alternatives and review cri
 
 2. Write a measure of reliability and one of user access.
 
-   _________________________
+   Reliability: _________________________
+
+   Access: _________________________
 
 ---
 
@@ -109,7 +111,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can identify reliability impacts.
 - [ ] I can compare results fairly.
 - [ ] I can recognize unsupported conclusions.
-- [ ] I can evaluate redundancy and access.
+- [ ] I can recommend alternatives to maintain access.
 - [ ] I can recommend and review priorities.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
