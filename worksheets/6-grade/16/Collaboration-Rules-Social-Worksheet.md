@@ -1,12 +1,12 @@
 # Collaboration Rules: Social Worksheet
 
-**Grade 6 · Worksheet · About 25 minutes**  
+**Grade 6 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -50,7 +50,7 @@ _________________________________________
 | Thanks for the update | Respectful · Not respectful |
 | STOP DOING THAT!!! | Respectful · Not respectful |
 | Could you check this? | Respectful · Not respectful |
-| Sending jokes about a teammate | Respectful · Not respectful |
+| Sending a joke that mocks a teammate | Respectful · Not respectful |
 
 ---
 
@@ -78,7 +78,7 @@ _________________________________________
 
 ## Part 4 – Fixing problems (about 5 minutes)
 
-If a rule is broken, talk to the person kindly first. If it continues, tell the teacher.
+For a minor mistake, ask kindly first. If it continues, tell the teacher. If you feel unsafe or see threats, get help from a trusted adult right away.
 
 **Real-life scenario:** A friend keeps deleting parts of the shared document.
 
@@ -103,10 +103,13 @@ A **team agreement** writes down respectful online habits and what happens if a 
 **Do this:** Write a team agreement with three rules.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
-Write one consequence.
+Write one fair response, such as restoring work with teacher help.
 
 _________________________
 
@@ -118,7 +121,7 @@ _________________________
 
 - [ ] I use **respectful** words.
 - [ ] I give **credit**.
-- [ ] I speak **kindly** first.
+- [ ] I can respond **kindly** to a minor mistake.
 - [ ] I involve the **teacher** if needed.
 - [ ] I can write a team agreement.
 

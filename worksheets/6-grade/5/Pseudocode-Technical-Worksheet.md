@@ -33,7 +33,7 @@
 
 ## Part 2 – Variables (about 5 minutes)
 
-A variable is a named place for a value. Let total = 3, then set total = total + 4.
+A variable has a name and holds a value that can change. Set total = 3, meaning the running total is 3. Then set total = total + 4 (replace the old value with old value plus 4).
 
 **Do this:**
 
@@ -67,7 +67,13 @@ A loop repeats instructions. Set count = 0, then repeat 4 times: count = count +
 
 **Do this:**
 
-1. Write the value after each iteration and the final count.
+1. Write count after each of the four repetitions, then the final count.
+
+   _________________________
+
+   _________________________
+
+   _________________________
 
    _________________________
 
@@ -77,19 +83,21 @@ A loop repeats instructions. Set count = 0, then repeat 4 times: count = count +
 
 ## Part 5 – Write an algorithm (about 5 minutes)
 
-Pseudocode can specify input, processing and output. It should be clear enough to test by hand.
+Pseudocode can specify input, processing and output. Example: READ input; SET result = input + 1; DISPLAY result. A trace for input 3 gives result 4.
 
 **Do this:**
 
-1. Write pseudocode to read two numbers, calculate their sum and display it. Trace a test with 4 and 7.
+1. Write three pseudocode lines: read two numbers, set their sum, display the sum. Then write the sum and displayed output when the inputs are 4 and 7.
 
-   ```
-   +-------------------------------------------+
-   |                                           |
-   |                                           |
-   |                                           |
-   +-------------------------------------------+
-   ```
+   _________________________
+
+   _________________________
+
+   _________________________
+
+   _________________________
+
+   _________________________
 
 ---
 

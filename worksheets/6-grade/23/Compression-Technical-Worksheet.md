@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Compression** reduces the amount of data needed to represent information. Lossless compression lets the original data be recovered exactly; lossy compression may discard detail to reduce size.
+**What you will learn:** **Compression** reduces the amount of data needed to represent information. **Lossless compression** lets the original data be recovered exactly; **lossy compression** may discard detail to reduce size.
 
 **Do this:**
 
@@ -37,7 +37,7 @@
 
 ## Part 2 – Lossless example (about 5 minutes)
 
-Run-length encoding can replace a consecutive run of repeated symbols with a count and the symbol. Example: AAAABB → 4A2B. This is a paper model; real file encodings use precise formats.
+**Run-length encoding** can replace each uninterrupted run of the same symbol with a count followed by the symbol. Example: AAAABB → 4A2B. Record even a single symbol with count 1. This is a paper model; real file encodings use precise formats.
 
 **Do this:**
 
@@ -57,7 +57,7 @@ Run-length encoding can replace a consecutive run of repeated symbols with a cou
 
 ## Part 3 – Compare sizes (about 5 minutes)
 
-Percentage saving = (original size − compressed size) ÷ original size × 100. File A starts at 100 KB and becomes 40 KB; B starts at 200 KB and becomes 150 KB.
+**KB** (kilobyte) is a unit of file size. Savings in KB = original size − compressed size. Percentage saved = savings ÷ original size × 100. Example: 50 KB becomes 30 KB, so savings = 20 KB; (20 ÷ 50) × 100 = 40%. File A goes from 100 KB to 40 KB; B goes from 200 KB to 150 KB.
 
 **Do this:**
 
@@ -80,7 +80,7 @@ Lossy image compression can reduce file size by removing some detail. Repeated l
 
 **Do this:**
 
-1. Choose a suitable approach for an editable original: lossless · repeated lossy saves.
+1. Circle a suitable compressed format for an editable master which must preserve exact image data: lossless · repeated lossy saves.
 
 2. Explain a reason to keep a smaller copy for viewing.
 
@@ -94,7 +94,7 @@ A test compares results using the same input and intended output. Keep the origi
 
 **Do this:**
 
-1. Draw a compression test flow from original to lossless copy and lossy copy. Add checks for file size, visual clarity and exact recovery where required.
+1. Draw a test flow from one original image to a lossless copy and a lossy viewing copy. Show decoding each, comparing their sizes with the original, checking both for clarity, and comparing the lossless recovered data with the original exactly.
 
    ```
    +-------------------------------------------+

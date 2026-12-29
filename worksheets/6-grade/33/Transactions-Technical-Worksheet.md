@@ -97,7 +97,7 @@ A **pending** transaction is not yet final in this model. A confirmed transactio
 
 ## Part 5 – Check a receipt (about 5 minutes)
 
-A **receipt** records details of an exchange. Comparing it with a transaction record can reveal a discrepancy, such as a different amount or a missing confirmation. A discrepancy should be reviewed, not guessed or charged again automatically.
+A **receipt** records details of an exchange. Comparing it with a transaction record can reveal a **discrepancy** (a difference between records), such as a different amount or a missing confirmation. A discrepancy should be reviewed, not guessed or charged again automatically.
 
 **Do this:**
 

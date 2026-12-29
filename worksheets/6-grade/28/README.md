@@ -9,7 +9,7 @@
 - I can distinguish examples and labels.
 - I can infer a possible rule from examples.
 - I can check the result on a new example.
-- I can model a revised learning rule.
+- I can compare two rules and explain conflicting labels.
 
 ### Social
 - I can explain why AI predictions may be wrong.

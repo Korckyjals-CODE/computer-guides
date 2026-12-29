@@ -23,18 +23,18 @@
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- A **convention** is a consistent pattern.
-- Name **camel, snake and kebab** styles.
-- The **order** of parts matters.
-- **rewrite** a name in one style.
-- Check names with a checklist.
+- I know a **convention** is a consistent pattern.
+- I can name **camel, snake and kebab** styles.
+- I know the **order** of parts matters.
+- I can **rewrite** a name in one style.
+- I can check names with a checklist.
 
-### Social worksheet
+### Social
 
-- Conventions guide **groups**.
-- Conventions differ across **cultures**.
-- **adapt** my style.
-- Conventions can **change**.
-- Explain one convention.
+- I know conventions guide **groups**.
+- I know conventions differ across **cultures**.
+- I can **adapt** my style.
+- I know conventions can **change**.
+- I can explain one convention.

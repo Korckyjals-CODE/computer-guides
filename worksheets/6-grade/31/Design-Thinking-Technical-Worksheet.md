@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Design thinking** is an approach to solving problems creatively around people's needs. You understand who you are helping, state the problem, brainstorm ideas, make a simple **prototype**, and test it to receive feedback. You may return to earlier phases as you learn.
+**What you will learn:** **Design thinking** is an approach to solving problems creatively around people's needs. You understand who you are helping, state the problem, brainstorm ideas, make a simple **prototype** (an early model), and test it to receive **feedback** (information about what works or needs improvement). You may return to earlier phases as you learn.
 
 **Do this:**
 
@@ -124,7 +124,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can explain why understanding a user helps define a problem.
 - [ ] I can brainstorm and create a simple prototype.
 - [ ] I can explain how testing informs improvement.
-- [ ] I can plan to use the phases for a problem of my own.
+- [ ] I can apply design-thinking phases to a problem.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

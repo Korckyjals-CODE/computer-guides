@@ -8,12 +8,12 @@
 - I can define protocol.
 - I can apply a message format.
 - I can interpret a confirmation.
-- I can detect conflicting rules.
+- I can identify an invalid message format.
 - I can design a simple protocol.
 
 ### Social
 - I can explain why agreed rules matter.
-- I can identify clear communication roles.
+- I can choose a clear message label.
 - I can compare response rules.
 - I can identify fair error handling.
 - I can propose a communication agreement.

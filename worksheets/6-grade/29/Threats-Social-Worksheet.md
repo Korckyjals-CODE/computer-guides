@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **digital threat** can harm people as well as devices. Unexpected messages may pressure someone to act, disclose a secret or trust misleading information. Asking for help and taking time to check are useful habits.
+**What you will learn:** A **digital threat** is something that could harm people, accounts, data or devices. Unexpected messages may pressure someone to act, disclose a secret or trust misleading information. Asking for help and taking time to check are useful habits.
 
 **Do this:**
 
@@ -33,11 +33,11 @@
 
 ## Part 2 – Recognize manipulation (about 5 minutes)
 
-A fictional sender offers a prize and asks the student to act in one minute. Urgency and requests for information may be warning signs. A convincing message is not necessarily genuine.
+A **verification code** is a private code that helps confirm identity during sign-in; never send it to someone in a message. A fictional sender offers a prize if the student sends a login verification code within one minute. Urgency and requests for information may be warning signs. A convincing message is not necessarily genuine.
 
 **Do this:**
 
-1. Choose a safer response: share the requested code immediately · pause and ask trusted support to check the message. Explain why.
+1. Choose a safer response: share the requested code immediately · pause without sharing the code and ask a trusted adult or authorized support to check the message through a known contact. Explain why.
 
    _________________________
 
@@ -61,7 +61,7 @@ A friend might share a concerning message without knowing whether it is genuine.
 
 ## Part 4 – Report with privacy (about 5 minutes)
 
-Reporting can reduce harm, but it is not necessary to publish private details. A teacher or support person can help without turning the incident into gossip.
+Reporting can reduce harm, but do not publish private details. Tell a trusted adult what the message requested and when it arrived; never share passwords or verification codes. A teacher or support person can help without turning the incident into gossip.
 
 **Do this:**
 
@@ -79,7 +79,7 @@ A responsible online habit plan includes checking unexpected requests, protectin
 
 **Do this:**
 
-1. Draw four boxes showing how to respond to a fictional unexpected request: stop, verify through a trusted source, seek help and avoid spreading it. Add one sentence encouraging a friend to report without fear of blame.
+1. Draw four labeled steps for a fictional unexpected request: stop without opening the link; keep secrets private; ask a trusted adult to check using a known official contact; report privately without forwarding it to other students. Add one sentence encouraging a friend to report without fear of blame.
 
    ```
    +-------------------------------------------+

@@ -90,7 +90,7 @@ A **test case** supplies example conditions and an expected result. Tests can he
 
 ## Part 5 – Build a decision diagram (about 5 minutes)
 
-A decision diagram can show a question with Yes and No branches. To model the activity-card rule, check title and date, then show the proper result. The diagram should give the same result as the table in Part 2.
+A **decision diagram** can show a question with Yes and No branches. To model the activity-card rule, check title and date, then show the proper result. The diagram should give the same result as the table in Part 2.
 
 **Do this:**
 

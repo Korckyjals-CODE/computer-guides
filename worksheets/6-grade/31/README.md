@@ -9,10 +9,10 @@
 - I can explain why understanding a user helps define a problem.
 - I can brainstorm and create a simple prototype.
 - I can explain how testing informs improvement.
-- I can plan to use the phases for a problem of my own.
+- I can apply design-thinking phases to a problem.
 
 ### Social
-- I can explain who a user is.
+- I can identify a user and describe one need.
 - I can recognize that different people have different needs.
 - I can describe how teamwork helps design.
 - I can suggest ways design can help a community.

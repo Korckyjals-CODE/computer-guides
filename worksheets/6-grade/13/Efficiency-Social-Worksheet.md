@@ -1,12 +1,12 @@
 # Efficiency: Social Worksheet
 
-**Grade 6 · Worksheet · About 25 minutes**  
+**Grade 6 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Efficiency is also about people. Teams that communicate, divide tasks fairly, and respect each other's time use computers more efficiently and kindly.
+**What you will learn:** **Efficiency** means using time and effort well without losing quality. It also involves people. Teams that communicate, divide tasks fairly, and respect each other's time use computers more efficiently and kindly.
 
 **Do this:**
 
@@ -66,13 +66,13 @@ _________________________________________
 
 **Word bank:** *Timer* · *Schedule* · *Turns*
 
-**Do this:** Choose a fair tool.
+**Do this:** Choose a fair tool. Use each once: a timer alerts when a turn ends; a schedule lists times; turns let different people use a device in sequence.
 
 | Situation | Fair solution |
 |---|---|
-| Only 3 computers for 12 students | _____ |
-| One student works slowly | _____ |
-| Time is almost over | _____ |
+| Assign each of 4 groups a different time | _____ |
+| Let two students use the mouse one after the other | _____ |
+| Sound an alert when the work period ends | _____ |
 
 ---
 
@@ -100,10 +100,13 @@ _________________________________________
 
 Efficiency should save effort without rushing other people or sacrificing safety.
 
-**Do this:** Draw a team of 3 with different roles at a computer.
+**Do this:** Draw a fictional three-person team working on a digital poster. Label three different roles and show how they share the computer.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write one agreement for fair teamwork.
@@ -119,7 +122,7 @@ _________________________
 - [ ] I know teams are efficient with **clear roles**.
 - [ ] I can share computers **fairly**.
 - [ ] I know rushing can cause **mistakes**.
-- [ ] I can use a **timer** or schedule.
+- [ ] I can choose a **timer**, schedule or turns for a situation.
 - [ ] I can write a fair agreement.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

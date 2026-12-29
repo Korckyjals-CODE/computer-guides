@@ -12,7 +12,7 @@
 - I can describe encoding and decoding.
 
 ### Social
-- I can explain how encoding affects audio clarity.
+- I can identify useful purposes for encoded audio.
 - I can choose a suitable quality for a message.
 - I can limit recordings to necessary information.
 - I can offer an accessible alternative.

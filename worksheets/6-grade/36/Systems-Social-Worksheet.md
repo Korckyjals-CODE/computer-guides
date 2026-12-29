@@ -81,7 +81,7 @@ A missing kit may be due to an incorrect record, a delayed return or a misplaced
 
 ## Part 5 – Make the system inclusive (about 5 minutes)
 
-A useful shared system uses clear instructions, accessible labels and a way to ask for help. Records can track materials without publicizing unnecessary personal information.
+A useful shared system uses clear instructions, **accessible labels** (such as words and pictures that do not depend on color alone) and a way to ask for help. Records can track materials without publicizing unnecessary personal information.
 
 **Do this:**
 

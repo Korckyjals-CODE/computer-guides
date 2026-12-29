@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A network can help people share resources like a printer or classroom folder. Sharing creates responsibilities for access and fairness.
+**What you will learn:** A **network** connects devices so they can exchange data and share resources, such as a printer or classroom folder. Sharing creates responsibilities for access and fairness.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Fair access (about 5 minutes)
 
-Many users may need the same resource. A transparent queue can avoid favoritism. Help should be available for users who need it.
+Many users may need the same resource. A **queue** is a waiting list. A clear rule such as first job in, first job printed can avoid favoritism. If an urgent exception is needed, explain it and keep the original queue order for remaining jobs.
 
 **Do this:**
 
@@ -51,11 +51,11 @@ Many users may need the same resource. A transparent queue can avoid favoritism.
 
 ## Part 3 – Permission matters (about 5 minutes)
 
-Access permission determines who may open or edit information. A shared network does not mean every file is public.
+**Access permission** determines who may open or edit information. For example, school staff may access a protected record while other students cannot. A shared network does not mean every file is public.
 
 **Do this:**
 
-1. Choose who should edit a private grade file: authorized staff · every network user.
+1. Circle who should edit a private grade file: authorized staff · every network user.
 
 2. Explain why connecting to a network is not enough to grant access.
 
@@ -65,7 +65,7 @@ Access permission determines who may open or edit information. A shared network 
 
 ## Part 4 – Plan for interruptions (about 5 minutes)
 
-A loss of Internet may not stop local network work. A loss of the local connection can disrupt shared services. Provide a safe alternative without bypassing permissions.
+The **Internet** connects many networks. A working local network can still share its own resources during an Internet outage. A failed local connection can disrupt local shared services. Use a task that works offline or ask authorized support; never bypass permissions.
 
 **Do this:**
 
@@ -85,7 +85,7 @@ Fair policies should address access, queues, help and protection of personal dat
 
 **Do this:**
 
-1. Draw a classroom network-use plan with a shared printer and a protected folder. Use labels to show who is authorized.
+1. Draw a classroom network-use plan. Show which fictional users can use a shared printer and which staff members can view or edit a private folder. Use labels to state each permission.
 
    ```
    +-------------------------------------------+
@@ -108,7 +108,7 @@ Fair policies should address access, queues, help and protection of personal dat
 Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can identify network users.
-- [ ] I can explain shared resource benefits.
+- [ ] I can use and explain a fair queue rule.
 - [ ] I understand access permissions.
 - [ ] I consider availability and privacy.
 - [ ] I can propose fair network use.

@@ -21,13 +21,13 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Encoding** represents information using a defined set of codes. Digital audio stores measurements of a changing sound signal as numbers. A decoder uses the encoding rules to recover those numbers.
+**What you will learn:** **Encoding** represents information using a defined set of codes. Digital audio stores measurements of a changing sound signal as numbers. Each measurement is a **sample**. An **encoder** represents the values as codes; a **decoder** uses the rules to read the stored values.
 
 **Do this:**
 
 1. Circle the representation a computer can store directly: a sound wave in the air · a sequence of coded numbers.
 
-2. Name one type of sound that could be encoded (not a song).
+2. Name one everyday type of sound that could be encoded.
 
    _________________________
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Match sample codes (about 5 minutes)
 
-In this simplified paper model, four levels are allowed: level 0 = 00, level 1 = 01, level 2 = 10, level 3 = 11. A recorded measurement is assigned the nearest permitted level.
+In this simplified paper model, four levels are allowed: level 0 = 00, level 1 = 01, level 2 = 10, level 3 = 11. A recorded measurement in this model is assigned the nearest permitted level. Example: a measurement of 1.2 uses level 1 (code 01).
 
 **Do this:**
 
@@ -50,7 +50,7 @@ In this simplified paper model, four levels are allowed: level 0 = 00, level 1 =
 
 ## Part 3 – Count the levels (about 5 minutes)
 
-**Bit depth** refers to the number of bits used for each sample. With 2 bits there are 4 possible codes; with 3 bits there are 8. More levels can represent small differences more precisely within the same signal range.
+A **bit** is a binary digit, 0 or 1. **Bit depth** refers to the number of bits used for each sample. With 2 bits there are 4 possible codes; with 3 bits there are 8. More levels can represent small differences more precisely within the same signal range.
 
 **Do this:**
 
@@ -63,7 +63,7 @@ In this simplified paper model, four levels are allowed: level 0 = 00, level 1 =
    | 3 | _____ |
    | 4 | _____ |
 
-2. Explain why a quiet change might be lost when levels are too far apart.
+2. Explain why two close measurements could receive the same level when the permitted levels are far apart.
 
    _________________________
 
@@ -71,7 +71,7 @@ In this simplified paper model, four levels are allowed: level 0 = 00, level 1 =
 
 ## Part 4 – Estimate data size (about 5 minutes)
 
-In an uncompressed, single-channel model, total bits = number of samples × bits per sample. A record of 10 samples at 4 bits each occupies 40 bits before any file information is added.
+In this uncompressed model with one stream of audio samples, total bits = number of samples × bits per sample. A record of 10 samples at 4 bits each occupies 40 bits before any file information is added.
 
 **Do this:**
 
@@ -90,11 +90,11 @@ In an uncompressed, single-channel model, total bits = number of samples × bits
 
 ## Part 5 – Follow the signal (about 5 minutes)
 
-An encoder converts measured values into codes. A decoder interprets those codes as values. With this paper model, levels between the allowed codes cannot be recovered exactly; only the stored levels can be recovered.
+An encoder converts measured values into codes. A decoder interprets those codes as values. With this paper model, an original measurement between allowed levels is rounded to the nearest level before encoding. Only stored levels can be recovered exactly. The decoded numbers can be used to create an approximate output sound.
 
 **Do this:**
 
-1. Draw and label an audio encoding path for a fictional door chime: changing signal → measurements → encoded numbers → decoder → output signal. Add a note showing where a small difference might be lost.
+1. Draw and label the path for a fictional door chime: changing sound signal → samples → rounding to permitted levels → encoder (codes) → decoder (stored levels) → approximate output sound. Mark where a difference between original measurements might be lost.
 
    ```
    +-------------------------------------------+

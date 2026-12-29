@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Compressing **video** can help people receive moving images using less storage or data. However, reducing size can remove visible detail. A good choice depends on what people need to understand.
+**What you will learn:** **Video compression** reduces the data needed to represent moving images, which may reduce storage or download time. However, reducing size can remove visible detail. A good choice depends on what people need to understand.
 
 **Do this:**
 
@@ -33,7 +33,7 @@
 
 ## Part 2 – Compare versions (about 5 minutes)
 
-Imagine a silent recording of a classroom demonstration with written directions. Both versions show the motion, but the smaller version blurs the written directions. Compare the observed properties in this table.
+Imagine a silent recording of a classroom demonstration with written directions. Both versions show the motion, but the smaller version blurs the written directions. **MB** (megabyte) measures file size. A written list of steps outside the video can preserve the directions without a large download. Compare the observed properties in this table.
 
 | Version | Size | Directions |
 | --- | --- | --- |
@@ -46,7 +46,7 @@ Imagine a silent recording of a classroom demonstration with written directions.
 
    _________________________
 
-2. Recommend one way to make the demonstration accessible on limited data without relying on blurry text.
+2. Recommend one way to share the demonstration with someone who can download at most 5 MB, including a separate text file under 1 MB that gives the full directions.
 
    _________________________
 
@@ -54,11 +54,11 @@ Imagine a silent recording of a classroom demonstration with written directions.
 
 ## Part 3 – Protect context (about 5 minutes)
 
-Small files can be easier to share, but compression and cropping are separate changes. Cropping removes part of what was visible; compression may reduce detail. Omitting important context can be misleading.
+Small files can be easier to share, but different methods change different things. **Cropping** removes part of the image area; cutting or **trimming** removes some of the recorded time. Compression may reduce detail while keeping the same duration. Omitting important context can be misleading.
 
 **Do this:**
 
-1. A fictional clip shows only the end of a classroom experiment and cuts out the initial setup. Explain why viewers might misunderstand the result.
+1. A shortened clip of a classroom experiment shows a wet cloth at the end but cuts out the step where water was poured onto it. Explain why viewers might misunderstand what happened.
 
    _________________________
 
@@ -72,21 +72,21 @@ Sometimes viewers have limited data or older devices. Making a lower-size copy p
 
 **Do this:**
 
-1. Design a two-option delivery plan for a fictional plant-growth animation, with one clear video option and one low-data alternative. Explain how each conveys the same main observation.
+1. Design a two-option plan for a fictional plant-growth animation showing a seed sprouting roots and a shoot. Offer one clear video option and one low-data alternative that conveys both growth changes.
 
-   _________________________
+   Video option: _________________________
 
-   _________________________
+   Low-data option: _________________________
 
 ---
 
 ## Part 5 – Preserve and distribute (about 5 minutes)
 
-A sharing plan preserves a source recording for future editing, chooses a suitable copy for viewers, and checks that personal details or other private content are not included unnecessarily.
+A sharing plan preserves a source recording for future editing, chooses a suitable copy and removes unnecessary private content. Obtain permission from people shown before sharing the recording with the intended viewers. Do not share if required permission is missing.
 
 **Do this:**
 
-1. Draw four boxes for a fictional silent science demonstration: preserved original, viewing copy, text or picture alternative, and review before sharing. Inside the drawing, mark one check for readability and one for privacy.
+1. Draw four labeled boxes for the plant-growth animation from Part 4: protected original, viewing copy, text or picture alternative, and review before sharing. In the review box, write one readability check and one privacy check.
 
    ```
    +-------------------------------------------+
@@ -105,7 +105,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can explain benefits of smaller video files.
 - [ ] I can recognize when lost detail matters.
 - [ ] I can make a fair access decision.
-- [ ] I can preserve the original recording's context.
+- [ ] I can explain why cutting out context can mislead.
 - [ ] I can plan a responsible sharing choice.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

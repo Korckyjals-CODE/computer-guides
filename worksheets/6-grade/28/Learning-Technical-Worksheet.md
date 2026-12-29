@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** In **machine learning**, a computer system uses data to find patterns that may help make predictions. This differs from human understanding. A prediction can be tested against new examples and may sometimes be wrong.
+**What you will learn:** In **machine learning**, a computer system uses example data to find patterns (repeated relationships) that may help make **predictions**. This differs from human understanding. A prediction can be tested against new examples and may sometimes be wrong.
 
 **Do this:**
 
@@ -46,7 +46,7 @@ A **label** is the category assigned to an example. Imagine paper cards with poi
    | 4 | Large |
    | 5 | Large |
 
-2. Write one rule consistent with these examples. Hint: use 4 or more points for Large.
+2. Write one possible rule that fits all four examples. Hint: choose a point **threshold** (a value where the rule changes) of 3 or 4 for Large.
 
    _________________________
 
@@ -54,7 +54,7 @@ A **label** is the category assigned to an example. Imagine paper cards with poi
 
 ## Part 3 – Make predictions (about 5 minutes)
 
-A **prediction** is the category the system assigns to a new card. For the next activity, use this simple paper model: predict Large when a card has at least 4 points, otherwise Small.
+A **prediction** is the category the system assigns to a new card. For the rest of this activity, everyone uses the same paper model: predict Large when a card has at least 4 points; otherwise predict Small.
 
 **Do this:**
 
@@ -74,13 +74,13 @@ A **prediction** is the category the system assigns to a new card. For the next 
 
 ## Part 4 – Compare predictions with labels (about 5 minutes)
 
-A new set of cards has correct labels from a separate fictional activity. A prediction can differ from a label when the learned rule is too simple. The table gives both prediction and label for each card.
+A new set of cards has supplied reference labels from a separate fictional activity. The labels may depend on features not shown in the table (for example, card size), not just points. A prediction can disagree with a reference label; a person should check both the labels and rule. The table gives both prediction and label for each card.
 
 **Do this:**
 
-1. Mark each prediction as Correct or Incorrect.
+1. Write Match or Mismatch to compare each prediction with the reference label.
 
-   | Points | Prediction | Correct label | Result |
+   | Points | Prediction | Reference label | Result |
    | --- | --- | --- | --- |
    | 2 | Small | Small | _____ |
    | 4 | Large | Small | _____ |
@@ -94,19 +94,20 @@ A new set of cards has correct labels from a separate fictional activity. A pred
 
 ## Part 5 – Improve the model (about 5 minutes)
 
-New examples may suggest a different rule. A threshold of 5 would match the new card with 4 points labeled Small, but would disagree with the earlier 4-point card labeled Large. When labels conflict at the same input value, a single rule using only that value cannot match both. A person might check the labels or consider another relevant feature.
+New examples may suggest a different rule. A threshold of 5 would match the new card with 4 points labeled Small, but would disagree with the earlier 4-point example labeled Large. This does not prove the new rule is better. When labels conflict at the same input value, a single rule using only that value cannot match both. A person might check the labels or consider another relevant feature.
 
 **Do this:**
 
-1. Draw two paper-model paths: original threshold of 4 or more for Large and revised threshold of 5 or more for Large. Add a test for a card with 4 points and one with 5 points, showing the output of both rules. Mark the conflict at 4 points.
+1. Compare both rules in the table: 4 or more points → Large; 5 or more points → Large; otherwise Small. Give both predictions for each point count. Then explain the conflict between reference labels at 4 points and suggest one useful next check.
 
-   ```
-   +-------------------------------------------+
-   |                                           |
-   |                                           |
-   |                                           |
-   +-------------------------------------------+
-   ```
+   | Card points | Rule ≥4 | Rule ≥5 |
+   | --- | --- | --- |
+   | 4 | _____ | _____ |
+   | 5 | _____ | _____ |
+
+   Conflict: _________________________
+
+   Next check: _________________________
 
 ---
 
@@ -118,7 +119,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can distinguish examples and labels.
 - [ ] I can infer a possible rule from examples.
 - [ ] I can check the result on a new example.
-- [ ] I can model a revised learning rule.
+- [ ] I can compare two rules and explain conflicting labels.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

@@ -51,7 +51,7 @@ Look for unnecessary actions, duplicate work and waiting. Keep actions that prot
 
 ## Part 3 – Compare fairly (about 5 minutes)
 
-Imagine two teams prepare the same poster. Team A uses 20 minutes and corrects two errors; Team B uses 15 minutes but leaves five errors. Time alone does not show which process is better.
+Imagine two teams prepare the same poster. Team A uses 20 minutes and corrects all errors; Team B uses 15 minutes but leaves five errors. Time alone does not show which process is better.
 
 **Do this:**
 
@@ -106,7 +106,7 @@ Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can describe efficient work.
 - [ ] I can distinguish speed from quality.
-- [ ] I can evaluate access and safety.
+- [ ] I can identify privacy and safety safeguards.
 - [ ] I can use a simple comparison.
 - [ ] I can recommend a responsible process.
 

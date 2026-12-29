@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Video compression** reduces the amount of data needed to represent moving images. Similar image areas may repeat from one frame to the next. A compressed representation can exploit repetition rather than storing all the information again.
+**What you will learn:** **Video compression** reduces the amount of data needed to represent moving images. A **frame** is one picture in a video. Similar image areas may repeat from one frame to the next. A compressed representation can exploit repetition rather than storing all the information again.
 
 **Do this:**
 
@@ -33,11 +33,11 @@
 
 ## Part 2 – Lossless and lossy (about 5 minutes)
 
-Lossless compression allows every source value to be recovered exactly. Lossy compression may remove or change details in exchange for smaller data size. For example, similar colors may be represented together in lossy video.
+**Lossless compression** allows every source value to be recovered exactly. **Lossy compression** may remove or change details to make a smaller file. For example, similar colors may be represented together in lossy video.
 
 **Do this:**
 
-1. A fictional animation has tiny labels on each frame. Choose either lossless or lossy compression for its editing master, and explain why the small labels matter.
+1. A fictional animation has tiny labels on each frame. Choose lossless or lossy compression for its **editing master** (preserved original used for later editing), which must keep every source value including small labels. Explain your choice.
 
    _________________________
 
@@ -49,16 +49,16 @@ Lossless compression allows every source value to be recovered exactly. Lossy co
 
 ## Part 3 – Represent a frame change (about 5 minutes)
 
-In this paper model each frame has four positions, read left to right. The first frame is A A B B. A following frame is A C B B. Record only the change as (position 2, C). The decoder uses the previous frame and applies the change.
+In this paper model each frame has four positions, read left to right. The first frame is A, A, B, B. A following frame is A, C, B, B. Record only the change as (position 2, C). The **decoder** reconstructs a frame by reading the previous frame and applying each recorded change.
 
 **Do this:**
 
-1. Write the change records for each new frame, using the preceding frame.
+1. Write the change record (position, new value) for each new frame, using the preceding frame. Positions are numbered 1–4 from left to right.
 
    | Previous frame | New frame | Change record |
    | --- | --- | --- |
-   | A C B B | A C D B | _____ |
-   | A C D B | E C D B | _____ |
+   | A, C, B, B | A, C, D, B | _____ |
+   | A, C, D, B | E, C, D, B | _____ |
 
 2. Explain why the decoder must know the first complete frame.
 
@@ -68,7 +68,7 @@ In this paper model each frame has four positions, read left to right. The first
 
 ## Part 4 – Compare storage (about 5 minutes)
 
-Assume each complete frame uses 4 data units. A change frame with one changed position uses 2 units: its position and new value. Four frames are made: the first is complete, and each later frame changes exactly one position. Ignore headers.
+Assume each complete frame uses 4 data units. A change frame with one changed position uses 2 units: its position and new value. Four frames are made: the first is complete, and each later frame changes exactly one position. Ignore **headers** (extra data describing the file).
 
 **Do this:**
 
@@ -91,7 +91,7 @@ A compression test requires the same original frames, a known method and checks 
 
 **Do this:**
 
-1. Sketch a test flow from the original four-frame animation of a moving dot to a compressed file and reconstructed frames. Mark where you could check data size and whether the dot follows the original path.
+1. Consider a dot at positions 1, 2, 3 and 4 in four consecutive frames. Draw a test flow from those original frames to a compressed file and then decoded frames. Mark where you would measure the file size and compare the recovered dot positions with the original sequence.
 
    ```
    +-------------------------------------------+

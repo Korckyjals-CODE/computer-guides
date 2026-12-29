@@ -84,7 +84,7 @@ A rule can mark a request Clarify if information is missing. This does not mean 
 
 ## Part 5 – Design a fair decision rule (about 5 minutes)
 
-A clear rule states its purpose, relevant conditions and possible results. A review path allows people to clarify missing information rather than being rejected without an explanation.
+A clear rule states its purpose, relevant conditions and possible results. A review path allows people to clarify missing information rather than being rejected without an explanation. A **decision diagram** uses Yes and No arrows from questions to results such as Ready or Clarify.
 
 **Do this:**
 

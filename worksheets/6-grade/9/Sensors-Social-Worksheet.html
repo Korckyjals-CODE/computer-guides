@@ -1,301 +1,39 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sensors: Social Worksheet – Grade 6</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      max-width: 700px;
-      margin: 0 auto;
-      padding: 1rem 1.5rem;
-      color: #1a1a1a;
-      line-height: 1.5;
-      background: #fff;
-    }
-    h1 {
-      font-size: 1.5rem;
-      color: #0d5a7c;
-      border-bottom: 3px solid #0d5a7c;
-      padding-bottom: 0.25rem;
-      margin-top: 0;
-    }
-    .subtitle {
-      font-size: 0.9rem;
-      color: #555;
-      margin-bottom: 1.5rem;
-    }
-    h2 {
-      font-size: 1.1rem;
-      color: #0d5a7c;
-      margin-top: 1.5rem;
-      margin-bottom: 0.5rem;
-    }
-    .time { font-size: 0.85rem; color: #666; margin-bottom: 0.5rem; }
-    .intro-box {
-      background: #e6f3f8;
-      border-left: 4px solid #0d5a7c;
-      padding: 0.75rem 1rem;
-      margin: 1rem 0;
-    }
-    .part {
-      page-break-inside: avoid;
-      break-inside: avoid;
-    }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 0.75rem 0;
-      font-size: 0.95rem;
-    }
-    th, td {
-      border: 1px solid #bbb;
-      padding: 0.4rem 0.6rem;
-      text-align: left;
-      vertical-align: top;
-    }
-    th { background: #e6f3f8; }
-    .fill-line {
-      border-bottom: 1px solid #999;
-      min-height: 1.4em;
-      display: block;
-    }
-    .scenario-box {
-      background: #f5f5f5;
-      border-left: 3px solid #0d5a7c;
-      padding: 0.5rem 1rem;
-      margin: 0.75rem 0;
-      font-size: 0.95rem;
-    }
-    .sketch-box {
-      border: 2px solid #999;
-      min-height: 120px;
-      margin: 0.5rem 0;
-      background: #fafafa;
-    }
-    .checklist { list-style: none; padding-left: 0; }
-    .checklist li { margin: 0.4rem 0; }
-    .student-info {
-      display: grid;
-      grid-template-columns: auto 1fr;
-      gap: 0.35rem 1.5rem;
-      align-items: baseline;
-      margin-bottom: 1.25rem;
-      padding: 0.75rem 1rem;
-      background: #f5f5f5;
-      border-radius: 4px;
-      font-size: 0.95rem;
-    }
-    .student-info span.fill-line { min-width: 120px; }
-    .footer {
-      margin-top: 2rem;
-      font-size: 0.8rem;
-      color: #666;
-      page-break-before: avoid;
-      break-before: avoid;
-    }
-    @page { size: letter; margin: 0.5in; }
-    @media print {
-      body { padding: 0.5rem; }
-      h2 { page-break-after: avoid; }
-      .intro-box {
-        -webkit-print-color-adjust: exact;
-        print-color-adjust: exact;
-        page-break-inside: avoid;
-        break-inside: avoid;
-      }
-      .part { page-break-inside: avoid; break-inside: avoid; }
-      .scenario-box { page-break-inside: avoid; break-inside: avoid; }
-      .sketch-box {
-        page-break-inside: avoid;
-        break-inside: avoid;
-        -webkit-print-color-adjust: exact;
-        print-color-adjust: exact;
-      }
-      table {
-        -webkit-print-color-adjust: exact;
-        print-color-adjust: exact;
-        page-break-inside: avoid;
-        break-inside: avoid;
-      }
-      .checklist-wrapper { page-break-inside: avoid; break-inside: avoid; }
-    }
-  </style>
-</head>
-<body>
-
-  <h1>Sensors: Social Worksheet</h1>
-  <p class="subtitle"><strong>Grade 6 · Worksheet · About 25 minutes</strong><br>
-  Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.</p>
-
-  <div class="student-info">
-    <strong>Name:</strong>
-    <span class="fill-line"></span>
-    <strong>Grade/Section:</strong>
-    <span class="fill-line"></span>
-    <strong>Date:</strong>
-    <span class="fill-line"></span>
-  </div>
-
-  <div class="intro-box">
-    <strong>How to use this worksheet</strong>
-    <ul style="margin: 0.25rem 0 0 1rem; padding: 0;">
-      <li>Do the parts <strong>in order</strong> from top to bottom.</li>
-      <li>Each part has a <strong>time</strong> so you know how long to spend.</li>
-      <li>Read every instruction before you write. You can do this on your own.</li>
-    </ul>
-  </div>
-
-  <div class="part">
-    <h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2>
-    <p><strong>What you will learn:</strong> Sensors help systems react, and they also decide <strong>who gets noticed</strong>. In this worksheet you will think about comfort and fairness, the difference between sensing motion and recording people, who should see sensor data, and what a school should ask before it installs sensors.</p>
-    <p><strong>Do this:</strong></p>
-    <ol>
-      <li><strong>Circle</strong> the question you most want to think about: <em>Who gets left out</em> · <em>What gets recorded</em> · <em>Who sees the data</em> · <em>Where sensors belong</em></li>
-      <li><strong>Write one sentence</strong> about a sensor you have noticed at school, in a store, or on a street.<br>
-        <span class="fill-line"></span></li>
-    </ol>
-  </div>
-  <div class="part">
-    <h2>Part 2 – Who the sensor treats as “there” <span class="time">(about 5 minutes)</span></h2>
-    <p>A sensor follows its settings. It does not know why a person is still, small, slow, or outside its view. A system that only trusts that sensor can be <strong>unfair</strong> even when nobody meant to leave someone out.</p>
-    <div class="scenario-box">
-      <strong>Real-life scenario:</strong> Hallway lights use a motion sensor. They turn off after a short time with no movement. You stop to read a poster. A classmate who uses a wheelchair rolls through more slowly than the timer expects. In both cases the hallway goes dark.
-    </div>
-    <p><strong>Discuss with a partner or reflect in writing:</strong> Who is the system failing? What change to the timer, the sensor height, or the rule would include more people?</p>
-    <p><span class="fill-line"></span> <span class="fill-line"></span></p>
-    <p><strong>Do this:</strong> For each person, write what the motion sensor might do and one fairer setting.</p>
-    <table>
-      <thead>
-        <tr>
-          <th>Person</th>
-          <th>What a short-timer motion sensor might do</th>
-          <th>A fairer setting or backup</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>A student standing still to read</td>
-          <td><span class="fill-line"></span></td>
-          <td><span class="fill-line"></span></td>
-        </tr>
-        <tr>
-          <td>A person moving slowly through the hall</td>
-          <td><span class="fill-line"></span></td>
-          <td><span class="fill-line"></span></td>
-        </tr>
-        <tr>
-          <td>A class sitting on the floor for a reading circle</td>
-          <td><span class="fill-line"></span></td>
-          <td><span class="fill-line"></span></td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-  <div class="part">
-    <h2>Part 3 – Noticing is not the same as recording <span class="time">(about 5 minutes)</span></h2>
-    <p>A <strong>motion sensor</strong> can turn on a light and then forget the moment. A <strong>camera</strong> can record faces, save video, and let someone watch later. Both are sensors. The effect on people is different. <strong>Consent</strong> means people know what is collected and have a real chance to agree, especially in a place they must use, like a school.</p>
-    <div class="scenario-box">
-      <strong>Real-life scenario:</strong> A school wants a sensor in the cafeteria “for safety.” One plan uses a motion sensor that only counts how many people are in the room. Another plan uses cameras that store video for 30 days.
-    </div>
-    <p><strong>Discuss with a partner or reflect in writing:</strong> Which plan answers a safety question with less recording? What should students and families be told before either plan starts?</p>
-    <p><span class="fill-line"></span> <span class="fill-line"></span></p>
-    <p><strong>Do this:</strong> Compare the two plans.</p>
-    <table>
-      <thead>
-        <tr>
-          <th>Question</th>
-          <th>Motion counter only</th>
-          <th>Cameras that store video</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>What can it tell the school?</td>
-          <td><span class="fill-line"></span></td>
-          <td><span class="fill-line"></span></td>
-        </tr>
-        <tr>
-          <td>What can it not tell the school?</td>
-          <td><span class="fill-line"></span></td>
-          <td><span class="fill-line"></span></td>
-        </tr>
-        <tr>
-          <td>Who might be uncomfortable, and why?</td>
-          <td><span class="fill-line"></span></td>
-          <td><span class="fill-line"></span></td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-  <div class="part">
-    <h2>Part 4 – Who should see the data <span class="time">(about 5 minutes)</span></h2>
-    <p>Sensor data can help a building run. It can also follow people more closely than they expect. A store sensor might count customers so the shop knows when to open another register. The same kind of sensor might also estimate how long you stood at one shelf.</p>
-    <p><strong>Critical thinking:</strong> Counting visitors can be useful. Tracking how long one person stands in one spot is a different choice. Write one use you would allow and one use you would not allow. Give a reason for each.</p>
-    <ul>
-      <li>Allow: <span class="fill-line"></span></li>
-      <li>Reason: <span class="fill-line"></span></li>
-      <li>Do not allow: <span class="fill-line"></span></li>
-      <li>Reason: <span class="fill-line"></span></li>
-    </ul>
-    <p><strong>Do this:</strong> Write who should be allowed to see each kind of data. Choose from: <em>only the automatic system</em> · <em>school staff for safety</em> · <em>a company that sells ads</em> · <em>anyone who asks</em>.</p>
-    <table>
-      <thead>
-        <tr>
-          <th>Data</th>
-          <th>Who should see it?</th>
-          <th>Why</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>“The hallway is empty, so turn off the lights.”</td>
-          <td><span class="fill-line"></span></td>
-          <td><span class="fill-line"></span></td>
-        </tr>
-        <tr>
-          <td>A saved video of students at lunch</td>
-          <td><span class="fill-line"></span></td>
-          <td><span class="fill-line"></span></td>
-        </tr>
-        <tr>
-          <td>A count of how many people entered the library today</td>
-          <td><span class="fill-line"></span></td>
-          <td><span class="fill-line"></span></td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-  <div class="part">
-    <h2>Part 5 – Where a sensor belongs <span class="time">(about 5 minutes)</span></h2>
-    <p>A school should be able to say what a sensor is for, what it stores, and where it does not belong. Bathrooms, changing rooms, and private conversations are different from a dark hallway that only needs a light.</p>
-    <p><strong>Do this:</strong></p>
-    <ol>
-      <li><strong>Sketch a simple school map</strong> (hallway, classroom, cafeteria, bathroom door). Mark one place you would put a sensor and one place you would not. Label the purpose of the sensor you allow.</li>
-    </ol>
-    <div class="sketch-box"></div>
-    <ol start="2">
-      <li><strong>Write two questions</strong> the school should answer in public before the sensor is installed.<br>
-        - 1. <span class="fill-line"></span><br>
-        - 2. <span class="fill-line"></span></li>
-    </ol>
-  </div>
-  <div class="part checklist-wrapper">
-    <h2>Part 6 – Check what you learned <span class="time">(about 2 minutes)</span></h2>
-    <p><strong>Checklist.</strong> Put a ✓ in the box when it is true for you.</p>
-    <ul class="checklist">
-      <li>□ I can explain how a sensor’s settings can leave some people in the dark or unseen.</li>
-      <li>□ I can tell a motion counter apart from a camera that stores video.</li>
-      <li>□ I can say why <strong>consent</strong> matters in a place people must use.</li>
-      <li>□ I can decide who should see a kind of sensor data, and who should not.</li>
-      <li>□ I can choose a place a school sensor does belong and a place it does not.</li>
-    </ul>
-    <p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p>
-  </div>
-
-  <p class="footer">Worksheet on Sensors (Social). Central topic: Sensors. Main technology area: Sensing, privacy, and everyday systems.</p>
-
-</body>
-</html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Sensors: Social Worksheet – 6</title><style>:root{--theme:#4d589c;--tint:#e7e9f2}
+* {box-sizing:border-box}
+body {font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;max-width:700px;margin:0 auto;padding:1rem 1.5rem;color:#1a1a1a;line-height:1.5;background:#fff}
+h1 {font-size:1.5rem;color:var(--theme);border-bottom:3px solid var(--theme);padding-bottom:.25rem;margin:0 0 .4rem}
+.subtitle {font-size:.9rem;color:#555;margin:0 0 .75rem}
+h2 {font-size:1.1rem;color:var(--theme);margin:1rem 0 .45rem}
+.time {font-size:.85rem;font-weight:normal;color:#666}
+.intro-box {background:var(--tint);border-left:4px solid var(--theme);padding:.55rem .85rem;margin:.7rem 0}
+.intro-box ul {margin:.25rem 0 0 1.1rem;padding:0}
+.part {page-break-inside:avoid;break-inside:avoid}
+p {margin:.35rem 0 .6rem}
+ol {margin:.3rem 0 .6rem;padding-left:1.5rem}
+ol li {margin:.35rem 0 .55rem}
+table {width:100%;border-collapse:collapse;margin:.55rem 0;font-size:.95rem;page-break-inside:avoid;break-inside:avoid}
+th,td {border:1px solid #bbb;padding:.4rem .55rem;text-align:left;vertical-align:top}
+th {background:var(--tint)}
+td:has(.fill-line) {min-width:6rem}
+.fill-line {display:block;border-bottom:1px solid #999;min-height:1.65em;margin:.25rem 0}
+.sketch-box {border:2px solid #999;min-height:225px;margin:.5rem 0;background:#fafafa}
+.mini-sketch {min-height:78px;}
+.scenario-box {border-left:3px solid var(--theme);background:#f5f5f5;padding:.45rem .8rem;margin:.55rem 0}
+.student-info {display:grid;grid-template-columns:auto 1fr;gap:.15rem 1rem;align-items:baseline;margin:.65rem 0;padding:.5rem .8rem;background:#f5f5f5;border-radius:4px;font-size:.95rem}
+.student-info .fill-line {margin:0;min-height:1.3em}
+.checklist {list-style:none;padding-left:0;margin:.35rem 0}
+.checklist li {margin:.35rem 0}
+.footer {margin-top:.9rem;font-size:.8rem;color:#666;page-break-before:avoid;break-before:avoid}
+.sheet {margin:0 auto}
+.picto-row {display:flex;gap:.6rem;margin:.5rem 0;align-items:stretch;break-inside:avoid}
+.choice {flex:1;min-width:0;border:2px solid #aaa;border-radius:6px;text-align:center;padding:.4rem .25rem;background:white}
+.choice svg {width:72px;height:72px;stroke:var(--theme);fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.choice .label {display:block;font-weight:600;font-size:1rem}
+.big-circle {display:inline-block;width:1.2em;height:1.2em;border:2px solid var(--theme);border-radius:50%;vertical-align:middle}
+.adapted .sketch-box {min-height:230px}
+.adapted h2 {margin:.7rem 0 .4rem}
+@page {size:letter;margin:.5in}
+@media print {body{padding:.5rem} .sheet:first-child{line-height:1.38} .sheet:first-child h2{margin:.65rem 0 .35rem} .sheet:first-child .subtitle{margin-bottom:.4rem} .sheet:first-child .student-info{padding:.35rem .6rem;margin:.4rem 0} .sheet:first-child .intro-box{padding:.4rem .65rem;margin:.45rem 0} .sheet:first-child p{margin:.25rem 0 .45rem} .sheet:first-child ol{margin:.2rem 0 .35rem} .sheet:first-child ol li{margin:.2rem 0 .35rem} .sheet:first-child .fill-line{min-height:1.35em;margin:.12rem 0} .sheet:first-child th,.sheet:first-child td{padding:.28rem .45rem} .sheet:first-child table{margin:.35rem 0} .sheet:not(:last-child){break-after:page;page-break-after:always} h2{break-after:avoid;page-break-after:avoid} .intro-box,table,.part,.scenario-box,.sketch-box,.checklist-wrapper,.picto-row{break-inside:avoid;page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+@media screen and (max-width:480px){table{table-layout:fixed}th,td{overflow-wrap:anywhere;padding:.3rem}td:has(.fill-line){min-width:0}} @media print{td:has(.fill-line){min-width:4rem} .sheet:nth-child(2) th,.sheet:nth-child(2) td{padding:.26rem .4rem}}@media print{.sheet table{table-layout:fixed}.sheet table td:has(.fill-line){min-width:0}.sheet td{padding:.3rem .4rem}}</style></head><body>
+<div class="sheet"><h1>Sensors: Social Worksheet</h1><p class="subtitle"><strong>Grade 6 · Worksheet · About 25 minutes</strong><br>Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.</p><div class="student-info"><strong>Name:</strong><span class="fill-line"></span><strong>Grade/Section:</strong><span class="fill-line"></span><strong>Date:</strong><span class="fill-line"></span></div><div class="intro-box"><strong>How to use this worksheet</strong><ul><li>Do the parts <strong>in order</strong> from top to bottom.</li><li>Each part has a <strong>time</strong> so you know how long to spend.</li><li>Read every instruction before you write. You can do this on your own.</li></ul></div><section class="part"><h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2><p><strong>What you will learn:</strong> A <strong>sensor</strong> measures something, such as motion. Its settings and system rules affect people. Consider fairness, privacy and who may use data.</p><p><strong>Do this:</strong></p><ol><li>Name one possible school sensor and the information it measures.<span class="fill-line"></span><span class="fill-line"></span></li></ol></section><section class="part"><h2>Part 2 – People and settings <span class="time">(about 5 minutes)</span></h2><p>A hallway lamp turns off after 10 seconds with no detected motion. A motion sensor may miss a person standing still or moving outside its range. No one should be left in the dark. Approved lighting settings or an accessible backup can help.</p><p><strong>Do this:</strong></p><ol><li>Describe the possible problem and a safe change for each person.<table><thead><tr><th scope="col">Situation</th><th scope="col">Possible problem</th><th scope="col">Safe change</th></tr></thead><tbody><tr><td>Student stops to read</td><td><span class="fill-line"></span></td><td><span class="fill-line"></span></td></tr><tr><td>Person moves slowly outside range</td><td><span class="fill-line"></span></td><td><span class="fill-line"></span></td></tr><tr><td>Class sits still for reading</td><td><span class="fill-line"></span></td><td><span class="fill-line"></span></td></tr></tbody></table></li></ol></section></div><div class="sheet"><section class="part"><h2>Part 3 – Noticing and recording <span class="time">(about 5 minutes)</span></h2><p>A fictional non-imaging entry counter totals people entering a cafeteria without keeping names or pictures. A camera records video of people; in this model it keeps video for 30 days and does not calculate entry totals. If the question is how many entered, the counter collects less personal information. People should be told what is collected, why, who can see it and how long it is kept; agreement, where required, must be freely given.</p><p><strong>Do this:</strong></p><ol><li>Compare what each fictional system provides.<table><thead><tr><th scope="col">Question</th><th scope="col">Entry counter</th><th scope="col">Saved video</th></tr></thead><tbody><tr><td>Direct entry total?</td><td><span class="fill-line"></span></td><td><span class="fill-line"></span></td></tr><tr><td>Could record identifiable faces?</td><td><span class="fill-line"></span></td><td><span class="fill-line"></span></td></tr><tr><td>Privacy concern?</td><td><span class="fill-line"></span></td><td><span class="fill-line"></span></td></tr></tbody></table></li></ol></section><section class="part"><h2>Part 4 – Limit access <span class="time">(about 5 minutes)</span></h2><p>Only authorized people or systems should receive necessary sensor data. For example, a light controller needs motion status; authorized staff may review records for a defined safety purpose, not entertainment.</p><p><strong>Do this:</strong></p><ol><li>For each item, choose who needs it and why.<table><thead><tr><th scope="col" style="width:40%">Data</th><th scope="col" style="width:30%">Who needs it</th><th scope="col" style="width:30%">Reason</th></tr></thead><tbody><tr><td>Motion status for hallway lamp</td><td><span class="fill-line"></span></td><td><span class="fill-line"></span></td></tr><tr><td>Authorized safety review of saved cafeteria video</td><td><span class="fill-line"></span></td><td><span class="fill-line"></span></td></tr><tr><td>Anonymous library entry total for planning</td><td><span class="fill-line"></span></td><td><span class="fill-line"></span></td></tr></tbody></table></li></ol></section></div><div class="sheet"><section class="part"><h2>Part 5 – Plan a responsible sensor <span class="time">(about 5 minutes)</span></h2><p>Ask whether a sensor is needed, what it stores, and whether less recording can meet the goal. Cameras should not be proposed for private spaces such as bathrooms or changing areas.</p><p><strong>Do this:</strong></p><ol><li>Draw a fictional school map: hallway, classroom, cafeteria and bathroom door. Mark a place for a non-recording light sensor and a private place where a camera does not belong. Label the purpose.<div class="sketch-box" style="min-height:250px"></div></li><li>Write two questions the school should answer before using a sensor: about what is collected and who can see it.<span class="fill-line"></span><span class="fill-line"></span></li></ol></section><section class="part checklist-wrapper"><h2>Part 6 – Check what you learned <span class="time">(about 2 minutes)</span></h2><p>Put a ✓ in the box when the statement is true for you.</p><ul class="checklist"><li>□ I can explain how sensor settings affect people.</li><li>□ I can compare counting and video recording.</li><li>□ I can explain why data collection should be limited.</li><li>□ I can identify appropriate access to data.</li><li>□ I can plan a sensor location and explain privacy questions.</li></ul><p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p><p class="footer">Worksheet on Sensors (Social). Central topic: Sensors. Main technology area: Sensor data, access and privacy.</p></section></div></body></html>

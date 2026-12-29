@@ -21,11 +21,13 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **system** is a set of connected components that work together. An input enters, a process changes it and an output leaves.
+**What you will learn:** A **system** is a set of connected components that work together. An **input** enters, a **process** changes or organizes it and an **output** leaves.
 
 **Do this:**
 
-1. Identify the input, process and output of a fictional classroom paper sorter.
+1. A fictional paper sorter receives mixed sheets, sorts them by color, and places each color in a tray. Identify its input, process and output.
+
+   _________________________
 
    _________________________
 
@@ -39,7 +41,7 @@
 
 ## Part 2 – Components and flow (about 5 minutes)
 
-A system can contain a collection point, a rule and storage. Connections carry items or information between components.
+A **component** is one part of a system. A system can contain a collection point, a rule and storage. Connections carry items or information between components.
 
 **Do this:**
 
@@ -63,11 +65,11 @@ A system can contain a collection point, a rule and storage. Connections carry i
 
 ## Part 3 – Decisions and errors (about 5 minutes)
 
-A decision directs inputs by a condition. If a label is unreadable, do not guess its shelf.
+A **decision** directs inputs based on a **condition** (rule to check). Books labeled A go to shelf A; books labeled B go to shelf B; missing or unreadable labels go to the review tray. If a label is unreadable, do not guess its shelf.
 
 **Do this:**
 
-1. Trace A, unreadable, B, A through the rules A shelf/B shelf/review tray.
+1. Trace four books labeled A, unreadable, B, A. Write the number of books at each destination.
 
    | Shelf | Contents |
    | --- | --- |
@@ -101,7 +103,7 @@ A **test case** includes an input and expected output. Normal and exceptional ca
 
 ## Part 5 – Design a system (about 5 minutes)
 
-Use components, arrows, decisions and a clear result. A diagram is a model of the system.
+Use components, arrows, decisions and a clear result. A diagram is a model of the system. Staff privately verify ownership before returning an item; items with unknown ownership go to secure storage and review.
 
 **Do this:**
 
@@ -128,10 +130,10 @@ Use components, arrows, decisions and a clear result. A diagram is a model of th
 Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can identify inputs, processes and outputs.
-- [ ] I can define components.
+- [ ] I can identify the jobs of components.
 - [ ] I can trace a system.
 - [ ] I can handle exceptions.
-- [ ] I can design and test a simple system.
+- [ ] I can design a system and propose test cases.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

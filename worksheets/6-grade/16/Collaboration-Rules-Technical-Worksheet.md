@@ -1,12 +1,12 @@
 # Collaboration Rules: Technical Worksheet
 
-**Grade 6 · Worksheet · About 25 minutes**  
+**Grade 6 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -35,7 +35,7 @@
 
 ## Part 2 – Rules for shared files (about 5 minutes)
 
-Shared files need rules: **clear names**, one **owner**, and no deleting other people's work.
+Shared files need rules: **clear names**, an **owner** who manages access, agreed **version numbers** (v1, v2), and no deleting other people's work without permission.
 
 **Real-life scenario:** A shared folder has files named “new”, “new2”, and “final-final”.
 
@@ -47,15 +47,15 @@ _________________________________________
 
 | Problem | Rule |
 |---|---|
-| Nobody finds the right file | Clear names · Version number · Ask before deleting |
-| Two newest versions exist | Clear names · Version number · Ask before deleting |
-| Someone's file disappeared | Clear names · Version number · Ask before deleting |
+| Files have unclear names | Clear names · Version number · Ask before deleting |
+| Two saved versions have the same name | Clear names · Version number · Ask before deleting |
+| A teammate deleted a file without permission | Clear names · Version number · Ask before deleting |
 
 ---
 
 ## Part 3 – Editing and comments (about 5 minutes)
 
-Use **comments** or **suggestions** instead of rewriting a classmate's text. The author decides what to accept.
+Use **comments** (notes) or **suggestions** (proposed edits) when reviewing a classmate’s text. The **author** (person who wrote it) or assigned editor decides what to accept.
 
 **Real-life scenario:** A student rewrites a whole paragraph written by a teammate.
 
@@ -77,17 +77,19 @@ _________________________________________
 
 ## Part 4 – Access and privacy (about 5 minutes)
 
-Share only with **the right people**. Do not share passwords. Use the lowest access needed: view, comment, or edit.
+Share only with **the right people**. Do not share passwords. Use the lowest access needed: **view** (read only), **comment** (add notes), or **edit** (change the file).
 
-**Real-life scenario:** A student gives edit access to everybody with a public link.
+**Real-life scenario:** A student gives edit access to everybody with a public link, although only named teammates need to read instructions.
 
 **Discuss with a partner or reflect in writing:** What risks does this create?
 
-_________________________________________
+_________________________
+
+_________________________
 
 **Do this:**
 
-1. **Write** the safer access level.
+1. **Write** the access level needed by teammates who only read instructions.
 
    _________________________
 
@@ -102,7 +104,10 @@ A **rules poster** makes collaboration rules easy to see: how to edit, comment, 
 **Do this:** Design a poster of four collaboration rules.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write which rule matters most and why.
@@ -116,7 +121,7 @@ _________________________
 **Checklist.** Put a ✓ in the box when it is true for you.
 
 - [ ] I can write **file rules**.
-- [ ] I use **comments** before changing.
+- [ ] I can explain why **comments** help before changing another person’s work.
 - [ ] I protect **passwords** and access.
 - [ ] I choose the right **access** level.
 - [ ] I can explain a rule.

@@ -1,12 +1,12 @@
 # Conventions: Technical Worksheet
 
-**Grade 6 · Worksheet · About 25 minutes**  
+**Grade 6 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **naming convention** is a consistent pattern for names. It tells you where to put the subject, the date, the number, and the separator, so every file follows the same style.
+**What you will learn:** A **naming convention** is a consistent pattern for names. It tells you where to put the subject, the date, the number, and the **separator** (a character between parts, such as a hyphen), so every file follows the same style.
 
 **Do this:**
 
@@ -56,7 +56,7 @@ _________________________________________
 
 ## Part 3 – Order matters (about 5 minutes)
 
-Conventions say what comes **first**. Putting the date first keeps files in time order. Putting the subject first keeps topics together.
+Conventions say what comes **first**. Putting a fixed year-month-day date first sorts files in date order when names are sorted as text. Putting the subject first keeps topics together.
 
 **Real-life scenario:** A teacher wants all science files together and all math files together.
 
@@ -66,7 +66,7 @@ _________________________________________
 
 **Word bank:** *subject* · *date* · *version*
 
-**Do this:** Put a number 1–3 in order for subject-first.
+**Do this:** Follow this agreed order: subject, then date, then version (the saved stage, such as v1). Put a number 1–3 beside each part.
 
 | Part | Order |
 |---|---|
@@ -80,7 +80,7 @@ _________________________________________
 
 A convention is useful only when everyone applies it the same way. A checklist helps.
 
-**Real-life scenario:** A student writes Science_plants-2026 11 30 V1.
+**Real-life scenario:** The agreed format uses lowercase words separated by underscores, a year-month-day date written with hyphens, and a lowercase version such as v1. A student writes Science_plants-2026 11 30 V1.
 
 **Discuss with a partner or reflect in writing:** What is inconsistent?
 
@@ -88,7 +88,7 @@ _________________________________________
 
 **Do this:**
 
-1. **Rewrite** the name in snake_case: Science plants 2026 11 30.
+1. **Rewrite** the name using the agreed format: Science plants 2026 11 30 version 1.
 
    _________________________
 
@@ -100,10 +100,13 @@ _________________________________________
 
 Naming conventions use a repeatable format to make file purpose, version or date easy to recognize.
 
-**Do this:** Draw a small card that shows your convention with an example.
+**Do this:** Draw a small card showing your own filename pattern, a fictional example, and two checks someone can use to verify the name.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Explain the pattern.

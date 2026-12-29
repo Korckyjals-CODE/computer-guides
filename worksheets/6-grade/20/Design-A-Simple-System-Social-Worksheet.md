@@ -31,7 +31,9 @@
 
    _________________________
 
-2. State one need each has.
+2. State one need for each of the two stakeholders.
+
+   _________________________
 
    _________________________
 
@@ -53,7 +55,7 @@ Clear instructions and a staffed help path can make a system usable for people w
 
 ## Part 3 – Fair decisions (about 5 minutes)
 
-A decision rule should use relevant evidence. A missing label is not proof that someone took an item.
+A decision rule should use relevant evidence. Staff can privately ask a claimant for a distinguishing detail (such as a hidden mark), then return the item only if ownership is verified. If ownership is unknown, store it securely for review. A missing label is not proof that someone took an item.
 
 **Do this:**
 
@@ -71,7 +73,7 @@ A public list of lost items should not expose addresses or other private details
 
 **Do this:**
 
-1. Choose safe public fields: item category, general location, home address. Explain your selection.
+1. Choose the two suitable public fields: item category, general location found, home address. Keep unique identifying details private for ownership verification. Explain your choices.
 
    _________________________
 
@@ -95,7 +97,7 @@ A responsible system has a way to request help, report mistakes and review resul
    +-------------------------------------------+
    ```
 
-2. Propose one success metric and one safeguard.
+2. Propose one **success metric** (measurable result, such as items returned correctly) and one safeguard.
 
    _________________________
 
@@ -111,7 +113,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I know why accessibility matters.
 - [ ] I can design a fair review path.
 - [ ] I can limit personal information.
-- [ ] I can evaluate a system's effect.
+- [ ] I can propose a way to measure a system's effect.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

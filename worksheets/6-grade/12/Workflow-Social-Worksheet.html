@@ -52,6 +52,21 @@
     }
 
   @media print { .closing-block { break-inside: avoid; page-break-inside: avoid; } }
+@media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:22px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:42%}td:has(.fill-line) .fill-line{min-height:22px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}table{font-size:13px;table-layout:auto}th,td{padding:3px;overflow-wrap:normal;word-break:normal}th{min-width:42px}td:has(.fill-line){min-width:40px}}
 </style>
 </head>
 <body>
@@ -77,7 +92,7 @@
 
 <div class="part">
 <h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2>
-<p><strong>What you will learn:</strong> Team workflows need <strong>agreed steps</strong>, visible ownership, and respectful handoffs so nobody is blocked or blamed unfairly.</p>
+<p><strong>What you will learn:</strong> A <strong>workflow</strong> is an ordered set of steps. Team workflows need <strong>agreed steps</strong>, clear responsibilities, and respectful handoffs so nobody is blocked or blamed unfairly.</p>
 <p><strong>Do this:</strong></p>
 <ol>
 <li><strong>Name a team digital project</strong> you have done.<br><span class="fill-line"></span></li>
@@ -86,21 +101,20 @@
 </div>
 <div class="part">
 <h2>Part 2 – Handoffs <span class="time">(about 5 minutes)</span></h2>
-<p>A <strong>handoff</strong> is when work moves from one person to another. Good handoffs include status, file link, and what is still needed.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> Alex finishes research but only says “done” in chat with no link. Blair spends a period hunting for notes.</div>
-<p><strong>Discuss with a partner or reflect in writing:</strong> What three details belong in a good handoff message?</p>
-<p><span class="fill-line"></span></p>
+<p>A <strong>handoff</strong> is when work moves from one person to another. Good handoffs include status, the approved shared file location, and what is still needed.</p>
+<div class="scenario-box"><strong>Real-life scenario:</strong> Alex finishes research but only says “done” in chat with no approved file location. Blair spends a period hunting for notes.</div>
+<p><strong>Discuss with a partner or reflect in writing:</strong> Write a complete handoff message for Alex to send Blair. Include status, approved file location (invent one), and next action.</p><p><span class="fill-line"></span><span class="fill-line"></span><span class="fill-line"></span></p>
 <p><strong>Do this:</strong> Circle <strong>Yes</strong> or <strong>No</strong>.</p>
 <table>
 <thead><tr><th>Handoff content</th><th>Include?</th></tr></thead>
 <tbody>
-<tr><td>Link to the file</td><td>Yes · No</td></tr>
+<tr><td>Location of the approved shared file</td><td>Yes · No</td></tr>
 <tr><td>What is finished vs missing</td><td>Yes · No</td></tr>
 <tr><td>Vague “k” with no context</td><td>Yes · No</td></tr>
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Fair timelines <span class="time">(about 5 minutes)</span></h2>
 <p>Workflows fail socially when one person is always waiting on another with no agreed deadline. Negotiate times that fit real constraints.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> Maya cannot edit until 9 p.m. because of chores. The team “deadline” was 6 p.m. without asking her.</div>
@@ -115,24 +129,24 @@
 <div class="part">
 <h2>Part 4 – Blame vs process fixes <span class="time">(about 5 minutes)</span></h2>
 <p>When a step fails, improve the <strong>process</strong> (checklist, reminder, template) instead of only blaming a person.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> A citation step was skipped. Leadership only scolds one student; nobody adds a checklist to the workflow.</div>
+<div class="scenario-box"><strong>Real-life scenario:</strong> A citation (credit for a source) was skipped. Leadership only scolds one student; nobody adds a checklist to the workflow.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> What process fix would prevent a repeat?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong> Circle <strong>Yes</strong> or <strong>No</strong>.</p>
 <table>
 <thead><tr><th>Response</th><th>Process-focused?</th></tr></thead>
 <tbody>
-<tr><td>Add a “citations done?” checkbox before submit</td><td>Yes · No</td></tr>
+<tr><td>Add a “citations done?” checkbox before submitting</td><td>Yes · No</td></tr>
 <tr><td>Call someone lazy and move on</td><td>Yes · No</td></tr>
 <tr><td>Review the workflow together for gaps</td><td>Yes · No</td></tr>
 </tbody>
 </table>
 </div>
-<div class="closing-block">
+<div class="closing-block page-start">
 <div class="part">
 <h2>Part 5 – Team workflow map <span class="time">(about 5 minutes)</span></h2>
     <p>A team workflow map shows who does what and where information is handed over.</p>
-<p><strong>Do this:</strong> Map a 4-step team workflow with names on each step and one handoff note.</p>
+<p><strong>Do this:</strong> Map a 4-step team workflow with fictional roles on each step and one handoff note.</p>
 <div class="sketch-box"></div>
 <p><strong>Write how</strong> you will confirm a handoff was received.</p>
 <p><span class="fill-line"></span></p>
@@ -143,7 +157,7 @@
 <ul class="checklist">
 <li>□ I know teams need agreed <strong>workflows</strong>.</li>
 <li>□ I can write a clear <strong>handoff</strong>.</li>
-<li>□ I negotiate <strong>fair timelines</strong>.</li>
+<li>□ I can suggest a way to agree on <strong>fair timelines</strong>.</li>
 <li>□ I prefer <strong>process fixes</strong> over only blame.</li>
 <li>□ I can map roles onto steps.</li>
 </ul>

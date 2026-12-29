@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **EdTech** (education technology) means digital tools that support teaching and learning. A **learning platform** organizes resources, assignments and feedback. A learning management system (LMS) may also manage course records.
+**What you will learn:** **EdTech** (education technology) means digital tools that support teaching and learning. A **learning platform** organizes resources, assignments and feedback. A **learning management system (LMS)** may also track course records, such as completed work.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Match platform features (about 5 minutes)
 
-A platform may include assignments (work to turn in), feedback (comments or scores), lesson materials (resources to learn from) and progress (a record of completed work).
+A platform may include **assignments** (work to turn in), **feedback** (comments or scores), **lesson materials** (resources to learn from) and **progress** (a record of completed work).
 
 **Do this:**
 

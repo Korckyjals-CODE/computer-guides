@@ -52,6 +52,22 @@
     }
 
   @media print { .closing-block { break-inside: avoid; page-break-inside: avoid; } }
+@media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:22px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:42%}td:has(.fill-line) .fill-line{min-height:22px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}table{font-size:13px;table-layout:auto}th,td{padding:3px;overflow-wrap:normal;word-break:normal}th{min-width:42px}td:has(.fill-line){min-width:40px}}
+@media print {.student-info{margin:3px 0;padding:2px 8px}.intro-box{margin:3px 0;padding:3px 8px}.first-page-table table th,.first-page-table table td{padding:2px 6px}.first-page-table .scenario-box{padding:3px 8px;margin:3px 0}.first-page-table p{margin:3px 0}.first-page-table p:has(.fill-line) br{display:none}}
 </style>
 </head>
 <body>
@@ -85,11 +101,11 @@
     </ol>
   </div>
 
-  <div class="part">
+  <div class="part first-page-table">
     <h2>Part 2 – A simple step sequence <span class="time">(about 5 minutes)</span></h2>
     <p>A useful order is: <strong>Observe</strong> → <strong>Describe</strong> → <strong>Check basics</strong> → <strong>Try one change</strong> → <strong>Test</strong> → <strong>Ask for help</strong> if needed. Jumping around or changing many things at once makes it hard to know what worked.</p>
     <div class="scenario-box">
-      <strong>Real-life scenario:</strong> Maya’s tablet will not play video sound. She turns the volume up, then toggles mute, then plugs in headphones—one check at a time. She discovers mute was on. Her friend Sam taps random settings and still does not know why sound returned.
+      <strong>Real-life scenario:</strong> Maya’s tablet will not play video sound. She checks volume, notices mute is on, then unmutes and tests the sound. She stops when it works. Her friend Sam taps random settings and still does not know why sound returned.
     </div>
     <p><strong>Discuss with a partner or reflect in writing:</strong> Why does trying <em>one</em> change at a time help more than tapping many settings at once?</p>
     <p><span class="fill-line"></span><br><span class="fill-line"></span></p>
@@ -100,22 +116,22 @@
         <tr><td>Ask a teacher or IT if the problem remains</td><td><span class="fill-line"></span></td></tr>
         <tr><td>Notice and write what is wrong (symptom)</td><td><span class="fill-line"></span></td></tr>
         <tr><td>Test whether the change fixed it</td><td><span class="fill-line"></span></td></tr>
-        <tr><td>Check basics (power, cables, volume, Wi-Fi icon)</td><td><span class="fill-line"></span></td></tr>
-        <tr><td>Try one safe change (unmute, reconnect cable)</td><td><span class="fill-line"></span></td></tr>
+        <tr><td>Check basics (power light, visible cables, volume, Wi-Fi icon)</td><td><span class="fill-line"></span></td></tr>
+        <tr><td>Try one safe change (unmute or ask an adult to check a cable)</td><td><span class="fill-line"></span></td></tr>
       </tbody>
     </table>
   </div>
 
-  <div class="part">
+  <div class="part page-start">
     <h2>Part 3 – Symptoms and basic checks <span class="time">(about 5 minutes)</span></h2>
     <p>A <strong>symptom</strong> is what you observe (“no picture,” “spinning wheel,” “error message”). Basic checks include power, cables, volume, storage warnings, and whether the problem is on one device or many. Write error words down—they are clues.</p>
     <div class="scenario-box">
-      <strong>Real-life scenario:</strong> A classroom projector shows “No Signal.” The laptop is on. The HDMI cable looks loose at the projector end. Another student says, “The projector is broken,” without checking the cable.
+      <strong>Real-life scenario:</strong> A classroom projector shows “No Signal.” The laptop is on. The video cable (HDMI) looks loose at the projector end. Another student says, “The projector is broken,” without checking the cable.
     </div>
     <p><strong>Critical thinking:</strong> What symptom should you write first, and which basic check comes next?</p>
     <p><span class="fill-line"></span><br><span class="fill-line"></span></p>
-    <p><strong>Do this:</strong> Match each symptom with a good first check from the word bank.</p>
-    <p><strong>Word bank:</strong> <em>Check mute / volume</em> · <em>Check power light / plug</em> · <em>Check Wi-Fi icon / network</em> · <em>Check cable / input source</em></p>
+    <p><strong>Do this:</strong> Match each symptom with a good first check from the word bank. Write A–D. Report damage instead of touching electrical parts.</p>
+    <p><strong>Word bank:</strong> A. Check mute or volume · B. Look at power light · C. Check Wi-Fi icon · D. Look at cable or input source</p>
     <table>
       <thead><tr><th>Symptom</th><th>Good first check</th></tr></thead>
       <tbody>
@@ -129,7 +145,7 @@
 
   <div class="part">
     <h2>Part 4 – Restart, document, escalate <span class="time">(about 5 minutes)</span></h2>
-    <p><strong>Restarting</strong> can clear temporary glitches, but it is not the only step—and it is not safe when you smell smoke or see sparks. <strong>Document</strong> what you tried. <strong>Escalate</strong> means asking a trusted adult or IT when the problem is risky, repeats, or is beyond what you can fix safely.</p>
+    <p><strong>Restarting</strong> can clear temporary glitches. Save work first when possible; ask the teacher before restarting a shared device. For smoke, sparks or a burning smell, stop using it and alert an adult. <strong>Document</strong> what you tried. <strong>Escalate</strong> means asking a trusted adult or IT when the problem is risky, repeats, or is beyond what you can fix safely.</p>
     <div class="scenario-box">
       <strong>Real-life scenario:</strong> An app freezes once with no smell or heat. Restarting fixes it. Later, the same error code appears every morning. Another day, a charger tip sparks when plugged in.
     </div>
@@ -139,14 +155,14 @@
     <table>
       <thead><tr><th>Situation</th><th>Best action</th></tr></thead>
       <tbody>
-        <tr><td>One frozen app; device feels normal</td><td><span class="fill-line"></span></td></tr>
+        <tr><td>One frozen app; work is saved and teacher approves restart</td><td><span class="fill-line"></span></td></tr>
         <tr><td>Same error code every day after login</td><td><span class="fill-line"></span></td></tr>
         <tr><td>Burning smell or sparks at the plug</td><td><span class="fill-line"></span></td></tr>
       </tbody>
     </table>
   </div>
 
-  <div class="closing-block">
+  <div class="closing-block page-start">
 <div class="part">
     <h2>Part 5 – Draw a troubleshooting flow <span class="time">(about 5 minutes)</span></h2>
     <p>A troubleshooting flow puts observations and safe tests in order before asking for help.</p>
@@ -156,7 +172,7 @@
     </ol>
     <div class="sketch-box"></div>
     <ol start="2">
-      <li><strong>Circle the step</strong> you most often skip, and write why it matters.<br><span class="fill-line"></span><br><span class="fill-line"></span></li>
+      <li><strong>Circle one step</strong> that prevents guessing, and write why it matters.<br><span class="fill-line"></span><br><span class="fill-line"></span></li>
     </ol>
   </div>
 
@@ -164,7 +180,7 @@
     <h2>Part 6 – Check what you learned <span class="time">(about 2 minutes)</span></h2>
     <p><strong>Checklist.</strong> Put a ✓ in the box when it is true for you.</p>
     <ul class="checklist">
-      <li>□ I can explain what <strong>troubleshooting</strong> means in my own words.</li>
+      <li>□ I can name a problem and an initial troubleshooting step.</li>
       <li>□ I can put troubleshooting actions in a sensible <strong>order</strong>.</li>
       <li>□ I can connect a <strong>symptom</strong> to a basic first check.</li>
       <li>□ I know when to <strong>restart</strong>, when to <strong>document</strong>, and when to get help.</li>

@@ -68,7 +68,7 @@ Friction is anything that makes completion harder, such as unclear labels, repea
 
 ## Part 4 – Measure usability (about 5 minutes)
 
-In a trial, 8 of 10 users finish a task. The success rate is successful users ÷ all users × 100.
+In a fictional trial, 8 of 10 users finish a task. The success rate (%) = number who finish ÷ total users × 100. Record errors or failed attempts too; fast completion alone may hide failures.
 
 **Do this:**
 
@@ -76,7 +76,7 @@ In a trial, 8 of 10 users finish a task. The success rate is successful users ÷
 
    _________________________
 
-2. Discuss or reflect: Why is completion time useful but not enough?
+2. Explain why time alone cannot tell whether users completed a task successfully.
 
    _________________________
 
@@ -88,7 +88,7 @@ After identifying friction, change one thing and test the same goal again.
 
 **Do this:**
 
-1. Draw a before-and-after flow for finding a booking date, with one improvement.
+1. The original booking screen hides the date picker behind an unlabeled icon. Draw the old flow and a revised flow with a clear “Choose date” button. Keep the same booking task.
 
    ```
    +-------------------------------------------+
@@ -98,7 +98,7 @@ After identifying friction, change one thing and test the same goal again.
    +-------------------------------------------+
    ```
 
-2. Write one measure to compare the two flows.
+2. Write one measure to compare both flows using the same fictional test conditions.
 
    _________________________
 

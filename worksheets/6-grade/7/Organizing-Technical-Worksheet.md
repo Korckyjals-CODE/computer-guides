@@ -39,7 +39,7 @@ A hierarchy has levels. A parent folder can contain separate subject folders. Fi
 
 **Do this:**
 
-1. Choose destinations.
+1. Choose a folder: Math, Art or Science.
 
    | File | Folder |
    | --- | --- |
@@ -51,11 +51,11 @@ A hierarchy has levels. A parent folder can contain separate subject folders. Fi
 
 ## Part 3 – Name files consistently (about 5 minutes)
 
-A naming pattern can include subject, topic and number. Similar file names help sort versions without hiding content information.
+Use the pattern Subject-Topic-Number.extension, starting with 01. These fictional files are .txt for notes and reports and .png for art. Similar file names help sort versions without hiding content information.
 
 **Do this:**
 
-1. Rewrite each vague name using the given topic.
+1. Rewrite using Subject-Topic-01.extension and the correct file extension.
 
    | File | Clear name |
    | --- | --- |
@@ -73,7 +73,7 @@ Two identical files with different names can create confusion; different version
 
 1. Circle the safer step: Delete every matching name · Compare contents before removing.
 
-2. Discuss or reflect: Why keep a previous version when you still need it?
+2. Explain why a previous version is not automatically a duplicate.
 
    _________________________
 
@@ -85,7 +85,7 @@ Organized storage helps find records and protect work. Plan a folder hierarchy w
 
 **Do this:**
 
-1. Draw School at the top, three subject folders below, and one named file inside each.
+1. Draw a folder tree with School at the top and three named subject folders below. Add one fictional file in each using the rule in Part 3.
 
    ```
    +-------------------------------------------+
@@ -107,8 +107,8 @@ Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can design a folder structure.
 - [ ] I can use file names consistently.
-- [ ] I can distinguish storage and grouping.
-- [ ] I can identify duplicate records.
+- [ ] I can choose folders based on a file’s purpose.
+- [ ] I can explain why versions may not be duplicates.
 - [ ] I can verify an organized folder.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

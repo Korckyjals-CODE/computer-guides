@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Smaller files can reduce wait time and data use. Compression decisions should consider quality, accessibility and the needs of recipients.
+**What you will learn:** **Compression** reduces the data needed to represent information. Smaller image files can reduce waiting time and data use, but some compression removes fine detail. Choose a copy that preserves what the recipient needs to read or see.
 
 **Do this:**
 
@@ -37,7 +37,7 @@
 
 ## Part 2 – Compare choices (about 5 minutes)
 
-A fictional class sends a 12 MB image and a smaller 3 MB copy. Both are readable on the intended display. Three students each download the same copy.
+**MB** (megabyte) is a unit of file size. A fictional class offers a 12 MB image and a smaller 3 MB copy. Both are readable on the intended display. Three students each download the same copy.
 
 **Do this:**
 
@@ -56,25 +56,29 @@ A fictional class sends a 12 MB image and a smaller 3 MB copy. Both are readable
 
 ## Part 3 – Preserve evidence (about 5 minutes)
 
-Some images require exact data preservation, while others are for casual viewing. Lossless compression can recover original data; lossy compression can alter it.
+Some images require exact data preservation, while others are for casual viewing. **Lossless compression** lets the original data be recovered exactly. **Lossy compression** may alter detail to achieve a smaller file.
 
 **Do this:**
 
-1. Select lossless or lossy for an exact archival copy and a small viewing photo. Explain the tradeoff.
+1. Circle the suitable method for each goal, then explain why: (1) a preserved archive requiring every original value; (2) a viewing photo when a very small file is more important than preserving every pixel, provided key details remain readable.
 
-   _________________________
+   Archive: Lossless · Lossy
 
-   _________________________
+   Reason: _________________________
+
+   Viewing photo: Lossless · Lossy
+
+   Reason: _________________________
 
 ---
 
 ## Part 4 – Privacy and permission (about 5 minutes)
 
-Compressing an image does not make it safe to share. Private content may remain visible or in metadata. Permission and intended audience still matter.
+Compressing an image does not make it safe to share. Private content may remain visible or in **metadata** (extra file information, such as a date or location). Inspect the image and remove unnecessary private details using approved tools. Obtain permission from people shown or whose details appear, and from the creator or authorized owner when needed, before sharing it with the intended audience. Do not share if required permission is missing.
 
 **Do this:**
 
-1. Choose the responsible action: inspect and ask before sharing · assume compression removes private information.
+1. Choose the responsible action: inspect and obtain permission before sharing · assume compression removes private information.
 
 2. Explain one reason compression is not a privacy control.
 
@@ -88,7 +92,7 @@ A good distribution plan keeps a protected original and offers a readable smalle
 
 **Do this:**
 
-1. Sketch a flow for a fictional class diagram: original, small viewing copy and text alternative. Label intended users and storage protection.
+1. Sketch a sharing plan for a fictional class diagram of a seed growing into a plant. Show a protected original for the teacher, a readable small viewing copy for the class and a short written alternative of the same idea. Label who can access each.
 
    ```
    +-------------------------------------------+

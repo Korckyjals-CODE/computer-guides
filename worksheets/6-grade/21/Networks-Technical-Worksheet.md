@@ -27,7 +27,7 @@
 
 1. Choose the example: classroom computers linked to share resources · isolated notebooks.
 
-2. Name two possible network endpoints (devices that send or receive data).
+2. Name two possible network **endpoints** (devices that send or receive data).
 
    _________________________
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Network components (about 5 minutes)
 
-A **switch** forwards data within a local network. A router connects networks and forwards data between them. An endpoint creates or receives data.
+A **switch** forwards data within a local network. A **router** connects networks and forwards data between them. In this simple model, local devices connect to the switch and the router links to another network. An endpoint creates or receives data.
 
 **Do this:**
 
@@ -47,7 +47,7 @@ A **switch** forwards data within a local network. A router connects networks an
    | Switch | _____ |
    | Router | _____ |
 
-2. Sketch laptop → switch → router with arrows.
+2. On the diagram space, draw and label laptop, switch and router in that order. Connect them with arrows to show a path from the laptop toward another network.
 
    ```
    +-------------------------------------------+
@@ -59,7 +59,7 @@ A **switch** forwards data within a local network. A router connects networks an
 
 ## Part 3 – Local and Internet paths (about 5 minutes)
 
-A local connection may still work even when the Internet connection is down, as long as local equipment works. A remote website requires a route to its network.
+A local connection may still work even when the Internet connection is down, as long as local equipment works. A remote website on a distant **server** (a computer providing a service) requires a working route to that network.
 
 **Do this:**
 
@@ -70,11 +70,11 @@ A local connection may still work even when the Internet connection is down, as 
    | School printer | _____ |
    | Distant website | _____ |
 
-2. Explain the effect of an Internet outage on each task (local network remains working).
+2. Explain what happens to each task during an Internet outage, assuming the local printer and network remain available and the distant page is not saved locally.
 
-   _________________________
+   Printer: _________________________
 
-   _________________________
+   Remote website: _________________________
 
 ---
 
@@ -92,7 +92,7 @@ In a diagram where A and B connect to switch S and S connects to router R, data 
    +-------------------------------------------+
    ```
 
-2. If R fails but S works, which communication can still be possible?
+2. If router R fails but switch S and both endpoint connections still work, which path can still carry data: A to B · A to a server on a remote network? Explain.
 
    _________________________
 
@@ -104,7 +104,7 @@ A model can show connections without requiring real hardware. Use a switch for l
 
 **Do this:**
 
-1. Draw three fictional classroom endpoints, a switch, a router and a remote server network. Label local and remote paths.
+1. Draw and label three fictional classroom endpoints connected to a switch. Connect the switch to a router, and the router to a distant server on another network. Trace one local and one remote path.
 
    ```
    +-------------------------------------------+
@@ -116,9 +116,9 @@ A model can show connections without requiring real hardware. Use a switch for l
 
 2. Write a test for a local path and a remote path.
 
-   _________________________
+   Local test: _________________________
 
-   _________________________
+   Remote test: _________________________
 
 ---
 

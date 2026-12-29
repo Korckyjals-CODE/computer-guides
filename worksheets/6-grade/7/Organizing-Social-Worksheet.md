@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Good file organization helps a group cooperate and protects work. Clear roles, names and permissions prevent confusion and accidental loss.
+**What you will learn:** Good file organization helps a group cooperate and protects work. Clear roles, names and permissions reduce confusion and accidental loss. For example, Poster-Draft-v1.png identifies a draft version.
 
 **Do this:**
 
@@ -67,13 +67,13 @@ Not everyone needs the same access. Some people may need to read a file, while o
 
 ## Part 4 – Preserve evidence (about 5 minutes)
 
-Before deleting a file, check whether it is a duplicate, a previous version or a necessary backup. Ask the owner and use agreed procedures.
+A duplicate is an extra copy with the same content. A version records a different saved state. A backup is a copy kept for recovery. Before deleting, check which it is. Ask the owner and use agreed procedures.
 
 **Do this:**
 
 1. Circle the safer step: Check and ask · Delete anything with a similar name.
 
-2. Discuss or reflect: Why might a group need a previous version?
+2. Explain why a previous version might be needed even if a newer file exists.
 
    _________________________
 
@@ -85,7 +85,7 @@ Create a shared organization plan with folder names, roles and review steps. Avo
 
 **Do this:**
 
-1. Draw three shared folders and identify who can edit each.
+1. Draw three shared folders for a fictional project, show who can edit each by role, and give a clear fictional name for one file in each.
 
    ```
    +-------------------------------------------+
@@ -109,7 +109,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can agree on a shared folder structure.
 - [ ] I can use permissions responsibly.
 - [ ] I can distinguish duplicate and version.
-- [ ] I can evaluate a shared process.
+- [ ] I can propose a rule for keeping shared folders tidy.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

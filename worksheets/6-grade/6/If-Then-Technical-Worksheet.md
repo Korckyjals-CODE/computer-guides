@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** An **if/then** instruction executes an action when its condition is true. An else clause gives another action when the condition is false.
+**What you will learn:** An **if/then** instruction executes an action when its condition is true. For numbers, > means greater than. An else clause gives another action when the condition is false.
 
 **Do this:**
 
@@ -49,7 +49,7 @@ If a number is at least 10, output High; else output Low. Each number follows ex
 
 ## Part 3 – Compare operators (about 5 minutes)
 
-x > 5 excludes 5; x ≥ 5 includes 5. Equality can change which branch a value follows.
+x > 5 excludes 5 (greater than); x ≥ 5 includes 5 (greater than or equal to). Equality can change which branch a value follows.
 
 **Do this:**
 
@@ -63,7 +63,7 @@ x > 5 excludes 5; x ≥ 5 includes 5. Equality can change which branch a value f
 
 ## Part 4 – Test the boundary (about 5 minutes)
 
-A good condition test includes a value below, at and above the cutoff. This helps detect mistakes in comparison operators.
+A good condition test includes a value below, at and above the cutoff. The symbol ≤ means less than or equal to. This helps detect mistakes in comparison operators.
 
 **Do this:**
 
@@ -73,23 +73,31 @@ A good condition test includes a value below, at and above the cutoff. This help
 
    _________________________
 
+   _________________________
+
 ---
 
 ## Part 5 – Write pseudocode (about 5 minutes)
 
-Pseudocode can express a conditional with clear input, action and alternate action.
+Pseudocode is structured instructions written in plain language. Example: READ x; IF x > 3 THEN DISPLAY Big; ELSE DISPLAY Small.
 
 **Do this:**
 
-1. Write pseudocode: read a number, if number = 0 display Zero, else display Nonzero. Draw or write tests for 0, 2 and −1.
+1. Write pseudocode to read a number: if number = 0, display Zero; otherwise display Nonzero. Write the predicted outputs for test inputs 0, 2 and −1.
 
-   ```
-   +-------------------------------------------+
-   |                                           |
-   |                                           |
-   |                                           |
-   +-------------------------------------------+
-   ```
+   _________________________
+
+   _________________________
+
+   _________________________
+
+   _________________________
+
+   _________________________
+
+   _________________________
+
+   _________________________
 
 ---
 

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **digital risk** can affect privacy, school work, trust or access to information. People can reduce risks by checking unfamiliar requests and asking for help. A possibility of harm should be investigated carefully rather than treated as a proven event.
+**What you will learn:** A **digital risk** is the possibility that a digital event could harm privacy, school work, trust or access to information. People can reduce risks by checking unfamiliar requests and asking for help. A possibility of harm should be investigated carefully rather than treated as a proven event.
 
 **Do this:**
 
@@ -33,7 +33,7 @@
 
 ## Part 2 – Consider a concern (about 5 minutes)
 
-Imagine a fictional shared class poster with permission to display names only within class. A student notices a draft could be shown to outsiders by mistake. At this point, no public sharing has been confirmed.
+Imagine a fictional shared class poster with permission to display names only within class. A student notices the draft may have a sharing link allowing outsiders to view it. At this point, no public sharing has been confirmed.
 
 **Do this:**
 
@@ -47,7 +47,7 @@ Imagine a fictional shared class poster with permission to display names only wi
 
 ## Part 3 – Respond to pressure (about 5 minutes)
 
-A friend might ask someone to share an account or ignore a warning because a task is urgent. A respectful response can protect information while offering help through normal approved routes.
+A friend might ask someone to share an account or ignore a warning because a task is urgent. A password must remain private. A respectful response can protect information while helping classmates find an approved shared copy or ask the teacher for access.
 
 **Do this:**
 
@@ -65,7 +65,7 @@ When reporting a concern, share only relevant information with an authorized per
 
 **Do this:**
 
-1. Compare these two actions: posting the suspected student's name to a group chat, or describing the concern privately to authorized support. Choose and explain the safer action.
+1. Compare these two actions: posting the name of a student you suspect to a group chat, or describing the concern privately to authorized support. Choose and explain the safer action.
 
    _________________________
 
@@ -79,7 +79,7 @@ Helpful risk-awareness messages distinguish facts from concerns, suggest realist
 
 **Do this:**
 
-1. Draw or write a brief classroom guide with four parts: a possible risk, a safe habit, a trusted support route and a respectful reporting rule. Add a sentence inviting questions without blame.
+1. Draw or write a guide for the shared-poster case with four parts: a possible risk, a safe habit, a trusted support contact and a respectful private-reporting rule. Add a sentence inviting questions without blame.
 
    ```
    +-------------------------------------------+

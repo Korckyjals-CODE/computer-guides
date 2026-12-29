@@ -35,7 +35,7 @@
 
 ## Part 2 – Compare form factors (about 5 minutes)
 
-Desktops often connect to a separate screen and keyboard. Laptops combine them with a battery. Tablets often use a touch screen; some have keyboards.
+Desktops are normally fixed at a workspace, with keyboard, mouse and separate screen. Laptops combine screen and keyboard, often with a touchpad and battery for portable use. Tablets are portable and often use touch input; some have keyboards.
 
 **Do this:**
 
@@ -55,13 +55,13 @@ A **server** is a computer that provides a service (for example, storing shared 
 
 **Do this:**
 
-1. Match the purpose to a type.
+1. Choose the best type from Server, Laptop and Desktop, using each once.
 
    | Purpose | Suitable type |
    | --- | --- |
    | Shared file service | _____ |
-   | Notes on a field trip | _____ |
-   | Fixed lab desk | _____ |
+   | Type notes on a field trip without wall power | _____ |
+   | Fixed lab desk with a separate keyboard and screen | _____ |
 
 ---
 
@@ -77,7 +77,7 @@ Consider power, portability, screen size, input needs and reliability. A tablet 
 
    _________________________
 
-2. Discuss or reflect: why is portability not the only criterion?
+2. Explain why portability is not the only criterion for choosing a computer.
 
    _________________________
 
@@ -89,7 +89,7 @@ A technical recommendation identifies the task, a suitable computer type and req
 
 **Do this:**
 
-1. Draw a decision chart for a mobile reporter and a fixed lab user; label input, output and power needs.
+1. Draw a two-branch decision chart. If a reporter needs to type while traveling, choose a portable device; if a lab user stays at a fixed desk, choose a fixed device. Label each choice’s input, output and power source.
 
    ```
    +-------------------------------------------+

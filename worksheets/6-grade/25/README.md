@@ -15,7 +15,7 @@
 - I can explain benefits of smaller video files.
 - I can recognize when lost detail matters.
 - I can make a fair access decision.
-- I can preserve the original recording's context.
+- I can explain why cutting out context can mislead.
 - I can plan a responsible sharing choice.
 
 ## Files

@@ -55,7 +55,7 @@ A **hypothesis** is a possible explanation that can be tested. If a document can
 
 **Do this:**
 
-1. For “one document will not print; other documents print,” propose a testable explanation.
+1. For “one document will not print; other documents print,” propose a possible explanation (such as that document’s print setting) and say what result would support it.
 
    _________________________\
    _________________________
@@ -88,7 +88,7 @@ A fix is complete only when the original goal works. Test again using a normal e
 
 **Do this:**
 
-1. Draw a flowchart: Define → Evidence → Hypothesis → Test → Verify. Add an arrow from failed test back to hypothesis.
+1. Draw a **flowchart** (boxes connected by arrows): Define → Evidence → Hypothesis → Test → Verify. Add an arrow from failed test back to hypothesis.
 
    ```
    +-------------------------------------------+
@@ -112,8 +112,8 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can define expected and actual results.
 - [ ] I can isolate a likely area.
 - [ ] I can propose a testable hypothesis.
-- [ ] I can log safe trials.
-- [ ] I can verify and document a fix.
+- [ ] I can use a trial log to choose a safe next step.
+- [ ] I can describe a way to verify a fix.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

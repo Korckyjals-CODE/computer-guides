@@ -23,18 +23,18 @@
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- Write **file rules**.
-- Use **comments** before changing.
-- Protect **passwords** and access.
-- Choose the right **access** level.
-- Explain a rule.
+- I can write **file rules**.
+- I can explain why **comments** help before changing another person’s work.
+- I protect **passwords** and access.
+- I choose the right **access** level.
+- I can explain a rule.
 
-### Social worksheet
+### Social
 
-- Use **respectful** words.
-- Give **credit**.
-- Speak **kindly** first.
-- Involve the **teacher** if needed.
-- Write a team agreement.
+- I use **respectful** words.
+- I give **credit**.
+- I can respond **kindly** to a minor mistake.
+- I involve the **teacher** if needed.
+- I can write a team agreement.

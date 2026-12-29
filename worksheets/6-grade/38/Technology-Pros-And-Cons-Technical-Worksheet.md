@@ -56,7 +56,7 @@ A class wants to find borrowed classroom materials. A paper sign-out sheet needs
 
 ## Part 3 – Trace a digital system (about 5 minutes)
 
-A digital log receives an item code and loan status as **input**. It applies a rule as a process and displays the updated loan record as output. An incorrect input can produce an incorrect result.
+A digital log receives an item code and loan status as **input**. It applies a rule as a **process** and displays the updated loan record as **output**. An incorrect input can produce an incorrect result.
 
 **Do this:**
 

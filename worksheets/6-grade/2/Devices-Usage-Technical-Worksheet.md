@@ -35,7 +35,7 @@
 
 ## Part 2 – Compare input and output (about 5 minutes)
 
-A phone is portable and uses touch input; a desktop may have a larger screen and keyboard; a scanner captures images of paper documents.
+A phone is portable, uses touch input and can take photos if it has a camera. A desktop may have a larger screen and keyboard; a scanner captures images of paper documents.
 
 **Do this:**
 
@@ -51,15 +51,15 @@ A phone is portable and uses touch input; a desktop may have a larger screen and
 
 ## Part 3 – Plan power and data (about 5 minutes)
 
-Some devices use batteries while others need a fixed power supply. Files can occupy storage, and saved data can be copied safely to approved storage.
+Some devices use batteries while others need a fixed power supply. Files occupy storage space measured in units such as MB (megabytes). Saved data can be copied to approved storage.
 
 **Do this:**
 
-1. A fictional camera has 100 MB free. Each photo uses 5 MB. Calculate how many photos fit if no other data is saved.
+1. In this simplified model, a fictional camera has 100 MB free and every photo uses 5 MB. Divide free space by the space per photo to calculate how many fit. Ignore other data and overhead.
 
    _________________________
 
-2. Write a safe action before battery power runs out.
+2. Write one safe action to protect saved observations before battery power runs out.
 
    _________________________
 
@@ -73,7 +73,7 @@ Even a suitable device can fail to meet a requirement. A phone might display a c
 
 1. Circle the stronger choice for reviewing a detailed chart: Larger display · Smaller display only.
 
-2. Discuss or reflect: what makes a tool efficient besides portability?
+2. Name one feature other than portability that makes reviewing a detailed chart easier, and explain why.
 
    _________________________
 
@@ -85,7 +85,7 @@ A device workflow connects tasks to suitable equipment. Save data and review res
 
 **Do this:**
 
-1. Draw a workflow for a fictional field observation: record, save, transfer securely and review. Label the devices or controls used.
+1. Draw a workflow for a fictional nature observation: photograph a leaf, save, transfer to approved school storage and review. Label the devices or controls used.
 
    ```
    +-------------------------------------------+

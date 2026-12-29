@@ -23,18 +23,18 @@
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- Common **structures**.
-- Pick a structure for a job.
-- Why structure helps **search**.
-- Build a **table**.
-- Describe a **tree**.
+- I know common **structures**.
+- I can pick a structure for a job.
+- I know why structure helps **search**.
+- I can recognize and design a suitable **table** or tree.
+- I can identify a **tree** structure.
 
-### Social worksheet
+### Social
 
-- Clear structures help **people**.
-- Include everyone in **data**.
-- Agree on **rules** with my team.
-- Label things **clearly**.
-- Notice who might be left out.
+- I know clear structures help **people**.
+- I can recognize complete and fair **data**.
+- I can propose **rules** for a shared table.
+- I label things **clearly**.
+- I notice who might be left out.
