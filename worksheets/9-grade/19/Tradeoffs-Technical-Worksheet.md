@@ -35,9 +35,9 @@
 
 ## Part 2 – Compare options (about 5 minutes)
 
-Image compression can reduce file size but may lower detail. Imagine three export settings for the same image.
+Image compression can reduce file size; some methods preserve information while others may lower detail. Imagine three export settings for the same image.
 
-| Setting | Size (MB) | Quality score |
+| Setting | Size (MB) | Quality score (out of 10) |
 | --- | --- | --- |
 | A | 2 | 6 |
 | B | 5 | 8 |
@@ -89,7 +89,7 @@ A design decision should record the goal, constraints, feasible options and the 
 
 **Do this:**
 
-1. Draw a decision diagram for choosing a file size using the three settings.
+1. Draw a decision diagram using the three settings: first reject options above the file-size limit or below required quality; then choose the highest remaining quality. If none meet both constraints, report no feasible setting.
 
    ```
    +-------------------------------------------+

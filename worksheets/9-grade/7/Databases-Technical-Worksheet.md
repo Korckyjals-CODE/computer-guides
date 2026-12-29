@@ -21,11 +21,11 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **database** stores information in an organized way. A table contains records and fields; a unique key identifies each record.
+**What you will learn:** A **database** stores information in an organized way. A table contains records (rows) and fields (columns); a unique key is a field whose value identifies one record in that table.
 
 **Do this:**
 
-1. Circle a unique key: Book ID · Color shared by many books.
+1. Circle a unique key: Unique Book ID · Color shared by many books.
 
 2. Name a database use.
 
@@ -53,7 +53,7 @@ A record is one row and a field is one column. The following fictional books tab
 
 ## Part 3 – Relate tables (about 5 minutes)
 
-A second table can store loans with Book ID as a link to Books. A loan record with B03 relates to Stars.
+A second table can store loan records with a unique Loan ID and a Book ID referencing an existing Books row. Multiple loans may reference the same book title record.
 
 **Do this:**
 
@@ -77,7 +77,7 @@ A filter selects rows meeting a condition. To find books with at least 3 copies,
 
    _________________________
 
-2. Discuss or reflect: Why is a unique ID more reliable than a title for matching records?
+2. Explain why a unique ID is more reliable than a title for matching records.
 
    _________________________
 
@@ -89,7 +89,7 @@ A database design defines tables, fields and keys. Plan a fictional inventory an
 
 **Do this:**
 
-1. Draw two tables, Books and Loans, and an arrow linking Book ID between them.
+1. Draw Books (Book ID, title, copies) and Loans (Loan ID, Book ID, due date), with fictional rows. Mark each unique key and draw an arrow linking the loan’s Book ID to Books. No personal data.
 
    ```
    +-------------------------------------------+
@@ -99,7 +99,7 @@ A database design defines tables, fields and keys. Plan a fictional inventory an
    +-------------------------------------------+
    ```
 
-2. Write one rule for valid Book IDs.
+2. Write one rule for Book ID values in the Loans table.
 
    _________________________
 

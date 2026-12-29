@@ -9,7 +9,7 @@
 - I can trace relationships.
 - I can describe inputs and outputs.
 - I can recognize feedback.
-- I can test a system change.
+- I can plan a test of a system change.
 
 ### Social
 - I can identify stakeholders.

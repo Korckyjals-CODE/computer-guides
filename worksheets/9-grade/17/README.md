@@ -10,31 +10,31 @@
 
 ## Files
 
-### Worksheet 1 – Technical
+### Technical
 
-- **Time-Optimization-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Time-Optimization-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
-- **Time-Optimization-Technical-Worksheet.pdf** — Print-ready PDF (exported from the HTML).
+- `Time-Optimization-Technical-Worksheet.html` — Browser view and print.
+- `Time-Optimization-Technical-Worksheet.md` — Editable content source.
+- `Time-Optimization-Technical-Worksheet.pdf` — Letter-size print-ready PDF.
 
-### Worksheet 2 – Social
+### Social
 
-- **Time-Optimization-Social-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Time-Optimization-Social-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+- `Time-Optimization-Social-Worksheet.html` — Browser view and print.
+- `Time-Optimization-Social-Worksheet.md` — Editable content source.
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- **measure** my time
-- Find **time waste**
-- What **batching** is
-- The **80/20** idea
-- Draw a time chart
+- I can identify data in a **time log**.
+- I can find **time waste**.
+- I know what **batching** is.
+- I can prioritize tasks using the **80/20** idea as a rough guide.
+- I can draw a time chart.
 
-### Social worksheet
+### Social
 
-- **burnout** is not good optimization
-- Respect others' **time**
-- Ask for a **purpose** in meetings
-- Suggest **fair** time rules
-- Make a time promise
+- I know **burnout** is not good optimization.
+- I respect others' **time**.
+- I can ask for a **purpose** in meetings.
+- I suggest **fair** time rules.
+- I can make a time promise.

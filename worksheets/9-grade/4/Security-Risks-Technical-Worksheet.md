@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **security risk** combines a possible harmful event, a weakness and its impact. Risk is reduced, not always eliminated, by safeguards.
+**What you will learn:** A **security risk** concerns the likelihood of a harmful event and its impact. Weaknesses can increase the chance of harm. Risk is reduced, not always eliminated, by safeguards.
 
 **Do this:**
 
@@ -49,17 +49,19 @@ A threat is a possible harmful action or event; a vulnerability is a weakness it
 
 ## Part 3 – Assess priority (about 5 minutes)
 
-A simple model multiplies likelihood and impact, each scored 1–3. These scores are estimates, not exact measurements.
+In this simplified model, likelihood and impact each range from 1 (low) to 3 (high). Multiply them to estimate priority; a larger product ranks higher. The scores are estimates, not exact measurements.
 
 **Do this:**
 
-1. Calculate and rank.
+1. Calculate each product, then rank the risks from highest to lowest in the line below.
 
    | Risk | Likelihood | Impact | Product |
    | --- | --- | --- | --- |
    | A | 1 | 3 | _____ |
    | B | 3 | 2 | _____ |
    | C | 2 | 2 | _____ |
+
+   _________________________
 
 ---
 
@@ -79,11 +81,11 @@ Locking an unattended device reduces access risk. Backups reduce data loss impac
 
 ## Part 5 – Diagram an incident response (about 5 minutes)
 
-A basic response is to notice, stop ongoing harm, report, preserve needed evidence and recover with trusted guidance.
+A basic response is to notice a warning, avoid clicking its links, independently check using a known official service or authorized support, report the facts privately, and follow approved recovery steps. Do not share credentials or delete evidence.
 
 **Do this:**
 
-1. Draw a flowchart for a fictional suspicious access alert. Show verification and reporting rather than deleting all records.
+1. Draw a fictional suspicious-alert flow: stop and verify through a known official route; if confirmed or uncertain, report to authorized support; follow their recovery guidance. Do not enter or disclose credentials.
 
    ```
    +-------------------------------------------+

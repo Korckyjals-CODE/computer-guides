@@ -95,11 +95,11 @@ A constraint limits possible solutions. A booking model has one computer and thr
 
 ## Part 5 – Test a model (about 5 minutes)
 
-A model can be tested with normal and boundary cases. If requests exceed available slots, the model needs a rule for waiting or refusal. Test whether predictions match constraints.
+A model can be tested with normal and boundary cases. If requests exceed available slots, the model needs a rule for waiting or refusal. A **boundary case** tests a limit, such as no slots remaining. Test whether predictions match constraints.
 
 **Do this:**
 
-1. Draw a flowchart for accept request if slot free; otherwise offer another slot.
+1. Draw a flowchart: check the requested slot; if free, reserve it and confirm; if occupied, offer another free slot; if none exist, add to a waiting list. Check and reserve as one step so two requests cannot obtain the same slot.
 
    ```
    +-------------------------------------------+
@@ -124,7 +124,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can identify inputs, rules, constraints and outputs.
 - [ ] I can select relevant details.
 - [ ] I can apply constraints.
-- [ ] I can test a model with boundary cases.
+- [ ] I can propose a boundary test for a model.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

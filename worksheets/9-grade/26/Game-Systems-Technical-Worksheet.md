@@ -21,11 +21,11 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **game system** models rules, controls, state and feedback together. A **state machine** represents distinct modes and transitions triggered by events. For example, a puzzle may move from Ready to Playing, Paused or Finished according to defined rules.
+**What you will learn:** A **game system** models rules, controls, state and feedback together. A **state machine** represents distinct modes (**states**) and changes between them (**transitions**) caused by events. For example, a puzzle may move from Ready to Playing, Paused or Finished according to defined rules.
 
 **Do this:**
 
-1. Name two different states of a fictional puzzle and one event that could cause a transition.
+1. Name two connected states of a fictional puzzle and an event that changes the first state to the second.
 
    _________________________
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Trace transitions (about 5 minutes)
 
-In this simplified system, Start changes Ready to Playing; Pause changes Playing to Paused; Resume changes Paused to Playing; Complete changes Playing to Finished. Any unlisted event leaves the state unchanged. Start at Ready.
+In this simplified system, Start changes Ready to Playing; Pause changes Playing to Paused; Resume changes Paused to Playing; Complete changes Playing to Finished. An event not permitted in the current state leaves that state unchanged. Start at Ready.
 
 **Do this:**
 
@@ -78,7 +78,7 @@ An **invariant** is a condition that must remain true after every valid event. I
 
 ## Part 4 – Specify event order (about 5 minutes)
 
-When multiple events are processed in one tick, order can affect the result. Suppose inventory starts at 0. The game can process Add and Spend in a single tick; each follows the same rules as Part 3, and an unsuccessful Spend is not repeated automatically.
+When multiple events are processed in one **tick** (one update step), order can affect the result. Suppose inventory starts at 0. The game can process Add and Spend in a single tick; each follows the same rules as Part 3, and an unsuccessful Spend is not repeated automatically.
 
 **Do this:**
 
@@ -101,7 +101,7 @@ A useful system model specifies modes, allowed transitions and observable output
 
 **Do this:**
 
-1. Draw a state machine for the original Ready, Playing, Paused and Finished puzzle. Label valid transitions and add two test cases: one normal completion and one ignored completion. State the expected final state for each test.
+1. Draw a state machine for the Part 2 Ready, Playing, Paused and Finished puzzle with labeled valid transitions. Test 1 starts Ready and receives Start, Complete. Test 2 starts Ready and receives Start, Pause, Complete. Write the expected final state of each.
 
    ```
    +-------------------------------------------+
@@ -110,6 +110,10 @@ A useful system model specifies modes, allowed transitions and observable output
    |                                           |
    +-------------------------------------------+
    ```
+
+   Test 1 final state: _________________________
+
+   Test 2 final state: _________________________
 
 ---
 
@@ -121,7 +125,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can trace valid state transitions.
 - [ ] I can identify rules that prevent invalid states.
 - [ ] I can reason about conflicting events.
-- [ ] I can model and test a game system.
+- [ ] I can model a game system and predict test results.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

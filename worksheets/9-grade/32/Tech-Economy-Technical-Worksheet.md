@@ -71,7 +71,7 @@ In this classroom model, assume all service units considered are sold. Each unit
 
 ## Part 4 – Estimate break-even (about 5 minutes)
 
-The **break-even point** occurs where revenue equals total cost. With a price of 8 tokens and per-unit cost of 3, each unit contributes 5 tokens toward the fixed cost. Divide 60 by contribution per unit to find the break-even quantity. Assume all produced units are sold.
+The **break-even point** occurs where revenue equals total cost. With a price of 8 tokens and per-unit cost of 3, each unit contributes 5 tokens toward the fixed cost. Divide 60 by contribution per unit to find the break-even quantity. Assume all produced units are sold. **Sensitivity analysis** compares outcomes when an assumption changes.
 
 **Do this:**
 
@@ -89,7 +89,7 @@ Economic models should not assume every estimate is guaranteed. Demand, cost cha
 
 **Do this:**
 
-1. Draw a decision matrix for the fictional labeling service. Include setup cost, price, estimated demand, break-even quantity and accessibility or user benefit. Label one assumption that needs testing and one non-financial condition that could change the decision.
+1. Draw a comparison chart for the fictional labeling service. Compare the original cost model and the higher per-unit cost model from Part 4. Mark unknown demand as “Needs testing.” Include setup cost, price, estimated demand, break-even quantity and accessibility or user benefit. Label one assumption that needs testing and one non-financial condition that could change the decision.
 
    ```
    +-------------------------------------------+

@@ -88,15 +88,21 @@ A positive modeled result does not prove that an idea is useful, affordable or f
 
 **Do this:**
 
-1. Draw a one-page decision sketch for the study-card idea. Include intended users, need, fixed and variable costs, break-even, one assumption to verify and one nonfinancial evaluation criterion.
+1. Complete a short business idea report for the study-card idea. Include intended users, need, fixed and variable costs, break-even, your modeled result for 12 packs, one assumption to verify and one nonfinancial evaluation criterion. Give a conditional recommendation based on this evidence.
 
-   ```
-   +-------------------------------------------+
-   |                                           |
-   |                                           |
-   |                                           |
-   +-------------------------------------------+
-   ```
+   Intended users and need: _________________________
+
+   Fixed / variable costs: _________________________
+
+   Break-even quantity: _________________________
+
+   Modeled result for 12 packs: _________________________
+
+   Assumption to verify: _________________________
+
+   Nonfinancial criterion: _________________________
+
+   Conditional recommendation: _________________________
 
 ---
 
@@ -108,7 +114,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can distinguish fixed and variable costs.
 - [ ] I can calculate revenue and total cost in a model.
 - [ ] I can estimate a break-even quantity.
-- [ ] I can design a decision model with testable assumptions.
+- [ ] I can report a business decision with testable assumptions.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

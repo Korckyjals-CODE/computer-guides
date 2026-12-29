@@ -2,7 +2,7 @@
 
 ## For the teacher
 
-- **Use:** Use these worksheets **whenever** the topic of ux evaluation fits your curriculum. They are self-contained learning activities, not tied to a specific computer project.
+- **Use:** Use these worksheets **whenever** the topic of UX evaluation fits your curriculum. They are self-contained learning activities, not tied to a specific computer project.
 - **Format:** Students work **offline**, with **pen and paper** (and color pencils if you like). No computer or internet needed.
 - **Time:** About **25 minutes** per worksheet. Each part has a suggested time (roughly 3–6 minutes) so students can pace themselves.
 - **Guidance:** The text is written so that students can complete it **on their own**; no teacher guidance is required during the activity.
@@ -10,31 +10,31 @@
 
 ## Files
 
-### Worksheet 1 – Technical
+### Technical
 
-- **UX-Evaluation-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **UX-Evaluation-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
-- **UX-Evaluation-Technical-Worksheet.pdf** — Print-ready PDF (exported from the HTML).
+- `UX-Evaluation-Technical-Worksheet.html` — Browser view and print.
+- `UX-Evaluation-Technical-Worksheet.md` — Editable content source.
+- `UX-Evaluation-Technical-Worksheet.pdf` — Letter-size print-ready PDF.
 
-### Worksheet 2 – Social
+### Social
 
-- **UX-Evaluation-Social-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **UX-Evaluation-Social-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+- `UX-Evaluation-Social-Worksheet.html` — Browser view and print.
+- `UX-Evaluation-Social-Worksheet.md` — Editable content source.
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- Four **evaluation methods**.
-- Name **heuristics**.
-- Rate **severity**.
-- Write a finding with **evidence**.
-- Recommend a fix.
+- I can match **evaluation methods** to their strengths.
+- I can name **heuristics**.
+- I can rate **severity**.
+- I can write a finding with **evidence**.
+- I can recommend a fix.
 
-### Social worksheet
+### Social
 
-- Why **consent** matters.
-- Explain the value of **diverse participants**.
-- To report **honestly**.
-- Protect **privacy**.
-- List ethical rules.
+- I know why **consent** matters.
+- I can explain the value of **diverse participants**.
+- I know to report **honestly**.
+- I can protect **privacy**.
+- I can list ethical rules.

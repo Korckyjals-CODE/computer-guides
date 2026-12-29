@@ -15,7 +15,7 @@
 - I can describe data purpose.
 - I can minimize collected fields.
 - I can choose access rights.
-- I can identify data errors.
+- I can explain why data errors need review.
 - I can suggest a review process.
 
 ## Files

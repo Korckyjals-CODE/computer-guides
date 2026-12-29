@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Packet Idea: Social Worksheet – 9</title><style>:root{--theme:#2d7a4a;--tint:#e3ede7}
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Packet Idea: Social Worksheet – 9</title><style>
+:root {--theme:#2d7a4a;--tint:#e3ede7}
 * {box-sizing:border-box}
 body {font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;max-width:700px;margin:0 auto;padding:1rem 1.5rem;color:#1a1a1a;line-height:1.5;background:#fff}
 h1 {font-size:1.5rem;color:var(--theme);border-bottom:3px solid var(--theme);padding-bottom:.25rem;margin:0 0 .4rem}
@@ -8,40 +9,78 @@ h2 {font-size:1.1rem;color:var(--theme);margin:1rem 0 .45rem}
 .time {font-size:.85rem;font-weight:normal;color:#666}
 .intro-box {background:var(--tint);border-left:4px solid var(--theme);padding:.55rem .85rem;margin:.7rem 0}
 .intro-box ul {margin:.25rem 0 0 1.1rem;padding:0}
-.part {page-break-inside:avoid;break-inside:avoid}
+.part {break-inside:avoid;page-break-inside:avoid}
 p {margin:.35rem 0 .6rem}
 ol {margin:.3rem 0 .6rem;padding-left:1.5rem}
 ol li {margin:.35rem 0 .55rem}
-table {width:100%;border-collapse:collapse;margin:.55rem 0;font-size:.95rem;page-break-inside:avoid;break-inside:avoid}
-th,td {border:1px solid #bbb;padding:.4rem .55rem;text-align:left;vertical-align:top}
+table {width:100%;border-collapse:collapse;table-layout:fixed;margin:.55rem 0;font-size:.95rem;break-inside:avoid;page-break-inside:avoid}
+th,td {border:1px solid #888;padding:.4rem .5rem;text-align:left;vertical-align:top;overflow-wrap:anywhere}
 th {background:var(--tint)}
-td:has(.fill-line) {min-width:6rem}
-.fill-line {display:block;border-bottom:1px solid #999;min-height:1.65em;margin:.25rem 0}
-.sketch-box {border:2px solid #999;min-height:225px;margin:.5rem 0;background:#fafafa}
-.mini-sketch {min-height:78px;}
-.scenario-box {border-left:3px solid var(--theme);background:#f5f5f5;padding:.45rem .8rem;margin:.55rem 0}
-.student-info {display:grid;grid-template-columns:auto 1fr;gap:.15rem 1rem;align-items:baseline;margin:.65rem 0;padding:.5rem .8rem;background:#f5f5f5;border-radius:4px;font-size:.95rem}
+.choice-table th:first-child {width:46%}
+.option {display:block;margin:0 0 .2rem}
+.pixel-grid {width:fit-content;table-layout:fixed}
+.pixel-grid :is(td,th) {width:2.4rem;height:2.4rem;padding:0;box-sizing:border-box;text-align:center;vertical-align:middle}
+.pixel-grid th {font-size:.76rem;height:1.7rem}
+.pixel-grid :is(td,th):first-child {width:2.4rem}
+.pixel-grid.code-grid :is(td,th):last-child {width:5.2rem}
+.pixel-grid .fill-line {margin:0 .15rem;min-height:1.4em}
+.pixel-grid td:first-child,.pixel-grid th {text-align:center}
+.answer-label {display:block;margin-top:.3rem}
+.fill-line {display:block;border-bottom:1px solid #777;min-height:1.65em;margin:.18rem 0}
+table .fill-line {min-height:1.5em;margin:.05rem 0}
+.sketch-box,.panel {border:2px solid #777;background:#fafafa}
+.sketch-box {min-height:155px;margin:.5rem 0}
+.mini-sketch {min-height:105px}
+.large-sketch {min-height:190px}
+.diagram-sketch {min-height:215px}
+.sampling-grid td {height:2.8rem}
+.sampling-grid th {padding:.25rem;font-size:.84rem}
+.panels {display:grid;gap:.45rem;margin:.45rem 0;break-inside:avoid}
+.panels-2 {grid-template-columns:repeat(2,minmax(0,1fr))}
+.panels-3 {grid-template-columns:repeat(3,minmax(0,1fr))}
+.panels-4 {grid-template-columns:repeat(2,minmax(0,1fr))}
+.panels-4 .panel {min-height:110px}
+.panels-5 {grid-template-columns:repeat(5,minmax(0,1fr))}
+.panel {min-height:140px}
+.student-info {display:grid;grid-template-columns:auto minmax(0,1fr);gap:.15rem 1rem;align-items:baseline;margin:.65rem 0;padding:.5rem .8rem;background:#f5f5f5;border-radius:4px;font-size:.95rem}
 .student-info .fill-line {margin:0;min-height:1.3em}
 .checklist {list-style:none;padding-left:0;margin:.35rem 0}
-.checklist li {margin:.35rem 0}
-.footer {margin-top:.9rem;font-size:.8rem;color:#666;page-break-before:avoid;break-before:avoid}
+.checklist li {display:flex;align-items:flex-start;gap:.45rem;margin:.35rem 0}
+.box {display:inline-block;width:1em;height:1em;min-width:1em;border:1.5px solid #333;margin-top:.22em}
+.footer {margin-top:.9rem;font-size:.8rem;color:#555;break-before:avoid;page-break-before:avoid}
 .sheet {margin:0 auto}
-.picto-row {display:flex;gap:.6rem;margin:.5rem 0;align-items:stretch;break-inside:avoid}
-.choice {flex:1;min-width:0;border:2px solid #aaa;border-radius:6px;text-align:center;padding:.4rem .25rem;background:white}
-.choice svg {width:72px;height:72px;stroke:var(--theme);fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
-.choice .label {display:block;font-weight:600;font-size:1rem}
-.big-circle {display:inline-block;width:1.2em;height:1.2em;border:2px solid var(--theme);border-radius:50%;vertical-align:middle}
-.adapted .sketch-box {min-height:230px}
-.adapted h2 {margin:.7rem 0 .4rem}
+@media screen and (max-width:450px) {
+ .panels-3,.panels-4,.panels-5{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .pixel-grid :is(td,th){width:1.95rem;height:1.95rem;font-size:.72rem;padding:0}
+ .pixel-grid :is(td,th):first-child{width:1.7rem}
+ .pixel-grid.code-grid :is(td,th):last-child{width:4rem}
+ .responsive-table{display:block;border:0}
+ .responsive-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .responsive-table tbody,.responsive-table tr{display:block}
+ .responsive-table tr{border:1px solid #aaa;margin:.35rem 0}
+ .responsive-table td{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:.4rem;border:0;border-bottom:1px solid #ddd;overflow-wrap:break-word}
+ .responsive-table td:last-child{border-bottom:0}
+ .responsive-table td::before{content:attr(data-label);font-weight:600;min-width:0}
+ }
 @page {size:letter;margin:.5in}
-@media print {body{padding:.5rem} .sheet:first-child{line-height:1.38} .sheet:first-child h2{margin:.65rem 0 .35rem} .sheet:first-child .subtitle{margin-bottom:.4rem} .sheet:first-child .student-info{padding:.35rem .6rem;margin:.4rem 0} .sheet:first-child .intro-box{padding:.4rem .65rem;margin:.45rem 0} .sheet:first-child p{margin:.25rem 0 .45rem} .sheet:first-child ol{margin:.2rem 0 .35rem} .sheet:first-child ol li{margin:.2rem 0 .35rem} .sheet:first-child .fill-line{min-height:1.35em;margin:.12rem 0} .sheet:first-child th,.sheet:first-child td{padding:.28rem .45rem} .sheet:first-child table{margin:.35rem 0} .sheet:not(:last-child){break-after:page;page-break-after:always} h2{break-after:avoid;page-break-after:avoid} .intro-box,table,.part,.scenario-box,.sketch-box,.checklist-wrapper,.picto-row{break-inside:avoid;page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+@media print {
+body {padding:.35rem .5rem;line-height:1.38} h2{margin:.6rem 0 .35rem}
+.subtitle{margin-bottom:.4rem} .student-info{padding:.35rem .6rem;margin:.4rem 0}
+.intro-box{padding:.4rem .65rem;margin:.45rem 0} p{margin:.25rem 0 .45rem}
+ol{margin:.2rem 0 .35rem} ol li{margin:.2rem 0 .35rem}
+th,td{padding:.26rem .4rem} .pixel-grid :is(td,th){padding:0} table{margin:.35rem 0}
+.fill-line{min-height:1.65em;margin:.12rem 0} table .fill-line{min-height:1.5em;margin:.05rem 0}
+.sheet:first-child{line-height:1.30}
+.sheet:first-child .intro-box{padding:.25rem .6rem;margin:.3rem 0}
+.sheet:first-child .student-info{padding:.25rem .6rem;margin:.3rem 0}
+.sheet:first-child .fill-line{min-height:1.5em;margin:.08rem 0}
+.sheet:first-child .student-info .fill-line{min-height:1.2em;margin:0}
+.sheet:not(:last-child){break-after:page;page-break-after:always}
+h2{break-after:avoid;page-break-after:avoid}
+.intro-box,table,.part,.sketch-box,.panels,.checklist-wrapper{break-inside:avoid;page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
 </style></head><body>
-<div class="sheet"><h1>Packet Idea: Social Worksheet</h1><p class="subtitle"><strong>Grade 9 · Worksheet · About 25 minutes</strong><br>Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.</p><div class="student-info"><strong>Name:</strong><span class="fill-line"></span><strong>Grade/Section:</strong><span class="fill-line"></span><strong>Date:</strong><span class="fill-line"></span></div><div class="intro-box"><strong>How to use this worksheet</strong><ul><li>Do the parts <strong>in order</strong> from top to bottom.</li><li>Each part has a <strong>time</strong> so you know how long to spend.</li><li>Read every instruction before you write. You can do this on your own.</li></ul></div><section class="part"><h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2><p><strong>What you will learn:</strong> Digital network traffic may be divided into packets, or small units of information. Delay, missing data or congestion may interrupt a service. User experience depends on the application and network, not just on packet delivery.</p><p><strong>Do this:</strong></p><ol><li>Circle a useful concern: Whether people can reliably use a service · The color of the cable.</li><li>Name one digital activity that needs a stable connection.<span class="fill-line"></span></li></ol></section>
-<section class="part"><h2>Part 2 – Consider use cases <span class="time">(about 5 minutes)</span></h2><p>Live audio can be sensitive to delay; a saved file can often wait for retries. A text notification may need much less data than a live video. Choose the method based on the purpose and users&#x27; access.</p><p><strong>Do this:</strong></p><ol><li>Compare each activity.<table><thead><tr><th scope="col">Activity</th><th scope="col">Possible problem</th><th scope="col">Alternative</th></tr></thead><tbody><tr><td>Live instruction</td><td><span class="fill-line"></span></td><td><span class="fill-line"></span></td></tr><tr><td>Download a worksheet</td><td><span class="fill-line"></span></td><td><span class="fill-line"></span></td></tr><tr><td>Urgent simple notice</td><td><span class="fill-line"></span></td><td><span class="fill-line"></span></td></tr></tbody></table></li></ol></section>
-</div>
-<div class="sheet"><section class="part"><h2>Part 3 – Interpret observations <span class="time">(about 5 minutes)</span></h2><p>A fictional test records 4 missing units out of 100 for path A and 2 out of 20 for path B. Loss percentage equals missing units divided by sent units times 100. Raw loss counts alone can mislead.</p><p><strong>Do this:</strong></p><ol><li>Calculate loss percentages.<table><thead><tr><th scope="col">Path</th><th scope="col">Missing units</th><th scope="col">Sent units</th><th scope="col">Loss (%)</th></tr></thead><tbody><tr><td>A</td><td>4</td><td>100</td><td><span class="fill-line"></span></td></tr><tr><td>B</td><td>2</td><td>20</td><td><span class="fill-line"></span></td></tr></tbody></table></li><li>Circle the path with higher observed loss rate: A · B.</li></ol></section>
-<section class="part"><h2>Part 4 – Protect transmitted data <span class="time">(about 5 minutes)</span></h2><p>A packet may carry fragments of information. Sensitive communications need approved systems, safe access controls and appropriate encryption to protect data, not merely splitting it into pieces.</p><p><strong>Do this:</strong></p><ol><li>Circle the sound statement: Splitting data guarantees secrecy · Splitting data alone does not provide secrecy.</li><li>Discuss or reflect: why might a reliable service still need privacy protections?<span class="fill-line"></span></li></ol></section>
-</div>
-<div class="sheet"><section class="part"><h2>Part 5 – Recommend accessible communication <span class="time">(about 5 minutes)</span></h2><p>A good network service has a backup way to share essential information when connections fail. A decision should name what was observed and what remains uncertain.</p><p><strong>Do this:</strong></p><ol><li>Draw a communication plan for a fictional class during an unstable connection. Include a lightweight notice, a later full resource, an authorized audience and a check for access.<div class="sketch-box"></div></li><li>Write one cautious conclusion from the loss data in Part 3.<span class="fill-line"></span></li></ol></section>
-<section class="part checklist-wrapper"><h2>Part 6 – Check what you learned <span class="time">(about 2 minutes)</span></h2><p>Put a ✓ in the box when the statement is true for you.</p><ul class="checklist"><li>□ I can explain why packet loss matters.</li><li>□ I can distinguish symptoms from causes.</li><li>□ I can compare access scenarios.</li><li>□ I can consider privacy in transmission.</li><li>□ I can recommend a fair backup channel.</li></ul><p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p><p class="footer">Worksheet on Packet Idea (Social). Central topic: Packet Idea. Main technology area: Packet transfer and user experience.</p></section></div>
+<div class="sheet"><h1>Packet Idea: Social Worksheet</h1><p class="subtitle"><strong>Grade 9 · Worksheet · About 25 minutes</strong><br>Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.</p><div class="student-info"><strong>Name:</strong><span class="fill-line"></span><strong>Grade/Section:</strong><span class="fill-line"></span><strong>Date:</strong><span class="fill-line"></span></div><div class="intro-box"><strong>How to use this worksheet</strong><ul><li>Do the parts <strong>in order</strong> from top to bottom.</li><li>Each part has a <strong>time</strong> so you know how long to spend.</li><li>Read every instruction before you write. You can do this on your own.</li></ul></div><section class="part"><h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2><p><strong>What you will learn:</strong> Digital network traffic is often divided into <strong>packets</strong>, or small units of data. <strong>Packet loss</strong> means some sent packets do not reach their destination. Delay and congestion (too much traffic for available capacity) may also interrupt a service. User experience depends on the application and network, not just on packet delivery.</p><p><strong>Do this:</strong></p><ol><li>Circle a useful concern: Whether people can reliably use a service · The color of the cable.</li><li>Name one digital activity that needs a stable connection.<span class="fill-line"></span></li></ol></section><section class="part"><h2>Part 2 – Consider use cases <span class="time">(about 5 minutes)</span></h2><p>A live audio/video lesson can be sensitive to delay or lost data; a saved worksheet can wait for retries, although its arrival may be delayed. A text notification may need much less data than a live video. Choose the method based on the purpose and users&#x27; access.</p><p><strong>Do this:</strong></p><ol><li>For each activity, name one likely problem if the connection becomes unstable and one practical alternative that preserves the essential message.<table class="answer-table responsive-table"><thead><tr><th scope="col">Activity</th><th scope="col">Possible problem</th><th scope="col">Alternative</th></tr></thead><tbody><tr><td data-label="Activity">Live instruction</td><td data-label="Possible problem"><span class="fill-line"></span></td><td data-label="Alternative"><span class="fill-line"></span></td></tr><tr><td data-label="Activity">Download a worksheet</td><td data-label="Possible problem"><span class="fill-line"></span></td><td data-label="Alternative"><span class="fill-line"></span></td></tr><tr><td data-label="Activity">Urgent simple notice</td><td data-label="Possible problem"><span class="fill-line"></span></td><td data-label="Alternative"><span class="fill-line"></span></td></tr></tbody></table></li></ol></section></div>
+<div class="sheet"><section class="part"><h2>Part 3 – Interpret observations <span class="time">(about 5 minutes)</span></h2><p>A fictional test records 4 missing units out of 100 for path A and 2 out of 20 for path B. Loss percentage equals missing units divided by sent units times 100. Raw loss counts alone can mislead.</p><p><strong>Do this:</strong></p><ol><li>Calculate loss percentages.<table class="answer-table responsive-table"><thead><tr><th scope="col">Path</th><th scope="col">Missing units</th><th scope="col">Sent units</th><th scope="col">Loss (%)</th></tr></thead><tbody><tr><td data-label="Path">A</td><td data-label="Missing units">4</td><td data-label="Sent units">100</td><td data-label="Loss (%)"><span class="fill-line"></span></td></tr><tr><td data-label="Path">B</td><td data-label="Missing units">2</td><td data-label="Sent units">20</td><td data-label="Loss (%)"><span class="fill-line"></span></td></tr></tbody></table></li><li>Circle the path with higher observed loss rate: A · B.</li></ol></section><section class="part"><h2>Part 4 – Protect transmitted data <span class="time">(about 5 minutes)</span></h2><p>A packet may carry fragments of information. Sensitive communications need approved systems, safe access controls and appropriate <strong>encryption</strong> (encoding data so only authorized parties can read it) to protect data, not merely splitting it into pieces.</p><p><strong>Do this:</strong></p><ol><li>Circle the sound statement: Splitting data guarantees secrecy · Splitting data alone does not provide secrecy.</li><li>Write why a service that delivers every packet may still need privacy protections.<span class="fill-line"></span></li></ol></section></div>
+<div class="sheet"><section class="part"><h2>Part 5 – Recommend accessible communication <span class="time">(about 5 minutes)</span></h2><p>A good network service has a backup way to share essential information when connections fail. A decision should name what was observed and what remains uncertain.</p><p><strong>Do this:</strong></p><ol><li>Draw a communication plan for a fictional class when a live lesson becomes unstable. Include a lightweight notice, a later full resource, an authorized audience and a check for access.<div class="sketch-box diagram-sketch"></div></li><li>Write one cautious conclusion from the loss data in Part 3.<span class="fill-line"></span></li></ol></section><section class="part checklist-wrapper"><h2>Part 6 – Check what you learned <span class="time">(about 2 minutes)</span></h2><p>Put a ✓ in the box when the statement is true for you.</p><ul class="checklist"><li><span class="box" aria-hidden="true"></span>I can explain why packet loss matters.</li><li><span class="box" aria-hidden="true"></span>I can compare observed loss percentages without assuming a cause.</li><li><span class="box" aria-hidden="true"></span>I can compare access scenarios.</li><li><span class="box" aria-hidden="true"></span>I can consider privacy in transmission.</li><li><span class="box" aria-hidden="true"></span>I can recommend a fair backup channel.</li></ul><p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p><p class="footer">Worksheet on Packet Idea (Social). Central topic: Packet Idea. Main technology area: Packet transfer and user experience.</p></section></div>
 </body></html>

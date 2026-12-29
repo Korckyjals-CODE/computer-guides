@@ -10,31 +10,31 @@
 
 ## Files
 
-### Worksheet 1 – Technical
+### Technical
 
-- **Data-Labeling-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Data-Labeling-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
-- **Data-Labeling-Technical-Worksheet.pdf** — Print-ready PDF (exported from the HTML).
+- `Data-Labeling-Technical-Worksheet.html` — Browser view and print.
+- `Data-Labeling-Technical-Worksheet.md` — Editable content source.
+- `Data-Labeling-Technical-Worksheet.pdf` — Letter-size print-ready PDF.
 
-### Worksheet 2 – Social
+### Social
 
-- **Data-Labeling-Social-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Data-Labeling-Social-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+- `Data-Labeling-Social-Worksheet.html` — Browser view and print.
+- `Data-Labeling-Social-Worksheet.md` — Editable content source.
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- What **data labeling** is.
-- Name **label types**.
-- Why **quality** matters.
-- **balanced** data is better.
-- Label a small set.
+- I know what **data labeling** is.
+- I can distinguish category and numerical **label types**.
+- I know why **quality** matters.
+- I can explain why enough examples for each intended category matter.
+- I can label a small set.
 
-### Social worksheet
+### Social
 
-- Labels reflect **human choices**.
-- Spot **bias**.
-- Value **fair work**.
-- Ask about **consent**.
-- Build an ethics checklist.
+- I know labels reflect **human choices**.
+- I can spot **bias**.
+- I value **fair work**.
+- I ask about **consent**.
+- I can build an ethics checklist.

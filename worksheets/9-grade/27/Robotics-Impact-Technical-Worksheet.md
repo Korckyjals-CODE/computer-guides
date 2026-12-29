@@ -33,7 +33,7 @@
 
 ## Part 2 – Calculate throughput and accuracy (about 5 minutes)
 
-**Throughput** measures items processed per time unit. **Accuracy** here is correct results divided by all processed items, multiplied by 100. Two fictional classroom sorting methods were observed for 10 minutes each.
+**Throughput** = items processed ÷ time. For example, 12 items in 3 minutes is 4 items/min. **Accuracy** here is correct results ÷ all processed items × 100. Example: 9 correct out of 10 is 90%. Two fictional classroom sorting methods were observed for 10 minutes each.
 
 **Do this:**
 
@@ -52,7 +52,7 @@
 
 ## Part 3 – Include setup time (about 5 minutes)
 
-**Setup time** is time spent preparing a system before it performs a task. Assume a class needs to sort 24 cards. Method A takes 2 minutes to set up and 1 minute per group of 6 cards. Method B takes no setup and 2 minutes per group of 6.
+**Setup time** is time spent preparing a system before it performs a task. Assume a class must sort 24 cards, in groups of 6, with a single setup at the beginning for each method. Method A takes 2 minutes to set up and 1 minute per group of 6 cards. Method B takes no setup and 2 minutes per group of 6.
 
 **Do this:**
 
@@ -75,7 +75,7 @@ A **sample test** describes performance only under the observed conditions. A te
 
 **Do this:**
 
-1. Name two conditions to keep the same when testing two fictional educational sorting systems. State one reason to include a difficult but permitted input case, such as a faded label.
+1. Name two conditions to keep the same when testing two fictional educational sorting systems. State one reason to include a difficult but permitted case such as a faded label in otherwise identical test sets.
 
    _________________________
 
@@ -89,7 +89,7 @@ A balanced evaluation measures efficiency, correctness and reliability. The aim 
 
 **Do this:**
 
-1. Draw a testing plan for two fictional ways of organizing reusable classroom supplies, one with robotic assistance and one manual. Include comparable test items, time and accuracy measurements, a review of errors and one question about maintenance or resource use.
+1. Draw a paper testing plan comparing robotic and manual sorting of the same set of 24 fictional labeled cards, including both clear and faded labels. Include comparable test items, time and accuracy measurements, a review of errors and one question about maintenance or resource use.
 
    ```
    +-------------------------------------------+

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Models influence decisions about people. A model can simplify a complex situation, but an unfair rule or missing information can lead to unfair outcomes. Consider assumptions, affected people and limits.
+**What you will learn:** A **model** represents important parts of a situation with rules or data. Models influence decisions about people. A model can simplify a complex situation, but an unfair rule or missing information can lead to unfair outcomes. Consider assumptions, affected people and limits.
 
 **Do this:**
 
@@ -36,7 +36,7 @@
 
 ## Part 2 – Recognize assumptions (about 5 minutes)
 
-A model uses assumptions about the world. A “first come, first served” booking model assumes people have equal access to submit requests. That assumption may not hold if some connections are slow.
+An **assumption** is something a model treats as true when reasoning. A “first come, first served” booking model assumes people have equal access to submit requests. That assumption may not hold if some connections are slow.
 
 **Do this:**
 
@@ -96,7 +96,7 @@ A model should be tested with different fictional examples and reviewed by peopl
 
 **Do this:**
 
-1. Draw a fair computer-booking process showing request, available slot, alternative and review.
+1. Draw a fair fictional computer-booking process using one rule from Part 4. Show the request, availability check, approval or alternative, and a staff review route.
 
    ```
    +-------------------------------------------+

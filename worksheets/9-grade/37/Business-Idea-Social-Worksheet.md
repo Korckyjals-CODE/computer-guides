@@ -70,7 +70,7 @@ In a fictional trial, six of ten volunteers said they would use study cards agai
 
 ## Part 4 – Communicate responsibly (about 5 minutes)
 
-A clear description explains what the product provides, what the token charge includes and what it does not promise. Feedback can be collected without unnecessary personal information. A digital table could summarize anonymous feedback as combined counts; no device is needed for this paper activity. Promotional claims about outcomes should have supporting evidence.
+A clear description explains what the product provides, what the token charge includes and what it does not promise. Ask people for permission before collecting feedback, explain its purpose and audience, and avoid unnecessary personal information. A digital table could summarize anonymous feedback as combined counts; no device is needed for this paper activity. Promotional claims about outcomes should have supporting evidence.
 
 **Do this:**
 
@@ -88,15 +88,19 @@ A fair decision considers demand, usefulness, cost, accessibility and resource u
 
 **Do this:**
 
-1. Draw a comparison chart of the card pack and shared reference sheet. Include intended users, benefits, limitations, token cost, access and one criterion for continuing, adapting or not proceeding with the idea.
+1. Complete a short business idea decision report comparing the card pack and shared sheet. Include intended users, benefits, limitations, token costs and access. Recommend one option for a trial, cite the volunteer evidence from Part 3, and state a criterion for continuing or changing it.
 
-   ```
-   +-------------------------------------------+
-   |                                           |
-   |                                           |
-   |                                           |
-   +-------------------------------------------+
-   ```
+   Intended users and need: _________________________
+
+   Card pack (cost, benefit and limitation): _________________________
+
+   Shared sheet (cost, benefit and limitation): _________________________
+
+   Volunteer evidence: _________________________
+
+   Recommendation and access condition: _________________________
+
+   Criterion for continuing or revising: _________________________
 
 ---
 
@@ -108,7 +112,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can compare alternative ways to meet a need.
 - [ ] I can distinguish claims from evidence.
 - [ ] I can propose fair and transparent practices.
-- [ ] I can design a responsible evaluation of an idea.
+- [ ] I can make an evidence-based recommendation for an idea.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

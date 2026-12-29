@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Streaming** can make long audio available quickly without storing a complete file first. It still uses connectivity and data. Some listeners have limited bandwidth, data allowances or unreliable access; the distribution choice can influence who participates.
+**What you will learn:** **Streaming** plays audio as portions of data arrive, without waiting for the complete file to download. It still uses connectivity and data. Some listeners have limited bandwidth, data allowances or unreliable access; the distribution choice can influence who participates.
 
 **Do this:**
 
@@ -33,7 +33,7 @@
 
 ## Part 2 – Compare data usage (about 5 minutes)
 
-A fictional service delivers speech at a constant rate. Data in kilobits equals bitrate × seconds; divide by 8 for kilobytes (kB). Replaying a stream without a cached copy may transfer the data again.
+A fictional service delivers speech at a constant rate. **Bitrate** measures encoded data per second. Data in kilobits = bitrate (kb/s) × seconds; divide by 8 for kilobytes (kB). Example: 48 kb/s for 10 seconds gives 480 kb = 60 kB. Replaying without a saved copy may transfer data again.
 
 **Do this:**
 
@@ -52,7 +52,7 @@ A fictional service delivers speech at a constant rate. Data in kilobits equals 
 
 ## Part 3 – Consider access and privacy (about 5 minutes)
 
-A service may record connection or listening events. Users can benefit from avoiding unnecessary tracking and providing alternatives that do not require accounts when possible.
+A service may record connection or listening events. For public information, a text alternative that does not require a personal account can reduce access barriers. A sign-in service may record account identity and listening events, so limit these records to what is necessary.
 
 **Do this:**
 
@@ -66,7 +66,7 @@ A service may record connection or listening events. Users can benefit from avoi
 
 ## Part 4 – Compare delivery approaches (about 5 minutes)
 
-Streaming can be useful for time-sensitive events, while a downloadable recording can be heard later without repeated network access. A text transcript may be enough for people who cannot use audio.
+Streaming can be useful for time-sensitive events, while a downloadable recording can be heard later without repeated network access. A **transcript** (written record of the speech) may preserve the notice for people who cannot use audio.
 
 **Do this:**
 
@@ -82,11 +82,11 @@ Streaming can be useful for time-sensitive events, while a downloadable recordin
 
 ## Part 5 – Plan responsible distribution (about 5 minutes)
 
-A media plan balances understandable quality, data cost, accessibility and sharing rights. A public notice should reveal only necessary details; it can be offered in more than one format.
+A media plan balances understandable quality, data cost, accessibility and sharing rights. A public notice should reveal only necessary details. Obtain permission from speakers to record and to share with the intended listeners, and check the creator’s or owner’s rights. Do not share when required permission is missing.
 
 **Do this:**
 
-1. Draw a plan for distributing an original club update using live audio, an authorized offline copy and a short text version. Mark the data-saving option and one privacy or permission check before publication.
+1. Draw a plan for distributing an original club update using live audio, an authorized offline copy and a short written version of the same information. Mark the data-saving option and check permission to record/share before publication.
 
    ```
    +-------------------------------------------+

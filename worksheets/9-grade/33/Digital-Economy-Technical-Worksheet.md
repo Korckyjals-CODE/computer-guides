@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** The **digital economy** includes activities where digital systems help create, provide or exchange goods and services. A **platform** may connect participants and help organize transactions. Its services require resources, and the model used to charge for them affects different participants.
+**What you will learn:** The **digital economy** includes activities where digital systems help create, provide or exchange goods and services. A **platform** may connect participants and help organize **transactions** (exchanges between participants). Its services require resources, and the model used to charge for them affects different participants.
 
 **Do this:**
 
@@ -65,7 +65,7 @@ Assume a fictional platform records 40 completed guide exchanges during a period
 
 ## Part 4 – Estimate a simple operating result (about 5 minutes)
 
-Using the same platform, assume it receives 2 tokens per completed exchange and pays a fixed operating cost of 50 tokens per period, with no other costs in this simplified model. Operating result = fee revenue − operating cost.
+Using the same platform, assume it receives 2 tokens per completed exchange and pays a fixed operating cost of 50 tokens per period, with no other costs in this simplified model. **Operating result** = fee revenue − operating cost.
 
 **Do this:**
 
@@ -76,7 +76,7 @@ Using the same platform, assume it receives 2 tokens per completed exchange and 
    | 20 | _____ | 50 | _____ |
    | 40 | _____ | 50 | _____ |
 
-2. Calculate the break-even number of exchanges, when fee revenue equals 50 tokens.
+2. Calculate the **break-even** number of exchanges, when fee revenue equals 50 tokens.
 
    _________________________
 

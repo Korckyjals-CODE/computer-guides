@@ -35,7 +35,7 @@
 
 ## Part 2 – Identify packet fields (about 5 minutes)
 
-A fictional packet header holds destination, sequence number and length. The payload holds the message data. Real header fields depend on the protocol.
+A fictional packet **header** holds control information: destination, sequence number (position in the message) and length. The **payload** holds the message data. Real header fields depend on the protocol.
 
 **Do this:**
 
@@ -76,7 +76,7 @@ An illustrative message has three packets. Each has a sequence number and a piec
 
 ## Part 4 – Calculate overhead (about 5 minutes)
 
-In a simplified design, one packet carries a 100-byte payload and a 20-byte header. Total size equals payload plus header. More packets can add more repeated headers.
+In a simplified design, one packet carries a 100-byte payload and a 20-byte header. **Overhead** is extra data needed to manage delivery, such as these headers. Total size equals payload plus header. More packets can add more repeated headers.
 
 **Do this:**
 
@@ -88,7 +88,7 @@ In a simplified design, one packet carries a 100-byte payload and a 20-byte head
    | 2 | 200 | 40 | _____ |
    | 5 | 500 | 100 | _____ |
 
-2. Discuss or reflect: why is header information necessary even though it adds bytes?
+2. Explain why header information is necessary even though it adds bytes.
 
    _________________________
 
@@ -100,7 +100,7 @@ A network diagram can show packets taking different paths and arriving in an une
 
 **Do this:**
 
-1. Draw a sender dividing a message into three numbered packets, two possible paths, and a receiver reassembling them. Mark one missing packet and describe what a reliable system might request.
+1. Draw a sender transmitting the three numbered SUNNYDAY pieces from the earlier example through two paths. Show packets 1 and 3 arriving while packet 2 is missing. Show a reliable protocol requesting packet 2 again, then reconstructing the original message after it arrives.
 
    ```
    +-------------------------------------------+
@@ -120,10 +120,10 @@ A network diagram can show packets taking different paths and arriving in an une
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can explain packetization.
+- [ ] I can explain why a message may be split into packets.
 - [ ] I can distinguish header and payload.
 - [ ] I can reorder packets.
-- [ ] I can calculate simplified overhead.
+- [ ] I can calculate total transmitted bytes from payload and overhead.
 - [ ] I can model loss and reassembly.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

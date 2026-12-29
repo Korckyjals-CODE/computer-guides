@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** The **tech economy** involves the creation, provision and use of technology products and services. Economic decisions may affect users, workers, organizations and communities. A service can have financial value while also raising questions about access, privacy and resource use.
+**What you will learn:** The **tech economy** involves the creation, provision and use of technology products and services. Economic decisions may affect users, workers, organizations and communities. A service can have financial value (such as saving money) and social benefit (such as helping more learners study). Access, privacy and resource use also matter.
 
 **Do this:**
 
@@ -98,7 +98,7 @@ A responsible economic decision compares costs and likely benefits, considers ef
 Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can identify groups affected by technology services.
-- [ ] I can compare financial value with social benefit.
+- [ ] I can consider financial costs and social benefits in a decision.
 - [ ] I can recognize barriers created by unequal access.
 - [ ] I can evaluate possible changes to work and resources.
 - [ ] I can recommend an economic decision that includes human outcomes.

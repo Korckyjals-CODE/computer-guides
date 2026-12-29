@@ -1,12 +1,12 @@
 # Time Optimization: Technical Worksheet
 
-**Grade 9 · Worksheet · About 25 minutes**  
+**Grade 9 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -77,9 +77,9 @@ _________________________________________
 
 ## Part 4 – Prioritize and automate (about 5 minutes)
 
-The **80/20 idea** says a few tasks bring most results. Tools can **automate** repeated tasks like reminders.
+The **80/20 idea** is a rough heuristic (not an exact rule): a small number of tasks may contribute many results. **Automation** uses rules or software to carry out repeated actions such as approved reminders.
 
-**Real-life scenario:** Only two of ten tasks give most of the grade.
+**Real-life scenario:** In a fictional project, two tasks produce the main required result; eight others are optional improvements.
 
 **Discuss with a partner or reflect in writing:** What should be done first?
 
@@ -99,10 +99,13 @@ _________________________________________
 
 A **time chart** compares planned and actual time.
 
-**Do this:** Draw a bar chart of planned versus actual time for three tasks.
+**Do this:** Draw paired bars using one common scale starting at zero: Research planned 10 min, actual 15; Draft planned 20, actual 20; Review planned 15, actual 10. Label axes, task and planned/actual bars.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write which task took longer than planned.
@@ -115,10 +118,10 @@ _________________________
 
 **Checklist.** Put a ✓ in the box when it is true for you.
 
-- [ ] I can **measure** my time.
+- [ ] I can identify data in a **time log**.
 - [ ] I can find **time waste**.
 - [ ] I know what **batching** is.
-- [ ] I understand the **80/20** idea.
+- [ ] I can prioritize tasks using the **80/20** idea as a rough guide.
 - [ ] I can draw a time chart.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

@@ -37,7 +37,7 @@
 
 ## Part 2 – Model resource use (about 5 minutes)
 
-A cost model counts a clearly defined operation. A linear search inspects items one by one until it finds the target or reaches the end.
+A **cost model** counts a clearly defined operation. A **linear search** inspects items one by one, making one comparison per item, until it finds the target or reaches the end.
 
 **Do this:**
 
@@ -62,7 +62,11 @@ An organized index lists labels with their locations. It may reduce searches, bu
 
 **Do this:**
 
-1. Find both total costs and savings.
+1. Find total steps for A, total steps for B (preparation plus comparisons), and steps saved by B.
+
+   _________________________
+
+   _________________________
 
    _________________________
 
@@ -74,11 +78,15 @@ An organized index lists labels with their locations. It may reduce searches, bu
 
 ## Part 4 – Evaluate correctness (about 5 minutes)
 
-A shortcut that ignores unclear input may be quick but wrong. Test a normal case, a boundary case and an invalid input.
+A shortcut that ignores unclear input may be quick but wrong. Test a normal case, a **boundary case** at a limit, an absent case, and an invalid input.
 
 **Do this:**
 
-1. For a sorted set of IDs 1–8, the method accepts integer IDs and reports not found when absent; other input is invalid. Propose normal, boundary and invalid test inputs with expected results.
+1. For a sorted list of IDs 1–8, the method accepts any integer ID, reports Found if present and Not found if absent; non-integer input is invalid. Propose normal, boundary, absent and invalid test inputs with expected results.
+
+   _________________________
+
+   _________________________
 
    _________________________
 
@@ -96,7 +104,7 @@ An efficient method should include a trace, cost estimate and correction path.
 
 **Do this:**
 
-1. Draw a process for finding one item among 12 labeled boxes. Explain how organizing labels reduces repeated comparisons; include a not-found result.
+1. Draw a process for finding a label among 12 uniquely labeled boxes. Build an index mapping each label to its box; look up the target, verify the box label, and report Not found if absent. Include a path for a mismatched or outdated entry. Explain why repeated lookups may save steps.
 
    ```
    +-------------------------------------------+
@@ -120,8 +128,8 @@ Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can define efficiency relative to a goal.
 - [ ] I can compare counts of operations.
-- [ ] I can explain a constraint.
-- [ ] I can test alternative methods.
+- [ ] I can state an assumption in a cost comparison.
+- [ ] I can propose test cases for a method.
 - [ ] I can design a justified solution.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

@@ -35,7 +35,7 @@
 
 ## Part 2 – Choose fields (about 5 minutes)
 
-A public library inventory can contain title, category and copies. Loan records may need restricted information for returning books.
+A public inventory can contain title, category and copies. Restricted loan records may need book ID, due date and a fictional borrower ID so authorized staff can track return obligations. Never record private PINs.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ A public library inventory can contain title, category and copies. Loan records 
 
 ## Part 3 – Protect access (about 5 minutes)
 
-Different roles need different access. A visitor can read availability; a librarian may update inventory. Sensitive fields should remain restricted.
+Different roles need different access: visitor reads approved public inventory; authorized librarian updates inventory and manages private loan records. Others do not receive private details.
 
 **Do this:**
 
@@ -73,7 +73,7 @@ Errors in records can affect decisions. Review evidence before updating a record
 
 1. Circle a responsible correction: Edit without checking · Verify against the source.
 
-2. Discuss or reflect: Why should an incorrect record have a way to be corrected?
+2. Explain why a borrower should be able to request review of an incorrect loan record.
 
    _________________________
 
@@ -85,7 +85,7 @@ Define a purpose, required fields, access roles and review steps. Use fictional 
 
 **Do this:**
 
-1. Draw an inventory table and a restricted loan table. Show which role can see each.
+1. Draw a fictional inventory table and a restricted loan table with only necessary fields. Label which roles can see or edit each, and include a correction request route.
 
    ```
    +-------------------------------------------+
@@ -108,7 +108,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can describe data purpose.
 - [ ] I can minimize collected fields.
 - [ ] I can choose access rights.
-- [ ] I can identify data errors.
+- [ ] I can explain why data errors need review.
 - [ ] I can suggest a review process.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

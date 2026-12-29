@@ -37,7 +37,7 @@
 
 ## Part 2 – Explore component relationships (about 5 minutes)
 
-In a fictional resource desk, Requests arrive, Staff process requests, and Completed records track finished requests. A queue contains waiting requests. A change in demand or processing capacity can affect queue size.
+In a fictional resource desk, Requests arrive, Staff process requests, and Completed records track finished requests. A **queue** contains waiting requests. A change in demand or processing capacity can affect queue size.
 
 **Do this:**
 

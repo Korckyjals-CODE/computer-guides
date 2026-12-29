@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **digital system** represents information using distinct symbols. Computers commonly represent these symbols with bits, two possible states (0 and 1). A physical signal may be converted to a digital representation.
+**What you will learn:** A **digital system** represents information using distinct symbols. Computers commonly use bits: each bit can have one of two states, 0 or 1. A physical signal may be converted to a digital representation.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Distinguish representations (about 5 minutes)
 
-An analog reading can vary continuously. A digital thermometer shows selected recorded values such as 21.5 °C; the display precision does not capture every possible value.
+An analog quantity can vary continuously. A digital thermometer rounds its measured value to allowed steps, for example tenths of a degree. Values such as 21.53 °C and 21.54 °C can both be displayed as 21.5 °C.
 
 **Do this:**
 
@@ -43,7 +43,7 @@ An analog reading can vary continuously. A digital thermometer shows selected re
 
    | Observation | Type |
    | --- | --- |
-   | Water level rising smoothly | _____ |
+   | Water level rising smoothly (physical quantity) | _____ |
    | An array of 0 and 1 states | _____ |
    | Three labeled score categories | _____ |
 
@@ -51,7 +51,7 @@ An analog reading can vary continuously. A digital thermometer shows selected re
 
 ## Part 3 – Design a mapping (about 5 minutes)
 
-A code can map distinct states to symbols. For a fictional signal use 00 for Stop, 01 for Wait, and 10 for Go. The meaning comes from the agreed mapping.
+A code can map distinct states to symbols. For a fictional board-game status use 00 for Pause, 01 for Wait, and 10 for Ready; 11 is unassigned. The meaning comes from the agreed mapping.
 
 **Do this:**
 
@@ -68,13 +68,13 @@ A code can map distinct states to symbols. For a fictional signal use 00 for Sto
 
 ## Part 4 – Identify strengths and limits (about 5 minutes)
 
-Digital systems can copy and process symbols, but data can lose detail when measured into limited categories. A code with three assigned values leaves one unused pair.
+Digital systems can copy and process symbols, but data can lose detail when measured into limited categories. A two-bit code has four possible values: 00, 01, 10, 11. A mapping with three assigned values leaves one unused pair.
 
 **Do this:**
 
 1. Circle the unassigned code: 00 · 11.
 
-2. Discuss or reflect: Why cannot the system assume an unassigned code means Go?
+2. Explain why the game cannot assume an unassigned code means Ready.
 
    _________________________
 
@@ -82,11 +82,11 @@ Digital systems can copy and process symbols, but data can lose detail when meas
 
 ## Part 5 – Map a system (about 5 minutes)
 
-A sensor measures a physical quantity, a conversion represents it as digital values, and software processes it into output.
+A sensor measures a physical quantity. A converter represents it as digital values, and software processes them for output. In a simplified temperature display, round to one decimal place.
 
 **Do this:**
 
-1. Draw a digital temperature system with measurement, representation, processing and display.
+1. Draw a temperature system: sensor measures, converter represents values digitally, software rounds to one decimal place, display shows reading and unit. Label what passes between stages.
 
    ```
    +-------------------------------------------+
@@ -96,7 +96,7 @@ A sensor measures a physical quantity, a conversion represents it as digital val
    +-------------------------------------------+
    ```
 
-2. Write one limit on accuracy or precision.
+2. Write one limit on precision (rounding) or accuracy (a sensor reading can differ from the true value).
 
    _________________________
 

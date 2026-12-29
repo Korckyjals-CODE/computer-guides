@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** The **impact of artificial intelligence** can be assessed using evidence about performance, error patterns, resource needs and human outcomes. A system that automates part of a task may still require review and maintenance. Evaluation should match the intended purpose.
+**What you will learn:** The **impact of artificial intelligence (AI)** may be assessed using evidence about correct/incorrect predictions, results by input type, review time, energy use or accessibility. A system that automates part of a task may still require review and maintenance. Evaluation should match the intended purpose.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Compare performance (about 5 minutes)
 
-Two fictional models classify 100 labeled test cards. **Accuracy** equals the number of matching predictions divided by all test examples; the error count is total examples minus correct predictions.
+Two fictional models classify 100 labeled test cards. **Accuracy** = matching predictions ÷ all test examples; multiply by 100 for percent. Error count = total examples − correct predictions. Example: 8 correct out of 10 gives 2 errors and 80% accuracy.
 
 **Do this:**
 
@@ -54,7 +54,7 @@ Two fictional models classify 100 labeled test cards. **Accuracy** equals the nu
 
 ## Part 3 – Estimate review workload (about 5 minutes)
 
-A fictional system is used on 80 cards each day. Its review rule refers 25% of inputs to a person. Each review takes 2 minutes, ignoring other tasks; multiply reviewed inputs by minutes per review to estimate workload.
+A fictional system is used on 80 cards each day. Its **referral rate** is the percentage of inputs sent to a person for checking. It refers 25% of inputs to a reviewer. Each review takes 2 minutes, ignoring other tasks. Daily reviewed cards = 80 × referral rate as a decimal; e.g., 25% = 0.25. Multiply the reviewed cards by minutes per review for workload.
 
 **Do this:**
 
@@ -73,7 +73,7 @@ A fictional system is used on 80 cards each day. Its review rule refers 25% of i
 
 ## Part 4 – Compare test conditions (about 5 minutes)
 
-An overall score can hide different results for types of input. Suppose a separate test uses 40 clear labels, of which 36 are classified correctly, and 10 faded labels, of which 5 are classified correctly.
+An overall accuracy score can hide differences by **subgroup** (a type of input). Suppose a separate test uses 40 clear labels, of which 36 are classified correctly, and 10 faded labels, of which 5 are classified correctly.
 
 **Do this:**
 
@@ -96,7 +96,7 @@ A balanced **impact evaluation** measures whether the system solves its intended
 
 **Do this:**
 
-1. Draw an evaluation plan for a fictional AI-assisted recycling-card sorter. Mark the purpose, test data, accuracy by input type, review workload and a privacy or accessibility check. Add one criterion for whether continued use or another trial is justified.
+1. Draw an evaluation plan for a fictional AI-assisted sorter of reusable classroom-material cards. Use a new test set with clear and faded labels, compare percentage accuracy by type and daily review workload, and include a privacy/accessibility check. Add one criterion for whether continued use or another trial is justified.
 
    ```
    +-------------------------------------------+
@@ -113,7 +113,7 @@ A balanced **impact evaluation** measures whether the system solves its intended
 Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can distinguish performance measures for AI systems.
-- [ ] I can calculate accuracy and compare error types.
+- [ ] I can calculate accuracy and compare error counts.
 - [ ] I can estimate review workload.
 - [ ] I can interpret subgroup results without overgeneralizing.
 - [ ] I can propose a balanced impact evaluation.

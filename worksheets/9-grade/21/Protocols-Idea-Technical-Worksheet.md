@@ -37,7 +37,7 @@
 
 ## Part 2 – Specify message format (about 5 minutes)
 
-A protocol can define fields such as type, source, destination and message ID. Example: REQ/A/B/01. REQ means request; ACK means acknowledgement. Slashes separate fields in this paper model.
+A protocol can define **fields** (parts of a message): type tells what kind of message it is, source identifies the sender, destination identifies the receiver, and message ID labels the request. Example: REQ/A/B/01. REQ means request; **ACK** means acknowledgement (confirmation of receipt in this toy protocol). Slashes separate fields in this paper model.
 
 | Message | Type | Source | Destination | ID |
 | --- | --- | --- | --- | --- |
@@ -54,7 +54,7 @@ A protocol can define fields such as type, source, destination and message ID. E
 
 ## Part 3 – Roles of familiar protocols (about 5 minutes)
 
-IP addresses help identify network interfaces and support packet delivery; HTTP defines web request/response semantics. TCP provides reliable ordered byte streams when connections work, whereas UDP does not guarantee delivery or order.
+**IP (Internet Protocol)** addresses identify network interfaces for packet delivery. **HTTP (Hypertext Transfer Protocol)** defines how web requests and responses are interpreted. **TCP (Transmission Control Protocol)** provides reliable, ordered byte streams over a working connection. **UDP (User Datagram Protocol)** sends individual datagrams (messages) without built-in guarantees of delivery or order.
 
 **Do this:**
 
@@ -70,7 +70,7 @@ IP addresses help identify network interfaces and support packet delivery; HTTP 
 
 ## Part 4 – Trace retry logic (about 5 minutes)
 
-A toy protocol waits for ACK with the same ID. If none arrives, it checks status and may retry with the same ID. The receiver does not repeat work for an already processed ID, but sends another ACK.
+For this toy protocol, the sender waits for ACK with the same request ID. A **timeout** is the agreed waiting limit. After timeout it checks status and may retry with the same ID. The receiver keeps a record of processed request IDs for that sender during this exchange; it does not repeat work for an already processed request, but sends another ACK. An ACK never requires another ACK.
 
 **Do this:**
 
@@ -86,11 +86,11 @@ A toy protocol waits for ACK with the same ID. If none arrives, it checks status
 
 ## Part 5 – Design a toy protocol (about 5 minutes)
 
-Agree fields, permitted types, expected response, and timeout behavior. This is a paper model, not a replacement for real Internet protocols.
+Agree fields, permitted types, expected response and timeout behavior. A message type not defined by the rules may receive ERR (error) without performing unknown work. This is a paper model, not a replacement for real Internet protocols.
 
 **Do this:**
 
-1. Draw a two-device sequence with REQ, lost ACK, retry of the same ID, and final ACK.
+1. Draw devices A and B exchanging REQ/A/B/03. B processes it once and sends ACK/B/A/03, which is lost. Show timeout/check, retry of REQ with the same ID, and B sending the final ACK without processing twice. Label directions.
 
    ```
    +-------------------------------------------+
@@ -111,7 +111,7 @@ Agree fields, permitted types, expected response, and timeout behavior. This is 
 Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can define a protocol.
-- [ ] I can distinguish addressing and message format.
+- [ ] I can identify fields in a message format and match protocols to goals.
 - [ ] I can trace requests and responses.
 - [ ] I can explain acknowledgements and retries.
 - [ ] I can design a simple protocol.

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Digital network traffic may be divided into packets, or small units of information. Delay, missing data or congestion may interrupt a service. User experience depends on the application and network, not just on packet delivery.
+**What you will learn:** Digital network traffic is often divided into **packets**, or small units of data. **Packet loss** means some sent packets do not reach their destination. Delay and congestion (too much traffic for available capacity) may also interrupt a service. User experience depends on the application and network, not just on packet delivery.
 
 **Do this:**
 
@@ -35,11 +35,11 @@
 
 ## Part 2 – Consider use cases (about 5 minutes)
 
-Live audio can be sensitive to delay; a saved file can often wait for retries. A text notification may need much less data than a live video. Choose the method based on the purpose and users' access.
+A live audio/video lesson can be sensitive to delay or lost data; a saved worksheet can wait for retries, although its arrival may be delayed. A text notification may need much less data than a live video. Choose the method based on the purpose and users' access.
 
 **Do this:**
 
-1. Compare each activity.
+1. For each activity, name one likely problem if the connection becomes unstable and one practical alternative that preserves the essential message.
 
    | Activity | Possible problem | Alternative |
    | --- | --- | --- |
@@ -68,13 +68,13 @@ A fictional test records 4 missing units out of 100 for path A and 2 out of 20 f
 
 ## Part 4 – Protect transmitted data (about 5 minutes)
 
-A packet may carry fragments of information. Sensitive communications need approved systems, safe access controls and appropriate encryption to protect data, not merely splitting it into pieces.
+A packet may carry fragments of information. Sensitive communications need approved systems, safe access controls and appropriate **encryption** (encoding data so only authorized parties can read it) to protect data, not merely splitting it into pieces.
 
 **Do this:**
 
 1. Circle the sound statement: Splitting data guarantees secrecy · Splitting data alone does not provide secrecy.
 
-2. Discuss or reflect: why might a reliable service still need privacy protections?
+2. Write why a service that delivers every packet may still need privacy protections.
 
    _________________________
 
@@ -86,7 +86,7 @@ A good network service has a backup way to share essential information when conn
 
 **Do this:**
 
-1. Draw a communication plan for a fictional class during an unstable connection. Include a lightweight notice, a later full resource, an authorized audience and a check for access.
+1. Draw a communication plan for a fictional class when a live lesson becomes unstable. Include a lightweight notice, a later full resource, an authorized audience and a check for access.
 
    ```
    +-------------------------------------------+
@@ -107,7 +107,7 @@ A good network service has a backup way to share essential information when conn
 Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can explain why packet loss matters.
-- [ ] I can distinguish symptoms from causes.
+- [ ] I can compare observed loss percentages without assuming a cause.
 - [ ] I can compare access scenarios.
 - [ ] I can consider privacy in transmission.
 - [ ] I can recommend a fair backup channel.

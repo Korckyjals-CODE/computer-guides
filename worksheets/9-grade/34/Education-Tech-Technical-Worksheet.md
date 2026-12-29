@@ -89,7 +89,7 @@ A **backup** is a separate recoverable copy of data. Recovery needs testing. **A
 
 ## Part 5 – Map a responsible workflow (about 5 minutes)
 
-A reliable platform verifies authorized roles, confirms submitted records and presents accessible feedback. Recovery procedures preserve appropriate access. Unexpected requests for passwords should be verified through approved school channels.
+A reliable platform verifies authorized roles, confirms submitted records and presents accessible feedback. Recovery procedures preserve appropriate access. Never reply with passwords or use unexpected sign-in links. Verify the request through an independently known, approved school channel, then sign in only through the trusted official service.
 
 **Do this:**
 

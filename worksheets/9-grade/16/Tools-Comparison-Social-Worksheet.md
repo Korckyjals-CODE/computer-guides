@@ -1,12 +1,12 @@
 # Tools Comparison: Social Worksheet
 
-**Grade 9 · Worksheet · About 25 minutes**  
+**Grade 9 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -35,7 +35,7 @@
 
 ## Part 2 – Accessibility (about 5 minutes)
 
-A good tool works for different users: **screen readers**, large text, and other languages.
+**Accessibility** means users with different needs can use a tool. Screen readers (software that reads accessible text and controls aloud), large text and multiple languages can improve access.
 
 **Real-life scenario:** A tool has no text alternative for images.
 
@@ -56,9 +56,9 @@ _________________________________________
 
 ## Part 3 – Cost and fairness (about 5 minutes)
 
-Paid tools may exclude families with fewer resources. Free tools may sell **data**.
+Paid tools may exclude families with fewer resources. Some free tools collect or share data; check approved privacy policies. **Equity** means providing fair access, including support where needs differ.
 
-**Real-life scenario:** A teacher requires a paid app.
+**Real-life scenario:** A fictional teacher requires a paid app without offering access through school or an alternative.
 
 **Critical thinking:** What problem does this create?
 
@@ -100,13 +100,20 @@ _________________________________________
 
 **User profiles** describe different people and needs. The best tool depends on who will use it.
 
-**Do this:** Draw three users with different needs.
+**Do this:** Compare two fictional tools: A works offline and supports large text; B is online-only and supports screen readers. Both are school-approved. Sketch three user profiles: weak internet, needs large text, uses a screen reader.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
-Write which tool suits each.
+Write which tool suits each profile and why.
+
+_________________________
+
+_________________________
 
 _________________________
 

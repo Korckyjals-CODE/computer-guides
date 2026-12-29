@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Robotics impact** refers to the ways robots can affect people's lives, work, access to services and the environment. Whether a system is beneficial depends on its intended purpose, actual performance and how it changes people's opportunities.
+**What you will learn:** **Robotics impact** refers to the ways robots can affect people's lives, work, access to services and the environment. Whether a system is beneficial depends on its intended purpose, measured performance and how it changes people’s opportunities. For example, a supervised robot may sort school supplies, but users need reliable results and safe access.
 
 **Do this:**
 
@@ -35,15 +35,17 @@
 
 ## Part 2 – Compare tradeoffs (about 5 minutes)
 
-A fictional school considers a robot to help organize teaching materials. It may reduce repeated sorting work, but its purchase and maintenance require resources. A correct choice also considers needed human support and how people use the materials.
+A fictional school considers a robot to help organize teaching materials. It may reduce repeated sorting work, but its purchase and maintenance require resources. A well-supported choice also considers needed human support, accuracy, accessibility and how people use the materials.
 
 **Do this:**
 
 1. Name one potential benefit, one ongoing cost and one factor other than speed to evaluate before adopting it.
 
-   _________________________
+   Potential benefit: _________________________
 
-   _________________________
+   Ongoing cost: _________________________
+
+   Other factor: _________________________
 
 ---
 
@@ -63,7 +65,7 @@ A robot can change which tasks people perform. It may reduce some repetitive tas
 
 ## Part 4 – Protect users' needs (about 5 minutes)
 
-Robotic systems may record information about their surroundings. Designers can limit data collection and use accessible controls, understandable notices and review options. An improvement for one person should not create a barrier for another.
+Robotic systems may record information about their surroundings. Designers can limit sensors’ collected data to what is needed; for example, detect an obstacle to avoid collisions, without storing visitors’ names or images. Use accessible controls, understandable notices and human review. An improvement for one person should not create a barrier for another.
 
 **Do this:**
 
@@ -81,7 +83,7 @@ A thoughtful decision compares actual evidence with the purpose, examines possib
 
 **Do this:**
 
-1. Draw a decision chart for the fictional materials-sorting robot. Include trial evidence, benefits and costs, staff and user needs, safeguards and a review date or criterion. Mark one situation in which continuing the trial with adjustments would be better than immediate adoption.
+1. Draw a decision chart for the materials-sorting robot. Suppose a trial found 18 of 20 materials correctly sorted; the two errors involved items with faded labels; staff report easier sorting but time spent correcting errors. Consider benefits, costs, staff and user needs, safeguards and a review criterion. Mark when another trial with adjustments is preferable.
 
    ```
    +-------------------------------------------+

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Information processing** uses operations to transform data into meaningful results. A pipeline can receive, validate, transform, aggregate and present data. Accuracy depends on both the data and the rules.
+**What you will learn:** **Information processing** uses operations to transform data into meaningful results. A pipeline is a sequence of stages: receive data, validate it (check against rules), transform it, aggregate it (combine into summaries), and present results. Accuracy depends on both the data and the rules.
 
 **Do this:**
 
@@ -74,7 +74,9 @@ Averages from a small sample may not represent every day. If a missing observati
 
 1. Circle an appropriate report: Show the mean with its observation count · State it proves all days reached that value.
 
-2. Discuss or reflect: how would adding a fake reading of 0 affect the mean in Part 3?
+2. If a missing fourth reading were wrongly replaced with 0, calculate the resulting mean and explain why it would be misleading.
+
+   _________________________
 
    _________________________
 
@@ -82,11 +84,11 @@ Averages from a small sample may not represent every day. If a missing observati
 
 ## Part 5 – Design a data flow (about 5 minutes)
 
-A processing diagram should identify input source, validity checks, operation and output with units. Invalid records must be handled explicitly.
+For this fictional indoor temperature model, accept numeric readings from 0°C to 50°C inclusive. Keep missing/non-numeric/out-of-range values separate for review, not as zero. Report the mean of valid readings and their count; if none are valid, report no mean.
 
 **Do this:**
 
-1. Draw a pipeline for the fictional temperature readings with a separate route for missing or invalid values.
+1. Draw a pipeline for the fictional temperature readings: input, validity check, valid mean/count calculation, invalid or missing review route, presentation with °C unit.
 
    ```
    +-------------------------------------------+
@@ -96,7 +98,7 @@ A processing diagram should identify input source, validity checks, operation an
    +-------------------------------------------+
    ```
 
-2. Write one test input and the result you expect.
+2. Write one boundary or invalid input and its expected handling.
 
    _________________________
 
@@ -107,7 +109,7 @@ A processing diagram should identify input source, validity checks, operation an
 Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can distinguish input, processing and output.
-- [ ] I can define a transformation rule.
+- [ ] I can apply an aggregation rule.
 - [ ] I can calculate a summary.
 - [ ] I can identify invalid records.
 - [ ] I can design a processing pipeline.

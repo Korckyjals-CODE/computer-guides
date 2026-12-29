@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Shared communication rules reduce ambiguity. A **protocol** lets senders and receivers interpret messages consistently, but messages can still be misunderstood.
+**What you will learn:** Shared communication rules reduce ambiguity. A **protocol** is an agreed set of communication rules. For example, label a request with its purpose and deadline, offer a written alternative to audio, and allow time for questions. Rules help people interpret messages but do not guarantee understanding.
 
 **Do this:**
 
@@ -37,11 +37,11 @@
 
 ## Part 2 – Confirmation and meaning (about 5 minutes)
 
-An acknowledgement may indicate receipt, not agreement or understanding. A system should distinguish "received", "reviewed" and "approved" when those states matter.
+An **acknowledgement** is a reply confirming receipt, not necessarily agreement or understanding. An approval message explicitly states that an authorized reviewer accepted a request. A system should distinguish "received", "reviewed" and "approved" when those states matter.
 
 **Do this:**
 
-1. A message is marked received. Can it be treated as approved? Explain.
+1. A fictional request to reserve a club meeting space is marked Received. Can the club use the room yet? Explain.
 
    _________________________
 
@@ -53,11 +53,11 @@ An acknowledgement may indicate receipt, not agreement or understanding. A syste
 
 ## Part 3 – Protect information (about 5 minutes)
 
-A message may need an identifier, but an identifier does not have to be a person's real name. Use fictional IDs for paper tests.
+An **identifier (ID)** is a label that distinguishes one message from others. An ID does not need to contain a real name. Never include account passwords or verification codes in message fields. Use fictional IDs for paper tests.
 
 **Do this:**
 
-1. Choose fields for a toy request: message ID, destination, school password, request type. Which should be excluded? Why?
+1. Circle all suitable fields for the fictional request: message ID · authorized destination · school password · request type. Name the excluded field and explain why.
 
    _________________________
 
@@ -85,7 +85,7 @@ A reliable and fair communication plan includes clarity, minimal information, co
 
 **Do this:**
 
-1. Sketch a request-and-confirmation flow using fictional IDs. Separate acknowledgement from approval; show what happens if no reply appears.
+1. Sketch the club room request R01 to the authorized advisor. Show a Received reply, a separate Approved or Declined decision, and a polite check after an agreed waiting period if no reply arrives. Use roles and made-up IDs only.
 
    ```
    +-------------------------------------------+

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A digital system connects people, technology and rules. A change can improve one group’s experience while making another group’s work harder.
+**What you will learn:** A digital system connects people, technology and rules. Systems thinking considers how changes affect these relationships. A change can improve one group’s experience while making another group’s work harder.
 
 **Do this:**
 
@@ -51,11 +51,11 @@ A meeting-room system involves requesters, administrators and the room itself. R
 
 ## Part 3 – Anticipate effects (about 5 minutes)
 
-A faster booking method may increase demand and conflict. A rule can reduce overlap, but users need clear notices and review options.
+A fictional faster booking method reduces request time but may increase demand for the same room. A rule can reduce overlap, but users need clear notices and review options.
 
 **Do this:**
 
-1. Write one possible benefit and one concern.
+1. Write one possible benefit and one concern of the faster booking method.
 
    _________________________
 
@@ -69,9 +69,9 @@ A responsible system protects private information, gives clear feedback and prov
 
 **Do this:**
 
-1. Circle the safeguard: Confirm availability on server · Assume the screen is always correct.
+1. Circle the safeguard: Confirm current availability when saving on the server · Assume the screen is always correct.
 
-2. Discuss or reflect: Why should the affected user receive a cancellation notice?
+2. Explain why an affected user should receive a timely, private cancellation notice.
 
    _________________________
 
@@ -83,7 +83,7 @@ Draw stakeholders, system rules and possible outcomes. Include a feedback route 
 
 **Do this:**
 
-1. Draw a map for a fictional room booking system with one benefit and one risk.
+1. Draw a map for a fictional room booking system: requesters, administrators, booking rule, one benefit, one unintended risk and a feedback/review route.
 
    ```
    +-------------------------------------------+

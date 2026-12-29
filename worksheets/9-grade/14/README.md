@@ -10,31 +10,31 @@
 
 ## Files
 
-### Worksheet 1 – Technical
+### Technical
 
-- **Storage-Systems-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Storage-Systems-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
-- **Storage-Systems-Technical-Worksheet.pdf** — Print-ready PDF (exported from the HTML).
+- `Storage-Systems-Technical-Worksheet.html` — Browser view and print.
+- `Storage-Systems-Technical-Worksheet.md` — Editable content source.
+- `Storage-Systems-Technical-Worksheet.pdf` — Letter-size print-ready PDF.
 
-### Worksheet 2 – Social
+### Social
 
-- **Storage-Systems-Social-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Storage-Systems-Social-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+- `Storage-Systems-Social-Worksheet.html` — Browser view and print.
+- `Storage-Systems-Social-Worksheet.md` — Editable content source.
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- **HDD**, **SSD**, and **cloud**.
-- Understand **units**.
-- **RAID** and backups.
-- Apply the **3-2-1 rule**.
-- Choose storage for a need.
+- I know **HDD**, **SSD**, and **cloud**.
+- I understand **units**.
+- I know **RAID** and backups.
+- I can explain the **3-2-1 rule** and sketch an example backup plan.
+- I choose storage for a need.
 
-### Social worksheet
+### Social
 
-- Protect **private data**.
-- Think about **access**.
-- Reduce **waste**.
-- **recycle** devices.
-- Choose storage **responsibly**.
+- I protect **private data**.
+- I think about **access**.
+- I reduce **waste**.
+- I can identify responsible **recycling** steps.
+- I choose storage **responsibly**.

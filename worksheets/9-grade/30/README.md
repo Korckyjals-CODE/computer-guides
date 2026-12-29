@@ -14,7 +14,7 @@
 ### Social
 - I can compare risks and benefits for different users.
 - I can identify harms that are difficult to reduce to numbers.
-- I can distinguish certainty from an estimate.
+- I can explain how review evidence could change a decision.
 - I can evaluate alternatives that improve access and protection.
 - I can propose a reviewable decision with safeguards.
 

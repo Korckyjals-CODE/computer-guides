@@ -8,7 +8,7 @@
 - I can analyze requirements for a fictional digital service.
 - I can trace request states and system responsibilities.
 - I can calculate simple resource use and capacity.
-- I can compare performance against clear constraints.
+- I can check a reservation against a schedule and its constraints.
 - I can design a validated workflow with a contingency.
 
 ### Social

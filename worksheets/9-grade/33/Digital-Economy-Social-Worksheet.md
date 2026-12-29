@@ -51,7 +51,7 @@ A fictional platform connects students who create original study guides with stu
 
 ## Part 3 – Compare access barriers (about 5 minutes)
 
-A digital platform may require a device, internet connection or knowledge of the interface. Users without these resources could be excluded even if the service is affordable. An accessible alternative may preserve more opportunities.
+A digital platform may require a device, internet connection or knowledge of the **interface** (the screens and controls people use). Users without these resources could be excluded even if the service is affordable. An accessible alternative may preserve more opportunities.
 
 **Do this:**
 

@@ -1,12 +1,12 @@
 # Reliability: Social Worksheet
 
-**Grade 9 · Worksheet · About 25 minutes**  
+**Grade 9 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Technology reliability affects people’s stress, trust, and fairness. When systems fail, some students lose more than others. In this worksheet you will examine how communities depend on reliable tools, how we communicate during outages, and how shared habits keep systems dependable.
+**What you will learn:** **Reliability** means a system functions as expected over time. It affects people’s stress, trust, and fairness. When systems fail, some students lose more than others. In this worksheet you will examine how communities depend on reliable tools, how we communicate during outages, and how shared habits keep systems dependable.
 
 **Do this:**
 
@@ -59,7 +59,7 @@ _________________________________________
 
 Outages do not hit everyone the same way. Students with limited home internet, one shared device, or tight after-school jobs may have fewer backup options. Fair responses consider who is most affected—not only whether “the network is back.”
 
-**Real-life scenario:** Online registration for elective clubs opens at 7:00 a.m. The site crashes for 40 minutes. Students with strong home Wi-Fi retry and get spots. Others share a phone on slow data and miss out.
+**Real-life scenario:** Online registration for elective clubs opens at 7:00 a.m. The site crashes for 40 minutes. When it returns, students with strong home Wi-Fi can retry immediately and get spots. Others share a phone on slow data and miss out.
 
 **Critical thinking:** Suggest one fair school response after such a reliability failure (not “try harder next year”).
 
@@ -67,8 +67,8 @@ _________________________________________
 
 **Do this:** List two groups who might be hit harder by an unreliable school Wi-Fi network.
 
-1. _________________________
-2. _________________________
+Group 1: _________________________
+Group 2: _________________________
 
 ---
 
@@ -76,11 +76,15 @@ _________________________________________
 
 Reliability improves when people report problems early, follow care rules (don’t overload carts, don’t unplug charging strips), and share honest status updates instead of silence or rumor. Hiding outages to “avoid panic” often creates more panic.
 
-**Real-life scenario:** Wi-Fi drops during a timed quiz. No announcement for an hour. Rumors say grades were wiped. Actually only the connection failed; work was saved. A short, honest message would have calmed the room.
+**Real-life scenario:** Wi-Fi drops during a timed quiz. No announcement for an hour. Rumors say grades were wiped. IT confirms the connection failed and the quiz work was saved. A further update is planned for 10:30 a.m. A short, honest message would have calmed the room.
 
 **Do this:**
 
-1. **Draft 2–3 sentences** of a clear, calm status message for a classroom Wi-Fi outage.
+1. **Draft 2–3 sentences** of a clear, calm status message for the classroom Wi-Fi outage above. Use confirmed facts and the next update time.
+
+   _________________________
+
+   _________________________
 
    _________________________
 
@@ -99,7 +103,10 @@ A community board makes dependable service a shared responsibility.
 1. **Sketch a four-box board** for keeping a school service reliable: Care habits · Reporting problems · Fair backup plans · Clear communication.
 
 ```
-(Your sketch)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 2. **Explain** why “Fair backup plans” belongs next to technical care habits.

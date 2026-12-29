@@ -82,7 +82,7 @@ A scheduling service needs contact details only when appropriate for communicati
 
 ## Part 5 – Plan a responsible service review (about 5 minutes)
 
-A good review combines access, reliability, waiting time, privacy and user feedback. An organization can test a change and use evidence to decide whether to keep or revise it, without assuming that more confirmations alone prove fairness.
+A good review combines access, reliability, waiting time, privacy and user feedback. Ask permission before collecting feedback and restrict it to needed information and approved staff. An organization can test a change and use evidence to decide whether to keep or revise it, without assuming that more confirmations alone prove fairness.
 
 **Do this:**
 

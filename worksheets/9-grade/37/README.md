@@ -9,14 +9,14 @@
 - I can distinguish fixed and variable costs.
 - I can calculate revenue and total cost in a model.
 - I can estimate a break-even quantity.
-- I can design a decision model with testable assumptions.
+- I can report a business decision with testable assumptions.
 
 ### Social
 - I can describe an idea in terms of people's needs.
 - I can compare alternative ways to meet a need.
 - I can distinguish claims from evidence.
 - I can propose fair and transparent practices.
-- I can design a responsible evaluation of an idea.
+- I can make an evidence-based recommendation for an idea.
 
 ## Files
 

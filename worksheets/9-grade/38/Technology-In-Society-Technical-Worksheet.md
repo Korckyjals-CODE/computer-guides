@@ -1,4 +1,4 @@
-# Technology In Society: Technical Worksheet
+# Technology in Society: Technical Worksheet
 
 **Grade 9 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
@@ -55,7 +55,7 @@ A fictional schedule shows available times, a digital form receives requests and
 
 ## Part 3 – Compare service coverage (about 5 minutes)
 
-In a fictional pilot, 40 eligible participants in Area A and 30 in Area B were invited to try a service. The number who successfully accessed it is recorded. **Coverage** in this model = successful participants ÷ invited participants × 100. Count each participant once.
+In a fictional pilot, 40 eligible participants in Area A and 30 in Area B were invited to try a service. The number who successfully accessed it is recorded. **Coverage** in this model = successful participants ÷ invited participants × 100. Count each participant once. A difference in **percentage points** is one percentage minus the other (80% − 50% = 30 percentage points).
 
 **Do this:**
 
@@ -122,4 +122,4 @@ When all boxes are checked, you have reviewed the main ideas from this worksheet
 
 ---
 
-*Worksheet on Technology In Society (Technical). Central topic: Technology In Society. Main technology area: Technology in society, infrastructure and decision metrics.*
+*Worksheet on Technology in Society (Technical). Central topic: Technology in Society. Main technology area: Technology in society, infrastructure and decision metrics.*

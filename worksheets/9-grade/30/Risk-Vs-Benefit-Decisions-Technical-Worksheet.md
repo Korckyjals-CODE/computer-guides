@@ -35,7 +35,7 @@
 
 ## Part 2 – Calculate expected loss (about 5 minutes)
 
-In this simplified fictional model, **expected loss** = probability of an event × loss if it occurs. Suppose an accidental file loss has probability 0.20 during a review period, and replacing the lost data would take 10 hours. Expected loss is 2 hours per period. This does not mean every period has a 2-hour loss.
+In this simplified fictional model, **expected loss** = probability of an event × loss if it occurs. Suppose an accidental file loss has probability 0.20 (20%) during a review period, and replacing the lost data would take 10 hours. Expected loss is 2 hours per period. This does not mean every period has a 2-hour loss.
 
 **Do this:**
 
@@ -54,7 +54,7 @@ In this simplified fictional model, **expected loss** = probability of an event 
 
 ## Part 3 – Compare a control (about 5 minutes)
 
-A control can reduce estimated likelihood or impact, but also requires effort. Consider the same fictional file-loss event: without a verified backup, probability is 0.20 and loss is 10 hours. With a verified backup, probability remains 0.20 but loss if it occurs falls to 2 hours. Assume maintaining the backup costs 0.5 hours per period.
+A control can reduce estimated likelihood or impact, but also requires effort. Consider the same fictional file-loss event: without a verified backup, probability is 0.20 and loss is 10 hours. With a verified backup, probability remains 0.20 but loss if it occurs falls to 2 hours. Assume maintaining the backup costs 0.5 hours each period. Compare the model’s total time cost = expected loss + maintenance hours.
 
 **Do this:**
 
@@ -96,15 +96,18 @@ Risk-benefit analysis should consider important effects that are difficult to me
 
 **Do this:**
 
-1. Draw a decision matrix for two fictional ways to protect a shared class folder. Include estimated loss, maintenance effort, accessibility, privacy and recovery. Add one assumption requiring verification and one condition for revisiting the decision.
+1. Complete the decision matrix for both probability estimates using your results from Parts 3 and 4. Include qualitative effects, and identify evidence for review. A smaller modeled total alone does not justify removing recovery protection.
 
-   ```
-   +-------------------------------------------+
-   |                                           |
-   |                                           |
-   |                                           |
-   +-------------------------------------------+
-   ```
+   | Criterion | No backup | Verified backup |
+   | --- | --- | --- |
+   | Probability 0.20: expected + maintenance = total (h) | _____ | _____ |
+   | Probability 0.05: expected + maintenance = total (h) | _____ | _____ |
+   | Recovery if lost | _____ | _____ |
+   | Privacy and accessibility | _____ | _____ |
+
+   Assumption to verify: _________________________
+
+   Review condition: _________________________
 
 ---
 

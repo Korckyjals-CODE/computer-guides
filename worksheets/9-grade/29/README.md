@@ -5,7 +5,7 @@
 ## Learning objectives
 
 ### Technical
-- I can distinguish goals of a security system.
+- I can distinguish authentication from authorization.
 - I can trace a defensive authorization rule.
 - I can identify why different permissions matter.
 - I can interpret a simple system evaluation.

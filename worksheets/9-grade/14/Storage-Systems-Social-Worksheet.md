@@ -1,12 +1,12 @@
 # Storage Systems: Social Worksheet
 
-**Grade 9 · Worksheet · About 25 minutes**  
+**Grade 9 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Storage choices affect privacy, cost, access, and the environment. Who controls the data and who can reach it are social questions too.
+**What you will learn:** A **storage system** keeps data for later. Storage choices affect privacy, cost, access and the environment. Who controls the data and who can reach it are social questions too.
 
 **Do this:**
 
@@ -29,28 +29,28 @@
 
    _________________________
 
-2. **Circle** the careful choice: Encrypt private data · Upload everything unprotected
+2. **Circle** the careful choice: Protect private data with approved access controls · Upload private files publicly
 
 ---
 
 ## Part 2 – Privacy and control (about 5 minutes)
 
-When data is in the cloud, a company holds it. Strong passwords and encryption protect it.
+Cloud storage keeps data on remote systems managed by a service provider. **Encryption** makes data unreadable without the appropriate key. Approved access controls, strong unique passwords and two-step verification reduce risk.
 
-**Real-life scenario:** A student uploads personal photos without a password.
+**Real-life scenario:** A fictional student accidentally shares private photos through an unrestricted public link.
 
 **Discuss with a partner or reflect in writing:** What could happen?
 
 _________________________________________
 
-**Do this:** Circle **Safe** or **Risky**.
+**Do this:** Circle **Safer** or **Riskier** for protecting private stored files.
 
-| Action | Safe or risky? |
+| Action | Safer or riskier? |
 |---|---|
-| Strong password and two-step login | Safe · Risky |
-| Sharing a password | Safe · Risky |
-| Encrypting private files | Safe · Risky |
-| Public link to private files | Safe · Risky |
+| Strong password and two-step login | Safer · Riskier |
+| Sharing a password | Safer · Riskier |
+| Encrypting private files | Safer · Riskier |
+| Public link to private files | Safer · Riskier |
 
 ---
 
@@ -78,9 +78,9 @@ _________________________________________
 
 ## Part 4 – Digital footprint and waste (about 5 minutes)
 
-Data centers use energy, and old drives become e-waste. We can delete what we do not need and recycle devices.
+Data centers use energy, and old drives become e-waste. Follow retention and backup rules before removing files. Authorized staff can securely retire drives through approved e-waste recycling.
 
-**Real-life scenario:** A student keeps 10,000 old photos on three drives.
+**Real-life scenario:** A fictional team has outdated duplicate copies and several damaged school drives awaiting disposal.
 
 **Discuss with a partner or reflect in writing:** What is a responsible choice?
 
@@ -92,7 +92,7 @@ _________________________________________
 
    _________________________
 
-2. **Circle** the responsible choice: Recycle old drives · Throw drives away
+2. **Circle** the responsible choice: Ask staff for secure disposal and approved recycling · Throw drives away
 
 ---
 
@@ -100,10 +100,13 @@ _________________________________________
 
 Storage choices affect privacy, cost and access. A team should protect sensitive files as well as keep them available.
 
-**Do this:** Draw a shield on a drive and a recycling symbol.
+**Do this:** Sketch a fictional storage plan that protects private files, keeps an approved backup, provides an offline access option, and sends retired drives to authorized recycling.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write one rule for responsible storage.
@@ -119,7 +122,7 @@ _________________________
 - [ ] I protect **private data**.
 - [ ] I think about **access**.
 - [ ] I reduce **waste**.
-- [ ] I **recycle** devices.
+- [ ] I can identify responsible **recycling** steps.
 - [ ] I choose storage **responsibly**.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

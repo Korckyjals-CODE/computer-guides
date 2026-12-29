@@ -35,11 +35,13 @@
 
 ## Part 2 – Resource comparison (about 5 minutes)
 
-A process uses 8 minutes per form; a revised one uses 5 minutes. Processing 12 forms reduces total processing time if all results remain correct.
+A process uses 8 minutes per form; a revised one uses 5 minutes. Assume 12 forms are processed one at a time with no setup time; both processes give correct results.
 
 **Do this:**
 
 1. Calculate total minutes for each process and the difference.
+
+   _________________________
 
    _________________________
 
@@ -53,7 +55,7 @@ A very fast process may work poorly for users who need more time or accessible i
 
 **Do this:**
 
-1. Explain how adding a supported alternative could improve the experience of someone who cannot use the default method.
+1. A fictional online-only form is difficult for someone without a suitable device. Explain how an approved paper or assisted route could support access without lowering accuracy requirements.
 
    _________________________
 
@@ -63,7 +65,7 @@ A very fast process may work poorly for users who need more time or accessible i
 
 ## Part 4 – Hidden costs (about 5 minutes)
 
-A service might shift work from staff to families rather than truly reducing it. Consider the whole system.
+A quicker process for staff might shift time, internet use or equipment costs to families rather than reducing the total resources used. Consider the whole system.
 
 **Do this:**
 
@@ -79,7 +81,7 @@ A responsible comparison considers time, quality, access, cost and who bears eac
 
 **Do this:**
 
-1. Create a decision chart for an online form and a paper alternative. Include at least three criteria, an accessible alternative and a review question.
+1. Draw a comparison chart for a fictional online form and an approved paper alternative: compare time, accuracy and access. Recommend one combined service plan and a review question.
 
    ```
    +-------------------------------------------+

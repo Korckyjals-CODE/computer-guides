@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Logical reasoning** uses statements or premises to justify a conclusion. A valid deduction follows from its premises, but the premises may still be false.
+**What you will learn:** **Logical reasoning** uses statements or premises to justify a conclusion. A valid deduction is one whose conclusion must be true if its premises are true. A valid argument can still have false premises; check them before accepting the factual conclusion.
 
 **Do this:**
 
@@ -33,11 +33,11 @@
 
 ## Part 2 – Check an implication (about 5 minutes)
 
-If a file is encrypted, it requires a suitable key for decryption. A file requiring a key is not necessarily encrypted; other systems may use access controls.
+In a fictional app, if a user submits a complete form, the page displays a status message. A status message may also appear after an incomplete form. Therefore seeing a status message does not prove the form was complete.
 
 **Do this:**
 
-1. Explain why reversing an if/then statement is not always justified.
+1. Explain why “status message displayed” does not prove “form complete” in this example.
 
    _________________________
 
@@ -61,7 +61,7 @@ A counterexample is one case that shows a universal claim is false. “All numbe
 
 ## Part 4 – Compare rules (about 5 minutes)
 
-If A then B; A is true; therefore B follows. If A then B; B is true; A may or may not be true.
+If A then B; A is true; therefore B follows. If B is true, A may or may not be true. Example of a logically valid argument with a false premise: “All files are images; this is a file; therefore it is an image.” The reasoning form is valid but the first premise is false.
 
 **Do this:**
 
@@ -75,11 +75,11 @@ If A then B; A is true; therefore B follows. If A then B; B is true; A may or ma
 
 ## Part 5 – Represent an argument (about 5 minutes)
 
-A reasoning map links premises to conclusion and labels assumptions. A counterexample tests whether a claimed implication is warranted.
+A reasoning map links premises and a conclusion. A counterexample can show a reversal is invalid.
 
 **Do this:**
 
-1. Draw a map for a fictional access rule: if authorized, access granted; user is authorized; conclusion access granted. Add one test where access is granted but authorization remains uncertain.
+1. Draw a reasoning map for the fictional form rule in Part 2: if complete, status shown; request is complete; therefore status shown. Then add a counterexample to the reversal (incomplete but status shown).
 
    ```
    +-------------------------------------------+
@@ -96,7 +96,7 @@ A reasoning map links premises to conclusion and labels assumptions. A counterex
 Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can identify premises and conclusions.
-- [ ] I can distinguish valid reasoning from truth.
+- [ ] I can explain why reversing an implication can be invalid.
 - [ ] I can use a counterexample.
 - [ ] I can trace a logical rule.
 - [ ] I can explain a reasoning failure.
