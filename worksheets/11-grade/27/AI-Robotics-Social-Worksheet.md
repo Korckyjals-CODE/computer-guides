@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **AI robotics** can support civilian services, but its predictions may be wrong. Responsible use considers who benefits, who could be affected by mistakes, and how people can review decisions.
+**What you will learn:** **AI-assisted robotics** combines physical devices with software that recognizes patterns to help choose actions. It can support civilian services, but its predictions may be wrong. Responsible use considers who benefits, who could be affected by mistakes, and how people can review decisions.
 
 **Do this:**
 
@@ -57,7 +57,7 @@ A recognition system tested only in one setting may not perform equally well els
 
 ## Part 3 – Human review matters (about 5 minutes)
 
-A prediction can be incorrect even when the system reports confidence. An uncertain result should be reviewed before it affects a person or an important service.
+A prediction can be incorrect even when the system reports high **confidence** (an estimate by the system, not proof). An uncertain result should be reviewed before it affects a person or an important service.
 
 **Real-life scenario:** The system cannot identify a container and a visitor is waiting for an item.
 
@@ -73,7 +73,7 @@ A prediction can be incorrect even when the system reports confidence. An uncert
 
 ## Part 4 – Protect privacy (about 5 minutes)
 
-Sensors may collect more information than the task requires. A system should collect only necessary information, restrict access and explain the purpose to affected people.
+Sensors may collect more information than the task requires. Obtain consent for identifiable recordings and intended audiences; do not record or share when required permission is missing. A system should collect only necessary information, restrict access and explain the purpose to affected people.
 
 **Do this:**
 
@@ -95,7 +95,7 @@ Responsible deployment includes testing limitations, training staff, a clear rou
 
 **Do this:**
 
-1. Draw a workflow with a robot suggestion, staff verification, service outcome and report route.
+1. Draw a workflow for the fictional library robot with a robot suggestion, staff verification, service outcome and report route.
 
    ```
    +-------------------------------------+

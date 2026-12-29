@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** To **design a protection strategy**, identify valuable information, likely harms and suitable controls. Combine safeguards that prevent problems, detect issues and support recovery.
+**What you will learn:** To **design a protection strategy**, identify valuable information (assets), possible harms and suitable controls (safeguards). Combine safeguards that prevent problems, detect issues and support recovery.
 
 **Do this:**
 
@@ -59,7 +59,7 @@ A strategy can prioritize required safeguards while staying within a budget. The
 
 **Do this:**
 
-1. Choose which listed safeguards fit while meeting both requirements.
+1. Choose which listed safeguards fit within the 10 points while meeting both requirements. Do not spend points on optional safeguards that exceed the budget.
 
    _________________________
 
@@ -77,13 +77,15 @@ A safeguard should be verified, not merely selected. For example, a backup plan 
 
 **Do this:**
 
-1. Name one test of the access-control requirement and one test of recovery.
+1. Name one test of the access-control requirement and one test of recovery, using fictional accounts and records only.
 
    _________________________
 
    _________________________
 
-2. State one success criterion.
+2. State one success criterion for each test.
+
+   _________________________
 
    _________________________
 
@@ -95,7 +97,7 @@ A design connects assets, risks, controls, responsible people and evidence. Mult
 
 **Do this:**
 
-1. Sketch a strategy for the fictional library: assets, preventive control, routine authorized review using existing resources, backup and recovery.
+1. Sketch a strategy for the fictional library: assets, risks, preventive control, routine authorized review using existing resources, backup and recovery. Use the Part 3 funded safeguards and the stated existing review resource.
 
    ```
    +-------------------------------------+

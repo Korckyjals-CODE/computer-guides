@@ -35,7 +35,7 @@
 
 ## Part 2 – Map a production line (about 5 minutes)
 
-A packing line senses whether a box is present, fills the box and moves it for inspection. A sensor measures conditions; a controller decides; an actuator moves or changes something.
+In this conceptual paper model, a packing line senses a box, fills it and moves it for inspection. It is not an instruction to operate equipment. A sensor measures conditions; a controller decides; an actuator moves or changes something.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ A packing line senses whether a box is present, fills the box and moves it for i
 
 ## Part 3 – Compare throughput (about 5 minutes)
 
-**Throughput** is the number of completed items per unit of time. For a steady line, the slowest stage limits the maximum rate. An example line has three stages.
+**Throughput** is the number of completed items per unit of time. For this ideal steady-state line, every box passes through all three stages once, stages operate concurrently with enough input, and the slowest stage limits maximum throughput. Ignore startup delays and downtime. An example line has three stages.
 
 | Stage | Items per minute |
 | --- | --- |
@@ -67,15 +67,17 @@ A packing line senses whether a box is present, fills the box and moves it for i
 
    _________________________
 
+   _________________________
+
 ---
 
 ## Part 4 – Handle faults (about 5 minutes)
 
-A controller should not assume a missing sensor signal means everything is safe. A safe state stops or limits action until the fault is checked.
+A controller should not assume a missing sensor signal means everything is safe. A safe state is a predefined protective response, such as suspending automatic action and notifying authorized staff until a fault is checked. Actual procedures require qualified staff; do not handle or modify equipment.
 
 **Do this:**
 
-1. Write a safe system response.
+1. For this paper model, state a protective response to each event; do not propose bypassing safety controls.
 
    | Signal or event | Response |
    | --- | --- |
@@ -83,7 +85,7 @@ A controller should not assume a missing sensor signal means everything is safe.
    | Seal defect detected | _____ |
    | Detector stops reporting | _____ |
 
-2. Discuss or reflect: Why should a fault be recorded?
+2. Explain why an authorized, factual fault record helps maintenance and safety review.
 
    _________________________
 
@@ -95,7 +97,7 @@ Industrial monitoring can record counts, quality defects and downtime. A useful 
 
 **Do this:**
 
-1. Sketch a production line with input sensor, controller, actuator and two monitoring measures.
+1. Sketch the conceptual packing line with sensor, controller, actuator and two measures (completed items/time and defect count or rate). Label each role.
 
    ```
    +-------------------------------------------+
@@ -105,7 +107,7 @@ Industrial monitoring can record counts, quality defects and downtime. A useful 
    +-------------------------------------------+
    ```
 
-2. Explain one way monitoring could reveal an improvement without lowering quality.
+2. Explain how comparing throughput and defect rate under comparable conditions could show an improvement without lower quality.
 
    _________________________
 

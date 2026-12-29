@@ -21,11 +21,11 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Optimization** improves an objective within constraints. Throughput is work completed per unit time. For a station doing one item at a time, hourly capacity = 60 ÷ minutes per item. Improving a non-limiting step may not increase maximum throughput.
+**What you will learn:** **Optimization** improves an objective within constraints. **Throughput** is work completed per unit time. For a station doing one item at a time, hourly capacity = 60 ÷ minutes per item. Improving a non-limiting step may not increase maximum throughput.
 
 **Do this:**
 
-1. A fictional serial station checks labels in 4 min/item and shelves in 2 min/item. Which has lower capacity?
+1. Two fictional sequential stations check labels in 4 min/item and shelve items in 2 min/item, respectively. Which has lower capacity?
 
    _________________________
 
@@ -37,7 +37,7 @@
 
 ## Part 2 – Map capacity (about 5 minutes)
 
-Assume independent stations work simultaneously on successive items, with ample demand and no other delays. End-to-end sustainable throughput is limited by the smallest station capacity.
+Assume independent stations work simultaneously on successive items, with ample demand and no other delays. End-to-end sustainable throughput is limited by the smallest station capacity, the **bottleneck**.
 
 | Station | Min/item | Capacity items/hour |
 | --- | --- | --- |
@@ -59,7 +59,7 @@ Assume independent stations work simultaneously on successive items, with ample 
 
 ## Part 3 – Compare changes (about 5 minutes)
 
-An improved label design reduces check time from 4 to 2.5 minutes; receive and store remain 2 and 3. Utilization = actual throughput ÷ station capacity × 100.
+An improved label design reduces check time from 4 to 2.5 minutes; receive and store remain 2 and 3. **Utilization** = actual throughput ÷ station capacity × 100.
 
 **Do this:**
 
@@ -95,7 +95,7 @@ Fictional pilot: baseline 18 correct of 20; improved 19 correct of 20. A quality
 
 ## Part 5 – Optimize responsibly (about 5 minutes)
 
-A plan should define the metric, a constraint, test inputs and a rollback trigger.
+A plan should define the metric, a constraint, test inputs and a **rollback trigger** (condition for stopping the trial and restoring the safer former process).
 
 **Do this:**
 

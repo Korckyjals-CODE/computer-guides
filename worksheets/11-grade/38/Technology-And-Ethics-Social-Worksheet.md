@@ -33,7 +33,7 @@
 
 ## Part 2 – Identify ethical concerns (about 5 minutes)
 
-A tool can create risks when it collects unnecessary data, blocks access or makes opaque decisions.
+**Privacy** protects personal information; **accessibility** means people with different needs can use a tool; **transparency** means decisions and their reasons can be understood.
 
 | Example | Concern |
 | --- | --- |

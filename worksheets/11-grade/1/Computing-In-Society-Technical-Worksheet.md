@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Computing in society includes systems that support healthcare, learning, business and transport. A typical service receives inputs, applies rules, stores records and produces information that supports a task.
+**What you will learn:** Computing in society includes systems that support healthcare, learning, business and transport. A typical service receives inputs through an interface, applies rules on a server, stores records in a database and produces information to support a task.
 
 **Do this:**
 
@@ -35,11 +35,11 @@
 
 ## Part 2 – Trace a transaction (about 5 minutes)
 
-A **transaction** is a group of steps intended to produce a consistent result, such as recording a booking. A conflict check should prevent an occupied time from being booked again.
+A **transaction** is a group of steps treated as a consistent operation. In a fictional room-booking system, an authorized user submits a room, date and time. The service validates it and atomically checks availability and saves the reservation (no other request can take the same slot between the check and save). Then it returns confirmation; occupied or invalid requests are not saved.
 
 **Do this:**
 
-1. Complete a booking system flow.
+1. Complete the flow for a valid, free booking in this model.
 
    | Stage | Example |
    | --- | --- |
@@ -52,7 +52,7 @@ A **transaction** is a group of steps intended to produce a consistent result, s
 
 ## Part 3 – Measure technical performance (about 5 minutes)
 
-A fictional service handles 120 requests. Of these, 114 complete correctly. Success rate = successful ÷ total × 100. A second service handles 200 and completes 190.
+Fictional service A handles 120 requests; 114 complete correctly. Success rate = successful ÷ total × 100. Service B handles 200 requests; 190 complete correctly. Assume comparable tasks and reporting periods.
 
 **Do this:**
 
@@ -77,7 +77,7 @@ A shared service may depend on electricity, the network, application code, a dat
 
 1. Circle the more informative failure report: “The internet connection is unavailable” · “All information is lost.”
 
-2. Discuss or reflect: why does a connectivity failure not establish data loss?
+2. Explain why a connectivity failure does not establish that stored records were lost.
 
    _________________________
 
@@ -89,7 +89,7 @@ A technical design identifies the input, processing, storage, output and test cr
 
 **Do this:**
 
-1. Draw a system model for a fictional public-service booking tool, including a dependency and failure fallback.
+1. Draw a fictional public-service booking model: interface, validation, database, confirmation, network dependency. If the network fails, show an approved assisted request route with later reconciliation; do not confirm an unchecked slot.
 
    ```
    +-------------------------------------------+
@@ -99,7 +99,11 @@ A technical design identifies the input, processing, storage, output and test cr
    +-------------------------------------------+
    ```
 
-2. Write one performance test and expected outcome.
+2. Write one fictional performance test: number of requests, what counts as success and expected success rate.
+
+   _________________________
+
+   _________________________
 
    _________________________
 

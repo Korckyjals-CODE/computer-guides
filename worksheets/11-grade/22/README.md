@@ -7,7 +7,7 @@
 ### Technical
 - I can explain scaling.
 - I can distinguish capacity from demand.
-- I can calculate utilization.
+- I can calculate offered load and distinguish it from actual utilization.
 - I can identify bottlenecks.
 - I can propose capacity tests.
 

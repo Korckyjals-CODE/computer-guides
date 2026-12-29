@@ -1,12 +1,12 @@
 # UX Metrics: Technical Worksheet
 
-**Grade 11 · Worksheet · About 25 minutes**  
+**Grade 11 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **UX metrics** are numbers that describe user experience. Examples include **task success rate**, **time on task**, **error rate**, **SUS score**, **NPS**, and **conversion rate**.
+**What you will learn:** **User experience (UX) metrics** are numbers that describe how people use and experience an interface. Examples include **task success rate**, **time on task**, **error rate**, **SUS score**, **NPS**, and **conversion rate**.
 
 **Do this:**
 
@@ -35,15 +35,15 @@
 
 ## Part 2 – Performance metrics (about 5 minutes)
 
-**Task success rate** = successes ÷ attempts × 100. **Time on task** measures speed. **Error rate** can be expressed as the average number of errors per attempt.
+**Task success rate** = successes ÷ attempts × 100. **Time on task** measures duration. **Errors per attempt** = total errors ÷ attempts.
 
 **Real-life scenario:** Of 20 users, 15 finish the task. Success rate = (15 ÷ 20) × 100 = 75%.
 
-**Discuss with a partner or reflect in writing:** Is 75% good enough for a checkout page? Why?
+**Discuss with a partner or reflect in writing:** If the agreed target is at least 90% completion, does 75% meet it? Why?
 
 _________________________________________
 
-**Do this:** Circle the correct value.
+**Do this:** Mark each calculation Correct or Wrong.
 
 | Calculation | Result |
 |---|---|
@@ -56,9 +56,9 @@ _________________________________________
 
 ## Part 3 – Attitude metrics (about 5 minutes)
 
-**SUS** (System Usability Scale) is a 10-question survey scored from 0 to 100. **NPS** summarizes responses to a question about how likely users are to recommend a product. **CSAT** measures satisfaction.
+**SUS** (System Usability Scale) is a 10-question survey scored from 0 to 100. **NPS** (Net Promoter Score) summarizes responses about willingness to recommend. **CSAT** (customer satisfaction) measures satisfaction.
 
-**Real-life scenario:** A SUS score of 68 is considered about average.
+**Real-life scenario:** Two tests both report SUS 68, but one user group reports difficulty reading labels.
 
 **Critical thinking:** Why should you combine numbers with comments?
 
@@ -71,7 +71,7 @@ _________________________________________
 | Question or data | Metric |
 |---|---|
 | 10-question usability survey | _____ |
-| “How likely would you recommend this?” | _____ |
+| “How likely are you to recommend this?” | _____ |
 | “How satisfied are you today?” | _____ |
 
 ---
@@ -80,7 +80,7 @@ _________________________________________
 
 Pick metrics that match goals. A small sample or one metric alone can mislead. Look at **trends**, not one number.
 
-**Real-life scenario:** Conversion rises, but the error rate also rises. Users complete purchases but make mistakes.
+**Real-life scenario:** **Conversion rate** is the percentage of eligible visits that complete a chosen action. Conversion rises, but errors per attempt also rise. Users complete purchases but make mistakes.
 
 **Discuss with a partner or reflect in writing:** What does this mixed result suggest?
 
@@ -100,10 +100,13 @@ _________________________________________
 
 A dashboard combines measurements so one number does not hide the limitations of another.
 
-**Do this:** Draw a simple dashboard with three metrics and their values.
+**Do this:** Draw a dashboard for a fictional school app: 15 of 20 attempts successful, 10 errors total, total task time 100 minutes across 20 attempts. Calculate success percentage, errors per attempt and mean minutes per attempt.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write what decision your dashboard supports.

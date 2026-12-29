@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Compression** reduces data size by representing information more efficiently. Lossless methods recover the exact original; lossy methods discard some information.
+**What you will learn:** **Compression** reduces data size by representing information more efficiently. **Lossless** methods recover the exact original; **lossy** methods discard some information.
 
 **Do this:**
 
@@ -37,7 +37,7 @@ Lossless is appropriate when every value must survive. Lossy can be useful when 
 
 | Requirement | Method |
 | --- | --- |
-| Medical measurement values must stay exact | _____ |
+| Fictional measurement values must stay exact | _____ |
 | Small preview image; minor detail loss allowed | _____ |
 | Text archive must reopen exactly | _____ |
 
@@ -53,7 +53,7 @@ Lossless is appropriate when every value must survive. Lossy can be useful when 
 
 ## Part 3 – Compare size and quality (about 5 minutes)
 
-Compression ratio = original size ÷ compressed size. A larger ratio means more size reduction, but does not by itself prove higher quality.
+**Compression ratio** = original size ÷ compressed size. A larger ratio means more size reduction, but does not by itself prove higher quality.
 
 **Real-life scenario:** The same fictional image is tested. The original is 24 MB; quality scores range from 1 (poor) to 5 (best).
 
@@ -65,7 +65,9 @@ Compression ratio = original size ÷ compressed size. A larger ratio means more 
 
 **Do this:**
 
-1. Compute each ratio.
+1. Compute each original-to-compressed ratio. Write each answer in the form n:1 (for example, a different file reduced from 30 MB to 10 MB has ratio 3:1).
+
+   _________________________
 
    _________________________
 
@@ -101,7 +103,7 @@ A suitable result meets mandatory limits before optional improvements are compar
 
 **Do this:**
 
-1. Draw a decision tree: exact recovery required? size limit met? quality acceptable?
+1. Draw a decision tree for choosing a compression method: exact recovery required? If so, use lossless. For either method check size limit and quality, then accept or revise.
 
    ```
    +-------------------------------------+

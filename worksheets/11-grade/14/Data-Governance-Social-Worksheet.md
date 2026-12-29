@@ -1,12 +1,12 @@
 # Data Governance: Social Worksheet
 
-**Grade 11 · Worksheet · About 25 minutes**  
+**Grade 11 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Governance is about trust and fairness. Good governance protects people's rights, avoids bias, and holds organizations accountable.
+**What you will learn:** **Data governance** defines rules, roles and procedures for responsible data use, protection and quality. It is about trust and fairness. Good governance protects people's rights, avoids bias, and holds organizations accountable.
 
 **Do this:**
 
@@ -47,7 +47,7 @@ _________________________________________
 
 | Action | Accountable? |
 |---|---|
-| Publish audit results | Accountable · Not accountable |
+| Publish anonymized audit findings appropriately | Accountable · Not accountable |
 | Blame the computer | Accountable · Not accountable |
 | Fix the unfair rule | Accountable · Not accountable |
 | Ignore complaints | Accountable · Not accountable |
@@ -56,7 +56,7 @@ _________________________________________
 
 ## Part 3 – Fairness and bias (about 5 minutes)
 
-Biased or missing data can lead to unfair decisions.
+**Bias** is a systematic distortion that may favor or disadvantage some groups. Missing or unrepresentative data can lead to unfair decisions.
 
 **Real-life scenario:** A data set has few examples from rural students.
 
@@ -70,9 +70,9 @@ _________________________________________
 
 | Situation | Word |
 |---|---|
-| Missing groups cause ... | _____ |
-| Good data practices are ... | _____ |
-| Data should be ... | _____ |
+| Missing groups can introduce ... | _____ |
+| Practices treating people equitably are ... | _____ |
+| Data representing different groups are ... | _____ |
 
 ---
 
@@ -103,7 +103,10 @@ Governance balances useful access with privacy, accountability and fair treatmen
 **Do this:** Draw a poster with three promises an organization makes about data.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write which promise matters most.

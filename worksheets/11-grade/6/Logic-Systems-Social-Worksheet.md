@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Logic systems can automate consistent actions, but people select the input conditions and goals. A logical rule need not be socially appropriate.
+**What you will learn:** Logic systems can automate consistent actions, but people select the input conditions and goals. A rule may apply conditions consistently yet exclude people because its criteria are inappropriate. For example, internet speed may reflect access, not effort.
 
 **Do this:**
 
@@ -35,11 +35,13 @@
 
 ## Part 2 – Trace a policy (about 5 minutes)
 
-A fictional service permits access when authorized AND (spaceAvailable OR staffApproved). No means review rather than automatic punishment.
+In a fictional workshop, authorized means approved to participate; spaceAvailable means a requested place is free; staffApproved means an authorized free alternative place has been offered and accepted. AND requires both conditions; inclusive OR requires at least one. Admit only when authorized AND (spaceAvailable OR staffApproved); otherwise deny that request and offer authorized review, not punishment.
 
 **Do this:**
 
 1. Evaluate three cases (authorization, space, staff approval): True, True, False; True, False, True; False, True, False. Write the results.
+
+   _________________________
 
    _________________________
 
@@ -79,7 +81,7 @@ A responsible logic system defines input meaning, checks data quality, states th
 
 **Do this:**
 
-1. Draw a policy map: inputs, decision logic, result, correction and review. Identify one inappropriate criterion you would reject.
+1. Draw a policy map for the fictional workshop: defined inputs, decision rule, accept the free requested/approved alternative place or deny and offer authorized correction/review. Label one inappropriate criterion to reject.
 
    ```
    +-------------------------------------------+

@@ -33,7 +33,7 @@
 
 ## Part 2 – Compare task changes (about 5 minutes)
 
-**Automation** may change how tasks are done rather than eliminate a whole role. People may spend less time on repeated tasks and more time on verification, communication or problem-solving.
+**Automation** uses tools to carry out some tasks or steps automatically. It may change how tasks are done rather than eliminate a whole role. People may spend less time on repeated tasks and more time on verification, communication or problem-solving.
 
 | Tool-assisted task | Human responsibility |
 | --- | --- |
@@ -49,7 +49,7 @@
 
 ## Part 3 – Estimate changed task time (about 5 minutes)
 
-An estimate of time saved should include review time. Total new time = tool time + review time; difference = original time − total new time.
+An estimate of time saved should include review time. **Total new time** = tool time + review time; **time saved** = original time − total new time.
 
 | Task | Original min | Tool min | Review min | New min | Saved min |
 | --- | --- | --- | --- | --- | --- |

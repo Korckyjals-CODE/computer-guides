@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Monetization** affects affordability, privacy and player trust. Ethical funding communicates costs clearly, offers meaningful consent and avoids pressuring users to pay.
+**What you will learn:** **Monetization** means earning revenue to support a product or service. It affects affordability, privacy and player trust. Ethical funding communicates costs clearly, offers meaningful, informed consent (an agreement made with clear information and a genuine choice) and avoids pressuring users to pay.
 
 **Do this:**
 
@@ -41,7 +41,7 @@ A clear offer describes the price, whether it repeats, what is included and how 
 | --- | --- |
 | One payment of $5; all listed puzzles included | _____ |
 | Price shown only after agreement | _____ |
-| Monthly fee of $2; cancellation steps shown | _____ |
+| Monthly fee of $2; listed puzzles included; cancellation steps shown | _____ |
 | “Decide now” with no total price | _____ |
 
 **Do this:**
@@ -74,7 +74,7 @@ A learner should not need to make unplanned payments to complete a required scho
 
 ## Part 4 – Protect personal information (about 5 minutes)
 
-A service may need limited account information, but financial information and personal data should not be collected unnecessarily. A student should not share payment information without an authorized adult.
+A service may need limited account information, but financial information and personal data should not be collected unnecessarily. Do not share real payment information or passwords in this worksheet. Any real purchase must follow authorized adult and school procedures.
 
 **Do this:**
 
@@ -92,7 +92,7 @@ A transparent funding card gives users clear choices about access and charges. I
 
 **Do this:**
 
-1. Draw a paper information card with included content, total cost, recurring or one-time label and help contact. Use imaginary terms.
+1. Draw a paper information card with included content, total cost, recurring or one-time label and help contact. Use imaginary terms, roles and contact labels only; no real contact or payment information. If recurring, include cancellation terms.
 
    ```
    +-------------------------------------+

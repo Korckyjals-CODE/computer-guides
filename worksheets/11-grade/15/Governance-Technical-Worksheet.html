@@ -39,7 +39,22 @@
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
       @page { size: letter; margin: 0.5in; }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:22px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:42%}td:has(.fill-line) .fill-line{min-height:22px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}table{font-size:13px;table-layout:auto}th,td{padding:3px;overflow-wrap:normal;word-break:normal}th{min-width:42px}td:has(.fill-line){min-width:40px}}
+</style>
 </head>
 <body>
 
@@ -64,7 +79,7 @@
 
 <div class="part">
 <h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2>
-<p><strong>What you will learn:</strong> <strong>Governance</strong> is the system of <strong>policies, roles, decisions and controls</strong> that guides how an organization uses its resources. In IT, governance ensures that technology supports goals, manages risk and follows rules.</p>
+<p><strong>What you will learn:</strong> <strong>Governance</strong> is the system of <strong>policies, roles, decisions and controls</strong> that guides how an organization uses its resources. In IT, governance helps technology support goals, manage risk and follow rules.</p>
 <p><strong>Do this:</strong></p>
 <ol>
 <li><strong>Name</strong> one rule at school that comes from a policy.<br><span class="fill-line"></span></li>
@@ -88,16 +103,16 @@
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Frameworks <span class="time">(about 5 minutes)</span></h2>
-<p>Organizations use <strong>frameworks</strong> such as COBIT or ISO 27001. A framework offers proven practices so that each organization does not start from zero.</p>
+<p>Organizations use <strong>frameworks</strong> (structured guidance, e.g. COBIT for IT governance) or standards (e.g. ISO/IEC 27001 for managing information security). They help organize practices around goals: <strong>risk</strong> (possible harm), <strong>compliance</strong> (meeting requirements) and <strong>value</strong> (useful benefits).</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> A company adopts a security framework and then trains staff.</div>
 <p><strong>Critical thinking:</strong> Why use an existing framework?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Word bank:</strong> <em>risk</em> · <em>compliance</em> · <em>value</em></p>
-<p><strong>Do this:</strong> Match the goal to its meaning.</p>
+<p><strong>Do this:</strong> Write the goal term that matches each meaning.</p>
 <table>
-<thead><tr><th>Goal</th><th>Meaning</th></tr></thead>
+<thead><tr><th>Meaning</th><th>Goal</th></tr></thead>
 <tbody>
 <tr><td>Reduce harm</td><td><span class="fill-line"></span></td></tr>
 <tr><td>Follow laws</td><td><span class="fill-line"></span></td></tr>
@@ -107,7 +122,7 @@
 </div>
 <div class="part">
 <h2>Part 4 – Accountability <span class="time">(about 5 minutes)</span></h2>
-<p>Accountability means a named person answers for results. <strong>RACI</strong> charts show who is Responsible, Accountable, Consulted and Informed.</p>
+<p>Accountability means a named person answers for results. <strong>RACI</strong> charts specify roles: Responsible does the work; Accountable answers for the outcome; Consulted gives input; Informed receives updates.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> A system fails and each manager blames another team.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> How would a RACI chart help?</p>
 <p><span class="fill-line"></span></p>
@@ -117,7 +132,7 @@
 <li><strong>Circle</strong> the clearer structure: One accountable owner · Everyone and no one</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – Governance map <span class="time">(about 5 minutes)</span></h2>
 <p>Governance defines responsibilities and procedures that help a team keep information reliable and protected.</p>
 <p><strong>Do this:</strong> Draw a diagram with policy, roles, process and controls connected.</p>
@@ -133,7 +148,7 @@
 <li>□ I know four <strong>elements</strong>.</li>
 <li>□ I know why <strong>frameworks</strong> help.</li>
 <li>□ I can explain <strong>accountability</strong>.</li>
-<li>□ I can read a simple <strong>RACI</strong>.</li>
+<li>□ I can explain how a <strong>RACI</strong> chart clarifies roles.</li>
 </ul>
 <p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p>
 

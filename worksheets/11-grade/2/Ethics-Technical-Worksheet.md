@@ -35,7 +35,7 @@
 
 ## Part 2 – Define access rules (about 5 minutes)
 
-Least privilege means giving each role only the access needed. In a fictional learning app, a student views their own work; a teacher reviews assigned work; administrators manage roles.
+Least privilege means giving each role only the access needed. In a fictional learning app, authenticated students view only their own work, authorized teachers review only assigned work and authorized administrators manage roles. Other actions are denied.
 
 **Do this:**
 
@@ -52,7 +52,7 @@ Least privilege means giving each role only the access needed. In a fictional le
 
 ## Part 3 – Minimize information (about 5 minutes)
 
-Data minimization means collecting only information necessary for a stated purpose. A fictional event register needs a contact and date; a private account password is not needed.
+Data minimization means collecting only information necessary for a stated purpose. A fictional event register sends confirmations and needs the event date and an approved contact. An account password must not be stored in the event record.
 
 **Do this:**
 
@@ -68,13 +68,13 @@ Data minimization means collecting only information necessary for a stated purpo
 
 ## Part 4 – Record accountable actions (about 5 minutes)
 
-An audit record can note the action, time and role without storing unnecessary secrets. Review must be authorized; logs also need protection.
+An audit record can note actions and their results, time and an authorized actor identifier or role without storing unnecessary secrets. Review must be authorized; logs also need protection.
 
 **Do this:**
 
 1. Circle the appropriate record: Plaintext password · Authorized role changed a setting at a recorded time.
 
-2. Discuss or reflect: why can a log itself create a privacy risk?
+2. Explain how even an authorized audit log could reveal someone’s activity or routines.
 
    _________________________
 
@@ -86,7 +86,7 @@ A safeguard should connect to a specific risk, be testable and maintain needed u
 
 **Do this:**
 
-1. Draw an access-control flow for a fictional app; show one permitted action, one refused action and an audit step.
+1. Draw the fictional learning app flow: authenticate, then authorize the requested action for that account and record permitted/denied outcomes in a restricted audit log without credentials. Show one permitted and one refused example.
 
    ```
    +-------------------------------------------+
@@ -96,7 +96,9 @@ A safeguard should connect to a specific risk, be testable and maintain needed u
    +-------------------------------------------+
    ```
 
-2. Write a test ensuring a user cannot view private data of another account.
+2. Write one synthetic two-account test and expected denial (without private data disclosure). Do not use real accounts.
+
+   _________________________
 
    _________________________
 
@@ -109,7 +111,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can identify sensitive data and access.
 - [ ] I can distinguish authentication and authorization.
 - [ ] I can evaluate a minimization rule.
-- [ ] I can trace an audit record.
+- [ ] I can identify appropriate content for an audit record.
 - [ ] I can design safeguards in a system.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

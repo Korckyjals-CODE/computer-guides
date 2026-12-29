@@ -49,7 +49,7 @@ Leaders can encourage participation through multiple ways to share ideas and cle
 
 ## Part 3 – Give constructive feedback (about 5 minutes)
 
-Useful feedback describes an observed action, its effect and a possible next step. Avoid attacking the person.
+**Constructive feedback** describes an observed action, its effect and a possible next step. Avoid attacking the person.
 
 **Do this:**
 
@@ -85,7 +85,7 @@ A fictional event may be delayed, but no new time is confirmed. Honest leaders d
 
 ## Part 5 – Plan a listening session (about 5 minutes)
 
-A listening session should give people opportunities to speak or write, record themes without unnecessary personal details, and report next steps.
+A listening session should give people opportunities to speak or write, obtain permission before collecting comments, record themes without unnecessary personal details, and report next steps only to the intended audience.
 
 **Do this:**
 

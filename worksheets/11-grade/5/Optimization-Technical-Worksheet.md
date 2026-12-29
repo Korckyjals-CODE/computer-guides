@@ -33,7 +33,7 @@
 
 ## Part 2 – Feasible actions (about 5 minutes)
 
-A group has six minutes. Tasks A, B and C take 2, 3 and 4 minutes and have values 3, 5 and 6 points. Choose combinations within the limit.
+A fictional group has six minutes. Each task can be done at most once; no parts or overlap. Tasks A, B and C take 2, 3 and 4 minutes and have estimated values 3, 5 and 6 points. Times and values add.
 
 **Do this:**
 
@@ -53,7 +53,11 @@ The objective is to maximize value. An infeasible pair cannot win, even if it ha
 
 **Do this:**
 
-1. Identify feasible pairs; compare them with individual tasks. State the best choice and its total value.
+1. Identify feasible pairs, compare their values with each individual task and explain why all three together are not feasible. State the best choice and total value.
+
+   _________________________
+
+   _________________________
 
    _________________________
 
@@ -67,7 +71,9 @@ If the time limit increases to seven minutes, a previously infeasible pair might
 
 **Do this:**
 
-1. Recompute feasibility for the three pairs under the seven-minute limit. Which is best now?
+1. Under the seven-minute limit, list feasible pairs and compare them with individual tasks. All three still require 9 minutes. State the best feasible choice and value.
+
+   _________________________
 
    _________________________
 
@@ -81,7 +87,7 @@ A sound optimization rule states the objective, feasible set and tradeoffs. A sc
 
 **Do this:**
 
-1. Draw a decision table for the two limits and their best choices. Name one possible factor the value scores do not capture.
+1. Draw a decision table comparing each time limit, chosen tasks, total time, value and one omitted factor. State why an estimate is not proof of actual benefit.
 
    ```
    +-------------------------------------------+

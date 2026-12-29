@@ -1,12 +1,12 @@
 # UX Metrics: Social Worksheet
 
-**Grade 11 · Worksheet · About 25 minutes**  
+**Grade 11 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Metrics affect people. Collecting data can invade **privacy**, and poorly chosen metrics can push products toward harmful behaviors. **Ethical measurement** respects people and measures what really matters.
+**What you will learn:** **User experience (UX) metrics** are measurements of how people use and experience an interface. Metrics affect people. Collecting data can invade **privacy**, and poorly chosen metrics can push products toward harmful behaviors. **Ethical measurement** respects people and measures what really matters.
 
 **Do this:**
 
@@ -43,20 +43,20 @@ Data about clicks, location, and time can reveal personal habits. Collect only w
 
 _________________________________________
 
-**Do this:** Circle **Needed** or **Excess**.
+**Do this:** For a fictional usability study of a school task app, circle **Needed** or **Excess**; the approved goal is to measure task duration and anonymous completion, not location or contacts.
 
 | Data | Judgment |
 |---|---|
-| Time spent on a task for research | Needed · Excess |
+| Time spent on the study task | Needed · Excess |
 | Exact location at all times | Needed · Excess |
 | Anonymous success rate | Needed · Excess |
-| Contacts list for a calculator app | Needed · Excess |
+| Contacts list unrelated to the study | Needed · Excess |
 
 ---
 
 ## Part 3 – Goodhart's Law (about 5 minutes)
 
-When a measure becomes a target, it can stop being a good measure. Chasing numbers can lead to bad behavior.
+**Goodhart’s Law** is often summarized as: when a measure becomes a target, it can stop being a good measure. Chasing numbers can lead to bad behavior.
 
 **Real-life scenario:** A support team is rewarded for short calls, so agents hang up early.
 
@@ -80,7 +80,7 @@ _________________________________________
 
 Metrics from a narrow group may not represent everyone. Include different users and report uncertainty.
 
-**Real-life scenario:** A test uses only fast internet users. Slow-connection users struggle.
+**Real-life scenario:** A test recruits only people with fast internet. It therefore provides no evidence about users with slow connections.
 
 **Discuss with a partner or reflect in writing:** Who might be missing from your data?
 
@@ -89,6 +89,8 @@ _________________________________________
 **Do this:**
 
 1. **Write** two groups to include in a sample.
+
+   _________________________
 
    _________________________
 
@@ -103,7 +105,10 @@ An ethical dashboard measures outcomes that matter to people, not simply activit
 **Do this:** Draw a dashboard with one wellbeing metric and one privacy rule.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write why that metric matters.

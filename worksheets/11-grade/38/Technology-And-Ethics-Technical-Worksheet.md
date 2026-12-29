@@ -44,7 +44,7 @@
 
 **Do this:**
 
-1. Classify each item as Needed for timetable or Not needed.
+1. Classify each item: N (needed for the timetable) or U (unneeded).
 
 ---
 
@@ -60,7 +60,7 @@ Two groups each contain 20 known-correct test records. A tool flags 4 incorrectl
 
    _________________________
 
-2. Find the percentage-point difference (subtract the two percentages).
+2. Find the **percentage-point difference** (subtract the two percentages).
 
    _________________________
 

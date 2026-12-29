@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Encryption** can help protect private communication, health information and school records. It also creates responsibility for managing access.
+**What you will learn:** **Encryption** uses a key and algorithm to turn readable information into protected ciphertext, which can be recovered with an appropriate key. It can help protect private communication and school records. It also creates responsibility for managing access.
 
 **Do this:**
 
@@ -51,11 +51,15 @@ Users need confidentiality, administrators may need authorized access and instit
 
 ## Part 3 – Recovery and responsibility (about 5 minutes)
 
-If a key is lost, encrypted data may become unreadable unless a recovery method exists. Recovery mechanisms introduce their own risks.
+If all suitable keys are lost, encrypted data may become unreadable unless an authorized recovery method exists. Recovery may preserve access but introduces extra key-management risks; limit recovery to approved, documented roles.
 
 **Do this:**
 
-1. Compare no recovery with controlled recovery. State a benefit and a risk of each.
+1. Compare no recovery mechanism and controlled, authorized recovery. State one benefit and one risk for each.
+
+   _________________________
+
+   _________________________
 
    _________________________
 
@@ -79,11 +83,11 @@ A policy should explain what is encrypted, who can access it and how exceptional
 
 ## Part 5 – Propose a policy (about 5 minutes)
 
-Good policy combines security, consent, accountability and access where legitimate. Decisions should be reviewed rather than assumed final.
+Good policy combines security, informed choices about information use, accountability and legitimate access. Encryption is one control, not proof of absolute safety. Decisions should be reviewed rather than assumed final.
 
 **Do this:**
 
-1. Design a policy map for fictional school records, including confidentiality, recovery, authorization, review and a way to communicate risks.
+1. Draw a policy map for fictional school records: confidentiality goal, authorized roles, controlled recovery, review of access and clear notice of remaining risks. Do not use real records or keys.
 
    ```
    +-------------------------------------------+

@@ -39,7 +39,22 @@
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
       @page { size: letter; margin: 0.5in; }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:22px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:42%}td:has(.fill-line) .fill-line{min-height:22px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}table{font-size:13px;table-layout:auto}th,td{padding:3px;overflow-wrap:normal;word-break:normal}th{min-width:42px}td:has(.fill-line){min-width:40px}}
+</style>
 </head>
 <body>
 
@@ -64,7 +79,7 @@
 
 <div class="part">
 <h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2>
-<p><strong>What you will learn:</strong> Governance affects people. Good governance is <strong>transparent</strong>, <strong>fair</strong> and <strong>participatory</strong>. Poor governance can lead to abuse of power and loss of trust.</p>
+<p><strong>What you will learn:</strong> <strong>Governance</strong> defines how decisions are made, who is responsible and how actions are reviewed. Governance affects people. Good governance is <strong>transparent</strong>, <strong>fair</strong> and <strong>participatory</strong>. Poor governance can lead to abuse of power and loss of trust.</p>
 <p><strong>Do this:</strong></p>
 <ol>
 <li><strong>Name</strong> one decision where people should have a voice.<br><span class="fill-line"></span></li>
@@ -73,7 +88,7 @@
 </div>
 <div class="part">
 <h2>Part 2 – Transparency and trust <span class="time">(about 5 minutes)</span></h2>
-<p>People trust organizations that explain decisions, publish policies and report results.</p>
+<p>Explaining decisions, making relevant policies accessible and reporting appropriately can build trust while protecting private information.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> A company changes how it uses customer data without telling anyone.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> How might customers feel?</p>
 <p><span class="fill-line"></span></p>
@@ -84,11 +99,11 @@
 <tr><td>Publish the policy</td><td>Transparent · Not transparent</td></tr>
 <tr><td>Change rules secretly</td><td>Transparent · Not transparent</td></tr>
 <tr><td>Explain decisions</td><td>Transparent · Not transparent</td></tr>
-<tr><td>Hide the audit</td><td>Transparent · Not transparent</td></tr>
+<tr><td>Conceal relevant audit findings from authorized reviewers</td><td>Transparent · Not transparent</td></tr>
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Stakeholders <span class="time">(about 5 minutes)</span></h2>
 <p><strong>Stakeholders</strong> are people affected by decisions: students, parents, staff and community. Good governance listens to them.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> A school bans phones without consulting students or parents.</div>
@@ -100,14 +115,14 @@
 <thead><tr><th>Sentence</th><th>Word</th></tr></thead>
 <tbody>
 <tr><td>Governance should ... to stakeholders</td><td><span class="fill-line"></span></td></tr>
-<tr><td>Voices must be ...</td><td><span class="fill-line"></span></td></tr>
-<tr><td>Groups need to be ...</td><td><span class="fill-line"></span></td></tr>
+<tr><td>Each group needs a spokesperson so its views are ...</td><td><span class="fill-line"></span></td></tr>
+<tr><td>People should be invited to participate so they are ...</td><td><span class="fill-line"></span></td></tr>
 </tbody>
 </table>
 </div>
 <div class="part">
 <h2>Part 4 – Ethics and conflict of interest <span class="time">(about 5 minutes)</span></h2>
-<p>A <strong>conflict of interest</strong> happens when a decision-maker benefits personally. Governance requires disclosure and fair procedures.</p>
+<p>A <strong>conflict of interest</strong> arises when a personal interest could improperly influence a decision-maker’s official judgment. Governance requires disclosure and fair procedures.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> A manager chooses his cousin's company for a contract.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> What should have happened?</p>
 <p><span class="fill-line"></span></p>
@@ -117,10 +132,10 @@
 <li><strong>Circle</strong> the better practice: Disclose and step aside · Hide the relationship</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – Trust charter <span class="time">(about 5 minutes)</span></h2>
 <p>Accountable governance gives people clear ways to report problems and correct mistakes.</p>
-<p><strong>Do this:</strong> Draw a charter with three promises for fair governance.</p>
+<p><strong>Do this:</strong> Write a short charter (shared commitments) with three promises for fair governance of a school technology system.</p>
 <div class="sketch-box"></div>
 <p>Choose the promise you value most.</p>
 <p><span class="fill-line"></span></p>

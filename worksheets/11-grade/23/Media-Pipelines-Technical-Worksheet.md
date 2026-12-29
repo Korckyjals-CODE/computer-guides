@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **pipeline** is an ordered chain of stages. In a media pipeline, capture, processing, encoding, storage and delivery can overlap across successive files. A bottleneck limits sustainable throughput.
+**What you will learn:** A **pipeline** is an ordered chain of stages. In a media pipeline, capture, processing, encoding, storage and delivery can overlap across successive files. Each stage takes an input (what enters) and produces an output (what leaves). For example, an encoder receives source media and outputs a file in the selected encoded format. A **bottleneck** is the stage with the smallest capacity. **Throughput** is the amount of completed work per unit of time.
 
 **Do this:**
 
@@ -55,7 +55,7 @@ Assume independent stages work simultaneously on different files, ample demand a
 
 ## Part 3 – Compare improvement (about 5 minutes)
 
-A second identical encoder is added with perfect splitting. Encode capacity doubles; read and store stay the same. Sustainable throughput is the minimum stage capacity.
+A second identical encoder is added with perfect splitting: two encoders process different files simultaneously and have no coordination overhead in this model. Encode capacity doubles; read and store stay the same. Sustainable throughput is the minimum stage capacity.
 
 **Do this:**
 
@@ -73,7 +73,7 @@ A second identical encoder is added with perfect splitting. Encode capacity doub
 
 ## Part 4 – Validate pipeline output (about 5 minutes)
 
-A pipeline must preserve correctness. A retry after an uncertain response can create duplicate outputs unless work has a unique ID and duplicate processing is avoided.
+A pipeline must preserve correctness. A retry after an uncertain response can create duplicate outputs. Give each file a unique job ID, record its status and reuse the same ID on retry; the system must also enforce that each ID produces only one accepted output. An ID alone does not prevent duplicates.
 
 **Do this:**
 
@@ -95,7 +95,7 @@ A technical model labels inputs, stage capacities, outputs, failure responses an
 
 **Do this:**
 
-1. Draw a read → encode → store pipeline with the parallel encoder and retry/review path. Label capacities.
+1. Draw a read → encode → store pipeline with the parallel encoder and retry/review path. Label stage capacities, the source media input and the stored encoded file output.
 
    ```
    +-------------------------------------------+
@@ -105,7 +105,7 @@ A technical model labels inputs, stage capacities, outputs, failure responses an
    +-------------------------------------------+
    ```
 
-2. Write a normal and failed-stage test with expected results.
+2. Write a normal and failed-stage test with expected results, using the fictional file ID and no real media.
 
    _________________________
 
@@ -119,7 +119,7 @@ Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can model a media pipeline.
 - [ ] I can identify stage inputs and outputs.
-- [ ] I calculate throughput from stage times.
+- [ ] I can calculate throughput from stage times.
 - [ ] I can distinguish parallelism and bottlenecks.
 - [ ] I can specify tests and recovery.
 

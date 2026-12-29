@@ -10,31 +10,31 @@
 
 ## Files
 
-### Worksheet 1 – Technical
+### Technical
 
-- **Ops-Thinking-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Ops-Thinking-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
-- **Ops-Thinking-Technical-Worksheet.pdf** — Print-ready PDF (exported from the HTML).
+- `Ops-Thinking-Technical-Worksheet.html` — Browser view and print.
+- `Ops-Thinking-Technical-Worksheet.md` — Editable content source.
+- `Ops-Thinking-Technical-Worksheet.pdf` — Letter-size print-ready PDF.
 
-### Worksheet 2 – Social
+### Social
 
-- **Ops-Thinking-Social-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Ops-Thinking-Social-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+- `Ops-Thinking-Social-Worksheet.html` — Browser view and print.
+- `Ops-Thinking-Social-Worksheet.md` — Editable content source.
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- Describe **inputs**, processes, and outputs
-- What a **metric** is
-- Find a **root cause**
-- **capacity** and demand
-- Draw a dashboard
+- I can describe **inputs**, processes, and outputs.
+- I know what a **metric** is.
+- I can propose a possible **root cause** to investigate.
+- I understand **capacity** and demand.
+- I can draw a dashboard.
 
-### Social worksheet
+### Social
 
-- Why **blameless** learning helps
-- Care about worker **safety**
-- Value **honest** communication
-- Look at workload and **wellbeing**
-- Make an operations principles poster
+- I know why **blameless** learning helps.
+- I care about worker **safety**.
+- I value **honest** communication.
+- I look at workload and **wellbeing**.
+- I can make an operations principles poster.

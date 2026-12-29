@@ -49,7 +49,7 @@ A **priority** indicates which work needs attention first. In this fictional pla
 
 ## Part 3 – Delegate with scope (about 5 minutes)
 
-**Delegation** assigns responsibility for a task. Give the primary permission and any necessary read access only for assigned work; a delivery or acknowledgment does not establish understanding.
+**Delegation** assigns responsibility for a task. Give the primary **permission** (the action a person is authorized to perform) and any necessary read access only for assigned work. For this system choose Edit, Comment or Approve. Approval is restricted to the coordinator.
 
 | Role | Assigned task | Primary permission |
 | --- | --- | --- |
@@ -85,7 +85,7 @@ A **decision record** captures the goal, options considered, choice, reason and 
 
 **Do this:**
 
-1. Sketch a decision card for choosing one of two fictional meeting times.
+1. Sketch a decision card for choosing a meeting time. Tuesday 2 p.m. allows 7 of 10 members to attend; Thursday 3 p.m. allows 9. Both fit the deadline. Choose and justify using the stated attendance evidence; specify a review date.
 
    ```
    +-------------------------------------+

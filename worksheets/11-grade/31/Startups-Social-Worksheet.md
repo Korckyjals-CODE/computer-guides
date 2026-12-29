@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **startup** may grow by testing and improving a solution. Its choices can affect customers, workers, privacy and trust, so growth is not the only important measure.
+**What you will learn:** A **startup** is a new venture that tests a solution and business model under uncertainty. It may grow by improving the solution. Its choices can affect customers, workers, privacy and trust, so growth is not the only important measure.
 
 **Do this:**
 
@@ -33,7 +33,7 @@
 
 ## Part 2 – Learn without pressure (about 5 minutes)
 
-Good customer feedback is voluntary and informed. Ask neutral questions, explain the purpose and avoid treating early feedback as permission for unrelated data use.
+Good customer **feedback** (comments about what works or needs improvement) is voluntary and informed. Obtain permission and explain the intended audience. Ask neutral questions, explain the purpose and avoid treating early feedback as permission for unrelated data use.
 
 | Practice | Judgment |
 | --- | --- |
@@ -44,7 +44,7 @@ Good customer feedback is voluntary and informed. Ask neutral questions, explain
 
 **Do this:**
 
-1. Mark Respectful or Not respectful for each feedback practice.
+1. Write R (respectful) or N (not respectful) for each feedback practice.
 
 ---
 

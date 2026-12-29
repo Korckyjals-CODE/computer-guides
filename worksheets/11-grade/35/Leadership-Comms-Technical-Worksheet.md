@@ -33,7 +33,7 @@
 
 ## Part 2 – Specify message responsibilities (about 5 minutes)
 
-Each task message needs an owner, an action and a deadline. A shared tracker can show these details.
+Each task message needs an **owner** (the person or team responsible), an action and a deadline. A shared tracker can show these details.
 
 | Owner | Action | Deadline |
 | --- | --- | --- |
@@ -69,11 +69,11 @@ Each task message needs an owner, an action and a deadline. A shared tracker can
 
 ## Part 4 – Choose an escalation route (about 5 minutes)
 
-**Escalation** means seeking help from an authorized person with the responsibility to resolve the problem when a problem cannot be resolved at the current level.
+**Escalation** means seeking help from an authorized person when the current team cannot resolve a problem.
 
 **Do this:**
 
-1. A tracker shows a deadline at risk. Suggest a message to the responsible coordinator with one fact and one requested action.
+1. The sample-review team has not received the draft, and its Thursday review deadline is at risk. Write a message to the responsible coordinator with one fact and one requested action.
 
    _________________________
 

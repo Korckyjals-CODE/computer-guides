@@ -33,13 +33,13 @@
 
 ## Part 2 – Trace a request (about 5 minutes)
 
-An origin stores the master file. A cache holds a copy closer to viewers and may answer a request without fetching the file again from the origin. A network carries the response.
+An **origin** stores the source media file. A **cache** holds a copy closer to viewers and may answer a request without fetching the file again from the origin. A network carries the response.
 
 **Real-life scenario:** Three learners request the same public instructional clip. The first request fills a nearby cache; subsequent valid requests can use the copy.
 
 **Do this:**
 
-1. Identify the component that serves a cache hit and the one that supplies a missing copy.
+1. A **cache hit** means the requested valid copy is already in the cache. Identify the component that serves a hit and the one that supplies a missing copy.
 
    _________________________
 
@@ -49,7 +49,7 @@ An origin stores the master file. A cache holds a copy closer to viewers and may
 
 ## Part 3 – Estimate network capacity (about 5 minutes)
 
-For independent simultaneous streams at the same constant bit rate, total useful rate = number of streams × rate per stream. Actual demand may include overhead.
+For independent simultaneous streams at the same constant bit rate, total useful rate = number of streams × rate per stream. Mb/s means megabits per second. Actual demand may include overhead (extra data required by delivery).
 
 | Viewers | Each (Mb/s) | Combined (Mb/s) |
 | --- | --- | --- |
@@ -69,7 +69,7 @@ For independent simultaneous streams at the same constant bit rate, total useful
 
 ## Part 4 – Recover from failure (about 5 minutes)
 
-Redundancy means having separate components that can take over when one fails. A backup helps restore lost information, and a failover component may restore service quickly.
+**Redundancy** means having separate components that can take over when one fails. A **backup** is a separate verified copy that helps restore lost information. A **failover** component may restore service quickly by taking over an unavailable component’s role.
 
 **Real-life scenario:** A media service has two delivery servers and stores its original media on one disk.
 
@@ -91,7 +91,7 @@ A plan should show where requests travel, where media is stored and what happens
 
 **Do this:**
 
-1. Draw viewers, a cache, an origin, a backup location and an alternate delivery route. Label each role.
+1. Draw viewers, a cache, an origin, a backup location and an alternate delivery route for the service in Part 4. Label each role and the request path.
 
    ```
    +-------------------------------------+

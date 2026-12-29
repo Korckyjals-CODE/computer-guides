@@ -1,12 +1,12 @@
 # Ergonomics: Social Worksheet
 
-**Grade 11 · Worksheet · About 25 minutes**  
+**Grade 11 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Ergonomics is social when labs, jobs, and homes share equipment. Fair access to adjustable chairs, breaks, and accommodations prevents harm—especially for people already in pain.
+**What you will learn:** **Ergonomics** means adjusting tools and workspaces to fit people and reduce strain. It is a social issue when labs, jobs, and homes share equipment. Fair access to adjustable chairs, breaks, and accommodations can reduce strain and improve access.
 
 **Do this:**
 
@@ -29,7 +29,7 @@
 
    _________________________
 
-2. **Circle** a social ergonomics issue: One-size desks for all bodies · Adjustable options when possible
+2. **Circle** an ergonomic barrier in a shared space: One-size desks for all bodies · Adjustable options when possible
 
 ---
 
@@ -55,7 +55,7 @@ _________________________________________
 
 ## Part 3 – Equity and accommodation (about 5 minutes)
 
-Not everyone thrives on the same chair or input device. Requesting accommodations is legitimate; gatekeeping “tough it out” is harmful.
+Not everyone needs the same chair or input device. **Accommodations** are adjustments that support individual access; requests should be handled respectfully and privately.
 
 **Real-life scenario:** A student with back pain is told ergonomic seating is “only for staff,” despite empty adjustable chairs in storage.
 
@@ -65,7 +65,9 @@ _________________________________________
 
 **Do this:**
 
-1. **Write two sentences** requesting a reasonable station change respectfully.
+1. **Write two sentences** requesting a fictional station change respectfully, without sharing a medical diagnosis.
+
+   _________________________
 
    _________________________
 
@@ -87,7 +89,7 @@ _________________________________________
 
 | Expectation | Sensitive to context? |
 |---|---|
-| Suggest low-cost tips (books as risers) as options | Yes · No |
+| Suggest low-cost options (stable approved monitor risers) | Yes · No |
 | Require expensive chairs for full credit | Yes · No |
 | Offer school lab time as an alternative | Yes · No |
 
@@ -97,10 +99,13 @@ _________________________________________
 
 An advocacy page identifies practical ergonomic improvements and how people can request them.
 
-**Do this:** Create a one-pager for student council/IT: 3 ergonomic upgrades for the lab + why (health + learning).
+**Do this:** Create a compact proposal for student council/IT: three ergonomic upgrades, with a reason and estimated effort for each.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 **Include cost-aware options** (low/medium).

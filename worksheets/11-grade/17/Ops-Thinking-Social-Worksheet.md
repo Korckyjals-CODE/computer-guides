@@ -1,12 +1,12 @@
 # Operations Thinking: Social Worksheet
 
-**Grade 11 · Worksheet · About 25 minutes**  
+**Grade 11 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Operations are run by **people** and serve people. Good operations thinking includes **safety**, **fair workloads**, **transparency**, and learning from mistakes without blame.
+**What you will learn:** **Operations thinking** considers how a service runs day to day. Operations are run by **people** and serve people. Good operations thinking includes **safety**, **fair workloads**, **transparency**, and learning from mistakes without blame.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Blameless learning (about 5 minutes)
 
-When something fails, a **blameless review** asks what in the system allowed the problem, instead of blaming one person. People then speak up sooner.
+When something fails, a **blameless review** asks what in the system allowed the problem, instead of blaming one person. This can make it easier for people to report concerns early.
 
 **Real-life scenario:** A server outage happens after an employee makes a mistake.
 
@@ -49,7 +49,7 @@ _________________________________________
 |---|---|
 | Look for system causes | Helpful · Harmful |
 | Punish the first person found | Helpful · Harmful |
-| Share lessons openly | Helpful · Harmful |
+| Share relevant lessons without exposing private details | Helpful · Harmful |
 
 ---
 
@@ -69,9 +69,9 @@ _________________________________________
 
 | Sentence | Word |
 |---|---|
-| Protecting workers is ... | _____ |
-| Fair distribution of tasks is a good ... | _____ |
-| Healthy staff support ...  | _____ |
+| Preventing injuries supports worker ... | _____ |
+| Assign a manageable ... to each worker | _____ |
+| Rest and support protect overall physical and emotional ...  | _____ |
 
 ---
 
@@ -79,7 +79,7 @@ _________________________________________
 
 Users deserve to know about outages, delays, and data use. **Honest** communication builds trust.
 
-**Real-life scenario:** A service is down but the company says nothing.
+**Real-life scenario:** A fictional service is down; staff confirm a connection problem, are working on recovery and plan an update in one hour.
 
 **Discuss with a partner or reflect in writing:** What should it do?
 
@@ -102,7 +102,10 @@ A responsible team values safety, honesty, and learning.
 **Do this:** Draw a poster with three operations principles.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write the one you would add.

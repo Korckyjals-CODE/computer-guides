@@ -10,31 +10,31 @@
 
 ## Files
 
-### Worksheet 1 – Technical
+### Technical
 
-- **Data-Governance-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Data-Governance-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
-- **Data-Governance-Technical-Worksheet.pdf** — Print-ready PDF (exported from the HTML).
+- `Data-Governance-Technical-Worksheet.html` — Browser view and print.
+- `Data-Governance-Technical-Worksheet.md` — Editable content source.
+- `Data-Governance-Technical-Worksheet.pdf` — Letter-size print-ready PDF.
 
-### Worksheet 2 – Social
+### Social
 
-- **Data-Governance-Social-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Data-Governance-Social-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+- `Data-Governance-Social-Worksheet.html` — Browser view and print.
+- `Data-Governance-Social-Worksheet.md` — Editable content source.
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- The **three roles**.
-- **policies** and **standards**.
-- Understand **compliance**.
-- Describe **risks**.
-- Map governance.
+- I know the **three roles**.
+- I know **policies** and **standards**.
+- I understand **compliance**.
+- I can describe **risks**.
+- I can map governance.
 
-### Social worksheet
+### Social
 
-- Value **accountability**.
-- Notice **bias**.
-- Support **inclusive** data.
-- Help build **culture**.
-- Respect people's **rights**.
+- I value **accountability**.
+- I notice **bias**.
+- I support **inclusive** data.
+- I help build **culture**.
+- I respect people's **rights**.

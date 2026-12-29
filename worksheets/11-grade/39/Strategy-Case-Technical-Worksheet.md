@@ -53,7 +53,7 @@ A **constraint** limits a choice. The center can spend at most 5 staff-hours thi
 
 ## Part 3 – Interpret fictional pilot results (about 5 minutes)
 
-A pilot compares 20 booking attempts before and 20 after a change. Before: 15 valid records. After: 18 valid records. Count at most one valid record per attempt. **Success rate** = valid records ÷ attempts × 100.
+A **pilot** is a small trial before wider adoption. This pilot compares 20 booking attempts before and 20 after a change. Before: 15 valid records. After: 18 valid records. Count at most one valid record per attempt. **Success rate** = valid records ÷ attempts × 100.
 
 **Do this:**
 
@@ -63,7 +63,7 @@ A pilot compares 20 booking attempts before and 20 after a change. Before: 15 va
 
    _________________________
 
-2. Find the percentage-point difference (subtract percentages).
+2. Find the **percentage-point difference** (subtract percentages).
 
    _________________________
 
@@ -71,7 +71,7 @@ A pilot compares 20 booking attempts before and 20 after a change. Before: 15 va
 
 ## Part 4 – Evaluate evidence limits (about 5 minutes)
 
-A **pilot** is a small trial before wider adoption. Different users or conditions can affect results, so one trial does not prove future performance.
+Different users or conditions can affect pilot results, so one trial does not prove future performance.
 
 **Do this:**
 

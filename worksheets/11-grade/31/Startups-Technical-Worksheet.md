@@ -51,7 +51,7 @@ A **hypothesis** states an expected result that can be checked. A **prototype** 
 
 ## Part 3 – Calculate break-even quantity (about 5 minutes)
 
-**Contribution per item** = selling price minus variable cost. **Break-even quantity** = fixed cost ÷ contribution, rounded up if needed. Assume all units made are sold and no other costs apply. All numbers are fictional.
+A **variable cost** changes with the number of items made; a **fixed cost** stays the same in this model. **Contribution per item** = selling price minus variable cost. **Break-even quantity** = fixed cost ÷ contribution, rounded up if needed. Assume all units made are sold and no other costs apply. All numbers are fictional.
 
 | Item | Amount |
 | --- | --- |
@@ -73,7 +73,7 @@ A **hypothesis** states an expected result that can be checked. A **prototype** 
 
 ## Part 4 – Interpret experiment results (about 5 minutes)
 
-A small trial gives evidence, not proof of market success. Compare measured results with the criterion set before testing.
+A small trial gives evidence, not proof of market success. Compare measured results with the **criterion** (the measurable target set before testing).
 
 **Real-life scenario:** Eight of ten fictional trial users found an item within the specified time. The team required at least 80% success.
 
@@ -95,7 +95,7 @@ A startup can continue, revise or stop an idea based on results. Consider financ
 
 **Do this:**
 
-1. Sketch a cycle: hypothesis, prototype, test, evidence and revise or continue.
+1. Sketch a cycle for the organizer: hypothesis, prototype, test, the 8/10 result, then revise or continue. Explain what would justify the next step.
 
    ```
    +-------------------------------------+

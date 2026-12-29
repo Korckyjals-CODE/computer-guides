@@ -33,7 +33,7 @@
 
 ## Part 2 – Identify system roles (about 5 minutes)
 
-A **client** displays the interface, a **service** processes requests, and a **storage system** preserves authorized records. The provider manages service maintenance.
+A **client** displays the **interface** (screen and controls users interact with), a **service** processes requests, and a **storage system** preserves authorized records. The provider manages service maintenance.
 
 **Real-life scenario:** A fictional library uses an online room schedule.
 
@@ -90,7 +90,7 @@ A SaaS architecture connects clients, an application and storage. A responsible 
 
 **Do this:**
 
-1. Sketch client → application → storage. Add one authorized access check and a backup route.
+1. Sketch client → application → storage for the library schedule. Show an authorization check before access to private records and a restricted backup route.
 
    ```
    +-------------------------------------+

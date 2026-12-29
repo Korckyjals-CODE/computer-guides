@@ -1,12 +1,12 @@
 # Data Governance: Technical Worksheet
 
-**Grade 11 · Worksheet · About 25 minutes**  
+**Grade 11 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Data governance** is the set of **policies**, **roles**, and **processes** that keep an organization's data **accurate**, **secure**, and **used properly**. Key roles: **data owner**, **data steward**, and **data custodian**.
+**What you will learn:** **Data governance** is the set of **policies**, **roles**, and **processes** that keep an organization's data **accurate**, **secure**, and **used properly**. In this model, a **data owner** oversees decisions, a **data steward** monitors quality and rules, and a **data custodian** manages technical protection.
 
 **Do this:**
 
@@ -55,7 +55,7 @@ _________________________________________
 
 ## Part 3 – Policies and standards (about 5 minutes)
 
-**Policies** state what must be done. **Standards** define how, for example date formats or naming rules.
+**Policies** state what must be done. **Standards** define how, for example date formats or naming rules. **Compliance** means following applicable requirements.
 
 **Real-life scenario:** A company has a policy that all personal data must be encrypted.
 
@@ -77,9 +77,9 @@ _________________________________________
 
 ## Part 4 – Compliance and risk (about 5 minutes)
 
-Laws like **GDPR** and local privacy laws require protecting personal data. Breaking them can cause fines and lost trust.
+Applicable privacy laws and organizational rules may impose duties to protect personal data and report certain incidents. Requirements vary by jurisdiction and circumstances. Poor protection can cause harms, loss of trust and possible penalties.
 
-**Real-life scenario:** A company loses customer data and did not report it.
+**Real-life scenario:** A fictional company loses customer data and fails to follow its required incident response procedure.
 
 **Discuss with a partner or reflect in writing:** What risks does it face?
 
@@ -88,6 +88,8 @@ _________________________________________
 **Do this:**
 
 1. **Write** two risks of poor data governance.
+
+   _________________________
 
    _________________________
 
@@ -102,7 +104,10 @@ Data governance establishes who may access, change and protect data and who is r
 **Do this:** Draw a chart linking a policy, three roles, and one standard.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write which role you would take and why.

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Optimization involves choosing what to measure and maximize. A metric is a representation, not the full human goal.
+**What you will learn:** Optimization chooses the best feasible option for a stated objective, such as maximizing total device-hours used. A constraint limits the available options. A metric is a representation, not the full human goal.
 
 **Do this:**
 
@@ -33,11 +33,13 @@
 
 ## Part 2 – Resource limits (about 5 minutes)
 
-A fictional club has 10 device-hours. Group A requests 6, B requests 4 and C requests 4. Providing A and B uses all hours, but leaves C without access.
+A fictional club has 10 device-hours. A requests 6, B requests 4, C requests 4; assume each needs its full requested block for now. Plan A+B uses 10 hours but leaves C without access. B+C uses fewer hours and leaves A without access.
 
 **Do this:**
 
-1. Calculate device-hours for B+C. Explain why unused hours do not alone prove the arrangement is unfair or fair.
+1. Calculate total hours and unused hours for B+C. Explain why utilization alone cannot establish fairness.
+
+   _________________________
 
    _________________________
 
@@ -57,6 +59,8 @@ An optimization that maximizes number of completed activities might overlook dep
 
    _________________________
 
+   _________________________
+
 ---
 
 ## Part 4 – Be transparent (about 5 minutes)
@@ -65,7 +69,7 @@ A fair decision process communicates criteria and the reasons for exceptions. Hi
 
 **Do this:**
 
-1. Write a short notice explaining the fictional allocation criteria and inviting a documented review.
+1. Choose a transparent criterion for the fictional club (e.g., rotate full allocations over sessions). Write a short notice explaining the rule and a review route.
 
    _________________________
 
@@ -79,7 +83,7 @@ A responsible plan combines quantitative measures with stakeholder input, constr
 
 **Do this:**
 
-1. Draw a matrix comparing two allocation plans with access, learning quality, use of time and unresolved concerns. State a reasoned choice.
+1. Draw a matrix comparing A+B and B+C on groups served, learning needs, time used and who is excluded. State a reasoned choice or rotation plan and one unknown to review.
 
    ```
    +-------------------------------------------+

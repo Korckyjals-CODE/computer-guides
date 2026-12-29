@@ -35,7 +35,7 @@
 
 ## Part 2 – Describe the problem (about 5 minutes)
 
-A problem statement identifies who is affected, what they need and why the current situation is difficult. Avoid assuming a feature is the solution before checking.
+A problem statement identifies who is affected, their goal and the observed difficulty. In a fictional library interface, users cannot tell which books are available because availability labels are hard to find. Avoid assuming a feature is the solution before checking.
 
 **Do this:**
 
@@ -49,13 +49,13 @@ A problem statement identifies who is affected, what they need and why the curre
 
 ## Part 3 – Prioritize requirements (about 5 minutes)
 
-Imagine a project with 6 effort points. Features A (search) cost 3, value 5; B (large labels) cost 2, value 4; C (decoration) cost 4, value 1. Values are estimates.
+Imagine a project with six effort points. The existing app meets basic search and accessibility requirements. Possible enhancements: A (better search) cost 3, value 5; B (clearer availability labels) cost 2, value 4; C (decoration) cost 4, value 1. Each selected once; efforts and estimated values add; no dependencies.
 
 **Do this:**
 
-1. Add effort and estimated value for each pair. A pair is feasible if total effort is 6 or fewer.
+1. Add effort and estimated value for each pair. A pair is feasible if its total effort is six or fewer.
 
-   | Pair | Effort | Value | Feasible? |
+   | Pair | Effort | Value | Fits? |
    | --- | --- | --- | --- |
    | A+B | _____ | _____ | _____ |
    | A+C | _____ | _____ | _____ |
@@ -65,17 +65,17 @@ Imagine a project with 6 effort points. Features A (search) cost 3, value 5; B (
 
 ## Part 4 – Validate the result (about 5 minutes)
 
-A product hypothesis can state “If we improve search, more users will find a book.” A task test measures whether this happens, not merely whether search exists.
+A product hypothesis predicts how a change might improve an outcome, e.g., “If search and availability labels improve, more users will find an available book.” A task test measures whether this happens, not merely whether search exists.
 
 **Do this:**
 
-1. Write one measurable success criterion and one test.
+1. Write one measurable success criterion and a fictional test, using the same task and comparable users before/after.
 
    _________________________
 
    _________________________
 
-2. Discuss or reflect: Why should estimates be revised when user evidence changes?
+2. Explain why estimated value scores should be revised when task-test evidence changes.
 
    _________________________
 
@@ -83,7 +83,7 @@ A product hypothesis can state “If we improve search, more users will find a b
 
 ## Part 5 – Plan an iteration (about 5 minutes)
 
-A product iteration connects problem, feature, measure and evidence. Choose the best feasible pair from Part 3 and plan a small trial.
+A product iteration connects problem, feature, measure and evidence. Choose the feasible pair with the highest combined estimated value in Part 3 and plan a fictional small trial.
 
 **Do this:**
 
@@ -97,7 +97,7 @@ A product iteration connects problem, feature, measure and evidence. Choose the 
    +-------------------------------------------+
    ```
 
-2. Write one risk or limitation to monitor.
+2. Write one risk or limitation to monitor, such as omitted user needs or uncertainty in scores.
 
    _________________________
 
@@ -110,7 +110,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can identify a product goal.
 - [ ] I can identify a user problem.
 - [ ] I can prioritize requirements.
-- [ ] I can calculate a priority score.
+- [ ] I can compare feasible feature combinations.
 - [ ] I can plan validation.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

@@ -21,13 +21,13 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Network growth supports more users and services but raises costs, reliability and access questions. A proposal should balance technical measurements with actual user needs and evaluate whether improvements help underserved groups.
+**What you will learn:** **Network scaling** means adapting capacity to increasing demand. Network growth supports more users and services but raises costs, reliability and access questions. A proposal should balance technical measurements with actual user needs and evaluate whether improvements help underserved groups.
 
 **Do this:**
 
 1. Circle the stronger criterion: Evidence of user needs and capacity limits · The fastest advertised device alone.
 
-2. Name one stakeholder in a growing school network.
+2. Name one stakeholder (person or group affected by the decision) in a growing school network.
 
    _________________________
 
@@ -68,13 +68,13 @@ A fictional network upgrade A costs $800 and supports 40 additional active users
 
 ## Part 4 – Evaluate evidence (about 5 minutes)
 
-A report showing a busy link does not automatically prove every user's problem is caused by that link. Check time of use, location, access needs and service behavior.
+**Utilization** is how much of available capacity is used. A report showing a busy link does not automatically prove every user's problem is caused by that link. Check time of use, location, access needs and service behavior.
 
 **Do this:**
 
 1. Circle the responsible decision: Test representative users and loads · Buy without checking needs.
 
-2. Discuss or reflect: why could the cheapest option still be unsuitable?
+2. Explain in writing: why could the cheapest option still be unsuitable?
 
    _________________________
 

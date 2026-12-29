@@ -65,7 +65,7 @@ A fictional service collected comments from five volunteer testers; three found 
 
 ## Part 4 – Protect user choice (about 5 minutes)
 
-Clear terms and privacy safeguards help people understand a service without pressure.
+Clear terms and privacy safeguards help people understand a service without pressure. Ask permission before collecting comments; do not repurpose private feedback without authorization.
 
 | Practice | Judgment |
 | --- | --- |

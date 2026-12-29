@@ -35,7 +35,7 @@
 
 ## Part 2 – Check purpose (about 5 minutes)
 
-A model estimates waiting times at a fictional school help desk. It uses arrival and completion counts, not personal information.
+A model estimates waiting times at a fictional school help desk. Arrival and completion rates mean requests arriving/finished per minute. These aggregate counts need not identify anyone.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ A model estimates waiting times at a fictional school help desk. It uses arrival
 
 ## Part 3 – Consider different people (about 5 minutes)
 
-One average waiting time can hide very long waits experienced by a small group. Models should consider distribution, coverage and relevant barriers.
+An average waiting time can hide very long waits experienced by a small group and may omit users who cannot submit requests. Models should consider distribution, coverage and relevant barriers.
 
 **Do this:**
 
@@ -67,7 +67,7 @@ One average waiting time can hide very long waits experienced by a small group. 
 
 ## Part 4 – Compare choices (about 5 minutes)
 
-A simulated change predicts shorter waits, but the estimate assumes the same number of requests. More demand could change the results.
+A fictional simulation predicts average wait will fall from six to four minutes after adding support capacity, assuming the same demand. If demand grows, waits may differ. This prediction is not an observed result.
 
 **Do this:**
 
@@ -77,7 +77,7 @@ A simulated change predicts shorter waits, but the estimate assumes the same num
 
    _________________________
 
-2. Discuss or reflect: Why should a model not decide automatically which person deserves help?
+2. Explain why a model should not automatically determine who deserves help; use relevant criteria and a human review route.
 
    _________________________
 
@@ -89,7 +89,7 @@ A model-based recommendation should present purpose, expected effects, assumptio
 
 **Do this:**
 
-1. Draw a review map with forecast, observed results, limitations and next step.
+1. Draw a review map comparing the fictional forecast (six to four minutes) with future observed results (currently unknown), assumptions/limitations and a next check across different access groups.
 
    ```
    +-------------------------------------------+
@@ -99,7 +99,7 @@ A model-based recommendation should present purpose, expected effects, assumptio
    +-------------------------------------------+
    ```
 
-2. Write one condition that should trigger a revised model.
+2. Write one measurable condition for revising the model, such as actual demand or waits outside the assumed range.
 
    _________________________
 

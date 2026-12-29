@@ -83,7 +83,7 @@ A fictional dashboard reports when a browser loses focus. That event cannot esta
 
 ## Part 5 – Plan a responsible purchase review (about 5 minutes)
 
-Schools should consider learning value, privacy, access and ongoing support. A review should include affected users.
+Schools should consider learning value, privacy, access and ongoing support. A review should include affected users: ask permission, explain the intended audience and collect only needed comments.
 
 **Do this:**
 

@@ -1,12 +1,12 @@
 # Governance: Social Worksheet
 
-**Grade 11 · Worksheet · About 25 minutes**  
+**Grade 11 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Governance affects people. Good governance is **transparent**, **fair** and **participatory**. Poor governance can lead to abuse of power and loss of trust.
+**What you will learn:** **Governance** defines how decisions are made, who is responsible and how actions are reviewed. Governance affects people. Good governance is **transparent**, **fair** and **participatory**. Poor governance can lead to abuse of power and loss of trust.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Transparency and trust (about 5 minutes)
 
-People trust organizations that explain decisions, publish policies and report results.
+Explaining decisions, making relevant policies accessible and reporting appropriately can build trust while protecting private information.
 
 **Real-life scenario:** A company changes how it uses customer data without telling anyone.
 
@@ -50,7 +50,7 @@ _________________________________________
 | Publish the policy | Transparent · Not transparent |
 | Change rules secretly | Transparent · Not transparent |
 | Explain decisions | Transparent · Not transparent |
-| Hide the audit | Transparent · Not transparent |
+| Conceal relevant audit findings from authorized reviewers | Transparent · Not transparent |
 
 ---
 
@@ -71,14 +71,14 @@ _________________________________________
 | Sentence | Word |
 |---|---|
 | Governance should ... to stakeholders | _____ |
-| Voices must be ... | _____ |
-| Groups need to be ... | _____ |
+| Each group needs a spokesperson so its views are ... | _____ |
+| People should be invited to participate so they are ... | _____ |
 
 ---
 
 ## Part 4 – Ethics and conflict of interest (about 5 minutes)
 
-A **conflict of interest** happens when a decision-maker benefits personally. Governance requires disclosure and fair procedures.
+A **conflict of interest** arises when a personal interest could improperly influence a decision-maker’s official judgment. Governance requires disclosure and fair procedures.
 
 **Real-life scenario:** A manager chooses his cousin's company for a contract.
 
@@ -100,10 +100,13 @@ _________________________________________
 
 Accountable governance gives people clear ways to report problems and correct mistakes.
 
-**Do this:** Draw a charter with three promises for fair governance.
+**Do this:** Write a short charter (shared commitments) with three promises for fair governance of a school technology system.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Choose the promise you value most.

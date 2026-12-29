@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Compression tradeoffs: Social Worksheet – 11</title><style>:root{--theme:#0d5a7c;--tint:#e3edf2}
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Compression tradeoffs: Social Worksheet – 11</title><style>
+:root {--theme:#0d5a7c;--tint:#e3edf2}
 * {box-sizing:border-box}
 body {font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;max-width:700px;margin:0 auto;padding:1rem 1.5rem;color:#1a1a1a;line-height:1.5;background:#fff}
 h1 {font-size:1.5rem;color:var(--theme);border-bottom:3px solid var(--theme);padding-bottom:.25rem;margin:0 0 .4rem}
@@ -8,40 +9,78 @@ h2 {font-size:1.1rem;color:var(--theme);margin:1rem 0 .45rem}
 .time {font-size:.85rem;font-weight:normal;color:#666}
 .intro-box {background:var(--tint);border-left:4px solid var(--theme);padding:.55rem .85rem;margin:.7rem 0}
 .intro-box ul {margin:.25rem 0 0 1.1rem;padding:0}
-.part {page-break-inside:avoid;break-inside:avoid}
+.part {break-inside:avoid;page-break-inside:avoid}
 p {margin:.35rem 0 .6rem}
 ol {margin:.3rem 0 .6rem;padding-left:1.5rem}
 ol li {margin:.35rem 0 .55rem}
-table {width:100%;border-collapse:collapse;margin:.55rem 0;font-size:.95rem;page-break-inside:avoid;break-inside:avoid}
-th,td {border:1px solid #bbb;padding:.4rem .55rem;text-align:left;vertical-align:top}
+table {width:100%;border-collapse:collapse;table-layout:fixed;margin:.55rem 0;font-size:.95rem;break-inside:avoid;page-break-inside:avoid}
+th,td {border:1px solid #888;padding:.4rem .5rem;text-align:left;vertical-align:top;overflow-wrap:anywhere}
 th {background:var(--tint)}
-td:has(.fill-line) {min-width:6rem}
-.fill-line {display:block;border-bottom:1px solid #999;min-height:1.65em;margin:.25rem 0}
-.sketch-box {border:2px solid #999;min-height:225px;margin:.5rem 0;background:#fafafa}
-.mini-sketch {min-height:78px;}
-.scenario-box {border-left:3px solid var(--theme);background:#f5f5f5;padding:.45rem .8rem;margin:.55rem 0}
-.student-info {display:grid;grid-template-columns:auto 1fr;gap:.15rem 1rem;align-items:baseline;margin:.65rem 0;padding:.5rem .8rem;background:#f5f5f5;border-radius:4px;font-size:.95rem}
+.choice-table th:first-child {width:46%}
+.option {display:block;margin:0 0 .2rem}
+.pixel-grid {width:fit-content;table-layout:fixed}
+.pixel-grid :is(td,th) {width:2.4rem;height:2.4rem;padding:0;box-sizing:border-box;text-align:center;vertical-align:middle}
+.pixel-grid th {font-size:.76rem;height:1.7rem}
+.pixel-grid :is(td,th):first-child {width:2.4rem}
+.pixel-grid.code-grid :is(td,th):last-child {width:5.2rem}
+.pixel-grid .fill-line {margin:0 .15rem;min-height:1.4em}
+.pixel-grid td:first-child,.pixel-grid th {text-align:center}
+.answer-label {display:block;margin-top:.3rem}
+.fill-line {display:block;border-bottom:1px solid #777;min-height:1.65em;margin:.18rem 0}
+table .fill-line {min-height:1.5em;margin:.05rem 0}
+.sketch-box,.panel {border:2px solid #777;background:#fafafa}
+.sketch-box {min-height:155px;margin:.5rem 0}
+.mini-sketch {min-height:105px}
+.large-sketch {min-height:190px}
+.diagram-sketch {min-height:215px}
+.sampling-grid td {height:2.8rem}
+.sampling-grid th {padding:.25rem;font-size:.84rem}
+.panels {display:grid;gap:.45rem;margin:.45rem 0;break-inside:avoid}
+.panels-2 {grid-template-columns:repeat(2,minmax(0,1fr))}
+.panels-3 {grid-template-columns:repeat(3,minmax(0,1fr))}
+.panels-4 {grid-template-columns:repeat(2,minmax(0,1fr))}
+.panels-4 .panel {min-height:110px}
+.panels-5 {grid-template-columns:repeat(5,minmax(0,1fr))}
+.panel {min-height:140px}
+.student-info {display:grid;grid-template-columns:auto minmax(0,1fr);gap:.15rem 1rem;align-items:baseline;margin:.65rem 0;padding:.5rem .8rem;background:#f5f5f5;border-radius:4px;font-size:.95rem}
 .student-info .fill-line {margin:0;min-height:1.3em}
 .checklist {list-style:none;padding-left:0;margin:.35rem 0}
-.checklist li {margin:.35rem 0}
-.footer {margin-top:.9rem;font-size:.8rem;color:#666;page-break-before:avoid;break-before:avoid}
+.checklist li {display:flex;align-items:flex-start;gap:.45rem;margin:.35rem 0}
+.box {display:inline-block;width:1em;height:1em;min-width:1em;border:1.5px solid #333;margin-top:.22em}
+.footer {margin-top:.9rem;font-size:.8rem;color:#555;break-before:avoid;page-break-before:avoid}
 .sheet {margin:0 auto}
-.picto-row {display:flex;gap:.6rem;margin:.5rem 0;align-items:stretch;break-inside:avoid}
-.choice {flex:1;min-width:0;border:2px solid #aaa;border-radius:6px;text-align:center;padding:.4rem .25rem;background:white}
-.choice svg {width:72px;height:72px;stroke:var(--theme);fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
-.choice .label {display:block;font-weight:600;font-size:1rem}
-.big-circle {display:inline-block;width:1.2em;height:1.2em;border:2px solid var(--theme);border-radius:50%;vertical-align:middle}
-.adapted .sketch-box {min-height:230px}
-.adapted h2 {margin:.7rem 0 .4rem}
+@media screen and (max-width:450px) {
+ .panels-3,.panels-4,.panels-5{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .pixel-grid :is(td,th){width:1.95rem;height:1.95rem;font-size:.72rem;padding:0}
+ .pixel-grid :is(td,th):first-child{width:1.7rem}
+ .pixel-grid.code-grid :is(td,th):last-child{width:4rem}
+ .responsive-table{display:block;border:0}
+ .responsive-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .responsive-table tbody,.responsive-table tr{display:block}
+ .responsive-table tr{border:1px solid #aaa;margin:.35rem 0}
+ .responsive-table td{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:.4rem;border:0;border-bottom:1px solid #ddd;overflow-wrap:break-word}
+ .responsive-table td:last-child{border-bottom:0}
+ .responsive-table td::before{content:attr(data-label);font-weight:600;min-width:0}
+ }
 @page {size:letter;margin:.5in}
-@media print {body{padding:.5rem} .sheet:first-child{line-height:1.38} .sheet:first-child h2{margin:.65rem 0 .35rem} .sheet:first-child .subtitle{margin-bottom:.4rem} .sheet:first-child .student-info{padding:.35rem .6rem;margin:.4rem 0} .sheet:first-child .intro-box{padding:.4rem .65rem;margin:.45rem 0} .sheet:first-child p{margin:.25rem 0 .45rem} .sheet:first-child ol{margin:.2rem 0 .35rem} .sheet:first-child ol li{margin:.2rem 0 .35rem} .sheet:first-child .fill-line{min-height:1.35em;margin:.12rem 0} .sheet:first-child th,.sheet:first-child td{padding:.28rem .45rem} .sheet:first-child table{margin:.35rem 0} .sheet:not(:last-child){break-after:page;page-break-after:always} h2{break-after:avoid;page-break-after:avoid} .intro-box,table,.part,.scenario-box,.sketch-box,.checklist-wrapper,.picto-row{break-inside:avoid;page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+@media print {
+body {padding:.35rem .5rem;line-height:1.38} h2{margin:.6rem 0 .35rem}
+.subtitle{margin-bottom:.4rem} .student-info{padding:.35rem .6rem;margin:.4rem 0}
+.intro-box{padding:.4rem .65rem;margin:.45rem 0} p{margin:.25rem 0 .45rem}
+ol{margin:.2rem 0 .35rem} ol li{margin:.2rem 0 .35rem}
+th,td{padding:.26rem .4rem} .pixel-grid :is(td,th){padding:0} table{margin:.35rem 0}
+.fill-line{min-height:1.65em;margin:.12rem 0} table .fill-line{min-height:1.5em;margin:.05rem 0}
+.sheet:first-child{line-height:1.30}
+.sheet:first-child .intro-box{padding:.25rem .6rem;margin:.3rem 0}
+.sheet:first-child .student-info{padding:.25rem .6rem;margin:.3rem 0}
+.sheet:first-child .fill-line{min-height:1.5em;margin:.08rem 0}
+.sheet:first-child .student-info .fill-line{min-height:1.2em;margin:0}
+.sheet:not(:last-child){break-after:page;page-break-after:always}
+h2{break-after:avoid;page-break-after:avoid}
+.intro-box,table,.part,.sketch-box,.panels,.checklist-wrapper{break-inside:avoid;page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
 </style></head><body>
-<div class="sheet"><h1>Compression tradeoffs: Social Worksheet</h1><p class="subtitle"><strong>Grade 11 · Worksheet · About 25 minutes</strong><br>Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.</p><div class="student-info"><strong>Name:</strong><span class="fill-line"></span><strong>Grade/Section:</strong><span class="fill-line"></span><strong>Date:</strong><span class="fill-line"></span></div><div class="intro-box"><strong>How to use this worksheet</strong><ul><li>Do the parts <strong>in order</strong> from top to bottom.</li><li>Each part has a <strong>time</strong> so you know how long to spend.</li><li>Read every instruction before you write. You can do this on your own.</li></ul></div>
-<section class="part"><h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2><p><strong>What you will learn:</strong> Compression decisions influence access, costs and preservation. Responsible choices retain information needed by the audience and avoid treating reduced file size as the only measure of success.</p><p><strong>Do this:</strong></p><ol><li>Name one group that may benefit from smaller downloads.<span class="fill-line"></span></li></ol></section>
-<section class="part"><h2>Part 2 – Different users, different needs <span class="time">(about 5 minutes)</span></h2><p>A large file can be difficult to download; a heavily compressed file can obscure details. Offer meaningful alternatives instead of assuming every audience has the same conditions.</p><div class="scenario-box"><strong>Real-life scenario:</strong> A historical society has digitized a fictional map.</div><table><thead><tr><th scope="col">User or purpose</th><th scope="col">Choose: master, preview, readable copy</th></tr></thead><tbody><tr><td>Preserve the original details</td><td><span class="fill-line"></span></td></tr><tr><td>Quick browsing on limited data</td><td><span class="fill-line"></span></td></tr><tr><td>Read labels for study</td><td><span class="fill-line"></span></td></tr></tbody></table><p><strong>Do this:</strong></p><ol><li>Identify the suitable version for each situation.</li><li>Explain why an archive is different from a quick preview.<span class="fill-line"></span></li></ol></section>
-</div><div class="sheet">
-<section class="part"><h2>Part 3 – Preserve meaning <span class="time">(about 5 minutes)</span></h2><p>Lossy changes can remove fine details. For material used as evidence, retain an accurate master and label modified copies so readers know what they are seeing.</p><div class="scenario-box"><strong>Real-life scenario:</strong> A local museum publishes a low-resolution scan of a damaged sign. A researcher needs to examine the tiny letters.</div><p><strong>Do this:</strong></p><ol><li>Explain the risk of using only the smaller copy.<span class="fill-line"></span></li><li>Write a label explaining that a copy is compressed.<span class="fill-line"></span></li></ol></section>
-<section class="part"><h2>Part 4 – Costs and tradeoffs <span class="time">(about 5 minutes)</span></h2><p>Small files may use less storage and data, but measuring access means checking whether information remains usable. Consider the people affected before choosing.</p><table><thead><tr><th scope="col">Version</th><th scope="col">Download MB</th><th scope="col">Labels readable?</th></tr></thead><tbody><tr><td>A</td><td>1</td><td>No</td></tr><tr><td>B</td><td>5</td><td>Yes</td></tr><tr><td>C</td><td>25</td><td>Yes</td></tr></tbody></table><p><strong>Do this:</strong></p><ol><li>Recommend a version for public reading; justify using two columns.<span class="fill-line"></span><span class="fill-line"></span></li></ol></section>
-</div><div class="sheet">
-<section class="part"><h2>Part 5 – Make a responsible policy <span class="time">(about 5 minutes)</span></h2><p>A preservation policy can retain original files, provide accessible copies, document modifications and ask users whether the result meets their needs.</p><p><strong>Do this:</strong></p><ol><li>Sketch a plan showing an original, a public copy, and an accessibility check.<div class="sketch-box"></div></li><li>Give one rule for when an original must be retained.<span class="fill-line"></span></li></ol></section>
-<section class="part checklist-wrapper"><h2>Part 6 – Check what you learned <span class="time">(about 2 minutes)</span></h2><p>Put a ✓ in the box when the statement is true for you.</p><ul class="checklist"><li>□ I can identify access and preservation needs.</li><li>□ I can explain risks of losing details.</li><li>□ I can label modified copies.</li><li>□ I can compare costs with usefulness.</li><li>□ I can propose a responsible policy.</li></ul><p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p><p class="footer">Worksheet on Compression tradeoffs (Social). Central topic: Compression tradeoffs. Main technology area: Equity, preservation and responsible compression.</p></section></div></body></html>
+<div class="sheet"><h1>Compression tradeoffs: Social Worksheet</h1><p class="subtitle"><strong>Grade 11 · Worksheet · About 25 minutes</strong><br>Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.</p><div class="student-info"><strong>Name:</strong><span class="fill-line"></span><strong>Grade/Section:</strong><span class="fill-line"></span><strong>Date:</strong><span class="fill-line"></span></div><div class="intro-box"><strong>How to use this worksheet</strong><ul><li>Do the parts <strong>in order</strong> from top to bottom.</li><li>Each part has a <strong>time</strong> so you know how long to spend.</li><li>Read every instruction before you write. You can do this on your own.</li></ul></div><section class="part"><h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2><p><strong>What you will learn:</strong> <strong>Compression</strong> reduces data size. Compression decisions influence access, costs and preservation. Responsible choices retain information needed by the audience and avoid treating reduced file size as the only measure of success.</p><p><strong>Do this:</strong></p><ol><li>Name one group that may benefit from smaller downloads.<span class="fill-line"></span></li></ol></section><section class="part"><h2>Part 2 – Different users, different needs <span class="time">(about 5 minutes)</span></h2><p>A large file can be difficult to download; a heavily compressed file can obscure details. A <strong>master</strong> is the preserved high-quality source, a <strong>preview</strong> is a small browsing copy, and a <strong>readable copy</strong> retains details needed for study. Offer meaningful alternatives instead of assuming every audience has the same conditions.</p><p><strong>Real-life scenario:</strong> A historical society has digitized a fictional map.</p><table class="answer-table"><thead><tr><th scope="col">User or purpose</th><th scope="col">Choose: master, preview, readable copy</th></tr></thead><tbody><tr><td data-label="User or purpose">Preserve the original details</td><td data-label="Choose: master, preview, readable copy"><span class="fill-line"></span></td></tr><tr><td data-label="User or purpose">Quick browsing on limited data</td><td data-label="Choose: master, preview, readable copy"><span class="fill-line"></span></td></tr><tr><td data-label="User or purpose">Read labels for study</td><td data-label="Choose: master, preview, readable copy"><span class="fill-line"></span></td></tr></tbody></table><p><strong>Do this:</strong></p><ol><li>Identify the suitable version for each situation.</li><li>Explain why an archive is different from a quick preview.<span class="fill-line"></span></li></ol></section></div>
+<div class="sheet"><section class="part"><h2>Part 3 – Preserve meaning <span class="time">(about 5 minutes)</span></h2><p><strong>Lossy compression</strong> permanently discards some information from the compressed copy, which can remove fine details. For material used as evidence, retain an accurate master and label modified copies so readers know what they are seeing.</p><p><strong>Real-life scenario:</strong> A local museum publishes a low-resolution scan of a damaged sign. A researcher needs to examine the tiny letters.</p><p><strong>Do this:</strong></p><ol><li>Explain the risk of using only the smaller copy.<span class="fill-line"></span></li><li>Write a label explaining that a copy is compressed.<span class="fill-line"></span></li></ol></section><section class="part"><h2>Part 4 – Costs and tradeoffs <span class="time">(about 5 minutes)</span></h2><p>Small files may use less storage and data, but measuring access means checking whether information remains usable. Consider the people affected before choosing. MB means megabytes, a measure of file size.</p><table class="answer-table responsive-table"><thead><tr><th scope="col">Version</th><th scope="col">Download MB</th><th scope="col">Labels readable?</th></tr></thead><tbody><tr><td data-label="Version">A</td><td data-label="Download MB">1</td><td data-label="Labels readable?">No</td></tr><tr><td data-label="Version">B</td><td data-label="Download MB">5</td><td data-label="Labels readable?">Yes</td></tr><tr><td data-label="Version">C</td><td data-label="Download MB">25</td><td data-label="Labels readable?">Yes</td></tr></tbody></table><p><strong>Do this:</strong></p><ol><li>Recommend the smallest listed version with readable labels for public reading; justify using file size and readability.<span class="fill-line"></span><span class="fill-line"></span></li></ol></section></div>
+<div class="sheet"><section class="part"><h2>Part 5 – Make a responsible policy <span class="time">(about 5 minutes)</span></h2><p>A preservation policy can retain original files, provide accessible copies, document modifications, obtain creator rights and permission from identifiable people for intended sharing, and ask users whether the result meets their needs. Do not share without required permission.</p><p><strong>Do this:</strong></p><ol><li>Sketch a plan showing an original, a public copy, and an accessibility check.<div class="sketch-box diagram-sketch"></div></li><li>Give one rule for when an original must be retained.<span class="fill-line"></span></li></ol></section><section class="part checklist-wrapper"><h2>Part 6 – Check what you learned <span class="time">(about 2 minutes)</span></h2><p>Put a ✓ in the box when the statement is true for you.</p><ul class="checklist"><li><span class="box" aria-hidden="true"></span>I can identify access and preservation needs.</li><li><span class="box" aria-hidden="true"></span>I can explain risks of losing details.</li><li><span class="box" aria-hidden="true"></span>I can label modified copies.</li><li><span class="box" aria-hidden="true"></span>I can compare costs with usefulness.</li><li><span class="box" aria-hidden="true"></span>I can propose a responsible policy.</li></ul><p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p><p class="footer">Worksheet on Compression tradeoffs (Social). Central topic: Compression tradeoffs. Main technology area: Equity, preservation and responsible compression.</p></section></div>
+</body></html>

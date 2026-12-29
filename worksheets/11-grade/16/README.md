@@ -10,31 +10,31 @@
 
 ## Files
 
-### Worksheet 1 – Technical
+### Technical
 
-- **Team-Systems-Technical-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Team-Systems-Technical-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
-- **Team-Systems-Technical-Worksheet.pdf** — Print-ready PDF (exported from the HTML).
+- `Team-Systems-Technical-Worksheet.html` — Browser view and print.
+- `Team-Systems-Technical-Worksheet.md` — Editable content source.
+- `Team-Systems-Technical-Worksheet.pdf` — Letter-size print-ready PDF.
 
-### Worksheet 2 – Social
+### Social
 
-- **Team-Systems-Social-Worksheet.html** — Open in a browser and **print** (File → Print or Ctrl+P). Give each student a printed copy.
-- **Team-Systems-Social-Worksheet.md** — Source text. You can paste it into Word or Google Docs to adjust wording or layout, then print.
+- `Team-Systems-Social-Worksheet.html` — Browser view and print.
+- `Team-Systems-Social-Worksheet.md` — Editable content source.
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- Identify **components**.
-- Use **boards**.
-- Limit **work in progress**.
-- **document** decisions.
-- Design a team system.
+- I identify **components**.
+- I can explain how **boards** make progress visible.
+- I can explain a limit on **work in progress**.
+- I can propose how to **document** decisions.
+- I can design a team system.
 
-### Social worksheet
+### Social
 
-- Build **trust**.
-- Support **inclusion**.
-- Give **constructive feedback**.
-- Hold **accountability**.
-- Write a charter.
+- I build **trust**.
+- I support **inclusion**.
+- I give **constructive feedback**.
+- I can explain why keeping commitments supports trust.
+- I can write a charter.

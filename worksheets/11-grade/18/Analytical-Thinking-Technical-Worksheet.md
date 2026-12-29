@@ -57,7 +57,7 @@ A measure needs a clear unit and population. For a support desk, report total re
 
 ## Part 3 – Examine patterns (about 5 minutes)
 
-Averages can hide variation. Imagine response times in minutes: A = 2, 3, 4, 5; B = 1, 1, 1, 11. The mean is sum divided by count. The range is maximum − minimum. Compare both measures.
+Averages can hide variation. Imagine response times in minutes: A = 2, 3, 4, 5; B = 1, 1, 1, 11. The mean is sum divided by count. The range is maximum − minimum. Compare both measures; a smaller range shows less spread between the minimum and maximum in these examples.
 
 **Do this:**
 
@@ -99,7 +99,7 @@ A useful analysis states the question, evidence, conclusion and limitations. Use
 
 **Do this:**
 
-1. Draw a labeled bar chart for the rates per 10 users in Part 2.
+1. Draw a labeled bar chart for the rates per 10 users in Part 2, with a common scale beginning at zero.
 
    ```
    +-------------------------------------------+

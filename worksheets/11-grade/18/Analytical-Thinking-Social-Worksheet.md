@@ -52,7 +52,7 @@ Ask who collected the data, what was measured and when. A headline may exaggerat
 
 ## Part 3 – Compare rates and totals (about 5 minutes)
 
-Numbers need context. Class A has 20 students and 8 reported an issue; class B has 40 students and 12 reported one. Total concerns help plan support; percentages help compare prevalence. Percent = reports ÷ students × 100.
+Numbers need context. In a fictional survey with a response from each student, class A has 20 students and 8 reported an issue; class B has 40 students and 12 reported one. Total concerns help plan support; percentages help compare prevalence. Percent = reports ÷ students × 100.
 
 **Do this:**
 
