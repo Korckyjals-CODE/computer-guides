@@ -1,12 +1,12 @@
 # Interaction Design: Technical Worksheet
 
-**Grade 7 · Worksheet · About 25 minutes**  
+**Grade 7 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -35,7 +35,7 @@
 
 ## Part 2 – Input and feedback (about 5 minutes)
 
-Every interaction has an **action** (tap, click, type) and a **response** (a sound, a color change, a message). Clear feedback tells users that the system understood them.
+Every interaction has an **action** (tap, click, type) and a **response** (a sound, a color change, a message). Clear feedback tells users what the system received, whether it is working, or what happened.
 
 **Real-life scenario:** Dana taps Send. The button turns gray and shows “Sending…” then “Sent ✓”.
 
@@ -48,7 +48,7 @@ _________________________________________
 | Response | Type |
 |---|---|
 | Button changes color when pressed | Feedback · Not feedback |
-| The screen stays blank | Feedback · Not feedback |
+| Nothing changes after the action | Feedback · Not feedback |
 | A loading bar appears | Feedback · Not feedback |
 | A “Saved” message | Feedback · Not feedback |
 
@@ -56,7 +56,7 @@ _________________________________________
 
 ## Part 3 – Affordances and signifiers (about 5 minutes)
 
-An **affordance** is what an object lets you do. A **signifier** is a clue that shows it, like a raised button or an underline on a link.
+An **affordance** is what an object lets you do. A **signifier** is a clue that shows it, like a raised button indicating it can be pressed, an underline showing a link, or a slider track and handle showing where to drag.
 
 **Real-life scenario:** A flat gray label looks like text. A shaded rectangle looks like a button.
 
@@ -64,7 +64,7 @@ An **affordance** is what an object lets you do. A **signifier** is a clue that 
 
 _________________________________________
 
-**Word bank:** Button shape · Underline · Arrow icon · Slider
+**Word bank:** Button shape · Underline · Slider handle and track
 
 **Do this:** Choose the clue that fits.
 
@@ -78,7 +78,7 @@ _________________________________________
 
 ## Part 4 – Error prevention (about 5 minutes)
 
-Good design prevents mistakes with **confirmations**, **undo**, and **clear labels**.
+Good design reduces mistakes with **confirmations** (ask before an action), **undo** (reverse a recent action) and **clear labels**. Undo helps recover after mistakes.
 
 **Real-life scenario:** A message asks “Delete this file? Yes / No” before removing it.
 
@@ -100,10 +100,13 @@ _________________________________________
 
 Interaction design connects a user's action to a visible response so that the next step is clear.
 
-**Do this:** Draw a screen of a simple app with a button and a feedback message after it is pressed.
+**Do this:** Draw two states of a simple fictional app screen: a button before it is pressed and a clear feedback message afterward. Label the action and response.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write one improvement for the interaction.

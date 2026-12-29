@@ -9,7 +9,7 @@
 - I can explain local history.
 - I can describe account activity records.
 - I can interpret a small activity log.
-- I can design privacy-conscious settings.
+- I can identify privacy-conscious settings.
 
 ### Social
 - I can distinguish audience and intention.

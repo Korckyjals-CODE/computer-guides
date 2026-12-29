@@ -23,18 +23,18 @@
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- Group data into **categories**.
-- Use consistent **formats**.
-- What **metadata** is.
-- **clean** data.
-- Plan how to organize data.
+- I can group data into **categories**.
+- I use consistent **formats**.
+- I know what **metadata** is.
+- I can describe safe steps to **clean** data.
+- I plan how to organize data.
 
-### Social worksheet
+### Social
 
-- Which data is **private**.
-- Check **accuracy**.
-- **ask** before sharing.
-- Correct **errors**.
-- Respect **others' data**.
+- I know which data is **private**.
+- I check **accuracy**.
+- I can choose to **ask** the responsible adult before sharing.
+- I can describe a safe way to correct **errors**.
+- I respect **others' data**.

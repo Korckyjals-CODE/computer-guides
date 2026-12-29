@@ -64,7 +64,7 @@ A **prerequisite** is a skill or task that helps someone complete a later activi
 
 ## Part 4 – Measure learning progress (about 5 minutes)
 
-Skill progress can be assessed against an explicit criterion. In a fictional ten-task practice set, a learner completed 6 tasks correctly during the first session and 8 during a later session. Here, **correct-task rate** = correct tasks ÷ total tasks × 100.
+Skill progress can be assessed against an explicit criterion. A **criterion** is a rule for checking success. In a fictional ten-task practice set, a learner completed 6 tasks correctly during the first session and 8 during a later session. Here, **correct-task rate** = correct tasks ÷ total tasks × 100. A change in **percentage points** is the later percentage minus the earlier one (50% to 70% is +20 points).
 
 **Do this:**
 
@@ -106,7 +106,7 @@ A learning pathway can identify a goal, related skills, practice, evidence and r
 Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can distinguish a role from a skill.
-- [ ] I can describe more than one path to a technology role.
+- [ ] I can order learning activities and identify independent practice.
 - [ ] I can match practice activities to skill goals.
 - [ ] I can measure progress using clear evidence.
 - [ ] I can design a flexible learning pathway.

@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Computer systems support communication and work. Reliability, security and accessibility matter because problems can affect many users, not only one person.
+**What you will learn:** Computer systems support communication and work. Reliability means a system works when needed; security protects information; accessibility helps different people use it. A fault can affect many users.
 
 **Do this:**
 
@@ -41,7 +41,7 @@ A school library system stores loans and supports students and staff. If the sys
 
 1. Identify a need and consequence.
 
-   | Person | Need | Possible consequence of failure |
+   | Person | Need | Failure effect |
    | --- | --- | --- |
    | Student | _____ | _____ |
    | Librarian | _____ | _____ |
@@ -51,7 +51,7 @@ A school library system stores loans and supports students and staff. If the sys
 
 ## Part 3 – Protect information (about 5 minutes)
 
-A system can store information about people. A public screen should not show private records, and access to them should be limited.
+A system can store information about people. A public screen should not show private records; only authorized people should see them. Separate approved accounts protect private work and help staff identify changes.
 
 **Do this:**
 
@@ -69,13 +69,13 @@ A helpful report describes what happened, when it started and what was tried. Av
 
 **Do this:**
 
-1. Write a short fictional report for an app that cannot save a file.
+1. Imagine that at 10:00 an app says “Unable to save”; the user checked the file name and the message remains. Write an accurate report without inventing a cause.
 
    _________________________
 
    _________________________
 
-2. Discuss or reflect: how could a temporary paper process be used without leaking records?
+2. Explain one way to record temporary library loans on paper without making private records public.
 
    _________________________
 
@@ -83,7 +83,7 @@ A helpful report describes what happened, when it started and what was tried. Av
 
 ## Part 5 – Improve a shared system (about 5 minutes)
 
-People should have a way to report issues and an agreed backup process. Decisions should consider time, access and privacy.
+People should have a way to report issues and an agreed backup process. Decisions should consider time, access and privacy. For example, staff could count outages each month to measure reliability.
 
 **Do this:**
 
@@ -97,7 +97,7 @@ People should have a way to report issues and an agreed backup process. Decision
    +-------------------------------------------+
    ```
 
-2. Name a measure of reliability that users would value.
+2. Name one fact or count that could help measure whether a system works when people need it.
 
    _________________________
 

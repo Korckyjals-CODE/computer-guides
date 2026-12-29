@@ -22,24 +22,16 @@
 
 ### Technical
 
-- I can reproduce a bug.
-
+- I can describe how to reproduce a bug.
 - I can compare expected and actual output.
-
 - I can trace values.
-
-- I can test a focused fix.
-
+- I can predict the result of a focused fix.
 - I can design regression tests.
 
 ### Social
 
 - I can write a clear bug report.
-
 - I protect private information.
-
 - I can review a fix respectfully.
-
 - I keep testing separate from live use.
-
 - I document unresolved problems honestly.

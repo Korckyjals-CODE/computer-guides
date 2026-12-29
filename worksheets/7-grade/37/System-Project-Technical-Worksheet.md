@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **system** connects components to achieve a purpose. An input provides information, a process applies rules and an output gives a result. This paper project models a fictional classroom resource request system.
+**What you will learn:** A **system** connects components to achieve a purpose. An **input** provides information, a **process** applies rules and an **output** gives a result. This paper project models a fictional classroom resource request system.
 
 **Do this:**
 
@@ -89,7 +89,7 @@ A **test** compares an expected result with the model's result. Each record abov
 
 ## Part 5 – Complete the system model (about 5 minutes)
 
-A diagram can trace information from form to category check and then to an appropriate destination. A Review path allows staff to check missing information before a corrected request is routed again.
+A diagram can trace information from form to category check and then to an appropriate destination. A Review path allows staff to check missing information before a corrected request is routed again. Update the same request code so the record appears in only one destination.
 
 **Do this:**
 

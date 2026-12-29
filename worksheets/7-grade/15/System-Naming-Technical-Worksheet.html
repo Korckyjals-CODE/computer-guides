@@ -39,7 +39,22 @@
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
       @page { size: letter; margin: 0.5in; }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:22px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:42%}td:has(.fill-line) .fill-line{min-height:22px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}table{font-size:13px;table-layout:auto}th,td{padding:3px;overflow-wrap:normal;word-break:normal}th{min-width:42px}td:has(.fill-line){min-width:40px}}
+</style>
 </head>
 <body>
 
@@ -74,7 +89,7 @@
 <div class="part">
 <h2>Part 2 – Names and paths <span class="time">(about 5 minutes)</span></h2>
 <p>A <strong>path</strong> shows where a file lives: <strong>C:/School/Math/Report-1.docx</strong>. The path is made of folder names and the file name. Changing a folder name changes the path.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> A student renames the folder Math to Maths. A shortcut to Report-1 stops working.</div>
+<div class="scenario-box"><strong>Real-life scenario:</strong> A student renames the folder Math to Maths. A shortcut that still points to the old path stops working.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> Why did the shortcut break?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong> Circle <strong>Part of the path</strong> or <strong>Not part</strong>.</p>
@@ -88,10 +103,10 @@
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Rules in different systems <span class="time">(about 5 minutes)</span></h2>
-<p>Systems differ. <strong>Windows</strong> ignores upper and lower case, many <strong>Linux</strong> systems do not, and each limits characters. Names like <strong>CON</strong> or <strong>a/b</strong> may be blocked.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> Report.docx and report.docx can exist together in Linux but not in Windows.</div>
+<p>Systems differ. Common <strong>Windows</strong> file settings treat upper/lowercase as the same. Many <strong>Linux</strong> file systems distinguish case. Exact rules depend on the file system and settings; Windows normally blocks reserved names like <strong>CON</strong>, and / cannot be part of a single filename on either system.</p>
+<div class="scenario-box"><strong>Real-life scenario:</strong> Report.docx and report.docx can exist together on a case-sensitive file system but may conflict when copied to a case-insensitive one.</div>
 <p><strong>Critical thinking:</strong> What problem does this cause when moving files?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Word bank:</strong> <em>case</em> · <em>symbols</em> · <em>length</em></p>
@@ -108,16 +123,16 @@
 <div class="part">
 <h2>Part 4 – Naming users and devices <span class="time">(about 5 minutes)</span></h2>
 <p>Systems also name <strong>users</strong> (login names), <strong>devices</strong> (LAPTOP-02) and <strong>networks</strong> (Wi-Fi names). A clear naming plan avoids duplicates and makes troubleshooting easier.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> Two lab computers have the same device name. The network confuses them.</div>
+<div class="scenario-box"><strong>Real-life scenario:</strong> Two lab computers have the same device name. IT cannot distinguish the computers easily by their displayed names.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> How can a naming plan help?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong></p>
 <ol>
-<li><strong>Write</strong> a pattern for naming five lab computers.<br><span class="fill-line"></span></li>
+<li><strong>Write</strong> a unique pattern for naming five fictional lab computers.<br><span class="fill-line"></span><span class="fill-line"></span></li>
 <li><strong>Circle</strong> the better device name: LAB1-PC05 · my computer</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – Name map <span class="time">(about 5 minutes)</span></h2>
 <p>System names distinguish resources such as devices, accounts or services so they can be managed reliably.</p>
 <p><strong>Do this:</strong> Draw a map of one system: drive, folders and a file. Write each name.</p>

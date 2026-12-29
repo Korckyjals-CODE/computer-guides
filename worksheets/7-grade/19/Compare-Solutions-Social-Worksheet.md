@@ -21,13 +21,13 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Digital solutions affect different people. Compare options against the same **criteria**, including access, privacy and usefulness, not just cost or speed.
+**What you will learn:** Digital solutions affect different people. Compare options against the same **criteria** (features used to compare), including access, privacy and usefulness, not just cost or speed.
 
 **Do this:**
 
 1. Circle a responsible criterion: Accessibility · Popularity alone.
 
-2. Name one stakeholder in a school app.
+2. Name one **stakeholder** (person affected by the app) in a school app.
 
    _________________________
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Choose criteria (about 5 minutes)
 
-A library could use paper sign-ups or an online booking form. Both can work. Consider how students access the system, what data it collects and how errors are corrected.
+A library could use a paper sign-up managed by staff or an online booking form that requires a device. Both use a booking ID and time. Both can work. Consider how students access the system, what data it collects and how errors are corrected.
 
 **Do this:**
 
@@ -64,7 +64,7 @@ A trial may show how an option works, but a small group of volunteers may not re
 
 ## Part 4 – Protect privacy (about 5 minutes)
 
-Collect only information necessary for the chosen goal. A booking form may need a name and time, but not a private password or home address.
+Collect only information necessary for the chosen goal. This staff-only booking record needs a booking ID and time, but not a private password or home address.
 
 **Do this:**
 
@@ -74,7 +74,7 @@ Collect only information necessary for the chosen goal. A booking form may need 
    | --- | --- |
    | Booking time | _____ |
    | Private password | _____ |
-   | Name for the booking | _____ |
+   | Booking ID | _____ |
 
 ---
 
@@ -107,7 +107,7 @@ Put a ✓ in the box when the statement is true for you.
 - [ ] I can identify stakeholders.
 - [ ] I can use fair criteria.
 - [ ] I can compare risks and benefits.
-- [ ] I can check assumptions.
+- [ ] I can ask what evidence is missing.
 - [ ] I can justify a recommendation.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

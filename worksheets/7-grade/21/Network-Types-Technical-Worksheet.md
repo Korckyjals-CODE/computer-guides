@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Network types describe scope. A **PAN** (personal area network) connects nearby personal devices; a **LAN** (local area network) connects devices in a limited area; a **WAN** (wide area network) connects networks over large distances.
+**What you will learn:** Network types describe scope (the area or distance they serve). A **PAN** (personal area network) connects nearby personal devices; a **LAN** (local area network) connects devices in a limited area; a **WAN** (wide area network) connects networks over large distances.
 
 **Do this:**
 
@@ -37,7 +37,7 @@
 
 ## Part 2 – Wired and wireless (about 5 minutes)
 
-Wired links use cables; wireless links use radio. A **WLAN** is a wireless LAN, for example a school Wi-Fi network. Wireless does not automatically mean Internet.
+Wired links use cables; wireless links use radio. A **WLAN** is a wireless LAN. **Ethernet** is a common type of wired link; **Wi-Fi** is a wireless link used within a WLAN. Connected local devices may exchange information without Internet access.
 
 **Do this:**
 
@@ -56,7 +56,7 @@ Wired links use cables; wireless links use radio. A **WLAN** is a wireless LAN, 
 
 ## Part 3 – Compare tradeoffs (about 5 minutes)
 
-Choose a network design by scope, mobility and reliability. A stationary desktop may use a cable; a moving tablet may need wireless access.
+Choose a network design by scope, mobility and reliability. A wired LAN can offer stable connections for fixed devices but requires cables. A WLAN supports movement within coverage but may be affected by distance or interference (other signals).
 
 **Do this:**
 
@@ -70,11 +70,11 @@ Choose a network design by scope, mobility and reliability. A stationary desktop
 
 ## Part 4 – Trace across networks (about 5 minutes)
 
-Assume device A and B share a local network and C is on another campus. A router connects the two networks. A→B is local; A→C crosses networks.
+Assume devices A and B share Campus 1 LAN and C is on Campus 2 LAN. A **router** forwards data between networks. In this simplified model the WAN link connects the two LANs through their routers. A→B is local; A→C crosses networks.
 
 **Do this:**
 
-1. Sketch endpoints and a router; trace A→B and A→C with separate arrows.
+1. Sketch two LANs with devices A and B on Campus 1, C on Campus 2, and one router at each campus linked by a WAN. Trace A→B and A→C with different labeled arrows.
 
    ```
    +-------------------------------------------+
@@ -90,11 +90,11 @@ Assume device A and B share a local network and C is on another campus. A router
 
 ## Part 5 – Choose a design (about 5 minutes)
 
-A network plan labels scope and connection types. A WAN can connect local networks while each LAN continues local tasks.
+A network plan labels scope and connection types. A wireless **access point** connects Wi-Fi devices to a local network. A WAN can connect local networks while each functioning LAN continues local tasks, even if the WAN link fails.
 
 **Do this:**
 
-1. Draw a fictional two-campus model with one LAN at each campus, a wireless tablet, a wired desktop and a WAN link.
+1. Draw a two-campus model: Campus 1 LAN includes a wireless tablet connected to an access point; Campus 2 LAN includes a wired desktop. Show a router linking each LAN to the WAN. Label the local wired/wireless paths and the WAN link.
 
    ```
    +-------------------------------------------+

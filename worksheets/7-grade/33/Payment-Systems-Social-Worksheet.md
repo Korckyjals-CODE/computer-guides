@@ -47,7 +47,7 @@ A fictional school fair presents two notices for the same item. Notice A says To
 
 ## Part 3 – Check uncertainty without sharing secrets (about 5 minutes)
 
-A status message may be unclear or delayed. A legitimate review should use the approved support route and share only necessary transaction information. Private sign-in secrets and verification codes should not be shared to resolve an inquiry.
+A status message may be unclear or delayed. **Pending** means a result is not final. Ask authorized stall staff to check the record, using only necessary transaction information such as its reference code. Private sign-in secrets and verification codes should not be shared to resolve an inquiry.
 
 **Do this:**
 

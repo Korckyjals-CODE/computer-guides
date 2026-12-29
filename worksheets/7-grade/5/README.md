@@ -12,7 +12,7 @@
 - I can create a flowchart.
 
 ### Social
-- I can explain why diagrams help teamwork.
+- I can identify a process that a diagram could clarify.
 - I can recognize an inaccessible route.
 - I can compare decision paths.
 - I can propose an exception path.

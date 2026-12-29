@@ -23,18 +23,18 @@
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- Names identify **files, folders and devices**.
-- Read a **path**.
-- Systems have **naming limits**.
-- Why **duplicates** cause trouble.
-- Design a naming pattern.
+- I know names identify **files, folders and devices**.
+- I can read a **path**.
+- I know systems have **naming limits**.
+- I know why **duplicates** cause trouble.
+- I can design a naming pattern.
 
-### Social worksheet
+### Social
 
-- Protect **privacy** in usernames.
-- Use **respectful** names.
-- Understand **inclusive** naming.
-- Give three **naming tips**.
-- Explain a risk.
+- I protect **privacy** in usernames.
+- I use **respectful** names.
+- I understand **inclusive** naming.
+- I can give three **naming tips**.
+- I can explain a risk.

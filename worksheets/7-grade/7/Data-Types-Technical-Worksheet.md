@@ -35,7 +35,7 @@
 
 ## Part 2 – Choose types (about 5 minutes)
 
-An integer is a whole number; a decimal can have a fractional part. Text stores characters, including digits when they represent identifiers.
+An integer is a number with no fractional part, including negative integers and zero; a decimal may have a fractional part. Text stores characters, including digits when they represent identifiers.
 
 **Do this:**
 
@@ -79,7 +79,7 @@ Adding numbers gives a numeric result. Joining text combines characters. In this
    | '2' + '3' | _____ |
    | 10 + 5 | _____ |
 
-2. Discuss or reflect: Why does the result depend on type?
+2. Explain why 2 + 3 produces a different result from joining the text values.
 
    _________________________
 
@@ -87,7 +87,7 @@ Adding numbers gives a numeric result. Joining text combines characters. In this
 
 ## Part 5 – Design a record (about 5 minutes)
 
-Choose data types that match meaning. A fictional book record may contain title, pages, price and whether it is available.
+Choose data types that match meaning. A fictional book record may contain title, number of pages, a price with cents and whether it is available (True or False).
 
 **Do this:**
 

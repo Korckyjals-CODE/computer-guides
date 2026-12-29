@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **flowchart** uses symbols and arrows to show an algorithm. A rectangle represents an action; a diamond represents a decision; rounded ends show start and stop.
+**What you will learn:** A **flowchart** uses symbols and arrows to show an algorithm (a clear sequence of instructions). A rectangle represents an action; a diamond represents a decision; rounded ends show start and stop.
 
 **Do this:**
 
@@ -49,7 +49,7 @@ A chart reads score, checks “score at least 6?”, and displays Pass for Yes o
 
 ## Part 3 – Loop path (about 5 minutes)
 
-Start at n = 1. While n < 4, output n and increase n by 1. When the condition is false, stop.
+A loop repeats while a condition is true. Start at n = 1. While n < 4, output n and increase n by 1. Check the condition again after each increase. When false, stop.
 
 **Do this:**
 
@@ -67,7 +67,9 @@ The boundary is a value at which a decision changes. A good test includes below,
 
 **Do this:**
 
-1. For score at least 6, propose three boundary tests and expected outputs.
+1. For a new rule, score at least 10 gives Pass; otherwise Retry. Give three integer tests directly below, at and above 10, with expected outputs.
+
+   _________________________
 
    _________________________
 
@@ -77,11 +79,11 @@ The boundary is a value at which a decision changes. A good test includes below,
 
 ## Part 5 – Create a chart (about 5 minutes)
 
-Clear arrows and decision labels help a reader trace an algorithm. Every path should reach a valid result or a defined repeat.
+Clear arrows and Yes/No labels help readers trace a rule. Every path should reach a valid result or repeat. An even whole number can be divided by 2 without a remainder; an odd one cannot.
 
 **Do this:**
 
-1. Draw a flowchart to request a number and display Even if divisible by 2; otherwise display Odd. Include start and end.
+1. Draw a flowchart to request a whole number, display Even if divisible by 2 with no remainder, otherwise Odd. Use the shapes from Part 1, Start and End, and labeled Yes/No arrows.
 
    ```
    +-------------------------------------------+

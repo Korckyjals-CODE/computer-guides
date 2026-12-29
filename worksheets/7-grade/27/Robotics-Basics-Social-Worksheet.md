@@ -33,7 +33,7 @@
 
 ## Part 2 – Recognize limits (about 5 minutes)
 
-A fictional tabletop robot displays a label for sorting plastic blocks. Its sensor can misread a faded sticker. Displaying a label does not prove that it identified the object correctly.
+A fictional tabletop robot displays a label for sorting plastic blocks. Its **sensor** (a device that detects or measures something) can misread a faded sticker. Displaying a label does not prove that it identified the object correctly.
 
 **Do this:**
 
@@ -51,17 +51,23 @@ A robotics activity can offer roles such as recording observations, tracing inst
 
 **Do this:**
 
-1. Make a turn plan for a fictional group of four students. Give each a role and explain how roles can rotate fairly.
+1. Make a plan for four fictional learners named A, B, C and D. Give each one role for the first round, then explain how roles rotate so everyone gets an accessible role and opportunity.
 
-   _________________________
+   Learner A: _________________________
 
-   _________________________
+   Learner B: _________________________
+
+   Learner C: _________________________
+
+   Learner D: _________________________
+
+   Rotation: _________________________
 
 ---
 
 ## Part 4 – Respect a shared space (about 5 minutes)
 
-A moving classroom device should be used in an agreed area with clear supervision and ordinary safety rules. Other people need to know not to reach into its path while it moves.
+A moving classroom device should be used in an agreed area with clear supervision and ordinary safety rules. Do not reach into its path while it moves. Ask the supervising adult to pause or stop it safely before using the space.
 
 **Do this:**
 
@@ -79,7 +85,7 @@ A responsible robotics activity defines the learning goal, roles, boundaries and
 
 **Do this:**
 
-1. Draw a classroom work area for a fictional paper-and-robot activity. Label a waiting area, observation station, rule reminder and a place for paper testing. Add one inclusion rule and one safe behavior rule.
+1. Draw a classroom work area for the sorting-robot activity. Label a separate supervised robot area, waiting and observation area, rule reminder and paper test station. Add one inclusion rule and one safe behavior rule.
 
    ```
    +-------------------------------------------+

@@ -39,7 +39,22 @@
       .part, .scenario-box, .sketch-box, .checklist-wrapper { page-break-inside: avoid; break-inside: avoid; }
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:22px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:42%}td:has(.fill-line) .fill-line{min-height:22px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}table{font-size:13px;table-layout:auto}th,td{padding:3px;overflow-wrap:normal;word-break:normal}th{min-width:42px}td:has(.fill-line){min-width:40px}}
+</style>
 </head>
 <body>
 
@@ -64,7 +79,7 @@
 
 <div class="part">
 <h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2>
-<p><strong>What you will learn:</strong> A workflow also involves <strong>people</strong>: handoffs, communication, and responsibility between members.</p>
+<p><strong>What you will learn:</strong> A <strong>workflow</strong> is an ordered set of steps. It also involves <strong>people</strong>: handoffs, communication, and responsibility between members.</p>
 <p><strong>Do this:</strong></p>
 <ol>
 <li><strong>Write</strong> who does the first step in your group tasks.<br><span class="fill-line"></span></li>
@@ -73,24 +88,24 @@
 </div>
 <div class="part">
 <h2>Part 2 – Handoffs <span class="time">(about 5 minutes)</span></h2>
-<p>When one person finishes, they <strong>hand off</strong> the work with clear notes.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> A designer sends files to the printer without notes.</div>
+<p>A <strong>handoff</strong> passes work to the next person. Include the approved file location, status, and next steps.</p>
+<div class="scenario-box"><strong>Real-life scenario:</strong> A fictional designer sends an unfinished file to the staff printer team without requested size or quantity.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> What may happen?</p>
 <p><span class="fill-line"></span></p>
-<p><strong>Do this:</strong> Circle <strong>Clear</strong> or <strong>Unclear</strong>.</p>
+<p><strong>Do this:</strong> For a print task where size and quantity must be known, circle <strong>Clear</strong> or <strong>Unclear</strong>.</p>
 <table>
 <thead><tr><th>Handoff</th><th>Clear?</th></tr></thead>
 <tbody>
-<tr><td>File + notes</td><td>Clear · Unclear</td></tr>
+<tr><td>Approved file + size and quantity</td><td>Clear · Unclear</td></tr>
 <tr><td>Only a file</td><td>Clear · Unclear</td></tr>
-<tr><td>List of what is done and missing</td><td>Clear · Unclear</td></tr>
+<tr><td>File location, size, quantity, status and next action</td><td>Clear · Unclear</td></tr>
 <tr><td>No message</td><td>Clear · Unclear</td></tr>
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Responsibility <span class="time">(about 5 minutes)</span></h2>
-<p>Each step has an <strong>owner</strong>. Without owners, tasks get forgotten.</p>
+<p>Each step has an <strong>owner</strong> (person responsible), a <strong>task</strong> (work to complete) and a <strong>deadline</strong> (when it is due). Without owners, tasks may be forgotten.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> No one knows who checks the final copy.</div>
 <p><strong>Critical thinking:</strong> Why is it a risk?</p>
 <p><span class="fill-line"></span></p>
@@ -100,27 +115,27 @@
 <thead><tr><th>Sentence</th><th>Word</th></tr></thead>
 <tbody>
 <tr><td>Each step has an ...</td><td><span class="fill-line"></span></td></tr>
-<tr><td>The ... is clear</td><td><span class="fill-line"></span></td></tr>
-<tr><td>We set a ...</td><td><span class="fill-line"></span></td></tr>
+<tr><td>The work to complete is the ...</td><td><span class="fill-line"></span></td></tr>
+<tr><td>The time it is due is the ...</td><td><span class="fill-line"></span></td></tr>
 </tbody>
 </table>
 </div>
 <div class="part">
 <h2>Part 4 – Communication <span class="time">(about 5 minutes)</span></h2>
 <p>Short updates keep everyone informed: done, doing, blocked.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> A member is stuck but says nothing.</div>
+<div class="scenario-box"><strong>Real-life scenario:</strong> A member cannot open the shared project file but says nothing.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> What should she say?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong></p>
 <ol>
-<li><strong>Write</strong> a status update.<br><span class="fill-line"></span></li>
+<li><strong>Write</strong> a status update naming the blocked task and the help needed.<br><span class="fill-line"></span><span class="fill-line"></span></li>
 <li><strong>Circle</strong> the best update: I am blocked on step 2 · Nothing</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – People map <span class="time">(about 5 minutes)</span></h2>
 <p>A <strong>people map</strong> shows who owns each step and who to ask when someone is blocked.</p>
-<p><strong>Do this:</strong> Draw who does each step in a workflow.</p>
+<p><strong>Do this:</strong> Draw a four-step fictional digital-poster workflow. Label each step with an assigned role, then add a handoff note between two steps.</p>
 <div class="sketch-box"></div>
 <p>Write who to ask when blocked.</p>
 <p><span class="fill-line"></span></p>
@@ -129,7 +144,7 @@
 <h2>Part 6 – Check what you learned <span class="time">(about 2 minutes)</span></h2>
 <p><strong>Checklist.</strong> Put a ✓ in the box when it is true for you.</p>
 <ul class="checklist">
-<li>□ I make clear <strong>handoffs</strong>.</li>
+<li>□ I can write a clear <strong>handoff</strong> note.</li>
 <li>□ I know each step has an <strong>owner</strong>.</li>
 <li>□ I share <strong>status updates</strong>.</li>
 <li>□ I ask for help when <strong>blocked</strong>.</li>

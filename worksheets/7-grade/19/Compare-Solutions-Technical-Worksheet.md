@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Different algorithms can solve the same problem. To **compare solutions**, use shared criteria, such as correctness, time, memory and ease of maintenance.
+**What you will learn:** Different **algorithms** (ordered instructions for a task) can solve the same problem. To **compare solutions**, use shared **criteria** (measures used to compare), such as correctness, time, memory and ease of maintenance.
 
 **Do this:**
 
@@ -71,7 +71,11 @@ A **boundary case** checks the edge of a rule, such as equal numbers, an empty l
 
 **Do this:**
 
-1. Choose one test that exposes an error in Method B from Part 2.
+1. Write one new pair of inputs that exposes an error in Method B from Part 2. Give its wrong output and the expected output.
+
+   _________________________
+
+   _________________________
 
    _________________________
 
@@ -107,8 +111,8 @@ A recommendation should state the goal, evidence from tests and trade-offs. Fast
 
 Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can define comparison criteria.
-- [ ] I can compare correct outputs.
+- [ ] I can choose comparison criteria.
+- [ ] I can compare outputs and identify incorrect results.
 - [ ] I can count operations.
 - [ ] I can test a boundary.
 - [ ] I can justify a solution.

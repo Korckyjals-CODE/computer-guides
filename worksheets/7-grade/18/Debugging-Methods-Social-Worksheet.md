@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Debugging also involves people. A clear bug report helps a team solve problems; safe tests protect data, and honest reporting builds trust.
+**What you will learn:** **Debugging** means finding and fixing errors in instructions or programs. It also involves people. A clear bug report helps a team solve problems; safe tests protect data, and honest reporting builds trust.
 
 **Do this:**
 
@@ -36,11 +36,11 @@
 
 ## Part 2 – Write a useful report (about 5 minutes)
 
-A bug report tells what you expected, what happened and how to reproduce it. Include relevant device or version details without private information.
+A **bug report** tells what you expected, what happened and how to **reproduce** it (repeat the actions that cause the problem). Include relevant device or version details without private information.
 
 **Do this:**
 
-1. Fill in this report for a pretend calendar that opens the wrong date.
+1. Fill in this report for a pretend calendar: tapping May 4 opens May 5. Assume it happens every time on the same screen.
 
    | Field | Detail |
    | --- | --- |
@@ -52,7 +52,7 @@ A bug report tells what you expected, what happened and how to reproduce it. Inc
 
 ## Part 3 – Respect privacy (about 5 minutes)
 
-Use fictional or anonymized test information. Never include passwords or classmates' private messages in a report. Share logs only with people authorized to receive them.
+Use fictional test information or data with personal identifiers removed only if authorized. Never include passwords or classmates' private messages in a report. Share logs only with people authorized to receive them.
 
 **Do this:**
 

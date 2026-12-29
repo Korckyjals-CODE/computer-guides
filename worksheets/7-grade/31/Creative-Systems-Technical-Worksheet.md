@@ -21,11 +21,11 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **creative system** organizes resources, processes and feedback to generate or refine ideas. Its inputs can include user needs, materials and rules; its process combines ideas; its outputs include sketches, models or other results.
+**What you will learn:** A **creative system** organizes resources, processes and feedback to generate or refine ideas. Its **inputs** can include user needs, materials and rules; its **process** combines ideas; its **outputs** include sketches, models or other results.
 
 **Do this:**
 
-1. Identify one possible input and one possible output in an original poster-design system.
+1. Identify one possible input, one process step and one output in an original poster-design system.
 
    _________________________
 
@@ -71,7 +71,7 @@ A **constraint** is a requirement or limit. Suppose the reminder must use a labe
 
 ## Part 4 – Compare candidates (about 5 minutes)
 
-A team can use a small set of criteria to compare ideas. In a paper model, both readability and ease of making are rated from 1 to 5, where higher is better. For this exercise, add the two ratings equally.
+A team can use a small set of **criteria** (rules for comparing ideas) to compare ideas. In a paper model, both readability and ease of making are rated from 1 to 5, where higher is better. For this exercise, add the two ratings equally.
 
 **Do this:**
 

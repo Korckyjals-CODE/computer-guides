@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** An **audio system** captures, processes, stores or transmits sound and produces an output. A microphone changes sound pressure into an electrical signal; a speaker changes a signal back into movement that produces sound.
+**What you will learn:** An **audio system** captures, processes, stores or transmits sound and produces an output. A **microphone** converts sound pressure into an electrical signal; a **speaker** converts an electrical signal into movement that produces sound. Processing can adjust volume or filter unwanted noise.
 
 **Do this:**
 
@@ -37,7 +37,7 @@
 
 ## Part 2 – Trace the path (about 5 minutes)
 
-An **analog signal** changes continuously. An analog-to-digital converter (ADC) measures it and encodes numbers. A digital-to-analog converter (DAC) converts digital sample values to an analog signal for an output circuit.
+An **analog signal** changes continuously. An **analog-to-digital converter (ADC)** measures the changing signal at separate times and encodes those samples as numbers. A **digital-to-analog converter (DAC)** turns digital sample values into an analog signal for an output circuit.
 
 **Do this:**
 
@@ -55,7 +55,7 @@ An **analog signal** changes continuously. An analog-to-digital converter (ADC) 
 
 ## Part 3 – Find the right gain (about 5 minutes)
 
-Gain changes signal amplitude. If amplified samples exceed a system's representable limits, **clipping** occurs: peaks are cut off and can become distorted. Here, assume allowed values from −5 to +5.
+**Gain** multiplies signal amplitude (the size of its changing values). In this model gain 2 doubles a number: input 3 becomes 6 before limiting. If amplified samples exceed a system's representable limits, **clipping** occurs: peaks are cut off and can become distorted. Here, allowed values are −5 to +5. A result above 5 is limited to 5; a result below −5 is limited to −5. Values in range stay unchanged.
 
 **Do this:**
 
@@ -67,13 +67,13 @@ Gain changes signal amplitude. If amplified samples exceed a system's representa
    | −4 | _____ | _____ |
    | 1 | _____ | _____ |
 
-2. Mark the input whose value clips.
+2. Circle the input in the table whose doubled value must be clipped.
 
 ---
 
 ## Part 4 – Mono and stereo (about 5 minutes)
 
-Mono audio uses one channel. Stereo normally uses two channels, left and right. A stereo system can carry different signals to each side; that does not require every recording to have separate left and right information.
+**Mono audio** uses one audio channel (one stream of signal values). **Stereo** normally uses two channels, left and right. A stereo system can carry different signals to each side; that does not require every recording to have separate left and right information.
 
 **Do this:**
 
@@ -97,7 +97,7 @@ To diagnose a fault, check one stage at a time. If a recorded waveform has a cle
 
 **Do this:**
 
-1. Draw an input-to-output system diagram. Label microphone, converter, digital recording, playback circuit and speaker. Mark two places you would check first if the recording is clear but no output is heard.
+1. Draw a simplified path: microphone → ADC → digital recording/processing → DAC and playback circuit → speaker. The stored recording has a clear signal but playback is silent. Mark two points after storage to check first, such as mute/volume settings and the speaker connection.
 
    ```
    +-------------------------------------------+
@@ -115,8 +115,8 @@ Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can identify components of an audio system.
 - [ ] I can trace an audio signal through a system.
-- [ ] I can explain analog and digital conversion.
-- [ ] I can distinguish gain from clipping.
+- [ ] I can place the two conversion stages in an audio path.
+- [ ] I can distinguish gain from clipping and mono from stereo.
 - [ ] I can diagnose a simple audio-system problem.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

@@ -33,7 +33,7 @@
 
 ## Part 2 – Sharing and trust (about 5 minutes)
 
-Sharing a password can allow other people to use a personal account and access private information. Even a trusted friend may unintentionally expose it. It is possible to help someone without giving them account access.
+Sharing a password can allow other people to use a personal account and access private information. Even a trusted friend may unintentionally expose it. Help classmates find an approved shared resource or ask a teacher to arrange access, without giving them account credentials.
 
 **Do this:**
 
@@ -49,7 +49,7 @@ Sharing a password can allow other people to use a personal account and access p
 
 ## Part 3 – Shared responsibility (about 5 minutes)
 
-A fictional service experiences a data breach. Someone used the same password for several accounts. The service, account owner and school each have opportunities to reduce risk; no single fact proves responsibility for the incident.
+A fictional service experiences a **data breach** (information is exposed to people without permission). Someone used the same password for several accounts. That may increase risk to other accounts if the password is exposed. The account owner can use different passwords and notify trusted support if a password may be exposed. The school can teach safe sign-in and provide a help route. The service provider can protect accounts, fix security weaknesses and notify affected users. No single fact proves responsibility for this incident.
 
 **Do this:**
 
@@ -65,7 +65,7 @@ A fictional service experiences a data breach. Someone used the same password fo
 
 ## Part 4 – Respond without pressure (about 5 minutes)
 
-Friends may say everyone shares account access or ignores suspicious messages. Respectful boundaries help protect people without treating friendship as a reason to disclose private information.
+A **verification code** is a secret code used to confirm identity during sign-in. Never share passwords or verification codes in messages. Friends may say everyone shares access or ignores warnings. Respectful boundaries help protect people without treating friendship as a reason to disclose private information.
 
 **Do this:**
 
@@ -79,7 +79,7 @@ Friends may say everyone shares account access or ignores suspicious messages. R
 
 ## Part 5 – Encourage support (about 5 minutes)
 
-A useful security culture includes asking for help about unexpected messages, protecting personal information, checking source authenticity and reporting concerns without blame.
+A useful security culture includes asking for help about unexpected messages, protecting personal information, checking whether a source is genuine through a known official contact and reporting concerns without blame.
 
 **Do this:**
 

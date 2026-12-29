@@ -67,13 +67,13 @@ A library inventory needs book codes and counts, not the home addresses of reade
 
 ## Part 4 – Avoid misleading calculations (about 5 minutes)
 
-A grade group may have missing values or different population sizes. Do not calculate with an identifier or assume a blank value means zero.
+A blank inventory count means the value may be unknown; it does not automatically mean zero. An identifier is a label, not a quantity. Codes 007 and 7 may refer to different records.
 
 **Do this:**
 
 1. Circle a meaningful calculation: Add book counts · Add book IDs.
 
-2. Discuss or reflect: What could go wrong if an identifier lost its leading zero?
+2. Explain what could go wrong if the leading zeros in code 007 were removed.
 
    _________________________
 
@@ -85,7 +85,7 @@ A good record uses suitable field types, appropriate data and clear purpose. Use
 
 **Do this:**
 
-1. Draw a record for school supply inventory with item code, quantity and availability.
+1. Draw a fictional school supply record with item code, quantity and availability (Yes/No). Label each field as identifier, quantity or true/false.
 
    ```
    +-------------------------------------------+

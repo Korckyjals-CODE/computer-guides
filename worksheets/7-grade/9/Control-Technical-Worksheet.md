@@ -1,12 +1,12 @@
 # Control: Technical Worksheet
 
-**Grade 7 · Worksheet · About 25 minutes**  
+**Grade 7 · Worksheet · About 25 minutes**\
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________\
+**Grade/Section:** _________________________\
 **Date:** _________________________
 
 ---
@@ -21,113 +21,97 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Control** means a system uses a rule to move toward a **goal**. **Feedback** is a new measurement of what is happening now. In this worksheet you will compare an **open loop** with a **closed loop**, use a **set point** and an **error**, and see how bad feedback sends a sensible rule the wrong way.
+**What you will learn:** **Control** uses a rule to guide a system toward a goal. **Feedback** measures the result of an action so the controller can adjust its next action.
 
 **Do this:**
 
-1. **Name one system** that tries to hold a goal (a thermostat, a timer sprinkler, cruise control, or an automatic light).
+1. Name a fictional control system and explain its goal.
 
    _________________________
 
-2. **In one sentence**, what goal is it trying to reach?
-
-   _________________________________________
+   _________________________
 
 ---
 
-## Part 2 – Open loop and closed loop (about 5 minutes)
+## Part 2 – Open and closed loops (about 5 minutes)
 
-An **open loop** follows a plan and does not check the result. A sprinkler on a timer runs for 20 minutes even if it is already raining. A **closed loop** measures, compares the measurement with the goal, and acts again. A thermostat turns heat on when the room is below the goal and turns it off when the room reaches it. Closed loop is not always better. It is better when the world changes and the system needs to notice.
+An **open loop** follows a plan without checking the result, like a fixed watering timer. A **closed loop** measures the result against the goal and adjusts its action, such as watering until measured soil moisture reaches a target.
 
-**Real-life scenario:** A garden timer waters the lawn every day at 6 a.m. for 15 minutes. This week it rains every night. The lawn is soaked, and the timer still runs. A different system has a moisture sensor and skips watering when the soil is already wet.
+**Do this:**
 
-**Discuss with a partner or reflect in writing:** Which system is open loop, and which is closed loop? When would the simple timer still be a reasonable choice?
+1. Classify each as Open or Closed; explain what is or is not measured.
 
-_________________________________________
-_________________________________________
-
-**Do this:** Write **Open loop** or **Closed loop**.
-
-| System | Open loop or closed loop? | What it fails to notice, if anything |
-|--------|---------------------------|--------------------------------------|
-| Sprinkler on a clock, rain or shine | _____ | _____ |
-| Thermostat that checks the room | _____ | _____ |
-| Hall light on a motion sensor | _____ | _____ |
-| Bread toaster with a fixed timer and no look at the color of the bread | _____ | _____ |
+   | Example | Loop type | Result measured? |
+   | --- | --- | --- |
+   | Sprinkler on fixed timer | _____ | _____ |
+   | Thermostat measures and adjusts room heat | _____ | _____ |
+   | Toaster stops at fixed time | _____ | _____ |
 
 ---
 
 ## Part 3 – Set point and error (about 5 minutes)
 
-The **set point** is the goal value. The **measurement** is what the sensor reports now. The **error** is the gap between them. A controller acts to make the error smaller. If the room set point is 21°C and the sensor reads 25°C, the error is 4 degrees too warm, so cooling turns on. If you never state the set point, “make it comfortable” is not a control rule.
+The **set point** is the goal value. Measurement is the sensor reading. Error means the difference: how far above or below the goal. In this simplified heater/cooler model, heat below target, cool above target, wait at target.
 
-**Real-life scenario:** A classroom set point is 21°C. At noon the sensor reads 25°C. The controller starts cooling. By 12:30 the sensor reads 21°C and cooling stops.
+**Do this:**
 
-**Discuss with a partner or reflect in writing:** What was the error at noon? Why did the controller stop at 12:30 instead of cooling all afternoon?
+1. For each case, write the error in degrees (too warm/cold or zero) and the action (Heat, Cool, Wait).
 
-_________________________________________
-
-**Do this:** Fill in the error and the likely action. Use **Heat**, **Cool**, or **Wait**.
-
-| Set point | Measurement | Error (say too warm, too cold, or none) | Action |
-|-----------|-------------|------------------------------------------|--------|
-| 21°C | 25°C | _____ | _____ |
-| 21°C | 18°C | _____ | _____ |
-| 21°C | 21°C | _____ | _____ |
+   | Target | Reading | Error | Action |
+   | --- | --- | --- | --- |
+   | 21°C | 25°C | _____ | _____ |
+   | 21°C | 18°C | _____ | _____ |
+   | 21°C | 21°C | _____ | _____ |
 
 ---
 
-## Part 4 – Bad feedback, sensible rule (about 5 minutes)
+## Part 4 – Check feedback (about 5 minutes)
 
-A closed loop is only as good as its feedback. If the sensor sits in the sun, the controller may cool a room that people find cold. The rule is fine. The measurement is not. Moving the sensor, or adding a second check, is often a better fix than replacing the whole controller.
+Placement matters. A sensor in direct sun may be warmer than the surrounding room. A motion-sensing lamp can turn on for a curtain; this detects motion but does not measure lamp brightness, so it is not necessarily a closed-loop lighting controller. Responsible adults should inspect equipment.
 
-**Critical thinking:** A thermostat sensor is on a sunny windowsill. People in the room feel cold, but the controller keeps cooling. Explain the mistake in one or two sentences. Then say where you would put the sensor.
+**Do this:**
 
-_________________________________________
-_________________________________________
+1. Explain the likely reading/action and a safe, adult-approved change for each case.
 
-**Do this:** Complete the table.
-
-| Problem | What the controller is likely to do | A better fix than “buy a new controller” |
-|---------|-------------------------------------|------------------------------------------|
-| Temperature sensor in direct sun | _____ | _____ |
-| Motion sensor aimed at a swaying curtain | _____ | _____ |
-| Moisture sensor buried in one dry corner of a wet lawn | _____ | _____ |
+   | Case | Likely effect | Safe change |
+   | --- | --- | --- |
+   | Room temperature sensor in sun | _____ | _____ |
+   | Motion sensor faces moving curtain | _____ | _____ |
+   | Moisture sensor in dry corner | _____ | _____ |
 
 ---
 
 ## Part 5 – Draw the loop (about 5 minutes)
 
-A closed loop uses a new measurement after each action. It checks again to see if the result is closer to the set point.
+A closed loop checks again after acting, including when it waits. The authorized operator may adjust approved settings.
 
 **Do this:**
 
-1. **Draw a closed loop** for the classroom temperature: measure, compare with the set point, act. Label the set point. Show the path back to measure again.
+1. Draw the classroom temperature loop: measure → compare to 21°C → heat/cool/wait → measure again. Label all three decision outcomes.
 
-```
-┌─────────────────────────────────────────┐
-│  (Draw measure → compare → act → measure.) │
-│                                         │
-│                                         │
-│                                         │
-└─────────────────────────────────────────┘
-```
+   ```
+   +-------------------------------------------+
+   |                                           |
+   |                                           |
+   |                                           |
+   +-------------------------------------------+
+   ```
 
-2. **Write one sentence.** What should a person still be able to change in this loop?
+2. Name a setting a responsible adult may change and why.
 
-   _________________________________________
+   _________________________
 
 ---
 
 ## Part 6 – Check what you learned (about 2 minutes)
 
-**Checklist.** Put a ✓ in the box when it is true for you.
+Put a ✓ in the box when the statement is true for you.
 
-- [ ] I can explain **control** as a rule that moves a system toward a goal.
-- [ ] I can tell an **open loop** from a **closed loop**.
-- [ ] I can use **set point**, **measurement**, and **error** to choose an action.
-- [ ] I can show how bad **feedback** makes a reasonable rule do the wrong thing.
-- [ ] I can draw a closed loop and name what a person should still be able to change.
+- [ ] I can explain the purpose of control.
+- [ ] I can distinguish open and closed loops.
+- [ ] I can calculate an error and select an action.
+- [ ] I can explain why sensor placement matters.
+- [ ] I can draw a feedback loop and identify an authorized setting.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

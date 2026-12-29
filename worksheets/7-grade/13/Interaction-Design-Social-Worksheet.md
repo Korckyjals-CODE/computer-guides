@@ -1,12 +1,12 @@
 # Interaction Design: Social Worksheet
 
-**Grade 7 · Worksheet · About 25 minutes**  
+**Grade 7 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -25,7 +25,7 @@
 
 **Do this:**
 
-1. **Write** one app that makes it hard to stop using it.
+1. **Describe** a fictional app feature that makes it hard to stop using it.
 
    _________________________
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Design that helps (about 5 minutes)
 
-Helpful designs are clear, honest, and respect the user's goals. They make it easy to cancel, pause, or undo.
+**Respectful** design is clear, honest, and supports users’ goals. **Manipulative** design pushes people toward choices they do not want. Respectful designs make it easy to cancel, pause, or undo.
 
 **Real-life scenario:** A video app asks “Take a break?” after two hours.
 
@@ -50,13 +50,13 @@ _________________________________________
 | Easy-to-find unsubscribe button | Respectful · Manipulative |
 | Hidden cancel button | Respectful · Manipulative |
 | Reminders to rest | Respectful · Manipulative |
-| Endless autoplay with no stop | Respectful · Manipulative |
+| Autoplay with the stop control deliberately hidden | Respectful · Manipulative |
 
 ---
 
 ## Part 3 – Inclusive interaction (about 5 minutes)
 
-People use different languages, abilities, and devices. Inclusive design offers alternatives, like captions and voice control.
+People use different languages, abilities, and devices. **Inclusive design** offers alternatives: captions show spoken words as text, larger text is easier to read, and keyboard-only navigation lets users move through controls without a mouse.
 
 **Real-life scenario:** A video has captions so deaf students and noisy-room viewers can follow.
 
@@ -64,21 +64,21 @@ People use different languages, abilities, and devices. Inclusive design offers 
 
 _________________________________________
 
-**Word bank:** *Captions* · *Large text* · *Voice control* · *Keyboard-only use*
+**Word bank:** *Captions* · *Large text* · *Keyboard-only use*
 
 **Do this:** Match a feature to a need.
 
 | Need | Feature |
 |---|---|
 | Cannot hear audio | _____ |
-| Cannot use a mouse | _____ |
+| Can use a keyboard but cannot use a mouse | _____ |
 | Has trouble reading small text | _____ |
 
 ---
 
 ## Part 4 – Privacy and consent (about 5 minutes)
 
-Good interactions ask permission clearly. Users should know what data is collected and why.
+**Consent** means freely giving permission after understanding the choice. Good interactions ask permission clearly and make it easy to refuse. Users should know what data is collected and why.
 
 **Real-life scenario:** An app asks to use your microphone with a short, clear explanation.
 
@@ -103,7 +103,10 @@ An interaction should help users make their own decisions rather than push them 
 **Do this:** Draw a poster with two rules for respectful design.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write one rule you wish every app followed.

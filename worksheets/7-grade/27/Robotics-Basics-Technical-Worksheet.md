@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **robot** is a machine that can carry out actions in the physical world under programmed or guided control. Many educational robots use sensors to collect information, controllers to apply instructions and actuators to move or operate parts.
+**What you will learn:** A **robot** is a machine that can carry out actions in the physical world under programmed or guided control. Many educational robots use **sensors** to collect information, **controllers** to apply instructions and **actuators** to move or operate parts. A motor is an actuator that can turn a wheel.
 
 **Do this:**
 
@@ -33,7 +33,7 @@
 
 ## Part 2 – Compare inputs and outputs (about 5 minutes)
 
-A **sensor** measures a condition such as an object's presence. An **actuator** takes an action such as moving a wheel. The **controller** uses instructions to decide an action based on available information.
+A sensor detects or measures a condition such as an object’s presence. An **actuator** takes an action such as moving a wheel. The **controller** uses instructions to decide an action based on available information.
 
 **Do this:**
 
@@ -73,11 +73,17 @@ In a fictional educational model that sorts colored paper shapes, the robot read
 
 ## Part 4 – Move on a paper grid (about 5 minutes)
 
-In a 4-column by 3-row paper grid, columns are numbered 1 to 4 left to right and rows 1 to 3 bottom to top. Right increases the column by 1; Up increases the row by 1. Start at (1,1).
+In a 4-column by 3-row paper grid, columns are numbered 1 to 4 left to right and rows 1 to 3 bottom to top. A position (column, row) names a square. Right increases column by 1; Up increases row by 1. Moves that stay within columns 1–4 and rows 1–3 are legal. Start at (1,1).
 
 **Do this:**
 
-1. Trace the location after each instruction.
+1. Use the printed grid to trace the route. Draw a path from Start, then write the position (column, row) after each instruction.
+
+   | Row | Col 1 | Col 2 | Col 3 | Col 4 |
+   | --- | --- | --- | --- | --- |
+   | 3 | _____ | _____ | _____ | _____ |
+   | 2 | _____ | _____ | _____ | _____ |
+   | 1 | Start | _____ | _____ | _____ |
 
    | Instruction | Position (column,row) |
    | --- | --- |
@@ -98,7 +104,7 @@ A classroom robotics model can collect an input, apply a decision, display a res
 
 **Do this:**
 
-1. Draw a feedback diagram for the Part 3 paper-shape model. Include color reading, rule, displayed result and next reading. Add a test case for Blue and one for Unknown, labeling their expected results.
+1. Draw a repeated cycle for the Part 3 paper-shape model: color reading → rule → displayed result → next reading. A display can inform a human before selecting the next shape. Write the expected result for Blue and Unknown as two separate test cases.
 
    ```
    +-------------------------------------------+
@@ -107,6 +113,10 @@ A classroom robotics model can collect an input, apply a decision, display a res
    |                                           |
    +-------------------------------------------+
    ```
+
+   Blue test: _________________________
+
+   Unknown test: _________________________
 
 ---
 

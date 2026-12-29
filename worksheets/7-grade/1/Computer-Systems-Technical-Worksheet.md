@@ -35,11 +35,11 @@
 
 ## Part 2 – Map a component (about 5 minutes)
 
-The CPU executes instructions, RAM keeps data being used, storage retains saved data and input/output devices communicate with the user.
+The central processing unit (CPU) executes instructions. Random-access memory (RAM) keeps data being used; storage retains saved data. Input devices send data to the system; output devices such as a display present results.
 
 **Do this:**
 
-1. Match each need to one component.
+1. Use Storage, RAM, CPU and Display, once each.
 
    | Need | Component |
    | --- | --- |
@@ -52,7 +52,7 @@ The CPU executes instructions, RAM keeps data being used, storage retains saved 
 
 ## Part 3 – Trace information (about 5 minutes)
 
-A spreadsheet receives values, the CPU executes calculations from software, working data is placed in memory, and the display shows results.
+In a spreadsheet, a user types numbers, a program instructs the CPU to calculate using data in RAM, and the display shows the result. Saving writes the document to storage.
 
 **Do this:**
 
@@ -75,7 +75,7 @@ A fault in one component can appear as a problem in another. If a monitor is off
 
 1. Circle the first useful check if a display is dark: Verify the display has power · Assume all files are erased.
 
-2. Discuss or reflect: why should you not conclude that a CPU is broken from one symptom?
+2. Explain why a dark screen alone does not prove the CPU is broken.
 
    _________________________
 
@@ -83,11 +83,11 @@ A fault in one component can appear as a problem in another. If a monitor is off
 
 ## Part 5 – Create a model (about 5 minutes)
 
-A system model uses connected blocks to show dependencies. A printed document depends on a file, processing and a printer.
+A system model uses arrows between labeled blocks to show data or commands. A printed document depends on a saved file, processing and a printer.
 
 **Do this:**
 
-1. Draw a system diagram for printing a document; include storage, CPU/program, display and printer.
+1. Draw a diagram tracing a saved document from storage through the program and CPU to the printer. Include the user print command and the display preview. Label each arrow.
 
    ```
    +-------------------------------------------+
@@ -97,7 +97,7 @@ A system model uses connected blocks to show dependencies. A printed document de
    +-------------------------------------------+
    ```
 
-2. Write one possible test if printing fails.
+2. Write one safe, visible status check if printing fails. Do not open equipment.
 
    _________________________
 

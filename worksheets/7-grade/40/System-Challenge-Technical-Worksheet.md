@@ -88,7 +88,7 @@ In a different fictional batch, five return records arrive. Three are Recorded a
 
 ## Part 5 – Design a reliable system (about 5 minutes)
 
-A system diagram can include a validation check, review path, correction and confirmation. Each corrected record should update the existing record, not create a second return. Authorized staff should be able to review uncertain details.
+A system diagram can include a validation check, review path, correction and confirmation. Each corrected record should update the existing record, not create a second return. For example, identify the record by a unique return code before changing its status. Authorized staff should be able to review uncertain details.
 
 **Do this:**
 

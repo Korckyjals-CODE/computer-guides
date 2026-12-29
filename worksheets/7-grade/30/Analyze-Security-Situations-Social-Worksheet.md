@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **security situation** can involve uncertainty and people with different needs. A careful response should separate observations from assumptions, protect privacy and avoid treating every unexpected event as evidence of wrongdoing.
+**What you will learn:** A **security situation** involves a possible or confirmed problem with information, devices or accounts. It can involve uncertainty and people with different needs. A careful response should separate observations from assumptions, protect privacy and avoid treating every unexpected event as evidence of wrongdoing.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Consider different perspectives (about 5 minutes)
 
-A fictional shared class folder becomes unavailable. Students need it for assignments; staff need to investigate; the person managing permissions must protect access. Each group may need different information.
+A fictional shared class folder becomes unavailable. Students need it for assignments; staff need to investigate; the authorized support staff must check permissions and protect access. Each group may need different information.
 
 **Do this:**
 
@@ -65,7 +65,7 @@ Public accusations may increase harm and discourage reporting. Privately describ
 
 ## Part 4 – Respect privacy during review (about 5 minutes)
 
-A useful incident report may include a time, the affected resource and what was observed. It does not need unrelated personal records or a student's private home details. Authorized people should review information relevant to the concern.
+A useful report about a possible or confirmed security incident may include a time, the affected resource and what was observed. It does not need unrelated personal records or a student's private home details. Authorized people should review information relevant to the concern.
 
 **Do this:**
 
@@ -79,11 +79,11 @@ A useful incident report may include a time, the affected resource and what was 
 
 ## Part 5 – Recommend a fair resolution (about 5 minutes)
 
-A fair resolution process lets people report problems, checks evidence, informs users of confirmed changes and gives them a way to raise unresolved concerns. It should support recovery rather than blame people for uncertain evidence.
+A fair resolution process lets people report problems, checks evidence, informs affected users of confirmed facts and any approved changes and gives them a way to raise unresolved concerns. It should support recovery rather than blame people for uncertain evidence.
 
 **Do this:**
 
-1. Draw a four-stage incident communication plan for the fictional study folder: report facts, authorized review, neutral update and follow-up. Add one privacy safeguard and one action to help affected users.
+1. Draw a four-stage communication plan for the fictional inaccessible study folder: report facts, authorized review, neutral update and follow-up. Keep the report private, give only verified facts in the general update, and suggest an approved alternate way to obtain the resource. Add one privacy safeguard and one action to help affected users.
 
    ```
    +-------------------------------------------+

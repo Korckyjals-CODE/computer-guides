@@ -41,7 +41,7 @@ Collecting facts and preparing a blank layout are independent: either can begin 
 
 **Do this:**
 
-1. Write the direct prerequisite task(s), or None if the task can begin independently.
+1. Write the **direct prerequisite task(s)** (tasks that must finish first), or None if the task can begin independently.
 
    | Task | Direct prerequisite task(s) |
    | --- | --- |
@@ -54,7 +54,7 @@ Collecting facts and preparing a blank layout are independent: either can begin 
 
 ## Part 3 – Calculate elapsed time (about 5 minutes)
 
-Collect facts takes 6 minutes, blank layout takes 5, combine takes 4 and verify takes 3. In Plan A all tasks happen in sequence. In Plan B, two available people begin facts and layout together; combine starts when both finish.
+Collect facts takes 6 minutes, blank layout takes 5, combine takes 4 and verify takes 3. In Plan A all tasks happen in sequence. In Plan B, two available people begin facts and layout together; combine starts when both finish. With simultaneous tasks, elapsed time is the longer duration: tasks of 2 and 4 minutes finish together by minute 4.
 
 **Do this:**
 
@@ -92,7 +92,7 @@ A deadline is 14 minutes. Plan B requires two available people during the first 
 
 ## Part 5 – Create a testable plan (about 5 minutes)
 
-A workflow diagram can show which tasks occur together, where their results join and when verification happens. A complex challenge may have uncertainty about task duration or resources, so a plan can include a contingency.
+A workflow diagram can show which tasks occur together, where their results join and when verification happens. A complex challenge may have uncertainty about task duration or resources, so a plan can include a **contingency** (an alternative if the original plan cannot work).
 
 **Do this:**
 

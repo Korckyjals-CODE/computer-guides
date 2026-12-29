@@ -51,7 +51,7 @@ A document cannot print. Possible causes include no paper, a paused print queue 
 
 ## Part 3 – Change one factor (about 5 minutes)
 
-A **controlled test** changes one thing at a time. If a device works afterward, the changed factor may be relevant, but repeat the test or gather evidence before concluding.
+A controlled check examines one possible cause at a time. A controlled change changes just one factor, with permission, so that evidence can be compared. If a device then works, the change may be relevant, but gather more evidence before concluding.
 
 **Do this:**
 
@@ -73,19 +73,19 @@ Some troubleshooting requires authorized staff. Do not open equipment, alter sch
 
 1. Circle the appropriate response: Ask support when a protected setting needs changing · Bypass settings.
 
-2. Discuss or reflect: why can changing many settings make a diagnosis harder?
+2. Explain why changing several settings together makes the cause harder to identify.
 
    _________________________
 
 ---
 
-## Part 5 – Create a test log (about 5 minutes)
+## Part 5 – Plan a test and verify (about 5 minutes)
 
-A useful log records observation, hypothesis, safe test, expected result, actual result and next action.
+A troubleshooting plan records observations and possible causes, chooses a safe check, and asks authorized support if it fails. If a document will not save, check the displayed message or available storage, without deleting files or changing protected settings.
 
 **Do this:**
 
-1. Draw a troubleshooting decision chart for a fictional document that fails to save; include an escalation point.
+1. Draw a decision chart for a fictional document that fails to save. Check the displayed message; if the cause is not clear, report it to authorized support. Show how to check whether saving now works.
 
    ```
    +-------------------------------------------+
@@ -107,9 +107,9 @@ Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can distinguish symptom and cause.
 - [ ] I can plan a safe test.
-- [ ] I can change one factor at a time.
+- [ ] I can explain why one factor should be checked at a time.
 - [ ] I can record expected results.
-- [ ] I can verify a fix.
+- [ ] I can propose a way to verify a fix.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.
 

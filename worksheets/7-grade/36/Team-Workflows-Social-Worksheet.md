@@ -67,7 +67,7 @@ A team plans to edit a shared file after school. One fictional member cannot con
 
 ## Part 4 – Communicate at a handoff (about 5 minutes)
 
-A useful handoff shares the task status and specific next steps, rather than vague criticism. Respectful language helps the next person act on the information.
+A **handoff** passes work or information to the next person. A useful handoff shares the task status and specific next steps, rather than vague criticism. Respectful language helps the next person act on the information.
 
 **Do this:**
 

@@ -39,7 +39,22 @@
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
       @page { size: letter; margin: 0.5in; }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:22px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:42%}td:has(.fill-line) .fill-line{min-height:22px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}table{font-size:13px;table-layout:auto}th,td{padding:3px;overflow-wrap:normal;word-break:normal}th{min-width:42px}td:has(.fill-line){min-width:40px}}
+</style>
 </head>
 <body>
 
@@ -64,7 +79,7 @@
 
 <div class="part">
 <h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2>
-<p><strong>What you will learn:</strong> <strong>Data organization</strong> is arranging data so it is accurate, easy to find, and ready to use. Key ideas: <strong>categories</strong>, <strong>consistent formats</strong>, <strong>naming rules</strong>, and <strong>metadata</strong> (data about data).</p>
+<p><strong>What you will learn:</strong> <strong>Data organization</strong> is arranging data so it is easier to find, check, and use. Key ideas: <strong>categories</strong>, <strong>consistent formats</strong>, <strong>naming rules</strong>, and <strong>metadata</strong> (data about data).</p>
 <p><strong>Do this:</strong></p>
 <ol>
 <li><strong>Name</strong> one set of data you would like to organize, such as music or contacts.<br><span class="fill-line"></span></li>
@@ -87,13 +102,13 @@
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Metadata <span class="time">(about 5 minutes)</span></h2>
 <p><strong>Metadata</strong> describes a file: author, date, size, and type. It helps you search and sort.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> A photo's metadata shows the date and place it was taken.</div>
+<div class="scenario-box"><strong>Real-life scenario:</strong> A photo’s metadata may include its capture date and location. Check authorization before sharing location details.</div>
 <p><strong>Critical thinking:</strong> How can metadata help find a file?</p>
 <p><span class="fill-line"></span></p>
-<p><strong>Word bank:</strong> <em>Author</em> · <em>Date</em> · <em>Size</em> · <em>Type</em></p>
+<p><strong>Word bank:</strong> <em>Author</em> · <em>Date</em> · <em>Size</em></p>
 <p><strong>Do this:</strong> Write the metadata that matches.</p>
 <table>
 <thead><tr><th>Question</th><th>Metadata</th></tr></thead>
@@ -107,21 +122,21 @@
 <div class="part">
 <h2>Part 4 – Cleaning data <span class="time">(about 5 minutes)</span></h2>
 <p>Check possible <strong>duplicates</strong>, fix verified <strong>errors</strong>, and flag <strong>missing</strong> values. Fill them only with confirmed information.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> A contact list has two entries for the same person and one with no number.</div>
+<div class="scenario-box"><strong>Real-life scenario:</strong> A fictional library list has two entries with the same book code and one missing return status. Verify before merging duplicates or changing a status.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> What would you do first?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong></p>
 <ol>
-<li><strong>Write</strong> two steps to clean a list.<br><span class="fill-line"></span></li>
-<li><strong>Circle</strong> the cleaner list: No duplicates · Many duplicates</li>
+<li><strong>Write</strong> two steps to clean a list.<br><span class="fill-line"></span><span class="fill-line"></span></li>
+<li><strong>Circle</strong> the better goal: Verified duplicates removed · Entries deleted without checking</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – Data plan <span class="time">(about 5 minutes)</span></h2>
 <p>Organized data uses clear categories and consistent records so information can be found and compared.</p>
-<p><strong>Do this:</strong> Draw a table that organizes ten contacts with four columns.</p>
+<p><strong>Do this:</strong> Draw a fictional book inventory table with four columns (Book code, Title, Category, Return date) and four made-up records. Use YYYY-MM-DD dates. Do not write private details.</p>
 <div class="sketch-box"></div>
-<p>Write one naming rule you would use.</p>
+<p>Write one consistent code-naming rule you would use.</p>
 <p><span class="fill-line"></span></p>
 </div>
 <div class="part checklist-wrapper">
@@ -131,7 +146,7 @@
 <li>□ I can group data into <strong>categories</strong>.</li>
 <li>□ I use consistent <strong>formats</strong>.</li>
 <li>□ I know what <strong>metadata</strong> is.</li>
-<li>□ I can <strong>clean</strong> data.</li>
+<li>□ I can describe safe steps to <strong>clean</strong> data.</li>
 <li>□ I plan how to organize data.</li>
 </ul>
 <p>When all boxes are checked, you have reviewed the main ideas from this worksheet.</p>

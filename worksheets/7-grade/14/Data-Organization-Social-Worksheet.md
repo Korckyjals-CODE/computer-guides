@@ -1,12 +1,12 @@
 # Data Organization: Social Worksheet
 
-**Grade 7 · Worksheet · About 25 minutes**  
+**Grade 7 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -35,7 +35,7 @@
 
 ## Part 2 – Privacy (about 5 minutes)
 
-Some data, like addresses and grades, is **private**. Only the right people should see it.
+Some data, like addresses and grades, is **private**. Only authorized people should see it; even non-sensitive details should be shared only for an approved purpose.
 
 **Real-life scenario:** A teacher leaves a grade list open on a shared screen.
 
@@ -48,15 +48,15 @@ _________________________________________
 | Data | Protect or share? |
 |---|---|
 | Home address | Protect · Share |
-| Class schedule on a public board | Protect · Share |
+| Approved school event schedule with no personal details | Protect · Share |
 | Grades of one student | Protect · Share |
-| Favorite color shared by choice | Protect · Share |
+| Generic opening hours approved for public notice | Protect · Share |
 
 ---
 
 ## Part 3 – Accuracy (about 5 minutes)
 
-Wrong data can hurt people, for example a misspelled name on a certificate.
+**Accuracy** means records match verified facts. Wrong data can hurt people, for example a misspelled name on a certificate. Ask authorized staff to correct it after checking the source.
 
 **Real-life scenario:** A student's name is wrong on the award list.
 
@@ -78,7 +78,7 @@ _________________________________________
 
 ## Part 4 – Shared responsibility (about 5 minutes)
 
-Everyone who handles data must follow rules and ask before sharing.
+Everyone who handles data must follow school rules. Ask the responsible adult about permission and share only with authorized people.
 
 **Real-life scenario:** Two students copy a classmate's data without asking.
 
@@ -92,7 +92,7 @@ _________________________________________
 
    _________________________
 
-2. **Circle** the responsible choice: Ask permission · Copy quietly
+2. **Circle** the responsible choice: Ask the responsible adult · Copy quietly
 
 ---
 
@@ -100,10 +100,13 @@ _________________________________________
 
 Consistent data categories reduce confusion, but they should not erase important differences between people.
 
-**Do this:** Draw a lock and a table to show data kept safe.
+**Do this:** Sketch two parts of a fictional club data system: an approved public event table and a restricted list of participants. Use column headings only and show who can view each. Do not include real names.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write why privacy matters.
@@ -118,8 +121,8 @@ _________________________
 
 - [ ] I know which data is **private**.
 - [ ] I check **accuracy**.
-- [ ] I **ask** before sharing.
-- [ ] I correct **errors**.
+- [ ] I can choose to **ask** the responsible adult before sharing.
+- [ ] I can describe a safe way to correct **errors**.
 - [ ] I respect **others' data**.
 
 When all boxes are checked, you have reviewed the main ideas from this worksheet.

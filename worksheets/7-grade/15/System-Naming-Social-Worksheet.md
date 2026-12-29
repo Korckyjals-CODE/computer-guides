@@ -1,12 +1,12 @@
 # System Naming: Social Worksheet
 
-**Grade 7 · Worksheet · About 25 minutes**  
+**Grade 7 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -35,22 +35,22 @@
 
 ## Part 2 – Usernames and privacy (about 5 minutes)
 
-A username with your full name and birth year can help a stranger guess your password or find you.
+A public username with your full name and birth year may reveal identity or age. Never base passwords on personal details; use school-assigned names where required.
 
-**Real-life scenario:** A student uses “JuanPerez2012” for every site.
+**Real-life scenario:** A fictional example uses a full name and birth year across public sites; it may link the same person’s activity.
 
 **Discuss with a partner or reflect in writing:** What risk does this create?
 
 _________________________________________
 
-**Do this:** Circle **Safer** or **Riskier**.
+**Do this:** Assume the following invented labels are public usernames. Circle **Safer** or **Riskier** for personal information exposure, not password strength.
 
 | Username | Safer? |
 |---|---|
 | BlueFalcon | Safer · Riskier |
-| Maria-Lopez-2011 | Safer · Riskier |
-| Coder_77 | Safer · Riskier |
-| MyPhone0000 | Safer · Riskier |
+| FullName-BirthYear | Safer · Riskier |
+| PaperComet | Safer · Riskier |
+| PhoneNumber-RealDigits | Safer · Riskier |
 
 ---
 
@@ -78,7 +78,7 @@ _________________________________________
 
 ## Part 4 – Inclusive naming (about 5 minutes)
 
-Systems should allow names with accents, ñ and other languages. If not, people feel excluded.
+Human display names should support accents, ñ and other writing systems. Technical account identifiers may have separate character rules. If not, people feel excluded.
 
 **Real-life scenario:** A form rejects the name “Núñez” because of the ñ.
 
@@ -103,7 +103,10 @@ Names in a system should be useful without exposing sensitive personal details o
 **Do this:** Draw a poster with three tips for choosing safe, respectful names.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Choose the most important tip.

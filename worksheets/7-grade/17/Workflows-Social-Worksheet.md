@@ -1,12 +1,12 @@
 # Workflows: Social Worksheet
 
-**Grade 7 · Worksheet · About 25 minutes**  
+**Grade 7 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Every workflow includes **people**. Clear roles, honest communication, and respect help workflows run well and keep workers treated fairly.
+**What you will learn:** A **workflow** is a series of steps; many workflows include **people**. Clear roles, honest communication, and respect help workflows run well and keep workers treated fairly.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Roles and responsibility (about 5 minutes)
 
-Each person in a workflow has a **role**. When a step is missed, others are affected. Accountability means owning your part.
+Each person in a workflow has a **role**. When a step is missed, others are affected. **Accountability** means accepting responsibility for your part, including reporting delays.
 
 **Real-life scenario:** A student forgets to send their part and the group cannot finish.
 
@@ -57,7 +57,7 @@ _________________________________________
 
 A **handoff** is passing work to the next person. Clear notes avoid mistakes and frustration.
 
-**Real-life scenario:** A student passes unfinished work with no notes.
+**Real-life scenario:** A student passes an unfinished digital report with no notes.
 
 **Critical thinking:** What could go wrong?
 
@@ -79,7 +79,7 @@ _________________________________________
 
 Workflows should not overload one person. Fair sharing of work protects well-being.
 
-**Real-life scenario:** One student has ten tasks and others have two.
+**Real-life scenario:** One student has ten similar-sized tasks and each of two other members has two. Everyone has agreed to similar work time.
 
 **Discuss with a partner or reflect in writing:** What should the team change?
 
@@ -99,10 +99,13 @@ _________________________________________
 
 A respectful workflow credits people for their work.
 
-**Do this:** Draw a workflow where each person is credited.
+**Do this:** Draw a four-step fictional digital project workflow using invented role labels. Include a handoff note with status and next action; credit each contribution.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Write one rule for respectful teamwork.
@@ -116,7 +119,7 @@ _________________________
 **Checklist.** Put a ✓ in the box when it is true for you.
 
 - [ ] I know each person has a **role**.
-- [ ] I take **responsibility** for my step.
+- [ ] I can identify actions that show **responsibility**.
 - [ ] I can give clear **handoffs**.
 - [ ] I think about a **fair** workload.
 - [ ] I can credit teammates.

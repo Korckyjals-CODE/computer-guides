@@ -21,13 +21,13 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** **Component interaction** is how parts exchange instructions and data. Input devices send information, software coordinates actions, the CPU works with memory and storage, and output devices receive results.
+**What you will learn:** **Component interaction** is how parts exchange instructions and data. Input devices send information, software coordinates actions, the CPU works with RAM (memory holding active data) and storage, and output devices receive results.
 
 **Do this:**
 
 1. Circle a data path: Keyboard → system · Paper clip → CPU.
 
-2. Name a component used for working data.
+2. Name the component that holds working data.
 
    _________________________
 
@@ -52,11 +52,11 @@ A program asks the operating system to save data. Working data in memory is sent
 
 ## Part 3 – Coordinate interfaces (about 5 minutes)
 
-A **driver** is software that lets the operating system communicate with a particular device. When moving a pointer, the mouse sends signals; the driver and system interpret them.
+A **driver** is software that lets the operating system communicate with a particular device. When moving a pointer, the mouse sends signals; the driver helps the system interpret them, and the display presents the pointer.
 
 **Do this:**
 
-1. Identify the driver or device role.
+1. Label each Mouse, Driver or Display, once each.
 
    | Step | Component or software |
    | --- | --- |
@@ -74,7 +74,7 @@ A printer that does not print may have no paper, a disconnected link, a paused j
 
 1. Circle the useful first check: Verify printer status · Assume CPU failure.
 
-2. Discuss or reflect: why should you test one possible cause at a time?
+2. Explain why checking just one possible cause at a time helps isolate the problem.
 
    _________________________
 
@@ -82,7 +82,7 @@ A printer that does not print may have no paper, a disconnected link, a paused j
 
 ## Part 5 – Model a component path (about 5 minutes)
 
-A useful model separates user command, software, hardware and result. It can help track where an operation stops.
+A useful model separates user command, software, hardware and result. For example, a scanner captures a picture through its driver into a scanning program, shows a preview, and saves to storage when requested.
 
 **Do this:**
 
@@ -96,7 +96,7 @@ A useful model separates user command, software, hardware and result. It can hel
    +-------------------------------------------+
    ```
 
-2. Write one test to distinguish capture and save problems.
+2. Write one safe check of the preview and saved file to distinguish capture and save problems.
 
    _________________________
 

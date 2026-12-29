@@ -33,11 +33,13 @@
 
 ## Part 2 – Trace access (about 5 minutes)
 
-A fictional workshop admits registered people. If registered, it checks whether a space is available. Otherwise it offers registration help.
+A fictional workshop checks registration first. If registered, it checks whether a place is free: admit if free, otherwise offer a waiting list. If not registered, offer registration help.
 
 **Do this:**
 
 1. Trace registered+space, registered+no space and not registered. Write a fair next step for each.
+
+   _________________________
 
    _________________________
 
@@ -65,7 +67,7 @@ A review path should avoid asking for unnecessary private information. Clear cri
 
 **Do this:**
 
-1. Propose one necessary fact and one unnecessary private fact for review of a scheduling exception.
+1. A registered participant requests a different session because the assigned time conflicts. Propose one necessary fact (about the requested schedule) and one unnecessary private fact for review.
 
    _________________________
 

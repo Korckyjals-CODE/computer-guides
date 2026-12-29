@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** In **machine learning**, patterns learned from examples can affect predictions about new cases. The quality and coverage of the examples matter. A model may perform well on one group of examples but less well on another.
+**What you will learn:** In **machine learning**, a computer uses example data to fit a **model** (a learned pattern or rule for making predictions). Predictions about new cases can be wrong when the examples are incomplete. The quality and coverage of the examples matter. A model may perform well on one group of examples but less well on another.
 
 **Do this:**
 
@@ -33,7 +33,7 @@
 
 ## Part 2 – Consider representation (about 5 minutes)
 
-A fictional classroom image classifier identifies illustrated leaves as Small or Large. Training examples include only smooth-edged leaves; the intended activity includes smooth and jagged leaves. A **representative dataset** includes relevant varieties of the intended examples.
+A fictional classroom **image classifier** assigns drawings of leaves the category Small or Large. **Training examples** teach the model the expected categories. Here, they include only smooth-edged leaves, although the intended activity includes smooth and jagged leaves of both sizes. A **representative dataset** includes relevant varieties of the intended examples.
 
 **Do this:**
 
@@ -47,7 +47,7 @@ A fictional classroom image classifier identifies illustrated leaves as Small or
 
 ## Part 3 – Evaluate separately (about 5 minutes)
 
-If students inspect a model only on examples used to fit it, they may not learn how it handles unfamiliar examples. An independent test with relevant examples offers more useful evidence of performance.
+If students inspect a model only on examples used to fit it, they may not learn how it handles unfamiliar examples. An **independent test** uses new relevant examples not used to fit or adjust the model, offering more useful evidence of performance.
 
 **Do this:**
 
@@ -61,11 +61,11 @@ If students inspect a model only on examples used to fit it, they may not learn 
 
 ## Part 4 – Handle errors fairly (about 5 minutes)
 
-When a model assigns the wrong label, focus on the conditions, dataset and model limits, not on blaming the person who tried it. People should have a way to report and correct possible errors.
+When a model assigns the wrong **label** (category), check the drawing, its expected label, the example set and the model’s limits instead of blaming the person who tried it. People should have a way to report and correct possible errors.
 
 **Do this:**
 
-1. A fictional leaf drawing with a jagged edge is labeled incorrectly by the classifier. Propose two ways to investigate the error using the example and test record rather than personal information.
+1. A fictional small leaf drawing with a jagged edge is labeled Large by the classifier. Propose two ways to investigate the error using the example and test record rather than personal information.
 
    _________________________
 
@@ -79,7 +79,7 @@ Responsible evaluation explains the intended target, how examples were selected,
 
 **Do this:**
 
-1. Draw a four-step review for an original plant-drawing classifier: gather varied examples, separate training and testing, compare outcomes, and report limitations. Add one rule that protects privacy or makes the test inclusive.
+1. Draw a four-step review for the leaf classifier: gather small and large smooth/jagged leaf drawings with labels; separate training and testing examples; compare predictions with expected labels for both edge types; report mistakes and limits. Use only invented drawings; add one more rule that protects privacy or makes the test inclusive.
 
    ```
    +-------------------------------------------+

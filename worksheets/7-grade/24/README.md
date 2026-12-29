@@ -7,8 +7,8 @@
 ### Technical
 - I can identify components of an audio system.
 - I can trace an audio signal through a system.
-- I can explain analog and digital conversion.
-- I can distinguish gain from clipping.
+- I can place the two conversion stages in an audio path.
+- I can distinguish gain from clipping and mono from stereo.
 - I can diagnose a simple audio-system problem.
 
 ### Social

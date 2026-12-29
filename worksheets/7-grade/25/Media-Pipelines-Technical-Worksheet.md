@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **media pipeline** is a sequence of stages that capture or create frames, organize or edit them, encode them, deliver the file and play it back. Each stage has a purpose and may change the data.
+**What you will learn:** A **media pipeline** is a sequence of stages that capture or create **frames** (individual pictures), organize or edit them, encode them (represent them as data), deliver the file and play it back. Each stage has a purpose and may change the data.
 
 **Do this:**
 
@@ -33,7 +33,7 @@
 
 ## Part 2 – Calculate frame counts (about 5 minutes)
 
-Frame rate tells how many frames are displayed each second. Total frames = frame rate × duration in seconds for a constant-rate clip.
+**Frame rate** (fps, frames per second) tells how many frames are displayed each second. Total frames = frame rate × duration in seconds for a constant-rate clip. Example: 5 fps for 3 seconds means 15 frames.
 
 **Do this:**
 
@@ -52,7 +52,7 @@ Frame rate tells how many frames are displayed each second. Total frames = frame
 
 ## Part 3 – Editing and encoding (about 5 minutes)
 
-Editing changes the arrangement or contents of media. Encoding represents the resulting frames in a chosen format or compression method. Exporting an edited sequence often involves encoding its final frames.
+Editing changes the arrangement or contents of media. **Encoding** represents resulting frames as data according to a format. A **codec** is a method or software used to encode and decode the data, often compressing it. **Exporting** makes a playable output file from the edited sequence, often encoding its final frames.
 
 **Do this:**
 
@@ -72,11 +72,13 @@ Checking outputs after individual stages helps locate problems. If a saved sourc
 
 **Do this:**
 
-1. A fictional clip should contain 30 frames shown at 10 fps but the exported version runs at 5 fps with the same 30 frames. Calculate intended and exported duration, then name the stage to inspect.
+1. Duration = total frames ÷ frame rate for a constant-rate clip. A fictional clip should contain 30 frames shown at 10 fps but the exported version runs at 5 fps with the same 30 frames. Calculate intended duration and exported duration in seconds, then name the stage and setting to inspect.
 
-   _________________________
+   Intended duration: _________________________
 
-   _________________________
+   Exported duration: _________________________
+
+   Stage and setting: _________________________
 
 ---
 
@@ -86,7 +88,7 @@ A pipeline can preserve originals and verify data at certain boundaries. Watch f
 
 **Do this:**
 
-1. Draw a five-stage pipeline for a silent paper-cutout animation: capture, edit, encode, store or deliver, play back. Place a frame-count check after editing and a playback/timing test after encoding. Mark where the original is saved separately.
+1. Draw a five-stage pipeline for a silent paper-cutout animation: capture, edit, encode, store or deliver, play back. Use the intended 30 frames at 10 fps from Part 4 and label the expected duration. Place a frame-count check after editing and a playback/timing test after encoding. Mark where the original is saved separately.
 
    ```
    +-------------------------------------------+

@@ -25,7 +25,7 @@
 
 **Do this:**
 
-1. A fictional class folder no longer shows a project's name. Write one observed fact and one possible explanation that still needs verification.
+1. A fictional class folder no longer shows a project file you expected to see. Write one observed fact and one possible explanation that still needs verification.
 
    _________________________
 
@@ -39,7 +39,7 @@ An **asset** is something that has value and needs protection, such as a device,
 
 **Do this:**
 
-1. Identify the most directly affected goal.
+1. Write Confidentiality, Integrity or Availability for the most directly affected goal in each case.
 
    | Observed situation | Confidentiality, integrity or availability |
    | --- | --- |
@@ -51,7 +51,7 @@ An **asset** is something that has value and needs protection, such as a device,
 
 ## Part 3 – Prioritize estimated risks (about 5 minutes)
 
-**Likelihood** ratings estimate how likely an event is; **impact** ratings estimate how serious its consequence would be. These ratings help organize a response. In this paper model both use integers from 1 to 4, where larger means higher. Priority = likelihood rating × impact rating. These fictional ratings are judgments, not measured probabilities.
+**Likelihood** ratings estimate how likely an event is; **impact** ratings estimate how serious its consequence would be. These ratings help organize a response. In this paper model both use integers from 1 to 4, where larger means higher. **Priority score** = likelihood rating × impact rating. Example: likelihood 3 and impact 3 gives 9. These fictional ratings are judgments, not measured probabilities.
 
 **Do this:**
 
@@ -63,7 +63,7 @@ An **asset** is something that has value and needs protection, such as a device,
    | Repeated access errors | 3 | 2 | _____ |
    | Unverified low-impact alert | 2 | 1 | _____ |
 
-2. Name the highest-priority concern under the stated rule and explain one limitation of the ratings.
+2. Name the highest-priority concern under the model. Explain one limitation of these estimated ratings.
 
    _________________________
 
@@ -71,15 +71,17 @@ An **asset** is something that has value and needs protection, such as a device,
 
 ## Part 4 – Choose a proportionate response (about 5 minutes)
 
-An error message does not establish an attack. A helpful initial response is to preserve necessary information, avoid unnecessary changes and seek the appropriate support. If a file is missing, authorized staff can check ordinary causes and available backups.
+An error message does not establish an attack. A helpful initial response is to preserve necessary information, avoid unnecessary changes and seek the appropriate support. If a file is missing, authorized staff can check the approved folder location, version history or ordinary move/rename causes, and verify that an appropriate backup is available. Avoid changing or restoring files before support confirms the problem.
 
 **Do this:**
 
-1. A fictional user reports a missing document. Choose one appropriate step to establish whether it was moved, and another to prepare for verified loss. Explain why guessing the cause is unreliable.
+1. A fictional user reports a missing document. Name one check authorized support could perform to see whether the document was moved, one preparation for verified loss and one reason not to guess the cause.
 
-   _________________________
+   Check for move: _________________________
 
-   _________________________
+   Prepare for verified loss: _________________________
+
+   Why not guess: _________________________
 
 ---
 
@@ -89,7 +91,7 @@ An evidence-based review records the observation, identifies what may be affecte
 
 **Do this:**
 
-1. Draw a review flow for an unexplained classroom file issue: observation, resource and consequence, authorized check, protective response and verification. Include one branch for unresolved uncertainty.
+1. Draw a review flow for the missing class project file: record observation and possible consequence → ask authorized support to check → decision: loss verified? If Yes, support prepares approved recovery and verifies it. If No or still uncertain, keep files unchanged, report observations privately and await further authorized review. Label both branches.
 
    ```
    +-------------------------------------------+

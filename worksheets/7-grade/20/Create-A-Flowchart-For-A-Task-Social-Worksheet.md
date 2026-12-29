@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A flowchart can guide how people make decisions. A **rule** is a stated condition, but it may need evidence and a review path.
+**What you will learn:** A **flowchart** is a diagram of steps and decisions using boxes, diamond-shaped questions and arrows. It can guide how people make decisions. A **rule** states a condition and the action or outcome it leads to. A **stakeholder** is a person affected by a decision. Fair decisions may need evidence and a review path.
 
 **Do this:**
 
@@ -37,7 +37,7 @@
 
 ## Part 2 – Avoid assumptions (about 5 minutes)
 
-A missing record does not prove a person failed to return a tool. A fair process checks before making a consequence.
+A missing record does not prove a person failed to return a tool. A fair process checks records before deciding what happened.
 
 **Do this:**
 
@@ -69,7 +69,7 @@ A help path lets users ask questions. A public flowchart should not contain real
 
 ## Part 4 – Test impact (about 5 minutes)
 
-Run fictional examples through this rule: if the request is valid and the tool is available, approve; if unavailable, wait; if unclear, review. Similar cases should receive the same treatment unless an adjustment is needed.
+Run fictional examples through this rule: if the request is unclear or invalid, send it to staff for review first; otherwise, if the tool is available, approve; if unavailable, wait. In this task a valid request names the tool and agreed return time. Similar cases should receive the same treatment unless an adjustment is needed.
 
 **Do this:**
 
@@ -89,7 +89,7 @@ A useful human process includes understandable criteria, a review step, and a wa
 
 **Do this:**
 
-1. Draw a flowchart for a tool loan request: check availability, offer assistance when needed, review unclear cases, finish.
+1. Draw a flowchart for a tool loan request: check whether the request is clear and valid; review unclear cases with staff; if valid, approve when available or wait; offer assistance when needed; finish.
 
    ```
    +-------------------------------------------+

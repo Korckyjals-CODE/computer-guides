@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **communication system** transfers a **message** from a sender to a receiver through a channel. A channel is the path or medium used, such as a wired connection or a spoken announcement. A receiver obtains the message and may interpret its information.
+**What you will learn:** A **communication system** transfers a **message** from a **sender** (the person or service sending it) to a receiver through a channel. A **channel** is the path or medium used, such as a wired connection or a spoken announcement. A **receiver** obtains the message and may interpret its information.
 
 **Do this:**
 

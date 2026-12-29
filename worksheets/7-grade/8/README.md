@@ -7,7 +7,7 @@
 ### Technical
 - I can define task success.
 - I can choose measurable criteria.
-- I can calculate success and error rates.
+- I can calculate success and failure rates.
 - I can identify test limits.
 - I can organize evaluation results.
 

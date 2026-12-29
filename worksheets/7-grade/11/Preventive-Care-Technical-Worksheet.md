@@ -1,12 +1,12 @@
 # Preventive Care: Technical Worksheet
 
-**Grade 7 · Worksheet · About 25 minutes**  
+**Grade 7 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -41,15 +41,17 @@
 
 **Real-life scenario:** A school laptop cart skips updates for months. Suddenly many devices will not open the learning app on exam week. Another cart updates monthly and keeps a spare charger set ready.
 
-**Discuss with a partner or reflect in writing:** Which cart used more preventive care? What reactive work will the first cart need now?
+**Discuss with a partner or reflect in writing:** Which cart used more preventive care? What could IT check to identify why the first cart cannot open the app?
 
-_________________________________________
+_________________________
+
+_________________________
 
 **Do this:** Label each action **P** (preventive) or **R** (reactive).
 
 | Action | P or R? |
 |--------|---------|
-| Install security updates on a schedule | _____ |
+| Have IT install approved security updates on a schedule | _____ |
 | Replace a hard drive after it fails and files are lost | _____ |
 | Back up project folders every Friday | _____ |
 | Call support only after the printer stops mid-job | _____ |
@@ -58,7 +60,7 @@ _________________________________________
 
 ## Part 3 – Updates, backups, and space (about 5 minutes)
 
-**Updates** patch bugs and security holes. **Backups** keep copies of important files somewhere separate. Watching **storage space** and battery health helps you spot slowdowns early. Ignoring warnings is like ignoring a car's oil light.
+**Updates** may fix bugs and security weaknesses. **Backups** keep copies of important files in approved separate storage. Watching **storage space** and battery health helps you spot slowdowns early. Ignoring warnings is like ignoring a car's oil light.
 
 **Real-life scenario:** Priya sees “storage almost full” for two weeks. She keeps downloading large videos. Then she cannot save her science report the night before it is due.
 
@@ -71,14 +73,14 @@ _________________________________________
 | Tool or habit | What it helps prevent |
 |---------------|------------------------|
 | Software update | _____ |
-| Cloud or USB backup | _____ |
-| Clearing unused large files | _____ |
+| Approved cloud or external-drive backup | _____ |
+| Staff-approved removal of unneeded large files | _____ |
 
 ---
 
 ## Part 4 – Physical and scheduled checks (about 5 minutes)
 
-Dust, loose cables, blocked vents, and frayed cords are physical risks. A **checklist on a calendar** (weekly, monthly) turns care into a routine instead of a scramble.
+Dust, blocked vents and frayed cords are physical risks. Students report damage without touching electrical parts; authorized staff check cables and clean equipment safely. Stop using equipment that sparks, overheats or smells burnt and alert an adult. A **checklist on a calendar** (weekly, monthly) turns care into a routine instead of a scramble.
 
 **Real-life scenario:** A classroom desktop overheats because vents are packed with dust. Students notice it shuts down during long videos. Nobody had a monthly dust-check habit.
 
@@ -86,9 +88,9 @@ Dust, loose cables, blocked vents, and frayed cords are physical risks. A **chec
 
 _________________________________________
 
-**Do this:** Design a mini checklist. Write three preventive checks and how often each should happen.
+**Do this:** Design a mini checklist. Write three preventive checks, who is responsible, and how often each should happen.
 
-| Check | How often? |
+| Check and responsible person | How often? |
 |-------|------------|
 | _____ | _____ |
 | _____ | _____ |
@@ -102,10 +104,13 @@ A preventive plan shows how regular care can reduce avoidable failures.
 
 **Do this:**
 
-1. **Sketch a simple plan** for one device: label Update, Backup, Clean/Check, and Store/Cable care in boxes or a cycle diagram.
+1. **Sketch a simple plan** for one device: label approved Update, Backup, Staff clean/check, and safe Storage/cable reporting in boxes or a cycle diagram.
 
 ```
-(Your sketch)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 2. **Write one sentence** explaining which step you would do first and why.

@@ -39,7 +39,22 @@
       .part, .scenario-box, .sketch-box, .checklist-wrapper { page-break-inside: avoid; break-inside: avoid; }
       .sketch-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
-  </style>
+  @media print {
+ body{font-size:15px;line-height:1.32;padding:0;max-width:100%}
+ h1{font-size:23px;margin:0 0 5px;padding-bottom:3px}
+ h2{font-size:17px;margin:8px 0 4px}
+ .subtitle{margin:0 0 8px}.student-info{margin:7px 0;padding:4px 10px;gap:2px 12px}
+ .student-info .fill-line{min-height:21px}.intro-box{margin:6px 0;padding:5px 10px}
+ .intro-box ul{margin:3px 0;padding-left:16px}
+ p{margin:5px 0}.scenario-box{padding:5px 10px;margin:6px 0}
+ ol{margin:5px 0;padding-left:23px}li{margin:3px 0}.fill-line{min-height:22px}
+ table{margin:6px 0;font-size:14px}th,td{padding:4px 7px}
+ th:last-child,td:last-child{width:42%}td:has(.fill-line) .fill-line{min-height:22px}
+ .sketch-box{min-height:220px}.checklist{margin:7px 0}.checklist li{margin:4px 0}
+ .page-start{break-before:page;page-break-before:always}.footer{margin-top:9px}.closing-block{break-inside:avoid}
+}
+@media screen and (max-width:400px){body{padding:10px}.student-info{grid-template-columns:auto minmax(0,1fr);gap:3px 8px;padding:8px}.student-info span.fill-line{min-width:0}table{font-size:13px;table-layout:auto}th,td{padding:3px;overflow-wrap:normal;word-break:normal}th{min-width:42px}td:has(.fill-line){min-width:40px}}
+</style>
 </head>
 <body>
 
@@ -64,7 +79,7 @@
 
 <div class="part">
 <h2>Part 1 – What you will learn <span class="time">(about 3 minutes)</span></h2>
-<p><strong>What you will learn:</strong> Every workflow includes <strong>people</strong>. Clear roles, honest communication, and respect help workflows run well and keep workers treated fairly.</p>
+<p><strong>What you will learn:</strong> A <strong>workflow</strong> is a series of steps; many workflows include <strong>people</strong>. Clear roles, honest communication, and respect help workflows run well and keep workers treated fairly.</p>
 <p><strong>Do this:</strong></p>
 <ol>
 <li><strong>Write</strong> one job where people work as a team.<br><span class="fill-line"></span></li>
@@ -73,7 +88,7 @@
 </div>
 <div class="part">
 <h2>Part 2 – Roles and responsibility <span class="time">(about 5 minutes)</span></h2>
-<p>Each person in a workflow has a <strong>role</strong>. When a step is missed, others are affected. Accountability means owning your part.</p>
+<p>Each person in a workflow has a <strong>role</strong>. When a step is missed, others are affected. <strong>Accountability</strong> means accepting responsibility for your part, including reporting delays.</p>
 <div class="scenario-box"><strong>Real-life scenario:</strong> A student forgets to send their part and the group cannot finish.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> How does the group feel?</p>
 <p><span class="fill-line"></span></p>
@@ -87,10 +102,10 @@
 </tbody>
 </table>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 3 – Communication and handoffs <span class="time">(about 5 minutes)</span></h2>
 <p>A <strong>handoff</strong> is passing work to the next person. Clear notes avoid mistakes and frustration.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> A student passes unfinished work with no notes.</div>
+<div class="scenario-box"><strong>Real-life scenario:</strong> A student passes an unfinished digital report with no notes.</div>
 <p><strong>Critical thinking:</strong> What could go wrong?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Word bank:</strong> <em>handoff</em> · <em>notes</em> · <em>clear</em></p>
@@ -107,7 +122,7 @@
 <div class="part">
 <h2>Part 4 – Fair workload <span class="time">(about 5 minutes)</span></h2>
 <p>Workflows should not overload one person. Fair sharing of work protects well-being.</p>
-<div class="scenario-box"><strong>Real-life scenario:</strong> One student has ten tasks and others have two.</div>
+<div class="scenario-box"><strong>Real-life scenario:</strong> One student has ten similar-sized tasks and each of two other members has two. Everyone has agreed to similar work time.</div>
 <p><strong>Discuss with a partner or reflect in writing:</strong> What should the team change?</p>
 <p><span class="fill-line"></span></p>
 <p><strong>Do this:</strong></p>
@@ -116,10 +131,10 @@
 <li><strong>Circle</strong> the fair choice: Rebalance tasks · Keep it the same</li>
 </ol>
 </div>
-<div class="part">
+<div class="part page-start">
 <h2>Part 5 – Respectful workflow <span class="time">(about 5 minutes)</span></h2>
 <p>A respectful workflow credits people for their work.</p>
-<p><strong>Do this:</strong> Draw a workflow where each person is credited.</p>
+<p><strong>Do this:</strong> Draw a four-step fictional digital project workflow using invented role labels. Include a handoff note with status and next action; credit each contribution.</p>
 <div class="sketch-box"></div>
 <p>Write one rule for respectful teamwork.</p>
 <p><span class="fill-line"></span></p>
@@ -129,7 +144,7 @@
 <p><strong>Checklist.</strong> Put a ✓ in the box when it is true for you.</p>
 <ul class="checklist">
 <li>□ I know each person has a <strong>role</strong>.</li>
-<li>□ I take <strong>responsibility</strong> for my step.</li>
+<li>□ I can identify actions that show <strong>responsibility</strong>.</li>
 <li>□ I can give clear <strong>handoffs</strong>.</li>
 <li>□ I think about a <strong>fair</strong> workload.</li>
 <li>□ I can credit teammates.</li>

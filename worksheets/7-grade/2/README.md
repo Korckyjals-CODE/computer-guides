@@ -13,7 +13,7 @@
 
 ### Social
 - I can identify how system parts affect users.
-- I can interpret a failure report.
+- I can identify an appropriate response to a symptom.
 - I can respect permissions.
 - I can consider access and reliability.
 - I can plan a support workflow.

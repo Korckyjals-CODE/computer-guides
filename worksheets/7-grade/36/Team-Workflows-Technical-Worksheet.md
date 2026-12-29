@@ -91,7 +91,7 @@ A handoff needs the correct item, a clear status and any relevant instructions. 
 
 ## Part 5 – Design a workflow (about 5 minutes)
 
-A workflow can include parallel tasks if they do not depend on each other's results. For example, preparing a blank layout and gathering event facts may happen together, but entering the final facts requires both outputs.
+A workflow can include **parallel tasks** (tasks that can happen at the same time) if they do not depend on each other's results. For example, preparing a blank layout and gathering event facts may happen together, but entering the final facts requires both outputs.
 
 **Do this:**
 

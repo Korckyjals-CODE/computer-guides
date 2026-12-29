@@ -27,7 +27,7 @@
 
 1. Circle a fair condition for granting access: Has permission · Looks familiar.
 
-2. Name a stakeholder in a shared document system.
+2. Name a stakeholder (a person affected) in a shared document system.
 
    _________________________
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Describe conditions (about 5 minutes)
 
-A shared-file story: if a contributor has edit permission, they can update the draft; otherwise they may request access.
+A shared-file story: if a contributor has edit permission, they may update the draft; otherwise they can request access from the authorized owner. Access is not granted automatically.
 
 **Do this:**
 
@@ -68,11 +68,11 @@ If a file disappears after an edit, there may be a technical problem or human mi
 
 **Do this:**
 
-1. Rewrite “The editor removed it on purpose” as an evidence-based observation.
+1. In a fictional story a draft file was visible before an edit and is now missing. Rewrite “The editor removed it on purpose” as an observation that does not guess the cause.
 
    _________________________
 
-2. Discuss or reflect: What evidence would help explain the event?
+2. Name evidence authorized staff could review, such as file history, without exposing private records.
 
    _________________________
 
@@ -84,7 +84,7 @@ Show a fictional user requesting access and a system deciding according to permi
 
 **Do this:**
 
-1. Draw a decision story with approved, denied and review paths.
+1. Draw a decision story: request → approved permission? Yes → edit; No → deny editing and offer authorized review. Use fictional roles and show a neutral outcome for review.
 
    ```
    +-------------------------------------------+

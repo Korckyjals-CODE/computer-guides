@@ -23,18 +23,18 @@
 
 ## Learning objectives
 
-### Technical worksheet
+### Technical
 
-- List **steps** in order.
-- Choose **tools** for steps.
-- Find **bottlenecks**.
-- Add a **check** step.
-- Draw a flow diagram.
+- I can list **steps** in order.
+- I can choose **tools** for steps.
+- I find **bottlenecks**.
+- I add a **check** step.
+- I can draw a flow diagram.
 
-### Social worksheet
+### Social
 
-- Make clear **handoffs**.
-- Each step has an **owner**.
-- Share **status updates**.
-- Ask for help when **blocked**.
-- Map people to steps.
+- I can write a clear **handoff** note.
+- I know each step has an **owner**.
+- I share **status updates**.
+- I ask for help when **blocked**.
+- I can map people to steps.

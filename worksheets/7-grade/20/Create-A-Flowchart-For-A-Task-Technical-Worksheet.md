@@ -63,7 +63,7 @@ A decision must have a clear condition. For a library return, ask “Label reada
 
 ## Part 3 – Trace tasks (about 5 minutes)
 
-A trace follows arrows for a particular input. A rule says: if stock < 3, replenish; otherwise finish.
+A **trace** follows arrows for a particular input. A rule says: if stock is less than 3, request a refill; otherwise finish.
 
 **Do this:**
 
@@ -83,11 +83,11 @@ A trace follows arrows for a particular input. A rule says: if stock < 3, replen
 
 ## Part 4 – Avoid endless loops (about 5 minutes)
 
-A **loop** repeats steps while a condition holds. A flowchart needs a way to stop. If sorting 5 papers, count each sorted sheet and stop after five.
+A **loop** repeats steps while a condition holds. A flowchart needs a way to stop. If sorting five expected papers, a **counter** records how many have been sorted, starting at zero. Stop after five OR when no papers remain; report if fewer than five were found.
 
 **Do this:**
 
-1. Write the counter's values after each sheet.
+1. Assume all five sheets are present. Write the counter's values after each sheet.
 
    _________________________
 
@@ -103,7 +103,7 @@ A complete diagram has labeled decisions, connected paths, and an end.
 
 **Do this:**
 
-1. Draw a flowchart for checking whether a borrowed book is returned. Include No and Yes branches, a review step when the code is missing, and end points.
+1. Draw a flowchart: Is the book present? No → report not returned and end. Yes → is the label readable and valid? Yes → record return and end. No → keep securely for staff review and end. Label both decisions and all branches.
 
    ```
    +-------------------------------------------+

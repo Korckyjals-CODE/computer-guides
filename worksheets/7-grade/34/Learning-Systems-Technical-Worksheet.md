@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** A **learning system** connects people, resources and rules to support learning. In a digital system, inputs enter, a process applies rules, and outputs present results. Feedback can help learners decide what to do next.
+**What you will learn:** A **learning system** connects people, resources and rules to support learning. In a digital system, **inputs** enter, a **process** applies rules, and **outputs** present results. Feedback can help learners decide what to do next.
 
 **Do this:**
 
@@ -35,7 +35,7 @@
 
 ## Part 2 – Trace a learning workflow (about 5 minutes)
 
-In this model, a resource service displays lessons, a submission service stores received work and a feedback service displays teacher comments. An interface lets the learner interact with these components.
+In this model, a resource service displays lessons, a submission service stores received work and a feedback service displays teacher comments. An **interface** (the screen and controls a learner uses) lets the learner interact with these components.
 
 **Do this:**
 
@@ -51,7 +51,7 @@ In this model, a resource service displays lessons, a submission service stores 
 
 ## Part 3 – Interpret system states (about 5 minutes)
 
-A fictional system labels work Draft when only saved, Queued when waiting to send, and Received when the server confirms receipt. A queued item does not count as received until confirmation.
+A fictional system labels work Draft when only saved, Queued when waiting to send, and Received when the **server** (a computer that provides a service over a network) confirms receipt. A queued item does not count as received until confirmation.
 
 **Do this:**
 

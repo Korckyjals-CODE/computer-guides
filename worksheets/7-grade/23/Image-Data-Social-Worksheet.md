@@ -21,7 +21,7 @@
 
 ## Part 1 – What you will learn (about 3 minutes)
 
-**What you will learn:** Images contain data that can be processed, copied and shared. A digital file can show useful information but may also reveal private details or exclude people unable to see it.
+**What you will learn:** Digital **image data** describes a picture, such as a grid of tiny picture elements called **pixels**. It can be processed, copied and shared. A digital file can show useful information but may also reveal private details or exclude people unable to see it.
 
 **Do this:**
 
@@ -39,7 +39,7 @@ A visual diagram may be difficult for some people to interpret. A short text des
 
 **Do this:**
 
-1. Create a text description for a fictional sign showing a triangle beside a green square, with the word Exit.
+1. Create a short text description for a fictional sign: a triangle on the left, a green square on the right and the word Exit below them. Include its displayed message as well as the shapes.
 
    _________________________
 
@@ -53,15 +53,17 @@ A visual diagram may be difficult for some people to interpret. A short text des
 
 ## Part 3 – File size and access (about 5 minutes)
 
-Assume each of four fictional users downloads a 6 MB image. A readable alternative is 2 MB. Total data = file size × downloads.
+**MB** (megabyte) measures file size. Assume four fictional users each download one copy of either a 6 MB image or a readable 2 MB alternative. Total data = file size × downloads.
 
 **Do this:**
 
-1. Calculate both total data amounts and the difference.
+1. Calculate the total data for four downloads of the 6 MB version and the 2 MB version, and how much less data the smaller version uses.
 
-   _________________________
+   Larger version: _________________________
 
-   _________________________
+   Smaller version: _________________________
+
+   Difference: _________________________
 
 2. Name one other factor when deciding whether the smaller image is suitable.
 
@@ -71,11 +73,11 @@ Assume each of four fictional users downloads a 6 MB image. A readable alternati
 
 ## Part 4 – Protect private information (about 5 minutes)
 
-Metadata is information about a file, such as creation time or sometimes location. Checking visible pixels alone does not detect all private information.
+**Metadata** is extra information about a file, such as creation time or sometimes location. A private detail can be part of the visible picture itself, such as an address on a label. Checking visible pixels alone does not detect all private information.
 
 **Do this:**
 
-1. Name one visible private detail and one possible metadata detail to check before sharing.
+1. Name one type of visible private detail and one type of potentially private metadata to check before sharing. Do not include any actual private information.
 
    _________________________
 
@@ -85,11 +87,11 @@ Metadata is information about a file, such as creation time or sometimes locatio
 
 ## Part 5 – Design a safe workflow (about 5 minutes)
 
-For a fictional school image, select needed content, inspect visible and associated information, get permission and choose an accessible format.
+For a school image, inspect visible content and metadata, remove unnecessary private details using approved tools, and provide a text description. Obtain permission from people shown or whose details appear, and from the authorized creator/owner when required. Share only with the intended audience; withhold if required permission is missing.
 
 **Do this:**
 
-1. Draw a flowchart: create, review content/metadata, authorize, add text equivalent, share to intended audience.
+1. Draw a flowchart for the fictional Exit sign: create → review content and metadata → obtain required permission → add a text description → share with intended viewers. Add a branch to stop sharing if permission is missing.
 
    ```
    +-------------------------------------------+
@@ -111,7 +113,7 @@ Put a ✓ in the box when the statement is true for you.
 
 - [ ] I can describe image data's uses.
 - [ ] I can recognize unequal access.
-- [ ] I distinguish a file from its claims.
+- [ ] I can compare download data and image readability.
 - [ ] I can identify metadata risks.
 - [ ] I can design a responsible image workflow.
 

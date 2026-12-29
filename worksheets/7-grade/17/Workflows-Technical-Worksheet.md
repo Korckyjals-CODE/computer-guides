@@ -1,12 +1,12 @@
 # Workflows: Technical Worksheet
 
-**Grade 7 · Worksheet · About 25 minutes**  
+**Grade 7 · Worksheet · About 25 minutes**<br>
 *Work with pen and paper. Use color pencils if you like. You do not need a computer or the internet.*
 
 ---
 
-**Name:** _________________________  
-**Grade/Section:** _________________________  
+**Name:** _________________________<br>
+**Grade/Section:** _________________________<br>
 **Date:** _________________________
 
 ---
@@ -57,7 +57,7 @@ _________________________________________
 
 A **diagram** shows a workflow with boxes and arrows. A **decision** step is often shown as a diamond with yes or no.
 
-**Real-life scenario:** A form is submitted, and if information is missing it goes back.
+**Real-life scenario:** A form is submitted. The system checks whether required fields are complete. If not, it asks for missing information; otherwise it accepts it.
 
 **Critical thinking:** Where is the decision?
 
@@ -70,7 +70,7 @@ _________________________________________
 | Sentence | Word |
 |---|---|
 | An ... shows the direction of work | _____ |
-| Each step is shown in a ... | _____ |
+| An action step is shown in a ... | _____ |
 | A yes or no choice is a ... step | _____ |
 
 ---
@@ -79,7 +79,7 @@ _________________________________________
 
 A **bottleneck** is a step that slows everything. Finding it helps improve the workflow.
 
-**Real-life scenario:** Ten forms wait for one person to approve them each day.
+**Real-life scenario:** Ten forms arrive each day, and one reviewer can approve six per day. A queue of unfinished forms grows.
 
 **Discuss with a partner or reflect in writing:** Where is the bottleneck?
 
@@ -91,7 +91,7 @@ _________________________________________
 
    _________________________
 
-2. **Circle** the better fix: Add a second reviewer · Do nothing
+2. **Circle** the better fix: Add an authorized second reviewer · Do nothing
 
 ---
 
@@ -99,10 +99,13 @@ _________________________________________
 
 Drawing a workflow helps others understand how work moves.
 
-**Do this:** Draw a workflow with start, 3 steps, and finish.
+**Do this:** Draw a fictional report workflow with start, three actions, a complete? decision and finish; if incomplete, revise before finishing.
 
 ```
-(Draw here)
++-------------------------------------------+
+|                                           |
+|                                           |
++-------------------------------------------+
 ```
 
 Mark the step that could cause delay.
